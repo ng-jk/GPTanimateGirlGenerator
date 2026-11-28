@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The selected new artwork scores **81–90/100** for style. The round’s highest observed style rating was 90 for the sword study after separate eye and blade refinements. The ten selected records report illustration quality from 91 to 94 and manga-cover type from 92 to 97. Rechecks sit beside the original records in the ledger. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json)
+The ten selected new-artwork studies average **84.3/100** for style, with a range of **79–90/100**. The highest recorded score is 90 for the sword study after separate eye and blade refinements. The selected records report illustration quality from 90 to 94 and manga-cover type from 90 to 97. Rechecks include lower quality and type ratings for the throne redraw. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json)
 
 ## Close-up reference board experiments
 
@@ -62,13 +62,28 @@ The placement cue restored the pointing arm in the leap study and the gold chair
 
 Local changes can also improve a specific dimension without becoming the chosen cover. In the matched review, adding the chain network to the action study raised the layout score by three points, with both illustration quality ratings at 88. Enlarging the blade study’s masthead raised its paired typography score from 12 to 18. The selected blade study retained the higher separately recorded overall result. A finer contour repaint scored 83 against the same reviewer’s 88 for the quieter sword control. [Placement and edit recipes](placement-experiments.json)
 
-Control scores can vary across reviewers on the same PNG. Compare conditions within a blind group for the effect of a particular change. Treat numeric style scores as independent visual reports and keep disagreements in the ledger. [All 44 trials and 17 blind control rechecks](trials.json)
+Control scores can vary across reviewers on the same PNG. Compare conditions within a blind group for the effect of a particular change. [56 trials and 29 blind rechecks](trials.json)
+
+## Local paint and source-shape comparisons
+
+| Blind comparison | Control style /100 | Change | Style /100 |
+| --- | ---: | --- | ---: |
+| Sword crown | 85 | Hard indigo sleeve shadow across the hair | 88 |
+| Sword crown and coat | 85 | Broad matte repaint | 81 |
+| Sword lower prop | 84 | Deep-blue sheath and compact gold mount | 86 |
+| Tide uniform | 78 | Rounded cobalt-to-cyan paint | 83 |
+| Independently redrawn profile | 77 | Broader dark blue and turquoise coat tones | 84 |
+| Independently redrawn throne | 76 | Large Latin serif masthead | 81 |
+
+On the registered crown crop, the shadow edit moved the absolute mean-luma difference from 0.1089 to 0.0082 on a 0–1 scale. The reviewer still saw more uniform shadow edges and cleaner facial ink. These measurements explain what changed in the crop. The visual rating reflects the entire cover. [Crop recipe](regions/epee-paint.json) · [Measured deltas](region-measurements.json)
+
+Multiple reviewers saw matching sequences of marks in the same-cover sword swatch trial, including the crown notch, yellow fringe chips and eyelid ink. They also flagged a distinctive book flourish and bookmark in the profile study and a hooked paint patch across the throne study's knee. This visual comparison supports possible source-specific adaptation. Exact pixel ancestry remains unverified. The profile and throne studies were redrawn using cross-cover material swatches and new forms. The Latin title improved the throne style comparison by five points and earned 89 for illustration. The selected throne version uses the earlier independently drawn variant, which earned 92 illustration and 92 cover type in one review and 89 and 87 in a recheck. [Exact prompts and attachment roles](regional-experiments.json)
 
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
 2. Adapt the [study drafts](drafts) or the [general cover example](../../skills/gpt-image-prompt-craft/examples/manga-cover.json). Compile and render with GPT Image.
-3. Use `board` to assemble source crops, `plate` to make a placement attachment, and `verify` to locate differences and have an independent reviewer compare the render using the [review protocol](../../skills/gpt-image-prompt-craft/references/review.md).
+3. Use `board` to assemble source crops, `plate` to make a placement attachment, and `verify` or `regions` to locate differences. Have an independent reviewer compare the render using the [review protocol](../../skills/gpt-image-prompt-craft/references/review.md).
 4. Record each review and make one targeted correction. Supply a batch with `requested: 10`, `originPolicy: "new-artwork"` and one review per selected image to check the set against the acceptance gate.
 
 From the repository root:

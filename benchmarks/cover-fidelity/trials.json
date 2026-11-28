@@ -1154,7 +1154,6 @@
     {
       "candidate": "profile-board-only.png",
       "variant": "board-only finish reference and compiled layout",
-      "origin": "new-render",
       "references": [
         "ref-15"
       ],
@@ -1195,12 +1194,16 @@
         "evidence": "Oversized title, character pose, volume badge and book imprint read as manga cover."
       },
       "nextCorrection": "Raise the face and hat toward the upper right and crop the coat and book more assertively.",
-      "sha256": "201b2ee5fb902f84657339a29a684d728ef9188db35377b4f587ccec4aefc74c"
+      "sha256": "201b2ee5fb902f84657339a29a684d728ef9188db35377b4f587ccec4aefc74c",
+      "originReassessment": {
+        "previous": "new-render",
+        "status": "unverified",
+        "evidence": "The right book and glove area shares the source's bent cuff, maroon book ornament, curled page end and small blue-white chevron. Two visual reviews require origin recheck."
+      }
     },
     {
       "candidate": "seated-board-only.png",
       "variant": "board-only finish reference and compiled layout",
-      "origin": "new-render",
       "references": [
         "ref-14"
       ],
@@ -1241,7 +1244,12 @@
         "evidence": "Oversized title, character pose, volume badge and book imprint read as manga cover."
       },
       "nextCorrection": "Restore tall diagonal gold-and-blue chair geometry interlocking with the masthead.",
-      "sha256": "965994b494119f6bbd4d4ac9a98663ae4714f00a28cca1c467479f67798d29cf"
+      "sha256": "965994b494119f6bbd4d4ac9a98663ae4714f00a28cca1c467479f67798d29cf",
+      "originReassessment": {
+        "previous": "new-render",
+        "status": "unverified",
+        "evidence": "The raised and recessed knee surfaces share the source's hooked main highlight, dark notch and secondary patch. Two visual reviews require origin recheck."
+      }
     },
     {
       "candidate": "epee-board-hair.png",
@@ -1384,7 +1392,6 @@
     {
       "candidate": "seated-board-chair.png",
       "variant": "second localized repaint of an original generated cover",
-      "origin": "generated-retouch",
       "references": [
         "ref-14"
       ],
@@ -1425,7 +1432,12 @@
         "evidence": "Manga cover visual hierarchy at small and detail scales was checked separately."
       },
       "nextCorrection": "Move the face and upper chair relationship higher and make the gold-and-blue panels broader near the trim.",
-      "sha256": "f854f7fae0c2f4a11a214575deee8080ea0e93259d6dce4acff12db87c862db7"
+      "sha256": "f854f7fae0c2f4a11a214575deee8080ea0e93259d6dce4acff12db87c862db7",
+      "originReassessment": {
+        "previous": "generated-retouch",
+        "status": "unverified",
+        "evidence": "Chair-only retouch of the seated board render. The disputed knee and leg geometry are outside the edited chair."
+      }
     },
     {
       "candidate": "epee-eye-ink.png",
@@ -2024,6 +2036,559 @@
       },
       "nextCorrection": "Replace continuous drybrush on coat and hair with larger, cleaner light and shadow planes.",
       "sha256": "1ee304e3e0e88dd4dada82380da36e9f0d0c015df2bf536aec107310eada5374"
+    },
+    {
+      "candidate": "sword-crown-shadow.png",
+      "origin": "generated-retouch",
+      "variant": "new crown cast-shadow over generated cover",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "Independent crown and matte reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "Dense upper title, raised arm, sword and right credits align; knee and hair swing are tighter and more centered."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "The indigo cast band recovers the violet, rose and cyan separation, with a more uniform band than the reference."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "Coherent glove and redrawn fringe contours have more uniform line weight."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "Faceted fabric and gold read closely, with too much specular chrome and regular paint gradients."
+        },
+        "typography": {
+          "score": 19,
+          "evidence": "Cropped serif, red kana, ruled credits, magenta seal and imprint follow the same graphic hierarchy."
+        }
+      },
+      "quality": {
+        "score": 94,
+        "evidence": "Standalone clarity, drawing and finish assessed independently at both visual scales."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Editorial hierarchy, illustration and recurring manga cover graphics assessed independently."
+      },
+      "nextCorrection": "Break the fringe and knee lighting into shorter asymmetric paint facets and add two restrained warm reflections.",
+      "sha256": "51f433b08f26d43b1d5b49866a58b786b185df96756e4c8d43f8f7898cd4623b"
+    },
+    {
+      "candidate": "sword-matte-paint.png",
+      "origin": "generated-retouch",
+      "variant": "broad matte hair and coat pass over generated cover",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "Independent crown and matte reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "Raised arm, picture silhouette and lettering stay registered to the generated control."
+        },
+        "values": {
+          "score": 13,
+          "evidence": "Pale peach-lilac hair and navy replace much of the pink, cyan and cream separation."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "Eye ink, grips and coat seams keep their distinct coherent drawing."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "Smooth matte surfaces and fanned strands lose the reference's irregular semi-gloss facets."
+        },
+        "typography": {
+          "score": 19,
+          "evidence": "The masthead, credit boxes and volume seal retain the tight cover design."
+        }
+      },
+      "quality": {
+        "score": 93,
+        "evidence": "Standalone clarity, drawing and finish assessed independently at both visual scales."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Editorial hierarchy, illustration and recurring manga cover graphics assessed independently."
+      },
+      "nextCorrection": "Restore specific violet and cyan–pink edge light on the hair and cloth.",
+      "sha256": "e77b58a04d491551bae673866d28dc6dd331dd792767994813c3c35f4c925fd1"
+    },
+    {
+      "candidate": "sword-swatch-redraw.png",
+      "origin": "source-retouch",
+      "variant": "fresh canvas from same-cover swatches with localized source shapes flagged",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "Independent crown and matte reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 14,
+          "evidence": "The forward knee grows, the right sleeve turns diagonally and the lifted grip loses the reference's pose pressure."
+        },
+        "values": {
+          "score": 19,
+          "evidence": "The deep purple, cyan, pink and broken cream-yellow accents are close."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "Strong eye treatment, but heavier oversized lower glove and loose upper grip."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "Hair facets reproduce a sequence of distinctive local source shapes; the metal and chain lose depth elsewhere."
+        },
+        "typography": {
+          "score": 14,
+          "evidence": "More open title, smaller spaced header, thin volume medallion and tiny serif imprint weaken hierarchy."
+        }
+      },
+      "quality": {
+        "score": 89,
+        "evidence": "Standalone clarity, drawing and finish assessed independently at both visual scales."
+      },
+      "type": {
+        "score": 89,
+        "evidence": "Editorial hierarchy, illustration and recurring manga cover graphics assessed independently."
+      },
+      "nextCorrection": "Draw an independent fringe and highlight silhouette, and give the upper grip a closed connected hold.",
+      "originNote": "Reviewer observed the same crown notch, bent pink shape, cyan vein, jagged yellow chips and strand paths. Exact pixel reuse is unverified.",
+      "sha256": "5a8e7f4610a68e0b35d36c84e1dda1aca8aae344a2ae3b92e65d10c6a515f521"
+    },
+    {
+      "candidate": "profile-crop-repaint.png",
+      "variant": "raised face and right-edge book crop over generated control",
+      "references": [
+        "ref-15"
+      ],
+      "reviewer": "Independent profile and chair reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "Higher right head and edge-cut book approach the source; hair and white channels differ."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Peach-gold hair and punchy cobalt make warmer, harder fields than the source."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "Sharp jaw, dense lash ink and narrow shoulder stripe remain."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "Star-shaped hair glints and long satin ribbons differ from the reference's uneven paint."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "Giant serif, two-tone heading and left editorial block align; seal rings and credit rules differ."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Standalone clarity, drawing and finish assessed independently at both visual scales."
+      },
+      "type": {
+        "score": 94,
+        "evidence": "Editorial hierarchy, illustration and recurring manga cover graphics assessed independently."
+      },
+      "nextCorrection": "Redraw the left hair as uneven overlapping clumps and break the hip sheen into smaller teal folds.",
+      "originNote": "The reviewer flagged the recurring cheek curl, seam in the pink wedge and distinctive bent bookmark. Eligible new-artwork origin remains unverified.",
+      "sha256": "38a3ea831f8d00930545e181827c3f2b7169fd68e2d038e0322df8387cd9fe66"
+    },
+    {
+      "candidate": "seated-structural-repaint.png",
+      "variant": "wider chair arms and gold frame over generated control",
+      "references": [
+        "ref-14"
+      ],
+      "reviewer": "Independent profile and chair reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "Chair rails and armrest restore framing; broad chair diagonals remain narrow and the face sits lower."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Brass and slate zones restore some contrast to the scarlet and charcoal grouping."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "Upright fingers, angular ink and simple collar differ from the reference."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "Chair hardware helps; cape is still faceted and the hosiery has smoother highlights."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "Strong series hierarchy, with simpler badge, credits and footer imprint."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Standalone clarity, drawing and finish assessed independently at both visual scales."
+      },
+      "type": {
+        "score": 94,
+        "evidence": "Editorial hierarchy, illustration and recurring manga cover graphics assessed independently."
+      },
+      "nextCorrection": "Broaden the diagonal surround and give the cape a few rounded, interrupted light areas.",
+      "originNote": "The reviewer flagged the similar irregular raised-knee paint patch, dark curve, edge glint and small lower-knee reflection. Eligible new-artwork origin remains unverified.",
+      "sha256": "72fda8c74abbbb43ef72fea2629a0cf8a7b4f9dc05e60e1dc0aa05bfec6af44a"
+    },
+    {
+      "candidate": "sword-shadow-and-sheath.png",
+      "origin": "generated-retouch",
+      "variant": "dark lower sheath retouch on the generated crown-shadow version",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "Independent material follow-up reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The dark lower prop restores the compact focal hierarchy. The face, knee and side text still differ in placement."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "The cool blue sheath holds the dark value at the right side and reduces distracting blade shine."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "Hands, face and ribbon are coherently redrawn, with visibly different edges from the source."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "Deep blue body, pale edge and gold mount approximate the source's layered prop paint."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "Similar cropped masthead, small upper headline, right credits and seal."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Standalone clarity, drawing and finish assessed independently at both visual scales."
+      },
+      "type": {
+        "score": 94,
+        "evidence": "Editorial hierarchy, illustration and recurring manga cover graphics assessed independently."
+      },
+      "nextCorrection": "Split the uniform crown lighting into a few irregular warm and cyan reflection shapes.",
+      "sha256": "efe90d3b018f5a47e99e842f55fe15e8a1f0d6a4b06976557e23499a263c566a"
+    },
+    {
+      "candidate": "sword-cross-cover-redraw.png",
+      "origin": "new-render",
+      "variant": "new figure rendered from discrete paint crops including a separate cover's eye-ink sample",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "Independent material follow-up reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 14,
+          "evidence": "Swept bangs, angled head, open coat and changed thigh alter the compact frontal pose."
+        },
+        "values": {
+          "score": 14,
+          "evidence": "The palette misses much of the reference's warm yellow, pink and cyan halo."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "Independent swept fringe, bare ear, gold cords, wrist and thigh contours are visible."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "Fabric and prop use convincing smooth-to-broken transitions, with a more regular finish."
+        },
+        "typography": {
+          "score": 15,
+          "evidence": "Changed pose and illustrated area make the title and side block less like the reference."
+        }
+      },
+      "quality": {
+        "score": 89,
+        "evidence": "Standalone clarity, drawing and finish assessed independently at both visual scales."
+      },
+      "type": {
+        "score": 88,
+        "evidence": "Editorial hierarchy, illustration and recurring manga cover graphics assessed independently."
+      },
+      "nextCorrection": "Preserve the independent design and restore broad violet and cyan separation on the hair and uniform.",
+      "sha256": "de3232dda48f87ac54769c2be60cd12ccd53a3f231d0a85e8b7803ca677c3685"
+    },
+    {
+      "candidate": "tide-rounded-cloth.png",
+      "origin": "generated-retouch",
+      "variant": "rounded cobalt and cyan repaint of existing generated blue cloth",
+      "references": [
+        "ref-07"
+      ],
+      "reviewer": "Independent material follow-up reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "Figure remains larger than the reference with less overlap at the lower right. The left badge and right credits relate closely."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Airbrushed cobalt torso volume, sky sheen and a cyan sleeve edge improve the value grouping."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "Same independent character geometry, glove and seams. Sharper facial construction differs."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "Short dark seams and round blue reflections approach the painted satin, with more uniform cloth sheen."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "Oversized title and creator blocks align, with a greener badge and different imprint placement."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Standalone clarity, drawing and finish assessed independently at both visual scales."
+      },
+      "type": {
+        "score": 92,
+        "evidence": "Editorial hierarchy, illustration and recurring manga cover graphics assessed independently."
+      },
+      "nextCorrection": "Add a more discrete cyan-white warm/cool light break on the foreground thigh and near sleeve cuff.",
+      "sha256": "35b179aa4c0fef0539063202c1c271b279f76134d248561261a992d5b268fb11"
+    },
+    {
+      "candidate": "profile-cross-cover-redraw.png",
+      "origin": "new-render",
+      "variant": "new portrait and book drawn with material crops from three other covers",
+      "references": [
+        "ref-15"
+      ],
+      "reviewer": "Independent origin-screen reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "Maintains the upper-right figure and left volume graphics. Ledger is higher and the eye direction changes."
+        },
+        "values": {
+          "score": 14,
+          "evidence": "Gold, cyan and violet highlights are brighter and more numerous than the reserve whites and navy of the source."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "The face, shoulder, grasp, book latch and variable seam layout are independently drawn."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The dark coat breaks into sharp painted facets. The source shows larger gradually turning satin planes."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "Large upright serif, left disk and stacked editor credits preserve the hierarchy."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Standalone clarity, drawing and finish assessed independently at both visual scales."
+      },
+      "type": {
+        "score": 95,
+        "evidence": "Editorial hierarchy, illustration and recurring manga cover graphics assessed independently."
+      },
+      "nextCorrection": "Consolidate the coat facets into broader darker blue masses with two limited turquoise reflections.",
+      "sha256": "5690e4e7d2fa784a26d3367c8368418cff815f8acf2d834f1ba7a2dcdf576ddc"
+    },
+    {
+      "candidate": "seated-cross-cover-redraw.png",
+      "origin": "new-render",
+      "variant": "new crossed-leg construction painted with isolated cape and alternate-cover material swatches",
+      "references": [
+        "ref-14"
+      ],
+      "reviewer": "Independent origin-screen reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "Strong dense throne silhouette, with gold rails diagonally crossing under the upper type and a lower face."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "Red cape, light skin and dark foreground leg group well. The title and border pull some focus up."
+        },
+        "drawing": {
+          "score": 18,
+          "evidence": "Fresh face, gloves, chair and knee construction are clear at detail scale."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "Cape and thighs use stronger visible brush grain and less localized sheen."
+        },
+        "typography": {
+          "score": 15,
+          "evidence": "Large katakana and corner credit placement depart from the Latin masthead and right credit stack."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Standalone clarity, drawing and finish assessed independently at both visual scales."
+      },
+      "type": {
+        "score": 92,
+        "evidence": "Editorial hierarchy, illustration and recurring manga cover graphics assessed independently."
+      },
+      "nextCorrection": "Replace the large katakana backdrop with the exact cropped Latin serif masthead and keep the new artwork.",
+      "sha256": "0f48981ac30849651009be1b7d9dea470df446949ed3fb8bf2652d344500bbc1"
+    },
+    {
+      "candidate": "profile-coat-softening.png",
+      "origin": "generated-retouch",
+      "variant": "local coat paint edit of independently redrawn profile cover",
+      "references": [
+        "ref-15"
+      ],
+      "reviewer": "Independent final polish reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "Upper-right head and left paper and credit bays hold, with a higher book and broader coat."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Deep navy values and cool fold lights restore the intended restrained palette."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "Retains independent hair, book, face, coat seams and glove drawing."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "Smoother satin approaches the reference. Some blues are airbrushed where the reference has short fold-led breaks."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "Lowercase masthead overlap, red Japanese accent and left label order align; frame and imprint detail differ."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Standalone clarity, drawing and finish assessed independently at both visual scales."
+      },
+      "type": {
+        "score": 90,
+        "evidence": "Editorial hierarchy, illustration and recurring manga cover graphics assessed independently."
+      },
+      "nextCorrection": "Break the long sleeve highlights into small shapes ending at actual seams and wrinkles.",
+      "sha256": "b1e7ea9c84ae13245989c9cdf7ffcfce9e21b2f10db3290b502cff4be8d9e88d"
+    },
+    {
+      "candidate": "seated-latin-masthead.png",
+      "origin": "generated-retouch",
+      "variant": "corrected Latin masthead on independently redrawn throne cover",
+      "references": [
+        "ref-14"
+      ],
+      "reviewer": "Independent final polish reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "Frontal chair, cloak and crossed legs hold. The lower head and top-right credit shelf differ."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Scarlet, navy and gold align, with a warmer face and more diffuse knee highlight."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "Fine expressive eyes, coherent crossed legs, elongated gloves and thinner edges."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "Painterly texture and broad metal and knee sheen differ from the reference's few crisply bounded light patches."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "Restores bold lowercase display and overlap. The thin frame and high credits still change the hierarchy."
+        }
+      },
+      "quality": {
+        "score": 89,
+        "evidence": "Standalone clarity, drawing and finish assessed independently at both visual scales."
+      },
+      "type": {
+        "score": 91,
+        "evidence": "Editorial hierarchy, illustration and recurring manga cover graphics assessed independently."
+      },
+      "nextCorrection": "Paint smaller bounded accents on the existing cape, forearms and knee while keeping the new drawing.",
+      "sha256": "87c5f3a4e88ad612efb2126f1a611375cff3876b8f5af0d8894596a04a1c5022"
     }
   ],
   "crossChecks": [
@@ -2298,6 +2863,198 @@
         "type": 89
       },
       "note": "Same control image received 82 in a different blind pair. Added chains raised this rater's score from 70 to 73."
+    },
+    {
+      "candidate": "epee-tapered-ink.png",
+      "reference": "ref-03",
+      "group": "round 6 initial ink diagnosis",
+      "scores": {
+        "layout": 18,
+        "values": 16,
+        "drawing": 16,
+        "material": 15,
+        "typography": 18,
+        "style": 83,
+        "quality": 93,
+        "type": 96
+      },
+      "note": "More irregular strand streaks and hatch-like cloth. The reviewer preferred the quieter generated control."
+    },
+    {
+      "candidate": "epee-eye-steel.png",
+      "reference": "ref-03",
+      "group": "round 6 initial ink diagnosis",
+      "scores": {
+        "layout": 18,
+        "values": 17,
+        "drawing": 17,
+        "material": 17,
+        "typography": 18,
+        "style": 87,
+        "quality": 94,
+        "type": 96
+      },
+      "note": "Suggested the missing dark sleeve cast across the crown and a deep-blue lower sheath."
+    },
+    {
+      "candidate": "epee-eye-steel.png",
+      "reference": "ref-03",
+      "group": "round 6 matched crown and matte comparison",
+      "scores": {
+        "layout": 18,
+        "values": 15,
+        "drawing": 17,
+        "material": 16,
+        "typography": 19,
+        "style": 85,
+        "quality": 94,
+        "type": 96
+      },
+      "note": "Original crown lacks the strong cast band. Same reviewer scored the cast-shadow correction 88."
+    },
+    {
+      "candidate": "profile-board-only.png",
+      "reference": "ref-15",
+      "group": "round 6 matched profile crop comparison",
+      "scores": {
+        "layout": 15,
+        "values": 17,
+        "drawing": 16,
+        "material": 15,
+        "typography": 17,
+        "style": 80,
+        "quality": 91,
+        "type": 94
+      },
+      "note": "Crop change improved the paired comparison by one point. A recurring cheek curl, lining seam and tiny bent bookmark require an origin check."
+    },
+    {
+      "candidate": "seated-board-only.png",
+      "reference": "ref-14",
+      "group": "round 6 matched chair comparison",
+      "scores": {
+        "layout": 16,
+        "values": 16,
+        "drawing": 16,
+        "material": 15,
+        "typography": 17,
+        "style": 80,
+        "quality": 91,
+        "type": 93
+      },
+      "note": "Chair addition improved this pairing by three points. A closely recurring knee paint patch and smaller echoes require an origin check."
+    },
+    {
+      "candidate": "sword-crown-shadow.png",
+      "reference": "ref-03",
+      "group": "round 6 lower sheath comparison",
+      "scores": {
+        "layout": 17,
+        "values": 16,
+        "drawing": 17,
+        "material": 16,
+        "typography": 18,
+        "style": 84,
+        "quality": 89,
+        "type": 94
+      },
+      "note": "Bright silver-blue lower column competes with the face. Darker sheath variant scored 86 against this control's 84."
+    },
+    {
+      "candidate": "sword-swatch-redraw.png",
+      "reference": "ref-03",
+      "group": "round 6 cross-cover swatch comparison",
+      "scores": {
+        "layout": 15,
+        "values": 19,
+        "drawing": 18,
+        "material": 17,
+        "typography": 15,
+        "style": 84,
+        "quality": 92,
+        "type": 87
+      },
+      "note": "Specific crown brush curls, ordered yellow flecks, eyelid and iris marks track the source. Exact pixel reuse is unverified."
+    },
+    {
+      "candidate": "tide-value-lock.png",
+      "reference": "ref-07",
+      "group": "round 6 curved cloth comparison",
+      "scores": {
+        "layout": 16,
+        "values": 14,
+        "drawing": 16,
+        "material": 15,
+        "typography": 17,
+        "style": 78,
+        "quality": 88,
+        "type": 92
+      },
+      "note": "Angular triangles dominate cloth sheen. Rounded repaint earned 83 in the same visual review."
+    },
+    {
+      "candidate": "profile-crop-repaint.png",
+      "reference": "ref-15",
+      "group": "round 6 independent origin recheck",
+      "scores": {
+        "layout": 18,
+        "values": 18,
+        "drawing": 17,
+        "material": 18,
+        "typography": 19,
+        "style": 90,
+        "quality": 88,
+        "type": 97
+      },
+      "note": "Probable source-specific adaptation in the right glove and book. The cuff, curled page end, narrow gold rules, irregular flourish and tiny blue-white chevron correspond."
+    },
+    {
+      "candidate": "seated-structural-repaint.png",
+      "reference": "ref-14",
+      "group": "round 6 independent origin recheck",
+      "scores": {
+        "layout": 18,
+        "values": 18,
+        "drawing": 17,
+        "material": 17,
+        "typography": 18,
+        "style": 88,
+        "quality": 87,
+        "type": 96
+      },
+      "note": "Probable source-specific adaptation. Hooked shape and secondary dark bite on painted knee marks align with corresponding leg shapes."
+    },
+    {
+      "candidate": "profile-cross-cover-redraw.png",
+      "reference": "ref-15",
+      "group": "round 6 isolated profile cloth comparison",
+      "scores": {
+        "layout": 16,
+        "values": 14,
+        "drawing": 16,
+        "material": 13,
+        "typography": 18,
+        "style": 77,
+        "quality": 86,
+        "type": 88
+      },
+      "note": "Hard cyan and violet scumbles and warm rim light flatten the navy coat. Softening scored 84 against this control's 77."
+    },
+    {
+      "candidate": "seated-cross-cover-redraw.png",
+      "reference": "ref-14",
+      "group": "round 6 same-figure masthead comparison",
+      "scores": {
+        "layout": 15,
+        "values": 16,
+        "drawing": 17,
+        "material": 14,
+        "typography": 14,
+        "style": 76,
+        "quality": 89,
+        "type": 87
+      },
+      "note": "Large katakana crowd the throne and repeat the top line. Latin masthead scored 81 against this control's 76."
     }
   ]
 }

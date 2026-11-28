@@ -48,13 +48,13 @@
       "sha256": "321ac57edce74cd8983af7ee481508e3c0708bb1382a304e3cb21a72c782aad1"
     },
     {
-      "candidate": "seated-board-only.png",
-      "variant": "board-only finish reference and compiled layout",
+      "candidate": "seated-cross-cover-redraw.png",
       "origin": "new-render",
+      "variant": "new crossed-leg construction painted with isolated cape and alternate-cover material swatches",
       "references": [
         "ref-14"
       ],
-      "reviewer": "Independent second blind board reviewer",
+      "reviewer": "Independent origin-screen reviewer",
       "method": "independent-visual",
       "scales": {
         "thumbnail": true,
@@ -62,82 +62,82 @@
       },
       "axes": {
         "layout": {
+          "score": 16,
+          "evidence": "Strong dense throne silhouette, with gold rails diagonally crossing under the upper type and a lower face."
+        },
+        "values": {
           "score": 15,
-          "evidence": "Central throne, shoulders and knee align. Head lower, foreground legs bigger, gold chair fields missing."
-        },
-        "values": {
-          "score": 17,
-          "evidence": "Strong scarlet, pale face and dark tights agree, with expanded white around head."
+          "evidence": "Red cape, light skin and dark foreground leg group well. The title and border pull some focus up."
         },
         "drawing": {
-          "score": 16,
-          "evidence": "Glove articulation, bob and shoulder details are simpler and more controlled."
+          "score": 18,
+          "evidence": "Fresh face, gloves, chair and knee construction are clear at detail scale."
         },
         "material": {
-          "score": 16,
-          "evidence": "Tights have similar broad paint patches. Cape facets are harder and less curved."
+          "score": 15,
+          "evidence": "Cape and thighs use stronger visible brush grain and less localized sheen."
         },
         "typography": {
-          "score": 17,
-          "evidence": "Badge and credit placement align, while title has more open room."
-        }
-      },
-      "quality": {
-        "score": 91,
-        "evidence": "Compared anatomy, visual coherence and typography at both thumbnail and native-detail scales."
-      },
-      "type": {
-        "score": 97,
-        "evidence": "Oversized title, character pose, volume badge and book imprint read as manga cover."
-      },
-      "nextCorrection": "Restore tall diagonal gold-and-blue chair geometry interlocking with the masthead.",
-      "sha256": "965994b494119f6bbd4d4ac9a98663ae4714f00a28cca1c467479f67798d29cf"
-    },
-    {
-      "candidate": "profile-board-only.png",
-      "variant": "board-only finish reference and compiled layout",
-      "origin": "new-render",
-      "references": [
-        "ref-15"
-      ],
-      "reviewer": "Independent second blind board reviewer",
-      "method": "independent-visual",
-      "scales": {
-        "thumbnail": true,
-        "detail": true
-      },
-      "axes": {
-        "layout": {
-          "score": 16,
-          "evidence": "Maintains hair sweep, white field, left graphics and book. Face lower, book and coat pull in from the edge."
-        },
-        "values": {
-          "score": 17,
-          "evidence": "Navy, blond and pink value roles match. Broad blue gloss is brighter and harder."
-        },
-        "drawing": {
-          "score": 16,
-          "evidence": "Line weights are more uniform and individual hair strands more precise."
-        },
-        "material": {
-          "score": 16,
-          "evidence": "Few broader glossy areas replace smaller luminous patches and softer face paint."
-        },
-        "typography": {
-          "score": 17,
-          "evidence": "Masthead and stacked credits are in correct zones, with more letters exposed and simpler rules."
+          "score": 15,
+          "evidence": "Large katakana and corner credit placement depart from the Latin masthead and right credit stack."
         }
       },
       "quality": {
         "score": 92,
-        "evidence": "Compared anatomy, visual coherence and typography at both thumbnail and native-detail scales."
+        "evidence": "Standalone clarity, drawing and finish assessed independently at both visual scales."
       },
       "type": {
-        "score": 97,
-        "evidence": "Oversized title, character pose, volume badge and book imprint read as manga cover."
+        "score": 92,
+        "evidence": "Editorial hierarchy, illustration and recurring manga cover graphics assessed independently."
       },
-      "nextCorrection": "Raise the face and hat toward the upper right and crop the coat and book more assertively.",
-      "sha256": "201b2ee5fb902f84657339a29a684d728ef9188db35377b4f587ccec4aefc74c"
+      "nextCorrection": "Replace the large katakana backdrop with the exact cropped Latin serif masthead and keep the new artwork.",
+      "sha256": "0f48981ac30849651009be1b7d9dea470df446949ed3fb8bf2652d344500bbc1"
+    },
+    {
+      "candidate": "profile-coat-softening.png",
+      "origin": "generated-retouch",
+      "variant": "local coat paint edit of independently redrawn profile cover",
+      "references": [
+        "ref-15"
+      ],
+      "reviewer": "Independent final polish reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "Upper-right head and left paper and credit bays hold, with a higher book and broader coat."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Deep navy values and cool fold lights restore the intended restrained palette."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "Retains independent hair, book, face, coat seams and glove drawing."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "Smoother satin approaches the reference. Some blues are airbrushed where the reference has short fold-led breaks."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "Lowercase masthead overlap, red Japanese accent and left label order align; frame and imprint detail differ."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Standalone clarity, drawing and finish assessed independently at both visual scales."
+      },
+      "type": {
+        "score": 90,
+        "evidence": "Editorial hierarchy, illustration and recurring manga cover graphics assessed independently."
+      },
+      "nextCorrection": "Break the long sleeve highlights into small shapes ending at actual seams and wrinkles.",
+      "sha256": "b1e7ea9c84ae13245989c9cdf7ffcfce9e21b2f10db3290b502cff4be8d9e88d"
     },
     {
       "candidate": "reach-tool-plate.png",
@@ -416,12 +416,13 @@
       "sha256": "efef0b3be584d70fb0c73e005aab37231a5b1bfaf928664622d1804b1f8c1ea9"
     },
     {
-      "candidate": "tide-value-lock.png",
-      "variant": "compiled original design with preserved brightness-grouping constraints",
+      "candidate": "tide-rounded-cloth.png",
+      "origin": "generated-retouch",
+      "variant": "rounded cobalt and cyan repaint of existing generated blue cloth",
       "references": [
         "ref-07"
       ],
-      "reviewer": "Independent value-group visual reviewer",
+      "reviewer": "Independent material follow-up reviewer",
       "method": "independent-visual",
       "scales": {
         "thumbnail": true,
@@ -429,37 +430,36 @@
       },
       "axes": {
         "layout": {
-          "score": 17,
-          "evidence": "Pose, face and left badge read. The thigh exits through the bottom instead of the right, opening more white."
+          "score": 16,
+          "evidence": "Figure remains larger than the reference with less overlap at the lower right. The left badge and right credits relate closely."
         },
         "values": {
-          "score": 16,
-          "evidence": "Royal and navy blue with pink shoulder light replace larger cyan planes, and the volume disk is greener."
+          "score": 17,
+          "evidence": "Airbrushed cobalt torso volume, sky sheen and a cyan sleeve edge improve the value grouping."
         },
         "drawing": {
           "score": 16,
-          "evidence": "Sharper jaw, lashes and waist taper add angularity."
+          "evidence": "Same independent character geometry, glove and seams. Sharper facial construction differs."
         },
         "material": {
-          "score": 15,
-          "evidence": "Brass epaulettes look rigid and cloth shadows are hard planes instead of rounded shading."
+          "score": 17,
+          "evidence": "Short dark seams and round blue reflections approach the painted satin, with more uniform cloth sheen."
         },
         "typography": {
           "score": 17,
-          "evidence": "Top graphics keep their order. Imprint moves to the right and the arm fades near it."
+          "evidence": "Oversized title and creator blocks align, with a greener badge and different imprint placement."
         }
       },
       "quality": {
         "score": 91,
-        "evidence": "Full-size inspection confirmed readable geometry, anatomically coherent rendering and clear type."
+        "evidence": "Standalone clarity, drawing and finish assessed independently at both visual scales."
       },
       "type": {
-        "score": 96,
-        "evidence": "Black layered masthead, credits, volume disk, figure and lower imprint read as the same cover format."
+        "score": 92,
+        "evidence": "Editorial hierarchy, illustration and recurring manga cover graphics assessed independently."
       },
-      "nextCorrection": "Repaint the torso and sleeves with broad cobalt-to-cyan gradients following the round form, and soften angular fold shadows.",
-      "sha256": "92681f11e63ef8fcab47e2ab4a8dbd98b43e74924e431c42a76dd59a5ffc4d76",
-      "origin": "new-render"
+      "nextCorrection": "Add a more discrete cyan-white warm/cool light break on the foreground thigh and near sleeve cuff.",
+      "sha256": "35b179aa4c0fef0539063202c1c271b279f76134d248561261a992d5b268fb11"
     }
   ],
   "originPolicy": "new-artwork"

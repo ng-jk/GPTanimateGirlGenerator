@@ -1,0 +1,157 @@
+{
+  "tool": "Codex built-in GPT Image",
+  "jobs": [
+    {
+      "name": "sword-matte-paint",
+      "prompt": "Image 1 is an original completed vertical volume 2 cover. Image 2 is a sheet of ink-and-paint detail swatches. Retouch only the paint inside the existing hair and coat on Image 1. Maintain the exact drawn face with two pink eyes, every hair silhouette and lock boundary, every garment shape and trim, the hand poses, quiet blue vertical sword and oval antique gold guard, white paper channels, background chains, page crop and every letter in Image 1.\n\nPaint at print size, with broad matte color areas that turn in a few soft transitions. Use the light-to-dark grouping of the swatch sheet. On the crown of the hair, replace the busy pink-purple marbling with one broad warm ivory-blond lit front plane, one uninterrupted wide desaturated indigo turn across the lower crown, and a few peach and cornflower bands where thick tapered locks overlap. Keep the long major serpentine silhouette; put only one distinct cream streak at the near diagonal crossing. Inside the purple jacket keep a broad low-saturation indigo plane, near-black navy inside the lifted arm, and two broad violet-blue transitions under the collar and on the hip. One shallow plum reflection ends at one visible fold. Preserve the compact dark scarlet piping and the original button positions. Integrate with the existing nose, hand and sword lighting. Produce the complete single printed cover, using the exact lettering already present.",
+      "inputs": [
+        {
+          "kind": "generated-edit-target",
+          "image": "epee-eye-steel.png"
+        },
+        {
+          "kind": "style-board",
+          "recipe": "boards/epee-board.json"
+        }
+      ]
+    },
+    {
+      "name": "sword-swatch-redraw",
+      "prompt": "Draw one new, tall Japanese fantasy manga volume cover at approximately 1060 × 1820. The two reference images are detail swatches from printed covers. Use them to match how the illustration is inked, painted and grouped. Draw the scene from the brief.\n\nAn adult violet-eyed harbor patrol officer with a long, pale honey-lavender ponytail, turned slightly toward the reader, holds a slim blue-steel training sword vertically beside her. One elbow crooks up, its forearm arcs above her crown from upper left into a gloved hand over the sword, and the other pale gloved hand grips the hilt at chest level. Use a continuous clear shaft and a plain shallow brass oval guard. One dark-coated bent knee overlaps the lower foreground. An airy sweep of long pale hair descends in a broad arc behind the girlishly confident adult officer's shoulders and curls through the lower left. The crown is near the upper fifth, face around the upper third, sword on the right two-thirds line, with her torso lower and diagonal. On white paper, interlocking cool silver-gray oval chain links form separated passing arcs and disappear behind the figure. Leave a wide white slot on the right for Japanese credits and red volume circle.\n\nInk with fine dark contour that grows only where distinct masses overlap. Use broad planes of selected light then soft uneven painted edges within each local value group. Hair has one creamy warm band and one indigo turn with a few lavender and cornflower transitions; draw large tapered locks with sparse interior strands. Use compact warm pink-red irises under small graphic dark upper-lid wedges, two round light catches, and a single fine ink mouth. Deep indigo coat with a few violet-blue reflected planes and crisp vermilion edging; broad uninterrupted blue steel glints, restrained brass edge highlights and soft warm/cool separation on pale gloves. Hard contact edges with restrained diffuse interior shading. Use the second image for face ink and steel value contrast. Background white paper and quiet blue-gray chain anchors.\n\nPhysical cover typography. Tiny top line “城門奇譚のフレア”, black except red “フレア”. Oversize black lowercase heavy-thin upright “flare”, nearly trim-to-trim and around the upper quarter, with the arm interrupting it. At right, a compact two-tier block “原作” then “城門企画”, “漫画” then “御影ハル”. Red outlined “2” medallion below the names. Small black “GATEWARD COMICS” at lower right. Balance editorial paper gaps with the strong figure silhouette. Return a single finished illustration that reads as a printed cover.",
+      "inputs": [
+        {
+          "kind": "style-board",
+          "recipe": "boards/epee-board.json"
+        },
+        {
+          "kind": "style-board",
+          "recipe": "boards/epee-ink-board.json"
+        }
+      ]
+    },
+    {
+      "name": "profile-crop-repaint",
+      "prompt": "Image 1 is the completed original “flare” volume 4 cover to edit. Image 2 is a sheet of visual paint and ink samples. Keep the original adult officer, same hair hue, hat, inked expression, pose, coat and gold-edged book, same Japanese creator credits, masthead text, green outlined 4 and imprint, and keep the bright white paper. Make a different crop of the illustration within the identical page design. Raise the entire head and hat by about 5% of page height toward the upper right, moving only art and connecting the shoulder and neck naturally. The hat's upper arc crosses the corner of the black upper title near the top credit. Tighten the framing so the lower coat emerges through the bottom-left corner and the right edge cuts through the outer third of the book. The near shoulder-to-glove line remains a long uninterrupted diagonal down toward the bottom center. Keep the big white bay for the small left Japanese credits free of artwork. The blowing blonde hair keeps the large, few ivory, dusty honey and pale beige masses of the original woman, with three large lock groups curling left. Use Image 2 for thickest contour only at overlap and restrained interior strands. Keep the dark navy tailoring as a broad matte plane with a few broken powder-blue brush reflections under hard edges and oxblood seams only at the cuffs. Separate the lower pink lining with a crisp clean contour. Preserve every original letter. Return one complete finished cover.",
+      "inputs": [
+        {
+          "kind": "generated-edit-target",
+          "image": "profile-board-only.png"
+        },
+        {
+          "kind": "style-board",
+          "recipe": "boards/profile-board.json"
+        }
+      ]
+    },
+    {
+      "name": "seated-structural-repaint",
+      "prompt": "Image 1 is the finished original scarlet-cloak “flare” manga cover. Image 2 is a board of page art material crops. Retouch Image 1 so the woman sits in a tall gilt-blue throne that interacts with the title. Keep the original adult woman with her particular face, age, hairstyle and uniform, exact upper masthead and lettering, red fabric cape, volume 8, rules and text, and white behind the credits. Make the chair visibly built into the page in just two changes. First, use two slender interrupted vertical brass and steel-blue rails behind the bolder black masthead, exposed around the hair and visible up to the top trim. Continue one brass brace diagonally from the left rail through the negative space below the volume circle and into the throne back. The metal frame uses broad blue-gray shapes and restrained thin yellow-gold rim highlights, similar in scale to the coat edging. Second, make the lower throne side faces wider and a little more visible past the original cape and outer forearms, without moving the hand or knee shapes. The hand ink, toes, face, pink lip, rounded cloak and fabric reflections must retain the existing quality and their positions. The throne should support the figure's weight and have clear simple structural joints. Return one entire tall volume cover, with all type preserved.",
+      "inputs": [
+        {
+          "kind": "generated-edit-target",
+          "image": "seated-board-only.png"
+        },
+        {
+          "kind": "style-board",
+          "recipe": "boards/seated-board.json"
+        }
+      ]
+    },
+    {
+      "name": "sword-crown-shadow",
+      "prompt": "Edit the finished original single manga cover in Image 1. Preserve all drawn geometry, title and other letters, adult officer, facial identity and expression, the raised glove, jacket, long lower hair curves, sword and hand shapes, background chains, paper and the entire tall page. Adjust only the light on the upper head and fringe. Image 2 upper left is a sample of the exact paint behavior: the raised blue sleeve casts one broad, clearly shaped shadow across the crown. Place one definite dark indigo band across the present upper crown from lower left to right, turning across the visible curvature below the lit top and dipping into the upper fringe. Use violet-blue as its main cool shadow, one small cyan-blue edge break and two short almost-yellow cream hits in the higher lit crown. The lit area is an uneven broad pale apricot plane, and the shadow has a crisp canopy edge with just a short brushed transition within the hair. Confine this change to the hair under the existing lifted sleeve, chiefly the 22%–37% band of the page. Follow existing strand edges around the temples; keep the detailed pink irises, ink lashes and the forehead skin. Keep all exterior hair positions and other properties. Return the complete art, identical everywhere else.",
+      "inputs": [
+        {
+          "kind": "generated-edit-target",
+          "image": "epee-eye-steel.png"
+        },
+        {
+          "kind": "style-board",
+          "recipe": "boards/epee-board.json"
+        }
+      ]
+    },
+    {
+      "name": "sword-shadow-and-sheath",
+      "prompt": "Make one local prop retouch on Image 1, the finished “flare” volume 2. Image 2 lower right is a gold and blue sword fitting paint sample. Keep the raised hand, exposed upper cold blue blade, existing oval brass guard, lower gloved grip, all its fingers and exact gesture, drawing, text, paper and page edges. Keep the already painted deep blue crescent cast-shadow and little golden hits on the crown and every other part outside the lower sword. Change the existing strip of reflective bright steel below the lower glove to a physically coherent deep blue lacquered sheath with a barely wider square section. Its upper mouth has a small restrained antique-brass ring around it near where the lower hand closes, and just one small gold mount below the hand recessed into the sheath's narrow wall. The sheath continues nearly vertically to the lower trim with thin brushed blue edge light on its darker indigo body. The bright blue steel above the lower hand keeps its original continuous silhouette and strong icy reflection. Preserve the paper between the sword and volume badge and the jacket contours crossing behind it. Use large folded color areas and an almost invisible dark line. Return the intact entire existing tall cover, same lettering.",
+      "inputs": [
+        {
+          "kind": "generated-edit-target",
+          "image": "sword-crown-shadow.png"
+        },
+        {
+          "kind": "style-board",
+          "recipe": "boards/epee-board.json"
+        }
+      ]
+    },
+    {
+      "name": "tide-rounded-cloth",
+      "prompt": "Retouch only the blue cloth paint inside the existing outlines on Image 1, a finished tall Japanese “flare” volume 3 cover with an original pale spring-green-haired adult naval officer. Image 2 is a board of four printed paint samples. Image 2 upper right and lower right are the reference for broad blue textile paint. Preserve the exact figure, face, posture, hand and grip, white paper, all actual letters, visible leg geometry, badge, gold epaulettes and brass belt, all seams and chain links of Image 1. Convert sharp polygon-shaped light patches on the tunic and sleeves into coherent, smoothly turning painted light. A broad soft-edged sky-cyan and cobalt light patch wraps across the top of the extended shoulder and outer upper sleeve. A second glow falls across the curved top plane of the near jacket and fades through ultramarine to deep blue around the ribs. Keep a few very hard short dark fold marks where cloth overlaps or is pinched and crisp original red cuff edges and little blue contact shadows. Use isolated small pink reflected marks at a seam and cool cyan where blue fabric faces white paper. Keep some confident navy and compressed ink shades in the deepest folds. Blue matteness with selective local shine, sparse ink, no added ornament. Keep the hair, bare leg, pale glove, face and lettering exactly as drawn. Return the single tall complete cover.",
+      "inputs": [
+        {
+          "kind": "generated-edit-target",
+          "image": "tide-value-lock.png"
+        },
+        {
+          "kind": "style-board",
+          "recipe": "boards/tide-board.json"
+        }
+      ]
+    },
+    {
+      "name": "sword-cross-cover-redraw",
+      "prompt": "Draw one new, tall Japanese fantasy manga volume cover at approximately 1060 × 1820. Image 1 has four disconnected style swatches. Upper left shows the width and hardness of the light break. Upper right is a different character’s eye paint and shows sparse dark lid ink. Lower left is a violet fabric finish. Lower right shows long blue-steel reflections. Render new shapes for eyes, fringe, light patches and costume, using the four samples for paint behavior. Draw the scene from the brief.\n\nAn adult violet-eyed harbor patrol officer with a long, pale honey-lavender ponytail, turned slightly toward the reader, holds a slim blue-steel training sword vertically beside her. One elbow crooks up, its forearm arcs above her crown from upper left into a gloved hand over the sword, and the other pale gloved hand grips the hilt at chest level. Use a continuous clear shaft and a plain shallow brass oval guard. One dark-coated bent knee overlaps the lower foreground. An airy sweep of long pale hair descends in a broad arc behind the girlishly confident adult officer's shoulders and curls through the lower left. The crown is near the upper fifth, face around the upper third, sword on the right two-thirds line, with her torso lower and diagonal. On white paper, interlocking cool silver-gray oval chain links form separated passing arcs and disappear behind the figure. Leave a wide white slot on the right for Japanese credits and red volume circle.\n\nInk with fine dark contour that grows only where distinct masses overlap. Use broad planes of selected light then soft uneven painted edges within each local value group. Hair has one creamy warm band and one indigo turn with a few lavender and cornflower transitions; draw large tapered locks with sparse interior strands. Use compact warm pink-red irises under small graphic dark upper-lid wedges, two round light catches, and a single fine ink mouth. Deep indigo coat with a few violet-blue reflected planes and crisp vermilion edging; broad uninterrupted blue steel glints, restrained brass edge highlights and soft warm/cool separation on pale gloves. Hard contact edges with restrained diffuse interior shading. Give the new officer a narrow upturned outer eyelid and a distinct center-part fringe curving left under her glove. The cast shadow travels higher on the left, then splits the warm upper hair plane in two broad offset navy shapes. Place irregular cream lights along the upper right edge of individual locks. To connect the grip clearly, the gloved upper fingers close around a blue-dark tapered handle, with its gold cap visible just above the glove. Background white paper and quiet blue-gray chain anchors.\n\nPhysical cover typography. Tiny top line “城門奇譚のフレア”, black except red “フレア”. Oversize black lowercase heavy-thin upright “flare”, nearly trim-to-trim and around the upper quarter, with the arm interrupting it. At right, a compact two-tier block “原作” then “城門企画”, “漫画” then “御影ハル”. Red outlined “2” medallion below the names. Small black “GATEWARD COMICS” at lower right. Balance editorial paper gaps with the strong figure silhouette. Return a single finished illustration that reads as a printed cover.",
+      "inputs": [
+        {
+          "kind": "style-board",
+          "recipe": "boards/epee-cross-cover-board.json"
+        }
+      ]
+    },
+    {
+      "name": "profile-cross-cover-redraw",
+      "prompt": "Generate one new Japanese fantasy manga front cover in a tall 1056 by 1824 portrait page. An original adult scribe in an indigo harbormaster's long overcoat turns from right to left to look back at the viewer. Her small head is near the top-right corner beneath a shallow muted teal cap with one small round bronze pin. Head tilts so the near brow is low and her expression focused. A long cloth ribbon and three thick muted cream-honey locks sweep upper left through the area below the title. Draw a sharp shoulder-to-glove diagonal drooping to lower center. Hip and coat are boldly cropped through the bottom-left corner with one dusty rose square-edged inner coat lining turned out. White gloves, one bending down and one holding a simple small red clothbound register with a horizontal unmarked copper latch, partly cropped through the right edge. Do not give the book a visible ribbon bookmark. Leave the entire clean white left bay open for typography and a teal volume circle.\n\nThe three tiles in Image 1 show separate material treatments from other scenes: thick groups of thinly inked hair, broad wrapped reflected light turning around a dark blue jacket, selected cold blue-violet shadows in near-white gloves. Apply these stroke and value groupings to new shapes. Hair is light golden cream with scattered desaturated pale ochre haze, lavender lower masses, blue reflection in small areas, and groups with irregular contours. No wirelike individual strands. Navy coat uses a narrow white-blue sleeve stripe and matte midnight body, with a few cool turquoise broad irregular paint patches partly lost in darker folds. Unequal long and short lower coat seams. Thin tapered ink on a few fold paths and warm faint construction lines in the face, curved eyelid ink, narrow blush along one cheek. Light is hard only at eye/lapel overlaps.\n\nUse the top-left and center as the big black upright high-contrast lowercase masthead “flare” at 23 percent of page height, cropped at both sides with cap and long hair crossing the letters. Exact header “城門奇譚のフレア” rests above the right part, final “フレア” red. In the open white left bay a teal disk with thin antique-gold inner ring reads “4”. Under it two sets of small black credit lines “原作” / “城門企画” then “漫画” / “御影ハル”, with short rules. Near bottom-right put tiny black sans “GATEWARD COMICS”. Return one cohesive printed fantasy manga cover, high-resolution painted finish.",
+      "inputs": [
+        {
+          "kind": "style-board",
+          "recipe": "boards/profile-cross-cover-board.json"
+        }
+      ]
+    },
+    {
+      "name": "seated-cross-cover-redraw",
+      "prompt": "Generate an original Japanese fantasy manga front cover in one tall 1056 by 1824 portrait page. At a low frontal angle a confident adult fortress commander sits on a tall, solid gray-blue high-backed diplomatic throne, with two tall diagonal polished gold braces crossed behind her head and visible between the large black masthead letters. Her small cream face is high, near the center just beneath the top row, in a poised, pleased half-smile, with loose short indigo hair asymmetrically tucked behind one ear and a tiny copper crescent ornament. Enclose her shoulders in a flowing scarlet mantle with a single half-round gold clasp on each side and high ink blue collar. Scarlet folds flare into both trims as the cool armored sides of the chair support her. Both pearly white gloved hands visibly settle on the wide slanting gray-blue polished armrests with individual relaxed knuckles. The right knee crosses over the left and makes both the big bottom foreground and an asymmetric angle. The charcoal knee catches one broad uneven rounded pewter cloud with a short detached mauve echo. The other knee, receding under it, is almost black with one slender gray-blue reflection. Draw new figure, fold, face and furniture forms.\n\nImage 1 is paint swatches for the scarlet fold treatment, softly blended ochre highlight on structural gold, and limited blue-gray glints on charcoal cloth. Paint a few clear rounded red-to-maroon volumes separated by a short bright concentrated scarlet edge and a hint of purple reflection. Avoid faceted vector-like cape divisions. Deep blue-gray thigh masses omit most fine contour, with a few dark tapered marks where fabric bends. The chair slate body has blue-gray broad hand-painted panels, brass around the edges, no intricate engravings. Give the skin a soft rose light along the contours, a few black tapered lashes and one curved clean angular smile line.\n\nExact giant cropped solid black upright thick-thin serif “flare” occupies the top 23%, with one or two heavy chair braces disappearing behind the letters. Small headline “城門奇譚のフレア” rides above the right portion, final “フレア” red. In a white left pocket, berry-red disk with antique-gold thin ring and white “8”. In the small upper right white pocket, black short credit lines “原作” / “城門企画” then “漫画” / “御影ハル”, with one short rule between groups. Small black sans “GATEWARD COMICS” at the lower left margin. Distinctly hand-inked and hand-painted Japanese printed cover, complete with one frame.",
+      "inputs": [
+        {
+          "kind": "style-board",
+          "recipe": "boards/seated-cross-cover-board.json"
+        }
+      ]
+    },
+    {
+      "name": "profile-coat-softening",
+      "prompt": "Image 1 is our finished original tall volume 4 cover. Retouch only the blue coat paint on the existing drawn coat, using the upper-right material sample in Image 2 for the finish. Preserve Image 1's unique arched upper-left hair, adult woman's hat, expression, arm positions, high-held book, hands and individual digits, all exact lettering, teal disk, trim, paper and page. Inside the coat, retain every outer contour and seam. Replace the bright polygonal painterly marks with two or three broad deep navy and softly turning desaturated turquoise areas. Keep the deeper cool blue across most of the torso and lower coat. A short broken powder-blue reflection wraps around the outer upper sleeve, and a diffuse teal patch sweeps down the outer hip and stops at a fold. Within each large shadow there are one or two brief dark, tapered creases with only a small lifted ink edge. Thin darker contour at the pink lining. Graceful soft interior shadows, clean sharp borders where the fabric overlaps. Keep blue specular emphasis away from the face and book. Return one complete cover with unchanged aspect ratio.",
+      "inputs": [
+        {
+          "kind": "generated-edit-target",
+          "image": "profile-cross-cover-redraw.png"
+        },
+        {
+          "kind": "style-board",
+          "recipe": "boards/profile-cross-cover-board.json"
+        }
+      ]
+    },
+    {
+      "name": "seated-latin-masthead",
+      "prompt": "Precisely retouch Image 1, our finished original tall fantasy manga cover for volume 8. Edit the design within the upper quarter to replace the large bold katakana title with the exact Latin lowercase word “flare”. Use a massive solid black high-contrast upright Didone serif, very heavy vertical strokes and fine hairlines, near edge-to-edge, cropped slightly at the left and right and attaining about 23% of page height. Its lower edges tuck behind some sections of the chair frame and black hair near the top, preserving their original exact paint at the overlaps. Keep the small top headline exactly “城門奇譚のフレア” and its final フレア in red. Preserve all character artwork including face, red cape, hands and knee highlights, and retain identical tall page, throne painting, black Japanese credits, white-on-red number 8, and publishing credit at bottom. The masthead uses actual Latin letters f-l-a-r-e, entirely upright, with black letters on white in the upper negative spaces. No other title besides that top Japanese line and large Latin word. Return the single whole cover.",
+      "inputs": [
+        {
+          "kind": "generated-edit-target",
+          "image": "seated-cross-cover-redraw.png"
+        }
+      ]
+    }
+  ]
+}
