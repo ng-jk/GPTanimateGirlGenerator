@@ -234,6 +234,31 @@ test('matched details compare different positions and produce one reference-rend
   assert.match(invalid.stderr, /unique label/);
 });
 
+test('edit drift reports changed pixels separately inside and outside the intended regions', async (t) => {
+  const folder = await directory(t);
+  const before = join(folder, 'before.png');
+  const after = join(folder, 'after.png');
+  const shape = (width, height, background) => ({ create: { width, height, channels: 3, background } });
+  await sharp(shape(640, 640, '#000000')).png().toFile(before);
+  const intended = await sharp(shape(320, 320, '#ffffff')).png().toBuffer();
+  const unrelated = await sharp(shape(160, 160, '#ffffff')).png().toBuffer();
+  await sharp(before).composite([{ input: intended, left: 0, top: 0 }, { input: unrelated, left: 480, top: 480 }]).png().toFile(after);
+  const result = cli('drift', before, after, '--edit-region', '0,0,0.5,0.5');
+  assert.equal(result.status, 0, result.stderr);
+  const report = JSON.parse(result.stdout);
+  assert.equal(report.edit.changedShare, 1);
+  assert.equal(report.protected.changedShare, .0833);
+  assert.equal(report.protectedGrid[0][0].pixels, 0);
+  assert.equal(report.protectedGrid[0][0].changedShare, null);
+  assert.equal(report.protectedGrid[5][5].changedShare, 1);
+  const combined = cli('drift', before, after, '--edit-region', '0,0,0.5,0.5', '--edit-region', '0.75,0.75,0.25,0.25');
+  assert.equal(combined.status, 0, combined.stderr);
+  assert.equal(JSON.parse(combined.stdout).protected.changedShare, 0);
+  const missing = cli('drift', before, after);
+  assert.equal(missing.status, 1);
+  assert.match(missing.stderr, /at least one normalized edit region/);
+});
+
 
 test('placement guide follows authored silhouettes and z order', async (t) => {
   const folder = await directory(t);

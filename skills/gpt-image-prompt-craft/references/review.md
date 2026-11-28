@@ -39,3 +39,13 @@ node scripts/craft.mjs regions render.png reference.png examples/matched-regions
 ```
 
 Replace the boxes in the [matched region example](../examples/matched-regions.json) before using it. Reuse a candidate box across revisions only while the underlying drawing remains registered.
+
+## Check what a local edit preserved
+
+Compare the original generated image and the edited image at the same framing. Repeat `--edit-region` for each intended change. `drift` reports mean absolute RGB channel change on a 0–1 scale and the share of pixels where any channel changes by at least 24 of 255. It reports the intended boxes and the surrounding image separately. A 6×6 grid reports the protected pixel count and change within each page cell. Use high-share cells with substantial coverage to choose crops for direct inspection. A changed border, shifted framing, or new text can all cause a high reading.
+
+```shell
+node scripts/craft.mjs drift original.png repaint.png --edit-region 0.7,0.7,0.3,0.29 --out drift.json
+```
+
+The command compares sRGB samples at 640 pixels on the long side. It resizes the edited image to the original sample dimensions and requires the input aspect ratios to agree within 2%. Inspect the actual before and after images when lining up the same view. These measurements have no acceptance threshold and do not contribute to the style score.

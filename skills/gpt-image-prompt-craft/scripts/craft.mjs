@@ -16,6 +16,7 @@ const usage = `GPT Image Prompt Craft
   craft crop IMAGE --out DIRECTORY [--grid 3 | --region left,top,width,height] [--overlap .12]
   craft verify CANDIDATE REFERENCE... [--region left,top,width,height] [--ref-region left,top,width,height] [--sheet FILE.png] [--out FILE.json]
   craft regions CANDIDATE REFERENCE REGIONS.json [--sheet FILE.png] [--out FILE.json]
+  craft drift BEFORE AFTER --edit-region left,top,width,height [--edit-region ...] [--out FILE.json]
   craft apply DRAFT CORRECTION --out NEW-DRAFT.json
   craft review REVIEW.json [--out FILE.json]
   craft gate BATCH.json [--out FILE.json]
@@ -31,6 +32,7 @@ const options = {
   overlay: { type: 'string' },
   region: { type: 'string' },
   'ref-region': { type: 'string', multiple: true },
+  'edit-region': { type: 'string', multiple: true },
   sheet: { type: 'string' },
   grid: { type: 'string' },
   overlap: { type: 'string' },
@@ -47,6 +49,7 @@ const spec = {
   crop: { paths: 1, options: ['out', 'grid', 'overlap', 'region'], out: true },
   verify: { paths: 2, variadic: true, options: ['region', 'ref-region', 'out', 'sheet'] },
   regions: { paths: 3, options: ['out', 'sheet'] },
+  drift: { paths: 2, options: ['out', 'edit-region'] },
   apply: { paths: 2, options: ['out'], out: true },
   review: { paths: 1, options: ['out'] },
   gate: { paths: 1, options: ['out'] },
@@ -154,6 +157,13 @@ async function main() {
       }
       const { compareRegions } = await import('./vision.mjs');
       return emit(await compareRegions(first, second, await load(paths[2]), values.sheet), values.out);
+    }
+    case 'drift': {
+      if (values.out && paths.some((path) => resolve(path) === resolve(values.out))) {
+        throw new Error('Use a different path for the drift report.');
+      }
+      const { compareEditDrift } = await import('./vision.mjs');
+      return emit(await compareEditDrift(first, second, values['edit-region']?.map(regionOf)), values.out);
     }
   }
 }
