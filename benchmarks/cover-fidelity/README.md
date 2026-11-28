@@ -24,16 +24,31 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-Independent visual review scored the ten original compositions **65–84/100 for style**. The best original new composition was Épée at 84. The best separately tracked source-preserving edit was the seated study at 87. The 100/100 gate currently accepts zero covers.
+The selected new artwork scores **65–88/100** for style. The strongest independent rating was 88 for the sword cover with the blue hair-shadow repaint. The origin-aware gate reviews ten eligible covers and accepts zero at the 100/100 threshold. [Selected reviews](reviews.json) · [All 31 trial reviews and control rechecks](trials.json)
 
-Preserving the reference’s major value groups raised the two original studies from 76 to 84 and 65 to 81 in independent reviews. Local material retouches then scored 80 and 78. The reviewers still distinguish the contours, surface treatment and some page placement. [Selected reviews](reviews.json) · [All 21 trial reviews](trials.json)
+## Close-up reference board experiments
+
+| Condition | Scope | Style /100 |
+| --- | --- | ---: |
+| Sword study with a full reference | Substantial redraw | 81 |
+| Same sword brief with a full reference and detail board | Substantial redraw | 85 |
+| Sword study with a localized hair repaint | Retouch of the generated artwork | 88 |
+| Profile layout with a detail board alone | New render | 82 |
+| Seated layout with a detail board alone | New render | 81 |
+| Tide study with a full reference and detail board | Source-preserving edit | 94 |
+
+The blind comparison identified the two Tide trials based on short prompts as source-preserving edits. Their lighting patches, glove, folds and chains register with the supplied art. Their scores remain separate from the new-artwork selection. The selection's gate sets `originPolicy` to `new-artwork`.
+
+The material board helped the sword study in the paired sample. In a subsequent blind review, broadening the violet torso reflection received 86 against the same reviewer's 84 for the hair repaint alone. Another reviewer gave that hair repaint 88. Record within-review comparisons and absolute scores separately.
+
+Board-only profile and seated studies still have lower faces and different lower crops than their references. Adding diagonal chair structure improved the seated study's paired style score from 77 to 82. Its independent illustration quality was 89, so the selected seated study remains the version with a quality score of 91. [Exact trial prompts](board-experiments.json) · [Reference board recipes](boards)
 
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
 2. Adapt the [study drafts](drafts) or the [general cover example](../../skills/gpt-image-prompt-craft/examples/manga-cover.json). Compile and render with GPT Image.
-3. Use `verify` to locate differences and have an independent reviewer compare the render using the [review protocol](../../skills/gpt-image-prompt-craft/references/review.md).
-4. Record each review and make one targeted correction. Supply a batch with `requested: 10` and one review per selected image to check the set against the acceptance gate.
+3. Use `board` to assemble source crops and `verify` to locate differences and have an independent reviewer compare the render using the [review protocol](../../skills/gpt-image-prompt-craft/references/review.md).
+4. Record each review and make one targeted correction. Supply a batch with `requested: 10`, `originPolicy: "new-artwork"` and one review per selected image to check the set against the acceptance gate.
 
 From the repository root:
 

@@ -44,15 +44,17 @@
         "evidence": "Volume badge, oversized title and lower imprint establish the manga-volume format."
       },
       "nextCorrection": "Add a compressed cyan-to-deep-blue reflection and one or two pink glints to the upper blue sleeve.",
-      "sha256": "50177b6fd652c43c09698616a016aaf490b1fd548bd8b24b8e44f5266fe81b53"
+      "sha256": "50177b6fd652c43c09698616a016aaf490b1fd548bd8b24b8e44f5266fe81b53",
+      "origin": "new-render"
     },
     {
-      "candidate": "seated-study.png",
-      "variant": "compiled per-cover design",
+      "candidate": "seated-board-only.png",
+      "variant": "board-only finish reference and compiled layout",
+      "origin": "new-render",
       "references": [
         "ref-14"
       ],
-      "reviewer": "Independent composition-lane visual reviewer",
+      "reviewer": "Independent second blind board reviewer",
       "method": "independent-visual",
       "scales": {
         "thumbnail": true,
@@ -61,43 +63,44 @@
       "axes": {
         "layout": {
           "score": 15,
-          "evidence": "Centered seated figure and crossed knee match. The face is smaller and lower, leaving more title clearance."
+          "evidence": "Central throne, shoulders and knee align. Head lower, foreground legs bigger, gold chair fields missing."
         },
         "values": {
-          "score": 14,
-          "evidence": "Duller plum and garnet replace bright scarlet, icy whites and yellower gold."
+          "score": 17,
+          "evidence": "Strong scarlet, pale face and dark tights agree, with expanded white around head."
         },
         "drawing": {
-          "score": 15,
-          "evidence": "The head looks level and the mouth closes. Glove fingers have less individual articulation."
+          "score": 16,
+          "evidence": "Glove articulation, bob and shoulder details are simpler and more controlled."
         },
         "material": {
-          "score": 13,
-          "evidence": "Directional grain and broad satin replace sharply edged cape, hardware and knee gloss."
+          "score": 16,
+          "evidence": "Tights have similar broad paint patches. Cape facets are harder and less curved."
         },
         "typography": {
-          "score": 14,
-          "evidence": "The black serif title and volume disk read. The side credit is missing and the imprint moves into a white box."
+          "score": 17,
+          "evidence": "Badge and credit placement align, while title has more open room."
         }
       },
       "quality": {
         "score": 91,
-        "evidence": "Full-size inspection found a clean, readable cover with visible differences in paint, poses or lettering."
+        "evidence": "Compared anatomy, visual coherence and typography at both thumbnail and native-detail scales."
       },
       "type": {
-        "score": 95,
-        "evidence": "Volume badge, oversized title and lower imprint establish the manga-volume format."
+        "score": 97,
+        "evidence": "Oversized title, character pose, volume badge and book imprint read as manga cover."
       },
-      "nextCorrection": "Rebuild the dominant shoulder cape fold with a dark red plane against a narrow hot pink-red highlight.",
-      "sha256": "57eb06f947a4d19ba48778d14cccd16307be373a92afcc89a37092c21667d17b"
+      "nextCorrection": "Restore tall diagonal gold-and-blue chair geometry interlocking with the masthead.",
+      "sha256": "965994b494119f6bbd4d4ac9a98663ae4714f00a28cca1c467479f67798d29cf"
     },
     {
-      "candidate": "profile-study.png",
-      "variant": "compiled per-cover design",
+      "candidate": "profile-board-only.png",
+      "variant": "board-only finish reference and compiled layout",
+      "origin": "new-render",
       "references": [
         "ref-15"
       ],
-      "reviewer": "Independent composition-lane visual reviewer",
+      "reviewer": "Independent second blind board reviewer",
       "method": "independent-visual",
       "scales": {
         "thumbnail": true,
@@ -105,36 +108,36 @@
       },
       "axes": {
         "layout": {
-          "score": 14,
-          "evidence": "The turn and hair swing match. The eye line drops, margins widen, and the lower half reads as a continuous dress."
+          "score": 16,
+          "evidence": "Maintains hair sweep, white field, left graphics and book. Face lower, book and coat pull in from the edge."
         },
         "values": {
-          "score": 12,
-          "evidence": "Brown and gray teal are muted. Strong bright-to-dark jumps from cream, cyan and pink are missing."
+          "score": 17,
+          "evidence": "Navy, blond and pink value roles match. Broad blue gloss is brighter and harder."
         },
         "drawing": {
-          "score": 13,
-          "evidence": "One-eye side profile, finer lines and smaller iris differ from the reference's two-eye turn."
+          "score": 16,
+          "evidence": "Line weights are more uniform and individual hair strands more precise."
         },
         "material": {
-          "score": 12,
-          "evidence": "Fine hair flyaways and brushed finish differ from bundled hair ribbons and clear hard garment accents."
+          "score": 16,
+          "evidence": "Few broader glossy areas replace smaller luminous patches and softer face paint."
         },
         "typography": {
-          "score": 16,
-          "evidence": "Badge and imprint placement are close. The whole masthead remains legible and the credits are uniform."
+          "score": 17,
+          "evidence": "Masthead and stacked credits are in correct zones, with more letters exposed and simpler rules."
         }
       },
       "quality": {
-        "score": 91,
-        "evidence": "Full-size inspection found a clean, readable cover with visible differences in paint, poses or lettering."
+        "score": 92,
+        "evidence": "Compared anatomy, visual coherence and typography at both thumbnail and native-detail scales."
       },
       "type": {
-        "score": 95,
-        "evidence": "Volume badge, oversized title and lower imprint establish the manga-volume format."
+        "score": 97,
+        "evidence": "Oversized title, character pose, volume badge and book imprint read as manga cover."
       },
-      "nextCorrection": "Restore a hard-edged blue-to-cyan reflected plane and one narrow pale ridge on the foreground sleeve.",
-      "sha256": "ca4e006a9d109b37445062a5fef753b17aca2d714e0aa7929e5bedf70de1326e"
+      "nextCorrection": "Raise the face and hat toward the upper right and crop the coat and book more assertively.",
+      "sha256": "201b2ee5fb902f84657339a29a684d728ef9188db35377b4f587ccec4aefc74c"
     },
     {
       "candidate": "lane-reach.png",
@@ -179,7 +182,8 @@
         "evidence": "Assessed manga volume identity via graphic hierarchy, figure scale and cover signals."
       },
       "nextCorrection": "Paint a pale peach cap and separated cast shadows across the leading fingers.",
-      "sha256": "0246e4384918f2cb0daef433d4443c9083dfa38f54fbce194072cf5984be62f8"
+      "sha256": "0246e4384918f2cb0daef433d4443c9083dfa38f54fbce194072cf5984be62f8",
+      "origin": "new-render"
     },
     {
       "candidate": "lane-rings.png",
@@ -224,7 +228,8 @@
         "evidence": "Assessed manga volume identity via graphic hierarchy, figure scale and cover signals."
       },
       "nextCorrection": "Restore a bilateral raised gesture and reopen the lower-right white area.",
-      "sha256": "77de1769636d3f2b4740133a2e5bf01f8eee2e3533402d2d1381feec4dd0cb8b"
+      "sha256": "77de1769636d3f2b4740133a2e5bf01f8eee2e3533402d2d1381feec4dd0cb8b",
+      "origin": "new-render"
     },
     {
       "candidate": "lane-duet.png",
@@ -269,7 +274,8 @@
         "evidence": "Assessed manga volume identity via graphic hierarchy, figure scale and cover signals."
       },
       "nextCorrection": "Restore the bright diagonal with pale fabric or chair highlight next to the dark torso.",
-      "sha256": "036ed8da8f8fe624c75fb3828beea5409acd3bdc18992e3f8fbe6222832440ce"
+      "sha256": "036ed8da8f8fe624c75fb3828beea5409acd3bdc18992e3f8fbe6222832440ce",
+      "origin": "new-render"
     },
     {
       "candidate": "lane-blade.png",
@@ -314,7 +320,8 @@
         "evidence": "Assessed manga volume identity via graphic hierarchy, figure scale and cover signals."
       },
       "nextCorrection": "Break the round shield into an angled bright plane so two directional metal marks meet near the eyes.",
-      "sha256": "68bdc29c570c606bcf4c622fa0deae9ae28fa7d0ee852ed97ddfa38d4b5b1c6a"
+      "sha256": "68bdc29c570c606bcf4c622fa0deae9ae28fa7d0ee852ed97ddfa38d4b5b1c6a",
+      "origin": "new-render"
     },
     {
       "candidate": "lane-leap.png",
@@ -359,15 +366,17 @@
         "evidence": "Assessed manga volume identity via graphic hierarchy, figure scale and cover signals."
       },
       "nextCorrection": "Lift one arm upward and pull the projecting glove back across the chest.",
-      "sha256": "b6c8b54b4ae1cbf27dd54a5a33c331d3d63d0c65275943d7924ad8a8577afac3"
+      "sha256": "b6c8b54b4ae1cbf27dd54a5a33c331d3d63d0c65275943d7924ad8a8577afac3",
+      "origin": "new-render"
     },
     {
-      "candidate": "epee-value-lock.png",
-      "variant": "compiled original design with preserved brightness-grouping constraints",
+      "candidate": "epee-board-hair.png",
+      "variant": "localized repaint of a generated cover",
+      "origin": "generated-retouch",
       "references": [
         "ref-03"
       ],
-      "reviewer": "Independent value-group visual reviewer",
+      "reviewer": "Independent second blind board reviewer",
       "method": "independent-visual",
       "scales": {
         "thumbnail": true,
@@ -376,35 +385,35 @@
       "axes": {
         "layout": {
           "score": 18,
-          "evidence": "Raised arm, badge and face align at thumbnail. Blade tilts and ends inside the top edge."
+          "evidence": "Raised sleeve, sword, knee and loops land close. Hair loops leave extra bottom-left white."
         },
         "values": {
-          "score": 16,
-          "evidence": "Pastel lavender, pink and cream-yellow dominate instead of wider blue and cyan reflections."
+          "score": 18,
+          "evidence": "Broad cyan-blue shadow better separates warm pink highlights in sleeve and hair."
         },
         "drawing": {
-          "score": 16,
-          "evidence": "Face is longer and finer inked, with sharper elbow and glove folds."
+          "score": 17,
+          "evidence": "Thin face paint and ink family align, with uniform edge thickness and more precise ornament."
         },
         "material": {
-          "score": 16,
-          "evidence": "Highlights trace individual strands and cloth is more faceted than the source's broad reflected patches and rounded glaze."
+          "score": 17,
+          "evidence": "Larger color bands work. Torso has a concentrated hard pink slash."
         },
         "typography": {
           "score": 18,
-          "evidence": "Title layering, credit stack, badge and low-right imprint share their reading order."
+          "evidence": "Black masthead, red kana and right volume/credit hierarchy align. More right margin remains."
         }
       },
       "quality": {
         "score": 93,
-        "evidence": "Full-size inspection confirmed readable geometry, anatomically coherent rendering and clear type."
+        "evidence": "Compared anatomy, visual coherence and typography at both thumbnail and native-detail scales."
       },
       "type": {
-        "score": 97,
-        "evidence": "Black layered masthead, credits, volume disk, figure and lower imprint read as the same cover format."
+        "score": 98,
+        "evidence": "Oversized title, character pose, volume badge and book imprint read as manga cover."
       },
-      "nextCorrection": "Restore broad cyan-blue reflections in the outer hair and steel, with warm pink and yellow in broken patches.",
-      "sha256": "044c241af55f76b0583ff39b05d140e8c0c9ea7c59b5f6ba5fa091698a3206e8"
+      "nextCorrection": "Turn the hard torso slash into a broad violet-magenta transition with two small fold accents.",
+      "sha256": "d429edd98f7e473ed0f70ef58ad319a2d85bff6ace0be0df10c64e38723d06c7"
     },
     {
       "candidate": "tide-value-lock.png",
@@ -449,7 +458,9 @@
         "evidence": "Black layered masthead, credits, volume disk, figure and lower imprint read as the same cover format."
       },
       "nextCorrection": "Repaint the torso and sleeves with broad cobalt-to-cyan gradients following the round form, and soften angular fold shadows.",
-      "sha256": "92681f11e63ef8fcab47e2ab4a8dbd98b43e74924e431c42a76dd59a5ffc4d76"
+      "sha256": "92681f11e63ef8fcab47e2ab4a8dbd98b43e74924e431c42a76dd59a5ffc4d76",
+      "origin": "new-render"
     }
-  ]
+  ],
+  "originPolicy": "new-artwork"
 }
