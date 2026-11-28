@@ -41,7 +41,7 @@ async function inspectSource(file, source, region) {
   const gridCounts = zeroGrid();
   const bins = new Map();
   let total = 0;
-  let dark = 0, middle = 0, bright = 0, paper = 0, saturated = 0, satTotal = 0;
+  let dark = 0, middle = 0, bright = 0, paper = 0, saturated = 0, satTotal = 0, blueMinusRed = 0;
   for (let y = 0; y < height; y++) {
     for (let x = 0; x < width; x++) {
       const index = y * width + x;
@@ -55,6 +55,7 @@ async function inspectSource(file, source, region) {
       total += value;
       histogram[Math.round(value * 255)] += 1;
       satTotal += saturation;
+      blueMinusRed += blue - red;
       if (value < .15) dark += 1;
       else if (value <= .75) middle += 1;
       else bright += 1;
@@ -114,6 +115,7 @@ async function inspectSource(file, source, region) {
       brightShare: pct(bright, count),
       nearWhiteShare: pct(paper, count),
       meanSaturation: pct(satTotal, count),
+      meanBlueMinusRed: pct(blueMinusRed, count * 255),
       saturatedShare: pct(saturated, count),
       strongEdgeShare: pct(strong, edges),
       quietEdgeShare: pct(quiet, edges),
@@ -130,6 +132,7 @@ const diagnosis = {
   midtoneShare: ['values', 'Check the size of broad midtone fields before changing light positions.'],
   nearWhiteShare: ['space', 'Locate the actual blank or pale regions before changing negative space.'],
   meanSaturation: ['color', 'Check whether accent hues cover more of the page than intended.'],
+  meanBlueMinusRed: ['color', 'Compare the red-to-blue balance in corresponding painted regions.'],
   saturatedShare: ['color', 'Check whether saturated paint has spread beyond its intended surfaces.'],
   strongEdgeShare: ['finish', 'Locate strong edges in matching crops before changing ink weight or specular detail.'],
   quietEdgeShare: ['material', 'Inspect a matched material crop to distinguish broad smooth planes from flat blank space.'],
@@ -170,7 +173,7 @@ function compareMeasurements(candidate, references) {
     return value === null || !neighborhood.length ? null : round(value - median(neighborhood));
   }));
   return {
-    evidence: 'These statistics describe luminance, saturation and neighboring edges. They do not score visual style, identity or quality.',
+    evidence: 'These statistics describe luminance, color channel balance, saturation and neighboring edges. They do not score visual style, identity or quality.',
     candidate,
     references,
     features,

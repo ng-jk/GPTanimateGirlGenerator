@@ -294,6 +294,14 @@ test('matched details compare different positions and produce one reference-rend
   assert.deepEqual(report.regions.map((region) => region.label), ['Sleeve', 'Collar']);
   assert.deepEqual(report.regions.map((region) => region.features.meanLuma.delta), [-1, 1]);
   assert.equal((await sharp(sheet).metadata()).height, 994);
+  const colorBlocks = Buffer.from([255, 0, 0, 255, 0, 0, 0, 0, 255, 0, 0, 255]);
+  await sharp(colorBlocks, { raw: { width: 4, height: 1, channels: 3 } }).png().toFile(candidate);
+  const colorResult = cli('regions', candidate, reference, spec);
+  assert.equal(colorResult.status, 0, colorResult.stderr);
+  const colorReport = JSON.parse(colorResult.stdout);
+  assert.deepEqual(colorReport.regions.map((region) => region.features.meanBlueMinusRed.delta), [-1, 1]);
+  assert.ok(colorReport.regions.every((region) => region.hints.some(({ metric, slot }) =>
+    metric === 'meanBlueMinusRed' && slot === 'color')));
   const collision = cli('regions', candidate, reference, spec, '--out', reference);
   assert.equal(collision.status, 1);
   assert.match(collision.stderr, /distinct new paths/);

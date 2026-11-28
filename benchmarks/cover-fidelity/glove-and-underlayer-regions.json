@@ -1,0 +1,541 @@
+{
+  "finding": "Named regions reflect comparable local materials. The action control has no pale cloth at that point. Its crop includes the existing white background and chain.",
+  "trials": [
+    {
+      "candidate": "epee-eye-steel.png",
+      "reference": "ref-03",
+      "recipe": "regions/epee-glove-crown.json",
+      "crops": [
+        {
+          "label": "Raised glove underside",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5941,
+              "source": 0.5226,
+              "delta": 0.0715
+            },
+            "nearWhiteShare": {
+              "render": 0.2116,
+              "source": 0.0907,
+              "delta": 0.1209
+            },
+            "meanSaturation": {
+              "render": 0.3034,
+              "source": 0.4727,
+              "delta": -0.1693
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0016,
+              "source": 0.1879,
+              "delta": -0.1895
+            },
+            "strongEdgeShare": {
+              "render": 0.0009,
+              "source": 0,
+              "delta": 0.0009
+            }
+          }
+        },
+        {
+          "label": "Cool crown band",
+          "measures": {
+            "meanLuma": {
+              "render": 0.7369,
+              "source": 0.513,
+              "delta": 0.2239
+            },
+            "nearWhiteShare": {
+              "render": 0.0273,
+              "source": 0.0111,
+              "delta": 0.0162
+            },
+            "meanSaturation": {
+              "render": 0.2719,
+              "source": 0.4176,
+              "delta": -0.1457
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0803,
+              "source": 0.0409,
+              "delta": -0.1212
+            },
+            "strongEdgeShare": {
+              "render": 0.004,
+              "source": 0,
+              "delta": 0.004
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "epee-cool-grip-selected.png",
+      "reference": "ref-03",
+      "recipe": "regions/epee-glove-crown.json",
+      "crops": [
+        {
+          "label": "Raised glove underside",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5831,
+              "source": 0.5226,
+              "delta": 0.0605
+            },
+            "nearWhiteShare": {
+              "render": 0.1808,
+              "source": 0.0907,
+              "delta": 0.0901
+            },
+            "meanSaturation": {
+              "render": 0.4193,
+              "source": 0.4727,
+              "delta": -0.0534
+            },
+            "meanBlueMinusRed": {
+              "render": 0.2661,
+              "source": 0.1879,
+              "delta": 0.0782
+            },
+            "strongEdgeShare": {
+              "render": 0.0006,
+              "source": 0,
+              "delta": 0.0006
+            }
+          }
+        },
+        {
+          "label": "Cool crown band",
+          "measures": {
+            "meanLuma": {
+              "render": 0.7382,
+              "source": 0.513,
+              "delta": 0.2252
+            },
+            "nearWhiteShare": {
+              "render": 0.0257,
+              "source": 0.0111,
+              "delta": 0.0146
+            },
+            "meanSaturation": {
+              "render": 0.2692,
+              "source": 0.4176,
+              "delta": -0.1484
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0701,
+              "source": 0.0409,
+              "delta": -0.111
+            },
+            "strongEdgeShare": {
+              "render": 0.0032,
+              "source": 0,
+              "delta": 0.0032
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "epee-cool-grip-blue-band.png",
+      "reference": "ref-03",
+      "recipe": "regions/epee-glove-crown.json",
+      "crops": [
+        {
+          "label": "Raised glove underside",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5874,
+              "source": 0.5226,
+              "delta": 0.0648
+            },
+            "nearWhiteShare": {
+              "render": 0.1837,
+              "source": 0.0907,
+              "delta": 0.093
+            },
+            "meanSaturation": {
+              "render": 0.4162,
+              "source": 0.4727,
+              "delta": -0.0565
+            },
+            "meanBlueMinusRed": {
+              "render": 0.2656,
+              "source": 0.1879,
+              "delta": 0.0777
+            },
+            "strongEdgeShare": {
+              "render": 0.0005,
+              "source": 0,
+              "delta": 0.0005
+            }
+          }
+        },
+        {
+          "label": "Cool crown band",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4783,
+              "source": 0.513,
+              "delta": -0.0347
+            },
+            "nearWhiteShare": {
+              "render": 0.0078,
+              "source": 0.0111,
+              "delta": -0.0033
+            },
+            "meanSaturation": {
+              "render": 0.5027,
+              "source": 0.4176,
+              "delta": 0.0851
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0153,
+              "source": 0.0409,
+              "delta": -0.0562
+            },
+            "strongEdgeShare": {
+              "render": 0.0013,
+              "source": 0,
+              "delta": 0.0013
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "epee-warm-steel-break.png",
+      "reference": "ref-03",
+      "recipe": "regions/epee-glove-crown.json",
+      "crops": [
+        {
+          "label": "Raised glove underside",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5998,
+              "source": 0.5226,
+              "delta": 0.0772
+            },
+            "nearWhiteShare": {
+              "render": 0.1869,
+              "source": 0.0907,
+              "delta": 0.0962
+            },
+            "meanSaturation": {
+              "render": 0.4086,
+              "source": 0.4727,
+              "delta": -0.0641
+            },
+            "meanBlueMinusRed": {
+              "render": 0.2688,
+              "source": 0.1879,
+              "delta": 0.0809
+            },
+            "strongEdgeShare": {
+              "render": 0.0007,
+              "source": 0,
+              "delta": 0.0007
+            }
+          }
+        },
+        {
+          "label": "Cool crown band",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4832,
+              "source": 0.513,
+              "delta": -0.0298
+            },
+            "nearWhiteShare": {
+              "render": 0.0084,
+              "source": 0.0111,
+              "delta": -0.0027
+            },
+            "meanSaturation": {
+              "render": 0.4918,
+              "source": 0.4176,
+              "delta": 0.0742
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0071,
+              "source": 0.0409,
+              "delta": -0.048
+            },
+            "strongEdgeShare": {
+              "render": 0.0005,
+              "source": 0,
+              "delta": 0.0005
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "action-panel-full.png",
+      "reference": "ref-08",
+      "recipe": "regions/action-ivory-underlayer.json",
+      "crops": [
+        {
+          "label": "Far pale sleeve field",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5124,
+              "source": 0.7774,
+              "delta": -0.265
+            },
+            "nearWhiteShare": {
+              "render": 0.2493,
+              "source": 0.3359,
+              "delta": -0.0866
+            },
+            "meanSaturation": {
+              "render": 0.465,
+              "source": 0.1566,
+              "delta": 0.3084
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1099,
+              "source": 0.0698,
+              "delta": 0.0401
+            },
+            "strongEdgeShare": {
+              "render": 0.0364,
+              "source": 0.0125,
+              "delta": 0.0239
+            }
+          }
+        },
+        {
+          "label": "Warm waist turn",
+          "measures": {
+            "meanLuma": {
+              "render": 0.7218,
+              "source": 0.936,
+              "delta": -0.2142
+            },
+            "nearWhiteShare": {
+              "render": 0,
+              "source": 0,
+              "delta": 0
+            },
+            "meanSaturation": {
+              "render": 0.2997,
+              "source": 0.1055,
+              "delta": 0.1942
+            },
+            "meanBlueMinusRed": {
+              "render": -0.2467,
+              "source": -0.1054,
+              "delta": -0.1413
+            },
+            "strongEdgeShare": {
+              "render": 0.0062,
+              "source": 0,
+              "delta": 0.0062
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "action-ivory-backing-current.png",
+      "reference": "ref-08",
+      "recipe": "regions/action-ivory-underlayer.json",
+      "crops": [
+        {
+          "label": "Far pale sleeve field",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6283,
+              "source": 0.7774,
+              "delta": -0.1491
+            },
+            "nearWhiteShare": {
+              "render": 0.2579,
+              "source": 0.3359,
+              "delta": -0.078
+            },
+            "meanSaturation": {
+              "render": 0.309,
+              "source": 0.1566,
+              "delta": 0.1524
+            },
+            "meanBlueMinusRed": {
+              "render": 0.04,
+              "source": 0.0698,
+              "delta": -0.0298
+            },
+            "strongEdgeShare": {
+              "render": 0.0429,
+              "source": 0.0125,
+              "delta": 0.0304
+            }
+          }
+        },
+        {
+          "label": "Warm waist turn",
+          "measures": {
+            "meanLuma": {
+              "render": 0.7171,
+              "source": 0.936,
+              "delta": -0.2189
+            },
+            "nearWhiteShare": {
+              "render": 0.0056,
+              "source": 0,
+              "delta": 0.0056
+            },
+            "meanSaturation": {
+              "render": 0.3041,
+              "source": 0.1055,
+              "delta": 0.1986
+            },
+            "meanBlueMinusRed": {
+              "render": -0.2528,
+              "source": -0.1054,
+              "delta": -0.1474
+            },
+            "strongEdgeShare": {
+              "render": 0.0064,
+              "source": 0,
+              "delta": 0.0064
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "action-ivory-backing-oblique.png",
+      "reference": "ref-08",
+      "recipe": "regions/action-ivory-underlayer.json",
+      "crops": [
+        {
+          "label": "Far pale sleeve field",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5829,
+              "source": 0.7774,
+              "delta": -0.1945
+            },
+            "nearWhiteShare": {
+              "render": 0.2589,
+              "source": 0.3359,
+              "delta": -0.077
+            },
+            "meanSaturation": {
+              "render": 0.4018,
+              "source": 0.1566,
+              "delta": 0.2452
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0727,
+              "source": 0.0698,
+              "delta": 0.0029
+            },
+            "strongEdgeShare": {
+              "render": 0.0411,
+              "source": 0.0125,
+              "delta": 0.0286
+            }
+          }
+        },
+        {
+          "label": "Warm waist turn",
+          "measures": {
+            "meanLuma": {
+              "render": 0.701,
+              "source": 0.936,
+              "delta": -0.235
+            },
+            "nearWhiteShare": {
+              "render": 0.0063,
+              "source": 0,
+              "delta": 0.0063
+            },
+            "meanSaturation": {
+              "render": 0.3265,
+              "source": 0.1055,
+              "delta": 0.221
+            },
+            "meanBlueMinusRed": {
+              "render": -0.2742,
+              "source": -0.1054,
+              "delta": -0.1688
+            },
+            "strongEdgeShare": {
+              "render": 0.0069,
+              "source": 0,
+              "delta": 0.0069
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "action-continuous-ivory-waist.png",
+      "reference": "ref-08",
+      "recipe": "regions/action-ivory-underlayer.json",
+      "crops": [
+        {
+          "label": "Far pale sleeve field",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6203,
+              "source": 0.7774,
+              "delta": -0.1571
+            },
+            "nearWhiteShare": {
+              "render": 0.2223,
+              "source": 0.3359,
+              "delta": -0.1136
+            },
+            "meanSaturation": {
+              "render": 0.3461,
+              "source": 0.1566,
+              "delta": 0.1895
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0852,
+              "source": 0.0698,
+              "delta": 0.0154
+            },
+            "strongEdgeShare": {
+              "render": 0.0308,
+              "source": 0.0125,
+              "delta": 0.0183
+            }
+          }
+        },
+        {
+          "label": "Warm waist turn",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6628,
+              "source": 0.936,
+              "delta": -0.2732
+            },
+            "nearWhiteShare": {
+              "render": 0.0001,
+              "source": 0,
+              "delta": 0.0001
+            },
+            "meanSaturation": {
+              "render": 0.427,
+              "source": 0.1055,
+              "delta": 0.3215
+            },
+            "meanBlueMinusRed": {
+              "render": -0.3771,
+              "source": -0.1054,
+              "delta": -0.2717
+            },
+            "strongEdgeShare": {
+              "render": 0.0043,
+              "source": 0,
+              "delta": 0.0043
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

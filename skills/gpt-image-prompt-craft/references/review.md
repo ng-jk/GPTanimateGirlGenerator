@@ -40,6 +40,8 @@ node scripts/craft.mjs regions render.png reference.png examples/matched-regions
 
 Replace the boxes in the [matched region example](../examples/matched-regions.json) before using it. Reuse a candidate box across revisions only while the underlying drawing remains registered.
 
+For a paint edit that changes warm rose to a cooler blue while keeping the geometry in place, inspect `meanBlueMinusRed` alongside luma. It averages the blue channel minus the red channel on a scale from −1 to 1. A positive value means more blue than red on average in that crop. Pale neutral areas dilute the reading. Compare the same material plane at a similar scale and confirm the shape of the reflection visually.
+
 ## Check what a local edit preserved
 
 Compare the original generated image and the edited image at the same framing. Repeat `--edit-region` for each intended change. `drift` reports mean absolute RGB channel change on a 0–1 scale and the share of pixels where any channel changes by at least 24 of 255. It reports the intended boxes and the surrounding image separately. A 6×6 grid reports the protected pixel count and change within each page cell. Use high-share cells with substantial coverage to choose crops for direct inspection. A changed border, shifted framing, or new text can all cause a high reading.

@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **85.7/100** for style, with a range of **82–91/100**. Two blind reviewers gave the selected sword cover 91. The two-direction leap enters at 82 for style, 91 for illustration and 95 for manga-cover type after two direct comparisons favored it. Its predecessor had an earlier selected score of 87, which explains the lower average across the recorded shortlist. The selected illustration scores range from 90 to 94 and manga-cover type from 91 to 96. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json)
+The ten selected new-artwork studies average **85.3/100** for style, with a range of **82–89/100**. The sword with a cool glove and dark crown band enters the shortlist after two blind comparisons favored it. Its primary review scored it 87 for style, 90 for illustration and 95 for manga-cover type. The separately scored 91 from the outgoing sword remains in the trial ledger and explains the lower average. The selected illustration scores range from 90 to 94 and manga-cover type from 91 to 95. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json)
 
 ## Close-up reference board experiments
 
@@ -225,6 +225,14 @@ The steel guide clarified the far-blade silhouette and the joints between the sh
 The chair guide tended toward a bronze satin finish. Prose added a localized blue edge but softened the hard reflections and fingertip shadows. Moving the credits onto the rail and filling the volume disc improved the type system. That chair scored 85 for style, 86 for illustration and 91 for type. No new cover entered the shortlist.
 
 Both guided renders widened despite the source-sized guides, by 7.38% for steel and 8.92% for the chair. The API compiler now has a separate `--fit-canvas` option. Locally verified API manifests requested 960 × 1648 for steel and 944 × 1680 for the chair, each within 1% of the source's aspect ratio. The six images here were generated with the built-in tool. [Exact prompts](metal-layering-experiments.json) · [Edit measurements](metal-layering-drift.json) · [174 trials and 162 blind rechecks](trials.json)
+
+## Pale underlayer and reflected glove light
+
+The action edit restored a small cool pale sleeve and waist shape against the deep-blue jacket. The version with a visible hand and red badge won the direct comparisons at 82 and 83 for style, with illustration at 89 and 88. A broader connected white patch read as a stiff triangular flap in the refinement and lost two style points in its matched review.
+
+The sword edit combined a cyan shadow on the raised glove with a broad violet-blue band beneath the warm crown light. It won both direct blind comparisons at 87 and 89 for style against the outgoing cover's 83 and 86. Independent illustration scores were 90 and 93. The later steel edit made the blade glints too repetitive, scoring 85 for style and 91 for illustration. The crown and glove version entered the shortlist. [Exact prompts](glove-and-underlayer-experiments.json) · [Edit measurements](glove-and-underlayer-drift.json) · [Matched detail measurements](glove-and-underlayer-regions.json) · [181 trials and 172 blind rechecks](trials.json)
+
+The selected glove's mean blue minus red moved from −0.002 to +0.266, compared with +0.188 in the reference crop. Mean crown luminance fell from 0.737 to 0.478, compared with 0.513 in the reference. The crown edit also changed 10.96% of sampled pixels outside its planned regions relative to the preceding glove edit. [Matched detail measurements](glove-and-underlayer-regions.json) · [Edit measurements](glove-and-underlayer-drift.json)
 
 ## Run the benchmark
 
