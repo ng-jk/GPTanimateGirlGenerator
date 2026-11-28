@@ -1,0 +1,221 @@
+{
+  "finding": "The rectangles describe planned change areas. Drift estimates pixel changes at matched scale; independent reviewers assign style scores.",
+  "trials": [
+    {
+      "before": "action-tool-plate.png",
+      "after": "action-compact-diagonal.png",
+      "editRegions": [
+        [
+          0,
+          0.53,
+          1,
+          0.47
+        ]
+      ],
+      "edit": {
+        "pixels": 111370,
+        "meanChannelDelta": 0.1479,
+        "changedShare": 0.4395
+      },
+      "protected": {
+        "pixels": 125430,
+        "meanChannelDelta": 0.0124,
+        "changedShare": 0.0222
+      },
+      "sample": {
+        "width": 370,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    },
+    {
+      "before": "rings-board-control.png",
+      "after": "rings-shortened-knee.png",
+      "editRegions": [
+        [
+          0,
+          0.55,
+          1,
+          0.45
+        ]
+      ],
+      "edit": {
+        "pixels": 129888,
+        "meanChannelDelta": 0.2174,
+        "changedShare": 0.5509
+      },
+      "protected": {
+        "pixels": 158752,
+        "meanChannelDelta": 0.0228,
+        "changedShare": 0.083
+      },
+      "sample": {
+        "width": 451,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    },
+    {
+      "before": "leap-plate-render.png",
+      "after": "leap-fold-silhouette.png",
+      "editRegions": [
+        [
+          0,
+          0.54,
+          1,
+          0.46
+        ]
+      ],
+      "edit": {
+        "pixels": 108855,
+        "meanChannelDelta": 0.2601,
+        "changedShare": 0.6582
+      },
+      "protected": {
+        "pixels": 127305,
+        "meanChannelDelta": 0.0194,
+        "changedShare": 0.0525
+      },
+      "sample": {
+        "width": 369,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    },
+    {
+      "before": "duet-seat-depth.png",
+      "after": "duet-vertical-spacing.png",
+      "editRegions": [
+        [
+          0.28,
+          0.03,
+          0.72,
+          0.55
+        ]
+      ],
+      "edit": {
+        "pixels": 93898,
+        "meanChannelDelta": 0.1661,
+        "changedShare": 0.5404
+      },
+      "protected": {
+        "pixels": 142262,
+        "meanChannelDelta": 0.037,
+        "changedShare": 0.1283
+      },
+      "sample": {
+        "width": 369,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    },
+    {
+      "before": "leap-fold-silhouette.png",
+      "after": "leap-folds-to-trim.png",
+      "editRegions": [
+        [
+          0,
+          0.54,
+          1,
+          0.46
+        ]
+      ],
+      "edit": {
+        "pixels": 109150,
+        "meanChannelDelta": 0.1147,
+        "changedShare": 0.3373
+      },
+      "protected": {
+        "pixels": 127650,
+        "meanChannelDelta": 0.0114,
+        "changedShare": 0.0222
+      },
+      "sample": {
+        "width": 370,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    },
+    {
+      "before": "action-compact-diagonal.png",
+      "after": "action-diagonal-anchored.png",
+      "editRegions": [
+        [
+          0,
+          0.55,
+          1,
+          0.45
+        ]
+      ],
+      "edit": {
+        "pixels": 106560,
+        "meanChannelDelta": 0.109,
+        "changedShare": 0.2946
+      },
+      "protected": {
+        "pixels": 130240,
+        "meanChannelDelta": 0.0131,
+        "changedShare": 0.015
+      },
+      "sample": {
+        "width": 370,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    },
+    {
+      "before": "rings-anchor-redraw.png",
+      "after": "rings-anchor-chain-frame.png",
+      "editRegions": [
+        [
+          0,
+          0.43,
+          1,
+          0.56
+        ]
+      ],
+      "edit": {
+        "pixels": 128881,
+        "meanChannelDelta": 0.0336,
+        "changedShare": 0.0947
+      },
+      "protected": {
+        "pixels": 100879,
+        "meanChannelDelta": 0.012,
+        "changedShare": 0.0181
+      },
+      "sample": {
+        "width": 359,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    },
+    {
+      "before": "duet-anchor-redraw.png",
+      "after": "duet-anchor-coat-planes.png",
+      "editRegions": [
+        [
+          0.02,
+          0.16,
+          0.65,
+          0.51
+        ]
+      ],
+      "edit": {
+        "pixels": 76518,
+        "meanChannelDelta": 0.0316,
+        "changedShare": 0.1127
+      },
+      "protected": {
+        "pixels": 153242,
+        "meanChannelDelta": 0.0143,
+        "changedShare": 0.0253
+      },
+      "sample": {
+        "width": 359,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    }
+  ]
+}

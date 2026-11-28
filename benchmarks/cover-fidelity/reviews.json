@@ -233,13 +233,13 @@
       "sha256": "36466ce611cc74987cefb3e47f79226b6024c123ead6def0ae3d39e8dacab23d"
     },
     {
-      "candidate": "duet-plate-render.png",
+      "candidate": "duet-anchor-redraw.png",
       "origin": "new-render",
-      "variant": "drawn placement plate and material crop board",
+      "variant": "new composition from authored placement plate and paint board",
       "references": [
         "ref-18"
       ],
-      "reviewer": "Independent placement ablation reviewer",
+      "reviewer": "Independent duet structure reviewer",
       "method": "independent-visual",
       "scales": {
         "thumbnail": true,
@@ -247,36 +247,37 @@
       },
       "axes": {
         "layout": {
-          "score": 18,
-          "evidence": "Upper figure interrupts masthead and pale leg/gold chair dominate. Faces remain closer vertically."
+          "score": 17,
+          "evidence": "Staggered heads, distinct pale knee, dark hem and gold armrest follow the reference closely. The leaning head remains larger and lower."
         },
         "values": {
-          "score": 17,
-          "evidence": "Pink and gold regain large areas but pink reads darker."
+          "score": 18,
+          "evidence": "Cool dark blue, pale pink skin and sharp gold/white breaks preserve a stronger material separation."
         },
         "drawing": {
-          "score": 16,
-          "evidence": "Hand and eye gestures clear, facial construction more separated."
+          "score": 17,
+          "evidence": "Distinct figures, hand shapes, hair and book have clean separate outline and ink planes."
         },
         "material": {
-          "score": 16,
-          "evidence": "Skin and gold receive more cinematic smoothness."
+          "score": 18,
+          "evidence": "Skin, velvet, leather and reflective gold are separately modeled, with more decorative metal on the upper coat."
         },
         "typography": {
           "score": 17,
-          "evidence": "Left navy disk and lower-right credits align."
+          "evidence": "Large structured serif and credits are legible. Plain open-ring badge and rail trim treatment differ."
         }
       },
       "quality": {
-        "score": 94,
-        "evidence": "Illustration craft assessed separately at thumbnail and native detail."
+        "score": 91,
+        "evidence": "Standalone figure clarity, anatomical construction and finish assessed in whole-page and enlarged views."
       },
       "type": {
-        "score": 97,
-        "evidence": "Cover format and graphic language evaluated as a separate measurement."
+        "score": 92,
+        "evidence": "Evaluated separately as a complete editorial manga cover at thumbnail and detail scales."
       },
-      "nextCorrection": "Separate the faces vertically and use larger broken gold highlights.",
-      "sha256": "4b80c12f85d89129273f1a1367e411bb0a55e295110838c5083f8bd68f3e8f06"
+      "nextCorrection": "Shift the leaning figure slightly higher and smaller to expand the vertical white gap.",
+      "originNote": "Reviewer noted analogous fingertip shadows and a rounded lower chair collar with visibly different contours. No exact mark transfer was observed.",
+      "sha256": "0228c285c8ece620b1150cdd30b8b91ab0b01960d503ecc661c070e08b0a9328"
     },
     {
       "candidate": "blade-tool-plate.png",

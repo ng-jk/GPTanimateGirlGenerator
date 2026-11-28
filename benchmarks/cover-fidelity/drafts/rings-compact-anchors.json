@@ -1,0 +1,387 @@
+{
+  "mode": "generate",
+  "brief": "Generate one new tall Japanese fantasy manga cover. Use the diagram to place the silhouette and editorial architecture. Let the painted crop board govern finish. Draw entirely original face, glove shapes, costume seams and paint marks.",
+  "focal": "the blue-haired adult optical instrument maker floating diagonally under her pink compass",
+  "canvas": {
+    "width": 1056,
+    "height": 1824
+  },
+  "decisions": {
+    "moment": "An adult optical instrument maker with clear amethyst eyes and a short blue bob balanced by compact twisted side locks twists in midair. Her right open palm lifts high at upper left. Her other hand turns up near the right trim while two bent dark-clad knees trail together diagonally toward the lower left. The slightly smiling face and head tilt are independent designs.",
+    "values": "Black masthead with clean white throughout the lower-right paper. Pale gloved hands and blue hair keep the face light. Group both knees and the lower blue-violet uniform together as compact dark shapes, with no large isolated foreground thigh.",
+    "light": "Pink compass light leaves one restrained rose plane on the shoulder and a short bright shape in blue hair. Concentrate cool sky on the edges of glove and one armored knee. Use crisp light stops at actual form overlaps.",
+    "space": "Keep the head and upper body at the diagram's center-right tilt. Torso starts high and narrows toward lower-left knees. Keep the left glove high with elbow entering through left trim and the far glove lower at the right trim. Leave a broken white corridor along the right torso and around the compact legs.",
+    "color": "White paper with black letters and pink compass; pale sky blue hair and armored edges, purple-blue and red bound tailored costume, small brass fastenings.",
+    "material": "Use gently rounded blue satin planes inside a few crisp angular garment paths. Low metal armor has softly faded cool highlights. The glowing pink device reads as a single outlined circle with two restrained inner circles.",
+    "finish": "Fine shape-sensitive ink, selected thicker contact curves, softly blended cel paint inside bounded shapes, crisp edges where the white page shows through, original anatomy and typography."
+  },
+  "references": [
+    {
+      "id": "diagram",
+      "file": "rings-compact-guide.png",
+      "role": "layout",
+      "use": "Own placement plate. Colored shapes are positions for left and right arms, body, figure scale, prop and dark group."
+    },
+    {
+      "id": "material",
+      "file": "../reference-inputs/rings-board.png",
+      "role": "finish",
+      "use": "Close-up paint authority only. Use line scale and light transitions. Draw new face, glove and textile geometry and highlights."
+    }
+  ],
+  "layout": [
+    {
+      "id": "masthead",
+      "kind": "text",
+      "box": [
+        0,
+        0,
+        1,
+        0.248
+      ],
+      "z": 1,
+      "description": "Black upright high-contrast lowercase display across both side trims. Let heads and arms interrupt it.",
+      "text": "flare",
+      "guide": {
+        "fill": "#17141C"
+      }
+    },
+    {
+      "id": "headline",
+      "kind": "text",
+      "box": [
+        0.36,
+        0,
+        0.64,
+        0.055
+      ],
+      "z": 16,
+      "description": "Compact Japanese headline near upper right, final フレア in scarlet.",
+      "text": "城門奇譚のフレア"
+    },
+    {
+      "id": "volume",
+      "kind": "text",
+      "box": [
+        0.86,
+        0.25,
+        0.135,
+        0.075
+      ],
+      "z": 16,
+      "description": "Small outlined volume circle with a muted antique-gold rim.",
+      "text": "7"
+    },
+    {
+      "id": "credits",
+      "kind": "text",
+      "box": [
+        0.76,
+        0.8,
+        0.24,
+        0.136
+      ],
+      "z": 16,
+      "description": "Compact black creator stack in remaining white margin.",
+      "text": "原作\n城門企画\n漫画\n御影ハル"
+    },
+    {
+      "id": "imprint",
+      "kind": "text",
+      "box": [
+        0.69,
+        0.95,
+        0.31,
+        0.045
+      ],
+      "z": 16,
+      "description": "Small black uppercase sans imprint at bottom right.",
+      "text": "GATEWARD COMICS"
+    },
+    {
+      "id": "lower-knees",
+      "kind": "subject",
+      "box": [
+        0.14,
+        0.61,
+        0.54,
+        0.39
+      ],
+      "z": 3,
+      "description": "Compact bent legs trail down-left from the pelvis instead of a near full-width knee.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#293268",
+        "points": [
+          [
+            0.6111,
+            0
+          ],
+          [
+            0.9074,
+            0.1026
+          ],
+          [
+            1,
+            0.4103
+          ],
+          [
+            0.7037,
+            0.5641
+          ],
+          [
+            0.5556,
+            0.9231
+          ],
+          [
+            0.2593,
+            1
+          ],
+          [
+            0,
+            0.8462
+          ],
+          [
+            0.0556,
+            0.5897
+          ],
+          [
+            0.2963,
+            0.2821
+          ]
+        ]
+      }
+    },
+    {
+      "id": "high-arm",
+      "kind": "subject",
+      "box": [
+        0,
+        0.14,
+        0.37,
+        0.3
+      ],
+      "z": 4,
+      "description": "Far ascending arm climbs to the pale high glove.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#30315E",
+        "points": [
+          [
+            0.7838,
+            0.0333
+          ],
+          [
+            0.973,
+            0
+          ],
+          [
+            1,
+            0.2333
+          ],
+          [
+            0.7027,
+            0.5667
+          ],
+          [
+            0.4595,
+            0.9667
+          ],
+          [
+            0.1622,
+            1
+          ],
+          [
+            0,
+            0.7333
+          ],
+          [
+            0.3514,
+            0.5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "outer-arm",
+      "kind": "subject",
+      "box": [
+        0.75,
+        0.26,
+        0.25,
+        0.29
+      ],
+      "z": 3,
+      "description": "Near glove turns up from the right and does not reach the height of the far glove.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#393460",
+        "points": [
+          [
+            0.08,
+            0.1379
+          ],
+          [
+            0.56,
+            0.3793
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            0.1034
+          ],
+          [
+            0.92,
+            0.6897
+          ],
+          [
+            0.48,
+            1
+          ],
+          [
+            0,
+            0.7931
+          ]
+        ]
+      }
+    },
+    {
+      "id": "torso",
+      "kind": "subject",
+      "box": [
+        0.22,
+        0.3,
+        0.63,
+        0.39
+      ],
+      "z": 5,
+      "description": "Tilted shoulder and pelvis make one diagonal.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#382949",
+        "points": [
+          [
+            0.3333,
+            0
+          ],
+          [
+            0.6984,
+            0
+          ],
+          [
+            1,
+            0.4103
+          ],
+          [
+            0.8095,
+            0.7179
+          ],
+          [
+            0.5873,
+            1
+          ],
+          [
+            0.2222,
+            1
+          ],
+          [
+            0,
+            0.7949
+          ],
+          [
+            0.0635,
+            0.3846
+          ]
+        ]
+      }
+    },
+    {
+      "id": "high-glove",
+      "kind": "subject",
+      "box": [
+        0.18,
+        0.039,
+        0.16,
+        0.15
+      ],
+      "z": 6,
+      "description": "Pale splayed glove covers some high title.",
+      "guide": {
+        "shape": "ellipse",
+        "fill": "#CADCEC"
+      }
+    },
+    {
+      "id": "right-glove",
+      "kind": "subject",
+      "box": [
+        0.88,
+        0.24,
+        0.12,
+        0.15
+      ],
+      "z": 6,
+      "description": "Pale right glove stays distinctly lower.",
+      "guide": {
+        "shape": "ellipse",
+        "fill": "#D7DDF1"
+      }
+    },
+    {
+      "id": "blue-hair",
+      "kind": "subject",
+      "box": [
+        0.29,
+        0.21,
+        0.43,
+        0.25
+      ],
+      "z": 6,
+      "description": "Blue hair mass angles toward the right.",
+      "guide": {
+        "shape": "ellipse",
+        "fill": "#6BA0C7"
+      }
+    },
+    {
+      "id": "face",
+      "kind": "subject",
+      "box": [
+        0.39,
+        0.28,
+        0.32,
+        0.2
+      ],
+      "z": 7,
+      "description": "Original smiling face with compact soft shadows.",
+      "guide": {
+        "shape": "ellipse",
+        "fill": "#F1C8B7"
+      }
+    },
+    {
+      "id": "orb",
+      "kind": "subject",
+      "box": [
+        0.55,
+        0.069,
+        0.245,
+        0.16
+      ],
+      "z": 9,
+      "description": "Large but restrained pink body of the optical device between hands, kept clear of the face.",
+      "guide": {
+        "shape": "ellipse",
+        "fill": "#E655A8"
+      }
+    }
+  ],
+  "exclude": [
+    "flat guide geometry in final art",
+    "large unrelated foreground knee",
+    "extra words or ornaments"
+  ]
+}

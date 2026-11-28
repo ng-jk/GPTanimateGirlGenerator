@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **84.8/100** for style, with a range of **82–91/100**. Two blind reviewers gave the existing sword cover 91. Its PNG is unchanged from the previous selection. The staged throne with bounded knee light replaces the earlier independently drawn throne. The selected records report illustration quality from 90 to 94 and manga-cover type from 90 to 97. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json)
+The ten selected new-artwork studies average **85.1/100** for style, with a range of **82–91/100**. Two blind reviewers gave the selected sword cover 91. The new two-character composition earns 87 for style, 91 for illustration and 92 for cover type. A second reviewer gave it 85 for style. The selected records report illustration quality from 90 to 94 and manga-cover type from 90 to 97. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json)
 
 ## Close-up reference board experiments
 
@@ -109,6 +109,21 @@ The throne knee edit earned 91 illustration and 96 cover type. A different revie
 | Sword crown with cyan glove | 87 | Continuous blue-violet cast shadow | 88 |
 
 For the sword hair trial, 2.0% of the sampled pixels outside the intended rectangle changed by at least 24 of 255 in a color channel. The result with the same prompt plus the plate attachment reached 6.6%. The courier skirt changed 10.5% outside its edit rectangle. The final crown shadow changed 1.4% outside its rectangle and earned 92 for illustration and 97 for cover type. The blind style ratings consider the whole cover. [Exact prompts and regions](localized-edit-experiments.json) · [Numerical measurements](edit-drift-measurements.json) · [78 trials and 46 blind rechecks](trials.json)
+
+## Figure placement and silhouette
+
+The new two-character plate marks each face separately and places three large lower forms: the pale bent leg, dark cloth, and gold armrest. A blind reviewer scored the selected redraw 87 against 71 for the existing control in the same comparison. The repositioned version of the existing figure scored 75. The new compass plate also kept two separate knees, but its smaller face and wider white margins lowered the style match.
+
+| Blind comparison | Control style /100 | Change | Style /100 |
+| --- | ---: | --- | ---: |
+| Action figure lower shape | 78 | Shorter dark diagonal and small chain | 81 |
+| Action edge and chain | 74 | Bent boot, wider coat flap, and heavier links | 82 |
+| Courier folds and page trim | 76 | Extended the compact lower skirt to the trim | 80 |
+| Compass figure | 82 | New compact figure from placement plate | 72 |
+| Compass guide redraw | 80 | Added chains and simplified waist | 83 |
+| Two-character guide redraw | 85 | Simplified the standing coat | 84 |
+
+The updated action reached 87 for illustration. Repositioning both heads in the existing two-character image changed 12.8% of the sampled pixels outside its planned edit area. [Exact prompts and attachment recipes](composition-anchor-experiments.json) · [Edit measurements](composition-drift-measurements.json) · [88 trials and 57 blind rechecks](trials.json)
 
 ## Run the benchmark
 
