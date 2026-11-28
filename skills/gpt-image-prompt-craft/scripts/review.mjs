@@ -6,6 +6,7 @@ export const axes = {
   typography: 'Graphic and lettering treatment, where applicable',
 };
 
+const origins = new Set(['new-render', 'generated-retouch', 'source-retouch']);
 const text = (v) => typeof v === 'string' && v.trim().length > 0;
 function score(value, high, label) {
   if (!Number.isInteger(value) || value < 0 || value > high) throw new Error(label + ' must be an integer from 0 to ' + high + '.');
@@ -19,6 +20,9 @@ export function evaluate(review) {
   }
   if (review.method !== 'independent-visual' || review.scales?.thumbnail !== true || review.scales?.detail !== true) {
     throw new Error('Strict visual review requires an independent reviewer and both thumbnail and detail views.');
+  }
+  if (review.origin !== undefined && !origins.has(review.origin)) {
+    throw new Error('Origin must be new-render, generated-retouch or source-retouch.');
   }
   let style = 0;
   const deductions = [];
@@ -49,10 +53,19 @@ export function evaluateBatch(batch) {
   if (!Number.isInteger(batch?.requested) || batch.requested < 1 || !Array.isArray(batch?.reviews)) {
     throw new Error('A batch needs a positive requested count and an array of strict review records.');
   }
-  const results = batch.reviews.map(evaluate);
+  if (batch.originPolicy !== undefined && batch.originPolicy !== 'new-artwork') {
+    throw new Error('Use new-artwork for originPolicy, or omit it.');
+  }
+  const restricted = batch.originPolicy === 'new-artwork';
+  const results = batch.reviews.map((review) => {
+    const result = evaluate(review);
+    if (!restricted) return result;
+    const eligible = result.origin === 'new-render' || result.origin === 'generated-retouch';
+    return { ...result, eligible, accepted: eligible && result.passed };
+  });
   const unique = new Set(results.map(({ candidate }) => candidate));
   if (unique.size !== results.length) throw new Error('A batch may only include one review per distinct candidate.');
   if (results.length > batch.requested) throw new Error('Supply selected candidates up to the requested count.');
-  const accepted = results.filter(({ passed }) => passed).length;
+  const accepted = results.filter((result) => restricted ? result.accepted : result.passed).length;
   return { requested: batch.requested, reviewed: results.length, accepted, passed: accepted === batch.requested, results };
 }

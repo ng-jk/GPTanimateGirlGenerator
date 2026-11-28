@@ -22,6 +22,10 @@ Rate each axis from 0 to 20. Use 20 only when no distinguishing style difference
 
 Quality covers visible technical execution. Type covers whether it is the requested medium and deliverable. Record both out of 100 with visual justification. They cannot rescue the style score. The strict gate requires 100 style, 90 quality, and 90 type. In the JSON use `method: "independent-visual"`, a named reviewer, candidate ID, a reference ID list, `scales: {thumbnail:true, detail:true}`, the five `axes` entries with `score` and `evidence`, and separate `quality` and `type` entries in the same format. A failed style score also needs `nextCorrection`.
 
+## Track the origin of a render
+
+When a batch requires new art, use `"originPolicy": "new-artwork"` in the gate file. Have the independent reviewer classify the result as `new-render`, `generated-retouch`, or `source-retouch` in each review's `origin` field. A retouch of a generated illustration can count. A result that holds the source artwork's contours, folds, lighting shapes and incidental detail with small swaps belongs in the source-retouch group. Its numerical rating remains useful evidence about edit fidelity. The batch gate reports scope eligibility separately from score.
+
 ## Make one repair and rerun
 
 Name the defect, the smallest area that demonstrates it, and which decision caused it. Amend one text slot via `apply` or specify a local target in edit mode. Keep comparison conditions stable. For a whole-composition mismatch, compare a separately tracked layout revision. For a series, test distinct composition families before spending attempts on the full batch. Repeat with fresh assessment as necessary. If a test falls short, retain its actual score and next correction.

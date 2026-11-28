@@ -1,0 +1,63 @@
+{
+  "method": "Built-in GPT Image, one realization per condition. Candidates were renamed before one blind reviewer compared each family at thumbnail and native scale. Embedded boards contain cropped reference details only and are reconstructed locally.",
+  "fullReference": [
+    {
+      "name": "epee-short-control",
+      "prompt": "Paint a new illustrated manga volume inspired by Image 1. Reconstruct the same page silhouette, pose scale and placement of the airy white gaps. Match the fine hand-inked edge taper, warm soft cheek planes, little pink jewel eyes, small almost single-line mouth, and large uneven painted light patches. Give the adult sentinel a light orchid high ponytail ending in two broad curving ribbons, dull vermilion irises, two loose asymmetric bangs, an heirloom teal collar pin, and a new blue-glass rapier. Her blade and grip remain a single straight vertical from below the lower edge through the top trim. One silhouetted ink-purple forearm arches above the small face, the other white-gloved hand steadies the blade. Match the mass of royal purple cloth and one wide warm pink-violet light plane broken by two softened folds. Keep pale salmon around the hair crown, with one broad desaturated blue-violet stripe in the lower ribbons and simple cream paint catches. Let the dark ink contours stay hand-shaped with rounded cheeks and few interior marks. Keep the stylistic variances in brush shape and saturation local to the source painting, and favor its economy of forms.\nWhite manga cover. Large cropped black lowercase serif title “flare” behind the arm. Set “城門奇譚のフレア” in black with the final three kana in scarlet, “原作 / 城門企画 / 漫画 / 御影ハル” stacked in four compact black lines at right, small double-ring crimson circle with white 2, small GATEWARD COMICS at lower right. Paint a complete tall front cover without screenshot chrome. Use original character design and lettering replacements.",
+      "inputs": [
+        "ref-03.png"
+      ]
+    },
+    {
+      "name": "epee-board-style",
+      "prompt": "Paint a new illustrated manga volume inspired by Image 1. Reconstruct the same page silhouette, pose scale and placement of the airy white gaps. Match the fine hand-inked edge taper, warm soft cheek planes, little pink jewel eyes, small almost single-line mouth, and large uneven painted light patches. Give the adult sentinel a light orchid high ponytail ending in two broad curving ribbons, dull vermilion irises, two loose asymmetric bangs, an heirloom teal collar pin, and a new blue-glass rapier. Her blade and grip remain a single straight vertical from below the lower edge through the top trim. One silhouetted ink-purple forearm arches above the small face, the other white-gloved hand steadies the blade. Match the mass of royal purple cloth and one wide warm pink-violet light plane broken by two softened folds. Keep pale salmon around the hair crown, with one broad desaturated blue-violet stripe in the lower ribbons and simple cream paint catches. Let the dark ink contours stay hand-shaped with rounded cheeks and few interior marks. Keep the stylistic variances in brush shape and saturation local to the source painting, and favor its economy of forms.\nWhite manga cover. Large cropped black lowercase serif title “flare” behind the arm. Set “城門奇譚のフレア” in black with the final three kana in scarlet, “原作 / 城門企画 / 漫画 / 御影ハル” stacked in four compact black lines at right, small double-ring crimson circle with white 2, small GATEWARD COMICS at lower right. Paint a complete tall front cover without screenshot chrome. Use original character design and lettering replacements.\n\nImage 2 is a board of four detail extracts from Image 1. It defines painting only. Read top left for eyelid/eye geometry and tapered ink; top right for the broad color on blue fabric; bottom left for soft dark-to-light edges; bottom right for material highlights. The image to produce is the single full portrait cover described above. Preserve graphic page staging from Image 1.",
+      "inputs": [
+        "ref-03.png",
+        "epee-board.png"
+      ]
+    },
+    {
+      "name": "tide-short-control",
+      "prompt": "Draw an original illustrated manga volume with the exact drawing and color handling of Image 1. An adult coastal commander drawn with her chin tilted down, short pale green-gold layered hair, pale skin with a warm pink shadow under the jaw, sea-green eyes, dark blue stand collar and a small honest half-smile. Her left white-gloved hand rests on the hip, behind the crossing thigh and the wide geometric copper belt. Match the original cover's stance, three-quarter camera, location of the hair's light oval, and thigh sweeping horizontally to the lower-right trim. Make her hairstyle, small collar insignia and exact lettering new. Use the same bold blue-red naval outfit based on several large forms, with plain round brass buttons and copper-gold fringed shoulder tabs. Keep the source's softly swept cobalt to light blue fabric highlights within a few large round planes and pair with fine lines only at real seams. Draw a few narrow violet shadow edges and patches of reflected pale blue; the ink on pale skin and hair remains fine and broken. Keep the white paper gaps between the figure and grooved blue-steel elliptical links. The page is a colorful hand-rendered print illustration with smooth gradients inside the painted shapes.\nHuge black lowercase “flare” in a Didone-like serif behind the head. Top right “城門奇譚のフレア” in black and spot scarlet on the last three kana. At right “原作 / 城門企画 / 漫画 / 御影ハル” in compact black lines with the role above its name. Small white 3 in a wine-red circular badge with two thin contrasting rings at the left. Small black GATEWARD COMICS at the lower left edge. Output one full cover only.",
+      "inputs": [
+        "ref-07.png"
+      ]
+    },
+    {
+      "name": "tide-board-style",
+      "prompt": "Draw an original illustrated manga volume with the exact drawing and color handling of Image 1. An adult coastal commander drawn with her chin tilted down, short pale green-gold layered hair, pale skin with a warm pink shadow under the jaw, sea-green eyes, dark blue stand collar and a small honest half-smile. Her left white-gloved hand rests on the hip, behind the crossing thigh and the wide geometric copper belt. Match the original cover's stance, three-quarter camera, location of the hair's light oval, and thigh sweeping horizontally to the lower-right trim. Make her hairstyle, small collar insignia and exact lettering new. Use the same bold blue-red naval outfit based on several large forms, with plain round brass buttons and copper-gold fringed shoulder tabs. Keep the source's softly swept cobalt to light blue fabric highlights within a few large round planes and pair with fine lines only at real seams. Draw a few narrow violet shadow edges and patches of reflected pale blue; the ink on pale skin and hair remains fine and broken. Keep the white paper gaps between the figure and grooved blue-steel elliptical links. The page is a colorful hand-rendered print illustration with smooth gradients inside the painted shapes.\nHuge black lowercase “flare” in a Didone-like serif behind the head. Top right “城門奇譚のフレア” in black and spot scarlet on the last three kana. At right “原作 / 城門企画 / 漫画 / 御影ハル” in compact black lines with the role above its name. Small white 3 in a wine-red circular badge with two thin contrasting rings at the left. Small black GATEWARD COMICS at the lower left edge. Output one full cover only.\n\nImage 2 is a board of four detail extracts from Image 1. It defines painting only. Read top left for eyelid/eye geometry and tapered ink; top right for the broad color on blue fabric; bottom left for soft dark-to-light edges; bottom right for material highlights. The image to produce is the single full portrait cover described above. Preserve graphic page staging from Image 1.",
+      "inputs": [
+        "ref-07.png",
+        "tide-board.png"
+      ]
+    }
+  ],
+  "generatedRetouch": [
+    {
+      "name": "epee-board-hair",
+      "prompt": "Image 1 is the finished manga cover to retouch. Image 2 is a set of material crops only. Preserve the page, the original new heroine, her contours and expression, exact cover lettering, bright badge, page-spanning rapier, hand poses, paper white and chain loops. Use the second image only as evidence of the particular paint transition described.\nChange only color and lighting inside the existing lower outer hair contours. Make one broad quiet desaturated royal-blue shadow sheet under the raised elbow and across the long outer tail through the lower right. Its larger strokes run along the shape and a few areas fade into deep cyan. Keep the crown and lit ribbon pastel pink, with a single broken pale cream island. Use the bottom-left tile as a reference for the large blue and pink painted fields and their color relationship. Keep the few original contour lines. Limit shine to one or two broad uneven patches. Avoid the tiny rainbow glints that would make this glossy metal. Do not change the jacket, face, collar, placement or any lettering. One tall complete cover.",
+      "inputs": [
+        "epee-board-style.png",
+        "epee-board.png"
+      ]
+    },
+    {
+      "name": "epee-board-chest",
+      "prompt": "Image 1 is the finished manga cover to retouch. Image 2 is a set of material crops only. Preserve the page, the original new heroine, her contours and expression, exact cover lettering, bright badge, page-spanning rapier, hand poses, paper white and chain loops. Use the second image only as evidence of the particular paint transition described.\nChange only the existing abrupt pink reflection shape on the upper front of the purple jacket. Use the upper-right tile as an exact paint reference, with one big diffused lilac-to-indigo oval across the center of the upper blue-purple panel. It should be soft on the upper boundary, darkest to the sides, and shape over two small fold turns. Avoid a bright hard triangular streak. The contour, flat scarlet trim and matte gold discs remain, with the rest of the source image carried over. The pink-lavender reflection is broad and thin, darkens naturally across the other areas of the coat, and stops well before the white glove. No tiny shine bars, texture grain or sparkle. Preserve all other elements of the single tall cover.",
+      "inputs": [
+        "epee-board-style.png",
+        "epee-board.png"
+      ]
+    }
+  ],
+  "boardsOnly": [
+    {
+      "draft": "seated-board-only.json",
+      "board": "seated-board.json"
+    },
+    {
+      "draft": "profile-board-only.json",
+      "board": "profile-board.json"
+    }
+  ]
+}

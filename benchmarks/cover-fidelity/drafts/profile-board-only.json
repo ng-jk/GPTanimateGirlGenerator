@@ -1,0 +1,112 @@
+{
+  "mode": "generate",
+  "brief": "Generate one complete original tall printed fantasy manga volume cover. Draw a new adult city archivist next to an open field of white. A woman with short loose golden-brown waves gathered into a tail, cool teal beret turned back from the face, one thin brass buckle, fitted dark steel-blue coat with a single pale blue arm stripe, muted red cuffs and rose underlining in an angular triangular cut. She twists to glance back over her shoulder, both eyes just visible. One white glove carries a square oxblood ledger, one white glove relaxes open along her hip.",
+  "focal": "An adult heroine's pose and quiet facial expression",
+  "canvas": {
+    "width": 1056,
+    "height": 1824
+  },
+  "decisions": {
+    "moment": "Two-thirds view from just below shoulder height. She has started to turn toward foreground left while opening her mouth faintly. A light hair bundle trails left. The back hand steadies the heavy ledger as it swings.",
+    "values": "Hair, face and white gloves are three strong luminous areas. Dark ink-blue main coat holds broad, quiet, lighter cyan folds. Give the tilted jacket a clear rose lining wedge. Leave blank white from lower left through the composition center.",
+    "light": "One broad key from the top left. Soft creamy strips on hair locks, a reflective cold-blue painted stripe on the upper sleeve, a pale sky reflection on one glove and local lilac shade lines. Small ochre metal highlight.",
+    "space": "The head is toward the upper right, with crown about five percent from top. Head small relative to entire body. Long curving shadow field through torso and hips. Both elbow and glove shapes also visible. Text column sits at left in blank white, with publication mark in lower right.",
+    "color": "Cream and faint green-gold hair, shell pink reflected face light, muted indigo-teal coat with fairly bright cyan zones, white glove blue shadows, black giant lettering, scarlet heading accent. Small teal volume badge.",
+    "material": "Dark coat has smooth dark-to-cyan sweeps inside large irregular ink contour shapes, punctuated by few stated creases and a short rose fabric reveal. Keep a gloved hand's fingers distinctly inked. Ledger uses an oxblood edge and a few broad bronze lines.",
+    "finish": "Shape head with fine tapered line and two narrowed green eyes, broad hair ribbons with scattered cream light rather than small individual strands, blush in a single soft pink shape. Use top-left board tile as rendering grammar, not for identity or placement."
+  },
+  "references": [
+    {
+      "id": "paint-studies",
+      "file": "../reference-inputs/profile-board.png",
+      "role": "finish",
+      "use": "Top-left defines face and hair finish, top-right defines bright and dark coat panels, and lower tiles define glove and prop color shaping. It is a crop board, not a page template. Draw one full original image with the arrangement below."
+    }
+  ],
+  "layout": [
+    {
+      "id": "masthead",
+      "kind": "text",
+      "box": [
+        0,
+        0.003,
+        1,
+        0.243
+      ],
+      "z": 0,
+      "description": "Oversized black heavy serif, cropped at the sides, with a tall ascending lowercase l and small white counters. Parts of it are covered by the silhouette.",
+      "text": "flare"
+    },
+    {
+      "id": "header",
+      "kind": "text",
+      "box": [
+        0.34,
+        0.014,
+        0.65,
+        0.052
+      ],
+      "z": 1,
+      "description": "A compact line of Japanese mincho, with the last three kana in scarlet.",
+      "text": "城門奇譚のフレア"
+    },
+    {
+      "id": "credit",
+      "kind": "text",
+      "box": [
+        0.025,
+        0.465,
+        0.26,
+        0.185
+      ],
+      "z": 2,
+      "description": "Black Japanese stacked creator credit with a small role, larger name, and small dividing strokes.",
+      "text": "原作\n城門企画\n漫画\n御影ハル"
+    },
+    {
+      "id": "badge",
+      "kind": "text",
+      "box": [
+        0.11,
+        0.37,
+        0.125,
+        0.071
+      ],
+      "z": 2,
+      "description": "Small white serif numeral inside a blue-green disk with cream and black rings.",
+      "text": "4"
+    },
+    {
+      "id": "imprint",
+      "kind": "text",
+      "box": [
+        0.7,
+        0.949,
+        0.29,
+        0.036
+      ],
+      "z": 4,
+      "description": "Black narrowly spaced sans imprint on paper, almost on the lower trim.",
+      "text": "GATEWARD COMICS"
+    },
+    {
+      "id": "illustration",
+      "kind": "subject",
+      "box": [
+        0.11,
+        0.054,
+        0.89,
+        0.946
+      ],
+      "z": 3,
+      "description": "New heroine, chair or book as described, with a clean uninterrupted cover silhouette."
+    }
+  ],
+  "exclude": [
+    "panels and tile gutters",
+    "reference lettering and creator names",
+    "screenshot elements",
+    "overfine decorative line work",
+    "additional title text"
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "mode": "generate",
+  "brief": "Generate one complete original tall printed fantasy manga volume cover. Draw an original adult archive commander seated on a cool blue-grey high-backed chair at an almost straight-on low angle. Her short straight aubergine bob ends behind her jaw and has a small ochre pin at the temple. Restrained open laughing smile and partially closed amber eyes, closed slate-indigo military coat, large red cape falling from plain gold shoulder brooches, clean white elbow-length gloves. The left leg crosses over her right with one violet-charcoal knee prominently foreshortened, both hands sit naturally on the rails.",
+  "focal": "An adult heroine's pose and quiet facial expression",
+  "canvas": {
+    "width": 1056,
+    "height": 1824
+  },
+  "decisions": {
+    "moment": "A held poised seated instant. The lower viewpoint lifts her chin. Her mouth has a compact upward ink shape and genuine smile, with one upper row of teeth.",
+    "values": "A small high pale face between ink-black hair and violet chair. Broad scarlet wings around a quiet deep slate torso. The large charcoal knee is broken by one opaque irregular patch of gray lilac. Small clean paper-white upper gaps and slate chair edges serve as structure.",
+    "light": "Warm diffuse face light. Broken narrow scarlet light shapes along cape ridges, a soft gray-blue shadow on white gloves and one pale lavender shape on the bend of the knee. Restrained high notes on brushed gold.",
+    "space": "Low angle and mostly straight-on. Set the crown about 7 percent from the top. Figure fills the width from shoulders downward. The cape, chair and thigh occupy the lower frame. Let the chair top peek around her head. The upper-right space remains white for credits.",
+    "color": "Deep red and scarlet cape, slate-blue black bodice, charcoal and muted purple leggings, ivory-white gloves with pale blue shadow, creamy warm skin, quiet yellow gold. Bleeding black title and clean paper.",
+    "material": "Cape has two or three large dark folds with broken sharply painted narrow red streaks. Tights show uneven graphic gray-violet islands and broad charcoal planes instead of constant shine. Plain round brushed gold with shadows at one edge. Simplify all inside details to match the sampled drawing.",
+    "finish": "The top-left tile's thin, slightly stepped eyelid line and sparse cheek modeling are the rendering grammar. Smooth paint fades sit within hand-held large shapes. Roughening may come from irregular brush contours, with a clean image free of print noise. Illustrate a visibly different adult woman, new garments and posture details."
+  },
+  "references": [
+    {
+      "id": "paint-studies",
+      "file": "../reference-inputs/seated-board.png",
+      "role": "finish",
+      "use": "Top-left defines compact eye/mouth methods. Top right defines red cape, muted torso and spare gold. Bottom-left defines blue-shadow white glove. Bottom-right defines irregular gray-violet patches on dark clothing. It is a crop board, not a page template. Draw one full original image with the arrangement below."
+    }
+  ],
+  "layout": [
+    {
+      "id": "masthead",
+      "kind": "text",
+      "box": [
+        0,
+        0.003,
+        1,
+        0.243
+      ],
+      "z": 0,
+      "description": "Oversized black heavy serif, cropped at the sides, with a tall ascending lowercase l and small white counters. Parts of it are covered by the silhouette.",
+      "text": "flare"
+    },
+    {
+      "id": "header",
+      "kind": "text",
+      "box": [
+        0.34,
+        0.014,
+        0.65,
+        0.052
+      ],
+      "z": 1,
+      "description": "A compact line of Japanese mincho, with the last three kana in scarlet.",
+      "text": "城門奇譚のフレア"
+    },
+    {
+      "id": "credit",
+      "kind": "text",
+      "box": [
+        0.76,
+        0.22,
+        0.24,
+        0.17
+      ],
+      "z": 2,
+      "description": "Black Japanese stacked creator credit with a small role, larger name, and small dividing strokes.",
+      "text": "原作\n城門企画\n漫画\n御影ハル"
+    },
+    {
+      "id": "badge",
+      "kind": "text",
+      "box": [
+        0.04,
+        0.257,
+        0.125,
+        0.071
+      ],
+      "z": 2,
+      "description": "Small white serif numeral inside a berry-violet disk with cream and black rings.",
+      "text": "8"
+    },
+    {
+      "id": "imprint",
+      "kind": "text",
+      "box": [
+        0.014,
+        0.947,
+        0.31,
+        0.034
+      ],
+      "z": 4,
+      "description": "Black narrowly spaced sans imprint on paper, almost on the lower trim.",
+      "text": "GATEWARD COMICS"
+    },
+    {
+      "id": "illustration",
+      "kind": "subject",
+      "box": [
+        0.035,
+        0.067,
+        0.93,
+        0.933
+      ],
+      "z": 3,
+      "description": "New heroine, chair or book as described, with a clean uninterrupted cover silhouette."
+    }
+  ],
+  "exclude": [
+    "panels and tile gutters",
+    "reference lettering and creator names",
+    "screenshot elements",
+    "overfine decorative line work",
+    "additional title text"
+  ]
+}

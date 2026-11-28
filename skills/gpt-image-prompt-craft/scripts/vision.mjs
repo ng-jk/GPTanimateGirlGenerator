@@ -1,5 +1,5 @@
 import { mkdir } from 'node:fs/promises';
-import { basename, extname, join } from 'node:path';
+import { basename, extname, join, resolve } from 'node:path';
 import sharp from 'sharp';
 import { validBox } from './core.mjs';
 
@@ -271,4 +271,55 @@ export async function layoutPreview(draft, file, overlay) {
   const underlay = overlay ? await open(overlay).resize(width, height, { fit: 'contain', background: '#ffffff' }).png().toBuffer() :
     { create: { width, height, channels: 3, background: '#faf8f4' } };
   await sharp(underlay).composite([{ input: svg }]).png().toFile(file);
+}
+
+export async function referenceBoard(spec, directory, output) {
+  const { tiles, columns = 2, labels = true } = spec ?? {};
+  if (!Array.isArray(tiles) || tiles.length < 2 || tiles.length > 8) {
+    throw new Error('A reference board needs 2–8 tiles.');
+  }
+  if (!Number.isInteger(columns) || columns < 1 || columns > Math.min(4, tiles.length) || typeof labels !== 'boolean') {
+    throw new Error('Use 1–4 columns and a Boolean labels value.');
+  }
+  const destination = resolve(output);
+  for (const [i, tile] of tiles.entries()) {
+    if (typeof tile?.file !== 'string' || !tile.file.trim() || !validBox(tile.region) ||
+        (labels && (typeof tile.label !== 'string' || !tile.label.trim() || tile.label.length > 50))) {
+      throw new Error('Tile ' + (i + 1) + ' needs a file, normalized region, and a short label when labels are enabled.');
+    }
+    if (resolve(directory, tile.file) === destination) throw new Error('The board must use a new file path.');
+  }
+  const cellWidth = 460, cellHeight = 440, gutter = 14;
+  const caption = labels ? 36 : 0;
+  const rowHeight = cellHeight + caption + gutter;
+  const width = (cellWidth + gutter) * columns + gutter;
+  const height = Math.ceil(tiles.length / columns) * rowHeight + gutter;
+  const layers = [];
+  const captions = [];
+  let previousPath;
+  let source;
+  for (const [i, tile] of tiles.entries()) {
+    const path = resolve(directory, tile.file);
+    if (path !== previousPath) {
+      source = await rawImage(path);
+      previousPath = path;
+    }
+    const left = gutter + (i % columns) * (cellWidth + gutter);
+    const top = gutter + Math.floor(i / columns) * rowHeight;
+    const region = pixelBox(tile.region, source.width, source.height);
+    const input = await sharp(source.data, { raw: source }).extract(region)
+      .resize(cellWidth, cellHeight, { fit: 'contain', background: '#ffffff' }).png().toBuffer();
+    layers.push({ input, left, top });
+    if (labels) {
+      const label = escapeXml((i + 1) + '  ' + tile.label.trim());
+      captions.push('<text x="' + left + '" y="' + (top + cellHeight + 25) +
+        '" font-family="sans-serif" font-size="20" fill="#171717">' + label + '</text>');
+    }
+  }
+  if (labels) {
+    const text = '<svg xmlns="http://www.w3.org/2000/svg" width="' + width + '" height="' + height + '">' + captions.join('') + '</svg>';
+    layers.push({ input: Buffer.from(text), left: 0, top: 0 });
+  }
+  await sharp({ create: { width, height, channels: 3, background: '#eae8e6' } })
+    .composite(layers).png().toFile(destination);
 }

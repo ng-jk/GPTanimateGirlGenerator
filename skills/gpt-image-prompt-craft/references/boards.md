@@ -1,0 +1,13 @@
+# Reference boards
+
+A board is a contact sheet of close-up crops. Use it to show how a reference handles eyelids, highlights, cloth, metal, or other small details. A full reference can establish composition and a second board can establish paint behavior.
+
+Create a JSON file with `columns` (1–4, default 2), `labels` (default true), and `tiles` (2–8). Each tile has a `file`, a normalized `region: [left, top, width, height]`, and a short `label` for human-facing boards. Paths resolve from the board JSON. Tiles fill rows from left to right. Colors and proportions remain visible within each tile.
+
+```shell
+node scripts/craft.mjs board examples/style-board.json --out study-board.png
+```
+
+Set the example's reference filename to your local image. Inspect the board before evaluating or generating. Keep a tile centered on one visual decision. For generation, turn labels off and describe the role of each informative tile. Give layout and silhouette their own authority when design depends on them. A terse instruction might ask GPT Image to use the complete cover for page hierarchy, and the upper-left tile for eyelid marks and the upper-right tile for broad fabric paint.
+
+Compare a full-reference attempt with a board-assisted attempt using the same brief. Have a reviewer examine both without knowing which approach produced them. Color statistics can help investigate results. Visual evidence at page and detail scale decides the comparison.

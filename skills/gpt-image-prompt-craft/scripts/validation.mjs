@@ -82,6 +82,13 @@ test('the strict benchmark never rounds 99 up or accepts missing view evidence',
   assert.equal(evaluate(review).passed, true);
   assert.equal(evaluateBatch({ requested: 2, reviews: [review] }).passed, false);
   assert.throws(() => evaluateBatch({ requested: 2, reviews: [review, review] }), /distinct candidate/);
+  const policy = { requested: 1, originPolicy: 'new-artwork' };
+  const retainedSource = evaluateBatch({ ...policy, reviews: [{ ...review, origin: 'source-retouch' }] });
+  assert.equal(retainedSource.results[0].passed, true);
+  assert.equal(retainedSource.results[0].eligible, false);
+  assert.equal(retainedSource.accepted, 0);
+  assert.equal(evaluateBatch({ ...policy, reviews: [review] }).passed, false);
+  assert.equal(evaluateBatch({ ...policy, reviews: [{ ...review, origin: 'generated-retouch' }] }).passed, true);
   const clone = { ...review, candidate: 'second candidate' };
   assert.equal(evaluateBatch({ requested: 2, reviews: [review, clone] }).passed, true);
   review.axes.drawing.score = 19;
@@ -125,4 +132,37 @@ test('image evidence detects value shifts, provides crops and renders overlays',
   assert.equal((await sharp(crops[0].path).metadata()).height, 1000);
   await layoutPreview(await load(example('two-panel')), preview, white);
   assert.equal((await sharp(preview).metadata()).height, 1400);
+});
+
+
+test('reference board keeps selected crop colors and row-major order', async (t) => {
+  const folder = await directory(t);
+  const source = join(folder, 'two-colors.png');
+  const output = join(folder, 'board.png');
+  const wide = Buffer.alloc(12);
+  wide.set([255, 0, 0, 255, 0, 0, 0, 0, 255, 0, 0, 255]);
+  await sharp(wide, { raw: { width: 4, height: 1, channels: 3 } }).png().toFile(source);
+  const spec = {
+    columns: 2,
+    labels: false,
+    tiles: [
+      { file: 'two-colors.png', region: [0, 0, .5, 1] },
+      { file: 'two-colors.png', region: [.5, 0, .5, 1] },
+    ],
+  };
+  const specPath = join(folder, 'board.json');
+  await writeFile(specPath, JSON.stringify(spec));
+  const result = cli('board', specPath, '--out', output);
+  assert.equal(result.status, 0, result.stderr);
+  const left = await sharp(output).extract({ left: 240, top: 224, width: 1, height: 1 }).removeAlpha().raw().toBuffer();
+  const right = await sharp(output).extract({ left: 720, top: 224, width: 1, height: 1 }).removeAlpha().raw().toBuffer();
+  assert.deepEqual([...left], [255, 0, 0]);
+  assert.deepEqual([...right], [0, 0, 255]);
+  const same = cli('board', specPath, '--out', source);
+  assert.equal(same.status, 1);
+  assert.match(same.stderr, /new file path/);
+  await writeFile(specPath, JSON.stringify({ ...spec, tiles: [{ file: 'two-colors.png', region: [0, 0, 1.1, 1] }, spec.tiles[1]] }));
+  const malformed = cli('board', specPath, '--out', output);
+  assert.equal(malformed.status, 1);
+  assert.match(malformed.stderr, /normalized region/);
 });

@@ -10,6 +10,7 @@ const usage = `GPT Image Prompt Craft
   craft lint DRAFT
   craft compile DRAFT [--target chatgpt|codex|api] [--out FILE] [--model ID] [--quality high]
   craft layout DRAFT --out FILE.png [--overlay REFERENCE]
+  craft board BOARD.json --out FILE.png
   craft probe IMAGE [--region left,top,width,height] [--out FILE.json]
   craft crop IMAGE --out DIRECTORY [--grid 3 | --region left,top,width,height] [--overlap .12]
   craft verify CANDIDATE REFERENCE... [--region left,top,width,height] [--ref-region left,top,width,height] [--sheet FILE.png] [--out FILE.json]
@@ -38,6 +39,7 @@ const spec = {
   lint: { paths: 1, options: [] },
   compile: { paths: 1, options: ['target', 'out', 'model', 'quality'] },
   layout: { paths: 1, options: ['out', 'overlay'], out: true },
+  board: { paths: 1, options: ['out'], out: true },
   probe: { paths: 1, options: ['region', 'out'] },
   crop: { paths: 1, options: ['out', 'grid', 'overlap', 'region'], out: true },
   verify: { paths: 2, variadic: true, options: ['region', 'ref-region', 'out', 'sheet'] },
@@ -109,6 +111,10 @@ async function main() {
       compile(draft);
       const { layoutPreview } = await import('./vision.mjs');
       return layoutPreview(draft, values.out, values.overlay);
+    }
+    case 'board': {
+      const { referenceBoard } = await import('./vision.mjs');
+      return referenceBoard(await load(first), dirname(resolve(first)), values.out);
     }
     case 'probe': {
       const { inspect } = await import('./vision.mjs');
