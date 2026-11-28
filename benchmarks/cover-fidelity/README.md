@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **85.1/100** for style, with a range of **82–91/100**. Two blind reviewers gave the selected sword cover 91. The new two-character composition earns 87 for style, 91 for illustration and 92 for cover type. A second reviewer gave it 85 for style. The selected records report illustration quality from 90 to 94 and manga-cover type from 90 to 97. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json)
+The ten selected new-artwork studies average **85.9/100** for style, with a range of **83–91/100**. Two blind reviewers gave the selected sword cover 91. The new action and profile studies enter the selection at 89 and 85 respectively. The action redraw also received 84 in a blind recheck. The selected records report illustration quality from 90 to 94 and manga-cover type from 92 to 97. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json)
 
 ## Close-up reference board experiments
 
@@ -124,6 +124,22 @@ The new two-character plate marks each face separately and places three large lo
 | Two-character guide redraw | 85 | Simplified the standing coat | 84 |
 
 The updated action reached 87 for illustration. Repositioning both heads in the existing two-character image changed 12.8% of the sampled pixels outside its planned edit area. [Exact prompts and attachment recipes](composition-anchor-experiments.json) · [Edit measurements](composition-drift-measurements.json) · [88 trials and 57 blind rechecks](trials.json)
+
+## Action and profile pose studies
+
+The action placement draft makes the extended arm, pale waist opening, broad dark skirt and bent boot separate shapes. Two independent outputs used the same compiled prompt and placement plate. The full-detail board yielded 89 for style, 92 for illustration and 95 for cover type. The sampled board yielded 79 for style, 94 for illustration and 94 for cover type. The reviewer found smoother modeled cloth and polished chain in the full-detail result. A different blind reviewer scored the same result 84 and its later palm edit 86. This comparison sampled each input once.
+
+| Blind comparison | Control style /100 | Change | Style /100 |
+| --- | ---: | --- | ---: |
+| Action board | 79 | Full-detail paint board in place of its sampled version | 89 |
+| Action arm | 84 | Visible palm at the left crop | 86 |
+| Action chain depth | 80 | Larger foreground links crossing the coat | 82 |
+| Profile pose | 75 | Lifted chin and moved the ledger to the hip | 80 |
+| Profile sleeve | 77 | Teal light and red cuff on the direct pose edit | 81 |
+| Profile masthead | 81 | Enlarged the title and filled the teal seal | 85 |
+| Profile sleeve after type edit | 85 | Continuous pale blue and wider coral cuff | 86 |
+
+The profile placement draft separates the high face, windblown hair, diagonal sleeve, low ledger and open left paper. A reviewer scored the plate-guided redraw 79 in a comparison where the earlier selected profile scored 66. The selected typography edit earned 90 for illustration and 95 for cover type. The continuous sleeve stripe raised style to 86 and received 88 for illustration, below the required 90. The type edit changed 0.4% of sampled pixels outside its planned rectangles. [Exact prompts and attachment recipes](pose-and-paint-experiments.json) · [Edit measurements](pose-and-paint-drift.json) · [98 trials and 69 blind rechecks](trials.json)
 
 ## Run the benchmark
 

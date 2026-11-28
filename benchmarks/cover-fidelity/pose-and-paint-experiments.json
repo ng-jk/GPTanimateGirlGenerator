@@ -1,0 +1,147 @@
+{
+  "tool": "Codex built-in GPT Image",
+  "method": "Use the compiled shapes and material board for new covers, then compare small edits on generated artwork. The full and sampled action pilots used identical prompt and placement plate, with one render per condition.",
+  "trials": [
+    {
+      "name": "profile-low-ledger",
+      "reference": "ref-15",
+      "prompt": "Retouch the composition of this finished original tall “flare” volume 4 cover. Keep the exact recognizable original adult harbor clerk identity, angular tilted cap, navy and teal coat, palette, wind-wrapped blond locks, black serif masthead and red/black top line, left-side badge, credit stack and small bottom imprint. Rebuild only the pose and the interlocking coat edge and book silhouette: the tall figure turns away in a clear three-quarter back view, near shoulder positioned high and right, with her chin and gaze directed upward and back toward the left edge. Keep her cap and crown near the upper right trim where they cover some black title. The waist moves slightly left as the covered hips turn right, so the dark coat makes one controlled long curved diagonal from near shoulder through the middle toward lower left. The left arm drapes along the outer edge, her gloved fingers just above the thigh. The farther hand holds the red ledger low beside her right hip with a visible narrow glove, the book partly clipped by the extreme right edge. Preserve the large white bay between the swept hair and the lower coat on the left, keeping the badge and credits in clean white. Keep the actual facial features and print lettering consistent. Broad violet to cobalt and muted teal modeling, clear dark occlusions, a little pink lining at the lower left. Return one intact polished tall manga book jacket.",
+      "before": "profile-coat-softening.png",
+      "editRegions": [
+        [
+          0.55,
+          0.03,
+          0.45,
+          0.34
+        ],
+        [
+          0.1,
+          0.29,
+          0.9,
+          0.71
+        ]
+      ]
+    },
+    {
+      "name": "action-hip-panel",
+      "reference": "ref-08",
+      "prompt": "Edit only the lower figure and a small surrounding chain zone of this complete original “flare” volume 1. Preserve all artwork above the dangling right edge of the teal jacket, including the original adult courier's dark and pink swept hair, face, shoulder embroidery, outstretched left arm and palm, exact title and glossary lettering, badge and white page. Rebuild the costume from the side waist down into two distinct value groups. Show a narrow warm pale crescent under the side teal top at the bent waist, with a broad simple scarlet sash following the hip. Below it sweep a larger squared-off navy-to-teal skirt flap up toward the left, isolated by one deep purple fold path. A short foreshortened boot still peeks behind it and the smooth navy lower leg extends through bottom trim. Use the existing cold blue reflective planes as broad irregular transitions with firm edges near the lower crease. At the left edge below the arm raise the current chain into one short line of heavier, clearly interlocked silver-blue oval links, with actual white holes. Draw one contemporary independent dark overlap curve where it passes behind the hip. Keep all printed type, outline crop and the independent face completely stable. One intact full vertical manga cover.",
+      "before": "action-diagonal-anchored.png",
+      "editRegions": [
+        [
+          0,
+          0.49,
+          1,
+          0.51
+        ]
+      ]
+    },
+    {
+      "name": "action-panel-full",
+      "reference": "ref-08",
+      "prompt": "Create a finished original tall color Japanese manga volume cover. Use the authored shape guide for pose, framing, figure scale and text overlap. Use the separate material board to understand paint and light only.\n\nUse a 1056 × 1824 design canvas (width × height).\n\nFocal read: the high face and lateral arm of a fast-turning adult courier, above a short diagonal waist gap and wide fluttering blue skirt\n\nMoment and subject: An original adult river courier with dark indigo, plum-tipped cropped hair and round reddish eyes turns back with a broad open smile. Her near arm sweeps horizontally through the left trim. A bent back boot lifts diagonally behind a wide coat skirt.\n\nValue structure: The lower half alternates deep teal and navy fabric, a compact warm light waist break, and bright white paper with weighted silver chain. A high pale cheek stays the first focal point.\n\nLight and falloff: Sky-light from high left gives gold an amber accent, the forearm a linear cream break, and the wide cloth fold two broad blue-violet reflections. Keep pale warm skin with one bounded warm pink turn.\n\nFraming and depth: Keep the small high face around x 54%, y 22%, the extending pale arm at y 38%, and the angular crop of the blue top above a clearly separate leftward lower panel. Chain paths remain behind her while partly clipping the left and bottom paper edges.\n\nColor roles: Cold peacock blue, dark navy and muted violet clothing. Red seam and dark ochre roundels. Warm pale rose skin. Indigo hair crosses toward dusty plum. Crisp white paper and black serif.\n\nSurface behavior: Polished but broad painted cloth planes with firm fold edges. Chain has thick overlapping ovals with silvery blue edges, pale gray midtones, real holes and dark contact points.\n\nDrawing and finish: Fine dark pressure-sensitive ink, short irregular light breaks, controlled broad shading and smoothly disrupted cel transitions. Original face, seams, cast-shadow shapes and chain detail.\n\nImage inputs in attachment order:\nImage 1 (layout): Panel, head, arm, waist break, skirt and paper spacing. Interpret geometry as a human figure and set lettering as specified.\nImage 2 (finish): Broad blue fabric, skin, steel and hair light. Draw distinct facial features, costume details and chain contours.\n\nComposition from back to front. Positions are approximate shares of the full canvas from its upper-left corner.\nmasthead — left 0%, top 0%, width 100%, height 23.9%. Oversized trimmed black Didone lowercase, occupying the upper quarter beneath parts of the figure. Render exactly \"flare\".\nrear-boot — left 14%, top 78%, width 35%, height 22%. Bent back boot enters the lower-left crop behind the skirt.\nwaist-side — left 61%, top 43%, width 32%, height 26%. A visible narrow pale side break between the short upper jacket and red skirt sash.\nskirt — left 17%, top 58%, width 80%, height 38%. Wide angular blue skirt mass fanning diagonally left with a lower red-edged front strip.\nteal-upper — left 32%, top 24%, width 56%, height 35%. Short fitted teal jacket. Stop at pale waist, with clear fold flaps toward left.\nnear-arm — left 0%, top 29%, width 48%, height 21.5%. Pale arm extends horizontally through left trim, with clean anatomy.\nhair — left 12%, top 4.2%, width 51%, height 26%. Dark swept hair with one new plum hair tip direction.\nface — left 39%, top 11.9%, width 26.8%, height 20.5%. High tilted adult face with broad independent smile.\nheadline — left 35%, top 0.2%, width 64%, height 5.2%. Black Japanese serif text, last フレア in red. Render exactly \"城門奇譚のフレア\".\nvolume — left 80.7%, top 23.7%, width 14%, height 8.4%. Circular number with fine antique-gold rule in clean white. Render exactly \"1\".\ncredits — left 2%, top 55%, width 23.5%, height 15%. Small stacked black credit block, separated by a hairline. Render exactly \"原作\\n城門企画\\n漫画\\n御影ハル\".\nimprint — left 1.2%, top 94.9%, width 31%, height 5%. Black uppercase narrow sans at the trim. Render exactly \"GATEWARD COMICS\".\n\nKeep the image free of stray text, rotated page, geometric placeholder blocks, large dominant pale lower thigh.",
+      "guide": {
+        "draft": "drafts/action-panel-anchors.json",
+        "sha256": "031d71c034500acb4a7306208e8e0bf97382e314842d3d63fee8bb04ca148d3c",
+        "paintBoard": "boards/action-board.json"
+      }
+    },
+    {
+      "name": "action-panel-sampled",
+      "reference": "ref-08",
+      "prompt": "Create a finished original tall color Japanese manga volume cover. Use the authored shape guide for pose, framing, figure scale and text overlap. Use the separate material board to understand paint and light only.\n\nUse a 1056 × 1824 design canvas (width × height).\n\nFocal read: the high face and lateral arm of a fast-turning adult courier, above a short diagonal waist gap and wide fluttering blue skirt\n\nMoment and subject: An original adult river courier with dark indigo, plum-tipped cropped hair and round reddish eyes turns back with a broad open smile. Her near arm sweeps horizontally through the left trim. A bent back boot lifts diagonally behind a wide coat skirt.\n\nValue structure: The lower half alternates deep teal and navy fabric, a compact warm light waist break, and bright white paper with weighted silver chain. A high pale cheek stays the first focal point.\n\nLight and falloff: Sky-light from high left gives gold an amber accent, the forearm a linear cream break, and the wide cloth fold two broad blue-violet reflections. Keep pale warm skin with one bounded warm pink turn.\n\nFraming and depth: Keep the small high face around x 54%, y 22%, the extending pale arm at y 38%, and the angular crop of the blue top above a clearly separate leftward lower panel. Chain paths remain behind her while partly clipping the left and bottom paper edges.\n\nColor roles: Cold peacock blue, dark navy and muted violet clothing. Red seam and dark ochre roundels. Warm pale rose skin. Indigo hair crosses toward dusty plum. Crisp white paper and black serif.\n\nSurface behavior: Polished but broad painted cloth planes with firm fold edges. Chain has thick overlapping ovals with silvery blue edges, pale gray midtones, real holes and dark contact points.\n\nDrawing and finish: Fine dark pressure-sensitive ink, short irregular light breaks, controlled broad shading and smoothly disrupted cel transitions. Original face, seams, cast-shadow shapes and chain detail.\n\nImage inputs in attachment order:\nImage 1 (layout): Panel, head, arm, waist break, skirt and paper spacing. Interpret geometry as a human figure and set lettering as specified.\nImage 2 (finish): Broad blue fabric, skin, steel and hair light. Draw distinct facial features, costume details and chain contours.\n\nComposition from back to front. Positions are approximate shares of the full canvas from its upper-left corner.\nmasthead — left 0%, top 0%, width 100%, height 23.9%. Oversized trimmed black Didone lowercase, occupying the upper quarter beneath parts of the figure. Render exactly \"flare\".\nrear-boot — left 14%, top 78%, width 35%, height 22%. Bent back boot enters the lower-left crop behind the skirt.\nwaist-side — left 61%, top 43%, width 32%, height 26%. A visible narrow pale side break between the short upper jacket and red skirt sash.\nskirt — left 17%, top 58%, width 80%, height 38%. Wide angular blue skirt mass fanning diagonally left with a lower red-edged front strip.\nteal-upper — left 32%, top 24%, width 56%, height 35%. Short fitted teal jacket. Stop at pale waist, with clear fold flaps toward left.\nnear-arm — left 0%, top 29%, width 48%, height 21.5%. Pale arm extends horizontally through left trim, with clean anatomy.\nhair — left 12%, top 4.2%, width 51%, height 26%. Dark swept hair with one new plum hair tip direction.\nface — left 39%, top 11.9%, width 26.8%, height 20.5%. High tilted adult face with broad independent smile.\nheadline — left 35%, top 0.2%, width 64%, height 5.2%. Black Japanese serif text, last フレア in red. Render exactly \"城門奇譚のフレア\".\nvolume — left 80.7%, top 23.7%, width 14%, height 8.4%. Circular number with fine antique-gold rule in clean white. Render exactly \"1\".\ncredits — left 2%, top 55%, width 23.5%, height 15%. Small stacked black credit block, separated by a hairline. Render exactly \"原作\\n城門企画\\n漫画\\n御影ハル\".\nimprint — left 1.2%, top 94.9%, width 31%, height 5%. Black uppercase narrow sans at the trim. Render exactly \"GATEWARD COMICS\".\n\nKeep the image free of stray text, rotated page, geometric placeholder blocks, large dominant pale lower thigh.",
+      "guide": {
+        "draft": "drafts/action-panel-anchors.json",
+        "sha256": "031d71c034500acb4a7306208e8e0bf97382e314842d3d63fee8bb04ca148d3c",
+        "paintBoard": "boards/action-sampled-board.json",
+        "paintBoardSha256": "17157701605f8be827f0274deb3e2d5e85fdd9877b54789079ee15ee4f23476a"
+      }
+    },
+    {
+      "name": "profile-back-tilt-redraw",
+      "reference": "ref-15",
+      "prompt": "Draw a complete original tall manga cover. Use the authored placement guide for the rear three-quarter figure, raised head, tapering coat and partially clipped book. Use the small material reference board for paint.\n\nUse a 1056 × 1824 design canvas (width × height).\n\nFocal read: the adult harbor registrar looking upward and backward from the high right corner, with the diagonal coat and a low red ledger\n\nMoment and subject: A new adult harbor registrar with warm flax hair, dark teal cap and pale green eyes looks diagonally up-left over her shoulder. Her arms hang at different depths. She carries a low maroon ledger by its lower spine at the far right, partly outside the picture edge.\n\nValue structure: Strong near-black top text, a high pale face and hair, one broad navy-teal dress shape against large white left field, pale gloves and narrow salmon-colored lining at the lower left.\n\nLight and falloff: Cream trails along blonde hair; broad cool cyan tint over one long shoulder and hip turn. Draw one narrow pale reflection broken where the forearm bends. Same source limits bright little rim strokes to the illuminated side.\n\nFraming and depth: Head x 77%, y 17%, looking up-left. The navy cap partly blocks the upper right masthead. Wind pushes hair from the right straight across the upper third, while the dark back stretches down to near left at the bottom. White space for credits stays clear at the left and the lower right ledger is cropped by the side.\n\nColor roles: Dark Prussian blue with subdued teal fill and air-blue highlights, warm beige blonde, pale pink lining, brass pin, scarlet sleeve tab, cool white gloves.\n\nSurface behavior: Select cool diffused paint with short firm contour steps on fabric. Make a few broad gold hair ribbons without tangled tiny strands. A red leather book with one original dark gold clasp and understated edges.\n\nDrawing and finish: Thin ink at face and tapering creases. Mix short sharp reflected patches with broader satin transitions and retain paper-white negative space. Original face, costume detail, fingers and accessory shapes.\n\nImage inputs in attachment order:\nImage 1 (layout): Main pose, scale, crop, paper bays and printed title positions. These shapes are approximate planes.\nImage 2 (finish): Cloth, golden hair and pale glaze construction. Establish a new character and lighting marks.\n\nComposition from back to front. Positions are approximate shares of the full canvas from its upper-left corner.\nmasthead — left 0%, top 0%, width 100%, height 23.9%. Oversized trimmed black Didone lowercase, occupying the upper quarter beneath parts of the figure. Render exactly \"flare\".\nlining — left 0%, top 50.7%, width 48%, height 49.3%. Narrow pink lining appears at lower-left crop beneath blue.\nfar-arm — left 72%, top 33.1%, width 16%, height 52.7%. Far arm tracks right outline toward the partially cropped book.\ncoat — left 21%, top 23.4%, width 62.8%, height 76.6%. Long curved back and hips leave clean white bay on left.\nnear-sleeve — left 38.1%, top 27.9%, width 33.4%, height 49.8%. Near sleeve runs in one diagonal toward pale hand.\ncap — left 66.7%, top 3.6%, width 29.9%, height 17.7%. Plain navy cap with a new little clasp.\nhair-trail — left 6%, top 17.3%, width 75.2%, height 20.5%. Wide blonde waves sweep left across upper third, not into credits.\nhair-crown — left 62.9%, top 4.2%, width 28.1%, height 23.4%. Flax cap sides behind face.\nface — left 66.6%, top 8.1%, width 21.6%, height 18.1%. Adult face looks high left, not toward front.\nnear-glove — left 36.6%, top 75.7%, width 12.1%, height 23%. Hand trails downward near lower half.\nledger — left 80%, top 80.5%, width 20%, height 15%. Ledger held low and cropped through right edge.\nheadline — left 35%, top 0.2%, width 64%, height 5.2%. Black Japanese serif text, last フレア in red. Render exactly \"城門奇譚のフレア\".\nvolume — left 3.7%, top 39.6%, width 12.8%, height 7.5%. Circular number with fine antique-gold rule in clean white. Render exactly \"4\".\ncredits — left 0%, top 51%, width 25%, height 15%. Small stacked black credit block, separated by a hairline. Render exactly \"原作\\n城門企画\\n漫画\\n御影ハル\".\nimprint — left 68.6%, top 95.3%, width 31.4%, height 4.6%. Black uppercase narrow sans at the trim. Render exactly \"GATEWARD COMICS\".\n\nKeep the image free of shoulder-height book, forward-facing portrait, unrelated logos, unpainted blocks.",
+      "guide": {
+        "draft": "drafts/profile-back-tilt-anchors.json",
+        "sha256": "fab4946cf5bf3124f90b9f0478da2d87cff7417e92185e0fb0827a6f89d34bf7",
+        "paintBoard": "boards/profile-cross-cover-board.json"
+      }
+    },
+    {
+      "name": "profile-editorial-weight",
+      "reference": "ref-15",
+      "prompt": "Retouch only the graphic design of this original tall manga “flare” volume 4. Keep the exact already painted adult registrar, original face, cap, pushed blonde hair, posture, navy and teal coat, gloves and book, all white spaces, all edges and page trim. Make the existing large upright black lowercase serif word “flare” much heavier and larger, occupying the top quarter instead of a loose floating line. Extend it horizontally into both side trims. Make the high black ascender rise nearly to the top edge and tuck the huge black letters behind the current cap and head. Retain the exact compact heading 城門奇譚のフレア above and overlapping the top-right of that field, final フレア in scarlet. Keep the paper-white bay on the left below the high hair. Render the issue 4 as a small deep-teal full disk with white serif numeral, thin matte gold rule and charcoal outer rule, in that same left bay. Keep exactly the original left stacked Japanese roles and writer/artist names and the small GATEWARD COMICS imprint at the same sides. The task changes lettering scale and disk paint only. Do not redraw the adult figure or any existing paper-edged art, preserving face, hair, clothing, hands, palette and book exactly. Return one full vertical cover.",
+      "before": "profile-back-tilt-redraw.png",
+      "editRegions": [
+        [
+          0,
+          0,
+          1,
+          0.27
+        ],
+        [
+          0.015,
+          0.345,
+          0.23,
+          0.143
+        ]
+      ]
+    },
+    {
+      "name": "action-chain-depth",
+      "reference": "ref-08",
+      "prompt": "Retouch only the lower steel chain of this complete original tall “flare” volume 1. Leave every hand, face, head, sleeve, coat and boot shape, title, credits, red issue medal, GATEWARD COMICS, page and all color exactly intact. Keep the existing original chain arc behind the waist and preserve all white paper openings. The lower arc currently passes beneath the blue skirt and adjacent boot. Bring just two of those original large blue-silver oval links forward over the trailing blue fabric in the open space left of its vermilion panel seam; connect them coherently to the existing rearward chain at both ends. The forward link edges have a light cool-gray glint and a thin high-contrast dark strip. A tiny cast contact shadow sits on the cloth immediately behind the two links. Keep generous real open holes, a fresh independent paint pattern and clear dimensional overlaps. Do not cover the boot, outline, printed names or corner imprint or add further objects. The actual lower leg and hip silhouette, tilt and trim remain the same. Output the complete intact original tall cover.",
+      "before": "action-diagonal-anchored.png",
+      "editRegions": [
+        [
+          0,
+          0.65,
+          0.68,
+          0.35
+        ]
+      ]
+    },
+    {
+      "name": "profile-cool-sleeve",
+      "reference": "ref-15",
+      "prompt": "Retouch only the long near sleeve of this original “flare” volume 4. Preserve the exact adult registrar, lifted face looking back, navy cap, swept blonde hair, long coat outline, tilted waist, low maroon book at the right and its hand, exact lettering and green volume badge, all white space and page crop. Keep the entire page besides sleeve light and trim as it is. Turn the outside of the curved sleeve through broad dark Prussian-blue with one slim silvery sky-blue reflection on a firm diagonal from the high shoulder down into the lower forearm. Its highlight breaks once at an elbow crease and tapers toward the short dark cuff; paint a restrained red-brown fabric seam just above the pale glove. Let drowned teal and blue-gray between the large dark planes and the bright small sleeve patch remain smooth and soft, with subtle local pigment contours. This cool bold stripe is integrated with the coat fabric, not metallic armor. Do not alter any contour position or face, paper or existing publication graphics. Return an intact vertical manga cover.",
+      "before": "profile-low-ledger.png",
+      "editRegions": [
+        [
+          0.02,
+          0.26,
+          0.61,
+          0.67
+        ]
+      ]
+    },
+    {
+      "name": "profile-ledger-final-sleeve",
+      "reference": "ref-15",
+      "prompt": "On this already finished original “flare” volume 4, retouch only the painted cloth on the near arm and the small cuff edge. Preserve every existing line of the original woman, her original cap, lifted eyes, hair, glove and low ledger, pose, all silhouettes, paper, head overlapping the strong black masthead, exact typography and teal seal, page crop and all other painting. Give the sleeve a single clear long pale silver blue cloth band from high near shoulder to lower cuff, tracking the outside of the existing ink and considering foreshortening. It stays a continuous stripe with two clean changes of width where the arm bends, using firm edges on the lit side and a diffuse teal shadow side. It should feel like deliberate graphic paint in the existing navy garment, with a narrow white cool edge at the highest pressure of light and a darker shadow plane just beyond it. Restore only a slim dark vermilion cuff band above the hanging white glove. Keep main dark navy and teal mass and all its original silhouette. The new paint must stay inside the existing sleeve, with no coat cut changes, no new words, no changes to the face. Return the whole original tall manga cover.",
+      "before": "profile-editorial-weight.png",
+      "editRegions": [
+        [
+          0.25,
+          0.28,
+          0.47,
+          0.62
+        ]
+      ]
+    },
+    {
+      "name": "action-panel-visible-palm",
+      "reference": "ref-08",
+      "prompt": "Make one small drawing correction to the extended forearm of this complete original Japanese manga “flare” volume 1. Preserve the exact adult courier's face, the strong angled pose of her waist, shoulders, deep navy skirt panels and crisp red edges, original hand-painted cyan and rose transitions, chain arcs, capless hair, exact type, numbered issue badge, credit wordmarks and white margins. The bare arm sweeps left from her existing rounded shoulder, and its palm is now completely outside the picture. Shorten the projection just enough to show a coherent wrist and most of one outspread lifted palm in the extreme left 15 percent of the cover, with just the longest fingertips cropped through the actual left edge. Five countable anatomically relaxed fingers, drawn as one continuous silhouette, splayed and separated without strange joints. The palm angles slightly out toward camera and sideways left, continuing the source direction of the drawn arm at its current slope and y position. Hold the shadow across the underside in a broad coherent pale rose plane. Keep the original pale arm contour back at its existing shoulder, crisp ink and fine tapered detail. Keep every other illustrated region and page edge exactly. Do not edit the existing title and chain. Output the whole intact tall cover.",
+      "before": "action-panel-full.png",
+      "editRegions": [
+        [
+          0,
+          0.286,
+          0.34,
+          0.23
+        ]
+      ]
+    }
+  ]
+}

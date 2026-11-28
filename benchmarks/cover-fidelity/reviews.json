@@ -2,13 +2,13 @@
   "requested": 10,
   "reviews": [
     {
-      "candidate": "action-tool-plate.png",
+      "candidate": "action-panel-full.png",
       "origin": "new-render",
-      "variant": "compiled draft with a placement guide and local material board",
+      "variant": "new composition using an authored placement plate and paint board",
       "references": [
         "ref-08"
       ],
-      "reviewer": "Independent action placement reviewer",
+      "reviewer": "Independent paint board reviewer",
       "method": "independent-visual",
       "scales": {
         "thumbnail": true,
@@ -16,36 +16,37 @@
       },
       "axes": {
         "layout": {
-          "score": 14,
-          "evidence": "Arm and head gesture are close. Missing chains leave a large white gap at right and lower trim."
+          "score": 18,
+          "evidence": "High face, near-horizontal arm, tilted jacket and wide skirt place the major dark and light areas close to the reference. The open palm is out of frame."
         },
         "values": {
-          "score": 17,
-          "evidence": "Midnight blue, cyan, pink underlight, gold and pale skin recover reference values."
+          "score": 18,
+          "evidence": "Strong copper-gold and cyan-violet fabric lighting and pale pink side break recover the source palette."
         },
         "drawing": {
           "score": 18,
-          "evidence": "Hands, eyes, hair and gold braid show finer variable line. Strands and jacket are longer."
+          "evidence": "Independent hair, lips, shoulder, belt, boot and chain crossovers are coherently drawn. Finer flyaway ink than the source."
         },
         "material": {
-          "score": 16,
-          "evidence": "Several differentiated materials read. Directional brush texture is stronger than the source gradients."
+          "score": 18,
+          "evidence": "Polished cylindrical links and broad fabric paint with crisp fold edges preserve the source-like light."
         },
         "typography": {
           "score": 17,
-          "evidence": "Huge uppercase and lowercase weight and small Japanese credit stack read close. Badge rings and imprint differ."
+          "evidence": "Oversized serif and black-red heading align. Plain pale volume ring gives less graphic weight than the source's colored medallion."
         }
       },
       "quality": {
-        "score": 91,
-        "evidence": "Independent illustration assessment at thumbnail and native detail."
+        "score": 92,
+        "evidence": "Standalone figure clarity, drawing and finish assessed separately in whole-page and detail views."
       },
       "type": {
-        "score": 92,
-        "evidence": "Manga cover typography and volume hierarchy are recognizable."
+        "score": 95,
+        "evidence": "Complete editorial manga-cover type rated separately at thumbnail and detail scale."
       },
-      "nextCorrection": "Restore blue-silver chain runs around the left, lower and right edges without changing the figure.",
-      "sha256": "321ac57edce74cd8983af7ee481508e3c0708bb1382a304e3cb21a72c782aad1"
+      "nextCorrection": "Bring the open splayed hand partially into frame at the left trim.",
+      "originNote": "Native crop review found distinct fringe, belt, arm shadow and chain geometry. Printed credit marks and volume graphics also differ.",
+      "sha256": "89b909855e95af1a4d055ebf0ec4d7c648c1aebcf7178b2a3f9c1f72bce20278"
     },
     {
       "candidate": "throne-ink-knee-light.png",
@@ -95,13 +96,13 @@
       "sha256": "31e958d02360b11a9e02841edfeeacc6699bbd3ec648c3f43ac9d5629b3eefae"
     },
     {
-      "candidate": "profile-coat-softening.png",
+      "candidate": "profile-editorial-weight.png",
       "origin": "generated-retouch",
-      "variant": "local coat paint edit of independently redrawn profile cover",
+      "variant": "pose or finish edit of original generated artwork",
       "references": [
         "ref-15"
       ],
-      "reviewer": "Independent final polish reviewer",
+      "reviewer": "Independent profile finish reviewer",
       "method": "independent-visual",
       "scales": {
         "thumbnail": true,
@@ -109,36 +110,36 @@
       },
       "axes": {
         "layout": {
-          "score": 16,
-          "evidence": "Upper-right head and left paper and credit bays hold, with a higher book and broader coat."
+          "score": 18,
+          "evidence": "High upward head, long coat, clear paper bay and low clipped book align better with the reference. Tall black type nests behind cap."
         },
         "values": {
-          "score": 17,
-          "evidence": "Deep navy values and cool fold lights restore the intended restrained palette."
+          "score": 16,
+          "evidence": "Dark teal and pale rose overlap well. Light blonde hair and pastel face remain brighter than source."
         },
         "drawing": {
-          "score": 16,
-          "evidence": "Retains independent hair, book, face, coat seams and glove drawing."
+          "score": 17,
+          "evidence": "Distinct upturned face, peaked cap, suspended glove and single-clasp book are clear. Source uses tighter garment edges."
         },
         "material": {
           "score": 17,
-          "evidence": "Smoother satin approaches the reference. Some blues are airbrushed where the reference has short fold-led breaks."
+          "evidence": "Polished broad folds, thin blue edge and cooler faceted highlights are readable, missing a long pale sleeve stripe."
         },
         "typography": {
-          "score": 18,
-          "evidence": "Lowercase masthead overlap, red Japanese accent and left label order align; frame and imprint detail differ."
+          "score": 17,
+          "evidence": "Heavier cropped masthead and filled teal/gold medal restore title and lower graphic weight."
         }
       },
       "quality": {
         "score": 90,
-        "evidence": "Standalone clarity, drawing and finish assessed independently at both visual scales."
+        "evidence": "Standalone figure clarity, drawing and finish assessed separately in whole-page and detail views."
       },
       "type": {
-        "score": 90,
-        "evidence": "Editorial hierarchy, illustration and recurring manga cover graphics assessed independently."
+        "score": 95,
+        "evidence": "Complete editorial manga-cover type rated separately at thumbnail and detail scale."
       },
-      "nextCorrection": "Break the long sleeve highlights into small shapes ending at actual seams and wrinkles.",
-      "sha256": "b1e7ea9c84ae13245989c9cdf7ffcfce9e21b2f10db3290b502cff4be8d9e88d"
+      "nextCorrection": "Widen the sleeve edge to a continuous pale blue stripe and carry the coral trim around the full cuff.",
+      "sha256": "75ac798a280ef35ed3a94cef0177540bada7057709d2ccac1eea3762c65e8e5f"
     },
     {
       "candidate": "reach-tool-plate.png",
