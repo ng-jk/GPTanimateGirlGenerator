@@ -1,0 +1,112 @@
+{
+  "mode": "generate",
+  "canvas": {
+    "width": 953,
+    "height": 1651
+  },
+  "brief": "Calculate a placement proof for the requested print regions and overlaps.",
+  "focal": "The original action remains clean and the credits land on the painted fold.",
+  "decisions": {
+    "moment": "Preserve the original pose, silhouettes and artwork while retouching the selected editorial elements.",
+    "values": "Use strong black title and dark lines, controlled warm red, ivory print accents, and clear hierarchy.",
+    "light": "Maintain original illustration lighting. Only graphic accents change the overprinted lettering and seals.",
+    "space": "Move the entire right stack down until it overlaps the deep cobalt skirt at right near x 82% and y 72%, with a tiny margin inside the right trim. Erase the prior floating copy in open white. Keep the badge and title fixed.",
+    "color": "Keep the candidate's original palette. Choose near-black and warm-red editorial inks, relying on controlled pale value for visibility.",
+    "material": "Flat printed editorial type over opaque original art. Letterforms precise and sharp, with a restrained halo when a dark material needs separation.",
+    "finish": "Preserve the exact untouched type, all drawing and complete cover crop around the requested local change."
+  },
+  "layout": [
+    {
+      "id": "cloth-contact-area",
+      "kind": "object",
+      "box": [
+        0.75,
+        0.65,
+        0.25,
+        0.22
+      ],
+      "z": 1,
+      "description": "Existing blue fold under the relocated credit.",
+      "guide": {
+        "fill": "#233654",
+        "shape": "polygon",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.5,
+            0.11
+          ],
+          [
+            1,
+            0.4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.2,
+            0.94
+          ],
+          [
+            0,
+            0.65
+          ]
+        ]
+      }
+    },
+    {
+      "id": "credit-first",
+      "kind": "text",
+      "box": [
+        0.747,
+        0.69,
+        0.246,
+        0.06
+      ],
+      "text": "原作\n城門企画",
+      "align": "right",
+      "z": 2,
+      "description": "Tight pale backing proof for first role and credit.",
+      "guide": {
+        "fill": "#F2E8DB"
+      }
+    },
+    {
+      "id": "credit-second",
+      "kind": "text",
+      "box": [
+        0.747,
+        0.747,
+        0.246,
+        0.063
+      ],
+      "text": "漫画\n御影ハル",
+      "align": "right",
+      "z": 2,
+      "description": "Tight pale backing proof for second role and credit.",
+      "guide": {
+        "fill": "#F2E8DB"
+      }
+    },
+    {
+      "id": "accent",
+      "kind": "text",
+      "box": [
+        0.227,
+        0.962,
+        0.046,
+        0.026
+      ],
+      "text": "+",
+      "z": 3,
+      "description": "Small red publisher accent.",
+      "guide": {
+        "fill": "#CD1735"
+      }
+    }
+  ]
+}

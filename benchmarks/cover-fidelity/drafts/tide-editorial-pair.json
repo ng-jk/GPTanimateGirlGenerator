@@ -1,0 +1,39 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 940,
+    "height": 1673
+  },
+  "brief": "Edit only the existing issue seal and publisher imprint on this complete original royal-blue manga cover.",
+  "focal": "A compact muted-red volume mark and a publisher label printed at the left bleed.",
+  "decisions": {
+    "moment": "Preserve the original pose, silhouettes and artwork while retouching the selected editorial elements.",
+    "values": "Use strong black title and dark lines, controlled warm red, ivory print accents, and clear hierarchy.",
+    "light": "Maintain original illustration lighting. Only graphic accents change the overprinted lettering and seals.",
+    "space": "The small volume medallion stays in the upper left paper band around 10% from left and 28% down. The small imprint moves from lower right to lower left, immediately above the trim and partially over the nearby blue field. Close the old right imprint with the existing clean art and paper.",
+    "color": "Keep the candidate's original palette. Choose near-black and warm-red editorial inks, relying on controlled pale value for visibility.",
+    "material": "Flat printed editorial type over opaque original art. Letterforms precise and sharp, with a restrained halo when a dark material needs separation.",
+    "finish": "Preserve the exact untouched type, all drawing and complete cover crop around the requested local change."
+  },
+  "change": [
+    "Use a lightly muted oxblood rose circular field reading 3 in ivory, with a slim parchment inner ring and a cool olive slate outer ring. Reduce the circle's diameter by about one sixth. Preserve circular shape.",
+    "Relocate the exact GATEWARD COMICS word to the lower-left corner. Use narrow black capitals with a fine white halo where they meet coat blue and one tiny red plus at the end. Make only one publisher label on the full page."
+  ],
+  "preserve": [
+    "Original adult courier, teal eyes, hair, chains, rose face, sleeves, hands, coat, thigh, masthead, black-red Japanese title, creator credits, white page, and portrait crop."
+  ],
+  "references": [
+    {
+      "id": "artwork",
+      "file": "../generated-inputs/tide-rounded-cloth.png",
+      "role": "target",
+      "use": "Use the original generated cover as the sole edit target. Preserve all existing image content outside the listed print changes."
+    },
+    {
+      "id": "proof",
+      "file": "tide-editorial-proof.png",
+      "role": "layout",
+      "use": "A rough print placement proof showing the scale, approximate boundaries and layering of only the edited editorial elements. Use the given exact text and editorial weight. The surrounding blank page on this proof leaves the corresponding artwork in Image 1 alone."
+    }
+  ]
+}

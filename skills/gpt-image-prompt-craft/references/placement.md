@@ -21,6 +21,12 @@ Use a few separate polygons for the wrist, palm, leading fingers and any curled 
 
 Compile the control with `--without-reference` and compare both outputs. A guide helped the two-direction glove by showing which tips protrude and which knuckles overlap. Prose gave a more natural oblique palm and unequal finger bends in other tests. Check the returned aspect ratio first. If it changed materially, assess the cover framing visually before trying a pixel comparison.
 
+## Placement proofs for cover type
+
+Use a proof when oversized type needs to crop or interleave with a subject, or when credits must move onto a painted surface. Put the text in two or three distinct regions and show just the nearby art shape that controls occlusion. Use `z` to place type behind hair or in front of cloth. Give the exact wording, desired font weight and where the foreground interrupts the letters in the edit draft. The proof font is a placeholder.
+
+Inspect the entire cover after moving the text. For on-art credits, check that the original copy was removed, each rule groups the right lines, and any pale halo is thin enough to reveal the fabric under it. Use the prose control to check whether the proof pushed the model toward its placeholder font or excessive backing.
+
 ```shell
 node scripts/craft.mjs plate examples/placement-cover.json --out placement.png
 ```

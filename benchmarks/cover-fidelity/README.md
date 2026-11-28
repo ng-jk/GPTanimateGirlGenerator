@@ -206,6 +206,18 @@ Three matched pairs used one compiled draft each. The guide variant added a sche
 
 The leap guide also scored 82 in a second blind review. In those two comparisons its predecessor scored 77 and 80. The guided glove earned 91 and 90 for illustration and 95 and 93 for cover type, so it replaced the earlier leap. The darker skirt repaint preserved the glove but lost fold relief. On the action cover, changing the issue disc from white to red improved the graphic hierarchy in the follow-up comparison. It earned 88 for illustration. [Exact prompts](hand-gesture-experiments.json) · [Edit measurements and aspect ratios](hand-gesture-drift.json) · [158 trials and 138 blind rechecks](trials.json)
 
+## Editorial placement proofs
+
+Three matched pairs tested type and graphic changes with and without an authored proof. The original artwork stayed the edit target. The proof showed the scale and placement of the requested print elements.
+
+| Cover | Prose style /100 | Proof style /100 | Visual result |
+| --- | ---: | ---: | --- |
+| Blade masthead | 88 | 90 | Full-width wine-black type sat behind more pink locks with the proof. Illustration scored 87 in that comparison. |
+| Tide badge and publisher | 88 | 85 | Prose gave a stronger serif numeral and left-side imprint. Its aspect ratio widened 8.92%, and the matched pixel comparison was unavailable. |
+| Leap credits | 77 | 79 | The proof integrated the stack into the skirt with softer backing. The block still sat well below the reference credits. |
+
+On the blade, the motion-through-title repaint scored 88 for style and 90 for illustration. A separate review gave it 84 and 87. Both saw stronger title overlap, with the broad lower armor and faint rear blade still reducing fidelity. On the tide cover, restoring a serif numeral and low-left imprint changed 0.28% of pixels outside the planned edits. The tall version received illustration scores of 90 and 88. The softer leap credit treatment improved the local typography in its follow-up comparison, with illustration at 88 and cover type at 86. The shortlist remains at 85.7 for style. [Exact prompts](editorial-proof-experiments.json) · [Edit measurements](editorial-proof-drift.json) · [168 trials and 154 blind rechecks](trials.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
