@@ -167,6 +167,36 @@ test('reference board keeps selected crop colors and row-major order', async (t)
   assert.match(malformed.stderr, /normalized region/);
 });
 
+test('matched details compare different positions and produce one reference-render row per pair', async (t) => {
+  const folder = await directory(t);
+  const candidate = join(folder, 'render.png');
+  const reference = join(folder, 'source.png');
+  const spec = join(folder, 'regions.json');
+  const sheet = join(folder, 'details.png');
+  const blocks = Buffer.from([0, 0, 0, 0, 0, 0, 255, 255, 255, 255, 255, 255]);
+  for (const file of [candidate, reference]) {
+    await sharp(blocks, { raw: { width: 4, height: 1, channels: 3 } }).png().toFile(file);
+  }
+  const regions = [
+    { label: 'Sleeve', candidate: [0, 0, .5, 1], reference: [.5, 0, .5, 1] },
+    { label: 'Collar', candidate: [.5, 0, .5, 1], reference: [0, 0, .5, 1] },
+  ];
+  await writeFile(spec, JSON.stringify({ regions }));
+  const result = cli('regions', candidate, reference, spec, '--sheet', sheet);
+  assert.equal(result.status, 0, result.stderr);
+  const report = JSON.parse(result.stdout);
+  assert.deepEqual(report.regions.map((region) => region.label), ['Sleeve', 'Collar']);
+  assert.deepEqual(report.regions.map((region) => region.features.meanLuma.delta), [-1, 1]);
+  assert.equal((await sharp(sheet).metadata()).height, 994);
+  const collision = cli('regions', candidate, reference, spec, '--out', reference);
+  assert.equal(collision.status, 1);
+  assert.match(collision.stderr, /distinct new paths/);
+  await writeFile(spec, JSON.stringify({ regions: [...regions, regions[0]] }));
+  const invalid = cli('regions', candidate, reference, spec);
+  assert.equal(invalid.status, 1);
+  assert.match(invalid.stderr, /unique label/);
+});
+
 
 test('placement guide follows authored silhouettes and z order', async (t) => {
   const folder = await directory(t);

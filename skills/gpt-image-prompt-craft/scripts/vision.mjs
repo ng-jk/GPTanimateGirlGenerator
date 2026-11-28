@@ -25,7 +25,10 @@ function pixelBox(box, width, height) {
 }
 
 export async function inspect(file, region) {
-  const source = await rawImage(file);
+  return inspectSource(file, await rawImage(file), region);
+}
+
+async function inspectSource(file, source, region) {
   const box = region ? pixelBox(region, source.width, source.height) : null;
   let view = sharp(source.data, { raw: source });
   if (box) view = view.extract(box);
@@ -146,6 +149,10 @@ export async function compare(candidatePath, referencePaths, { region, refRegion
     throw new Error('Supply one --ref-region for each reference or use the same --region.');
   }
   for (const [i, file] of referencePaths.entries()) references.push(await inspect(file, refRegions?.[i] ?? region));
+  return compareMeasurements(candidate, references);
+}
+
+function compareMeasurements(candidate, references) {
   const features = Object.fromEntries(Object.entries(candidate.measures).map(([key, observed]) => {
     const values = references.map((report) => report.measures[key]);
     const min = Math.min(...values);
@@ -170,6 +177,40 @@ export async function compare(candidatePath, referencePaths, { region, refRegion
     lumaDeltaGrid,
     hints,
   };
+}
+
+export async function compareRegions(candidate, reference, spec, sheet) {
+  const { regions } = spec ?? {};
+  if (!Array.isArray(regions) || regions.length < 1 || regions.length > 4) {
+    throw new Error('A region comparison needs 1–4 matching detail pairs.');
+  }
+  const labels = new Set();
+  for (const region of regions) {
+    const label = typeof region?.label === 'string' ? region.label.trim() : '';
+    if (!label || label.length > 40 || labels.has(label) || !validBox(region.candidate) || !validBox(region.reference)) {
+      throw new Error('Each pair needs a unique label of at most 40 characters and two normalized boxes.');
+    }
+    labels.add(label);
+  }
+  const [candidateSource, referenceSource] = await Promise.all([rawImage(candidate), rawImage(reference)]);
+  const pairs = [];
+  for (const region of regions) {
+    const candidateReport = await inspectSource(candidate, candidateSource, region.candidate);
+    const referenceReport = await inspectSource(reference, referenceSource, region.reference);
+    const { features, hints } = compareMeasurements(candidateReport, [referenceReport]);
+    pairs.push({
+      label: region.label.trim(), candidate: region.candidate, reference: region.reference, features, hints,
+    });
+  }
+  if (sheet) {
+    await referenceBoard({
+      tiles: pairs.flatMap((pair) => [
+        { file: reference, region: pair.reference, label: 'Source · ' + pair.label },
+        { file: candidate, region: pair.candidate, label: 'Render: ' + pair.label },
+      ]),
+    }, '.', sheet);
+  }
+  return { candidate, reference, evidence: 'Measurements locate visible differences for inspection. They are not style scores.', regions: pairs };
 }
 
 export async function crop(file, output, { region, grid = 3, overlap = .12 } = {}) {

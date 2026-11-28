@@ -31,3 +31,11 @@ When a batch requires new art, use `"originPolicy": "new-artwork"` in the gate f
 Name the defect, the smallest area that demonstrates it, and which decision caused it. Amend one text slot via `apply` or specify a local target in edit mode. Keep comparison conditions stable. For a whole-composition mismatch, compare a separately tracked layout revision. For a series, test distinct composition families before spending attempts on the full batch. Repeat with fresh assessment as necessary. If a test falls short, retain its actual score and next correction.
 
 `probe` and `verify` sample oriented images in sRGB at 640 pixels on the long side. Alpha is viewed over white. Values are approximate displayed-image luma. Dark and midtone cutoffs are 0.15 and 0.75. Near-white tests both luma and chroma, and edge counts use adjacent samples. The 6×6 map visualizes position-wise brightness differences against the median across supplied references. Use `--region` for the candidate and repeat `--ref-region` once per reference when the matching detail lies elsewhere in the frame. These are diagnostics and cannot certify a style score.
+
+Use `regions` to repeat up to four named detail comparisons in one run. Give each pair separate normalized `[left, top, width, height]` boxes so the crops show comparable forms or materials. The optional sheet places the source on the left and the render on the right. Read shifts in luma, saturation and edge counts alongside the actual paint. A higher edge count can come from finer drawing, new ornament, or a crop whose margins cut through another detail.
+
+```shell
+node scripts/craft.mjs regions render.png reference.png examples/matched-regions.json --sheet details.png --out details.json
+```
+
+Replace the boxes in the [matched region example](../examples/matched-regions.json) before using it. Reuse a candidate box across revisions only while the underlying drawing remains registered.
