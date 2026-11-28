@@ -1,0 +1,140 @@
+{
+  "tool": "Codex built-in GPT Image",
+  "method": "Separate hand, face and two-blade placement from local material and editorial edits. The paint crop boards contain localized highlights, not complete reference faces. The planned bounds are for drift diagnostics.",
+  "trials": [
+    {
+      "name": "reach-head-overlap",
+      "reference": "ref-13",
+      "prompt": "Make a narrow pose-and-scale correction in the upper figure of this complete original tall “flare” volume 6. Keep exactly the same original adult cartographer, her coral copper hair and face, expression, fine red-brown eyes, forward foreshortened open left hand and wide warm brass cuff, other arm holding a small item, uniform, steel chains, dark blue and cyan skirt, masthead, issue seal, title, initials, credit words and imprint. Raise the head, neck and compact hair silhouette about five percent of the picture height relative to the fixed front hand, moving the eye line visibly above the raised right wrist. Let the original copper top knot and swept strands overlap the huge black masthead. Keep exact features, face proportions and gaze, with a natural curved visible line from neck into her shoulder. Control the spread of the raised hair above the existing forehead so the printed black shapes remain legible. Slightly enlarge the face no more than eight percent to rebalance face and hand focal points, preserving the current head tilt. The hand nearest the left edge and all paper and original drawing outside this head-and-shoulder fix stay identical. One intact whole vertical cover.",
+      "before": "reach-tool-plate.png",
+      "editRegions": [
+        [
+          0.05,
+          0,
+          0.69,
+          0.53
+        ]
+      ]
+    },
+    {
+      "name": "blade-title-band",
+      "reference": "ref-19",
+      "prompt": "Retouch only the heading and black masthead in the top quarter of this already finished original tall Japanese manga cover “flare” volume 10. Keep the exact independently painted adult warden, lowered eye line and profile with short pink-lavender hair, two coherent crossing curved silver blades, arm and shoulder, angular front shield, dark royal blue and red uniform, bottom page trim, every credit and numbered badge untouched. Restore the word “flare” as an oversized upright black Didone lowercase field within the existing top quarter. Extend heavy black letters across both side trims and behind the existing pink and blue figure shapes. The high black ascender almost reaches the page edge and the largest black letter forms are visible clear of the existing hair. Keep the exact small black-and-red heading 城門奇譚のフレア, final フレア scarlet. Both printed text layers belong behind any foreground art. Keep the existing motion shape but make the faint blank areas at top-right a little lighter paper so black is crisp, without moving or repainting any actual illustrated contours. No extra text or different wording. Preserve all lower zones as they are. Return one full original manga cover.",
+      "before": "blade-tool-plate.png",
+      "editRegions": [
+        [
+          0,
+          0,
+          1,
+          0.275
+        ]
+      ]
+    },
+    {
+      "name": "reach-hand-face-redraw",
+      "reference": "ref-13",
+      "prompt": "Draw an original tall Japanese fantasy manga cover. The authored placement and foreground depth plate controls face, hand and pose arrangement. The cropped material sheet controls hand-painted color transitions only.\n\nUse a 1056 × 1824 design canvas (width × height).\n\nFocal read: a high copper-haired adult cartographer and the large foreshortened open near hand at the left front\n\nMoment and subject: An original adult copper-haired cartographer in a dark navy-blue field coat with scarlet piping suddenly reaches out toward the viewer with a splayed bare left hand and a large warm brass cuff. Her right fist loosely grips a small wooden survey peg behind her shoulder. She is independently drawn with a high short fan ponytail, downturned copper bangs and a direct tense rose gaze.\n\nValue structure: White open side pockets, huge black upper word and major navy-blue middle and bottom field. One softly warm pale protruding hand, a pale higher face and well-defined bright shapes on blue teal torso and waist. Muted gold remains local.\n\nLight and falloff: Sharp cyan-white ribbon where garment turns; copper hair shows slightly irregular pink and gold glints. Cool gray-rose shading frames separate forearm and finger planes. Coat reaches softly blended blue edges and firm seams in deep navy.\n\nFraming and depth: Place face center x 45%, y 33% and coral hair high, interrupting the title. Her near hand starts near x 0 and fills left lower foreground between y 45% and 82%, visibly closer than face. The second shoulder and wrist reach high toward the right side of the printed page. Steel chain goes behind torso and emerges at left and right in white paper. One broad blue skirt silhouette and strong teal belt reach bottom trim.\n\nColor roles: Ink black and white, cobalt and dark blue, scarlet trim, vivid coral copper hair, pale warm skin, sky teal and restrained warm gold. Filled deep teal issue disc.\n\nSurface behavior: Soft opaque oil-like paint modeled in smooth turned cloth and crisp ink contours. Limited brushed gold and rounded highlights on cuff. Coat has broad cool satin planes, not narrow flickers.\n\nDrawing and finish: Clean skin contour with one weighted ink edge at the hand facing away, selective thin lines, big groups of short hair highlights and fine taper at eyes, absolutely original face, glove-free hand, steel links and costume details.\n\nImage inputs in attachment order:\nImage 1 (layout): Anchors a high face and near cropped hand, far arm, large bottom blue field and black title.\nImage 2 (finish): Cropped paint and light for warm hair, skin, cobalt and brass. Draw original expression and all shapes.\n\nComposition from back to front. Positions are approximate shares of the full canvas from its upper-left corner.\nmasthead — left 0%, top 0%, width 100%, height 24.1%. Huge upright black Didone lowercase word, reaching both trimmed edges behind the main subject. Render exactly \"flare\".\ncoat — left 9.5%, top 31.8%, width 84.4%, height 68.2%. Dark blue fitted torso turns into wider navy skirt that reaches lower and side trim.\nright-arm — left 55%, top 22.4%, width 43.3%, height 24.9%. Far arm lifts behind the figure's shoulder toward the upper-right edge.\nred-seam — left 44.8%, top 36.9%, width 31.3%, height 48.9%. Broad muted scarlet piping along turned torso and lower blue panel.\nbelt — left 20.7%, top 65.8%, width 79.3%, height 13.4%. Large cyan cloth belt makes a coherent wide diagonal across lower blue mass.\nhair — left 18.8%, top 4.3%, width 47.9%, height 37.6%. Copper swept fan and original bangs overlap black masthead behind.\nface — left 28%, top 21.2%, width 33%, height 25.3%. Compact high face with a clear direct rose-eyed gaze.\nbrass-cuff — left 4%, top 64.1%, width 28.5%, height 10.4%. Large warm brass cuff sits just behind raised palm.\nclose-palm — left 0%, top 42.1%, width 38.3%, height 38.5%. Front palm and tapering finger group enter the left half, far from the face in depth.\nheadline — left 36%, top 0%, width 64%, height 5.5%. Small formal black Japanese title at top right, final フレア in saturated red. Render exactly \"城門奇譚のフレア\".\nnumber — left 80%, top 56%, width 16.6%, height 8.8%. Solid real dark jewel-tone disc behind white issue numeral, thin dark and warm-gold rings. Render exactly \"6\".\ncredits — left 75.7%, top 38.9%, width 23.5%, height 14.8%. Neat compact black vertical stack of credits with fine rule between the two roles. Render exactly \"原作\\n城門企画\\n漫画\\n御影ハル\".\nimprint — left 0.8%, top 95%, width 32%, height 4.7%. Tiny bold narrow uppercase black publisher at lower left. Render exactly \"GATEWARD COMICS\".\n\nKeep the image free of actual source face or ornament, placeholder blocks, incomplete text, walk-back pose, extra fingers.",
+      "guide": {
+        "draft": "drafts/reach-hand-face-anchors.json",
+        "sha256": "e2d34c62358a48b2604aae27723b70d0944a441bce6cf6a5c28e47ed3178a6ce",
+        "paintBoard": "boards/reach-isolated-paint.json",
+        "paintBoardSha256": "ad8194ee5fe4956190bce7eec57fe9283bf68ecd4b75b4a9a9e7f5c80c2777c0"
+      }
+    },
+    {
+      "name": "blade-crossing-redraw",
+      "reference": "ref-19",
+      "prompt": "Draw one original tall Japanese fantasy manga cover. Match the depth and readable crossing of the two silver blades using the authored placement diagram. Use the second board for smooth silver and blue paint, with fully independent new drawing and identity.\n\nUse a 1056 × 1824 design canvas (width × height).\n\nFocal read: a high pink-haired adult steel warden, extending a front silver blade across a distinct farther blade and a blue-silver foreground shield\n\nMoment and subject: An original adult blade warden with short swept rose-blond hair, an uneven little silver pin and vivid iris-red gaze leans forward and downward. Her front armored arm thrusts its own arched clean-edged blade from the extreme left toward the right center foreground. A second curved sword from her farther right hand points down-left and visibly passes behind the front blade. A pale faceted shield protects the lower torso.\n\nValue structure: Large black display title over white paper and a confined edge of pink hair movement. Warm pale face above deep cobalt, cool blue and white blades around the middle crossing, broader slate and pale-blue foreground planes and narrow dark outline.\n\nLight and falloff: Soft hazy pink across hair and cool white on two angled front metal planes. Tint just sharp blade edges for clean steel contrast. Keep position and mirror-like character of gold highlights local.\n\nFraming and depth: Main face x 61%, y 28%. Left pommel enters within x 5%, y 35% and the front blade arcs down-right to the right trim around y 68%. Farther steel moves from y 55% on the right down toward the left lower field. Place the crossing just right of center at mid-height. Preserve a clear separate shield face under the diagonal blade, angular and reaching lower margin.\n\nColor roles: Paper white, black and scarlet, dusty softly lit pink hair, deep indigo coat, saturated red trim, ochre arm and thigh ornaments, bright cool silver, pale glowing cobalt and slate shield.\n\nSurface behavior: Smooth painted metallic reflections with one thin dark edge. Shield mixes quiet pale blue satin planes and one abrupt white bounce. Coat has broad muted cobalt transitions and sharp contact lines.\n\nDrawing and finish: Fine intentional ink at face and hand joints with broad softly painted shaped light, no scratchy brush grain. Original eye, bangs, hand guards and shield design. More white paper above the upper arc.\n\nImage inputs in attachment order:\nImage 1 (layout): Defines high face, wide title, near and far blade directions and explicit crossing order, and lower shield.\nImage 2 (finish): Cropped pink hair light, navy fold, blade silver and shield plane color. Do not trace the source objects or marks.\n\nComposition from back to front. Positions are approximate shares of the full canvas from its upper-left corner.\nmasthead — left 0%, top 0%, width 100%, height 24.1%. Huge upright black Didone lowercase word, reaching both trimmed edges behind the main subject. Render exactly \"flare\".\nbody — left 14.6%, top 22.9%, width 82.9%, height 59%. Deep blue leaning torso and full short bent shoulders; face high and forward.\nfar-arm — left 73.3%, top 26.7%, width 26.7%, height 17.1%. Far arm stretches toward right with opposing blade gesture.\nfront-arm — left 0%, top 28.7%, width 37.8%, height 15.4%. Near shoulder and thrust forearm extend toward extreme left.\nhair — left 39.1%, top 8.8%, width 50%, height 27.5%. Soft rose-blond swept hair in high right, with ample paper and black behind it.\nface — left 47%, top 18.2%, width 29.8%, height 18.6%. Original high focused adult gaze, correct forehead-to-chin tilt.\nshield — left 34.2%, top 51.8%, width 63.9%, height 48.2%. Big angular lower shield sits behind front silver blade with a readable painted face.\nfar-blade — left 23.3%, top 44.6%, width 76.7%, height 35.5%. Second blade runs down-left. Entire crossing zone remains behind near blade.\nnear-blade — left 10.3%, top 35%, width 89.7%, height 36.8%. Foreground bright silver arc sweeps down-right, clearly crossing in front.\npommel — left 3.1%, top 27.4%, width 18.2%, height 11.2%. Independent warm round-edged pommel held at near left.\nheadline — left 36%, top 0%, width 64%, height 5.5%. Small formal black Japanese title at top right, final フレア in saturated red. Render exactly \"城門奇譚のフレア\".\nnumber — left 9.2%, top 63%, width 15.5%, height 8.4%. Solid real dark jewel-tone disc behind white issue numeral, thin dark and warm-gold rings. Render exactly \"10\".\ncredits — left 2.8%, top 46.7%, width 23%, height 12.5%. Neat compact black vertical stack of credits with fine rule between the two roles. Render exactly \"原作\\n城門企画\\n漫画\\n御影ハル\".\nimprint — left 0.8%, top 95%, width 32%, height 4.7%. Tiny bold narrow uppercase black publisher at lower left. Render exactly \"GATEWARD COMICS\".\n\nKeep the image free of fused blade crossing, third blade, geometric placeholder art, traced source props or character.",
+      "guide": {
+        "draft": "drafts/blade-crossing-anchors.json",
+        "sha256": "7cb5f55954042fa11784506f95451d942a54fe0b218799bb8193fcf06e80f662",
+        "paintBoard": "boards/blade-isolated-paint.json",
+        "paintBoardSha256": "bbf4e0e152ae1ef8e19c1b4f3b8ed6571cf810d1af2b8f289a16bddc56f47a32"
+      }
+    },
+    {
+      "name": "reach-open-palm-scale",
+      "reference": "ref-13",
+      "prompt": "Retouch only the large near open hand in this existing original tall “flare” volume 6. Keep the same adult cartographer, raised head and copper hair, expression, face, title and credit words, dark belt and suit, waist, other arm, chains, volume seal, publisher name, full page and all paint elsewhere. Hold the brass cuff intact. Make the current near palm and fingertips about nine percent smaller and a little lower, keeping foreshortening and the same wrist emerging naturally from its near cuff at the lower left. The viewer sees the front of an open palm, with confident, slightly flexed fingers: the ends of the two longest fingers can meet or clip by the extreme left trim without touching the face or blocking its chin. Give a genuinely relaxed palm with continuous wrist power, correct anatomy and distinct finger joints. Warm pale pink paint stays softly blended within large shapes with clear reflected shadow on shorter sides, a few precise tapered contour breaks and restrained brass highlights. Preserve the relative positions of face and cuff, all published text and every other colored or drawn feature. Whole original tall volume illustration.",
+      "before": "reach-head-overlap.png",
+      "editRegions": [
+        [
+          0,
+          0.41,
+          0.41,
+          0.49
+        ]
+      ]
+    },
+    {
+      "name": "blade-separated-edge",
+      "reference": "ref-19",
+      "prompt": "Edit only the small central and right crossover zone of the two silver blades on this complete original tall Japanese manga “flare” volume 10. Keep exactly the existing adult warden, eyes, hair, gold and blue shoulders, bent left arm and glowing guard, head and uniform shape, shield shape and all other drawn surfaces, exact full-width black masthead, black/red header, credit stack, number and bottom imprint. Keep the bright front curved blade completely unchanged. Where the opposing farther blade comes from the right edge and dives down-left, establish one clear cool-slate shadow edge and one smoothly painted narrow white highlight. Its illuminated width is slightly larger in the small visible area next to the right trim, but it visibly disappears behind the near blade when the two objects cross. The same far blade reappears briefly below-left of the crossing as a diagonal strip in front of the pale shield, avoiding any third blade or merged blade shape. Keep both blades' existing directions and the original near blade contour exactly. The new edge and shade must have unbroken plane logic, no extended drawing outside this crossover. Preserve all original publishing and art. Single complete vertical volume cover.",
+      "before": "blade-title-band.png",
+      "editRegions": [
+        [
+          0.43,
+          0.42,
+          0.57,
+          0.37
+        ]
+      ]
+    },
+    {
+      "name": "blade-dark-spine",
+      "reference": "ref-19",
+      "prompt": "Retouch only the finish of the single foreground blade that starts at the left gold guard and sweeps through the right trim of this completed original manga “flare” volume 10. Keep the exact independent adult warden, head, hair, eyes, hands, guard, shield, opposing farther blade, masthead, all credits and letterforms, cultivar volume seal and page crop. No changes to geometry or curvature. Give the foreground blade one continuously legible narrow cool dark spine, deep inky teal-black at top, following the exact same swept edge from guard to right trim. Immediately below it retain a large clean bright white-silver cutting face, with restrained cool pale gray on its outward-facing side and a single sharp edge highlight. Separate these broad bands with an unbroken ink edge. Keep the light glint smooth and quiet, with no repeated icy facets or brush grain. Keep the rear sword's pale, narrower crossing contour distinct behind this front knife. Preserve the full rest of the illustration and all original exact print. Return the entire existing vertical cover.",
+      "before": "blade-title-band.png",
+      "editRegions": [
+        [
+          0,
+          0.31,
+          1,
+          0.46
+        ]
+      ]
+    },
+    {
+      "name": "reach-rose-gaze",
+      "reference": "ref-13",
+      "prompt": "Retouch only the eyes and tiny line of lips of this complete original tall “flare” volume 6. Keep exactly the same independently drawn adult cartographer and face identity, current forehead and jaw shape, copper hair and high fan, direction and tilt of her head, raised other arm, nearest open hand, steel and brass, exact publishing wordmarks, title, cover medal and crop. Let the originally narrow determined eyes rise to a more visibly open alert rose gaze by only subtly widening the lids and making the two rose-colored irises rounder, with a bright elliptical tiny reflected light. Retain the original face features and staid adult expression, add one very small restrained part in the lips to convey a brief intake of breath. Use selective tapered red-violet ink above lashes, fewer lower lash scratches and smooth warm shadows. The head, body, all facial ink outside eyes and lips and every other detail are preserved exactly. No extra decoration or retouching. Single whole vertical manga cover.",
+      "before": "reach-hand-face-redraw.png",
+      "editRegions": [
+        [
+          0.18,
+          0.23,
+          0.39,
+          0.27
+        ]
+      ]
+    },
+    {
+      "name": "reach-curled-fingertips",
+      "reference": "ref-13",
+      "prompt": "Make a small independently drawn hand correction on this completed original manga “flare” volume 6. Preserve the existing adult cartographer’s high copper head, literally all her original face contours and shoulder posture, brass cuff, wrist and base of the closest palm, other glove and arm, torso uniform, belt, blue skirt, chain, huge title, issue number, exact Japanese credits and bottom imprint, page and crop. Work only at the upper two protruding fingertips of the near palm on the left edge. Those two fingers flex slightly toward the viewer into short foreshortened curved tips, with two visible pale pink nail planes and one subtle shadow wrapping around each knuckle. Keep them in a confident loose reaching gesture, distinct and anatomically coherent, near their original general x and y positions. Keep the rest of the fingers and thumb visible as already drawn, without creating any additions, finger fusion, or new shape outside the original hand. Match existing fine ink and softly modeled coral reflected light. Leave everything outside the touched fingers identical. One intact original tall manga cover.",
+      "before": "reach-head-overlap.png",
+      "editRegions": [
+        [
+          0,
+          0.39,
+          0.35,
+          0.3
+        ]
+      ]
+    },
+    {
+      "name": "blade-extended-wrist",
+      "reference": "ref-19",
+      "prompt": "Make a carefully bounded pose correction to the leftward extended upper arm of this complete original tall manga “flare” volume 10. Keep the exact existing adult warden, independently drawn eye, pink hair fan and pin, brow, small focused mouth, original navy-red coat and pale angular shield, all letters, huge black masthead, badge, credit words, original crop, and the exact readable two-blade crossing at the center and lower right. Keep her right hand gripping the rear sword unchanged. Extend only her nearer left forearm asymmetrically toward the left edge, shoulder and wrist reading as one clean sweeping horizontal-to-diagonal pose. In the narrow area now filled with heavy armor give that hand a pale ivory and blue glove partially covered by its dark cuff. Retain a warm compact gold guard, now almost touching the left edge, with the gloved wrist extending through that trim. Connect this shorter guard shift smoothly into the same curved silver blade, keeping its intact crossing and existing bright edges. Keep the adult face and both swords separate and visually readable. Keep all exact printed marks, whole body silhouette below the shoulder and palette elsewhere untouched. Return one full vertical illustrated manga cover.",
+      "before": "blade-crossing-redraw.png",
+      "editRegions": [
+        [
+          0,
+          0.24,
+          0.49,
+          0.33
+        ]
+      ]
+    }
+  ]
+}

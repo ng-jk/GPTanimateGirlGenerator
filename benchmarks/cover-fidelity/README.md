@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **86.0/100** for style, with a range of **83–91/100**. Two blind reviewers gave the selected sword cover 91. The new seated commander enters the selection at 84 for style, 90 for illustration and 91 for manga-cover type. The selected records report illustration quality from 90 to 94 and manga-cover type from 91 to 97. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json)
+The ten selected new-artwork studies average **86.1/100** for style, with a range of **83–91/100**. Two blind reviewers gave the selected sword cover 91. The raised-head cartographer enters the selection at 85 for style, 91 for illustration and 95 for manga-cover type. The selected records report illustration quality from 90 to 94 and manga-cover type from 91 to 97. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json)
 
 ## Close-up reference board experiments
 
@@ -155,6 +155,14 @@ The throne placement draft uses a rectangular frame and a larger, higher face an
 | Tide gaze on the new redraw | 78 | Lifted the eyes and opened the lids | 80 |
 
 The selected tide cover scored higher than the edge redraw in two paired reviews. The new tide workflow kept the side crop; its louder blue highlights and smaller white break around the head changed the reference's hierarchy. Raising its gaze earned 91 for illustration and 94 for type, with 80 for style. [Exact prompts and attachment recipes](throne-and-tide-experiments.json) · [Edit measurements](throne-and-tide-drift.json) · [108 trials and 78 blind rechecks](trials.json)
+
+## Reaching hand and crossed blades
+
+Ten trials separated pose and object placement from local paint and typography changes. Two new renders used authored placement guides with separate material boards. Eight retouches isolated a pose, blade, highlight or title change. The material boards use small crops of hair, cloth, skin and metal for paint reference.
+
+The cartographer's raised head and overlap with the title earned 85 for style, 91 for illustration and 95 for cover type in the placement review. Other reviewers gave it 79 and 82 for style. In a paired finish review, curling the fingertips lifted style from 82 to 84 and illustration from 87 to 89. The new pose render's larger open palm was farther from the reference's hooked fingers.
+
+The crossed-blades redraw clarified the foreground fist and separated the two edges but changed the face angle and lighting. It received 77 and 81 for style in two reviews. The continuous dark-spine edit restored the intended value break. Its broad, even gradient reduced the appearance of brushed steel, and it earned 77 for style and 83 for illustration. The reworked title reached 81 for style in its strongest review. The existing crossed-blades cover remains selected at 84 for style and 94 for illustration. [Exact prompts and attachment recipes](reach-and-blade-experiments.json) · [Edit measurements](reach-and-blade-drift.json) · [118 trials and 88 blind rechecks](trials.json)
 
 ## Run the benchmark
 
