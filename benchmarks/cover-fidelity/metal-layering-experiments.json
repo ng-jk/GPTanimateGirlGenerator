@@ -1,0 +1,106 @@
+{
+  "tool": "Codex built-in GPT Image",
+  "method": "Two matched structural retouches and two follow-ups. The optional diagrams show local depth and surface boundaries without using source pixels.",
+  "trials": [
+    {
+      "name": "blade-continuous-crossing-prose",
+      "base": "blade-editorial-accents",
+      "reference": "ref-19",
+      "editRegions": [
+        [
+          0,
+          0.274,
+          1,
+          0.59
+        ]
+      ],
+      "prompt": "Repaint the crossed swords and visible armor layers on this complete original Japanese manga cover. Preserve the masthead and the illustrated face and pose.\n\nUse a 954 × 1648 design canvas (width × height).\n\nFocal read: A clear curved front steel blade and one different blade passing behind it, above blue and pale armor plates.\n\nMoment and subject: Preserve the original illustrated moment and character expression.\n\nValue structure: Keep the rest of the artwork's light and dark masses static. Restore a clear hierarchy of local surface values.\n\nLight and falloff: Contrast is localized to selective cast seams and irregular reflected light. Maintain the original scene's lighting elsewhere.\n\nFraming and depth: The near fist and circular gold guard stay at the far left. The wide curved near sword arcs from upper-left through the center to the right trim, with its tip off page. The far silver blade slopes down-left from the upper-right trim and stops visually at the front blade where they cross around x 66%, y 60%. Its direction and thickness remain continuous before occlusion. The lower shield stays behind both.\n\nColor roles: Use the existing palette and the specified local steel, gold or cool neighboring reflections.\n\nSurface behavior: Thin dark charcoal-olive spine on near steel adjoining varied irregular icy blue-white reflections. Front blade has silver paint turning along its surface. Far blade less reflective and cool slate, its shadow edge continuous. Below, opaque pale blue plates have softened major light planes and distinct slate seam/contact shadows.\n\nDrawing and finish: Keep the full polished painted manga page, all details outside the requested edit and all exact typography.\n\nImage inputs in attachment order:\nImage 1 (target): This original generated page is the full edit target and controls the characters, ink, details, exact letters and complete framing.\n\nChange only these elements:\n- Establish one crisp near-blade upper edge and continue it from the gold guard through the crossing. Add one clear charcoal-to-muted-olive silver face inside the curve, with just a few irregular white-blue glints along it.\n- Separate the far blade from the background with one cool slate bevel and one uninterrupted pale core. It disappears cleanly beneath the near steel. There are exactly two swords, with no extra wandering silver shape.\n- Break the huge lower-right shield into three adjoining pale plates defined by heavier blue contact seams, keeping the existing center cyan and red crest and surrounding silhouette. Add one narrow brass metal junction near the shield's upper-left seam as a local warm surface break.\n\nPreserve these elements:\n- Original adult pink-haired shield warden, eyes, hair, forward glove and arm, original wrist and shoulder positions, giant wine-and-black flare layer behind the pink motion, exact black-red headline, printed creator credits, volume 10 and publisher imprint.",
+      "editDraft": "drafts/steel-depth-pair.json",
+      "withoutReference": "depth"
+    },
+    {
+      "name": "blade-continuous-crossing-guide",
+      "base": "blade-editorial-accents",
+      "reference": "ref-19",
+      "editRegions": [
+        [
+          0,
+          0.274,
+          1,
+          0.59
+        ]
+      ],
+      "prompt": "Repaint the crossed swords and visible armor layers on this complete original Japanese manga cover. Preserve the masthead and the illustrated face and pose.\n\nUse a 954 × 1648 design canvas (width × height).\n\nFocal read: A clear curved front steel blade and one different blade passing behind it, above blue and pale armor plates.\n\nMoment and subject: Preserve the original illustrated moment and character expression.\n\nValue structure: Keep the rest of the artwork's light and dark masses static. Restore a clear hierarchy of local surface values.\n\nLight and falloff: Contrast is localized to selective cast seams and irregular reflected light. Maintain the original scene's lighting elsewhere.\n\nFraming and depth: The near fist and circular gold guard stay at the far left. The wide curved near sword arcs from upper-left through the center to the right trim, with its tip off page. The far silver blade slopes down-left from the upper-right trim and stops visually at the front blade where they cross around x 66%, y 60%. Its direction and thickness remain continuous before occlusion. The lower shield stays behind both.\n\nColor roles: Use the existing palette and the specified local steel, gold or cool neighboring reflections.\n\nSurface behavior: Thin dark charcoal-olive spine on near steel adjoining varied irregular icy blue-white reflections. Front blade has silver paint turning along its surface. Far blade less reflective and cool slate, its shadow edge continuous. Below, opaque pale blue plates have softened major light planes and distinct slate seam/contact shadows.\n\nDrawing and finish: Keep the full polished painted manga page, all details outside the requested edit and all exact typography.\n\nImage inputs in attachment order:\nImage 1 (target): This original generated page is the full edit target and controls the characters, ink, details, exact letters and complete framing.\nImage 2 (layout): Schematic of just the retouched surfaces. Read the occlusion and edges from it, and render natural original painted materials based on Image 1 and the written directions. Leave unmarked original regions intact.\n\nChange only these elements:\n- Establish one crisp near-blade upper edge and continue it from the gold guard through the crossing. Add one clear charcoal-to-muted-olive silver face inside the curve, with just a few irregular white-blue glints along it.\n- Separate the far blade from the background with one cool slate bevel and one uninterrupted pale core. It disappears cleanly beneath the near steel. There are exactly two swords, with no extra wandering silver shape.\n- Break the huge lower-right shield into three adjoining pale plates defined by heavier blue contact seams, keeping the existing center cyan and red crest and surrounding silhouette. Add one narrow brass metal junction near the shield's upper-left seam as a local warm surface break.\n\nPreserve these elements:\n- Original adult pink-haired shield warden, eyes, hair, forward glove and arm, original wrist and shoulder positions, giant wine-and-black flare layer behind the pink motion, exact black-red headline, printed creator credits, volume 10 and publisher imprint.",
+      "editDraft": "drafts/steel-depth-pair.json",
+      "guideDraft": "drafts/steel-depth-guide.json",
+      "guideSha256": "eda8a9e3d201616ea4c4526f6b608c650ce5285aebb4ee7aea57620958ba6d00"
+    },
+    {
+      "name": "duet-broken-gold-rail-prose",
+      "base": "duet-higher-attendant",
+      "reference": "ref-18",
+      "editRegions": [
+        [
+          0.26,
+          0.382,
+          0.74,
+          0.618
+        ]
+      ],
+      "prompt": "Refine the original gold chair as a distinct metal material, changing only the existing gold rail and backrest. Return the complete finished original portrait cover.\n\nUse a 940 × 1674 design canvas (width × height).\n\nFocal read: A warm gold rail with distinct fingertip contact and a few short light accents.\n\nMoment and subject: Preserve the original illustrated moment and character expression.\n\nValue structure: Keep the rest of the artwork's light and dark masses static. Restore a clear hierarchy of local surface values.\n\nLight and falloff: Contrast is localized to selective cast seams and irregular reflected light. Maintain the original scene's lighting elsewhere.\n\nFraming and depth: The gold diagonal toward the bottom right retains the same outline and angles. The seated adult's fingers rest visibly in front and cast narrow dark contact shadows. The existing book and both figures sit in front of a softer angular gold backrest.\n\nColor roles: Use the existing palette and the specified local steel, gold or cool neighboring reflections.\n\nSurface behavior: Broad softly painted yellow-gold, rusty ochre, selective near-white light with pink-peach warmth, and a narrow cool blue-violet edge. Gloss appears only in short interrupted accents with convincing darks beneath the hand.\n\nDrawing and finish: Keep the full polished painted manga page, all details outside the requested edit and all exact typography.\n\nImage inputs in attachment order:\nImage 1 (target): This original generated page is the full edit target and controls the characters, ink, details, exact letters and complete framing.\n\nChange only these elements:\n- Replace continuous white-gold glare on the near rail with a broad honey gold middle plane and two separated variable light shapes. Make the top one near the fingertips shorter, the lower one longer but broken with a soft rose-white center and irregular ochre edges.\n- Keep each fingertip contact shadow separate and narrow with a soft end. Let a short blue-violet reflection follow the outer edge and a deep warm bronze shade frame the rounded bottom collar.\n- Turn the large backrest into a quieter irregular amber plane with a thin pale pink top break, leaving the skin and other artwork unchanged.\n\nPreserve these elements:\n- Exact original adult figures including faces, eyes, wardrobe and all hands, book, title, right credits, circled volume, footer, full composition and crop.",
+      "editDraft": "drafts/chair-depth-pair.json",
+      "withoutReference": "depth"
+    },
+    {
+      "name": "duet-broken-gold-rail-guide",
+      "base": "duet-higher-attendant",
+      "reference": "ref-18",
+      "editRegions": [
+        [
+          0.26,
+          0.382,
+          0.74,
+          0.618
+        ]
+      ],
+      "prompt": "Refine the original gold chair as a distinct metal material, changing only the existing gold rail and backrest. Return the complete finished original portrait cover.\n\nUse a 940 × 1674 design canvas (width × height).\n\nFocal read: A warm gold rail with distinct fingertip contact and a few short light accents.\n\nMoment and subject: Preserve the original illustrated moment and character expression.\n\nValue structure: Keep the rest of the artwork's light and dark masses static. Restore a clear hierarchy of local surface values.\n\nLight and falloff: Contrast is localized to selective cast seams and irregular reflected light. Maintain the original scene's lighting elsewhere.\n\nFraming and depth: The gold diagonal toward the bottom right retains the same outline and angles. The seated adult's fingers rest visibly in front and cast narrow dark contact shadows. The existing book and both figures sit in front of a softer angular gold backrest.\n\nColor roles: Use the existing palette and the specified local steel, gold or cool neighboring reflections.\n\nSurface behavior: Broad softly painted yellow-gold, rusty ochre, selective near-white light with pink-peach warmth, and a narrow cool blue-violet edge. Gloss appears only in short interrupted accents with convincing darks beneath the hand.\n\nDrawing and finish: Keep the full polished painted manga page, all details outside the requested edit and all exact typography.\n\nImage inputs in attachment order:\nImage 1 (target): This original generated page is the full edit target and controls the characters, ink, details, exact letters and complete framing.\nImage 2 (layout): Schematic of just the retouched surfaces. Read the occlusion and edges from it, and render natural original painted materials based on Image 1 and the written directions. Leave unmarked original regions intact.\n\nChange only these elements:\n- Replace continuous white-gold glare on the near rail with a broad honey gold middle plane and two separated variable light shapes. Make the top one near the fingertips shorter, the lower one longer but broken with a soft rose-white center and irregular ochre edges.\n- Keep each fingertip contact shadow separate and narrow with a soft end. Let a short blue-violet reflection follow the outer edge and a deep warm bronze shade frame the rounded bottom collar.\n- Turn the large backrest into a quieter irregular amber plane with a thin pale pink top break, leaving the skin and other artwork unchanged.\n\nPreserve these elements:\n- Exact original adult figures including faces, eyes, wardrobe and all hands, book, title, right credits, circled volume, footer, full composition and crop.",
+      "editDraft": "drafts/chair-depth-pair.json",
+      "guideDraft": "drafts/chair-depth-guide.json",
+      "guideSha256": "db9ccd5ccf85421499e31431725254a4dcdead1424c61c3ef6eae869e2bdb37c"
+    },
+    {
+      "name": "blade-depth-panel-turn",
+      "base": "blade-continuous-crossing-prose",
+      "reference": "ref-19",
+      "editRegions": [
+        [
+          0.26,
+          0.52,
+          0.74,
+          0.48
+        ]
+      ],
+      "prompt": "Image 1 is the entire existing finished original manga jacket and sole edit target. Retouch only the large pale lower foreground shield armor beneath the curving near sword. Keep the two correctly separated swords, with the upper-right smaller blade disappearing behind the large front blade. Preserve all hard and soft steel highlights, arm support and gold guard, original face and eyes, rose hair, upper title and all editorial copy, and all untouched scope. The lower-right steel plate currently looks like one big blue crystal. Keep the shield outer silhouette and cyan-red crest, but articulate it into three thinly overlapping manufactured armor segments with variable contour weight. Near the upper-left of the shield, where it turns away under the front sword, show an angular dark cobalt recess about the size of the nearby cyan crest, and expose one short ochre-gold edge along the junction with the left plate. Keep the biggest visible steel plane softly brushed pale blue, and use only two restrained angular light breaks in neighboring plates. A second small lower shape could carry more navy shadow along a distinct continuous seam without changing the outside silhouette or obstructing the crest. No extra sword, lettering or shiny white gradient on everything. Return the full original portrait cover with original art intact elsewhere."
+    },
+    {
+      "name": "duet-ink-over-armrest",
+      "base": "duet-broken-gold-rail-prose",
+      "reference": "ref-18",
+      "editRegions": [
+        [
+          0.715,
+          0.79,
+          0.285,
+          0.21
+        ],
+        [
+          0,
+          0.19,
+          0.2,
+          0.107
+        ]
+      ],
+      "prompt": "Image 1 is the only edit target and the full original tall manga cover to return. Preserve both illustrated adults exactly, the eye-line space and expressions, silhouette and shape of the original gold chair, books, fingers and contact shadows, knee, all fabric, and the entire upper title and headline. Retouch only the volume circle and the existing compact credits near the lower-right edge. Change the original pale number circle to a dark muted navy field with a thin ochre ring, narrow pale paper keyline and the same exact white/cream serif 9; keep its position and size. Move the original right-side credit stack slightly left so its dark letterforms sit mostly over the lower right gold rail with a short feathered warm white halo where the surface is dark, revealing the existing reflection and no pale label box. Keep original wording exactly in two groups 原作 / 城門企画 and 漫画 / 御影ハル, with one thin short divider for each. Leave the current imprint exact and low in its existing position. Figure painting and whole page crop remain the original. One intact cover."
+    }
+  ]
+}

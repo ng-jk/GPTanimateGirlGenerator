@@ -96,6 +96,34 @@ test('matched compile variants remove only the optional attachment and its promp
   assert.doesNotMatch(generated.prompt, /Image inputs in attachment order/);
 });
 
+test('API canvas fitting requests nearby supported dimensions and keeps prompt framing consistent', async (t) => {
+  const draft = await load(example('manga-cover'));
+  draft.canvas = { width: 954, height: 1648 };
+  const folder = await directory(t);
+  const path = join(folder, 'blade.json');
+  await writeFile(path, JSON.stringify(draft));
+
+  const automatic = cli('compile', path, '--target', 'api');
+  const fitted = cli('compile', path, '--target', 'api', '--fit-canvas');
+  assert.equal(automatic.status, 0, automatic.stderr);
+  assert.equal(fitted.status, 0, fitted.stderr);
+  const oldRequest = JSON.parse(automatic.stdout);
+  const newRequest = JSON.parse(fitted.stdout);
+  assert.equal(oldRequest.fields.size, 'auto');
+  assert.equal(newRequest.fields.size, '960x1648');
+  assert.equal(newRequest.fields.prompt, oldRequest.fields.prompt.replace('954 × 1648', '960 × 1648'));
+  assert.deepEqual(newRequest.files, oldRequest.files);
+
+  draft.canvas = { width: 940, height: 1674 };
+  assert.equal(compile(draft, { fitCanvas: true, model: 'gpt-image-2.6-flare' }).request.fields.size, '944x1680');
+  draft.canvas = { width: 1056, height: 1824 };
+  assert.equal(compile(draft, { fitCanvas: true }).request.fields.size, '1056x1824');
+  draft.canvas = { width: 1024, height: 256 };
+  assert.throws(() => compile(draft, { fitCanvas: true }), /No supported nearby API size/);
+  assert.throws(() => compile(draft, { fitCanvas: true, model: 'gpt-image-1.5' }), /requires a GPT Image 2 model/);
+  assert.match(cli('compile', path, '--target', 'codex', '--fit-canvas').stderr, /requires --target api/);
+});
+
 test('a correction updates one decision and leaves the prior draft intact', async () => {
   const draft = await load(example('manga-cover'));
   const correction = await load(example('correction'));

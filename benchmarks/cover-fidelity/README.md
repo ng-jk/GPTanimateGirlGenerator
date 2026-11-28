@@ -218,6 +218,14 @@ Three matched pairs tested type and graphic changes with and without an authored
 
 On the blade, the motion-through-title repaint scored 88 for style and 90 for illustration. A separate review gave it 84 and 87. Both saw stronger title overlap, with the broad lower armor and faint rear blade still reducing fidelity. On the tide cover, restoring a serif numeral and low-left imprint changed 0.28% of pixels outside the planned edits. The tall version received illustration scores of 90 and 88. The softer leap credit treatment improved the local typography in its follow-up comparison, with illustration at 88 and cover type at 86. The shortlist remains at 85.7 for style. [Exact prompts](editorial-proof-experiments.json) · [Edit measurements](editorial-proof-drift.json) · [168 trials and 154 blind rechecks](trials.json)
 
+## Depth and reflections in metal
+
+The steel guide clarified the far-blade silhouette and the joints between the shield plates. In its matched review it scored 83 for style and 87 for illustration. The prose edit scored 80 and 84 in that comparison and 84 and 86 in a recheck. A further repaint reduced the armor to broader planes and made the lower overlap less distinct. The original still has the better broad cutting plane.
+
+The chair guide tended toward a bronze satin finish. Prose added a localized blue edge but softened the hard reflections and fingertip shadows. Moving the credits onto the rail and filling the volume disc improved the type system. That chair scored 85 for style, 86 for illustration and 91 for type. No new cover entered the shortlist.
+
+Both guided renders widened despite the source-sized guides, by 7.38% for steel and 8.92% for the chair. The API compiler now has a separate `--fit-canvas` option. Locally verified API manifests requested 960 × 1648 for steel and 944 × 1680 for the chair, each within 1% of the source's aspect ratio. The six images here were generated with the built-in tool. [Exact prompts](metal-layering-experiments.json) · [Edit measurements](metal-layering-drift.json) · [174 trials and 162 blind rechecks](trials.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

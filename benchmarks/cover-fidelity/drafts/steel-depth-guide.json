@@ -1,0 +1,494 @@
+{
+  "mode": "generate",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Schematic plate of the requested overlap and material transitions.",
+  "focal": "A clear curved front steel blade and one different blade passing behind it, above blue and pale armor plates.",
+  "decisions": {
+    "moment": "Preserve the original illustrated moment and character expression.",
+    "values": "Keep the rest of the artwork's light and dark masses static. Restore a clear hierarchy of local surface values.",
+    "light": "Contrast is localized to selective cast seams and irregular reflected light. Maintain the original scene's lighting elsewhere.",
+    "space": "The near fist and circular gold guard stay at the far left. The wide curved near sword arcs from upper-left through the center to the right trim, with its tip off page. The far silver blade slopes down-left from the upper-right trim and stops visually at the front blade where they cross around x 66%, y 60%. Its direction and thickness remain continuous before occlusion. The lower shield stays behind both.",
+    "color": "Use the existing palette and the specified local steel, gold or cool neighboring reflections.",
+    "material": "Thin dark charcoal-olive spine on near steel adjoining varied irregular icy blue-white reflections. Front blade has silver paint turning along its surface. Far blade less reflective and cool slate, its shadow edge continuous. Below, opaque pale blue plates have softened major light planes and distinct slate seam/contact shadows.",
+    "finish": "Keep the full polished painted manga page, all details outside the requested edit and all exact typography."
+  },
+  "layout": [
+    {
+      "id": "shield-large-plane",
+      "kind": "object",
+      "box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "z": 0,
+      "description": "shield large plane",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#8eadd1",
+        "points": [
+          [
+            0.4,
+            0.656
+          ],
+          [
+            0.53,
+            0.597
+          ],
+          [
+            0.74,
+            0.596
+          ],
+          [
+            0.922,
+            0.518
+          ],
+          [
+            1,
+            0.565
+          ],
+          [
+            0.893,
+            0.846
+          ],
+          [
+            0.68,
+            0.992
+          ],
+          [
+            0.553,
+            0.865
+          ],
+          [
+            0.39,
+            0.767
+          ]
+        ]
+      }
+    },
+    {
+      "id": "shield-earlier-plate",
+      "kind": "object",
+      "box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "z": 1,
+      "description": "shield earlier plate",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#cadceb",
+        "points": [
+          [
+            0.356,
+            0.691
+          ],
+          [
+            0.406,
+            0.635
+          ],
+          [
+            0.586,
+            0.632
+          ],
+          [
+            0.674,
+            0.662
+          ],
+          [
+            0.522,
+            0.788
+          ],
+          [
+            0.416,
+            0.811
+          ]
+        ]
+      }
+    },
+    {
+      "id": "shield-right-plate",
+      "kind": "object",
+      "box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "z": 2,
+      "description": "shield right plate",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#637c9c",
+        "points": [
+          [
+            0.695,
+            0.685
+          ],
+          [
+            0.935,
+            0.575
+          ],
+          [
+            0.997,
+            0.605
+          ],
+          [
+            0.897,
+            0.822
+          ],
+          [
+            0.69,
+            0.981
+          ],
+          [
+            0.633,
+            0.884
+          ]
+        ]
+      }
+    },
+    {
+      "id": "shield-mid-plate",
+      "kind": "object",
+      "box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "z": 3,
+      "description": "shield mid plate",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#b3cfe3",
+        "points": [
+          [
+            0.613,
+            0.74
+          ],
+          [
+            0.695,
+            0.687
+          ],
+          [
+            0.812,
+            0.756
+          ],
+          [
+            0.764,
+            0.869
+          ],
+          [
+            0.686,
+            0.955
+          ],
+          [
+            0.604,
+            0.865
+          ]
+        ]
+      }
+    },
+    {
+      "id": "warm-junction",
+      "kind": "object",
+      "box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "z": 4,
+      "description": "warm junction",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#ae8450",
+        "points": [
+          [
+            0.356,
+            0.684
+          ],
+          [
+            0.398,
+            0.652
+          ],
+          [
+            0.454,
+            0.652
+          ],
+          [
+            0.448,
+            0.693
+          ],
+          [
+            0.404,
+            0.731
+          ],
+          [
+            0.373,
+            0.737
+          ]
+        ]
+      }
+    },
+    {
+      "id": "far-sword-bevel",
+      "kind": "object",
+      "box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "z": 5,
+      "description": "far sword bevel",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#4f647a",
+        "points": [
+          [
+            0.61,
+            0.62
+          ],
+          [
+            0.665,
+            0.579
+          ],
+          [
+            0.797,
+            0.536
+          ],
+          [
+            0.999,
+            0.41
+          ],
+          [
+            1,
+            0.462
+          ],
+          [
+            0.827,
+            0.575
+          ],
+          [
+            0.693,
+            0.626
+          ],
+          [
+            0.632,
+            0.654
+          ]
+        ]
+      }
+    },
+    {
+      "id": "far-sword-light",
+      "kind": "object",
+      "box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "z": 6,
+      "description": "far sword light",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#c2d5e3",
+        "points": [
+          [
+            0.63,
+            0.62
+          ],
+          [
+            0.683,
+            0.581
+          ],
+          [
+            0.812,
+            0.534
+          ],
+          [
+            1,
+            0.418
+          ],
+          [
+            1,
+            0.443
+          ],
+          [
+            0.824,
+            0.55
+          ],
+          [
+            0.682,
+            0.608
+          ],
+          [
+            0.632,
+            0.641
+          ]
+        ]
+      }
+    },
+    {
+      "id": "front-sword",
+      "kind": "object",
+      "box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "z": 7,
+      "description": "front sword",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#a1bbd4",
+        "points": [
+          [
+            0.094,
+            0.37
+          ],
+          [
+            0.14,
+            0.36
+          ],
+          [
+            0.277,
+            0.471
+          ],
+          [
+            0.393,
+            0.548
+          ],
+          [
+            0.538,
+            0.613
+          ],
+          [
+            0.718,
+            0.662
+          ],
+          [
+            0.877,
+            0.699
+          ],
+          [
+            1,
+            0.715
+          ],
+          [
+            1,
+            0.751
+          ],
+          [
+            0.933,
+            0.744
+          ],
+          [
+            0.809,
+            0.719
+          ],
+          [
+            0.62,
+            0.672
+          ],
+          [
+            0.45,
+            0.605
+          ],
+          [
+            0.305,
+            0.535
+          ],
+          [
+            0.189,
+            0.449
+          ]
+        ]
+      }
+    },
+    {
+      "id": "front-sword-spine",
+      "kind": "object",
+      "box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "z": 8,
+      "description": "front sword spine",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#35434c",
+        "points": [
+          [
+            0.136,
+            0.366
+          ],
+          [
+            0.279,
+            0.472
+          ],
+          [
+            0.394,
+            0.547
+          ],
+          [
+            0.54,
+            0.607
+          ],
+          [
+            0.724,
+            0.66
+          ],
+          [
+            0.916,
+            0.697
+          ],
+          [
+            1,
+            0.711
+          ],
+          [
+            1,
+            0.721
+          ],
+          [
+            0.902,
+            0.708
+          ],
+          [
+            0.713,
+            0.676
+          ],
+          [
+            0.53,
+            0.628
+          ],
+          [
+            0.387,
+            0.566
+          ],
+          [
+            0.269,
+            0.484
+          ],
+          [
+            0.126,
+            0.378
+          ]
+        ]
+      }
+    }
+  ]
+}

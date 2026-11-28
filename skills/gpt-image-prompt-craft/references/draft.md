@@ -22,6 +22,8 @@ Coordinates are normalized `[left, top, width, height]` measured from the top le
 
 Run `layout` and inspect the preview. The optional source overlay should share the same aspect ratio as the draft. Cross-check each text region and visible intersection. In the compiled prompt, GPT Image receives natural-language descriptions and percentages. Providers can return dimensions that differ from the design canvas. The API compiler requests an exact GPT Image 2 size when supported and uses automatic sizing otherwise. MOSS centered coordinates, its 16px placement grid, model-specific flags and tag rules are outside this contract.
 
+For API edits starting from an existing raster with uneven dimensions, use `compile draft.json --target api --fit-canvas`. This selects a neighboring GPT Image 2 size on the API's 16-pixel grid and sets it in both the request and prompt. The ratio can change by up to 2%. If no nearby supported size meets that limit, choose a supported design canvas. Check both returned dimensions before running `drift`. [GPT Image sizing rules](https://developers.openai.com/api/docs/guides/image-generation#size-and-quality-options)
+
 ## Reference-led reverse engineering
 
 1. Identify actual artwork bounds before measuring. Exclude status bars, watermarks, player controls and unrelated attachments from references. Keep an intact private source copy if needed.

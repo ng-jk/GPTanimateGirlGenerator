@@ -182,7 +182,23 @@ export function apiSize({ width, height }) {
   return 'auto';
 }
 
-export function compile(draft, { model = 'gpt-image-2', quality = 'high', withoutReference } = {}) {
+function fitApiCanvas(canvas) {
+  if (apiSize(canvas) !== 'auto') return canvas;
+  const nearby = (size) => [Math.floor(size / 16) * 16, Math.ceil(size / 16) * 16];
+  const ratio = canvas.width / canvas.height;
+  const options = nearby(canvas.width).flatMap((width) =>
+    nearby(canvas.height).map((height) => ({
+      width, height,
+      error: (width / canvas.width - 1) ** 2 + (height / canvas.height - 1) ** 2,
+    })));
+  const best = options.filter((entry) => apiSize(entry) !== 'auto' &&
+    Math.abs((entry.width / entry.height) / ratio - 1) <= .02)
+    .sort((a, b) => a.error - b.error)[0];
+  if (!best) throw new Error('No supported nearby API size preserves the canvas ratio within 2%. Choose a supported design canvas.');
+  return best;
+}
+
+export function compile(draft, { model = 'gpt-image-2', quality = 'high', withoutReference, fitCanvas = false } = {}) {
   const issues = lint(draft);
   if (issues.some(({ level }) => level === 'error')) {
     throw new Error(issues.filter(({ level }) => level === 'error').map(({ path, message }) => path + ': ' + message).join('\n'));
@@ -190,7 +206,10 @@ export function compile(draft, { model = 'gpt-image-2', quality = 'high', withou
   if (!hasText(model) || !['low', 'medium', 'high', 'auto'].includes(quality)) {
     throw new Error('Use a GPT Image model and quality low, medium, high or auto.');
   }
-  const { width, height } = draft.canvas;
+  const customCanvas = model.startsWith('gpt-image-2');
+  if (fitCanvas && !customCanvas) throw new Error('Canvas fitting requires a GPT Image 2 model.');
+  const canvas = fitCanvas ? fitApiCanvas(draft.canvas) : draft.canvas;
+  const { width, height } = canvas;
   const inputs = draft.references ?? [];
   if (withoutReference !== undefined) {
     const omitted = inputs.find(({ id }) => id === withoutReference);
@@ -223,7 +242,7 @@ export function compile(draft, { model = 'gpt-image-2', quality = 'high', withou
   if (draft.preserve?.length) sections.push('Preserve these elements:\n' + draft.preserve.map((entry) => '- ' + entry).join('\n'));
   if (draft.exclude?.length) sections.push('Keep the image free of ' + draft.exclude.join(', ') + '.');
   const prompt = sections.join('\n\n');
-  const size = model.startsWith('gpt-image-2') ? apiSize(draft.canvas) : 'auto';
+  const size = customCanvas ? apiSize(canvas) : 'auto';
   return { prompt, references: refs, warnings: issues, request: {
     endpoint: refs.length ? '/v1/images/edits' : '/v1/images/generations',
     method: 'POST',
