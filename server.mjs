@@ -1,0 +1,116 @@
+import { createServer } from 'node:http';
+import { readFile } from 'node:fs/promises';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { InputError, makeJobs } from './lib/jobs.mjs';
+import { makeOpenAI } from './lib/openai.mjs';
+import { threshold } from './lib/quality.mjs';
+
+const root = dirname(fileURLToPath(import.meta.url));
+const port = Number(process.env.PORT || 4077);
+const host = '127.0.0.1';
+const provider = makeOpenAI();
+const profile = JSON.parse(await readFile(join(root, 'profiles', 'gateward.json'), 'utf8'));
+const samples = JSON.parse(await readFile(join(root, 'examples', 'reviews.json'), 'utf8'));
+const defaultReferences = await Promise.all(samples.covers.filter((cover) => cover.reference).map(async (cover) => ({
+  bytes: await readFile(join(root, 'examples', cover.preview)),
+  mime: 'image/jpeg',
+  name: cover.preview,
+})));
+const jobs = makeJobs({ root: join(root, 'runs'), profile, provider, defaultReferences });
+const examples = new Set(samples.covers.flatMap((cover) => [cover.file, cover.preview]));
+const staticFiles = {
+  '/': ['index.html', 'text/html; charset=utf-8'],
+  '/app.js': ['app.js', 'text/javascript; charset=utf-8'],
+  '/style.css': ['style.css', 'text/css; charset=utf-8'],
+};
+const maxBody = 17 * 1024 * 1024;
+
+function send(response, status, type, body) {
+  response.writeHead(status, {
+    'Content-Type': type,
+    'Content-Length': Buffer.byteLength(body),
+    'Cache-Control': 'no-store',
+    'X-Content-Type-Options': 'nosniff',
+    'Referrer-Policy': 'no-referrer',
+    'Content-Security-Policy': "default-src 'self'; img-src 'self' blob:; style-src 'self'; script-src 'self'; object-src 'none'; frame-ancestors 'none'",
+  });
+  response.end(body);
+}
+
+const json = (response, status, value) => send(response, status, 'application/json; charset=utf-8', JSON.stringify(value));
+
+async function body(request) {
+  if (request.headers['content-type']?.split(';')[0] !== 'application/json') {
+    throw new InputError('Send the run settings as JSON.');
+  }
+  if (Number(request.headers['content-length']) > maxBody) throw new InputError('Reference upload is too large.');
+  const chunks = [];
+  let size = 0;
+  for await (const chunk of request) {
+    size += chunk.length;
+    if (size > maxBody) throw new InputError('Reference upload is too large.');
+    chunks.push(chunk);
+  }
+  let parsed;
+  try {
+    parsed = JSON.parse(Buffer.concat(chunks).toString('utf8'));
+  } catch {
+    throw new InputError('The run settings are invalid JSON.');
+  }
+  if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) throw new InputError('Invalid run settings.');
+  return parsed;
+}
+
+const localHosts = new Set([host + ':' + port, 'localhost:' + port]);
+
+const server = createServer(async (request, response) => {
+  try {
+    const authority = request.headers.host;
+    const origin = request.headers.origin;
+    if (!localHosts.has(authority) || (origin && origin !== 'http://' + authority)) {
+      return json(response, 403, { error: 'Open the app from its loopback address.' });
+    }
+    const path = new URL(request.url, 'http://' + authority).pathname;
+    if (request.method === 'GET') {
+      if (Object.hasOwn(staticFiles, path)) {
+        const [file, type] = staticFiles[path];
+        return send(response, 200, type, await readFile(join(root, 'public', file)));
+      }
+      if (path === '/api/studio') return json(response, 200, {
+        configured: provider.ready, profile: profile.name, threshold, samples, imageModel: provider.imageModel, reviewModel: provider.reviewModel,
+      });
+      if (path === '/api/runs') return json(response, 200, await jobs.list());
+      const [empty, first, second, third, fourth, ...extra] = path.split('/');
+      if (empty === '' && first === 'examples' && !third && examples.has(second)) {
+        const type = second.endsWith('.png') ? 'image/png' : 'image/jpeg';
+        return send(response, 200, type, await readFile(join(root, 'examples', second)));
+      }
+      if (first === 'api' && second === 'runs' && third && !extra.length) {
+        if (!fourth) {
+          const run = await jobs.get(third);
+          if (run) return json(response, 200, run);
+        } else {
+          const file = await jobs.asset(third, fourth);
+          if (file) return send(response, 200, 'image/png', await readFile(file));
+        }
+      }
+    }
+    if (request.method === 'POST') {
+      if (path === '/api/runs') return json(response, 202, await jobs.create(await body(request)));
+      const match = /^\/api\/runs\/([a-f0-9-]+)\/resume$/.exec(path);
+      if (match) return json(response, 202, await jobs.resume(match[1], await body(request)));
+    }
+    return json(response, 404, { error: 'Page or image not found.' });
+  } catch (error) {
+    if (error instanceof InputError) return json(response, 400, { error: error.message });
+    console.error(error);
+    if (!response.headersSent && !response.destroyed) return json(response, 500, { error: 'The studio could not complete that request.' });
+  }
+});
+
+server.on('error', (error) => {
+  console.error('Studio could not start:', error.message);
+  process.exitCode = 1;
+});
+server.listen(port, host, () => console.log('Cover Studio is open at http://' + host + ':' + port));

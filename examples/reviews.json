@@ -1,0 +1,364 @@
+{
+  "title": "Gateward Chronicles",
+  "collection": "CITADEL",
+  "requiredScorePerDimension": 90,
+  "scope": "Visual digital illustration, reference-style fidelity and manga-cover type. Source screenshot interfaces were disregarded.",
+  "referenceSet": "Twenty manga-cover screenshots supplied by the user.",
+  "generation": "Codex built-in GPT image generation.",
+  "review": "Independent Codex subagents in fresh contexts compared full-size candidates to the reference collection.",
+  "iterations": {
+    "initialPilot": {
+      "candidate": "01a",
+      "scores": {
+        "style": 86,
+        "quality": 91,
+        "type": 98
+      },
+      "finding": "Hard-edged reflections and fine ornament differed from the broader painted reference shading."
+    },
+    "promptOnlySeries": [
+      {
+        "volume": 1,
+        "scores": {
+          "style": 88,
+          "quality": 92,
+          "type": 97
+        }
+      },
+      {
+        "volume": 2,
+        "scores": {
+          "style": 86,
+          "quality": 90,
+          "type": 96
+        }
+      },
+      {
+        "volume": 3,
+        "scores": {
+          "style": 88,
+          "quality": 91,
+          "type": 96
+        }
+      },
+      {
+        "volume": 4,
+        "scores": {
+          "style": 89,
+          "quality": 91,
+          "type": 97
+        }
+      },
+      {
+        "volume": 5,
+        "scores": {
+          "style": 87,
+          "quality": 92,
+          "type": 96
+        }
+      },
+      {
+        "volume": 6,
+        "scores": {
+          "style": 88,
+          "quality": 92,
+          "type": 96
+        }
+      },
+      {
+        "volume": 7,
+        "scores": {
+          "style": 89,
+          "quality": 92,
+          "type": 97
+        }
+      },
+      {
+        "volume": 8,
+        "scores": {
+          "style": 86,
+          "quality": 90,
+          "type": 95
+        }
+      },
+      {
+        "volume": 9,
+        "scores": {
+          "style": 89,
+          "quality": 93,
+          "type": 96
+        }
+      },
+      {
+        "volume": 10,
+        "scores": {
+          "style": 88,
+          "quality": 86,
+          "type": 96
+        }
+      }
+    ],
+    "mirrorWardenFeedback": {
+      "candidate": "05c",
+      "scores": {
+        "style": 94,
+        "quality": 89,
+        "type": 97
+      },
+      "finding": "Dark overlapping fingers made the foreground grip ambiguous."
+    },
+    "mirrorWardenAlternate": {
+      "candidate": "05f",
+      "scores": {
+        "style": 93,
+        "quality": 94,
+        "type": 96
+      },
+      "finding": "Clear grip. The smaller mirror and more static pose were a weaker fit for the references."
+    }
+  },
+  "covers": [
+    {
+      "volume": 1,
+      "name": "Sky Courier",
+      "candidate": "01c.png",
+      "file": "citadel-01.png",
+      "preview": "citadel-01.jpg",
+      "scores": {
+        "style": 92,
+        "quality": 93,
+        "type": 96,
+        "notes": "Broad broken pink bands in indigo hair, warm eyes, a legible compass and fine metal edges. Pink and cyan reflections are denser than in the reference covers."
+      },
+      "reference": true,
+      "generationInputs": {
+        "sourceReferencePositions": [
+          3,
+          13
+        ]
+      },
+      "prompt": "Create exactly one very tall (9:16) full-bleed original Japanese action-fantasy manga volume cover. The supplied images are visual references for rendering and graphic design. Draw a fresh original adult heroine, prop, pose and cover identity from the volume brief below.\n\nUse the supplied covers' loose, colorful illustration finish and graphic manga drawing. Eyes are large, round vivid jewel irises with two or three bright circular white catches, compact black wedge upper lashes tapering cleanly, simple brows. The face is a softly rounded manga face with a very small graphic nose and simply inked smiling or determined mouth. Smooth warm blush covers whole cheek planes. Very fine varied outline contour, little line clutter inside the shapes. Hair locks are painted as wide graphic ribbons with broad broken brushy bands of creamy, pale yellow or pastel chromatic reflection. Use broad chunky soft-gradient folds on the blue uniform, clean-edged cel cast shadows, dark ultramarine core shadows, radiant cobalt and teal reflections, rosy-purple reflected light, and broad warm cream edge light. Use saturated red piping and a few clean simple large rounded gold buttons and epaulettes. The skin and cloth color transitions are glossy, soft and buoyant, visibly hand-painted in large integrated masses. Shape the drawing with large sweep and wet-looking colored light rather than fine strand detail. Steel chains have relatively thin outlines, wide white highlights and cool teal-gray shadows. Keep the bare field white.\n\nGive the page a bold diagonal, with an asymmetric, idiosyncratic manga action gesture and a close or foreshortened lens. Let a head, hand, sleeve or prop interrupt the title. Interlock chains through negative space in curves and loops. Use a contained 9–12% width colored double-ring volume badge. Keep it subordinate to the face. Fill the page with the figure and set the face large with a readable gaze. Recreate the graphic hierarchy with an original high-contrast black serif \"CITADEL\" directly behind the figure across the top quarter, small red \"GATEWARD CHRONICLES\" above it, small black \"GATEWARD COMICS\" near the bottom edge in a light area, and the correct white volume numeral in the colored badge. Subdivide the main art with generous white gaps. Only these words in the final image. No mobile/player interface, border, outer margins, existing characters, existing title or imprint.\n\nVolume 1 • Sky Courier. Blue-black high side ponytail with turquoise panels and pale pink reflected light, amber eyes, an assertive half-smile. She twists at the waist, left shoulder toward us, and glances back. She tilts a compact brass-and-cobalt wing-shaped field compass toward the left foreground in one short white glove. Midnight blue high-collared cavalry tunic, crimson edge binding, one gold shoulder braid, large gold clasps, split coat tails and indigo trousers. The hair sweeps across the lower right. Put the vermilion volume disc in the white space to the right of her chest.",
+      "sha256": "b7f3f2031ab98ff8dd95d670bd62b0152b5caad842718135bc7d524c40f05020",
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "volume": 2,
+      "name": "Bell Keeper",
+      "candidate": "02c.png",
+      "file": "citadel-02.png",
+      "preview": "citadel-02.jpg",
+      "scores": {
+        "style": 94,
+        "quality": 93,
+        "type": 97,
+        "notes": "Broad broken lavender highlights, pink facial modeling and crisp gold and chain overlaps. The uniform has a slightly airbrushed finish."
+      },
+      "reference": false,
+      "generationInputs": {
+        "sourceReferencePositions": [
+          8,
+          19
+        ]
+      },
+      "prompt": "Create exactly one very tall (9:16) full-bleed original Japanese action-fantasy manga volume cover. The supplied images are visual references for rendering and graphic design. Draw a fresh original adult heroine, prop, pose and cover identity from the volume brief below.\n\nUse the supplied covers' loose, colorful illustration finish and graphic manga drawing. Eyes are large, round vivid jewel irises with two or three bright circular white catches, compact black wedge upper lashes tapering cleanly, simple brows. The face is a softly rounded manga face with a very small graphic nose and simply inked smiling or determined mouth. Smooth warm blush covers whole cheek planes. Very fine varied outline contour, little line clutter inside the shapes. Hair locks are painted as wide graphic ribbons with broad broken brushy bands of creamy, pale yellow or pastel chromatic reflection. Use broad chunky soft-gradient folds on the blue uniform, clean-edged cel cast shadows, dark ultramarine core shadows, radiant cobalt and teal reflections, rosy-purple reflected light, and broad warm cream edge light. Use saturated red piping and a few clean simple large rounded gold buttons and epaulettes. The skin and cloth color transitions are glossy, soft and buoyant, visibly hand-painted in large integrated masses. Shape the drawing with large sweep and wet-looking colored light rather than fine strand detail. Steel chains have relatively thin outlines, wide white highlights and cool teal-gray shadows. Keep the bare field white.\n\nGive the page a bold diagonal, with an asymmetric, idiosyncratic manga action gesture and a close or foreshortened lens. Let a head, hand, sleeve or prop interrupt the title. Interlock chains through negative space in curves and loops. Use a contained 9–12% width colored double-ring volume badge. Keep it subordinate to the face. Fill the page with the figure and set the face large with a readable gaze. Recreate the graphic hierarchy with an original high-contrast black serif \"CITADEL\" directly behind the figure across the top quarter, small red \"GATEWARD CHRONICLES\" above it, small black \"GATEWARD COMICS\" near the bottom edge in a light area, and the correct white volume numeral in the colored badge. Subdivide the main art with generous white gaps. Only these words in the final image. No mobile/player interface, border, outer margins, existing characters, existing title or imprint.\n\nVolume 2 • Bell Keeper. A silver-lilac bob with a long swept lock and raspberry eyes. A composed smile, knees bent into a turn, her face left of center. She holds a small polished brass bell overhead on a blue ceremonial staff in one white glove. Her other arm sits behind the sweep of a dark iris cape. Indigo double-breasted uniform with scarlet piping, gold buttons, one large tasselled epaulet and fitted violet riding trousers. Use a strong diagonal across the chest, a steel chain arc behind her and a magenta volume disc in the right margin.",
+      "sha256": "b1ec1621a0129270c5c043eb1d79356fb9c471a3a9fcc6c7f2a2b2de5e5da138",
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "volume": 3,
+      "name": "Tide Scout",
+      "candidate": "03c.png",
+      "file": "citadel-03.png",
+      "preview": "citadel-03.jpg",
+      "scores": {
+        "style": 93,
+        "quality": 91,
+        "type": 96,
+        "notes": "Mint ribbon-like hair, expressive three-quarter face and strong fan foreshortening. The fingers on the far open hand are a little stiff."
+      },
+      "reference": false,
+      "generationInputs": {
+        "sourceReferencePositions": [
+          13,
+          3
+        ]
+      },
+      "prompt": "Create exactly one very tall (9:16) full-bleed original Japanese action-fantasy manga volume cover. The supplied images are visual references for rendering and graphic design. Draw a fresh original adult heroine, prop, pose and cover identity from the volume brief below.\n\nUse the supplied covers' loose, colorful illustration finish and graphic manga drawing. Eyes are large, round vivid jewel irises with two or three bright circular white catches, compact black wedge upper lashes tapering cleanly, simple brows. The face is a softly rounded manga face with a very small graphic nose and simply inked smiling or determined mouth. Smooth warm blush covers whole cheek planes. Very fine varied outline contour, little line clutter inside the shapes. Hair locks are painted as wide graphic ribbons with broad broken brushy bands of creamy, pale yellow or pastel chromatic reflection. Use broad chunky soft-gradient folds on the blue uniform, clean-edged cel cast shadows, dark ultramarine core shadows, radiant cobalt and teal reflections, rosy-purple reflected light, and broad warm cream edge light. Use saturated red piping and a few clean simple large rounded gold buttons and epaulettes. The skin and cloth color transitions are glossy, soft and buoyant, visibly hand-painted in large integrated masses. Shape the drawing with large sweep and wet-looking colored light rather than fine strand detail. Steel chains have relatively thin outlines, wide white highlights and cool teal-gray shadows. Keep the bare field white.\n\nGive the page a bold diagonal, with an asymmetric, idiosyncratic manga action gesture and a close or foreshortened lens. Let a head, hand, sleeve or prop interrupt the title. Interlock chains through negative space in curves and loops. Use a contained 9–12% width colored double-ring volume badge. Keep it subordinate to the face. Fill the page with the figure and set the face large with a readable gaze. Recreate the graphic hierarchy with an original high-contrast black serif \"CITADEL\" directly behind the figure across the top quarter, small red \"GATEWARD CHRONICLES\" above it, small black \"GATEWARD COMICS\" near the bottom edge in a light area, and the correct white volume numeral in the colored badge. Subdivide the main art with generous white gaps. Only these words in the final image. No mobile/player interface, border, outer margins, existing characters, existing title or imprint.\n\nVolume 3 • Tide Scout. Windswept mint-green hair, deep blue eyes and a confident grin. The adult marine scout leans across the page in a low three-quarter view and points a folded gold-and-cobalt signal fan toward us. A dark teal sleeveless uniform over a white close-fitting undershirt, scarlet seams, gold shoulder hardware, sapphire sash and pleated coat tails over fitted shorts. Hair and coat tails curve opposite the extended arm. Put the jade volume disc in a white pocket to the upper left.",
+      "sha256": "145eb76352298d4d2d832fe682a101d2831a0d55e2560b80c17d4481b3e86112",
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "volume": 4,
+      "name": "Signal Captain",
+      "candidate": "04c.png",
+      "file": "citadel-04.png",
+      "preview": "citadel-04.jpg",
+      "scores": {
+        "style": 93,
+        "quality": 91,
+        "type": 97,
+        "notes": "Coral hair with broken warm highlights and strong foreground-to-chain depth. The projecting glove is slightly stiff where the badge hides the finger bases."
+      },
+      "reference": true,
+      "generationInputs": {
+        "sourceReferencePositions": [
+          19,
+          8
+        ]
+      },
+      "prompt": "Create exactly one very tall (9:16) full-bleed original Japanese action-fantasy manga volume cover. The supplied images are visual references for rendering and graphic design. Draw a fresh original adult heroine, prop, pose and cover identity from the volume brief below.\n\nUse the supplied covers' loose, colorful illustration finish and graphic manga drawing. Eyes are large, round vivid jewel irises with two or three bright circular white catches, compact black wedge upper lashes tapering cleanly, simple brows. The face is a softly rounded manga face with a very small graphic nose and simply inked smiling or determined mouth. Smooth warm blush covers whole cheek planes. Very fine varied outline contour, little line clutter inside the shapes. Hair locks are painted as wide graphic ribbons with broad broken brushy bands of creamy, pale yellow or pastel chromatic reflection. Use broad chunky soft-gradient folds on the blue uniform, clean-edged cel cast shadows, dark ultramarine core shadows, radiant cobalt and teal reflections, rosy-purple reflected light, and broad warm cream edge light. Use saturated red piping and a few clean simple large rounded gold buttons and epaulettes. The skin and cloth color transitions are glossy, soft and buoyant, visibly hand-painted in large integrated masses. Shape the drawing with large sweep and wet-looking colored light rather than fine strand detail. Steel chains have relatively thin outlines, wide white highlights and cool teal-gray shadows. Keep the bare field white.\n\nGive the page a bold diagonal, with an asymmetric, idiosyncratic manga action gesture and a close or foreshortened lens. Let a head, hand, sleeve or prop interrupt the title. Interlock chains through negative space in curves and loops. Use a contained 9–12% width colored double-ring volume badge. Keep it subordinate to the face. Fill the page with the figure and set the face large with a readable gaze. Recreate the graphic hierarchy with an original high-contrast black serif \"CITADEL\" directly behind the figure across the top quarter, small red \"GATEWARD CHRONICLES\" above it, small black \"GATEWARD COMICS\" near the bottom edge in a light area, and the correct white volume numeral in the colored badge. Subdivide the main art with generous white gaps. Only these words in the final image. No mobile/player interface, border, outer margins, existing characters, existing title or imprint.\n\nVolume 4 • Signal Captain. A windblown rose-coral high ponytail, olive-green eyes and a focused open-mouthed call. She reaches into the lower left foreground with a palm-sized triangular bronze signal plate fitted to her gauntlet. Her other arm is bent back at the shoulder. Deep ocean blue uniform with white arm guards, scarlet welt, round gold buttons and a cyan waist sash. Face big in the upper middle, torso twisting toward the reaching hand. Use a turquoise volume disc in the right white opening.",
+      "sha256": "52a91b0c179866175990166680e660e614861d1abe73bc6fafc80801f8eaf659",
+      "width": 940,
+      "height": 1672
+    },
+    {
+      "volume": 5,
+      "name": "Mirror Warden",
+      "candidate": "05e.png",
+      "file": "citadel-05.png",
+      "preview": "citadel-05.jpg",
+      "scores": {
+        "style": 94,
+        "quality": 94,
+        "type": 97,
+        "notes": "The repaired black glove separates the knuckles and holds a visibly continuous gold handle. The crescent mirror reads clearly and the cover retains strong foreground depth."
+      },
+      "reference": false,
+      "generationInputs": {
+        "editSource": "Original generated candidate 05c",
+        "basePrompt": "Create exactly one very tall (9:16) full-bleed original Japanese action-fantasy manga volume cover. The supplied images are visual references for rendering and graphic design. Draw a fresh original adult heroine, prop, pose and cover identity from the volume brief below.\n\nUse the supplied covers' loose, colorful illustration finish and graphic manga drawing. Eyes are large, round vivid jewel irises with two or three bright circular white catches, compact black wedge upper lashes tapering cleanly, simple brows. The face is a softly rounded manga face with a very small graphic nose and simply inked smiling or determined mouth. Smooth warm blush covers whole cheek planes. Very fine varied outline contour, little line clutter inside the shapes. Hair locks are painted as wide graphic ribbons with broad broken brushy bands of creamy, pale yellow or pastel chromatic reflection. Use broad chunky soft-gradient folds on the blue uniform, clean-edged cel cast shadows, dark ultramarine core shadows, radiant cobalt and teal reflections, rosy-purple reflected light, and broad warm cream edge light. Use saturated red piping and a few clean simple large rounded gold buttons and epaulettes. The skin and cloth color transitions are glossy, soft and buoyant, visibly hand-painted in large integrated masses. Shape the drawing with large sweep and wet-looking colored light rather than fine strand detail. Steel chains have relatively thin outlines, wide white highlights and cool teal-gray shadows. Keep the bare field white.\n\nGive the page a bold diagonal, with an asymmetric, idiosyncratic manga action gesture and a close or foreshortened lens. Let a head, hand, sleeve or prop interrupt the title. Interlock chains through negative space in curves and loops. Use a contained 9–12% width colored double-ring volume badge. Keep it subordinate to the face. Fill the page with the figure and set the face large with a readable gaze. Recreate the graphic hierarchy with an original high-contrast black serif \"CITADEL\" directly behind the figure across the top quarter, small red \"GATEWARD CHRONICLES\" above it, small black \"GATEWARD COMICS\" near the bottom edge in a light area, and the correct white volume numeral in the colored badge. Subdivide the main art with generous white gaps. Only these words in the final image. No mobile/player interface, border, outer margins, existing characters, existing title or imprint.\n\nVolume 5 • Mirror Warden. Long ice-silver hair washed in lilac and rosy light, dark amber eyes and a cool sideways smile. The adult warden glances over a lifted shoulder and presents one small moonstone mirror in her black-gloved palm. Close three-quarter portrait from head to lower waist, dark plum cavalry jacket with a one-shoulder scarlet cape, gilded engraved collar clasp and red waist sash. A large silver-blue chain sweeps low behind her. Put the cobalt volume disc by her upper left shoulder in white.",
+        "baseReferencePositions": [
+          3,
+          13
+        ]
+      },
+      "prompt": "Precisely retouch the supplied finished CITADEL Volume 5 cover. Change only the large foreground black-gloved hand and the little brass mirror handle immediately below the glass. Replace the confusing splayed hand with one anatomically clear, compact purple-black gloved fist in three-quarter side view, comfortably wrapped around a slim vertical gold handle. The thumb crosses the handle and anchors the grip. The four grouped fingers curl behind it, indicated by simple clean finger separations where they are visible. Put the junction of the fingers on the outside of the fist, with a smooth palm that clearly continues into the wrist and existing white sleeve cuff. Slightly reduce hand scale and keep the outline readable. Preserve the mirror oval and crescent, character face, hair, costume, pose, chains, page crop, white field, original red \"GATEWARD CHRONICLES\", black \"CITADEL\", blue 5 and black \"GATEWARD COMICS\". Keep the glossy hand-painted soft cel shading, strong colored hair highlights and tall portrait aspect ratio. No text changes or additions.",
+      "sha256": "38ad67bf4277abad9ddf83e27e6fa330ae9d8f4724a39f7d7a8c29919e4fa714",
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "volume": 6,
+      "name": "Clockwork Marshal",
+      "candidate": "06c.png",
+      "file": "citadel-06.png",
+      "preview": "citadel-06.jpg",
+      "scores": {
+        "style": 93,
+        "quality": 91,
+        "type": 97,
+        "notes": "Warm color bands in peach hair, readable cap and layered gold cords, and a rich burgundy cape. The glove at the belt is slightly stiff."
+      },
+      "reference": false,
+      "generationInputs": {
+        "sourceReferencePositions": [
+          8,
+          19
+        ]
+      },
+      "prompt": "Create exactly one very tall (9:16) full-bleed original Japanese action-fantasy manga volume cover. The supplied images are visual references for rendering and graphic design. Draw a fresh original adult heroine, prop, pose and cover identity from the volume brief below.\n\nUse the supplied covers' loose, colorful illustration finish and graphic manga drawing. Eyes are large, round vivid jewel irises with two or three bright circular white catches, compact black wedge upper lashes tapering cleanly, simple brows. The face is a softly rounded manga face with a very small graphic nose and simply inked smiling or determined mouth. Smooth warm blush covers whole cheek planes. Very fine varied outline contour, little line clutter inside the shapes. Hair locks are painted as wide graphic ribbons with broad broken brushy bands of creamy, pale yellow or pastel chromatic reflection. Use broad chunky soft-gradient folds on the blue uniform, clean-edged cel cast shadows, dark ultramarine core shadows, radiant cobalt and teal reflections, rosy-purple reflected light, and broad warm cream edge light. Use saturated red piping and a few clean simple large rounded gold buttons and epaulettes. The skin and cloth color transitions are glossy, soft and buoyant, visibly hand-painted in large integrated masses. Shape the drawing with large sweep and wet-looking colored light rather than fine strand detail. Steel chains have relatively thin outlines, wide white highlights and cool teal-gray shadows. Keep the bare field white.\n\nGive the page a bold diagonal, with an asymmetric, idiosyncratic manga action gesture and a close or foreshortened lens. Let a head, hand, sleeve or prop interrupt the title. Interlock chains through negative space in curves and loops. Use a contained 9–12% width colored double-ring volume badge. Keep it subordinate to the face. Fill the page with the figure and set the face large with a readable gaze. Recreate the graphic hierarchy with an original high-contrast black serif \"CITADEL\" directly behind the figure across the top quarter, small red \"GATEWARD CHRONICLES\" above it, small black \"GATEWARD COMICS\" near the bottom edge in a light area, and the correct white volume numeral in the colored badge. Subdivide the main art with generous white gaps. Only these words in the final image. No mobile/player interface, border, outer margins, existing characters, existing title or imprint.\n\nVolume 6 • Clockwork Marshal. Short apricot-blonde hair under a tipped plum officer cap with gold piping, bright turquoise eyes, a competitive grin. A slightly low-angle portrait of an adult marshal sweeping an oxblood cape across the lower foreground with one hand on her hip. Pale blue high-neck uniform bodice, broad maroon lapels, gold aiguillette and buttons, long gloves and ink-blue trousers. The face is framed by the sweep of her collar and cap brim. Put the grape-colored volume disc in a clear space to the upper right.",
+      "sha256": "3990e4dae5fab5d825fd2e16b6920f76605b3e2cafeab5ab9b79d198bd1ecdc0",
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "volume": 7,
+      "name": "Storm Engineer",
+      "candidate": "07c.png",
+      "file": "citadel-07.png",
+      "preview": "citadel-07.jpg",
+      "scores": {
+        "style": 94,
+        "quality": 94,
+        "type": 97,
+        "notes": "Broken warm highlights on indigo hair, clear expression and a coherent one-handed thundercoil grip. The gold housing retains detail around the electric core."
+      },
+      "reference": false,
+      "generationInputs": {
+        "sourceReferencePositions": [
+          13,
+          3
+        ]
+      },
+      "prompt": "Create exactly one very tall (9:16) full-bleed original Japanese action-fantasy manga volume cover. The supplied images are visual references for rendering and graphic design. Draw a fresh original adult heroine, prop, pose and cover identity from the volume brief below.\n\nUse the supplied covers' loose, colorful illustration finish and graphic manga drawing. Eyes are large, round vivid jewel irises with two or three bright circular white catches, compact black wedge upper lashes tapering cleanly, simple brows. The face is a softly rounded manga face with a very small graphic nose and simply inked smiling or determined mouth. Smooth warm blush covers whole cheek planes. Very fine varied outline contour, little line clutter inside the shapes. Hair locks are painted as wide graphic ribbons with broad broken brushy bands of creamy, pale yellow or pastel chromatic reflection. Use broad chunky soft-gradient folds on the blue uniform, clean-edged cel cast shadows, dark ultramarine core shadows, radiant cobalt and teal reflections, rosy-purple reflected light, and broad warm cream edge light. Use saturated red piping and a few clean simple large rounded gold buttons and epaulettes. The skin and cloth color transitions are glossy, soft and buoyant, visibly hand-painted in large integrated masses. Shape the drawing with large sweep and wet-looking colored light rather than fine strand detail. Steel chains have relatively thin outlines, wide white highlights and cool teal-gray shadows. Keep the bare field white.\n\nGive the page a bold diagonal, with an asymmetric, idiosyncratic manga action gesture and a close or foreshortened lens. Let a head, hand, sleeve or prop interrupt the title. Interlock chains through negative space in curves and loops. Use a contained 9–12% width colored double-ring volume badge. Keep it subordinate to the face. Fill the page with the figure and set the face large with a readable gaze. Recreate the graphic hierarchy with an original high-contrast black serif \"CITADEL\" directly behind the figure across the top quarter, small red \"GATEWARD CHRONICLES\" above it, small black \"GATEWARD COMICS\" near the bottom edge in a light area, and the correct white volume numeral in the colored badge. Subdivide the main art with generous white gaps. Only these words in the final image. No mobile/player interface, border, outer margins, existing characters, existing title or imprint.\n\nVolume 7 • Storm Engineer. A grown woman with an asymmetric black-blue bob, violet tips and garnet eyes. She smiles broadly while turning left and bracing a compact blue and gold thundercoil on her shoulder. The prop has a single bright round glass end and short brass casing. Close three-quarter crop with its cylinder foreshortened toward the left. Navy uniform with a cropped split-tail jacket over a white undershirt, carmine binding and broad gold shoulder knots. Place the red volume disc in white near the upper right.",
+      "sha256": "2696514d25e10f57604da30ce54f0a97226aee8ec603823215f7bf81dbfa69e7",
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "volume": 8,
+      "name": "Gate Commander",
+      "candidate": "08c.png",
+      "file": "citadel-08.png",
+      "preview": "citadel-08.jpg",
+      "scores": {
+        "style": 94,
+        "quality": 94,
+        "type": 97,
+        "notes": "Broken purple and warm highlights, a clean tilted portrait and well-resolved gloves and typography. The navy uniform is more heavily shaded than the references."
+      },
+      "reference": false,
+      "generationInputs": {
+        "sourceReferencePositions": [
+          19,
+          8
+        ]
+      },
+      "prompt": "Create exactly one very tall (9:16) full-bleed original Japanese action-fantasy manga volume cover. The supplied images are visual references for rendering and graphic design. Draw a fresh original adult heroine, prop, pose and cover identity from the volume brief below.\n\nUse the supplied covers' loose, colorful illustration finish and graphic manga drawing. Eyes are large, round vivid jewel irises with two or three bright circular white catches, compact black wedge upper lashes tapering cleanly, simple brows. The face is a softly rounded manga face with a very small graphic nose and simply inked smiling or determined mouth. Smooth warm blush covers whole cheek planes. Very fine varied outline contour, little line clutter inside the shapes. Hair locks are painted as wide graphic ribbons with broad broken brushy bands of creamy, pale yellow or pastel chromatic reflection. Use broad chunky soft-gradient folds on the blue uniform, clean-edged cel cast shadows, dark ultramarine core shadows, radiant cobalt and teal reflections, rosy-purple reflected light, and broad warm cream edge light. Use saturated red piping and a few clean simple large rounded gold buttons and epaulettes. The skin and cloth color transitions are glossy, soft and buoyant, visibly hand-painted in large integrated masses. Shape the drawing with large sweep and wet-looking colored light rather than fine strand detail. Steel chains have relatively thin outlines, wide white highlights and cool teal-gray shadows. Keep the bare field white.\n\nGive the page a bold diagonal, with an asymmetric, idiosyncratic manga action gesture and a close or foreshortened lens. Let a head, hand, sleeve or prop interrupt the title. Interlock chains through negative space in curves and loops. Use a contained 9–12% width colored double-ring volume badge. Keep it subordinate to the face. Fill the page with the figure and set the face large with a readable gaze. Recreate the graphic hierarchy with an original high-contrast black serif \"CITADEL\" directly behind the figure across the top quarter, small red \"GATEWARD CHRONICLES\" above it, small black \"GATEWARD COMICS\" near the bottom edge in a light area, and the correct white volume numeral in the colored badge. Subdivide the main art with generous white gaps. Only these words in the final image. No mobile/player interface, border, outer margins, existing characters, existing title or imprint.\n\nVolume 8 • Gate Commander. A poised adult woman with straight dark aubergine hair with violet sheen, blunt fringe, violet eyes and a serene knowingly amused look. Capture her in a compact seated three-quarter pose with a bent, booted knee large in the lower foreground. One white-gloved hand rests on the raised knee. Wine-red cape, navy high-neck dress uniform with two rows of gold buttons, black riding trousers, gilded epaulettes. Long hair, folded cape and silver links curve into the white gaps. Put a crimson volume disc in the left gap.",
+      "sha256": "fed3dd7e36f9894033472efdb4d29c89315f9a89aa8b955a13051f7e1b609bd7",
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "volume": 9,
+      "name": "Frost Lancer",
+      "candidate": "09c.png",
+      "file": "citadel-09.png",
+      "preview": "citadel-09.jpg",
+      "scores": {
+        "style": 95,
+        "quality": 94,
+        "type": 97,
+        "notes": "Broad pale yellow and lilac planes across pink hair, an expressive foreshortened face and crisp sword, guard and shield geometry."
+      },
+      "reference": true,
+      "generationInputs": {
+        "sourceReferencePositions": [
+          3,
+          13
+        ]
+      },
+      "prompt": "Create exactly one very tall (9:16) full-bleed original Japanese action-fantasy manga volume cover. The supplied images are visual references for rendering and graphic design. Draw a fresh original adult heroine, prop, pose and cover identity from the volume brief below.\n\nUse the supplied covers' loose, colorful illustration finish and graphic manga drawing. Eyes are large, round vivid jewel irises with two or three bright circular white catches, compact black wedge upper lashes tapering cleanly, simple brows. The face is a softly rounded manga face with a very small graphic nose and simply inked smiling or determined mouth. Smooth warm blush covers whole cheek planes. Very fine varied outline contour, little line clutter inside the shapes. Hair locks are painted as wide graphic ribbons with broad broken brushy bands of creamy, pale yellow or pastel chromatic reflection. Use broad chunky soft-gradient folds on the blue uniform, clean-edged cel cast shadows, dark ultramarine core shadows, radiant cobalt and teal reflections, rosy-purple reflected light, and broad warm cream edge light. Use saturated red piping and a few clean simple large rounded gold buttons and epaulettes. The skin and cloth color transitions are glossy, soft and buoyant, visibly hand-painted in large integrated masses. Shape the drawing with large sweep and wet-looking colored light rather than fine strand detail. Steel chains have relatively thin outlines, wide white highlights and cool teal-gray shadows. Keep the bare field white.\n\nGive the page a bold diagonal, with an asymmetric, idiosyncratic manga action gesture and a close or foreshortened lens. Let a head, hand, sleeve or prop interrupt the title. Interlock chains through negative space in curves and loops. Use a contained 9–12% width colored double-ring volume badge. Keep it subordinate to the face. Fill the page with the figure and set the face large with a readable gaze. Recreate the graphic hierarchy with an original high-contrast black serif \"CITADEL\" directly behind the figure across the top quarter, small red \"GATEWARD CHRONICLES\" above it, small black \"GATEWARD COMICS\" near the bottom edge in a light area, and the correct white volume numeral in the colored badge. Subdivide the main art with generous white gaps. Only these words in the final image. No mobile/player interface, border, outer margins, existing characters, existing title or imprint.\n\nVolume 9 • Frost Lancer. Pale pink side-swept hair with one silver lock, sharp violet eyes and a determined expression. The adult lancer lunges toward us past pale steel-blue angular shield plates, both shoulders visible. One white-gloved hand grips an elegant gold-hilted lance whose silver shaft crosses a single diagonal over the lower third. Her fitted cobalt tunic has broad carmine edging and two chunky gold fittings, with a flutter of white-blue cape. Face large, head near upper middle right. Use a small magenta volume disc in the lower-left white opening.",
+      "sha256": "282ffd0e05ab571cef22d5293baae32f65aca2f9e6d411466a8f028bb74f027a",
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "volume": 10,
+      "name": "Sun Runner",
+      "candidate": "10c.png",
+      "file": "citadel-10.png",
+      "preview": "citadel-10.jpg",
+      "scores": {
+        "style": 94,
+        "quality": 91,
+        "type": 97,
+        "notes": "Multicolor indigo braid highlights, bright expression and a strong gold-on-blue palette. The exaggerated foreground glove and narrow flag grip both read."
+      },
+      "reference": false,
+      "generationInputs": {
+        "sourceReferencePositions": [
+          8,
+          19
+        ]
+      },
+      "prompt": "Create exactly one very tall (9:16) full-bleed original Japanese action-fantasy manga volume cover. The supplied images are visual references for rendering and graphic design. Draw a fresh original adult heroine, prop, pose and cover identity from the volume brief below.\n\nUse the supplied covers' loose, colorful illustration finish and graphic manga drawing. Eyes are large, round vivid jewel irises with two or three bright circular white catches, compact black wedge upper lashes tapering cleanly, simple brows. The face is a softly rounded manga face with a very small graphic nose and simply inked smiling or determined mouth. Smooth warm blush covers whole cheek planes. Very fine varied outline contour, little line clutter inside the shapes. Hair locks are painted as wide graphic ribbons with broad broken brushy bands of creamy, pale yellow or pastel chromatic reflection. Use broad chunky soft-gradient folds on the blue uniform, clean-edged cel cast shadows, dark ultramarine core shadows, radiant cobalt and teal reflections, rosy-purple reflected light, and broad warm cream edge light. Use saturated red piping and a few clean simple large rounded gold buttons and epaulettes. The skin and cloth color transitions are glossy, soft and buoyant, visibly hand-painted in large integrated masses. Shape the drawing with large sweep and wet-looking colored light rather than fine strand detail. Steel chains have relatively thin outlines, wide white highlights and cool teal-gray shadows. Keep the bare field white.\n\nGive the page a bold diagonal, with an asymmetric, idiosyncratic manga action gesture and a close or foreshortened lens. Let a head, hand, sleeve or prop interrupt the title. Interlock chains through negative space in curves and loops. Use a contained 9–12% width colored double-ring volume badge. Keep it subordinate to the face. Fill the page with the figure and set the face large with a readable gaze. Recreate the graphic hierarchy with an original high-contrast black serif \"CITADEL\" directly behind the figure across the top quarter, small red \"GATEWARD CHRONICLES\" above it, small black \"GATEWARD COMICS\" near the bottom edge in a light area, and the correct white volume numeral in the colored badge. Subdivide the main art with generous white gaps. Only these words in the final image. No mobile/player interface, border, outer margins, existing characters, existing title or imprint.\n\nVolume 10 • Sun Runner. Deep cobalt braids tipped with amber, narrow warm hazel eyes and a playful open grin. She swings across the page with her nearer gloved arm stretched toward the camera, wrist tipped down, while her other arm lifts a little gold pennant pole over her shoulder. Cobalt cavalry dress coat with a tall scarlet collar, red edges, broad gold harness clasp and split flared tails over snug indigo trousers. Crop low on the thighs, bring her face up behind the extending arm. Use a gold volume disc in a white opening at upper right.",
+      "sha256": "fbf278c49cd2df5ab6649a2691213d03f0be28b67bc76cd001f305f60b9539a7",
+      "width": 941,
+      "height": 1672
+    }
+  ]
+}

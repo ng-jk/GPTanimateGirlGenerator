@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4ee">
+  <title>Cover Studio</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="mast">
+    <a href="/" class="brand"><span aria-hidden="true">C</span> Cover Studio</a>
+    <nav aria-label="Main">
+      <a href="#gallery">Gallery</a>
+      <a href="#create">Create a cover</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div class="intro">
+        <h1 id="title">Manga cover<br><em>studio.</em></h1>
+        <p>Create illustrated covers with GPT Image. Each cover is scored for style, quality, and format before it passes.</p>
+        <div class="actions">
+          <a href="#create" class="button primary">Create a cover <span aria-hidden="true">↗</span></a>
+          <a href="#gallery" class="text-link">View the series <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Sample covers" id="hero-art"></div>
+    </section>
+    <section id="gallery" aria-labelledby="gallery-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Sample series</p>
+          <h2 id="gallery-title">Gateward Chronicles</h2>
+        </div>
+        <p id="gallery-count" class="section-note"></p>
+      </div>
+      <div id="gallery-grid" class="gallery"></div>
+    </section>
+    <section id="create" aria-labelledby="create-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Generator</p>
+          <h2 id="create-title">Create a cover</h2>
+        </div>
+      </div>
+      <div class="workspace">
+        <form id="generator">
+          <div class="field">
+            <label for="mode">Output</label>
+            <select id="mode"><option value="series">Gateward Chronicles · 10 covers</option><option value="single">Custom cover · 1 image</option></select>
+          </div>
+          <div id="single" hidden>
+            <div class="two-fields">
+              <div class="field"><label for="cover-name">Cover name</label><input id="cover-name" maxlength="80" placeholder="Night Archivist"></div>
+              <div class="field"><label for="volume">Volume</label><input id="volume" type="number" min="1" max="99" value="1"></div>
+            </div>
+            <div class="field"><label for="description">Character brief</label><textarea id="description" maxlength="2400" rows="4" placeholder="Describe an original adult character, pose, colors, and prop."></textarea></div>
+          </div>
+          <div class="field">
+            <label for="references">Reference art <span class="muted">(optional)</span></label>
+            <input id="references" type="file" accept="image/png,image/jpeg,image/webp" multiple aria-describedby="ref-hint">
+            <p class="hint" id="ref-hint">Up to 3 PNG, JPEG, or WebP images, 4 MiB each. The reviewer uses gallery examples by default.</p>
+          </div>
+          <label class="check"><input id="conditioning" type="checkbox" checked> Use references in generation as well as review</label>
+          <div class="field attempts"><label for="attempts">Attempts per cover</label><input id="attempts" type="number" required min="1" max="6" value="3"></div>
+          <div class="form-foot"><button class="button primary" type="submit" id="start" disabled>Start generation <span aria-hidden="true">↗</span></button><p id="connection"></p></div>
+        </form>
+        <div class="run-panel">
+          <h3>Generation runs</h3>
+          <label class="sr-only" for="history">Choose a run</label>
+          <select id="history"><option value="">Select a run</option></select>
+          <div id="run-status" role="status" aria-live="polite">Run progress and cover scores will appear here.</div>
+          <div id="run-actions" class="actions" hidden>
+            <button type="button" class="button secondary" id="resume">Continue run</button>
+            <a class="text-link" id="manifest" download="manifest.json">Download manifest</a>
+          </div>
+          <div id="run-results"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>Cover Studio</span><a href="#title">Back to top ↑</a></footer>
+  <dialog id="preview" aria-labelledby="preview-title">
+    <div class="dialog-head"><strong id="preview-title"></strong><form method="dialog"><button aria-label="Close preview">×</button></form></div>
+    <img id="preview-image" alt="">
+    <p id="preview-scores"></p>
+    <p id="preview-note"></p>
+    <a id="preview-download" class="button secondary" download>Download PNG</a>
+  </dialog>
+</body>
+</html>
