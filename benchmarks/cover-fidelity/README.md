@@ -164,6 +164,14 @@ The cartographer's raised head and overlap with the title earned 85 for style, 9
 
 The crossed-blades redraw clarified the foreground fist and separated the two edges but changed the face angle and lighting. It received 77 and 81 for style in two reviews. The continuous dark-spine edit restored the intended value break. Its broad, even gradient reduced the appearance of brushed steel, and it earned 77 for style and 83 for illustration. The reworked title reached 81 for style in its strongest review. The existing crossed-blades cover remains selected at 84 for style and 94 for illustration. [Exact prompts and attachment recipes](reach-and-blade-experiments.json) · [Edit measurements](reach-and-blade-drift.json) · [118 trials and 88 blind rechecks](trials.json)
 
+## Local paint shapes and edges
+
+Ten further retouches tested lower-right hair locks, a billowing skirt and reflected light on cobalt fabric. Three matched comparisons used the same generated edit target and paint brief, with a sparse schematic guide added to one variant in each pair. Reviewers observed hard polygon edges in the guided paint. On the sword, the guide also increased the changed share outside the marked region from 2.44% to 7.47%. On the tide cover, the guide reduced it from 4.38% to 3.40% while the cloth finish score fell one point.
+
+Opening a narrow white slit between the sword cover's locks exposed the chain behind them. One reviewer gave the revised cover 90 for style and 93 for illustration, one style point ahead of the selected sword in the same comparison. Another gave it 85 for style and preferred the selected sword's broader cobalt and cyan planes. The selected sword remains in the set. For the leap, three paired reviews favored the prose repaint's quieter cobalt folds. It scored 79, 88 and 77 for style, with illustration scores of 88, 91 and 90. Its fold bands remained longer and more uniform than the reference, and the selected leap cover remains in the set.
+
+The wider blue reflection on the tide cover scored 87 for style and 92 for illustration in one comparison. A second reviewer gave it 78 for style and saw the broad oval highlight as a loss of fabric structure. The crease revision introduced a short tapering fold with 0.42% of sampled pixels changing outside the planned edits. It scored 84 in two independent reviews. The direct comparison favored the selected tide cover at 87 for style because the elbow and thigh showed clearer value breaks. The ten-cover selection remains at 86.1 on average. [Exact prompts and guide recipes](material-guide-experiments.json) · [Edit measurements](material-guide-drift.json) · [128 trials and 107 blind rechecks](trials.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
