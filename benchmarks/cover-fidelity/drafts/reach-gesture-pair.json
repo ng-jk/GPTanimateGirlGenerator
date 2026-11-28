@@ -1,0 +1,39 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 940,
+    "height": 1673
+  },
+  "brief": "Retouch only the near foreshortened hand, keeping the brass band and the rest of this original cover. Render two plausibly hooked fingertips facing the viewer with short nail planes.",
+  "focal": "The foremost hand with short flexed leading fingers and warm brass below the fingers.",
+  "decisions": {
+    "moment": "The same adult cartographer reaches close to the reader with a compact curling near hand.",
+    "values": "Preserve the full cover's light, midtone and dark masses. Keep hand light subordinate to the face.",
+    "light": "A broad pale highlight across the outward face of the hand. A warmer or cooler midtone where the surface turns.",
+    "space": "Keep the large palm at lower-left foreground, its band at the same height and the face well behind it. Shorten the visible lengths of the two nearest fingers by curling their final joints inward toward the viewer. Position the visible nail planes just above the plane of the palm, while the farther fingers vanish at the left trim.",
+    "color": "Follow the existing color palette in the artwork beyond the localized edit.",
+    "material": "Warm skin opaque soft paint across large areas with a cooler half-tone where each finger bends. Use two size-varied but short pale pink nail planes and small tapered ink breaks.",
+    "finish": "Resolve the hand contour and distinct fabric or skin shapes inside the requested area. Preserve the printed cover around it."
+  },
+  "change": [
+    "Make two bent leading fingers interrupt the upper left with compact rounded ends and short foreshortened nail facets. Show clear flexed joints, avoiding straight upright rods.",
+    "Keep the same palm and hand size, wrist direction, original near thumb, and wide golden band."
+  ],
+  "preserve": [
+    "Original adult face, raised gaze, left-edge trim, brass band, sleeve and clothing silhouettes, other hand, chain, page graphics and exact printed text."
+  ],
+  "references": [
+    {
+      "id": "artwork",
+      "file": "../generated-inputs/reach-head-overlap.png",
+      "role": "target",
+      "use": "Use this original generated whole cover as the sole edit target and keep its exact framing and existing art beyond the hand."
+    },
+    {
+      "id": "hand",
+      "file": "reach-gesture-guide.png",
+      "role": "layout",
+      "use": "This schematic shows only the hand silhouette, wrist direction and the separate overlapping fingers. White here means keep all unmarked artwork from Image 1. Match its gesture, using the original cover's finish and natural anatomy."
+    }
+  ]
+}

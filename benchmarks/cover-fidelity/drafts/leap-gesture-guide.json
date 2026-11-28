@@ -1,0 +1,306 @@
+{
+  "mode": "generate",
+  "canvas": {
+    "width": 953,
+    "height": 1651
+  },
+  "brief": "Primitive positioning guide for hand, wrist and individual fingers.",
+  "focal": "A compact glove with two clearly separated leading tips at the end of the arm.",
+  "decisions": {
+    "moment": "The original adult acrobat is mid-leap, one arm upright and the forward gloved hand flaring toward the right.",
+    "values": "Preserve the full cover's light, midtone and dark masses. Keep hand light subordinate to the face.",
+    "light": "A broad pale highlight across the outward face of the hand. A warmer or cooler midtone where the surface turns.",
+    "space": "Wrist and cuff remain fixed. The glove's index angles diagonally upper-right, and the little finger flares slightly lower-right. Middle and ring fingers bend individually toward the palm while the thumb braces them.",
+    "color": "Follow the existing color palette in the artwork beyond the localized edit.",
+    "material": "Off-white fabric with broad icy-lilac blue half-planes. Use a dark tapered contour and short uneven creases at the folded knuckles without glossy filigree.",
+    "finish": "Resolve the hand contour and distinct fabric or skin shapes inside the requested area. Preserve the printed cover around it."
+  },
+  "layout": [
+    {
+      "id": "white-cuff-proxy",
+      "kind": "object",
+      "box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "z": 0,
+      "description": "white cuff proxy",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#9b9ea9",
+        "points": [
+          [
+            0.691,
+            0.329
+          ],
+          [
+            0.731,
+            0.296
+          ],
+          [
+            0.777,
+            0.28
+          ],
+          [
+            0.805,
+            0.302
+          ],
+          [
+            0.793,
+            0.333
+          ],
+          [
+            0.727,
+            0.35
+          ]
+        ]
+      }
+    },
+    {
+      "id": "glove-palm",
+      "kind": "object",
+      "box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "z": 1,
+      "description": "glove palm",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#c2c4cb",
+        "points": [
+          [
+            0.763,
+            0.286
+          ],
+          [
+            0.805,
+            0.266
+          ],
+          [
+            0.845,
+            0.263
+          ],
+          [
+            0.879,
+            0.266
+          ],
+          [
+            0.91,
+            0.283
+          ],
+          [
+            0.905,
+            0.306
+          ],
+          [
+            0.876,
+            0.321
+          ],
+          [
+            0.823,
+            0.332
+          ],
+          [
+            0.796,
+            0.323
+          ],
+          [
+            0.779,
+            0.31
+          ]
+        ]
+      }
+    },
+    {
+      "id": "upper-leading-index",
+      "kind": "object",
+      "box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "z": 2,
+      "description": "upper leading index",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#b5b9c4",
+        "points": [
+          [
+            0.859,
+            0.269
+          ],
+          [
+            0.907,
+            0.263
+          ],
+          [
+            0.95,
+            0.25
+          ],
+          [
+            0.977,
+            0.242
+          ],
+          [
+            0.989,
+            0.246
+          ],
+          [
+            0.986,
+            0.256
+          ],
+          [
+            0.957,
+            0.268
+          ],
+          [
+            0.93,
+            0.276
+          ],
+          [
+            0.904,
+            0.284
+          ],
+          [
+            0.878,
+            0.289
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lower-flared-finger",
+      "kind": "object",
+      "box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "z": 3,
+      "description": "lower flared finger",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#b0b5c1",
+        "points": [
+          [
+            0.88,
+            0.288
+          ],
+          [
+            0.909,
+            0.295
+          ],
+          [
+            0.936,
+            0.306
+          ],
+          [
+            0.967,
+            0.31
+          ],
+          [
+            0.986,
+            0.315
+          ],
+          [
+            0.989,
+            0.323
+          ],
+          [
+            0.977,
+            0.33
+          ],
+          [
+            0.945,
+            0.326
+          ],
+          [
+            0.908,
+            0.321
+          ],
+          [
+            0.886,
+            0.314
+          ],
+          [
+            0.865,
+            0.307
+          ]
+        ]
+      }
+    },
+    {
+      "id": "folded-finger-overlap",
+      "kind": "object",
+      "box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "z": 4,
+      "description": "folded finger overlap",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#939aa9",
+        "points": [
+          [
+            0.808,
+            0.286
+          ],
+          [
+            0.843,
+            0.28
+          ],
+          [
+            0.869,
+            0.287
+          ],
+          [
+            0.882,
+            0.299
+          ],
+          [
+            0.882,
+            0.315
+          ],
+          [
+            0.867,
+            0.321
+          ],
+          [
+            0.852,
+            0.308
+          ],
+          [
+            0.841,
+            0.303
+          ],
+          [
+            0.83,
+            0.305
+          ],
+          [
+            0.827,
+            0.319
+          ],
+          [
+            0.814,
+            0.318
+          ],
+          [
+            0.808,
+            0.304
+          ]
+        ]
+      }
+    }
+  ]
+}

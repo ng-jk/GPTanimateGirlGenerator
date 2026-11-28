@@ -1,0 +1,39 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 940,
+    "height": 1673
+  },
+  "brief": "Retouch only the exposed near forearm and palm of the existing complete original manga cover. Bring the reaching hand into the left trim as a low edge-on gesture while keeping the existing shoulder in place.",
+  "focal": "The slanted forearm and a narrow oblique palm continuing the reaching action.",
+  "decisions": {
+    "moment": "The same adult courier twists her upper body as her near right arm reaches outward across the foreground toward frame left.",
+    "values": "Preserve the full cover's light, midtone and dark masses. Keep hand light subordinate to the face.",
+    "light": "A broad pale highlight across the outward face of the hand. A warmer or cooler midtone where the surface turns.",
+    "space": "The shoulder stays fixed. Keep the elbow-to-wrist nearly horizontal, with the wrist center around 18% from the left and 40% from the top. Show a low tilted palm from the underside, wider leftward, with only a thumb crossing above the arm and thin partly cropped tips.",
+    "color": "Follow the existing color palette in the artwork beyond the localized edit.",
+    "material": "Skin is a broad softly painted warm plane and one restrained lavender-rose turning shadow. Weight one taper under the palm and limit crease ink.",
+    "finish": "Resolve the hand contour and distinct fabric or skin shapes inside the requested area. Preserve the printed cover around it."
+  },
+  "change": [
+    "Replace the upright open palm with a narrow oblique hand, about one third shorter vertically. Let the fingers reach beyond the left crop and angle one visible thumb above the palm.",
+    "Keep an unbroken clean now slimmer wrist connection and place the broadest skin light on the proximal forearm."
+  ],
+  "preserve": [
+    "Original face, hair, coat trim and shoulder, lower pose, existing chains behind and around the arm, exact masthead, Japanese headline, volume seal, credits and footer."
+  ],
+  "references": [
+    {
+      "id": "artwork",
+      "file": "../generated-inputs/action-close-hand.png",
+      "role": "target",
+      "use": "Use this original generated whole cover as the sole edit target and keep its exact framing and existing art beyond the hand."
+    },
+    {
+      "id": "hand",
+      "file": "action-gesture-guide.png",
+      "role": "layout",
+      "use": "This schematic shows only the hand silhouette, wrist direction and the separate overlapping fingers. White here means keep all unmarked artwork from Image 1. Match its gesture, using the original cover's finish and natural anatomy."
+    }
+  ]
+}

@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **86.2/100** for style, with a range of **83–91/100**. Two blind reviewers gave the selected sword cover 91. The higher-compass cover enters the selection at 87 for style, 91 for illustration and 95 for manga-cover type. The selected records report illustration quality from 90 to 94 and manga-cover type from 91 to 97. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json)
+The ten selected new-artwork studies average **85.7/100** for style, with a range of **82–91/100**. Two blind reviewers gave the selected sword cover 91. The two-direction leap enters at 82 for style, 91 for illustration and 95 for manga-cover type after two direct comparisons favored it. Its predecessor had an earlier selected score of 87, which explains the lower average across the recorded shortlist. The selected illustration scores range from 90 to 94 and manga-cover type from 91 to 96. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json)
 
 ## Close-up reference board experiments
 
@@ -192,7 +192,19 @@ Three matched repaint pairs tested whether a full image from another scene could
 
 For the sword, prose opened the lower hair silhouette. A subsequent crown repaint added the clearest blue-violet shadow and earned 94 for illustration, while the same reviewer preferred the selected sword for style, 86 to 85. The throne and tide retained more reference-like fabric in the selected controls. The full redraws shifted fabric and silhouette despite maintaining the title system. A later tide repaint blended the hard sleeve band back into the fabric and scored 79 for style and 90 for illustration. Reviewers found no identifiable exact irregular marks shared with either source at the scales they compared.
 
-The ten-cover selection remains at **86.2 for style**. The compiler can now produce a control from the same draft with `--without-reference paint`. The example shows how to set up that comparison. Exact generation prompts for these trials are recorded separately. [Example paired draft](drafts/cross-cover-paint-pair.json) · [Exact generation prompts](cross-cover-paint-experiments.json) · [Edit measurements](cross-cover-paint-drift.json) · [148 trials and 127 blind rechecks](trials.json)
+That round left the ten-cover selection at **86.2 for style**. The compiler can produce a control from the same draft with `--without-reference paint`. The example shows how to set up that comparison. Exact generation prompts for these trials are recorded separately. [Example paired draft](drafts/cross-cover-paint-pair.json) · [Exact generation prompts](cross-cover-paint-experiments.json) · [Edit measurements](cross-cover-paint-drift.json) · [148 trials and 127 blind rechecks](trials.json)
+
+## Hand silhouettes and overlaps
+
+Three matched pairs used one compiled draft each. The guide variant added a schematic of the wrist, palm and individual fingertips, while the control omitted that one attachment and its role instruction. The guide and the target started at the same aspect ratio. The guided reach render returned an aspect ratio 8.92% wider than its target, so its matched pixel measurement is unavailable.
+
+| Cover | Style with prose /100 | Style with guide /100 | Visual result |
+| --- | ---: | ---: | --- |
+| Oblique wrist at the left trim | 86 | 84 | Prose gave a clearer diagonal. The guide held the hand pose close to its edit rectangle, with 1.55% of pixels changing outside it versus 5.79% for prose. |
+| Foreshortened reach | 83 | 79 | Prose separated the two bends and nail angles. The guide produced near-symmetric hooks. |
+| Two-direction leap glove | 81 | 82 | The guide recovered the compact stack of curled fingers and two separate leading tips. |
+
+The leap guide also scored 82 in a second blind review. In those two comparisons its predecessor scored 77 and 80. The guided glove earned 91 and 90 for illustration and 95 and 93 for cover type, so it replaced the earlier leap. The darker skirt repaint preserved the glove but lost fold relief. On the action cover, changing the issue disc from white to red improved the graphic hierarchy in the follow-up comparison. It earned 88 for illustration. [Exact prompts](hand-gesture-experiments.json) · [Edit measurements and aspect ratios](hand-gesture-drift.json) · [158 trials and 138 blind rechecks](trials.json)
 
 ## Run the benchmark
 

@@ -15,6 +15,12 @@ Run a prose-only edit on the same target before adding a guide to a soft-materia
 
 Compare the full result to the original after either edit. Use `drift` with the planned region or union of regions, then inspect the protected area and the changed details. A tightly localized edit can still weaken the painted finish.
 
+## Hands at the trim
+
+Use a few separate polygons for the wrist, palm, leading fingers and any curled fingers that overlap them. Show shapes in their actual positions on the full canvas and leave blank areas around them. For a foreshortened hand, vary finger length and bend, and give each visible nail plane its own angle. State those same geometric constraints in the edit draft so the prose control still has the full request.
+
+Compile the control with `--without-reference` and compare both outputs. A guide helped the two-direction glove by showing which tips protrude and which knuckles overlap. Prose gave a more natural oblique palm and unequal finger bends in other tests. Check the returned aspect ratio first. If it changed materially, assess the cover framing visually before trying a pixel comparison.
+
 ```shell
 node scripts/craft.mjs plate examples/placement-cover.json --out placement.png
 ```

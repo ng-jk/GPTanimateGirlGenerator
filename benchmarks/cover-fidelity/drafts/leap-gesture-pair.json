@@ -1,0 +1,39 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 953,
+    "height": 1651
+  },
+  "brief": "Retouch only the extended white-gloved hand on this finished original manga cover. Preserve the whole character and page. Turn the single-point gesture into a foreshortened open two-direction gesture.",
+  "focal": "A compact glove with two clearly separated leading tips at the end of the arm.",
+  "decisions": {
+    "moment": "The original adult acrobat is mid-leap, one arm upright and the forward gloved hand flaring toward the right.",
+    "values": "Preserve the full cover's light, midtone and dark masses. Keep hand light subordinate to the face.",
+    "light": "A broad pale highlight across the outward face of the hand. A warmer or cooler midtone where the surface turns.",
+    "space": "Wrist and cuff remain fixed. The glove's index angles diagonally upper-right, and the little finger flares slightly lower-right. Middle and ring fingers bend individually toward the palm while the thumb braces them.",
+    "color": "Follow the existing color palette in the artwork beyond the localized edit.",
+    "material": "Off-white fabric with broad icy-lilac blue half-planes. Use a dark tapered contour and short uneven creases at the folded knuckles without glossy filigree.",
+    "finish": "Resolve the hand contour and distinct fabric or skin shapes inside the requested area. Preserve the printed cover around it."
+  },
+  "change": [
+    "Open two separated leading digits from the compact rotated three-quarter glove, leaving a recognizable white gap at frame right. Keep the longest digit above and shorter splayed lower digit.",
+    "Make the upper digit reach near 96% page width around 25% page height. Lower digit extends toward 96% width around 30% page height. Keep the folded center digits and thumb readable."
+  ],
+  "preserve": [
+    "Exact arm and cuff position, face, hair, grin, costume, lower skirt, Japanese headline, masthead, issue circle, credits, publisher mark and crop."
+  ],
+  "references": [
+    {
+      "id": "artwork",
+      "file": "../generated-inputs/leap-plate-render.png",
+      "role": "target",
+      "use": "Use this original generated whole cover as the sole edit target and keep its exact framing and existing art beyond the hand."
+    },
+    {
+      "id": "hand",
+      "file": "leap-gesture-guide.png",
+      "role": "layout",
+      "use": "This schematic shows only the hand silhouette, wrist direction and the separate overlapping fingers. White here means keep all unmarked artwork from Image 1. Match its gesture, using the original cover's finish and natural anatomy."
+    }
+  ]
+}
