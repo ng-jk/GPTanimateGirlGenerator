@@ -2,139 +2,6 @@
   "requested": 10,
   "reviews": [
     {
-      "candidate": "pilot-single.png",
-      "variant": "initial single anchor",
-      "references": [
-        "ref-08"
-      ],
-      "reviewer": "Independent pilot visual reviewer",
-      "method": "independent-visual",
-      "scales": {
-        "thumbnail": true,
-        "detail": true
-      },
-      "axes": {
-        "layout": {
-          "score": 16,
-          "evidence": "The title overlaps the figure and chains animate the white space. The torso is more upright with less twist."
-        },
-        "values": {
-          "score": 17,
-          "evidence": "White, navy, red and gold are close, with deeper blue midtones and fewer small bright accents."
-        },
-        "drawing": {
-          "score": 14,
-          "evidence": "The face and swept hair read well. The contours are more uniform and the lids, nose and face planes are softer."
-        },
-        "material": {
-          "score": 15,
-          "evidence": "Broad satin gradients replace shorter angular patches of color along fold edges."
-        },
-        "typography": {
-          "score": 14,
-          "evidence": "The masthead is shallower, the upper line is all red, and the creator credit is smaller."
-        }
-      },
-      "quality": {
-        "score": 90,
-        "evidence": "Full-size inspection of line/paint coherence, legibility, posing and layout."
-      },
-      "type": {
-        "score": 96,
-        "evidence": "Volume badge, oversized title and lower imprint establish the manga-volume format."
-      },
-      "nextCorrection": "Redraw the navy uniform with discrete angular folds and broken cooler reflections."
-    },
-    {
-      "candidate": "pilot-two.png",
-      "variant": "two reference anchors",
-      "references": [
-        "ref-08",
-        "ref-03"
-      ],
-      "reviewer": "Independent pilot visual reviewer",
-      "method": "independent-visual",
-      "scales": {
-        "thumbnail": true,
-        "detail": true
-      },
-      "axes": {
-        "layout": {
-          "score": 16,
-          "evidence": "The raised arm makes a strong silhouette. The body stays more upright and less torque-driven."
-        },
-        "values": {
-          "score": 16,
-          "evidence": "The dark satin cloth and exaggerated cyan-purple sweep differ from smaller color accents."
-        },
-        "drawing": {
-          "score": 13,
-          "evidence": "Heavy uniform lashes and even face segmentation are visible at detail scale."
-        },
-        "material": {
-          "score": 14,
-          "evidence": "The uninterrupted hair shine and broader highlights differ from the layered source finish."
-        },
-        "typography": {
-          "score": 12,
-          "evidence": "Basic volume cover hierarchy works. The title and byline have less visual mass than the reference graphics."
-        }
-      },
-      "quality": {
-        "score": 89,
-        "evidence": "Full-size inspection of line/paint coherence, legibility, posing and layout."
-      },
-      "type": {
-        "score": 95,
-        "evidence": "Volume badge, oversized title and lower imprint establish the manga-volume format."
-      },
-      "nextCorrection": "Re-ink hair and eyes with tapered marks, break up the shine band and layer the catchlights."
-    },
-    {
-      "candidate": "pilot-structural.png",
-      "variant": "unstyled structural control",
-      "references": [
-        "ref-13"
-      ],
-      "reviewer": "Independent pilot visual reviewer",
-      "method": "independent-visual",
-      "scales": {
-        "thumbnail": true,
-        "detail": true
-      },
-      "axes": {
-        "layout": {
-          "score": 13,
-          "evidence": "The static bust crop concentrates weight around the upper figure."
-        },
-        "values": {
-          "score": 13,
-          "evidence": "Matte blocky paint flattens the larger value masses."
-        },
-        "drawing": {
-          "score": 11,
-          "evidence": "Simplified irises and straight-on face lack the reference's angle and detail."
-        },
-        "material": {
-          "score": 11,
-          "evidence": "Broad polygons omit the sharper localized glossy paint treatment."
-        },
-        "typography": {
-          "score": 10,
-          "evidence": "Missing side credit gives it a promotional illustration read."
-        }
-      },
-      "quality": {
-        "score": 85,
-        "evidence": "Full-size inspection of line/paint coherence, legibility, posing and layout."
-      },
-      "type": {
-        "score": 85,
-        "evidence": "Manga volume signals are present but the static crop and missing credit resemble promotional key art."
-      },
-      "nextCorrection": "Recompose as a tilted action pose with the prop across the frame and a stacked creator block."
-    },
-    {
       "candidate": "action-study.png",
       "variant": "compiled per-cover design",
       "references": [
@@ -176,7 +43,8 @@
         "score": 97,
         "evidence": "Volume badge, oversized title and lower imprint establish the manga-volume format."
       },
-      "nextCorrection": "Add a compressed cyan-to-deep-blue reflection and one or two pink glints to the upper blue sleeve."
+      "nextCorrection": "Add a compressed cyan-to-deep-blue reflection and one or two pink glints to the upper blue sleeve.",
+      "sha256": "50177b6fd652c43c09698616a016aaf490b1fd548bd8b24b8e44f5266fe81b53"
     },
     {
       "candidate": "seated-study.png",
@@ -220,7 +88,8 @@
         "score": 95,
         "evidence": "Volume badge, oversized title and lower imprint establish the manga-volume format."
       },
-      "nextCorrection": "Rebuild the dominant shoulder cape fold with a dark red plane against a narrow hot pink-red highlight."
+      "nextCorrection": "Rebuild the dominant shoulder cape fold with a dark red plane against a narrow hot pink-red highlight.",
+      "sha256": "57eb06f947a4d19ba48778d14cccd16307be373a92afcc89a37092c21667d17b"
     },
     {
       "candidate": "profile-study.png",
@@ -264,15 +133,16 @@
         "score": 95,
         "evidence": "Volume badge, oversized title and lower imprint establish the manga-volume format."
       },
-      "nextCorrection": "Restore a hard-edged blue-to-cyan reflected plane and one narrow pale ridge on the foreground sleeve."
+      "nextCorrection": "Restore a hard-edged blue-to-cyan reflected plane and one narrow pale ridge on the foreground sleeve.",
+      "sha256": "ca4e006a9d109b37445062a5fef753b17aca2d714e0aa7929e5bedf70de1326e"
     },
     {
-      "candidate": "action-edit-probe.png",
-      "variant": "source-preserving derivative edit",
+      "candidate": "lane-reach.png",
+      "variant": "compiled per-cover design with Japanese cover typography",
       "references": [
-        "ref-08"
+        "ref-13"
       ],
-      "reviewer": "Independent derivative-edit visual reviewer",
+      "reviewer": "Independent expanded-series visual reviewer",
       "method": "independent-visual",
       "scales": {
         "thumbnail": true,
@@ -280,123 +150,306 @@
       },
       "axes": {
         "layout": {
-          "score": 18,
-          "evidence": "Preserves the outward reach, torso twist, badge, left credit pocket and chains. The lower face and dark bottom close some original white gaps."
+          "score": 16,
+          "evidence": "Forward hand and sash silhouette hold. Face and hand sit lower and chain loops are absent."
         },
         "values": {
-          "score": 17,
-          "evidence": "Clean white, hot red and gold, and cool blue hold. Navy reads darker and the bounced glints are narrower."
+          "score": 16,
+          "evidence": "Coral, navy and cyan relation holds with less localized glow."
         },
         "drawing": {
           "score": 16,
-          "evidence": "The gesture and body turn hold. Finer eyes and ear and more angular face replace the broad source graphic shapes."
+          "evidence": "Face communicates well, while the fingers are flatter and rear arm more relaxed."
         },
         "material": {
-          "score": 17,
-          "evidence": "Gold and steel highlights read. Satin gradients are smoother and cyan-pink breaks are fewer."
+          "score": 12,
+          "evidence": "Diffuse palm shadows and matte blue diminish observed skin and cloth sheen."
         },
         "typography": {
-          "score": 17,
-          "evidence": "The black serif, red-black strip, badge and imprint align. The masthead breathes more and credits form one compact block."
-        }
-      },
-      "quality": {
-        "score": 90,
-        "evidence": "Readable original graphic layers and redrawn surfaces, with differences in highlight and facial detail."
-      },
-      "type": {
-        "score": 97,
-        "evidence": "Reads as a manga volume at thumbnail size."
-      },
-      "nextCorrection": "Restore broad stepped cyan and lavender reflections on the coat and the white channels between its masses."
-    },
-    {
-      "candidate": "seated-edit-probe.png",
-      "variant": "source-preserving derivative edit",
-      "references": [
-        "ref-14"
-      ],
-      "reviewer": "Independent derivative-edit visual reviewer",
-      "method": "independent-visual",
-      "scales": {
-        "thumbnail": true,
-        "detail": true
-      },
-      "axes": {
-        "layout": {
-          "score": 18,
-          "evidence": "Symmetric cape, crossed knee, chair and left badge hold. There is more head clearance and a wider pale text gap."
-        },
-        "values": {
-          "score": 18,
-          "evidence": "Red, navy, white gloves, gold and violet leg light hold. Lower-half seam transitions are softer."
-        },
-        "drawing": {
-          "score": 17,
-          "evidence": "Viewpoint and hand and leg placement hold. Smaller lips and finer lines flatten the facial expression."
-        },
-        "material": {
-          "score": 17,
-          "evidence": "Main cape folds hold. Tights have feathered grainy highlights instead of sharply bounded paint and hardware reads flatter."
-        },
-        "typography": {
-          "score": 17,
-          "evidence": "The title bleeds less and the credit lines have less weight and hierarchy."
-        }
-      },
-      "quality": {
-        "score": 92,
-        "evidence": "Readable original graphic layers and redrawn surfaces, with differences in highlight and facial detail."
-      },
-      "type": {
-        "score": 97,
-        "evidence": "Reads as a manga volume at thumbnail size."
-      },
-      "nextCorrection": "Reshape knees and thighs into hard-edged violet patches with soft transitions only inside."
-    },
-    {
-      "candidate": "profile-edit-probe.png",
-      "variant": "source-preserving derivative edit",
-      "references": [
-        "ref-15"
-      ],
-      "reviewer": "Independent derivative-edit visual reviewer",
-      "method": "independent-visual",
-      "scales": {
-        "thumbnail": true,
-        "detail": true
-      },
-      "axes": {
-        "layout": {
-          "score": 19,
-          "evidence": "The S-curve, arm and book, badge and white pocket hold. The cap sits below the header."
-        },
-        "values": {
-          "score": 17,
-          "evidence": "White, teal and red match broadly. Teal is quieter with subdued separation on sleeves and gloves."
-        },
-        "drawing": {
-          "score": 17,
-          "evidence": "Proportions and silhouette hold. Longer eyelid strokes and many hair strands give a finer finish."
-        },
-        "material": {
-          "score": 17,
-          "evidence": "Thin copper ribbons and subdued teal diffusion replace broader broken ribbons, cool whites and angular fold accents."
-        },
-        "typography": {
-          "score": 16,
-          "evidence": "Top line, badge and credit placement hold. Less masthead coverage, reduced credit tiers and serif footer differ."
+          "score": 15,
+          "evidence": "Right credits and badge read. Bottom imprint and framing chains change."
         }
       },
       "quality": {
         "score": 91,
-        "evidence": "Readable original graphic layers and redrawn surfaces, with differences in highlight and facial detail."
+        "evidence": "Compared rendering, articulation and layout at native-detail and thumbnail scales."
+      },
+      "type": {
+        "score": 88,
+        "evidence": "Assessed manga volume identity via graphic hierarchy, figure scale and cover signals."
+      },
+      "nextCorrection": "Paint a pale peach cap and separated cast shadows across the leading fingers.",
+      "sha256": "0246e4384918f2cb0daef433d4443c9083dfa38f54fbce194072cf5984be62f8"
+    },
+    {
+      "candidate": "lane-rings.png",
+      "variant": "compiled per-cover design with Japanese cover typography",
+      "references": [
+        "ref-17"
+      ],
+      "reviewer": "Independent expanded-series visual reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 12,
+          "evidence": "Unilateral arm and grounding book replace the bilateral floating figure."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "Pink and blue hold; the purple and red foreground are brighter."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "Thinner almond eyes, less rounded head and weaker figure counter-twist."
+        },
+        "material": {
+          "score": 12,
+          "evidence": "Orbit is vector-sharp, cloth matte and chains out of focus."
+        },
+        "typography": {
+          "score": 11,
+          "evidence": "Credits, volume badge relationship and imprint placement change noticeably."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Compared rendering, articulation and layout at native-detail and thumbnail scales."
+      },
+      "type": {
+        "score": 87,
+        "evidence": "Assessed manga volume identity via graphic hierarchy, figure scale and cover signals."
+      },
+      "nextCorrection": "Restore a bilateral raised gesture and reopen the lower-right white area.",
+      "sha256": "77de1769636d3f2b4740133a2e5bf01f8eee2e3533402d2d1381feec4dd0cb8b"
+    },
+    {
+      "candidate": "lane-duet.png",
+      "variant": "compiled per-cover design with Japanese cover typography",
+      "references": [
+        "ref-18"
+      ],
+      "reviewer": "Independent expanded-series visual reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 13,
+          "evidence": "Two heads and chair read. A lower entrance and crossed dark legs compress the composition."
+        },
+        "values": {
+          "score": 12,
+          "evidence": "Large pale lower diagonal and gold area shrink, burgundy and navy darken."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "Face drawing is clean; gaze interaction and gesture are gentler."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "Textiles are stiff and gold edges lose wide plastic highlights."
+        },
+        "typography": {
+          "score": 13,
+          "evidence": "Credits sit in bright white instead of partly over gold and outline."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Compared rendering, articulation and layout at native-detail and thumbnail scales."
+      },
+      "type": {
+        "score": 89,
+        "evidence": "Assessed manga volume identity via graphic hierarchy, figure scale and cover signals."
+      },
+      "nextCorrection": "Restore the bright diagonal with pale fabric or chair highlight next to the dark torso.",
+      "sha256": "036ed8da8f8fe624c75fb3828beea5409acd3bdc18992e3f8fbe6222832440ce"
+    },
+    {
+      "candidate": "lane-blade.png",
+      "variant": "compiled per-cover design with Japanese cover typography",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "Independent expanded-series visual reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 15,
+          "evidence": "Sword and shield survive but form a round lower mass and face drops."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "Cool design holds, with darker coral hair and less gold."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "Eyes and tapered linework are close, but the body is more guarded and less foreshortened."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "Soft decorated steel differs from hard blue-white cutoffs and yellow glints."
+        },
+        "typography": {
+          "score": 14,
+          "evidence": "Masthead overlaps are less tinted and credit and badge shift down."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Compared rendering, articulation and layout at native-detail and thumbnail scales."
+      },
+      "type": {
+        "score": 89,
+        "evidence": "Assessed manga volume identity via graphic hierarchy, figure scale and cover signals."
+      },
+      "nextCorrection": "Break the round shield into an angled bright plane so two directional metal marks meet near the eyes.",
+      "sha256": "68bdc29c570c606bcf4c622fa0deae9ae28fa7d0ee852ed97ddfa38d4b5b1c6a"
+    },
+    {
+      "candidate": "lane-leap.png",
+      "variant": "compiled per-cover design with Japanese cover typography",
+      "references": [
+        "ref-21"
+      ],
+      "reviewer": "Independent expanded-series visual reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 13,
+          "evidence": "Front-facing extended hand replaces the up-and-over arm silhouette."
+        },
+        "values": {
+          "score": 14,
+          "evidence": "Teal, blue and gold hold while gloss is quieter and right paper more open."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The expression works, but fingers are thin and the action differs."
+        },
+        "material": {
+          "score": 12,
+          "evidence": "Fabric is comparatively dry without focused synthetic sheen."
+        },
+        "typography": {
+          "score": 13,
+          "evidence": "The imprint and credits shift to newly open pockets."
+        }
+      },
+      "quality": {
+        "score": 89,
+        "evidence": "Compared rendering, articulation and layout at native-detail and thumbnail scales."
+      },
+      "type": {
+        "score": 89,
+        "evidence": "Assessed manga volume identity via graphic hierarchy, figure scale and cover signals."
+      },
+      "nextCorrection": "Lift one arm upward and pull the projecting glove back across the chest.",
+      "sha256": "b6c8b54b4ae1cbf27dd54a5a33c331d3d63d0c65275943d7924ad8a8577afac3"
+    },
+    {
+      "candidate": "epee-value-lock.png",
+      "variant": "compiled original design with preserved brightness-grouping constraints",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "Independent value-group visual reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "Raised arm, badge and face align at thumbnail. Blade tilts and ends inside the top edge."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Pastel lavender, pink and cream-yellow dominate instead of wider blue and cyan reflections."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "Face is longer and finer inked, with sharper elbow and glove folds."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "Highlights trace individual strands and cloth is more faceted than the source's broad reflected patches and rounded glaze."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "Title layering, credit stack, badge and low-right imprint share their reading order."
+        }
+      },
+      "quality": {
+        "score": 93,
+        "evidence": "Full-size inspection confirmed readable geometry, anatomically coherent rendering and clear type."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Black layered masthead, credits, volume disk, figure and lower imprint read as the same cover format."
+      },
+      "nextCorrection": "Restore broad cyan-blue reflections in the outer hair and steel, with warm pink and yellow in broken patches.",
+      "sha256": "044c241af55f76b0583ff39b05d140e8c0c9ea7c59b5f6ba5fa091698a3206e8"
+    },
+    {
+      "candidate": "tide-value-lock.png",
+      "variant": "compiled original design with preserved brightness-grouping constraints",
+      "references": [
+        "ref-07"
+      ],
+      "reviewer": "Independent value-group visual reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "Pose, face and left badge read. The thigh exits through the bottom instead of the right, opening more white."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Royal and navy blue with pink shoulder light replace larger cyan planes, and the volume disk is greener."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "Sharper jaw, lashes and waist taper add angularity."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "Brass epaulettes look rigid and cloth shadows are hard planes instead of rounded shading."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "Top graphics keep their order. Imprint moves to the right and the arm fades near it."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Full-size inspection confirmed readable geometry, anatomically coherent rendering and clear type."
       },
       "type": {
         "score": 96,
-        "evidence": "Reads as a manga volume at thumbnail size."
+        "evidence": "Black layered masthead, credits, volume disk, figure and lower imprint read as the same cover format."
       },
-      "nextCorrection": "Restore high-contrast cool facets on the sleeves and gloves."
+      "nextCorrection": "Repaint the torso and sleeves with broad cobalt-to-cyan gradients following the round form, and soften angular fold shadows.",
+      "sha256": "92681f11e63ef8fcab47e2ab4a8dbd98b43e74924e431c42a76dd59a5ffc4d76"
     }
   ]
 }

@@ -22,10 +22,16 @@ The earlier gallery repeated near-camera faces, a similar chain pattern and a sh
 
 The single-reference action pilot measured 0.519 mean luma and 0.163 dark share against 0.590 and 0.104 in its closest reference. The visual check traced the excessive dark area to the jacket and lower silhouette.
 
+## Current ten-cover selection
+
+Independent visual review scored the ten original compositions **65–84/100 for style**. The best original new composition was Épée at 84. The best separately tracked source-preserving edit was the seated study at 87. The 100/100 gate currently accepts zero covers.
+
+Preserving the reference’s major value groups raised the two original studies from 76 to 84 and 65 to 81 in independent reviews. Local material retouches then scored 80 and 78. The reviewers still distinguish the contours, surface treatment and some page placement. [Selected reviews](reviews.json) · [All 21 trial reviews](trials.json)
+
 ## Run the benchmark
 
-1. Prepare a local folder of cropped references with phone and player elements removed.
-2. Adapt the [cover draft](../../skills/gpt-image-prompt-craft/examples/manga-cover.json), compile it and render the prompt.
+1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
+2. Adapt the [study drafts](drafts) or the [general cover example](../../skills/gpt-image-prompt-craft/examples/manga-cover.json). Compile and render with GPT Image.
 3. Use `verify` to locate differences and have an independent reviewer compare the render using the [review protocol](../../skills/gpt-image-prompt-craft/references/review.md).
 4. Record each review and make one targeted correction. Supply a batch with `requested: 10` and one review per selected image to check the set against the acceptance gate.
 

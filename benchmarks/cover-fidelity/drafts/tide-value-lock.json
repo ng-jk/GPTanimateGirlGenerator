@@ -1,0 +1,112 @@
+{
+  "mode": "generate",
+  "brief": "An original adult storm scout with very pale green-gold tapering pixie hair, almond dark cyan eyes and a small impish smile fills the top right of an off-angle manga cover. Her figure descends diagonally into a bent navy knee at the lower left, her gloved arm and red cuff interrupt the left edge. Regal jacket in a few saturated bright blue cloth planes, thin vermilion piping and two plain brass closures. Pale white paper pockets separate the hair, arm, waist and knee. A few line-painted steel chain links are visible from the waist into both margins. No chair or upholstered objects.",
+  "focal": "the face and silhouette established by this volume's own pose",
+  "canvas": {
+    "width": 1056,
+    "height": 1824
+  },
+  "decisions": {
+    "moment": "An original adult storm scout with very pale green-gold tapering pixie hair, almond dark cyan eyes and a small impish smile fills the top right of an off-angle manga cover. Her figure descends diagonally into a bent navy knee at the lower left, her gloved arm and red cuff interrupt the left edge. Regal jacket in a few saturated bright blue cloth planes, thin vermilion piping and two plain brass closures. Pale white paper pockets separate the hair, arm, waist and knee. A few line-painted steel chain links are visible from the waist into both margins. No chair or upholstered objects.",
+    "values": "Place the lit pale green hair oval and very light warm face just under the upper quarter; preserve their bright-to-dark jump against navy ink and black masthead. Crop into the lower figure to expose distinct open white cuts on both sides of the navy diagonal. Keep deep shadow confined to a few garment folds. Let broad mid blue dominate bright patches with one sliver of pink reflection.",
+    "light": "Broad key from upper right. Let the satiny brights sit mainly on the nearest cobalt knee and blue shoulder edge. Every other surface is simply shaded.",
+    "space": "Take the source as layout and paint authority; match scale of the upper head, the diagonal pose, white breaks, and larger dark forms. Create distinct character-specific shapes and exact new cover wording.",
+    "color": "Hold the source's relationships between the true paper white, near-black title, pale hair, bright warm skin, localized reddish accents and saturated navy/blue textile midtones.",
+    "material": "Rounded textile forms with clean drawn contours, short folded shadows, and smooth cyan planes interrupted by a few dark boundaries. Keep gold hardware plain and shadows dark brown.",
+    "finish": "Preserve the reference's sharp localized line work and broad soft tinted gradients within big cel shapes. In hair draw three substantial locks with broken pale ivory glints, near-flat cool green lower shadows and a few soft pale yellow strands only. The dark cuffs and cloth remain plainly midtone-blue and reflective without detailed pattern, generous shape scale and a few white high edges."
+  },
+  "references": [
+    {
+      "id": "art",
+      "file": "../reference-inputs/ref-07.png",
+      "role": "style",
+      "use": "Reference image 1 establishes graphic cover hierarchy, how much figure and paper appear, thin ink drawing, characteristic soft cel fades and locally sharp chromatic reflections. Change all character-specific designs and lettering."
+    }
+  ],
+  "layout": [
+    {
+      "id": "title",
+      "kind": "text",
+      "box": [
+        0,
+        0.003,
+        1,
+        0.245
+      ],
+      "z": 0,
+      "description": "Extremely large black heavy/thin serif letters, jammed against upper and both side edges. The lowercase l towers almost to the top; the first letter partly crops. The figure interrupts part of the title.",
+      "text": "flare"
+    },
+    {
+      "id": "series",
+      "kind": "text",
+      "box": [
+        0.35,
+        0.012,
+        0.63,
+        0.06
+      ],
+      "z": 1,
+      "description": "Distinct Japanese top line above the right title segment. The first part is black compact heavy mincho, the final four kana are scarlet slightly brushlike and heavier.",
+      "text": "城門奇譚のフレア"
+    },
+    {
+      "id": "badge",
+      "kind": "text",
+      "box": [
+        0.05,
+        0.235,
+        0.12,
+        0.07
+      ],
+      "z": 2,
+      "description": "A small jade green circular volume mark with black outline, narrow cream inner ring and a white serif numeral.",
+      "text": "3"
+    },
+    {
+      "id": "credit",
+      "kind": "text",
+      "box": [
+        0.73,
+        0.29,
+        0.25,
+        0.12
+      ],
+      "z": 2,
+      "description": "Four lines in two tiers, small black credit role, larger black Japanese name, two short restrained horizontal rules. In an empty paper gap.",
+      "text": "原作\n城門企画\n漫画\n御影ハル"
+    },
+    {
+      "id": "adults",
+      "kind": "subject",
+      "box": [
+        0.02,
+        0.125,
+        0.98,
+        0.875
+      ],
+      "z": 3,
+      "description": "The new volume illustration. Let the figure or prop interrupt only the title; leave open pockets for other marks."
+    },
+    {
+      "id": "imprint",
+      "kind": "text",
+      "box": [
+        0.71,
+        0.95,
+        0.285,
+        0.035
+      ],
+      "z": 4,
+      "description": "Small condensed black spaced sans, directly on the paper, at the bottom edge.",
+      "text": "GATEWARD COMICS"
+    }
+  ],
+  "exclude": [
+    "the existing source title or character identity",
+    "mobile screenshot elements",
+    "extra lettering",
+    "indiscriminate decorative ornament",
+    "light bands in unrelated areas"
+  ]
+}
