@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **85.3/100** for style, with a range of **82–89/100**. The sword with a cool glove and dark crown band enters the shortlist after two blind comparisons favored it. Its primary review scored it 87 for style, 90 for illustration and 95 for manga-cover type. The separately scored 91 from the outgoing sword remains in the trial ledger and explains the lower average. The selected illustration scores range from 90 to 94 and manga-cover type from 91 to 95. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json)
+The ten selected new-artwork studies average **83.8/100** for style, with a range of **76–89/100**. The selected illustration scores range from 90 to 94 and manga-cover type from 92 to 95. The latest profile and throne covers won their direct comparisons. Their primary reviews used lower absolute scores than the earlier standalone ratings of the covers they replaced, so the recorded average moved from 85.3 to 83.8. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -234,11 +234,21 @@ The sword edit combined a cyan shadow on the raised glove with a broad violet-bl
 
 The selected glove's mean blue minus red moved from −0.002 to +0.266, compared with +0.188 in the reference crop. Mean crown luminance fell from 0.737 to 0.478, compared with 0.513 in the reference. The crown edit also changed 10.96% of sampled pixels outside its planned regions relative to the preceding glove edit. [Matched detail measurements](glove-and-underlayer-regions.json) · [Edit measurements](glove-and-underlayer-drift.json)
 
+## Airborne silhouette and folded paint
+
+Two direct comparisons preferred the slate-blue throne foreground. Its distinct lower-knee crop moved from 0.112 mean luminance to 0.215, compared with 0.210 in the reference. Its broad highlight still extends too far. Two comparisons preferred the final profile sleeve's broken elbow folds. The earlier pale inset's rigid ivory and periwinkle bands looked woven, and the first raised stripe looked like cord. Hair and hand linework remain visible differences.
+
+The compass experiment tested the lower-body silhouette independently of the effect. Bringing back two legs and a chain improved the full-page gesture. The first painted compass recovered the broad pink shape but remained too opaque. A separate pass softened the halo and raised the focal window from 0.656 to 0.693 mean luminance, compared with 0.687 in the reference. The tighter crop and overlapping loops in the source still give it more foreground pressure. [Exact prompts](paint-and-silhouette-experiments.json) · [Edit measurements](paint-and-silhouette-drift.json) · [Matched detail measurements](paint-and-silhouette-regions.json)
+
+The follow-up packs used the toolkit's `blind` command to randomize candidate letters, prepare matching detail views and remove identifying metadata. Reviewers received the labeled images and a shared rubric. The filename key stayed outside their review folder. [Blind review workflow](../../skills/gpt-image-prompt-craft/references/review.md) · [Trial ledger](trials.json)
+
+The selected final sleeve earned 76 and 79 for style and 90 and 91 for illustration. The selected throne earned 78 and 86 for style and 91 and 93 for illustration. The softer compass ranked first in all three direct comparisons at 83–84 for style and received 86, 89 and 91 for illustration. The earlier compass remains in the shortlist. The ledger includes 190 generated trials and 201 blind rechecks. [Trial ledger](trials.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
 2. Adapt the [study drafts](drafts) or the [general cover example](../../skills/gpt-image-prompt-craft/examples/manga-cover.json). Compile and render with GPT Image.
-3. Use `board` to assemble source crops, `plate` to make a placement attachment, and `verify` or `regions` to locate differences. Have an independent reviewer compare the render using the [review protocol](../../skills/gpt-image-prompt-craft/references/review.md).
+3. Use `board` to assemble source crops, `plate` to make a placement attachment, and `verify` or `regions` to locate differences. Use `blind` to prepare an anonymous comparison for an independent reviewer. [Review protocol](../../skills/gpt-image-prompt-craft/references/review.md)
 4. Record each review and make one targeted correction. Supply a batch with `requested: 10`, `originPolicy: "new-artwork"` and one review per selected image to check the set against the acceptance gate.
 
 From the repository root:

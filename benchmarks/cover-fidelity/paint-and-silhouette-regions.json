@@ -1,0 +1,809 @@
+{
+  "finding": "Corresponding detail windows locate color and composition changes. The lower compass cover window includes changes in silhouette and white page.",
+  "trials": [
+    {
+      "candidate": "rings-higher-arc.png",
+      "reference": "ref-17",
+      "recipe": "regions/rings-rose-glass.json",
+      "crops": [
+        {
+          "label": "Pink focal shape",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6793,
+              "source": 0.6873,
+              "delta": -0.008
+            },
+            "nearWhiteShare": {
+              "render": 0.4203,
+              "source": 0.1901,
+              "delta": 0.2302
+            },
+            "meanSaturation": {
+              "render": 0.2286,
+              "source": 0.2194,
+              "delta": 0.0092
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0734,
+              "source": -0.1072,
+              "delta": 0.0338
+            },
+            "strongEdgeShare": {
+              "render": 0.0839,
+              "source": 0.0298,
+              "delta": 0.0541
+            }
+          }
+        },
+        {
+          "label": "Bent silhouette and lower chain",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4367,
+              "source": 0.4517,
+              "delta": -0.015
+            },
+            "nearWhiteShare": {
+              "render": 0.2539,
+              "source": 0.1898,
+              "delta": 0.0641
+            },
+            "meanSaturation": {
+              "render": 0.3672,
+              "source": 0.2749,
+              "delta": 0.0923
+            },
+            "meanBlueMinusRed": {
+              "render": 0.035,
+              "source": 0.0104,
+              "delta": 0.0246
+            },
+            "strongEdgeShare": {
+              "render": 0.0391,
+              "source": 0.07,
+              "delta": -0.0309
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "rings-short-fall-motion.png",
+      "reference": "ref-17",
+      "recipe": "regions/rings-rose-glass.json",
+      "crops": [
+        {
+          "label": "Pink focal shape",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6834,
+              "source": 0.6873,
+              "delta": -0.0039
+            },
+            "nearWhiteShare": {
+              "render": 0.4241,
+              "source": 0.1901,
+              "delta": 0.234
+            },
+            "meanSaturation": {
+              "render": 0.2222,
+              "source": 0.2194,
+              "delta": 0.0028
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0724,
+              "source": -0.1072,
+              "delta": 0.0348
+            },
+            "strongEdgeShare": {
+              "render": 0.0814,
+              "source": 0.0298,
+              "delta": 0.0516
+            }
+          }
+        },
+        {
+          "label": "Bent silhouette and lower chain",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6259,
+              "source": 0.4517,
+              "delta": 0.1742
+            },
+            "nearWhiteShare": {
+              "render": 0.4794,
+              "source": 0.1898,
+              "delta": 0.2896
+            },
+            "meanSaturation": {
+              "render": 0.2281,
+              "source": 0.2749,
+              "delta": -0.0468
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0183,
+              "source": 0.0104,
+              "delta": 0.0079
+            },
+            "strongEdgeShare": {
+              "render": 0.0627,
+              "source": 0.07,
+              "delta": -0.0073
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "rings-pink-glass-priority.png",
+      "reference": "ref-17",
+      "recipe": "regions/rings-rose-glass.json",
+      "crops": [
+        {
+          "label": "Pink focal shape",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6888,
+              "source": 0.6873,
+              "delta": 0.0015
+            },
+            "nearWhiteShare": {
+              "render": 0.4648,
+              "source": 0.1901,
+              "delta": 0.2747
+            },
+            "meanSaturation": {
+              "render": 0.1919,
+              "source": 0.2194,
+              "delta": -0.0275
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0434,
+              "source": -0.1072,
+              "delta": 0.0638
+            },
+            "strongEdgeShare": {
+              "render": 0.0654,
+              "source": 0.0298,
+              "delta": 0.0356
+            }
+          }
+        },
+        {
+          "label": "Bent silhouette and lower chain",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4382,
+              "source": 0.4517,
+              "delta": -0.0135
+            },
+            "nearWhiteShare": {
+              "render": 0.255,
+              "source": 0.1898,
+              "delta": 0.0652
+            },
+            "meanSaturation": {
+              "render": 0.3697,
+              "source": 0.2749,
+              "delta": 0.0948
+            },
+            "meanBlueMinusRed": {
+              "render": 0.035,
+              "source": 0.0104,
+              "delta": 0.0246
+            },
+            "strongEdgeShare": {
+              "render": 0.0372,
+              "source": 0.07,
+              "delta": -0.0328
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "rings-fall-opaque-rose.png",
+      "reference": "ref-17",
+      "recipe": "regions/rings-rose-glass.json",
+      "crops": [
+        {
+          "label": "Pink focal shape",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6559,
+              "source": 0.6873,
+              "delta": -0.0314
+            },
+            "nearWhiteShare": {
+              "render": 0.458,
+              "source": 0.1901,
+              "delta": 0.2679
+            },
+            "meanSaturation": {
+              "render": 0.1674,
+              "source": 0.2194,
+              "delta": -0.052
+            },
+            "meanBlueMinusRed": {
+              "render": -0.043,
+              "source": -0.1072,
+              "delta": 0.0642
+            },
+            "strongEdgeShare": {
+              "render": 0.0554,
+              "source": 0.0298,
+              "delta": 0.0256
+            }
+          }
+        },
+        {
+          "label": "Bent silhouette and lower chain",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6298,
+              "source": 0.4517,
+              "delta": 0.1781
+            },
+            "nearWhiteShare": {
+              "render": 0.4812,
+              "source": 0.1898,
+              "delta": 0.2914
+            },
+            "meanSaturation": {
+              "render": 0.2265,
+              "source": 0.2749,
+              "delta": -0.0484
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0184,
+              "source": 0.0104,
+              "delta": 0.008
+            },
+            "strongEdgeShare": {
+              "render": 0.0604,
+              "source": 0.07,
+              "delta": -0.0096
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "rings-soft-diffusion.png",
+      "reference": "ref-17",
+      "recipe": "regions/rings-rose-glass.json",
+      "crops": [
+        {
+          "label": "Pink focal shape",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6932,
+              "source": 0.6873,
+              "delta": 0.0059
+            },
+            "nearWhiteShare": {
+              "render": 0.3895,
+              "source": 0.1901,
+              "delta": 0.1994
+            },
+            "meanSaturation": {
+              "render": 0.1769,
+              "source": 0.2194,
+              "delta": -0.0425
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0478,
+              "source": -0.1072,
+              "delta": 0.0594
+            },
+            "strongEdgeShare": {
+              "render": 0.0459,
+              "source": 0.0298,
+              "delta": 0.0161
+            }
+          }
+        },
+        {
+          "label": "Bent silhouette and lower chain",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6326,
+              "source": 0.4517,
+              "delta": 0.1809
+            },
+            "nearWhiteShare": {
+              "render": 0.4824,
+              "source": 0.1898,
+              "delta": 0.2926
+            },
+            "meanSaturation": {
+              "render": 0.2256,
+              "source": 0.2749,
+              "delta": -0.0493
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0172,
+              "source": 0.0104,
+              "delta": 0.0068
+            },
+            "strongEdgeShare": {
+              "render": 0.0587,
+              "source": 0.07,
+              "delta": -0.0113
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "profile-editorial-weight.png",
+      "reference": "ref-15",
+      "recipe": "regions/profile-sleeve-panel.json",
+      "crops": [
+        {
+          "label": "Near sleeve paint",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4522,
+              "source": 0.3604,
+              "delta": 0.0918
+            },
+            "nearWhiteShare": {
+              "render": 0.2271,
+              "source": 0.0397,
+              "delta": 0.1874
+            },
+            "meanSaturation": {
+              "render": 0.5105,
+              "source": 0.587,
+              "delta": -0.0765
+            },
+            "meanBlueMinusRed": {
+              "render": 0.168,
+              "source": 0.2008,
+              "delta": -0.0328
+            },
+            "strongEdgeShare": {
+              "render": 0.0344,
+              "source": 0.0413,
+              "delta": -0.0069
+            }
+          }
+        },
+        {
+          "label": "Cuff and pale glove",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4343,
+              "source": 0.431,
+              "delta": 0.0033
+            },
+            "nearWhiteShare": {
+              "render": 0.0175,
+              "source": 0.02,
+              "delta": -0.0025
+            },
+            "meanSaturation": {
+              "render": 0.4835,
+              "source": 0.5056,
+              "delta": -0.0221
+            },
+            "meanBlueMinusRed": {
+              "render": 0.142,
+              "source": 0.1745,
+              "delta": -0.0325
+            },
+            "strongEdgeShare": {
+              "render": 0.0362,
+              "source": 0.0147,
+              "delta": 0.0215
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "profile-sleeve-physical-plane.png",
+      "reference": "ref-15",
+      "recipe": "regions/profile-sleeve-panel.json",
+      "crops": [
+        {
+          "label": "Near sleeve paint",
+          "measures": {
+            "meanLuma": {
+              "render": 0.423,
+              "source": 0.3604,
+              "delta": 0.0626
+            },
+            "nearWhiteShare": {
+              "render": 0.2254,
+              "source": 0.0397,
+              "delta": 0.1857
+            },
+            "meanSaturation": {
+              "render": 0.5283,
+              "source": 0.587,
+              "delta": -0.0587
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1301,
+              "source": 0.2008,
+              "delta": -0.0707
+            },
+            "strongEdgeShare": {
+              "render": 0.0323,
+              "source": 0.0413,
+              "delta": -0.009
+            }
+          }
+        },
+        {
+          "label": "Cuff and pale glove",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4204,
+              "source": 0.431,
+              "delta": -0.0106
+            },
+            "nearWhiteShare": {
+              "render": 0.0198,
+              "source": 0.02,
+              "delta": -0.0002
+            },
+            "meanSaturation": {
+              "render": 0.4852,
+              "source": 0.5056,
+              "delta": -0.0204
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0759,
+              "source": 0.1745,
+              "delta": -0.0986
+            },
+            "strongEdgeShare": {
+              "render": 0.0308,
+              "source": 0.0147,
+              "delta": 0.0161
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "profile-matte-ivory-panel.png",
+      "reference": "ref-15",
+      "recipe": "regions/profile-sleeve-panel.json",
+      "crops": [
+        {
+          "label": "Near sleeve paint",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4893,
+              "source": 0.3604,
+              "delta": 0.1289
+            },
+            "nearWhiteShare": {
+              "render": 0.2231,
+              "source": 0.0397,
+              "delta": 0.1834
+            },
+            "meanSaturation": {
+              "render": 0.4556,
+              "source": 0.587,
+              "delta": -0.1314
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1272,
+              "source": 0.2008,
+              "delta": -0.0736
+            },
+            "strongEdgeShare": {
+              "render": 0.03,
+              "source": 0.0413,
+              "delta": -0.0113
+            }
+          }
+        },
+        {
+          "label": "Cuff and pale glove",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4334,
+              "source": 0.431,
+              "delta": 0.0024
+            },
+            "nearWhiteShare": {
+              "render": 0.0282,
+              "source": 0.02,
+              "delta": 0.0082
+            },
+            "meanSaturation": {
+              "render": 0.4873,
+              "source": 0.5056,
+              "delta": -0.0183
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0843,
+              "source": 0.1745,
+              "delta": -0.0902
+            },
+            "strongEdgeShare": {
+              "render": 0.0289,
+              "source": 0.0147,
+              "delta": 0.0142
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "profile-sleeve-compression.png",
+      "reference": "ref-15",
+      "recipe": "regions/profile-sleeve-panel.json",
+      "crops": [
+        {
+          "label": "Near sleeve paint",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4577,
+              "source": 0.3604,
+              "delta": 0.0973
+            },
+            "nearWhiteShare": {
+              "render": 0.2219,
+              "source": 0.0397,
+              "delta": 0.1822
+            },
+            "meanSaturation": {
+              "render": 0.4943,
+              "source": 0.587,
+              "delta": -0.0927
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1312,
+              "source": 0.2008,
+              "delta": -0.0696
+            },
+            "strongEdgeShare": {
+              "render": 0.0238,
+              "source": 0.0413,
+              "delta": -0.0175
+            }
+          }
+        },
+        {
+          "label": "Cuff and pale glove",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4276,
+              "source": 0.431,
+              "delta": -0.0034
+            },
+            "nearWhiteShare": {
+              "render": 0.0388,
+              "source": 0.02,
+              "delta": 0.0188
+            },
+            "meanSaturation": {
+              "render": 0.499,
+              "source": 0.5056,
+              "delta": -0.0066
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0869,
+              "source": 0.1745,
+              "delta": -0.0876
+            },
+            "strongEdgeShare": {
+              "render": 0.0276,
+              "source": 0.0147,
+              "delta": 0.0129
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "throne-open-fringe.png",
+      "reference": "ref-14",
+      "recipe": "regions/throne-knee-turn.json",
+      "crops": [
+        {
+          "label": "Near knee crown",
+          "measures": {
+            "meanLuma": {
+              "render": 0.1744,
+              "source": 0.3134,
+              "delta": -0.139
+            },
+            "nearWhiteShare": {
+              "render": 0.0021,
+              "source": 0.0113,
+              "delta": -0.0092
+            },
+            "meanSaturation": {
+              "render": 0.4858,
+              "source": 0.3469,
+              "delta": 0.1389
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0586,
+              "source": 0.0427,
+              "delta": 0.0159
+            },
+            "strongEdgeShare": {
+              "render": 0.0083,
+              "source": 0.016,
+              "delta": -0.0077
+            }
+          }
+        },
+        {
+          "label": "Lower knee mids",
+          "measures": {
+            "meanLuma": {
+              "render": 0.1124,
+              "source": 0.2104,
+              "delta": -0.098
+            },
+            "nearWhiteShare": {
+              "render": 0,
+              "source": 0,
+              "delta": 0
+            },
+            "meanSaturation": {
+              "render": 0.4476,
+              "source": 0.3615,
+              "delta": 0.0861
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0772,
+              "source": 0.0679,
+              "delta": 0.0093
+            },
+            "strongEdgeShare": {
+              "render": 0.0008,
+              "source": 0.0016,
+              "delta": -0.0008
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "throne-two-knee-paint.png",
+      "reference": "ref-14",
+      "recipe": "regions/throne-knee-turn.json",
+      "crops": [
+        {
+          "label": "Near knee crown",
+          "measures": {
+            "meanLuma": {
+              "render": 0.15,
+              "source": 0.3134,
+              "delta": -0.1634
+            },
+            "nearWhiteShare": {
+              "render": 0.0022,
+              "source": 0.0113,
+              "delta": -0.0091
+            },
+            "meanSaturation": {
+              "render": 0.5336,
+              "source": 0.3469,
+              "delta": 0.1867
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0619,
+              "source": 0.0427,
+              "delta": 0.0192
+            },
+            "strongEdgeShare": {
+              "render": 0.007,
+              "source": 0.016,
+              "delta": -0.009
+            }
+          }
+        },
+        {
+          "label": "Lower knee mids",
+          "measures": {
+            "meanLuma": {
+              "render": 0.0763,
+              "source": 0.2104,
+              "delta": -0.1341
+            },
+            "nearWhiteShare": {
+              "render": 0,
+              "source": 0,
+              "delta": 0
+            },
+            "meanSaturation": {
+              "render": 0.5224,
+              "source": 0.3615,
+              "delta": 0.1609
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0707,
+              "source": 0.0679,
+              "delta": 0.0028
+            },
+            "strongEdgeShare": {
+              "render": 0,
+              "source": 0.0016,
+              "delta": -0.0016
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "throne-slate-midtones.png",
+      "reference": "ref-14",
+      "recipe": "regions/throne-knee-turn.json",
+      "crops": [
+        {
+          "label": "Near knee crown",
+          "measures": {
+            "meanLuma": {
+              "render": 0.2696,
+              "source": 0.3134,
+              "delta": -0.0438
+            },
+            "nearWhiteShare": {
+              "render": 0.0023,
+              "source": 0.0113,
+              "delta": -0.009
+            },
+            "meanSaturation": {
+              "render": 0.4501,
+              "source": 0.3469,
+              "delta": 0.1032
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0979,
+              "source": 0.0427,
+              "delta": 0.0552
+            },
+            "strongEdgeShare": {
+              "render": 0.0096,
+              "source": 0.016,
+              "delta": -0.0064
+            }
+          }
+        },
+        {
+          "label": "Lower knee mids",
+          "measures": {
+            "meanLuma": {
+              "render": 0.2145,
+              "source": 0.2104,
+              "delta": 0.0041
+            },
+            "nearWhiteShare": {
+              "render": 0,
+              "source": 0,
+              "delta": 0
+            },
+            "meanSaturation": {
+              "render": 0.4223,
+              "source": 0.3615,
+              "delta": 0.0608
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1242,
+              "source": 0.0679,
+              "delta": 0.0563
+            },
+            "strongEdgeShare": {
+              "render": 0.0016,
+              "source": 0.0016,
+              "delta": 0
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

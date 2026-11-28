@@ -2,6 +2,16 @@
 
 Use this protocol when a user requests a numerical visual match, especially a strict 100/100 threshold. Record the comparison before looking at prompt versions or earlier scores. A clean visual reviewer gets the references, candidate and rubric. Provide the intended differences, such as new lettering and original characters.
 
+## Prepare a blind comparison
+
+```shell
+node scripts/craft.mjs blind reference.png baseline.png variant.png --out review-round --regions examples/matched-regions.json
+```
+
+Use a new directory and two or three candidate images. The command randomly assigns candidate letters and prepares an overview and full-size labeled PNGs with the source metadata removed. Give the reviewer only the `review` folder and the rubric below. Keep `private-key.json` and the generated prompts with the person recording the experiment. Open the key after the reviewer returns all scores and corrections. When using an agent, start it without the earlier creative discussion or results.
+
+The optional `--regions` file uses the same format as `regions`. Its candidate boxes are shared across variants. Supply them when the same painted forms remain in those locations. When a pose or crop has moved, use the labeled full-size files to compare the corresponding details directly.
+
 ## Compare twice
 
 - At roughly 180–240 px width, compare framing, silhouette, negative space, major value grouping, overlapping text and figure scale. For a series, compare across the composition families in the source collection.

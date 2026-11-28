@@ -1,4 +1,5 @@
-import { mkdir } from 'node:fs/promises';
+import { randomInt } from 'node:crypto';
+import { mkdir, realpath, writeFile } from 'node:fs/promises';
 import { basename, extname, join, resolve } from 'node:path';
 import sharp from 'sharp';
 import { validBox } from './core.mjs';
@@ -182,7 +183,7 @@ function compareMeasurements(candidate, references) {
   };
 }
 
-export async function compareRegions(candidate, reference, spec, sheet) {
+function matchedRegions(spec) {
   const { regions } = spec ?? {};
   if (!Array.isArray(regions) || regions.length < 1 || regions.length > 4) {
     throw new Error('A region comparison needs 1–4 matching detail pairs.');
@@ -195,6 +196,11 @@ export async function compareRegions(candidate, reference, spec, sheet) {
     }
     labels.add(label);
   }
+  return regions;
+}
+
+export async function compareRegions(candidate, reference, spec, sheet) {
+  const regions = matchedRegions(spec);
   const [candidateSource, referenceSource] = await Promise.all([rawImage(candidate), rawImage(reference)]);
   const pairs = [];
   for (const region of regions) {
@@ -214,6 +220,51 @@ export async function compareRegions(candidate, reference, spec, sheet) {
     }, '.', sheet);
   }
   return { candidate, reference, evidence: 'Measurements locate visible differences for inspection. They are not style scores.', regions: pairs };
+}
+
+export async function blindReviewPack(reference, candidates, output, detailSpec) {
+  if (candidates.length < 2 || candidates.length > 3) {
+    throw new Error('A blind review pack needs two or three candidates.');
+  }
+  const regions = detailSpec === undefined ? [] : matchedRegions(detailSpec);
+  const inputs = await Promise.all([reference, ...candidates].map((file) => realpath(file)));
+  if (new Set(inputs).size !== inputs.length) {
+    throw new Error('Choose a different image file for each review input.');
+  }
+  const [source, ...shuffled] = inputs;
+  for (let index = shuffled.length - 1; index > 0; index--) {
+    const swap = randomInt(index + 1);
+    [shuffled[index], shuffled[swap]] = [shuffled[swap], shuffled[index]];
+  }
+  const entries = [
+    { id: 'Source', original: source },
+    ...shuffled.map((original, index) => ({ id: 'ABC'[index], original })),
+  ];
+  const folder = resolve(output);
+  const review = join(folder, 'review');
+  const key = join(folder, 'private-key.json');
+  await mkdir(folder);
+  await mkdir(review);
+  for (const { id, original } of entries) {
+    // PNG output from open normalizes orientation and removes source metadata.
+    await open(original).png().toFile(join(review, id + '.png'));
+  }
+  const view = async (name, regionOf) => referenceBoard({
+    columns: entries.length,
+    tiles: entries.map(({ id }, index) => ({
+      file: id + '.png', label: id, region: regionOf(index),
+    })),
+  }, review, join(review, name));
+  await view('Overview.png', () => [0, 0, 1, 1]);
+  const details = [];
+  for (const [index, pair] of regions.entries()) {
+    const file = 'Detail-' + (index + 1) + '.png';
+    await view(file, (column) => column === 0 ? pair.reference : pair.candidate);
+    details.push({ file, label: pair.label.trim() });
+  }
+  await writeFile(join(review, 'views.json'), JSON.stringify({ overview: 'Overview.png', details }, null, 2) + '\n');
+  await writeFile(key, JSON.stringify({ images: entries }, null, 2) + '\n', { flag: 'wx' });
+  return { review, key };
 }
 
 export async function compareEditDrift(before, after, regions) {

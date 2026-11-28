@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { mkdtemp, readFile, readdir, realpath, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -309,6 +309,41 @@ test('matched details compare different positions and produce one reference-rend
   const invalid = cli('regions', candidate, reference, spec);
   assert.equal(invalid.status, 1);
   assert.match(invalid.stderr, /unique label/);
+});
+
+test('blind review packs preserve opaque pixels, strip metadata and keep input filenames in a separate key', async (t) => {
+  const folder = await directory(t);
+  const reference = join(folder, 'reference.png');
+  const candidates = [join(folder, 'previous.png'), join(folder, 'proposed.png')];
+  const colors = ['#101010', '#002255', '#802200'];
+  for (const [index, path] of [reference, ...candidates].entries()) {
+    await sharp({ create: { width: 24, height: 40, channels: 3, background: colors[index] } })
+      .png().withExif({ IFD0: { Copyright: 'Prior description' } }).toFile(path);
+  }
+  const regions = join(folder, 'regions.json');
+  await writeFile(regions, JSON.stringify({ regions: [{ label: 'Shoulder', reference: [0, 0, .5, .5], candidate: [.5, .5, .5, .5] }] }));
+  const out = join(folder, 'pack');
+  const run = cli('blind', reference, ...candidates, '--out', out, '--regions', regions);
+  assert.equal(run.status, 0, run.stderr);
+  const { review, key } = JSON.parse(run.stdout);
+  assert.equal(key, join(out, 'private-key.json'));
+  assert.deepEqual((await readdir(review)).sort(), ['A.png', 'B.png', 'Detail-1.png', 'Overview.png', 'Source.png', 'views.json']);
+  const { images } = await load(key);
+  assert.deepEqual(images.map(({ id }) => id), ['Source', 'A', 'B']);
+  assert.equal(images[0].original, await realpath(reference));
+  const originals = await Promise.all(candidates.map((file) => realpath(file)));
+  assert.deepEqual(images.slice(1).map(({ original }) => original).sort(), originals.sort());
+  for (const { id, original } of images) {
+    const labeled = join(review, id + '.png');
+    assert.ok((await sharp(original).metadata()).exif);
+    assert.equal((await sharp(labeled).metadata()).exif, undefined);
+    assert.deepEqual(await sharp(labeled).raw().toBuffer(), await sharp(original).raw().toBuffer());
+  }
+  assert.deepEqual(await load(join(review, 'views.json')), {
+    overview: 'Overview.png', details: [{ file: 'Detail-1.png', label: 'Shoulder' }],
+  });
+  assert.equal(cli('blind', reference, ...candidates, '--out', out).status, 1);
+  assert.equal(cli('blind', reference, reference, candidates[0], '--out', join(folder, 'duplicate')).status, 1);
 });
 
 test('edit drift reports changed pixels separately inside and outside the intended regions', async (t) => {

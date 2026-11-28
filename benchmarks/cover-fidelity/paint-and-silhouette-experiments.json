@@ -1,0 +1,132 @@
+{
+  "tool": "Codex built-in GPT Image",
+  "method": "Isolate lower silhouette and compass glow first, then combine the strongest cues. Compare upholstery-scale textile paint on two unrelated cover layouts.",
+  "trials": [
+    {
+      "name": "rings-short-fall-motion",
+      "base": "rings-higher-arc",
+      "reference": "ref-17",
+      "editRegions": [
+        [
+          0,
+          0.54,
+          1,
+          0.46
+        ]
+      ],
+      "prompt": "Edit image 1, an original Flare manga cover. Rebuild the lower half from the waist downward as a compact airborne bent-leg silhouette. The exact same blue-haired woman's face, crescent clips, gaze, palms and compass remain in place. The waist and red-trimmed tunic lead into two readable separate knees. Both dark blue-violet clothed legs angle out of the bottom at different diagonals, one out bottom left, one just right of center. Pull the knees back toward her lively center of gravity and preserve space between them, with the nearer upper leg interrupted by a narrow coral-edged navy hem. Exchange the broad lower cape fields for white paper around the bent silhouette. Draw a sparse live chain entering the lower right and passing through white gaps in shallow arcs, with cylindrical steel links, narrow muted jade reflections and deep blue undersides. Keep the credits on paper at right and publisher low, preserve the tall narrow page, typography and badge. Keep all changes under the waist. Use large slightly rounded opaque charcoal-indigo cloth planes, short angular blue glints and luminous warm coral on the trim. Fully clothed adult character."
+    },
+    {
+      "name": "rings-pink-glass-priority",
+      "base": "rings-higher-arc",
+      "reference": "ref-17",
+      "editRegions": [
+        [
+          0.31,
+          0.015,
+          0.52,
+          0.25
+        ]
+      ],
+      "prompt": "Image 1 is the original Flare cover to edit. Retouch only the floating compass and pink light ribbons between the gloves. Keep its center and scale, the exact pose and faces, the two differently tilted palms, original type, red volume disc, credit block, solid white paper and all clothing. Convert the brass pocket-watch-like object into a sealed rose-glass compass with its own subtly irregular flattened silhouette and a short inset lug at the lower right. Make the face a broad luminous pale pink pool broken into three joined opaque shapes, held within two interrupted cranberry-pink curves and a handful of quiet lilac marks inside the glass. The pale face light and glove highlights should read first, followed by a softer and more local pink reflection. Keep only a short bent ribbon beside the compass and two detached pink flecks. Its paint should have opaque light masses with a modest rosy edge falloff and a very pale lavender inner edge. Keep the printed black letters behind and white paper around the paint. Keep the complete existing tall cover framing."
+    },
+    {
+      "name": "profile-sleeve-physical-plane",
+      "base": "profile-editorial-weight",
+      "reference": "ref-15",
+      "editRegions": [
+        [
+          0.25,
+          0.28,
+          0.44,
+          0.53
+        ]
+      ],
+      "prompt": "Retouch image 1, a completed original Flare manga cover. Keep the face, overlapping hair, hat, actual waist and profile, book clasp and book shape, hands and finger contours, masthead, green badge and exact current tall crop. Repaint only the near outer sleeve panel from shoulder to cuff, and its sleeve cuff. The sleeve's main fitted blue area stays dark in broad teal and deep navy value masses. Along its existing forward seam draw a single continuous icy blue cloth braid about 7 percent of the sleeve's width. It starts broad at the shoulder lit in white-blue, crosses the elbow as one jogged blue-violet fold with a tiny sharp highlight only where it turns, then tapers down to the cuff. Carry one restrained red line along the forward coat edge. Make the cuff a single practical scarlet fabric band wrapping the wrist, with a tiny glint where it rolls and the current pale glove emerging below. Remove isolated bright darts over the sleeve panel so the one ribbon and strong cloth silhouette carry the diagonal. Existing white space, exact printed characters and all surrounding artwork stay intact."
+    },
+    {
+      "name": "throne-two-knee-paint",
+      "base": "throne-open-fringe",
+      "reference": "ref-14",
+      "editRegions": [
+        [
+          0.18,
+          0.58,
+          0.71,
+          0.42
+        ]
+      ],
+      "prompt": "Image 1 is the existing original Flare manga cover. Repaint only the two visible cloth-covered knees. Keep the silhouette of the crossed legs, the nearby gloves and fingers, chair geometry, cape, face, all clothes above the knees and all text. Make the upper diagonal ridge of the near knee catch one irregular broad lilac-blue patch across its rounded crown. It has a slightly lost edge across the top light, one hard jog into a subordinate rounded lobe, and one short pink-violet turnover in its lit corner. Join it to an opaque charcoal-navy half tone and let the front plane sit in deep blue-black. The lower rear bent knee gets a noticeably smaller muted gray-periwinkle reflection that fades into existing deep folds. Paint the two patches as real reflections resolving over different rounded surfaces, broader than a narrow specular streak. Keep the cloth clean and matte-satin, with deep pockets of near-black cool blue next to it. Preserve the tall canvas and all framing."
+    },
+    {
+      "name": "rings-fall-opaque-rose",
+      "base": "rings-short-fall-motion",
+      "reference": "ref-17",
+      "editRegions": [
+        [
+          0.3,
+          0.01,
+          0.55,
+          0.26
+        ]
+      ],
+      "prompt": "Edit image 1, the original illustrated Flare manga book cover. Replace only the glowing compass and its pink trails above the blue-haired adult's head. Keep the bent airborne body, lower outfit, chain in back, all lettering, tall page, badge, unequal upturned hands and exact white cover. In the same spot paint a rose-glass compass that reads as one painterly asymmetrical pink shape at thumb size, with no visible metal case. A central pale round face flows into two soft irregular white-pink pools. Surround it in a wider spotty medium rose paint band with two broad curved berry accents and a few muted violet dashes that suggest a dial. Angle the shape slightly. A short soft pink fragment falls diagonally down to its right, and a small pink bead separates from it. Keep the pink light localized and use very little bloom so the original eye highlights stay prominent. The face of the glass is opaque pink with a soft edge beside the fingers and sharper internal color changes, like a hand-colored manga highlight."
+    },
+    {
+      "name": "profile-matte-ivory-panel",
+      "base": "profile-sleeve-physical-plane",
+      "reference": "ref-15",
+      "editRegions": [
+        [
+          0.28,
+          0.28,
+          0.38,
+          0.51
+        ]
+      ],
+      "prompt": "Edit image 1, a finished original Flare manga cover. Only repaint the existing long raised-looking blue white strip down the outer near sleeve. Flatten this strip into a wide icy off-white fabric inset sewn flush with the jacket cloth. The insert follows one single solid diagonal from the shoulder to the original solid red cuff, with parallel tailored lines and a slight angled bend at the elbow. Its paint is mostly two adjacent flat colors, pale cool ivory and medium slate periwinkle, with two abrupt triangular value turns where the fabric folds and one subdued boundary at the shoulder. It has the same shallow relief as the surrounding navy cloth. The elbow is a matte, blunt cloth crease with an uninterrupted blue white stripe passing through. The red cuff, leather book, fingers, long hair and expression, jacket shape, printed layout, white ground and exact tall page stay as they are."
+    },
+    {
+      "name": "throne-slate-midtones",
+      "base": "throne-open-fringe",
+      "reference": "ref-14",
+      "editRegions": [
+        [
+          0.18,
+          0.58,
+          0.71,
+          0.42
+        ]
+      ],
+      "prompt": "Image 1 is the existing original Flare cover. Repaint only the cloth on the two crossed legs. Preserve the current leg contours exactly as well as both gloves, chair, cape, face, typography, title and portrait page. Keep the angle and broad shape of the existing upper reflection. Lift the leg midtones, making the center and right plane muted cool slate blue approximately #384457 with a trace of desaturated teal. Let the deepest crease remain cool charcoal. On the rounded crown of the upper knee keep a broad, lighter bluish lavender reflection approximately #a8a1c8. Its lower edge resolves into two large uneven soft-edged lobes and one small opaque jog. The visible rear knee at lower left gets an oval patch of muted periwinkle that fades through slate before the fold falls to dark. Use a few wide paint transitions across the fabric, with one firm edge at each turn and minimal texture."
+    },
+    {
+      "name": "rings-soft-diffusion",
+      "base": "rings-fall-opaque-rose",
+      "reference": "ref-17",
+      "editRegions": [
+        [
+          0.44,
+          0.065,
+          0.3,
+          0.2
+        ]
+      ],
+      "prompt": "Retouch only the pink lens on image 1, the original finished Flare manga cover. Keep its location and close to its present width. Replace the scratchy rosy paint with a smooth floating lens of translucent pale pink energy. Use one dominant milky-white round highlight occupying around one third of the lens and two unequal connected pearl-pink lobes set off from it by soft dusty rose arcs. Put a tiny muted rose needle behind the glow, visible as a very quiet angular accent. Where the disk crosses black type, give it one broad, very soft pink light falloff with a few edged places that hold cleanly against the letter. Pale pink remains visible in the two uneven lobes. Preserve a little separated droplet, both gloves, all lettering, figure, hair, chains, and complete portrait trim. The energy glows with the tinted softness of translucent glass and has a clean paint finish at native size."
+    },
+    {
+      "name": "profile-sleeve-compression",
+      "base": "profile-matte-ivory-panel",
+      "reference": "ref-15",
+      "editRegions": [
+        [
+          0.28,
+          0.28,
+          0.41,
+          0.51
+        ]
+      ],
+      "prompt": "Retouch only the pale blue sleeve inset and red cuff in image 1, the original completed Flare cover. Keep the line of the sleeve, geometry of the hand, face and hair, book, same tall framing, type and all surrounding colors. Make the pale inset about a quarter narrower and keep it sewn flat. Break the stiff two-color divide into a warm-white shoulder plane, a slightly blue-gray middle and two shorter uneven chalky shapes where the cloth compresses above the elbow. Keep most of the pale field smooth and use a darker blue tapered outline along one side. Two clean kinked ink strokes follow the tight elbow and a small lighter accent is cut by a fold. Repaint the scarlet cuff as one quiet flat cinnabar strip with a darker underside and clear angled edges where it ends into the glove. Paint the jacket shapes like hand-painted color manga with broad opaque planes and local soft edges. Keep the original hand visible with the same fingers."
+    }
+  ]
+}
