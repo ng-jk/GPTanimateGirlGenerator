@@ -1,0 +1,101 @@
+{
+  "mode": "generate",
+  "brief": "Draw a two-panel watercolor story page. An original rail worker lights a station lamp in a cold evening drizzle.",
+  "focal": "the small flame as it first catches",
+  "canvas": {
+    "width": 1024,
+    "height": 1536
+  },
+  "decisions": {
+    "moment": "Upstairs panel: she strikes a match under the lamp. Downstairs panel: its flame reaches the wick and the lamp starts to glow.",
+    "values": "Dusky middle-gray surrounds a tiny near-white ignition point. Window glass is a subdued pale stripe.",
+    "light": "Cool skylight sits above both panels. In the second, a warm triangle is confined to the glass and fingers.",
+    "space": "Two equal-height horizontal panels stacked with a clean white gutter. Upper panel is a waist-up three-quarter view. Lower panel is a close crop of the same hand and lamp.",
+    "color": "Muddy blue-purple masonry and a narrow honey yellow accent. Repeat the rust-red cap and indigo sleeve.",
+    "material": "Rough gray washes pool around bricks. Painted glass yields a soft localized edge and a clear metal rim.",
+    "finish": "Thin irregular pencil line with watercolor washes. Preserve a simple hand silhouette, rain as a few diagonal strokes and white paper around the panel grid."
+  },
+  "layout": [
+    {
+      "id": "first",
+      "kind": "panel",
+      "box": [
+        0.055,
+        0.055,
+        0.89,
+        0.415
+      ],
+      "z": 0,
+      "description": "Opening middle-distance scene with the match still dark."
+    },
+    {
+      "id": "second",
+      "kind": "panel",
+      "box": [
+        0.055,
+        0.53,
+        0.89,
+        0.415
+      ],
+      "z": 0,
+      "description": "Closing close-up scene with a small warm flame."
+    },
+    {
+      "id": "worker",
+      "kind": "subject",
+      "within": "first",
+      "box": [
+        0.14,
+        0.09,
+        0.455,
+        0.36
+      ],
+      "z": 1,
+      "description": "Indigo sleeve, rust-red cap, holding her match up in one hand."
+    },
+    {
+      "id": "station-lamp",
+      "kind": "object",
+      "within": "first",
+      "box": [
+        0.58,
+        0.13,
+        0.21,
+        0.29
+      ],
+      "z": 1,
+      "description": "Hanging rail lamp with six slim metal planes."
+    },
+    {
+      "id": "match-hand",
+      "kind": "subject",
+      "within": "second",
+      "box": [
+        0.13,
+        0.67,
+        0.44,
+        0.22
+      ],
+      "z": 1,
+      "description": "One hand holding the lit match, with the same indigo sleeve."
+    },
+    {
+      "id": "fire-and-glass",
+      "kind": "object",
+      "within": "second",
+      "box": [
+        0.48,
+        0.57,
+        0.35,
+        0.273
+      ],
+      "z": 2,
+      "description": "One small ignition point inside the lower edge of the glass."
+    }
+  ],
+  "exclude": [
+    "panel numbering",
+    "extra caption lettering",
+    "overlapping panels"
+  ]
+}

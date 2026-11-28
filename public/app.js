@@ -55,7 +55,7 @@ function card({ name, volume, url, thumb, file, review, status }) {
 }
 
 function showGallery(samples) {
-  $('gallery-count').textContent = samples.covers.length + ' original covers · Independent visual review';
+  $('gallery-count').textContent = samples.covers.length + ' legacy covers · Earlier review rubric';
   for (const sample of samples.covers) {
     $('gallery-grid').append(card({
       ...sample, url: '/examples/' + sample.file, thumb: '/examples/' + sample.preview, review: sample.scores,

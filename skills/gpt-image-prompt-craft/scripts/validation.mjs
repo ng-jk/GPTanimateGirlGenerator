@@ -1,0 +1,128 @@
+import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
+import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import test from 'node:test';
+import sharp from 'sharp';
+import { apiSize, applyCorrection, compile, lint } from './core.mjs';
+import { axes, evaluate, evaluateBatch } from './review.mjs';
+import { compare, compareSheet, crop, inspect, layoutPreview } from './vision.mjs';
+
+const example = (name) => new URL('../examples/' + name + '.json', import.meta.url);
+const load = async (url) => JSON.parse(await readFile(url, 'utf8'));
+const main = fileURLToPath(new URL('./craft.mjs', import.meta.url));
+
+async function directory(t) {
+  const folder = await mkdtemp(join(tmpdir(), 'gpt-craft-'));
+  t.after(() => rm(folder, { force: true, recursive: true }));
+  return folder;
+}
+const cli = (...args) => spawnSync(process.execPath, [main, ...args], { encoding: 'utf8' });
+
+test('a layout compiles to exact lettering, front-to-back guidance and an ordered edit request', async () => {
+  const draft = await load(example('manga-cover'));
+  assert.deepEqual(lint(draft), []);
+  const result = compile(draft);
+  assert.equal(result.request.endpoint, '/v1/images/edits');
+  assert.deepEqual(result.request.files, [{ file: 'reference-cover.png', field: 'image[]' }]);
+  assert.equal(result.request.fields.size, '1056x1824');
+  assert.match(result.prompt, /STORY & ART\\nGATEWARD STUDIO/);
+  assert.ok(result.prompt.indexOf('masthead —') < result.prompt.indexOf('heroine —'));
+  assert.equal(apiSize({ width: 1053, height: 1494 }), 'auto');
+
+  const cliCodex = cli('compile', fileURLToPath(example('manga-cover')), '--target', 'codex');
+  assert.equal(cliCodex.status, 0, cliCodex.stderr);
+  assert.deepEqual(JSON.parse(cliCodex.stdout).referenced_image_paths, [
+    fileURLToPath(new URL('../examples/reference-cover.png', import.meta.url)),
+  ]);
+});
+
+test('panel containment, literal lettering and edit invariants reject malformed drafts', async () => {
+  const draft = await load(example('two-panel'));
+  const product = compile(draft);
+  assert.equal(product.request.endpoint, '/v1/images/generations');
+  assert.ok(!('referenced_image_paths' in JSON.parse(cli('compile', fileURLToPath(example('two-panel')), '--target', 'codex').stdout)));
+  draft.mode = 'edit';
+  draft.change = ['face'];
+  draft.preserve = ['Face'];
+  draft.layout[2].box = [.25,.44,.36,.24];
+  draft.layout[3].text = 'Mislabeled';
+  draft.decisions.space = 'bbox_coord_space';
+  const gates = new Set(lint(draft).map(({ gate }) => gate));
+  for (const gate of ['edit', 'relations', 'lettering', 'dialect']) assert.ok(gates.has(gate), gate);
+  assert.throws(() => compile(draft), /exactly one target/);
+});
+
+test('a correction updates one decision and leaves the prior draft intact', async () => {
+  const draft = await load(example('manga-cover'));
+  const correction = await load(example('correction'));
+  const result = applyCorrection(draft, correction);
+  assert.notEqual(result.decisions.material, draft.decisions.material);
+  for (const slot of Object.keys(draft.decisions).filter((slot) => slot !== correction.slot)) {
+    assert.equal(result.decisions[slot], draft.decisions[slot]);
+  }
+  assert.deepEqual(result.layout, draft.layout);
+  assert.equal(result.history[0].evidence, correction.evidence);
+  assert.throws(() => applyCorrection(draft, { ...correction, slot: 'anything' }), /one valid decision/);
+});
+
+test('the strict benchmark never rounds 99 up or accepts missing view evidence', async (t) => {
+  const review = {
+    candidate: 'test candidate',
+    references: ['reference'],
+    reviewer: 'Independent reviewer',
+    method: 'independent-visual',
+    scales: { thumbnail: true, detail: true },
+    axes: Object.fromEntries(Object.keys(axes).map((axis) => [axis, { score: 20, evidence: 'Compared visually.' }])),
+    quality: { score: 92, evidence: 'Legible.' },
+    type: { score: 98, evidence: 'Cover.' },
+  };
+  assert.equal(evaluate(review).passed, true);
+  assert.equal(evaluateBatch({ requested: 2, reviews: [review] }).passed, false);
+  assert.throws(() => evaluateBatch({ requested: 2, reviews: [review, review] }), /distinct candidate/);
+  const clone = { ...review, candidate: 'second candidate' };
+  assert.equal(evaluateBatch({ requested: 2, reviews: [review, clone] }).passed, true);
+  review.axes.drawing.score = 19;
+  review.nextCorrection = 'Reduce the upper contour width.';
+  assert.equal(evaluate(review).score.style, 99);
+  assert.equal(evaluate(review).passed, false);
+  const folder = await directory(t);
+  const file = join(folder, 'check.json');
+  await writeFile(file, JSON.stringify(review));
+  const result = cli('review', file);
+  assert.equal(result.status, 2);
+  assert.equal(JSON.parse(result.stdout).score.style, 99);
+  review.scales.detail = false;
+  assert.throws(() => evaluate(review), /detail views/);
+});
+
+test('image evidence detects value shifts, provides crops and renders overlays', async (t) => {
+  const folder = await directory(t);
+  const white = join(folder, 'white.png');
+  const black = join(folder, 'black.png');
+  const patch = join(folder, 'crop');
+  const sheet = join(folder, 'sheet.png');
+  const preview = join(folder, 'layout.png');
+  for (const [file, background] of [[white, '#ffffff'], [black, '#000000']]) {
+    await sharp({ create: { width: 60, height: 90, channels: 3, background } }).png().toFile(file);
+  }
+  const source = await inspect(white, [.25,.25,.5,.5]);
+  assert.equal(source.measures.nearWhiteShare, 1);
+  assert.equal(source.lumaGrid[0][0], 1);
+  const comparison = await compare(black, [white]);
+  assert.equal(comparison.features.meanLuma.outside, -1);
+  assert.equal(comparison.lumaDeltaGrid[1][1], -1);
+  const inspection = await compare(black, [white], { region: [.2,.2,.5,.5], refRegions: [[.25,.25,.4,.4]] });
+  assert.deepEqual(inspection.references[0].region, [.25,.25,.4,.4]);
+  assert.deepEqual(inspection.candidate.region, [.2,.2,.5,.5]);
+  assert.ok(comparison.hints.some(({ slot }) => slot === 'values'));
+  await compareSheet(comparison, sheet);
+  assert.equal((await sharp(sheet).metadata()).width, 900);
+  const crops = await crop(white, patch, { grid: 2 });
+  assert.equal(crops.length, 4);
+  assert.equal((await sharp(crops[0].path).metadata()).height, 1000);
+  await layoutPreview(await load(example('two-panel')), preview, white);
+  assert.equal((await sharp(preview).metadata()).height, 1400);
+});

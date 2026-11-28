@@ -1,0 +1,274 @@
+import { mkdir } from 'node:fs/promises';
+import { basename, extname, join } from 'node:path';
+import sharp from 'sharp';
+import { validBox } from './core.mjs';
+
+const limitInputPixels = 50_000_000;
+const open = (file) => sharp(file, { limitInputPixels }).autoOrient().toColourspace('srgb').flatten({ background: '#ffffff' });
+const round = (n) => Number(n.toFixed(4));
+const zeroGrid = () => Array.from({ length: 6 }, () => Array(6).fill(0));
+const pct = (n, d) => round(n / Math.max(1, d));
+const hex = (channels) => '#' + channels.map((n) => Math.round(n).toString(16).padStart(2, '0')).join('').toUpperCase();
+
+async function rawImage(file) {
+  const { data, info } = await open(file).raw().toBuffer({ resolveWithObject: true });
+  return { data, width: info.width, height: info.height, channels: info.channels };
+}
+
+function pixelBox(box, width, height) {
+  if (!validBox(box)) throw new Error('Expected normalized [left,top,width,height] within the canvas.');
+  const left = Math.min(width - 1, Math.floor(box[0] * width));
+  const top = Math.min(height - 1, Math.floor(box[1] * height));
+  const right = Math.min(width, Math.ceil((box[0] + box[2]) * width));
+  const bottom = Math.min(height, Math.ceil((box[1] + box[3]) * height));
+  return { left, top, width: Math.max(1, right - left), height: Math.max(1, bottom - top) };
+}
+
+export async function inspect(file, region) {
+  const source = await rawImage(file);
+  const box = region ? pixelBox(region, source.width, source.height) : null;
+  let view = sharp(source.data, { raw: source });
+  if (box) view = view.extract(box);
+  const { data, info } = await view.resize({ width: 640, height: 640, fit: 'inside' }).raw().toBuffer({ resolveWithObject: true });
+  const { width, height, channels } = info;
+  const count = width * height;
+  const luma = new Float32Array(count);
+  const histogram = new Uint32Array(256);
+  const grid = zeroGrid();
+  const gridCounts = zeroGrid();
+  const bins = new Map();
+  let total = 0;
+  let dark = 0, middle = 0, bright = 0, paper = 0, saturated = 0, satTotal = 0;
+  for (let y = 0; y < height; y++) {
+    for (let x = 0; x < width; x++) {
+      const index = y * width + x;
+      const rgb = Array.from(data.subarray(index * channels, index * channels + 3));
+      const [red, green, blue] = rgb;
+      const max = Math.max(...rgb);
+      const min = Math.min(...rgb);
+      const saturation = max ? (max - min) / max : 0;
+      const value = (.2126 * red + .7152 * green + .0722 * blue) / 255;
+      luma[index] = value;
+      total += value;
+      histogram[Math.round(value * 255)] += 1;
+      satTotal += saturation;
+      if (value < .15) dark += 1;
+      else if (value <= .75) middle += 1;
+      else bright += 1;
+      if (value > .95 && saturation < .065) paper += 1;
+      if (saturation > .58 && value > .15) saturated += 1;
+      const row = Math.floor(y * 6 / height);
+      const col = Math.floor(x * 6 / width);
+      grid[row][col] += value;
+      gridCounts[row][col] += 1;
+      const code = ((red >> 5) << 6) + ((green >> 5) << 3) + (blue >> 5);
+      const bin = bins.get(code) ?? [0, 0, 0, 0];
+      bin[0] += 1;
+      bin[1] += red;
+      bin[2] += green;
+      bin[3] += blue;
+      bins.set(code, bin);
+    }
+  }
+  function quantile(q) {
+    const target = Math.ceil(q * count);
+    let found = 0;
+    for (const [i, n] of histogram.entries()) {
+      found += n;
+      if (found >= target) return round(i / 255);
+    }
+    return 1;
+  }
+  let edges = 0;
+  let strong = 0;
+  let quiet = 0;
+  for (let y = 0; y < height; y++) {
+    for (let x = 0; x < width; x++) {
+      const index = y * width + x;
+      const neighbors = [];
+      if (x + 1 < width) neighbors.push(index + 1);
+      if (y + 1 < height) neighbors.push(index + width);
+      for (const next of neighbors) {
+        edges += 1;
+        const delta = Math.abs(luma[next] - luma[index]);
+        if (delta > .1) strong += 1;
+        if (delta < .02) quiet += 1;
+      }
+    }
+  }
+  return {
+    file,
+    source: { width: source.width, height: source.height },
+    region: region ?? [0, 0, 1, 1],
+    sample: { width, height },
+    measures: {
+      meanLuma: pct(total, count),
+      p10: quantile(.1),
+      p50: quantile(.5),
+      p90: quantile(.9),
+      darkShare: pct(dark, count),
+      midtoneShare: pct(middle, count),
+      brightShare: pct(bright, count),
+      nearWhiteShare: pct(paper, count),
+      meanSaturation: pct(satTotal, count),
+      saturatedShare: pct(saturated, count),
+      strongEdgeShare: pct(strong, edges),
+      quietEdgeShare: pct(quiet, edges),
+    },
+    lumaGrid: grid.map((row, y) => row.map((value, x) => gridCounts[y][x] ? pct(value, gridCounts[y][x]) : null)),
+    palette: [...bins.values()].sort((a, b) => b[0] - a[0]).slice(0, 8).map(([hits, ...channels]) =>
+      ({ hex: hex(channels.map((sum) => sum / hits)), share: pct(hits, count) })),
+  };
+}
+
+const diagnosis = {
+  meanLuma: ['values', 'Check the overall balance of light and dark masses.'],
+  darkShare: ['values', 'Check how much of the page reads as core shadow or black.'],
+  midtoneShare: ['values', 'Check the size of broad midtone fields before changing light positions.'],
+  nearWhiteShare: ['space', 'Locate the actual blank or pale regions before changing negative space.'],
+  meanSaturation: ['color', 'Check whether accent hues cover more of the page than intended.'],
+  saturatedShare: ['color', 'Check whether saturated paint has spread beyond its intended surfaces.'],
+  strongEdgeShare: ['finish', 'Locate strong edges in matching crops before changing ink weight or specular detail.'],
+  quietEdgeShare: ['material', 'Inspect a matched material crop to distinguish broad smooth planes from flat blank space.'],
+};
+
+function median(values) {
+  const sorted = [...values].sort((a, b) => a - b);
+  const index = Math.floor(sorted.length / 2);
+  return sorted.length % 2 ? sorted[index] : (sorted[index - 1] + sorted[index]) / 2;
+}
+
+export async function compare(candidatePath, referencePaths, { region, refRegions } = {}) {
+  if (!referencePaths.length) throw new Error('Supply at least one reference.');
+  const candidate = await inspect(candidatePath, region);
+  const references = [];
+  if (refRegions && refRegions.length !== referencePaths.length) {
+    throw new Error('Supply one --ref-region for each reference or use the same --region.');
+  }
+  for (const [i, file] of referencePaths.entries()) references.push(await inspect(file, refRegions?.[i] ?? region));
+  const features = Object.fromEntries(Object.entries(candidate.measures).map(([key, observed]) => {
+    const values = references.map((report) => report.measures[key]);
+    const min = Math.min(...values);
+    const max = Math.max(...values);
+    const referenceMedian = median(values);
+    const outside = observed < min ? observed - min : observed > max ? observed - max : 0;
+    return [key, { observed, min, max, median: round(referenceMedian), delta: round(observed - referenceMedian), outside: round(outside) }];
+  }));
+  const hints = Object.entries(diagnosis)
+    .filter(([key]) => Math.abs(features[key].outside) >= .025)
+    .sort(([a], [b]) => Math.abs(features[b].outside) - Math.abs(features[a].outside))
+    .map(([key, [slot, check]]) => ({ metric: key, slot, check, outside: features[key].outside }));
+  const lumaDeltaGrid = candidate.lumaGrid.map((row, y) => row.map((value, x) => {
+    const neighborhood = references.map((report) => report.lumaGrid[y][x]).filter((v) => v !== null);
+    return value === null || !neighborhood.length ? null : round(value - median(neighborhood));
+  }));
+  return {
+    evidence: 'These statistics describe luminance, saturation and neighboring edges. They do not score visual style, identity or quality.',
+    candidate,
+    references,
+    features,
+    lumaDeltaGrid,
+    hints,
+  };
+}
+
+export async function crop(file, output, { region, grid = 3, overlap = .12 } = {}) {
+  if (!Number.isInteger(grid) || grid < 1 || grid > 6 || !Number.isFinite(overlap) || overlap < 0 || overlap > .5) {
+    throw new Error('Grid must be 1–6 and overlap 0–0.5.');
+  }
+  const source = await rawImage(file);
+  const stem = basename(file, extname(file));
+  await mkdir(output, { recursive: true });
+  const regions = region ? [{ id: 'region', box: region }] : [];
+  if (!region) {
+    for (let row = 0; row < grid; row++) {
+      for (let col = 0; col < grid; col++) {
+        const padding = overlap / (2 * grid);
+        const left = Math.max(0, col / grid - padding);
+        const top = Math.max(0, row / grid - padding);
+        const right = Math.min(1, (col + 1) / grid + padding);
+        const bottom = Math.min(1, (row + 1) / grid + padding);
+        regions.push({ id: 'r' + (row + 1) + 'c' + (col + 1), box: [left, top, right - left, bottom - top] });
+      }
+    }
+  }
+  const files = [];
+  for (const item of regions) {
+    const box = pixelBox(item.box, source.width, source.height);
+    const path = join(output, stem + '-' + item.id + '.png');
+    await sharp(source.data, { raw: source }).extract(box).resize({ width: 1000, height: 1000, fit: 'inside' }).png().toFile(path);
+    files.push({ path, box: item.box.map(round), pixels: box });
+  }
+  return files;
+}
+
+export async function compareSheet(report, file) {
+  const sources = [...report.references.slice(0, 3), report.candidate];
+  const w = 300, h = 520;
+  const count = sources.length + 1;
+  const render = async ({ file, region }) => {
+    const source = await rawImage(file);
+    const box = pixelBox(region, source.width, source.height);
+    return sharp(source.data, { raw: source }).extract(box).resize(w, h, {
+      fit: 'contain',
+      background: '#ffffff',
+    }).png().toBuffer();
+  };
+  const images = await Promise.all(sources.map(render));
+  const grid = report.lumaDeltaGrid;
+  const heat = grid.flatMap((row, y) => row.map((delta, x) => {
+    const d = delta ?? 0;
+    const weight = Math.min(1, Math.abs(d) / .35);
+    const rgb = d >= 0 ? [235, 109, 39] : [56, 100, 227];
+    const fill = hex(rgb.map((c) => 244 + (c - 244) * weight));
+    return '<rect x="' + (x * 50) + '" y="' + (y * 50) + '" width="50" height="50" fill="' + fill + '"/>';
+  })).join('');
+  const markup = Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" width="300" height="520"><g transform="translate(0 100)">' +
+    heat + '</g></svg>');
+  images.push(await sharp(markup).png().toBuffer());
+  await sharp({ create: { width: w * count, height: h, channels: 3, background: '#ffffff' } })
+    .composite(images.map((input, i) => ({ input, left: i * w, top: 0 }))).png().toFile(file);
+}
+
+const escapeXml = (value) => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;')
+  .replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&apos;');
+
+export async function layoutPreview(draft, file, overlay) {
+  const scale = Math.min(1, 1400 / Math.max(draft.canvas.width, draft.canvas.height));
+  const width = Math.round(draft.canvas.width * scale);
+  const height = Math.round(draft.canvas.height * scale);
+  const stroke = Math.max(1, Math.round(Math.min(width, height) / 225));
+  const font = Math.max(9, Math.min(20, Math.round(Math.min(width, height) / 42)));
+  const colors = { subject: '#AB1D63', object: '#145BC4', text: '#4821A2', panel: '#117A59', background: '#565E65' };
+  const ordered = [...(draft.layout ?? [])].sort((a, b) => a.z - b.z);
+  const boxes = ordered.map((layer, index) => {
+    const p = pixelBox(layer.box, width, height);
+    const color = colors[layer.kind];
+    const bg = layer.kind === 'panel' ? '#FFFFFF' : color;
+    const rect = 'x="' + p.left + '" y="' + p.top + '" width="' + p.width + '" height="' + p.height + '"';
+    const clipId = 'region-' + index;
+    const frame = '<rect ' + rect + ' fill="' + bg + '" fill-opacity=".10" stroke="' + color + '" stroke-width="' + stroke + '"/>';
+    let label;
+    if (layer.kind === 'text') {
+      const lines = layer.text.split(/\r?\n/);
+      const measurement = Math.max(1, ...lines.map((line) => [...line].reduce((width, ch) => width + (/[^\x00-\x7f]/.test(ch) ? 1 : .66), 0)));
+      const size = Math.max(1, Math.min((p.width - 8) / measurement, p.height / (lines.length * 1.24 + .32)));
+      const alignment = layer.align ?? 'center';
+      const anchor = { left: 'start', center: 'middle', right: 'end' }[alignment];
+      const left = { left: p.left + 4, center: p.left + p.width / 2, right: p.left + p.width - 4 }[alignment];
+      const baseline = p.top + (p.height - lines.length * size * 1.24) / 2 + size;
+      label = lines.map((line, row) => '<text x="' + left + '" y="' + (baseline + row * size * 1.24) +
+        '" text-anchor="' + anchor + '" font-family="serif" font-size="' + size + '" fill="' + color + '">' + escapeXml(line) + '</text>').join('');
+    } else {
+      label = '<text x="' + (p.left + stroke + 4) + '" y="' + (p.top + font + stroke + 1) +
+        '" font-family="sans-serif" font-size="' + font + '" fill="' + color + '" stroke="#fff" stroke-width="2" paint-order="stroke">' +
+        escapeXml(layer.id + ' · ' + layer.z) + '</text>';
+    }
+    return '<g><defs><clipPath id="' + clipId + '"><rect ' + rect + '/></clipPath></defs>' + frame +
+      '<g clip-path="url(#' + clipId + ')">' + label + '</g></g>';
+  }).join('');
+  const svg = Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" width="' + width + '" height="' + height + '">' + boxes + '</svg>');
+  const underlay = overlay ? await open(overlay).resize(width, height, { fit: 'contain', background: '#ffffff' }).png().toBuffer() :
+    { create: { width, height, channels: 3, background: '#faf8f4' } };
+  await sharp(underlay).composite([{ input: svg }]).png().toFile(file);
+}

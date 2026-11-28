@@ -1,24 +1,35 @@
-# GPTanimateGirlGenerator
+# GPT Image Prompt Craft
 
-Cover Studio is a local app for making original manga covers with GPT Image. Its Gateward Chronicles profile draws on the supplied cover references: white paper, oversized serif mastheads, looping steel chains, painted cel shading and saturated uniform colors.
+A reusable prompt-writing skill and local toolkit for GPT Image. Start with a visual idea or reference, make seven observable art decisions, compile a prompt, then diagnose what changed in the render. It supports concept art, typography and panel layouts, reference-led illustration, and controlled image edits.
 
-## Start the studio
+The workflow adapts the seven-decision, layout, validation and reference-comparison method from [Luxvanyu's Prompt Craft](https://github.com/Luxvanyu/prompt-craft). The compiler emits GPT Image prose and ordered attachments. [Upstream MIT license](skills/gpt-image-prompt-craft/UPSTREAM-LICENSE.txt)
 
-1. Install Node.js 22 or later.
-2. Copy `.env.example` to `.env` and set `OPENAI_API_KEY` there to enable generation.
-3. Run `npm start` from the repository and open [Cover Studio](http://127.0.0.1:4077).
+## Use as a skill
 
-The reviewed example gallery works without an API key. The app binds to localhost. Generation and review make billable OpenAI API calls. The key stays on the server. [OpenAI Image API guide](https://developers.openai.com/api/docs/guides/image-generation)
+Copy the [gpt-image-prompt-craft folder](skills/gpt-image-prompt-craft) into your agent's skills directory and invoke `$gpt-image-prompt-craft`. For raster tools, run `npm ci` within that folder. Prompt compilation, linting and review only need Node.js 22 or later. The skill can use Codex's built-in image generation tool without an API key.
 
-## Generate and review
+## Use the CLI
 
-- Choose the ten-cover preset or write a brief for one original character. The preset and its prompts are in [profiles/gateward.json](profiles/gateward.json).
-- Add up to three reference crops for visual review. Leave the upload empty to use examples from the included gallery. Enable reference conditioning to use the same images during generation.
-- A fresh vision-model request scores each image for style, visible quality and cover format. All three scores must reach 90/100. A failed score supplies a correction for another image. **Continue run** gives unfinished covers more attempts and keeps previous accepted images.
-- Review each result and download its PNG or manifest in the app. The local `runs/` folder stores all candidate PNGs, reference images, prompts, scores and image hashes.
+Run these from the skill folder.
 
-The included examples were generated with Codex's built-in GPT image tool and scored by independent Codex subagents against the supplied references. [Example review data](examples/reviews.json) records each accepted version. App runs use the configured API review model, which gives its own scores. The rubric covers visible digital illustration and layout.
+```shell
+npm ci
+node scripts/craft.mjs lint examples/two-panel.json
+node scripts/craft.mjs compile examples/two-panel.json --target chatgpt
+node scripts/craft.mjs layout examples/two-panel.json --out layout.png
+node scripts/craft.mjs --help
+```
 
-## Develop
+For a reference-led prompt, copy [the cover draft](skills/gpt-image-prompt-craft/examples/manga-cover.json) and set its reference path to the cropped source image. Use `probe` and `crop` to inspect it. Use `verify` and `review` after rendering, then `apply` to revise a single measured decision. The compiler supports ChatGPT text, a Codex imagegen payload, and an Image API request manifest. Exact text and bounded composition are optional draft fields. [Draft contract](skills/gpt-image-prompt-craft/references/draft.md) · [Visual review](skills/gpt-image-prompt-craft/references/review.md) · [OpenAI Image API guide](https://developers.openai.com/api/docs/guides/image-generation)
 
-`npm test` exercises provider contracts and the generation and review loop with mocked model responses. No additional npm packages are required.
+## Manga cover benchmark
+
+The strict benchmark uses five visual axes and both thumbnail and detail views. It requires **100/100 style**, at least **90/100 illustration quality**, and at least **90/100 cover type**. The area and edge measurements support diagnosis. The final rating comes from independent visual review. See the [cover benchmark](benchmarks/cover-fidelity) for current status and actual scores.
+
+## Earlier browser app
+
+The previous Cover Studio browser app and ten illustrations are retained in this repository. Its gallery used an earlier rubric and threshold of 90. To run the app, copy `.env.example` to `.env`, set `OPENAI_API_KEY` for billable generation and review, and run `npm start`. The gallery works without a key. [Open Cover Studio](http://127.0.0.1:4077)
+
+## Test
+
+`npm --prefix skills/gpt-image-prompt-craft test` checks the toolkit. `npm test` checks the older browser app's generation API contract and retry behavior.

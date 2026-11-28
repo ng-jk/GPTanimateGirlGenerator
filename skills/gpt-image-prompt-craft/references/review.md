@@ -1,0 +1,29 @@
+# Visual review and revision
+
+Use this protocol when a user requests a numerical visual match, especially a strict 100/100 threshold. Record the comparison before looking at prompt versions or earlier scores. A clean visual reviewer gets the references, candidate and rubric. Provide the intended differences, such as new lettering and original characters.
+
+## Compare twice
+
+- At roughly 180–240 px width, compare framing, silhouette, negative space, major value grouping, overlapping text and figure scale. For a series, compare across the composition families in the source collection.
+- At equal scale in rendered detail, compare at least face or anatomy, one material, and how highlights and edges were drawn. Inspect an area of text or graphic layout when it matters. Controls captured by a source screenshot sit outside the artwork.
+- Use a measurement sheet to locate likely differences. Comparing a crop with another crop from a different position can produce a useful finding only when both show the same material, gesture, or design problem. Run the visual check before deciding which phrase to repair.
+
+## Score five evidence-backed axes
+
+Rate each axis from 0 to 20. Use 20 only when no distinguishing style difference remains on that axis at either inspection scale. Use 17–19 for close but visible differences, 13–16 for material differences, and lower scores for clearly different treatment.
+
+| Axis | What to compare |
+| --- | --- |
+| layout | Camera and crop, silhouette, proportions, visual hierarchy, depth, and white or quiet space |
+| values | Locations of light and dark, amount of midtone and chroma, distribution of reflected color |
+| drawing | Line economy, outline thickness and taper, shapes for faces, eyes, hands and other anatomy |
+| material | Hard and soft boundaries, breadth and character of paint strokes, distribution of sheen and ornament |
+| typography | Scale, visual mass and positioning of type and repeated graphic elements. For a wordless subject, compare equivalent meaningful graphic shapes and hierarchy. |
+
+Quality covers visible technical execution. Type covers whether it is the requested medium and deliverable. Record both out of 100 with visual justification. They cannot rescue the style score. The strict gate requires 100 style, 90 quality, and 90 type. In the JSON use `method: "independent-visual"`, a named reviewer, candidate ID, a reference ID list, `scales: {thumbnail:true, detail:true}`, the five `axes` entries with `score` and `evidence`, and separate `quality` and `type` entries in the same format. A failed style score also needs `nextCorrection`.
+
+## Make one repair and rerun
+
+Name the defect, the smallest area that demonstrates it, and which decision caused it. Amend one text slot via `apply` or specify a local target in edit mode. Keep comparison conditions stable. For a whole-composition mismatch, compare a separately tracked layout revision. For a series, test distinct composition families before spending attempts on the full batch. Repeat with fresh assessment as necessary. If a test falls short, retain its actual score and next correction.
+
+`probe` and `verify` sample oriented images in sRGB at 640 pixels on the long side. Alpha is viewed over white. Values are approximate displayed-image luma. Dark and midtone cutoffs are 0.15 and 0.75. Near-white tests both luma and chroma, and edge counts use adjacent samples. The 6×6 map visualizes position-wise brightness differences against the median across supplied references. Use `--region` for the candidate and repeat `--ref-region` once per reference when the matching detail lies elsewhere in the frame. These are diagnostics and cannot certify a style score.

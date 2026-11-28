@@ -1,0 +1,11 @@
+# GPT Image case notes
+
+Treat these findings as hypotheses for related scenes. They come from particular inputs and prompts.
+
+| Observation | Test | Next change |
+| --- | --- | --- |
+| One style paragraph overconstrained a series. | The initial covers used the same face treatment, reflection scheme, chain pattern and near-camera scale. Source covers included upright seated, angled action and near-profile compositions. | Give each scene its own camera, head scale and value hierarchy. |
+| A style reference can guide the format while fine rendering drifts. | The single-reference and two-reference pilots used familiar framing and palette but rendered cloth and facial features with different shape and line behavior. | Give each visual attribute one authority. Keep extra attachments narrowly scoped. |
+| Mean luma can localize a style investigation. | The first pilot had six percentage points more dark area than its nearest reference. Visual review located excess weight in the lower silhouette. | Compare matching fabric and layout regions separately before revising material or values. |
+| Source-preserving edits support a different claim from new compositions. | Edits held the source's camera, pose and graphics approximately in place and scored higher than original new scenes. | Track source-preserving edits and independently generated scenes separately. |
+| Layout coordinates remain advisory in GPT Image. | Profile and seated prompts asked for a high face, but the generated head sat lower. | Compare the draft overlay against the rendered face and masthead location. |

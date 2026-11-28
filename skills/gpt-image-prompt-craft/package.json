@@ -1,0 +1,9 @@
+{
+  "name": "gpt-image-prompt-craft",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test scripts/validation.mjs" },
+  "dependencies": { "sharp": "0.35.5" }
+}

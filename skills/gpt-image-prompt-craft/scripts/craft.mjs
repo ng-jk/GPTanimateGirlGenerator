@@ -1,0 +1,140 @@
+#!/usr/bin/env node
+import { readFile, writeFile } from 'node:fs/promises';
+import { parseArgs } from 'node:util';
+import { dirname, resolve } from 'node:path';
+import { applyCorrection, compile, lint, validBox } from './core.mjs';
+import { evaluate, evaluateBatch } from './review.mjs';
+
+const usage = `GPT Image Prompt Craft
+
+  craft lint DRAFT
+  craft compile DRAFT [--target chatgpt|codex|api] [--out FILE] [--model ID] [--quality high]
+  craft layout DRAFT --out FILE.png [--overlay REFERENCE]
+  craft probe IMAGE [--region left,top,width,height] [--out FILE.json]
+  craft crop IMAGE --out DIRECTORY [--grid 3 | --region left,top,width,height] [--overlap .12]
+  craft verify CANDIDATE REFERENCE... [--region left,top,width,height] [--ref-region left,top,width,height] [--sheet FILE.png] [--out FILE.json]
+  craft apply DRAFT CORRECTION --out NEW-DRAFT.json
+  craft review REVIEW.json [--out FILE.json]
+  craft gate BATCH.json [--out FILE.json]
+
+Run with node scripts/craft.mjs from the skill folder. Lint errors and review results below threshold exit 2.
+`;
+
+const options = {
+  target: { type: 'string' },
+  out: { type: 'string' },
+  model: { type: 'string' },
+  quality: { type: 'string' },
+  overlay: { type: 'string' },
+  region: { type: 'string' },
+  'ref-region': { type: 'string', multiple: true },
+  sheet: { type: 'string' },
+  grid: { type: 'string' },
+  overlap: { type: 'string' },
+  help: { type: 'boolean', short: 'h' },
+};
+
+const spec = {
+  lint: { paths: 1, options: [] },
+  compile: { paths: 1, options: ['target', 'out', 'model', 'quality'] },
+  layout: { paths: 1, options: ['out', 'overlay'], out: true },
+  probe: { paths: 1, options: ['region', 'out'] },
+  crop: { paths: 1, options: ['out', 'grid', 'overlap', 'region'], out: true },
+  verify: { paths: 2, variadic: true, options: ['region', 'ref-region', 'out', 'sheet'] },
+  apply: { paths: 2, options: ['out'], out: true },
+  review: { paths: 1, options: ['out'] },
+  gate: { paths: 1, options: ['out'] },
+};
+
+async function load(path) {
+  return JSON.parse((await readFile(path, 'utf8')).replace(/^\uFEFF/, ''));
+}
+async function emit(value, out) {
+  const content = (typeof value === 'string' ? value : JSON.stringify(value, null, 2)) + '\n';
+  if (out) await writeFile(out, content);
+  else process.stdout.write(content);
+}
+
+function regionOf(value) {
+  if (!value) return undefined;
+  const parts = value.split(',');
+  const numbers = parts.map(Number);
+  if (parts.some((entry) => !entry.trim()) || !validBox(numbers)) {
+    throw new Error('Region must be normalized left,top,width,height within the image.');
+  }
+  return numbers;
+}
+
+async function main() {
+  const { values, positionals } = parseArgs({ options, allowPositionals: true });
+  const [command, ...paths] = positionals;
+  if (values.help || !command) return emit(usage.trimEnd());
+  const rule = Object.hasOwn(spec, command) ? spec[command] : null;
+  if (!rule || paths.length < rule.paths || (!rule.variadic && paths.length !== rule.paths) ||
+      Object.keys(values).some((key) => !rule.options.includes(key)) || (rule.out && !values.out)) {
+    throw new Error('Invalid arguments. Use --help.');
+  }
+  const [first, second] = paths;
+  switch (command) {
+    case 'lint': {
+      const issues = lint(await load(first));
+      const valid = !issues.some(({ level }) => level === 'error');
+      if (!valid) process.exitCode = 2;
+      return emit({ valid, issues });
+    }
+    case 'compile': {
+      const target = values.target ?? 'chatgpt';
+      if (!['chatgpt', 'codex', 'api'].includes(target)) throw new Error('Target must be chatgpt, codex or api.');
+      const product = compile(await load(first), values);
+      const base = dirname(resolve(first));
+      const attachmentPaths = product.references.map(({ file }) => resolve(base, file));
+      const result = target === 'chatgpt' ? product.prompt : target === 'api'
+        ? { ...product.request, files: product.request.files.map((file, i) => ({ ...file, file: attachmentPaths[i] })) }
+        : { prompt: product.prompt, ...(attachmentPaths.length ? { referenced_image_paths: attachmentPaths } : {}) };
+      return emit(result, values.out);
+    }
+    case 'apply': {
+      const draft = applyCorrection(await load(first), await load(second));
+      compile(draft);
+      return emit(draft, values.out);
+    }
+    case 'gate':
+    case 'review': {
+      const result = (command === 'gate' ? evaluateBatch : evaluate)(await load(first));
+      if (!result.passed) process.exitCode = 2;
+      return emit(result, values.out);
+    }
+    case 'layout': {
+      const draft = await load(first);
+      compile(draft);
+      const { layoutPreview } = await import('./vision.mjs');
+      return layoutPreview(draft, values.out, values.overlay);
+    }
+    case 'probe': {
+      const { inspect } = await import('./vision.mjs');
+      return emit(await inspect(first, regionOf(values.region)), values.out);
+    }
+    case 'crop': {
+      if (values.region && (values.grid !== undefined || values.overlap !== undefined)) {
+        throw new Error('Choose a region or grid options.');
+      }
+      const { crop } = await import('./vision.mjs');
+      return emit(await crop(first, values.out, {
+        region: regionOf(values.region),
+        grid: values.grid === undefined ? undefined : Number(values.grid),
+        overlap: values.overlap === undefined ? undefined : Number(values.overlap),
+      }));
+    }
+    case 'verify': {
+      const { compare, compareSheet } = await import('./vision.mjs');
+      const report = await compare(first, paths.slice(1), { region: regionOf(values.region), refRegions: values['ref-region']?.map(regionOf) });
+      if (values.sheet) await compareSheet(report, values.sheet);
+      return emit(report, values.out);
+    }
+  }
+}
+
+main().catch((error) => {
+  console.error(error.message);
+  process.exitCode = 1;
+});
