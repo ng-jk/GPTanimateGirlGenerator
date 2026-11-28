@@ -1,0 +1,257 @@
+{
+  "finding": "Planned rectangles mark broad edit regions. Drift estimates changed pixels at matched sample dimensions; separate blind visual reviews determine fidelity.",
+  "trials": [
+    {
+      "before": "throne-ink-knee-light.png",
+      "after": "throne-blue-steel.png",
+      "editRegions": [
+        [
+          0,
+          0.55,
+          0.27,
+          0.45
+        ],
+        [
+          0.72,
+          0.55,
+          0.28,
+          0.45
+        ],
+        [
+          0.34,
+          0.51,
+          0.41,
+          0.4
+        ]
+      ],
+      "edit": {
+        "pixels": 92807,
+        "meanChannelDelta": 0.0238,
+        "changedShare": 0.0898
+      },
+      "protected": {
+        "pixels": 137593,
+        "meanChannelDelta": 0.0204,
+        "changedShare": 0.0716
+      },
+      "sample": {
+        "width": 360,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    },
+    {
+      "before": "tide-rounded-cloth.png",
+      "after": "tide-edge-diagonal.png",
+      "editRegions": [
+        [
+          0,
+          0.66,
+          1,
+          0.34
+        ]
+      ],
+      "edit": {
+        "pixels": 78480,
+        "meanChannelDelta": 0.1708,
+        "changedShare": 0.4249
+      },
+      "protected": {
+        "pixels": 151920,
+        "meanChannelDelta": 0.0092,
+        "changedShare": 0.0065
+      },
+      "sample": {
+        "width": 360,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    },
+    {
+      "before": "throne-block-frame-redraw.png",
+      "after": "throne-cape-and-knee.png",
+      "editRegions": [
+        [
+          0,
+          0.306,
+          0.36,
+          0.34
+        ],
+        [
+          0.666,
+          0.31,
+          0.334,
+          0.37
+        ],
+        [
+          0.355,
+          0.53,
+          0.421,
+          0.388
+        ]
+      ],
+      "edit": {
+        "pixels": 90773,
+        "meanChannelDelta": 0.0486,
+        "changedShare": 0.2565
+      },
+      "protected": {
+        "pixels": 138987,
+        "meanChannelDelta": 0.0174,
+        "changedShare": 0.0239
+      },
+      "sample": {
+        "width": 359,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    },
+    {
+      "before": "tide-edge-anchor-redraw.png",
+      "after": "tide-anchor-raised-gaze.png",
+      "editRegions": [
+        [
+          0.37,
+          0.16,
+          0.38,
+          0.25
+        ]
+      ],
+      "edit": {
+        "pixels": 22218,
+        "meanChannelDelta": 0.0566,
+        "changedShare": 0.175
+      },
+      "protected": {
+        "pixels": 207542,
+        "meanChannelDelta": 0.0157,
+        "changedShare": 0.0208
+      },
+      "sample": {
+        "width": 359,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    },
+    {
+      "before": "throne-block-frame-redraw.png",
+      "after": "throne-open-fringe.png",
+      "editRegions": [
+        [
+          0.325,
+          0.103,
+          0.348,
+          0.227
+        ]
+      ],
+      "edit": {
+        "pixels": 18522,
+        "meanChannelDelta": 0.0405,
+        "changedShare": 0.1402
+      },
+      "protected": {
+        "pixels": 211238,
+        "meanChannelDelta": 0.0114,
+        "changedShare": 0.0108
+      },
+      "sample": {
+        "width": 359,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    },
+    {
+      "before": "tide-rounded-cloth.png",
+      "after": "tide-sleeve-to-trim.png",
+      "editRegions": [
+        [
+          0.66,
+          0.365,
+          0.34,
+          0.585
+        ]
+      ],
+      "edit": {
+        "pixels": 46125,
+        "meanChannelDelta": 0.0324,
+        "changedShare": 0.1919
+      },
+      "protected": {
+        "pixels": 184275,
+        "meanChannelDelta": 0.011,
+        "changedShare": 0.0151
+      },
+      "sample": {
+        "width": 360,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    },
+    {
+      "before": "tide-rounded-cloth.png",
+      "after": "tide-glove-contact.png",
+      "editRegions": [
+        [
+          0,
+          0.56,
+          0.4,
+          0.2
+        ]
+      ],
+      "edit": {
+        "pixels": 18576,
+        "meanChannelDelta": 0.0267,
+        "changedShare": 0.0687
+      },
+      "protected": {
+        "pixels": 211824,
+        "meanChannelDelta": 0.0094,
+        "changedShare": 0.0076
+      },
+      "sample": {
+        "width": 360,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    },
+    {
+      "before": "tide-edge-anchor-redraw.png",
+      "after": "tide-anchor-rear-chain.png",
+      "editRegions": [
+        [
+          0,
+          0.19,
+          0.416,
+          0.18
+        ],
+        [
+          0,
+          0.42,
+          0.5,
+          0.32
+        ],
+        [
+          0.6,
+          0.35,
+          0.4,
+          0.42
+        ]
+      ],
+      "edit": {
+        "pixels": 93216,
+        "meanChannelDelta": 0.0463,
+        "changedShare": 0.0927
+      },
+      "protected": {
+        "pixels": 136544,
+        "meanChannelDelta": 0.017,
+        "changedShare": 0.0257
+      },
+      "sample": {
+        "width": 359,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    }
+  ]
+}

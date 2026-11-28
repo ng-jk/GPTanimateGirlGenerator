@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **85.9/100** for style, with a range of **83–91/100**. Two blind reviewers gave the selected sword cover 91. The new action and profile studies enter the selection at 89 and 85 respectively. The action redraw also received 84 in a blind recheck. The selected records report illustration quality from 90 to 94 and manga-cover type from 92 to 97. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json)
+The ten selected new-artwork studies average **86.0/100** for style, with a range of **83–91/100**. Two blind reviewers gave the selected sword cover 91. The new seated commander enters the selection at 84 for style, 90 for illustration and 91 for manga-cover type. The selected records report illustration quality from 90 to 94 and manga-cover type from 91 to 97. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json)
 
 ## Close-up reference board experiments
 
@@ -140,6 +140,21 @@ The action placement draft makes the extended arm, pale waist opening, broad dar
 | Profile sleeve after type edit | 85 | Continuous pale blue and wider coral cuff | 86 |
 
 The profile placement draft separates the high face, windblown hair, diagonal sleeve, low ledger and open left paper. A reviewer scored the plate-guided redraw 79 in a comparison where the earlier selected profile scored 66. The selected typography edit earned 90 for illustration and 95 for cover type. The continuous sleeve stripe raised style to 86 and received 88 for illustration, below the required 90. The type edit changed 0.4% of sampled pixels outside its planned rectangles. [Exact prompts and attachment recipes](pose-and-paint-experiments.json) · [Edit measurements](pose-and-paint-drift.json) · [98 trials and 69 blind rechecks](trials.json)
+
+## Throne framing and tide finish
+
+The throne placement draft uses a rectangular frame and a larger, higher face and keeps the gloves and crossed knees in separate positions. Its material crop board provides opaque red folds, blue-steel armrest reflections and dark textile highlights. A reviewer scored the redraw 84 for style and 89 for illustration. A separate blind comparison scored it 82 for style and 88 for illustration. In that group, the localized fringe correction raised drawing fidelity by two points and met the illustration cutoff at 90. It also scored 91 for manga-cover type. The change outside its planned rectangle was 1.1%.
+
+| Blind comparison | Control style /100 | Change | Style /100 |
+| --- | ---: | --- | ---: |
+| Throne existing cover | 77 | Cool chair, glove and knee reflections | 81 |
+| Throne composition | 68 | Redraw with a high face and rectangular chair | 84 |
+| Throne fringe | 82 | Revealed the farther eye | 84 |
+| Tide lower silhouette | 87 | Broader leg extending through the right trim | 85 |
+| Tide glove on the selected cover | 81 | Curled joints at fabric contact | 82 |
+| Tide gaze on the new redraw | 78 | Lifted the eyes and opened the lids | 80 |
+
+The selected tide cover scored higher than the edge redraw in two paired reviews. The new tide workflow kept the side crop; its louder blue highlights and smaller white break around the head changed the reference's hierarchy. Raising its gaze earned 91 for illustration and 94 for type, with 80 for style. [Exact prompts and attachment recipes](throne-and-tide-experiments.json) · [Edit measurements](throne-and-tide-drift.json) · [108 trials and 78 blind rechecks](trials.json)
 
 ## Run the benchmark
 
