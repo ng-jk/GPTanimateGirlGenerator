@@ -1,0 +1,702 @@
+{
+  "mode": "generate",
+  "brief": "One original adult heroine on an energetic hand-painted Japanese tankōbon fantasy volume. She looks over her shoulder to the right and up with an open cheerful laugh, while the near arm is stretched sideways against strong foreshortening, cropped beyond the left edge. She has short indigo hair with muted lavender ends, a wide wave like wind, a blue asymmetrical jacket with red binding, pale inner bodice, modest warm pale mauve leggings and a flared teal coat. Plain warm gold buttons. Original wardrobe and identity. Properly positioned anatomically coherent visible fingers, no extra props. Preserve the visual design of the rough scene plan at thumbnail scale.",
+  "focal": "Small joyful face turning against the outward arm",
+  "canvas": {
+    "width": 1056,
+    "height": 1824
+  },
+  "references": [
+    {
+      "id": "placement",
+      "file": "../reference-inputs/action-tool-plate.png",
+      "role": "layout",
+      "use": "Coarse placement and value blocks. Take body action, form masses, relative head size, cropping and negative space from it. Paint actual organic forms, never render the simple geometry."
+    },
+    {
+      "id": "paint-closeups",
+      "file": "../reference-inputs/action-board.png",
+      "role": "finish",
+      "use": "The local painting authority and examples for eye geometry, teal jacket reflections, hair and grip/hand shades. Use only the rendering, not the exact character."
+    }
+  ],
+  "decisions": {
+    "moment": "A shoulder turn and loud warm laugh coincide with a wide leftward arm gesture and wind.",
+    "values": "White ground around broad top masthead and dark teal coat. Lighter rose leg and bodice offset dense blue. Most contrast remains near the small face and cuff.",
+    "light": "One broad sky reflection across teal coat glaze and cool violet hair with soft broken band edges. Pale hand and slightly more saturated red under the elbow.",
+    "space": "Keep the source-like upward tilt and small face as the plate. Put the extended arm low at left, fan coat tails toward the lower left, and keep volume disk at upper right.",
+    "color": "Deep cyan blues and violet, warm pink shell, small gold clasps and red trim. No overly saturated rainbow sheen.",
+    "material": "Broad selectively glazed blue textile, large negative paper gaps and solid painted wrist shapes. Chains provide blue-silver accents only near whitespace.",
+    "finish": "Tapered hand-inked medium line, few fine interior strands, opaque dark outlines where overlaps, softened bright skin and slightly uneven paint patches."
+  },
+  "layout": [
+    {
+      "id": "title",
+      "kind": "text",
+      "box": [
+        0,
+        0.003,
+        1,
+        0.246
+      ],
+      "z": 0,
+      "description": "Huge edge-to-edge black high-contrast upright serif, x height fills the top quarter.",
+      "text": "flare",
+      "align": "left",
+      "guide": {
+        "fill": "#151019"
+      }
+    },
+    {
+      "id": "head-black",
+      "kind": "text",
+      "box": [
+        0.35,
+        0.013,
+        0.383,
+        0.052
+      ],
+      "z": 1,
+      "description": "Black Japanese upper title prefix.",
+      "text": "城門奇譚の",
+      "align": "right",
+      "guide": {
+        "fill": "#17131b"
+      }
+    },
+    {
+      "id": "head-red",
+      "kind": "text",
+      "box": [
+        0.733,
+        0.013,
+        0.245,
+        0.054
+      ],
+      "z": 1,
+      "description": "Red upper title suffix.",
+      "text": "フレア",
+      "align": "left",
+      "guide": {
+        "fill": "#af2435"
+      }
+    },
+    {
+      "id": "hair-sweep",
+      "kind": "subject",
+      "box": [
+        0.115,
+        0.101,
+        0.562,
+        0.31599999999999995
+      ],
+      "z": 2,
+      "description": "Broad windblown dusky navy-purple and muted violet hair sweeps left. It partly covers the title.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#41416e",
+        "points": [
+          [
+            0.012455516014234861,
+            0.30379746835443044
+          ],
+          [
+            0.33985765124555156,
+            0.0791139240506329
+          ],
+          [
+            0.6316725978647686,
+            0
+          ],
+          [
+            0.9217081850533807,
+            0.3386075949367089
+          ],
+          [
+            1,
+            0.6012658227848101
+          ],
+          [
+            0.8665480427046263,
+            0.8196202531645571
+          ],
+          [
+            0.7544483985765125,
+            0.9968354430379747
+          ],
+          [
+            0.4768683274021352,
+            1
+          ],
+          [
+            0.27402135231316727,
+            0.8734177215189876
+          ],
+          [
+            0.08362989323843416,
+            0.7848101265822786
+          ],
+          [
+            0.14412811387900354,
+            0.6202531645569621
+          ],
+          [
+            0,
+            0.6930379746835444
+          ],
+          [
+            0.0889679715302491,
+            0.47784810126582283
+          ]
+        ]
+      }
+    },
+    {
+      "id": "face",
+      "kind": "subject",
+      "box": [
+        0.386,
+        0.144,
+        0.33,
+        0.222
+      ],
+      "z": 3,
+      "description": "A small, luminous tilted joyful face turns back toward the viewer, plum irises with pink glints and laugh.",
+      "guide": {
+        "fill": "#f5c6bb",
+        "shape": "ellipse"
+      }
+    },
+    {
+      "id": "bangs",
+      "kind": "subject",
+      "box": [
+        0.231,
+        0.118,
+        0.41800000000000004,
+        0.263
+      ],
+      "z": 4,
+      "description": "Deep blue-violet hair over the forehead on the left, distinct amethyst tips.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#5d396f",
+        "points": [
+          [
+            0,
+            0.2623574144486692
+          ],
+          [
+            0.41866028708133973,
+            0
+          ],
+          [
+            0.7894736842105264,
+            0.06463878326996203
+          ],
+          [
+            0.9401913875598086,
+            0.20532319391634976
+          ],
+          [
+            1,
+            0.3688212927756654
+          ],
+          [
+            0.8732057416267942,
+            0.3916349809885932
+          ],
+          [
+            0.7703349282296652,
+            0.23574144486692014
+          ],
+          [
+            0.6411483253588517,
+            0.3802281368821293
+          ],
+          [
+            0.5454545454545454,
+            0.5893536121673004
+          ],
+          [
+            0.3229665071770334,
+            0.688212927756654
+          ],
+          [
+            0.19617224880382772,
+            1
+          ],
+          [
+            0.03110047846889948,
+            0.8593155893536121
+          ]
+        ]
+      }
+    },
+    {
+      "id": "away-forearm",
+      "kind": "subject",
+      "box": [
+        0,
+        0.316,
+        0.465,
+        0.09899999999999998
+      ],
+      "z": 5,
+      "description": "One pale outstretched arm sweeps from right shoulder to and partly out of the left edge. Small fingers gesture to the left.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#efbab0",
+        "points": [
+          [
+            0.843010752688172,
+            0
+          ],
+          [
+            1,
+            0.13131313131313146
+          ],
+          [
+            0.9311827956989247,
+            0.8888888888888893
+          ],
+          [
+            0.6838709677419355,
+            1
+          ],
+          [
+            0.421505376344086,
+            0.8080808080808084
+          ],
+          [
+            0.19139784946236557,
+            0.6969696969696972
+          ],
+          [
+            0,
+            0.8989898989898994
+          ],
+          [
+            0,
+            0.3636363636363635
+          ],
+          [
+            0.31182795698924726,
+            0.23232323232323257
+          ],
+          [
+            0.4946236559139785,
+            0.4949494949494949
+          ],
+          [
+            0.6580645161290322,
+            0.32323232323232304
+          ]
+        ]
+      }
+    },
+    {
+      "id": "upper-body",
+      "kind": "subject",
+      "box": [
+        0.288,
+        0.307,
+        0.453,
+        0.35700000000000004
+      ],
+      "z": 4,
+      "description": "Turned close teal-blue sleeveless jacket over a closed pale inner shirt. Right shoulder broad, waist narrow.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#275678",
+        "points": [
+          [
+            0.1567328918322296,
+            0
+          ],
+          [
+            0.45916114790286977,
+            0.016806722689075643
+          ],
+          [
+            0.7792494481236204,
+            0.05602240896358548
+          ],
+          [
+            1,
+            0.15686274509803919
+          ],
+          [
+            0.9381898454746136,
+            0.3529411764705882
+          ],
+          [
+            0.7108167770419426,
+            0.5518207282913165
+          ],
+          [
+            0.6313465783664458,
+            0.8627450980392156
+          ],
+          [
+            0.48565121412803536,
+            1
+          ],
+          [
+            0.19205298013245037,
+            0.9411764705882353
+          ],
+          [
+            0,
+            0.7030812324929973
+          ],
+          [
+            0.06622516556291397,
+            0.3865546218487395
+          ]
+        ]
+      }
+    },
+    {
+      "id": "white-inner",
+      "kind": "object",
+      "box": [
+        0.563,
+        0.337,
+        0.254,
+        0.23999999999999994
+      ],
+      "z": 5,
+      "description": "A pale blue-white inner area on the far side with a curved edge and minimal gray folds.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#e7d7e1",
+        "points": [
+          [
+            0.30314960629921284,
+            0
+          ],
+          [
+            0.720472440944882,
+            0.11666666666666657
+          ],
+          [
+            1,
+            0.36249999999999993
+          ],
+          [
+            0.8700787401574807,
+            0.7625000000000002
+          ],
+          [
+            0.5,
+            0.8958333333333337
+          ],
+          [
+            0.1141732283464568,
+            1
+          ],
+          [
+            0,
+            0.8375000000000002
+          ],
+          [
+            0.2677165354330711,
+            0.46666666666666673
+          ]
+        ]
+      }
+    },
+    {
+      "id": "skirt-tails",
+      "kind": "subject",
+      "box": [
+        0.083,
+        0.586,
+        0.5970000000000001,
+        0.3320000000000001
+      ],
+      "z": 5,
+      "description": "Gentle teal-blue skirt tails sweep to the lower left. Dark shapes foreshortened but leave a white zone to the right.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#346087",
+        "points": [
+          [
+            0.4455611390284756,
+            0.08132530120481933
+          ],
+          [
+            0.8308207705192627,
+            0
+          ],
+          [
+            1,
+            0.13855421686746996
+          ],
+          [
+            0.9932998324958124,
+            0.4457831325301204
+          ],
+          [
+            0.862646566164154,
+            0.6174698795180724
+          ],
+          [
+            0.6867671691792293,
+            0.6626506024096387
+          ],
+          [
+            0.5644891122278055,
+            0.930722891566265
+          ],
+          [
+            0.31323283082077047,
+            1
+          ],
+          [
+            0.08375209380234505,
+            0.9518072289156626
+          ],
+          [
+            0.21440536013400333,
+            0.6596385542168676
+          ],
+          [
+            0,
+            0.5813253012048193
+          ],
+          [
+            0.1725293132328308,
+            0.47289156626506024
+          ],
+          [
+            0.29145728643216073,
+            0.3012048192771086
+          ]
+        ]
+      }
+    },
+    {
+      "id": "light-leg",
+      "kind": "subject",
+      "box": [
+        0.392,
+        0.685,
+        0.42099999999999993,
+        0.31499999999999995
+      ],
+      "z": 4,
+      "description": "Lighter warm pale mauve opaque leggings appear below the flared coat on the lower right and meet the trim.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#e9afb9",
+        "points": [
+          [
+            0.22802850356294535,
+            0.0349206349206346
+          ],
+          [
+            0.6175771971496439,
+            0
+          ],
+          [
+            0.8076009501187649,
+            0.14285714285714265
+          ],
+          [
+            0.9786223277909741,
+            0.43809523809523787
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.6152019002375299,
+            1
+          ],
+          [
+            0.4750593824228028,
+            0.6285714285714286
+          ],
+          [
+            0.13539192399049882,
+            0.653968253968254
+          ],
+          [
+            0,
+            0.476190476190476
+          ]
+        ]
+      }
+    },
+    {
+      "id": "red-line",
+      "kind": "object",
+      "box": [
+        0.482,
+        0.321,
+        0.20300000000000007,
+        0.37799999999999995
+      ],
+      "z": 7,
+      "description": "Small crimson edging follows shoulder and robe edge without heavy shine.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#bd4057",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.5862068965517239,
+            0.08201058201058195
+          ],
+          [
+            0.8866995073891625,
+            0.21428571428571436
+          ],
+          [
+            0.6108374384236451,
+            0.33862433862433866
+          ],
+          [
+            0.5320197044334973,
+            0.5396825396825398
+          ],
+          [
+            0.3399014778325125,
+            0.6428571428571428
+          ],
+          [
+            0.34975369458128097,
+            0.8148148148148149
+          ],
+          [
+            0.9950738916256158,
+            0.9417989417989421
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.22167487684729076,
+            0.85978835978836
+          ],
+          [
+            0.16748768472906414,
+            0.6746031746031745
+          ],
+          [
+            0.36945812807881795,
+            0.5211640211640213
+          ],
+          [
+            0.46305418719211794,
+            0.3227513227513228
+          ],
+          [
+            0.7192118226600984,
+            0.20899470899470907
+          ],
+          [
+            0.3349753694581283,
+            0.10317460317460313
+          ]
+        ]
+      }
+    },
+    {
+      "id": "badge-border",
+      "kind": "object",
+      "box": [
+        0.815,
+        0.241,
+        0.125,
+        0.073
+      ],
+      "z": 10,
+      "description": "Black outer ring around red small circle.",
+      "guide": {
+        "fill": "#110e19",
+        "shape": "ellipse"
+      }
+    },
+    {
+      "id": "red-badge",
+      "kind": "object",
+      "box": [
+        0.824,
+        0.246,
+        0.108,
+        0.063
+      ],
+      "z": 11,
+      "description": "Muted red number field with two pale rings.",
+      "guide": {
+        "fill": "#bb324e",
+        "shape": "ellipse"
+      }
+    },
+    {
+      "id": "number",
+      "kind": "text",
+      "box": [
+        0.815,
+        0.241,
+        0.125,
+        0.073
+      ],
+      "z": 12,
+      "description": "White compact old-style numeral 1.",
+      "text": "1",
+      "align": "center",
+      "guide": {
+        "fill": "#fffaf0"
+      }
+    },
+    {
+      "id": "byline",
+      "kind": "text",
+      "box": [
+        0.038,
+        0.543,
+        0.294,
+        0.149
+      ],
+      "z": 11,
+      "description": "Left black Japanese credit stack in an airy white gap.",
+      "text": "原作\n城門企画\n漫画\n御影ハル",
+      "align": "center",
+      "guide": {
+        "fill": "#15121a"
+      }
+    },
+    {
+      "id": "footer",
+      "kind": "text",
+      "box": [
+        0,
+        0.95,
+        0.33,
+        0.034
+      ],
+      "z": 15,
+      "description": "Tiny black publisher line at bottom left.",
+      "text": "GATEWARD COMICS",
+      "align": "left",
+      "guide": {
+        "fill": "#17141d"
+      }
+    }
+  ],
+  "exclude": [
+    "diagram geometry or labels",
+    "extra lettering",
+    "photorealistic rendering",
+    "reuse of character specific identity or source artwork"
+  ]
+}

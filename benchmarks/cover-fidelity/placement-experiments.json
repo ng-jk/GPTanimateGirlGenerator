@@ -45,6 +45,12 @@
       "draft": "drafts/blade-tool-draft.json",
       "board": "boards/blade-board.json",
       "plateCommand": "plate"
+    },
+    {
+      "name": "action-tool-plate",
+      "plateCommand": "plate",
+      "board": "boards/action-board.json",
+      "draft": "drafts/action-tool-draft.json"
     }
   ],
   "localEdits": [
@@ -70,6 +76,30 @@
       "inputs": [
         "epee-eye-ink.png",
         "epee-ink-board.png"
+      ]
+    },
+    {
+      "name": "blade-masthead-lock",
+      "prompt": "Image 1 is the current complete original volume 10 manga cover. Keep the entire original woman’s action pose, face, hair shape, shoulder ornaments, hands, two blades and their crossing, kite armor forms, stack of creators, badge and lower publishing text. Edit the upper page graphic layer only. Image 2 is a swatch of intended title scale and serif letter weight. In Image 1 enlarge the black lowercase “flare” so the title extends across the full width from and slightly beyond the left trim to and beyond the right trim. It nearly fills the upper quarter. Make it a bold heavy-thin Didone, upright and compact, with a very tall l stem almost reaching the top. The heroine’s head and a few pink ribbons visibly overlap one or two letters in front. Behind the title retain the existing pink costume motion streaks but open up a few large bright white sections around the right and underneath, as a cover backdrop rather than a solid pink wall. Keep exact upper Japanese line “城門奇譚のフレア”, with final フレア red and the rest black, assertively over the right side. Retain all cover lettering lower down and the already illustrated face, body and silver objects without changes. Print one tall cover with the exact same artwork below the title boundary.",
+      "inputs": [
+        "blade-tool-plate.png",
+        "lane-blade-region.png"
+      ]
+    },
+    {
+      "name": "epee-tapered-ink",
+      "prompt": "Retouch Image 1, the finished original flare volume 2. Image 2 has a close-up of the manual ink and color style on the left. Refine only the contour treatment around the face, bangs and their contact with the cheek, preserving the exact gesture, face size, facial identity and all boundary positions. Make the dark outlines tapered and slightly chromatically varied: at brightly illuminated hair tips and jaw make the line thinner, a restrained wine-to-muted-russet line. Use dark ink where one hair lock crosses another and gently truncate the small interior strands to a few clear pointed endpoints. The pink eye mark, rich makeup-free face, chosen visible round iris catchlights and warm lilac eyelid ink remain precisely in the original placements. Draw less uniform contour, with fine short narrow strokes and larger hand-painted color areas. All paint highlights, steel shaft with quiet teal paint, oval guard, fingers, violet jacket, lower hair, title, publisher and paper remain carried over. Do not outline every hair filament. Return one finished tall cover, with all text and placement preserved.",
+      "inputs": [
+        "epee-eye-steel.png",
+        "epee-ink-board.png"
+      ]
+    },
+    {
+      "name": "action-chain-retouch",
+      "prompt": "Image 1 is the finished original “flare” manga cover. Image 2 is a set of chain paint samples. In Image 1 add only two thin-to-medium matching painted blue-silver chain runs inside the white background. Preserve the red number 1, all existing title, credits and imprint, white gaps, silhouette, face, small eyes, hair, hand, gold and textile paint exactly. Chain run one enters from left trim around one third down and swings behind the hair and extended arm, showing in the small paper gap above and below the arm. Run two sweeps through the background from left of the lower skirt beyond the raised coat tail, emerges past the right shoulder below the badge, and bends downward in the narrow white right field. Let its secondary low curve show behind the right outline near the thigh. Use dark gray-teal ink contours and broad silver-blue reflections separated by dark inner holes; the oval links interlock plausibly. Keep the credits on clean white and move any chain behind the margins of that credit zone. Place both runs visually behind the original large figure. They restore the diagonal rhythm and stay secondary to the face and gesture. Leave every other pixel's composition and painting unchanged to the extent possible. Return the complete tall single cover.",
+      "inputs": [
+        "action-tool-plate.png",
+        "chain-board.png"
       ]
     }
   ]
