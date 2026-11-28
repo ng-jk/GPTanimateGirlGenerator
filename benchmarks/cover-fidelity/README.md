@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **84.3/100** for style, with a range of **79–90/100**. The highest recorded score is 90 for the sword study after separate eye and blade refinements. The selected records report illustration quality from 90 to 94 and manga-cover type from 90 to 97. Rechecks include lower quality and type ratings for the throne redraw. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json)
+The ten selected new-artwork studies average **84.8/100** for style, with a range of **82–91/100**. Two blind reviewers gave the existing sword cover 91. Its PNG is unchanged from the previous selection. The staged throne with bounded knee light replaces the earlier independently drawn throne. The selected records report illustration quality from 90 to 94 and manga-cover type from 90 to 97. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json)
 
 ## Close-up reference board experiments
 
@@ -41,7 +41,7 @@ The blind comparison identified the two Tide trials based on short prompts as so
 
 The material board helped the sword study in the paired sample. In a subsequent blind review, broadening the violet torso reflection received 86 against the same reviewer's 84 for the hair repaint alone. Another reviewer gave that hair repaint 88. Record within-review comparisons and absolute scores separately.
 
-Board-only profile and seated studies still have lower faces and different lower crops than their references. Adding diagonal chair structure improved the seated study's paired style score from 77 to 82. Its independent illustration quality was 89, so the selected seated study remains the version with a quality score of 91. [Exact trial prompts](board-experiments.json) · [Reference board recipes](boards)
+Board-only profile and seated studies still have lower faces and different lower crops than their references. Adding diagonal chair structure improved the seated study's paired style score from 77 to 82 and earned an illustration score of 89. Later trials revisit the throne with a new drawing. [Exact trial prompts](board-experiments.json) · [Reference board recipes](boards)
 
 ## Placement guides and local finish comparisons
 
@@ -62,7 +62,7 @@ The placement cue restored the pointing arm in the leap study and the gold chair
 
 Local changes can also improve a specific dimension without becoming the chosen cover. In the matched review, adding the chain network to the action study raised the layout score by three points, with both illustration quality ratings at 88. Enlarging the blade study’s masthead raised its paired typography score from 12 to 18. The selected blade study retained the higher separately recorded overall result. A finer contour repaint scored 83 against the same reviewer’s 88 for the quieter sword control. [Placement and edit recipes](placement-experiments.json)
 
-Control scores can vary across reviewers on the same PNG. Compare conditions within a blind group for the effect of a particular change. [56 trials and 29 blind rechecks](trials.json)
+Control scores can vary across reviewers on the same PNG. Compare conditions within a blind group for the effect of a particular change. [Trial and recheck ledger](trials.json)
 
 ## Local paint and source-shape comparisons
 
@@ -77,7 +77,22 @@ Control scores can vary across reviewers on the same PNG. Compare conditions wit
 
 On the registered crown crop, the shadow edit moved the absolute mean-luma difference from 0.1089 to 0.0082 on a 0–1 scale. The reviewer still saw more uniform shadow edges and cleaner facial ink. These measurements explain what changed in the crop. The visual rating reflects the entire cover. [Crop recipe](regions/epee-paint.json) · [Measured deltas](region-measurements.json)
 
-Multiple reviewers saw matching sequences of marks in the same-cover sword swatch trial, including the crown notch, yellow fringe chips and eyelid ink. They also flagged a distinctive book flourish and bookmark in the profile study and a hooked paint patch across the throne study's knee. This visual comparison supports possible source-specific adaptation. Exact pixel ancestry remains unverified. The profile and throne studies were redrawn using cross-cover material swatches and new forms. The Latin title improved the throne style comparison by five points and earned 89 for illustration. The selected throne version uses the earlier independently drawn variant, which earned 92 illustration and 92 cover type in one review and 89 and 87 in a recheck. [Exact prompts and attachment roles](regional-experiments.json)
+Multiple reviewers saw matching sequences of marks in the same-cover sword swatch trial, including the crown notch, yellow fringe chips and eyelid ink. They also flagged a distinctive book flourish and bookmark in the profile study and a hooked paint patch across the throne study's knee. This visual comparison supports possible source-specific adaptation. Exact pixel ancestry remains unverified. The profile and throne studies were redrawn using cross-cover material swatches and new forms. The Latin title improved the throne style comparison by five points and earned 89 for illustration. That round selected the earlier independently drawn throne, which earned 92 illustration and 92 cover type in one review and 89 and 87 in a recheck. [Exact prompts and attachment roles](regional-experiments.json)
+
+## Separate drawing and color passes
+
+Three monochrome covers established independent poses, line work and editorial graphics before coloring. The color pass used the ink art as the edit target and a material board as the finish reference. The sword study with full-detail swatches scored 74, and the same ink and prompt with sampled color shapes scored 72. Both held a tilted face, right-shifted sword and larger knee that differed from the reference. Changing the drawing would address those gaps before repainting.
+
+| Blind comparison | Control style /100 | Change | Style /100 |
+| --- | ---: | --- | ---: |
+| Staged throne | 81 | Bounded lilac knee paint | 83 |
+| Staged tide | 69 | Moved the issue badge below the title | 72 |
+| Existing tide | 82 | Local cyan and gold bounce | 78 |
+| Existing sword | 91 | Three separated lower-right hair locks | 87 |
+| Existing sword | 91 | Hair locks, redraw of links, and a simpler footer | 83 |
+| Compiled color example | 71 | Hair-only shadow and white paper behind credits | 70 |
+
+The throne knee edit earned 91 illustration and 96 cover type. A different reviewer gave the earlier staged throne 85 style and 88 illustration. The existing tide cover received 82 and 89 in two rechecks, alongside its selected score of 83. For the selected sword, one reviewer flagged close chain and imprint placement. A second compared the curls, glints, hilt, link overlaps and cloth folds at native scale and found distinct drawn shapes. The compiled color example produced the requested dark knee, lit eyes and white credits. Its typography axis rose from 15 to 17 in the final pair, while lighter color separation and smoother paint reduced the overall score by one. [Prompts, attachment roles and source-board recipes](staged-experiments.json) · [68 final trials and 38 blind rechecks](trials.json)
 
 ## Run the benchmark
 

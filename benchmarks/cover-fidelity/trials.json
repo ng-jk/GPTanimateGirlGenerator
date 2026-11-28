@@ -2589,6 +2589,559 @@
       },
       "nextCorrection": "Paint smaller bounded accents on the existing cape, forearms and knee while keeping the new drawing.",
       "sha256": "87c5f3a4e88ad612efb2126f1a611375cff3876b8f5af0d8894596a04a1c5022"
+    },
+    {
+      "candidate": "sword-ink-raw-color.png",
+      "origin": "generated-retouch",
+      "variant": "monochrome drawing followed by color edit using full-detail material swatches",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "Independent sword staging reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 14,
+          "evidence": "Head tilts upward, the raised knee dominates and a thinner prop leaves more space by the face."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Compact saturated magenta and cyan are nearest of the ink-stage variants. Dark forms remain widely separated."
+        },
+        "drawing": {
+          "score": 13,
+          "evidence": "Shared ink-stage drawing uses a bent wrist, upturned gaze and narrower facial shape."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "Smooth satin and stronger clean reflections differ from the reference's locally abrupt paint."
+        },
+        "typography": {
+          "score": 16,
+          "evidence": "Large serif and stacked marks are present with more space at the top, a smaller badge and stacked imprint."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Standalone clarity, drawing and finish assessed in full-page and matched detail views."
+      },
+      "type": {
+        "score": 94,
+        "evidence": "Physical cover hierarchy, illustration and recurring manga graphics assessed separately."
+      },
+      "nextCorrection": "Rebuild the head and knee angle in the ink drawing before another repaint.",
+      "sha256": "d414718f6673348e8fa6da41b063e9b3332547342fb5e36eec332afb439454ee"
+    },
+    {
+      "candidate": "sword-ink-mass-color.png",
+      "origin": "generated-retouch",
+      "variant": "same ink and color brief using 8×8 sampled color and light tiles",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "Independent sword staging reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 14,
+          "evidence": "Same raised knee, shifted right prop and more diagonal chain rhythm as the ink drawing."
+        },
+        "values": {
+          "score": 14,
+          "evidence": "Gentler lavender and pastel edge light lose saturated warm and cool breaks."
+        },
+        "drawing": {
+          "score": 13,
+          "evidence": "Retained distinct tilted face, hooked grip and tapered layered hair of the ink drawing."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "Even satin gradients replace the smaller irregular paint bursts of the source."
+        },
+        "typography": {
+          "score": 16,
+          "evidence": "Large serif type is clear; small raised badge and stacked imprint differ."
+        }
+      },
+      "quality": {
+        "score": 88,
+        "evidence": "Standalone clarity, drawing and finish assessed in full-page and matched detail views."
+      },
+      "type": {
+        "score": 94,
+        "evidence": "Physical cover hierarchy, illustration and recurring manga graphics assessed separately."
+      },
+      "nextCorrection": "Use a stronger indigo cast band and isolated cyan and cream edge breaks after adjusting the ink silhouette.",
+      "sha256": "cea4cd81db29066154f597f7df28c3b5c4bb1ada06d3a25799a399b4334eb60a"
+    },
+    {
+      "candidate": "sword-ink-compiled-color.png",
+      "origin": "generated-retouch",
+      "variant": "toolkit-compiled color edit of the monochrome drawing with sampled swatches",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "Independent sword staging reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 14,
+          "evidence": "A large tilted knee and right-shifted sword change the cover balance."
+        },
+        "values": {
+          "score": 12,
+          "evidence": "White clothing area at the forward thigh reverses the reference's dark foreground; hair is warmer."
+        },
+        "drawing": {
+          "score": 13,
+          "evidence": "Retains the distinct authored pose, gaze and long thin grip."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "Hard angular shading and light knee fabric depart from polished blue-violet planes."
+        },
+        "typography": {
+          "score": 16,
+          "evidence": "Clear cropped serif, but smaller side glyphs and stacked corner imprint differ."
+        }
+      },
+      "quality": {
+        "score": 89,
+        "evidence": "Standalone clarity, drawing and finish assessed in full-page and matched detail views."
+      },
+      "type": {
+        "score": 93,
+        "evidence": "Physical cover hierarchy, illustration and recurring manga graphics assessed separately."
+      },
+      "nextCorrection": "State the dark indigo-cloth rule for the entire knee and check the values at thumbnail.",
+      "sha256": "bd4e65a0325087bed936044f2a0ede7946169cccd8f8b569e061eef69b7ae4ae"
+    },
+    {
+      "candidate": "throne-ink-color.png",
+      "origin": "generated-retouch",
+      "variant": "original throne ink drawing followed by a color edit with cross-cover material swatches",
+      "references": [
+        "ref-14"
+      ],
+      "reviewer": "Independent throne staging reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "Centered scale, symmetrical armrests and crossed knees align. Peaked chair and horizontal bands alter the upper pattern."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Crimson, cool black, pale gloves and gold align with less porcelain-to-blue separation."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "Closed eyes and rounded face differ from the source. Fingers and cuffs have independently drawn contours."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "Simpler cel planes and gray-blue upholstery align. Thighs and gloves are visibly more matte."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "Oversized serif and volume rail are close; horizontal frame bands and compact footer differ."
+        }
+      },
+      "quality": {
+        "score": 88,
+        "evidence": "Standalone clarity, drawing and finish assessed in full-page and matched detail views."
+      },
+      "type": {
+        "score": 91,
+        "evidence": "Physical cover hierarchy, illustration and recurring manga graphics assessed separately."
+      },
+      "nextCorrection": "Paint defined lavender knee and blue-white glove highlights within the existing drawing.",
+      "sha256": "d4645a45d31e0b7a6cb6dd5d2d4f9bdcda25155d88d5bf287c556c4712645a13"
+    },
+    {
+      "candidate": "tide-ink-color.png",
+      "origin": "generated-retouch",
+      "variant": "original tide ink drawing followed by a color edit with sampled broad light swatches",
+      "references": [
+        "ref-07"
+      ],
+      "reviewer": "Independent tide and knee reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 11,
+          "evidence": "The upward gaze, centered lower thigh and extended lapelled torso change the reference's diagonal."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Cobalt and darker blue remain strong; pale gloves and highlights have less soft cyan or lilac reflection."
+        },
+        "drawing": {
+          "score": 13,
+          "evidence": "Original crisp ink resolves the chin-up face, hand and waist. Gesture and head construction differ."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "Fine-grained highlights model cloth and leather with more narrow, glossy shapes."
+        },
+        "typography": {
+          "score": 13,
+          "evidence": "Clear oversized serif and right credits. Placing the small badge above the masthead changes hierarchy."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Standalone clarity, drawing and finish assessed in full-page and matched detail views."
+      },
+      "type": {
+        "score": 92,
+        "evidence": "Physical cover hierarchy, illustration and recurring manga graphics assessed separately."
+      },
+      "nextCorrection": "Correct the downward gaze and arm-to-thigh diagonal while still in the ink stage.",
+      "sha256": "9b266908bb3eadc0e9a27415623ca232ae0e68bc53e37ecab8c622c346264517"
+    },
+    {
+      "candidate": "tide-ink-badge.png",
+      "origin": "generated-retouch",
+      "variant": "moved issue seal and refined ruled credits on original staged color cover",
+      "references": [
+        "ref-07"
+      ],
+      "reviewer": "Independent tide and knee reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 12,
+          "evidence": "Centered chin-up figure is essentially unchanged. The moved seal restores part of the left-side white opening."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Bright cobalt and pale light separate clearly. Warm hair and stronger shine shift the source palette."
+        },
+        "drawing": {
+          "score": 13,
+          "evidence": "Retains the independently drawn face, fingers, chain and lapelled uniform."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "Coat and leather remain coherent with narrower brushed highlights than the source."
+        },
+        "typography": {
+          "score": 15,
+          "evidence": "The seal below the title and ruled credits better match the paper hierarchy."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Standalone clarity, drawing and finish assessed in full-page and matched detail views."
+      },
+      "type": {
+        "score": 94,
+        "evidence": "Physical cover hierarchy, illustration and recurring manga graphics assessed separately."
+      },
+      "nextCorrection": "Rebuild the head and body diagonal before making another finishing edit.",
+      "sha256": "cf7a73b64c25a183ac807f1cd3d97ea2ce2ecc110904cdc42fddeff692e853f6"
+    },
+    {
+      "candidate": "throne-ink-knee-light.png",
+      "origin": "generated-retouch",
+      "variant": "opaque lilac and blue-violet knee reflections on the independently drawn color-stage cover",
+      "references": [
+        "ref-14"
+      ],
+      "reviewer": "Independent tide and knee reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "Frontal throne and crossed knee read clearly; peaked frame, smaller face and cape wings are more symmetrical."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Scarlet and dark violet are close while peach light and less cyan steel shift the cool balance."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "Strong independently drawn closed-eye smile, bob, draped gloves and joints show at detail scale."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "Bounded and internally varied lilac highlight turns the knee better than the matte control."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "Oversized serif, red split headline and compact credits work; bars and footer remain distinct."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Standalone clarity, drawing and finish assessed in full-page and matched detail views."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Physical cover hierarchy, illustration and recurring manga graphics assessed separately."
+      },
+      "nextCorrection": "Use cool steel-blue reflected shapes on the chair face, near glove and raised leg.",
+      "originNote": "Independent review found an echo of the reference's prominent knee highlight. Contour, hue and position visibly differ. The local edit was made on the original generated artwork without a source attachment.",
+      "sha256": "31e958d02360b11a9e02841edfeeacc6699bbd3ec648c3f43ac9d5629b3eefae"
+    },
+    {
+      "candidate": "sword-separated-ribbons.png",
+      "origin": "generated-retouch",
+      "variant": "new tapered lower-right locks on the generated sword cover",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "Independent hair and link reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "Descending chain and tilted sleeve align but the small curls and white cutouts make the right side airy."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Muted pink and blue return, with more isolated white openings and a darker lower lock."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "Anatomy and ink remain coherent in the original face, hands and hair; fine sharp edges still differ."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "Distinct hooked locks and tidy blade reflections replace the reference's flatter broad overlap."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "Similar black masthead and red accent; footer sits primarily against white."
+        }
+      },
+      "quality": {
+        "score": 89,
+        "evidence": "Standalone clarity, drawing and finish assessed in full-page and matched detail views."
+      },
+      "type": {
+        "score": 93,
+        "evidence": "Physical cover hierarchy, illustration and recurring manga graphics assessed separately."
+      },
+      "nextCorrection": "Flatten and widen the first purple curl to carry color behind the footer.",
+      "sha256": "521e0065b18ba43f5d441e79945906aa6d831226d92069d2229cdc6fea227f93"
+    },
+    {
+      "candidate": "sword-ribbons-new-links.png",
+      "origin": "generated-retouch",
+      "variant": "new tapered locks and independently spaced chain links on the generated sword cover",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "Independent hair and link reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "Fine angled links sag below the badge and regularly spaced curls create repeated white bays."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Strong indigo and blue-violet remain; localized warm/cool effects are more uniform."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "Preserves the original crisp eye, grip and knee drawing."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "Gold and blade are coherent but hair, glove and cloth use cleaner edges than the reference."
+        },
+        "typography": {
+          "score": 16,
+          "evidence": "Black footer on white loses the small terminal accent and type over image."
+        }
+      },
+      "quality": {
+        "score": 87,
+        "evidence": "Standalone clarity, drawing and finish assessed in full-page and matched detail views."
+      },
+      "type": {
+        "score": 89,
+        "evidence": "Physical cover hierarchy, illustration and recurring manga graphics assessed separately."
+      },
+      "nextCorrection": "Restore a broader diagonal lock and use a terminal ink accent on the footer.",
+      "sha256": "b96cf3adaa570da20f8f2414b7b75a5ed442ff2f277f7418947453783f747ed8"
+    },
+    {
+      "candidate": "tide-region-bounce.png",
+      "origin": "generated-retouch",
+      "variant": "localized reflected color on glove, shoulder fittings and cuff of generated tide cover",
+      "references": [
+        "ref-07"
+      ],
+      "reviewer": "Independent color and dark-knee reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "Same tilted pose, uncovered gap and crop as the generated cobalt control."
+        },
+        "values": {
+          "score": 14,
+          "evidence": "Deeper navy reduces the larger purple-blue and cobalt light groups in the reference."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "Independently inked face, cuff, hand and form boundaries remain."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "Polished hardware and smooth gradients differ from small irregular material breaks."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The large black serif, left medallion and smaller rule stack hold their places."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Standalone clarity, drawing and finish assessed in full-page and matched detail views."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Physical cover hierarchy, illustration and recurring manga graphics assessed separately."
+      },
+      "nextCorrection": "Lift the blue midtones and introduce short irregular cyan reflections.",
+      "sha256": "08f7ad2e2341a9278fe2393d3cd8b7630d01734c77936adc760af7956067f3bc"
+    },
+    {
+      "candidate": "sword-ink-compiled-dark-knee.png",
+      "origin": "generated-retouch",
+      "variant": "compiled edit from same ink with an explicit dark fabric boundary on both legs",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "Independent color and dark-knee reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "Raised arm and upright blade hold. A filled black credit panel removes a source white paper compartment."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Deep violet knee corrects the overly bright foreground; broad shadow flattens the eyes."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "Same tilted face, separate gripping hands and new hilt and ringlet forms."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "Crisp purple soft highlights and chrome accent remain more regular than source paint."
+        },
+        "typography": {
+          "score": 14,
+          "evidence": "A strong top title remains, but the boxed black side credits materially change the hierarchy."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Standalone clarity, drawing and finish assessed in full-page and matched detail views."
+      },
+      "type": {
+        "score": 93,
+        "evidence": "Physical cover hierarchy, illustration and recurring manga graphics assessed separately."
+      },
+      "nextCorrection": "Keep the upper cast shadow in the hair and paint the credits and seal on white paper.",
+      "sha256": "c90667d3305a9f188494f19ee66c6e90fb459f5f15b57116ec458823520426ac"
+    },
+    {
+      "candidate": "sword-ink-compiled-clear.png",
+      "origin": "generated-retouch",
+      "variant": "compiled finish of the original ink drawing with explicit hair, cloth and paper boundaries",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "Independent final compiled pair reviewer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "Raised arm, masthead and upright blade hold. Face angle and larger raised knee retain the staged geometry."
+        },
+        "values": {
+          "score": 12,
+          "evidence": "Dark leg is correct but crown light and iris accents are less separated and saturated than the source."
+        },
+        "drawing": {
+          "score": 13,
+          "evidence": "Distinct hair, glove and blade shape remain. A shifted gaze and thin ink diverge from the frontal reference."
+        },
+        "material": {
+          "score": 12,
+          "evidence": "Continuous polished blends replace locally broken painted and inked edges."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "Open paper behind right credits and circular badge restores a source-like editorial space."
+        }
+      },
+      "quality": {
+        "score": 89,
+        "evidence": "Standalone clarity, drawing and finish assessed in full-page and matched detail views."
+      },
+      "type": {
+        "score": 94,
+        "evidence": "Physical cover hierarchy, illustration and recurring manga graphics assessed separately."
+      },
+      "nextCorrection": "Bring back broader cyan and violet shadow shapes and interrupted warm highlights without darkening the eyes.",
+      "sha256": "9e22941e070f54fa2881177c0d042734a30c241afdd76963ccec81b43654a1dc"
     }
   ],
   "crossChecks": [
@@ -3055,6 +3608,150 @@
         "type": 87
       },
       "note": "Large katakana crowd the throne and repeat the top line. Latin masthead scored 81 against this control's 76."
+    },
+    {
+      "candidate": "epee-eye-steel.png",
+      "reference": "ref-03",
+      "group": "round 7 separate drawing and color comparison",
+      "scores": {
+        "layout": 19,
+        "values": 18,
+        "drawing": 17,
+        "material": 18,
+        "typography": 19,
+        "style": 91,
+        "quality": 91,
+        "type": 98
+      },
+      "note": "Highest observed style in this comparison. Strong sleeve and direct-gaze structure. Distinct original hair and glove finish remain. Reviewer flagged similar chain spacing and lower imprint shape for follow-up, with no exact pixel correspondence inferred."
+    },
+    {
+      "candidate": "seated-cross-cover-redraw.png",
+      "reference": "ref-14",
+      "group": "round 7 throne staging comparison",
+      "scores": {
+        "layout": 16,
+        "values": 14,
+        "drawing": 14,
+        "material": 13,
+        "typography": 15,
+        "style": 72,
+        "quality": 89,
+        "type": 90
+      },
+      "note": "Frontal seat and cape align; warmer values, lower face and textured throne shift the style. No distinctive source shapes seen."
+    },
+    {
+      "candidate": "seated-latin-masthead.png",
+      "reference": "ref-14",
+      "group": "round 7 throne staging comparison",
+      "scores": {
+        "layout": 16,
+        "values": 14,
+        "drawing": 14,
+        "material": 13,
+        "typography": 17,
+        "style": 74,
+        "quality": 89,
+        "type": 91
+      },
+      "note": "Closer serif type on the same illustration; grain, head scale and framing differ from the reference."
+    },
+    {
+      "candidate": "tide-rounded-cloth.png",
+      "reference": "ref-07",
+      "group": "round 7 tide stage and graphics comparison",
+      "scores": {
+        "layout": 19,
+        "values": 17,
+        "drawing": 18,
+        "material": 16,
+        "typography": 19,
+        "style": 89,
+        "quality": 91,
+        "type": 97
+      },
+      "note": "Close head tilt, blue diagonal and hierarchy; heavier outlines and more uniform skin and blue fabric. Similar drop earring position and chain sweeps prompted an origin check. Glove, links, buckle, cuff, hair and paint marks are redrawn."
+    },
+    {
+      "candidate": "throne-ink-color.png",
+      "reference": "ref-14",
+      "group": "round 7 original ink throne knee comparison",
+      "scores": {
+        "layout": 17,
+        "values": 15,
+        "drawing": 16,
+        "material": 16,
+        "typography": 17,
+        "style": 81,
+        "quality": 90,
+        "type": 96
+      },
+      "note": "Lower nearer-neutral and more uniform thigh sheen. Matching review rated the bounded knee highlight 83 versus this control's 81."
+    },
+    {
+      "candidate": "epee-eye-steel.png",
+      "reference": "ref-03",
+      "group": "round 7 hair and independent link review",
+      "scores": {
+        "layout": 19,
+        "values": 18,
+        "drawing": 17,
+        "material": 18,
+        "typography": 19,
+        "style": 91,
+        "quality": 90,
+        "type": 96
+      },
+      "note": "Broad right hair mass and dense chains fit best, though close light and ink still differ. Native comparison found distinct eyelashes, iris glints, hair edge, hilt wrap, link overlaps and chest folds. Similar compositional placement did not register as carried line or paint."
+    },
+    {
+      "candidate": "tide-rounded-cloth.png",
+      "reference": "ref-07",
+      "group": "round 7 localized tide reflections",
+      "scores": {
+        "layout": 18,
+        "values": 17,
+        "drawing": 15,
+        "material": 15,
+        "typography": 17,
+        "style": 82,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Cobalt and cyan shoulder light, soft shape and tilted gesture are closer. New localized paint scored 78 in this paired review. Earlier style scores of this control differ."
+    },
+    {
+      "candidate": "sword-ink-compiled-color.png",
+      "reference": "ref-03",
+      "group": "round 7 compiled draft dark knee comparison",
+      "scores": {
+        "layout": 16,
+        "values": 14,
+        "drawing": 14,
+        "material": 15,
+        "typography": 17,
+        "style": 76,
+        "quality": 92,
+        "type": 94
+      },
+      "note": "Credit stack stays on white. The cream-lavender knee becomes a competing light mass; the explicit dark fabric instruction corrects it in a new pass."
+    },
+    {
+      "candidate": "sword-ink-compiled-dark-knee.png",
+      "reference": "ref-03",
+      "group": "round 7 compiled hair and paper boundaries",
+      "scores": {
+        "layout": 16,
+        "values": 14,
+        "drawing": 13,
+        "material": 13,
+        "typography": 15,
+        "style": 71,
+        "quality": 90,
+        "type": 92
+      },
+      "note": "Dark knee and richer highlights improve light separation. The eye band and dark credit plaque weaken hair and paper boundaries. Fully specified prompt improved typography but scored one point lower overall."
     }
   ]
 }
