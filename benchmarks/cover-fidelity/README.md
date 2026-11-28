@@ -92,7 +92,23 @@ Three monochrome covers established independent poses, line work and editorial g
 | Existing sword | 91 | Hair locks, redraw of links, and a simpler footer | 83 |
 | Compiled color example | 71 | Hair-only shadow and white paper behind credits | 70 |
 
-The throne knee edit earned 91 illustration and 96 cover type. A different reviewer gave the earlier staged throne 85 style and 88 illustration. The existing tide cover received 82 and 89 in two rechecks, alongside its selected score of 83. For the selected sword, one reviewer flagged close chain and imprint placement. A second compared the curls, glints, hilt, link overlaps and cloth folds at native scale and found distinct drawn shapes. The compiled color example produced the requested dark knee, lit eyes and white credits. Its typography axis rose from 15 to 17 in the final pair, while lighter color separation and smoother paint reduced the overall score by one. [Prompts, attachment roles and source-board recipes](staged-experiments.json) · [68 final trials and 38 blind rechecks](trials.json)
+The throne knee edit earned 91 illustration and 96 cover type. A different reviewer gave the earlier staged throne 85 style and 88 illustration. The existing tide cover received 82 and 89 in two rechecks, alongside its selected score of 83. For the selected sword, one reviewer flagged close chain and imprint placement. A second compared the curls, glints, hilt, link overlaps and cloth folds at native scale and found distinct drawn shapes. The compiled color example produced the requested dark knee, lit eyes and white credits. Its typography axis rose from 15 to 17 in the final pair, while lighter color separation and smoother paint reduced the overall score by one. [Prompts, attachment roles and source-board recipes](staged-experiments.json)
+
+## Local edit drift
+
+| Blind comparison | Control style /100 | Change | Style /100 |
+| --- | ---: | --- | ---: |
+| Sword lower hair | 89 | Two low diagonal paint planes | 87 |
+| Sword lower hair | 89 | Same instructions with a placement diagram | 85 |
+| Courier skirt | 80 | Broader blue skirt paint | 78 |
+| Floating compass | 78 | Higher compass and larger pink glow | 76 |
+| Duet chair | 78 | Broader brushed brass planes | 73 |
+| Duet arrangement | 72 | Lower reclining head and more white separation | 73 |
+| Sword upper light | 81 | Cyan glove bounce | 83 |
+| Sword upper light | 81 | Cyan glove bounce and directional crown accents | 85 |
+| Sword crown with cyan glove | 87 | Continuous blue-violet cast shadow | 88 |
+
+For the sword hair trial, 2.0% of the sampled pixels outside the intended rectangle changed by at least 24 of 255 in a color channel. The result with the same prompt plus the plate attachment reached 6.6%. The courier skirt changed 10.5% outside its edit rectangle. The final crown shadow changed 1.4% outside its rectangle and earned 92 for illustration and 97 for cover type. The blind style ratings consider the whole cover. [Exact prompts and regions](localized-edit-experiments.json) · [Numerical measurements](edit-drift-measurements.json) · [78 trials and 46 blind rechecks](trials.json)
 
 ## Run the benchmark
 

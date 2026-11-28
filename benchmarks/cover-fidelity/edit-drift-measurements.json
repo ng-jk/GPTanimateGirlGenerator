@@ -1,0 +1,275 @@
+{
+  "finding": "The documented rectangles give one comparison window for each intended edit. Scores are recorded by blind visual reviewers.",
+  "trials": [
+    {
+      "before": "epee-eye-steel.png",
+      "after": "sword-flat-locks.png",
+      "editRegions": [
+        [
+          0.7,
+          0.7,
+          0.3,
+          0.29
+        ]
+      ],
+      "edit": {
+        "pixels": 20646,
+        "meanChannelDelta": 0.0768,
+        "changedShare": 0.4661
+      },
+      "protected": {
+        "pixels": 216154,
+        "meanChannelDelta": 0.0137,
+        "changedShare": 0.0196
+      },
+      "sample": {
+        "width": 370,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    },
+    {
+      "before": "leap-plate-render.png",
+      "after": "leap-skirt-planes.png",
+      "editRegions": [
+        [
+          0,
+          0.58,
+          1,
+          0.42
+        ]
+      ],
+      "edit": {
+        "pixels": 99261,
+        "meanChannelDelta": 0.0849,
+        "changedShare": 0.4579
+      },
+      "protected": {
+        "pixels": 136899,
+        "meanChannelDelta": 0.0279,
+        "changedShare": 0.1054
+      },
+      "sample": {
+        "width": 369,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    },
+    {
+      "before": "rings-board-control.png",
+      "after": "rings-orb-up.png",
+      "editRegions": [
+        [
+          0.32,
+          0.08,
+          0.52,
+          0.29
+        ]
+      ],
+      "edit": {
+        "pixels": 43710,
+        "meanChannelDelta": 0.187,
+        "changedShare": 0.579
+      },
+      "protected": {
+        "pixels": 244930,
+        "meanChannelDelta": 0.0225,
+        "changedShare": 0.0648
+      },
+      "sample": {
+        "width": 451,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    },
+    {
+      "before": "duet-plate-render.png",
+      "after": "duet-brass-planes.png",
+      "editRegions": [
+        [
+          0.4,
+          0.38,
+          0.6,
+          0.62
+        ]
+      ],
+      "edit": {
+        "pixels": 88134,
+        "meanChannelDelta": 0.0428,
+        "changedShare": 0.2002
+      },
+      "protected": {
+        "pixels": 148026,
+        "meanChannelDelta": 0.0138,
+        "changedShare": 0.0265
+      },
+      "sample": {
+        "width": 369,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    },
+    {
+      "before": "epee-eye-steel.png",
+      "after": "sword-flat-locks-guide.png",
+      "editRegions": [
+        [
+          0.7,
+          0.7,
+          0.3,
+          0.29
+        ]
+      ],
+      "edit": {
+        "pixels": 20646,
+        "meanChannelDelta": 0.0836,
+        "changedShare": 0.5414
+      },
+      "protected": {
+        "pixels": 216154,
+        "meanChannelDelta": 0.0201,
+        "changedShare": 0.0664
+      },
+      "sample": {
+        "width": 370,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    },
+    {
+      "before": "epee-eye-steel.png",
+      "after": "sword-glove-bounce.png",
+      "editRegions": [
+        [
+          0.54,
+          0.025,
+          0.2,
+          0.16
+        ]
+      ],
+      "edit": {
+        "pixels": 7725,
+        "meanChannelDelta": 0.0443,
+        "changedShare": 0.1988
+      },
+      "protected": {
+        "pixels": 229075,
+        "meanChannelDelta": 0.017,
+        "changedShare": 0.0455
+      },
+      "sample": {
+        "width": 370,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    },
+    {
+      "before": "epee-eye-steel.png",
+      "after": "sword-crown-glove-air.png",
+      "editRegions": [
+        [
+          0.24,
+          0.025,
+          0.51,
+          0.35
+        ]
+      ],
+      "edit": {
+        "pixels": 42560,
+        "meanChannelDelta": 0.0347,
+        "changedShare": 0.1515
+      },
+      "protected": {
+        "pixels": 194240,
+        "meanChannelDelta": 0.0157,
+        "changedShare": 0.0426
+      },
+      "sample": {
+        "width": 370,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    },
+    {
+      "before": "duet-plate-render.png",
+      "after": "duet-chair-contact.png",
+      "editRegions": [
+        [
+          0.62,
+          0.5,
+          0.38,
+          0.43
+        ]
+      ],
+      "edit": {
+        "pixels": 38916,
+        "meanChannelDelta": 0.0201,
+        "changedShare": 0.0426
+      },
+      "protected": {
+        "pixels": 197244,
+        "meanChannelDelta": 0.0133,
+        "changedShare": 0.0212
+      },
+      "sample": {
+        "width": 369,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    },
+    {
+      "before": "duet-plate-render.png",
+      "after": "duet-seat-depth.png",
+      "editRegions": [
+        [
+          0.51,
+          0.2,
+          0.49,
+          0.48
+        ]
+      ],
+      "edit": {
+        "pixels": 55748,
+        "meanChannelDelta": 0.1767,
+        "changedShare": 0.5695
+      },
+      "protected": {
+        "pixels": 180412,
+        "meanChannelDelta": 0.0233,
+        "changedShare": 0.06
+      },
+      "sample": {
+        "width": 369,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    },
+    {
+      "before": "sword-crown-glove-air.png",
+      "after": "sword-joined-cast-shadow.png",
+      "editRegions": [
+        [
+          0.28,
+          0.19,
+          0.36,
+          0.22
+        ]
+      ],
+      "edit": {
+        "pixels": 19028,
+        "meanChannelDelta": 0.0669,
+        "changedShare": 0.2401
+      },
+      "protected": {
+        "pixels": 217772,
+        "meanChannelDelta": 0.0122,
+        "changedShare": 0.0138
+      },
+      "sample": {
+        "width": 370,
+        "height": 640,
+        "channelThreshold": 24
+      }
+    }
+  ]
+}
