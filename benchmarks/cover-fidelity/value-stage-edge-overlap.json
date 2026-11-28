@@ -1,0 +1,423 @@
+{
+  "finding": "Strong luma boundary locations before and after recoloring. The values also reflect contrast changes and require a visual check.",
+  "runs": [
+    {
+      "candidate": "compass-value-color-prose.png",
+      "base": "compass-value-stage.png",
+      "canvas": {
+        "before": [
+          989,
+          1591
+        ],
+        "after": [
+          989,
+          1591
+        ],
+        "aspectChangePercent": 0
+      },
+      "views": [
+        {
+          "label": "Whole page",
+          "region": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sample": {
+            "width": 398,
+            "height": 640,
+            "lumaThreshold": 0.16,
+            "tolerancePixels": 2
+          },
+          "beforeEdges": {
+            "edgePixels": 49104,
+            "matched": 47972,
+            "matchShare": 0.9769
+          },
+          "afterEdges": {
+            "edgePixels": 49073,
+            "matched": 48069,
+            "matchShare": 0.9795
+          }
+        },
+        {
+          "label": "Raised glove",
+          "region": [
+            0.075,
+            0.044,
+            0.33,
+            0.269
+          ],
+          "sample": {
+            "width": 398,
+            "height": 640,
+            "lumaThreshold": 0.16,
+            "tolerancePixels": 2
+          },
+          "beforeEdges": {
+            "edgePixels": 5981,
+            "matched": 5978,
+            "matchShare": 0.9995
+          },
+          "afterEdges": {
+            "edgePixels": 6404,
+            "matched": 6357,
+            "matchShare": 0.9927
+          }
+        },
+        {
+          "label": "Indigo shoulder and torso",
+          "region": [
+            0.265,
+            0.436,
+            0.53,
+            0.3
+          ],
+          "sample": {
+            "width": 398,
+            "height": 640,
+            "lumaThreshold": 0.16,
+            "tolerancePixels": 2
+          },
+          "beforeEdges": {
+            "edgePixels": 6088,
+            "matched": 5601,
+            "matchShare": 0.92
+          },
+          "afterEdges": {
+            "edgePixels": 5189,
+            "matched": 4965,
+            "matchShare": 0.9568
+          }
+        },
+        {
+          "label": "Near leg and lower folds",
+          "region": [
+            0.004,
+            0.73,
+            0.59,
+            0.26
+          ],
+          "sample": {
+            "width": 398,
+            "height": 640,
+            "lumaThreshold": 0.16,
+            "tolerancePixels": 2
+          },
+          "beforeEdges": {
+            "edgePixels": 5201,
+            "matched": 4991,
+            "matchShare": 0.9596
+          },
+          "afterEdges": {
+            "edgePixels": 5053,
+            "matched": 4911,
+            "matchShare": 0.9719
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "compass-value-color-board.png",
+      "base": "compass-value-stage.png",
+      "canvas": {
+        "before": [
+          989,
+          1591
+        ],
+        "after": [
+          989,
+          1591
+        ],
+        "aspectChangePercent": 0
+      },
+      "views": [
+        {
+          "label": "Whole page",
+          "region": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sample": {
+            "width": 398,
+            "height": 640,
+            "lumaThreshold": 0.16,
+            "tolerancePixels": 2
+          },
+          "beforeEdges": {
+            "edgePixels": 49104,
+            "matched": 48088,
+            "matchShare": 0.9793
+          },
+          "afterEdges": {
+            "edgePixels": 52748,
+            "matched": 51712,
+            "matchShare": 0.9804
+          }
+        },
+        {
+          "label": "Raised glove",
+          "region": [
+            0.075,
+            0.044,
+            0.33,
+            0.269
+          ],
+          "sample": {
+            "width": 398,
+            "height": 640,
+            "lumaThreshold": 0.16,
+            "tolerancePixels": 2
+          },
+          "beforeEdges": {
+            "edgePixels": 5981,
+            "matched": 5975,
+            "matchShare": 0.999
+          },
+          "afterEdges": {
+            "edgePixels": 6592,
+            "matched": 6554,
+            "matchShare": 0.9942
+          }
+        },
+        {
+          "label": "Indigo shoulder and torso",
+          "region": [
+            0.265,
+            0.436,
+            0.53,
+            0.3
+          ],
+          "sample": {
+            "width": 398,
+            "height": 640,
+            "lumaThreshold": 0.16,
+            "tolerancePixels": 2
+          },
+          "beforeEdges": {
+            "edgePixels": 6088,
+            "matched": 5558,
+            "matchShare": 0.9129
+          },
+          "afterEdges": {
+            "edgePixels": 6094,
+            "matched": 5917,
+            "matchShare": 0.971
+          }
+        },
+        {
+          "label": "Near leg and lower folds",
+          "region": [
+            0.004,
+            0.73,
+            0.59,
+            0.26
+          ],
+          "sample": {
+            "width": 398,
+            "height": 640,
+            "lumaThreshold": 0.16,
+            "tolerancePixels": 2
+          },
+          "beforeEdges": {
+            "edgePixels": 5201,
+            "matched": 5027,
+            "matchShare": 0.9665
+          },
+          "afterEdges": {
+            "edgePixels": 5690,
+            "matched": 5471,
+            "matchShare": 0.9615
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "leap-value-color-prose.png",
+      "base": "leap-value-stage.png",
+      "canvas": {
+        "before": [
+          989,
+          1591
+        ],
+        "after": [
+          989,
+          1591
+        ],
+        "aspectChangePercent": 0
+      },
+      "views": [
+        {
+          "label": "Whole page",
+          "region": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sample": {
+            "width": 398,
+            "height": 640,
+            "lumaThreshold": 0.16,
+            "tolerancePixels": 2
+          },
+          "beforeEdges": {
+            "edgePixels": 46027,
+            "matched": 45346,
+            "matchShare": 0.9852
+          },
+          "afterEdges": {
+            "edgePixels": 46243,
+            "matched": 45542,
+            "matchShare": 0.9848
+          }
+        },
+        {
+          "label": "Crossed sleeve and glove",
+          "region": [
+            0.242,
+            0.253,
+            0.74,
+            0.207
+          ],
+          "sample": {
+            "width": 398,
+            "height": 640,
+            "lumaThreshold": 0.16,
+            "tolerancePixels": 2
+          },
+          "beforeEdges": {
+            "edgePixels": 8900,
+            "matched": 8814,
+            "matchShare": 0.9903
+          },
+          "afterEdges": {
+            "edgePixels": 9090,
+            "matched": 8964,
+            "matchShare": 0.9861
+          }
+        },
+        {
+          "label": "Front skirt and panel",
+          "region": [
+            0.11,
+            0.614,
+            0.54,
+            0.365
+          ],
+          "sample": {
+            "width": 398,
+            "height": 640,
+            "lumaThreshold": 0.16,
+            "tolerancePixels": 2
+          },
+          "beforeEdges": {
+            "edgePixels": 3208,
+            "matched": 3070,
+            "matchShare": 0.957
+          },
+          "afterEdges": {
+            "edgePixels": 2793,
+            "matched": 2650,
+            "matchShare": 0.9488
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "leap-value-color-board.png",
+      "base": "leap-value-stage.png",
+      "canvas": {
+        "before": [
+          989,
+          1591
+        ],
+        "after": [
+          989,
+          1591
+        ],
+        "aspectChangePercent": 0
+      },
+      "views": [
+        {
+          "label": "Whole page",
+          "region": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sample": {
+            "width": 398,
+            "height": 640,
+            "lumaThreshold": 0.16,
+            "tolerancePixels": 2
+          },
+          "beforeEdges": {
+            "edgePixels": 46027,
+            "matched": 44703,
+            "matchShare": 0.9712
+          },
+          "afterEdges": {
+            "edgePixels": 44718,
+            "matched": 44164,
+            "matchShare": 0.9876
+          }
+        },
+        {
+          "label": "Crossed sleeve and glove",
+          "region": [
+            0.242,
+            0.253,
+            0.74,
+            0.207
+          ],
+          "sample": {
+            "width": 398,
+            "height": 640,
+            "lumaThreshold": 0.16,
+            "tolerancePixels": 2
+          },
+          "beforeEdges": {
+            "edgePixels": 8900,
+            "matched": 8652,
+            "matchShare": 0.9721
+          },
+          "afterEdges": {
+            "edgePixels": 8533,
+            "matched": 8420,
+            "matchShare": 0.9868
+          }
+        },
+        {
+          "label": "Front skirt and panel",
+          "region": [
+            0.11,
+            0.614,
+            0.54,
+            0.365
+          ],
+          "sample": {
+            "width": 398,
+            "height": 640,
+            "lumaThreshold": 0.16,
+            "tolerancePixels": 2
+          },
+          "beforeEdges": {
+            "edgePixels": 3208,
+            "matched": 3005,
+            "matchShare": 0.9367
+          },
+          "afterEdges": {
+            "edgePixels": 2543,
+            "matched": 2467,
+            "matchShare": 0.9701
+          }
+        }
+      ]
+    }
+  ]
+}

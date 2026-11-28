@@ -372,6 +372,36 @@ test('edit drift reports changed pixels separately inside and outside the intend
 });
 
 
+test('aligned edges separate a changed paint color from a moved boundary', async (t) => {
+  const folder = await directory(t);
+  const ink = join(folder, 'ink.png');
+  const colored = join(folder, 'colored.png');
+  const shifted = join(folder, 'shifted.png');
+  const fill = (width, color) => ({ create: { width, height: 320, channels: 3, background: color } });
+  const draw = async (file, boundary, left, right) => {
+    const pane = await sharp(fill(640 - boundary, right)).png().toBuffer();
+    await sharp(fill(640, left)).composite([{ input: pane, left: boundary, top: 0 }]).png().toFile(file);
+  };
+  await Promise.all([
+    draw(ink, 320, '#222222', '#cccccc'),
+    draw(colored, 321, '#173668', '#f2be9b'),
+    draw(shifted, 340, '#173668', '#f2be9b'),
+  ]);
+  const compare = (...args) => {
+    const result = cli('edges', ink, ...args);
+    assert.equal(result.status, 0, result.stderr);
+    return JSON.parse(result.stdout);
+  };
+  const same = compare(colored);
+  assert.equal(same.beforeEdges.matchShare, 1);
+  assert.equal(same.afterEdges.matchShare, 1);
+  const moved = compare(shifted);
+  assert.equal(moved.beforeEdges.matchShare, 0);
+  assert.equal(moved.afterEdges.matchShare, 0);
+  assert.equal(compare(colored, '--region', '0,0,.3,1').beforeEdges.matchShare, null);
+  assert.equal(cli('edges', ink, colored, '--out', ink).status, 1);
+});
+
 test('placement guide follows authored silhouettes and z order', async (t) => {
   const folder = await directory(t);
   const source = join(folder, 'draft.json');

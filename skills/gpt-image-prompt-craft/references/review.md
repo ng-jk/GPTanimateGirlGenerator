@@ -61,3 +61,5 @@ node scripts/craft.mjs drift original.png repaint.png --edit-region 0.7,0.7,0.3,
 ```
 
 The command compares sRGB samples at 640 pixels on the long side. It resizes the edited image to the original sample dimensions and requires the input aspect ratios to agree within 2%. Inspect the actual before and after images when lining up the same view. These measurements have no acceptance threshold and do not contribute to the style score.
+
+For an ink-to-color pass, `edges` measures how often a strong horizontal or vertical luminance transition has a same-direction neighbor within two sampled pixels in the other image. It measures from before to after and from after to before. An area with no strong edges reports a null share. Use `--region` to keep large text or white fields outside a cloth or anatomy check. Edge matches measure approximate positions, including borders between paint planes. Use a visual comparison to determine what produced a change.

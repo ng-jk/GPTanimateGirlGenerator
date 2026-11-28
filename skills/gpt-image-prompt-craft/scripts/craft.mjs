@@ -18,6 +18,7 @@ const usage = `GPT Image Prompt Craft
   craft regions CANDIDATE REFERENCE REGIONS.json [--sheet FILE.png] [--out FILE.json]
   craft blind REFERENCE CANDIDATE CANDIDATE... --out NEW_DIRECTORY [--regions REGIONS.json]
   craft drift BEFORE AFTER --edit-region left,top,width,height [--edit-region ...] [--out FILE.json]
+  craft edges BEFORE AFTER [--region left,top,width,height] [--out FILE.json]
   craft apply DRAFT CORRECTION --out NEW-DRAFT.json
   craft review REVIEW.json [--out FILE.json]
   craft gate BATCH.json [--out FILE.json]
@@ -55,6 +56,7 @@ const spec = {
   regions: { paths: 3, options: ['out', 'sheet'] },
   blind: { paths: 3, variadic: true, options: ['out', 'regions'], out: true },
   drift: { paths: 2, options: ['out', 'edit-region'] },
+  edges: { paths: 2, options: ['out', 'region'] },
   apply: { paths: 2, options: ['out'], out: true },
   review: { paths: 1, options: ['out'] },
   gate: { paths: 1, options: ['out'] },
@@ -174,9 +176,14 @@ async function main() {
       const detailSpec = values.regions === undefined ? undefined : await load(values.regions);
       return emit(await blindReviewPack(first, paths.slice(1), values.out, detailSpec));
     }
-    case 'drift': {
+    case 'drift':
+    case 'edges': {
       if (values.out && paths.some((path) => resolve(path) === resolve(values.out))) {
-        throw new Error('Use a different path for the drift report.');
+        throw new Error('Use a different path for the ' + command + ' report.');
+      }
+      if (command === 'edges') {
+        const { compareEdgeOverlap } = await import('./vision.mjs');
+        return emit(await compareEdgeOverlap(first, second, regionOf(values.region)), values.out);
       }
       const { compareEditDrift } = await import('./vision.mjs');
       return emit(await compareEditDrift(first, second, values['edit-region']?.map(regionOf)), values.out);

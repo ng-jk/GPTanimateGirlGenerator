@@ -267,10 +267,7 @@ export async function blindReviewPack(reference, candidates, output, detailSpec)
   return { review, key };
 }
 
-export async function compareEditDrift(before, after, regions) {
-  if (!Array.isArray(regions) || !regions.length || regions.some((region) => !validBox(region))) {
-    throw new Error('Supply at least one normalized edit region.');
-  }
+async function alignedSamples(before, after) {
   const [original, edited] = await Promise.all([rawImage(before), rawImage(after)]);
   const ratioChange = (edited.width / edited.height) / (original.width / original.height) - 1;
   if (Math.abs(ratioChange) > .02) throw new Error('Image aspect ratios differ by more than 2%. Compare aligned frames.');
@@ -280,6 +277,14 @@ export async function compareEditDrift(before, after, regions) {
   const height = Math.max(1, Math.round(original.height * scale));
   const resize = (source) => sharp(source.data, { raw: source }).resize(width, height, { fit: 'fill' }).raw().toBuffer();
   const [first, second] = await Promise.all([resize(original), resize(edited)]);
+  return { first, second, width, height };
+}
+
+export async function compareEditDrift(before, after, regions) {
+  if (!Array.isArray(regions) || !regions.length || regions.some((region) => !validBox(region))) {
+    throw new Error('Supply at least one normalized edit region.');
+  }
+  const { first, second, width, height } = await alignedSamples(before, after);
   const boxes = regions.map((region) => pixelBox(region, width, height));
   const tally = () => ({ pixels: 0, sum: 0, aboveThreshold: 0 });
   const inside = tally();
@@ -314,6 +319,63 @@ export async function compareEditDrift(before, after, regions) {
     evidence: 'Aligned sRGB pixel differences indicate where to inspect an edit. They are not style or quality scores.',
     edit: summarize(inside), protected: summarize(outside),
     protectedGrid: grid.map((row) => row.map(summarize)),
+  };
+}
+
+function edgeMask(rgb, width, height, threshold) {
+  const values = new Float32Array(width * height);
+  for (let index = 0; index < values.length; index++) {
+    const pixel = index * 3;
+    values[index] = (.2126 * rgb[pixel] + .7152 * rgb[pixel + 1] + .0722 * rgb[pixel + 2]) / 255;
+  }
+  const mask = new Uint8Array(width * height);
+  for (let y = 1; y < height - 1; y++) {
+    for (let x = 1; x < width - 1; x++) {
+      const index = y * width + x;
+      const horizontal = Math.abs(values[index + 1] - values[index - 1]);
+      const vertical = Math.abs(values[index + width] - values[index - width]);
+      mask[index] = Number(horizontal >= threshold) | (Number(vertical >= threshold) << 1);
+    }
+  }
+  return mask;
+}
+
+function directionalEdgeMatches(mask, other, box, width, height, radius) {
+  let edgePixels = 0;
+  let matched = 0;
+  for (let y = box.top; y < box.top + box.height; y++) {
+    for (let x = box.left; x < box.left + box.width; x++) {
+      const direction = mask[y * width + x];
+      if (!direction) continue;
+      edgePixels++;
+      let found = false;
+      for (let row = Math.max(0, y - radius); row <= Math.min(height - 1, y + radius) && !found; row++) {
+        for (let col = Math.max(0, x - radius); col <= Math.min(width - 1, x + radius); col++) {
+          if (direction & other[row * width + col]) {
+            found = true;
+            break;
+          }
+        }
+      }
+      matched += Number(found);
+    }
+  }
+  return { edgePixels, matched, matchShare: edgePixels ? pct(matched, edgePixels) : null };
+}
+
+export async function compareEdgeOverlap(before, after, region = [0, 0, 1, 1]) {
+  const { first, second, width, height } = await alignedSamples(before, after);
+  const box = pixelBox(region, width, height);
+  const threshold = .16;
+  const radius = 2;
+  const firstMask = edgeMask(first, width, height, threshold);
+  const secondMask = edgeMask(second, width, height, threshold);
+  return {
+    before, after, region,
+    sample: { width, height, lumaThreshold: threshold, tolerancePixels: radius },
+    beforeEdges: directionalEdgeMatches(firstMask, secondMask, box, width, height, radius),
+    afterEdges: directionalEdgeMatches(secondMask, firstMask, box, width, height, radius),
+    evidence: 'Nearby strong luminance transitions indicate where to inspect aligned drawing. Paint can add or suppress transitions.',
   };
 }
 

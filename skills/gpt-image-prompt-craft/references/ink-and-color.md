@@ -15,3 +15,13 @@ node scripts/craft.mjs compile examples/paint-pass.json --target codex
 ```
 
 Use `--target chatgpt` for copyable prompt text. Attach the files in the order given in the compiled prompt. The ink pass can use authored framing or no reference attachments. A full-page source image can pull forms away from the new figure during coloring, so choose small swatches when the drawing already works.
+
+## Establish values before color
+
+Use bounded grayscale shadows alongside the linework when the final style depends on irregular fabric planes. Place the large light bands, dark overlaps and sharp crease stops in that pass. Color the palest skin and gloves, dark clothing and reflected light as distinct groups. Ask the color pass to preserve the contour and the boundaries between the major value planes while allowing the hues to change.
+
+```shell
+node scripts/craft.mjs edges ink.png painted.png --region 0.1,0.55,0.8,0.4 --out skirt-edges.json
+```
+
+Use `edges` to locate strong luminance boundaries that may have moved during color. The report looks both ways so it can expose new edges as well as lost ones. Compare the result alongside the actual ink and paint crops. A painted highlight can introduce an edge, and flattening a gradient can remove one. [Review protocol](review.md)

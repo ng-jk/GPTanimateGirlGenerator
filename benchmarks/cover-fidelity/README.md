@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **83.8/100** for style, with a range of **76–89/100**. The selected illustration scores range from 90 to 94 and manga-cover type from 92 to 95. The latest profile and throne covers won their direct comparisons. Their primary reviews used lower absolute scores than the earlier standalone ratings of the covers they replaced, so the recorded average moved from 85.3 to 83.8. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **83.3/100** for style, with a range of **76–89/100**. The selected illustration scores range from 90 to 94 and manga-cover type from 92 to 95. The compact pink compass won three direct comparisons and entered the shortlist with its original score of 82. The outgoing compass had scored 87 in its primary review and 91 in a separate comparison, so the recorded average moved from 83.8 to 83.3. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -253,6 +253,14 @@ Both leap comparisons also favored the guide over the matching prose by one to t
 The compass repaint improved illustration from 88 to 91 in its matched review, with style moving from 81 to 79. The smoother waist and sleeve paint erased some crease variation. A localized uneven pink glow improved style from 75 to 77 in its matched review, with illustration at 86. The leap repaint diffused the highlights but flattened several folds and scored 79 for style and 87 for illustration. No new cover entered the shortlist. [Trial ledger](trials.json)
 
 The built-in renders from the eight layout trials came back at 989 × 1591 or 988 × 1591 even though the draft requested 944 × 1648. The compass narrowed by about 12% from its starting aspect ratio, and the leap widened by about 8%. The three local finish passes preserved their input dimensions. The glow edit changed 3.34% of sampled pixels outside its planned region. The ledger now contains 201 generated trials and 211 blind rechecks. [Exact prompts](gesture-path-experiments.json) · [Canvas and detail measurements](gesture-path-measurements.json)
+
+## Value drawings and fabric color
+
+The preparatory drawings establish large grayscale folds and printed hierarchy before the color passes. A fabric board from four other covers raised style from 79 to 83 on the leap value drawing and from 73 to 78 on the compass value drawing. The corresponding illustration scores rose from 93 to 94 and from 90 to 92. All four color passes kept the grayscale inputs at 989 × 1591. The leap board render had a nearby transition for roughly 94% of the strong grayscale edges in its front skirt crop. The remaining style differences include face and hand drawing, fold proportions and editorial placement. [Board recipe](boards/value-stage-fabric.json) · [Edge overlap measurements](value-stage-edge-overlap.json)
+
+Extending the compass masthead raised style from 71 to 77 and cover type from 87 to 94 in its matched comparison. Opening the leap eyes moved style from 74 to 75. The separate one-pass leap picked up an unrelated pink arc from the shared prompt. Its corrected upper field still left a lighter matte palette and different figure proportions. The ten new color renders and two preparatory drawings are documented with their exact prompts. [Exact prompts](value-stage-experiments.json) · [Local edit measurements](value-stage-local-drift.json)
+
+The earlier compact pink compass won direct comparisons at 82, 84 and 83 against 79 in each comparison for the outgoing render. Its illustration scores were 91, 92 and 92. The new muted-glow correction on the outgoing render scored 82 for style and 87 for illustration. The compact pink version entered the shortlist. The ledger contains 211 color renders and 224 blind rechecks. [Trial ledger](trials.json)
 
 ## Run the benchmark
 
