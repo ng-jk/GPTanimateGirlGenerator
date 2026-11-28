@@ -5,13 +5,14 @@ description: Analyze a reference image, write or repair a structured prompt, and
 
 # GPT Image Prompt Craft
 
-Read [the draft contract](references/draft.md) when writing or changing a draft. Read [the review protocol](references/review.md) when comparing a generated result to a target. [Scene techniques](references/scene-techniques.md) covers specialized briefs. Read [placement guides](references/placement.md) for flat layout attachments and [reference boards](references/boards.md) for close-up finish guidance. Read [case notes](references/case-notes.md) for evidence from GPT Image trials. The examples show how the same workflow serves a cover and a sequence.
+Read [the draft contract](references/draft.md) when writing or changing a draft. Read [the review protocol](references/review.md) when comparing a generated result to a target. [Scene techniques](references/scene-techniques.md) covers specialized briefs. Read [placement guides](references/placement.md) for flat layout attachments, [reference boards](references/boards.md) for close-up finish guidance, and [ink and color passes](references/ink-and-color.md) for using an original drawing during repaint. [Case notes](references/case-notes.md) records results from GPT Image trials.
 
 ## Choose the job
 
 - **New image.** Write its moment and seven decisions. Use a plain caption for flexible spatial relationships. Add a layout when lettering, multiple panels, placement or overlaps need numbers.
 - **Reference-led.** Identify which image controls which visible attribute. Inspect each whole image and enlarge the few detail patches that distinguish the style. Separate recurring technique from subject, identity, pose, and artifacts in a screenshot. Use one authority per attribute. In a series, determine which decisions vary by cover.
 - **Edit.** Make the current image attachment 1. List what changes and what is preserved. Describe the smallest affected region and explain how it should join the surrounding image.
+- **Draw and color separately.** Generate original ink art first, then use it as the edit target and a narrowly scoped material board as the paint reference.
 
 ## Work in one loop
 

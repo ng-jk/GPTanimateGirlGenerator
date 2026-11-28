@@ -10,4 +10,6 @@ node scripts/craft.mjs board examples/style-board.json --out study-board.png
 
 Set the example's reference filename to your local image. Inspect the board before evaluating or generating. Keep a tile centered on one visual decision. For generation, turn labels off and describe the role of each informative tile. Give layout and silhouette their own authority when design depends on them. A terse instruction might ask GPT Image to use the complete cover for page hierarchy, and the upper-left tile for eyelid marks and the upper-right tile for broad fabric paint.
 
+Set `"sampleGrid": 8` at the top level to retain broad color and light shapes with less fine drawing detail. The command samples each completed tile onto an 8-by-8 grid and enlarges it back to the board's regular tile size. The allowed range is 4–32. Smaller grids merge nearby tones more strongly. Use this option for broad material light or a [color pass](ink-and-color.md). Fine ink and narrow reflections need a full-detail crop or a precise written cue. Check the resulting board for any recognizable source detail before using it.
+
 Compare a full-reference attempt with a board-assisted attempt using the same brief. Have a reviewer examine both without knowing which approach produced them. Color statistics can help investigate results. Visual evidence at page and detail scale decides the comparison.

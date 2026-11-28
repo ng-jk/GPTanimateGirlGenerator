@@ -353,12 +353,15 @@ export async function layoutPreview(draft, file, overlay) {
 }
 
 export async function referenceBoard(spec, directory, output) {
-  const { tiles, columns = 2, labels = true } = spec ?? {};
+  const { tiles, columns = 2, labels = true, sampleGrid } = spec ?? {};
   if (!Array.isArray(tiles) || tiles.length < 2 || tiles.length > 8) {
     throw new Error('A reference board needs 2–8 tiles.');
   }
   if (!Number.isInteger(columns) || columns < 1 || columns > Math.min(4, tiles.length) || typeof labels !== 'boolean') {
     throw new Error('Use 1–4 columns and a Boolean labels value.');
+  }
+  if (sampleGrid !== undefined && (!Number.isInteger(sampleGrid) || sampleGrid < 4 || sampleGrid > 32)) {
+    throw new Error('Use a sampleGrid between 4 and 32 for broad color and light shapes.');
   }
   const destination = resolve(output);
   for (const [i, tile] of tiles.entries()) {
@@ -386,8 +389,12 @@ export async function referenceBoard(spec, directory, output) {
     const left = gutter + (i % columns) * (cellWidth + gutter);
     const top = gutter + Math.floor(i / columns) * rowHeight;
     const region = pixelBox(tile.region, source.width, source.height);
-    const input = await sharp(source.data, { raw: source }).extract(region)
+    let input = await sharp(source.data, { raw: source }).extract(region)
       .resize(cellWidth, cellHeight, { fit: 'contain', background: '#ffffff' }).png().toBuffer();
+    if (sampleGrid !== undefined) {
+      const samples = await sharp(input).resize(sampleGrid, sampleGrid, { fit: 'fill' }).png().toBuffer();
+      input = await sharp(samples).resize(cellWidth, cellHeight, { fit: 'fill', kernel: 'cubic' }).png().toBuffer();
+    }
     layers.push({ input, left, top });
     if (labels) {
       const label = escapeXml((i + 1) + '  ' + tile.label.trim());

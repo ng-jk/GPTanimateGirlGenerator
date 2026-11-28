@@ -1,0 +1,24 @@
+{
+  "mode": "generate",
+  "brief": "Draw the original monochrome ink pass for a Japanese fantasy manga cover. Resolve the cover drawing and the complete printed page so a separate color pass can preserve their geometry.",
+  "focal": "the upturned face of an original adult harbor officer underneath her raised arm",
+  "canvas": { "width": 1056, "height": 1824 },
+  "decisions": {
+    "moment": "A kneeling harbor officer raises her left arm over her crown, closes the upper hand firmly around a sword grip, and secures its blue-steel scabbard with the lower hand. Her near knee breaks the bottom silhouette. The hair has a sideward curl and crosses the knee.",
+    "values": "White paper and pale open figure planes, solid black display type, and small deep ink shapes limited to overlaps around the elbows, waist and coat. Use light gray to distinguish nearby planes.",
+    "light": "Establish the raised arm as the source of a future shadow crossing the rounded crown. Indicate a few form-turning seams and clear contact shadows for the future paint stage.",
+    "space": "A vertical sword sits just inside the right third. The head sits just left of center and raised arm partly covers the masthead. Several large oval chain links weave behind the figure. Preserve open white compartments to the right of the figure.",
+    "color": "Use black ink and limited neutral gray over clean white paper for this pass.",
+    "material": "Leave large areas of hair and cloth open for paint. Separate the pale glove, brass mount, steel blade and scabbard with their own clear boundaries.",
+    "finish": "Fine tapered contours at the face, perspective and fingers, black upper eyelid wedges, grouped hair locks and three or four clear cloth folds. Keep fully resolved hand geometry and a readable cover at thumbnail size."
+  },
+  "layout": [
+    { "id": "masthead", "kind": "text", "box": [0, 0.009, 1, 0.237], "z": 1, "description": "Huge solid black upright high-contrast lowercase serif, cropped by both sides.", "text": "flare" },
+    { "id": "figure", "kind": "subject", "box": [0, 0.1, 0.77, 0.9], "z": 2, "description": "Raised arm crosses the masthead. Layer each of the two closed hands naturally across the grip and scabbard." },
+    { "id": "headline", "kind": "text", "box": [0.36, 0.004, 0.63, 0.044], "z": 3, "description": "Small Japanese headline above the right part of the masthead.", "align": "right", "text": "城門奇譚のフレア" },
+    { "id": "credits", "kind": "text", "box": [0.76, 0.26, 0.22, 0.16], "z": 3, "description": "Compact black credit block on white with a thin rule between tiers.", "align": "right", "text": "原作\n城門企画\n漫画\n御影ハル" },
+    { "id": "volume", "kind": "text", "box": [0.8, 0.435, 0.13, 0.075], "z": 3, "description": "Small outlined issue disk with a single centered digit.", "text": "2" },
+    { "id": "imprint", "kind": "text", "box": [0.71, 0.954, 0.28, 0.034], "z": 3, "description": "Small black uppercase imprint.", "align": "right", "text": "GATEWARD COMICS" }
+  ],
+  "exclude": ["thumbnail sketches", "visible pencil construction", "crosshatched fill", "additional text"]
+}

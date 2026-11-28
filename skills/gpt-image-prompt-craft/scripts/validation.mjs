@@ -167,6 +167,43 @@ test('reference board keeps selected crop colors and row-major order', async (t)
   assert.match(malformed.stderr, /normalized region/);
 });
 
+test('a sampled reference board smooths fine lines while retaining broad color differences', async (t) => {
+  const folder = await directory(t);
+  const source = join(folder, 'stripes.png');
+  const spec = join(folder, 'board.json');
+  const full = join(folder, 'full.png');
+  const sampled = join(folder, 'sampled.png');
+  const pixels = Buffer.alloc(128 * 128 * 3);
+  for (let y = 0; y < 128; y++) {
+    for (let x = 0; x < 128; x++) {
+      const brightness = x % 2 === 0 ? 15 : 125;
+      const offset = (y * 128 + x) * 3;
+      pixels.set(y < 64 ? [brightness + 100, brightness, brightness] : [brightness, brightness, brightness + 100], offset);
+    }
+  }
+  await sharp(pixels, { raw: { width: 128, height: 128, channels: 3 } }).png().toFile(source);
+  const recipe = { labels: false, tiles: [{ file: 'stripes.png', region: [0, 0, 1, 1] }, { file: 'stripes.png', region: [0, 0, 1, 1] }] };
+  await writeFile(spec, JSON.stringify(recipe));
+  const fullRun = cli('board', spec, '--out', full);
+  assert.equal(fullRun.status, 0, fullRun.stderr);
+  await writeFile(spec, JSON.stringify({ ...recipe, sampleGrid: 8 }));
+  const sampledRun = cli('board', spec, '--out', sampled);
+  assert.equal(sampledRun.status, 0, sampledRun.stderr);
+  const upper = { left: 90, top: 85, width: 300, height: 58 };
+  const lower = { ...upper, top: 318 };
+  const readStats = async (file, region) => sharp(await sharp(file).extract(region).png().toBuffer()).stats();
+  const croppedFull = await readStats(full, upper);
+  const croppedSampled = await readStats(sampled, upper);
+  const croppedLower = await readStats(sampled, lower);
+  assert.ok(croppedSampled.channels[0].stdev < croppedFull.channels[0].stdev / 4);
+  assert.ok(croppedSampled.channels[0].mean - croppedSampled.channels[2].mean > 90);
+  assert.ok(croppedLower.channels[2].mean - croppedLower.channels[0].mean > 90);
+  await writeFile(spec, JSON.stringify({ ...recipe, sampleGrid: 0 }));
+  const invalid = cli('board', spec, '--out', sampled);
+  assert.equal(invalid.status, 1);
+  assert.match(invalid.stderr, /sampleGrid between 4 and 32/);
+});
+
 test('matched details compare different positions and produce one reference-render row per pair', async (t) => {
   const folder = await directory(t);
   const candidate = join(folder, 'render.png');
