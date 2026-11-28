@@ -102,6 +102,23 @@ export function lint(draft) {
     if (!validBox(layer?.box)) error('layout', prefix + '.box', 'Use normalized [left, top, width, height] within the page.');
     if (!hasText(layer?.description)) error('layout', prefix + '.description', 'Describe this region and its role.');
     if (!Number.isInteger(layer?.z)) error('layout', prefix + '.z', 'Use an integer drawing order.');
+    if (layer?.guide !== undefined) {
+      const guide = layer.guide;
+      const shape = guide?.shape ?? 'rect';
+      if (!guide || Array.isArray(guide) || typeof guide !== 'object' || typeof guide.fill !== 'string' || !hexPattern.test(guide.fill) ||
+          !['rect', 'ellipse', 'polygon'].includes(shape) || (layer.kind === 'text' && shape !== 'rect')) {
+        error('layout', prefix + '.guide', 'Give a six-digit fill and a rect, ellipse or polygon for the placement guide.');
+      } else if (shape === 'polygon') {
+        const points = guide.points;
+        if (!Array.isArray(points) || points.length < 3 || points.length > 120 || points.some((point) =>
+          !Array.isArray(point) || point.length !== 2 || !point.every((v) => Number.isFinite(v) && v >= 0 && v <= 1)
+        )) {
+          error('layout', prefix + '.guide.points', 'A polygon needs 3–120 [x,y] points normalized within its own region.');
+        }
+      } else if (guide.points !== undefined) {
+        error('layout', prefix + '.guide.points', 'Only a polygon can specify points.');
+      }
+    }
   }
 
   // 8. Overlap, panel containment and ordering

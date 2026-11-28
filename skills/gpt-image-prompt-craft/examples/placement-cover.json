@@ -1,0 +1,180 @@
+{
+  "mode": "generate",
+  "brief": "Draw one tall original manga cover about an adult courier who raises a glowing lantern in a cold alley. Keep the torch and her face distinct in the layout.",
+  "focal": "High lantern and a glance up at it",
+  "canvas": {
+    "width": 1008,
+    "height": 1792
+  },
+  "decisions": {
+    "moment": "The courier raises a lit lantern at the moment she looks up.",
+    "values": "Large indigo figure against paper white, with a small warm light source near the left top.",
+    "light": "Honey light catches her near cheek and edges a deep blue sleeve.",
+    "space": "Profile head near upper right, large coat crossing the middle and paper gap open behind the lantern.",
+    "color": "Blue and plum shadows, quiet pink skin, one gold accent.",
+    "material": "Soft ink-painted cloth, thin dark outline at folds, large warm glass shapes.",
+    "finish": "Hand-colored manga drawing with a few uninterrupted color areas, accurately readable fingers."
+  },
+  "layout": [
+    {
+      "id": "title",
+      "kind": "text",
+      "box": [
+        0.02,
+        0.022,
+        0.96,
+        0.2
+      ],
+      "z": 0,
+      "description": "Black serif lettering across the top, partially covered by the head.",
+      "text": "LANTERN",
+      "guide": {
+        "fill": "#161226"
+      }
+    },
+    {
+      "id": "body",
+      "kind": "subject",
+      "box": [
+        0.13,
+        0.3,
+        0.85,
+        0.7
+      ],
+      "z": 1,
+      "description": "Large blue diagonal coat silhouette with high shoulder.",
+      "guide": {
+        "fill": "#273861",
+        "shape": "polygon",
+        "points": [
+          [
+            0,
+            1
+          ],
+          [
+            0.07,
+            0.63
+          ],
+          [
+            0.29,
+            0.36
+          ],
+          [
+            0.43,
+            0.16
+          ],
+          [
+            0.67,
+            0
+          ],
+          [
+            0.76,
+            0.3
+          ],
+          [
+            1,
+            0.76
+          ],
+          [
+            0.79,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "head",
+      "kind": "subject",
+      "box": [
+        0.55,
+        0.15,
+        0.25,
+        0.235
+      ],
+      "z": 2,
+      "description": "Her pink face turns up to the left.",
+      "guide": {
+        "fill": "#f0beac",
+        "shape": "ellipse"
+      }
+    },
+    {
+      "id": "thrown-arm",
+      "kind": "subject",
+      "box": [
+        0.13,
+        0.25,
+        0.52,
+        0.31
+      ],
+      "z": 3,
+      "description": "Thin lifted forearm points up-left.",
+      "guide": {
+        "fill": "#495c86",
+        "shape": "polygon",
+        "points": [
+          [
+            0.05,
+            0
+          ],
+          [
+            0.31,
+            0.1
+          ],
+          [
+            0.59,
+            0.63
+          ],
+          [
+            1,
+            0.52
+          ],
+          [
+            0.87,
+            1
+          ],
+          [
+            0.43,
+            0.89
+          ],
+          [
+            0,
+            0.18
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lantern",
+      "kind": "object",
+      "box": [
+        0.085,
+        0.135,
+        0.17,
+        0.16
+      ],
+      "z": 4,
+      "description": "A small golden lantern levitates just under the title.",
+      "guide": {
+        "fill": "#efbb58",
+        "shape": "ellipse"
+      }
+    },
+    {
+      "id": "imprint",
+      "kind": "text",
+      "box": [
+        0.66,
+        0.932,
+        0.32,
+        0.04
+      ],
+      "z": 5,
+      "description": "Tiny pale imprint at the lower right.",
+      "text": "STUDIO",
+      "guide": {
+        "fill": "#f7ead4"
+      }
+    }
+  ]
+}

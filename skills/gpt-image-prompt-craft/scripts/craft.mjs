@@ -10,6 +10,7 @@ const usage = `GPT Image Prompt Craft
   craft lint DRAFT
   craft compile DRAFT [--target chatgpt|codex|api] [--out FILE] [--model ID] [--quality high]
   craft layout DRAFT --out FILE.png [--overlay REFERENCE]
+  craft plate DRAFT --out FILE.png
   craft board BOARD.json --out FILE.png
   craft probe IMAGE [--region left,top,width,height] [--out FILE.json]
   craft crop IMAGE --out DIRECTORY [--grid 3 | --region left,top,width,height] [--overlap .12]
@@ -39,6 +40,7 @@ const spec = {
   lint: { paths: 1, options: [] },
   compile: { paths: 1, options: ['target', 'out', 'model', 'quality'] },
   layout: { paths: 1, options: ['out', 'overlay'], out: true },
+  plate: { paths: 1, options: ['out'], out: true },
   board: { paths: 1, options: ['out'], out: true },
   probe: { paths: 1, options: ['region', 'out'] },
   crop: { paths: 1, options: ['out', 'grid', 'overlap', 'region'], out: true },
@@ -111,6 +113,12 @@ async function main() {
       compile(draft);
       const { layoutPreview } = await import('./vision.mjs');
       return layoutPreview(draft, values.out, values.overlay);
+    }
+    case 'plate': {
+      const draft = await load(first);
+      compile(draft);
+      const { placementGuide } = await import('./vision.mjs');
+      return placementGuide(draft, values.out);
     }
     case 'board': {
       const { referenceBoard } = await import('./vision.mjs');

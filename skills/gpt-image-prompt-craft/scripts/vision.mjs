@@ -233,10 +233,56 @@ export async function compareSheet(report, file) {
 const escapeXml = (value) => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;')
   .replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&apos;');
 
+function layoutDimensions(canvas) {
+  const scale = Math.min(1, 1400 / Math.max(canvas.width, canvas.height));
+  return { width: Math.round(canvas.width * scale), height: Math.round(canvas.height * scale) };
+}
+
+function drawLettering(layer, p, color) {
+  const lines = layer.text.split(/\r?\n/);
+  const measurement = Math.max(1, ...lines.map((line) => [...line].reduce((width, ch) => width + (/[^\x00-\x7f]/.test(ch) ? 1 : .66), 0)));
+  const size = Math.max(1, Math.min((p.width - 8) / measurement, p.height / (lines.length * 1.24 + .32)));
+  const alignment = layer.align ?? 'center';
+  const anchor = { left: 'start', center: 'middle', right: 'end' }[alignment];
+  const left = { left: p.left + 4, center: p.left + p.width / 2, right: p.left + p.width - 4 }[alignment];
+  const baseline = p.top + (p.height - lines.length * size * 1.24) / 2 + size;
+  return lines.map((line, row) => '<text x="' + left + '" y="' + (baseline + row * size * 1.24) +
+    '" text-anchor="' + anchor + '" font-family="serif" font-size="' + size + '" fill="' + color + '">' + escapeXml(line) + '</text>').join('');
+}
+
+function guideMark(layer, p) {
+  const fill = layer.guide.fill;
+  if (layer.kind === 'text') return drawLettering(layer, p, fill);
+  if (layer.guide.shape === 'ellipse') {
+    return '<ellipse cx="' + (p.left + p.width / 2) + '" cy="' + (p.top + p.height / 2) +
+      '" rx="' + (p.width / 2) + '" ry="' + (p.height / 2) + '" fill="' + fill + '"/>';
+  }
+  if (layer.guide.shape === 'polygon') {
+    const points = layer.guide.points.map(([x, y]) => (p.left + x * p.width) + ',' + (p.top + y * p.height)).join(' ');
+    return '<polygon points="' + points + '" fill="' + fill + '"/>';
+  }
+  return '<rect x="' + p.left + '" y="' + p.top + '" width="' + p.width +
+    '" height="' + p.height + '" fill="' + fill + '"/>';
+}
+
+export async function placementGuide(draft, file) {
+  const { width, height } = layoutDimensions(draft.canvas);
+  const ordered = (draft.layout ?? []).filter((layer) => layer.guide).sort((a, b) => a.z - b.z);
+  if (!ordered.length) throw new Error('Add at least one region with a guide fill.');
+  const marks = ordered.map((layer, index) => {
+    const p = pixelBox(layer.box, width, height);
+    const clip = 'guide-' + index;
+    const rect = '<rect x="' + p.left + '" y="' + p.top + '" width="' + p.width + '" height="' + p.height + '"/>';
+    return '<defs><clipPath id="' + clip + '">' + rect + '</clipPath></defs><g clip-path="url(#' + clip + ')">' +
+      guideMark(layer, p) + '</g>';
+  }).join('');
+  const svg = Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" width="' + width + '" height="' + height +
+    '"><rect width="100%" height="100%" fill="#ffffff"/>' + marks + '</svg>');
+  await sharp(svg).png().toFile(file);
+}
+
 export async function layoutPreview(draft, file, overlay) {
-  const scale = Math.min(1, 1400 / Math.max(draft.canvas.width, draft.canvas.height));
-  const width = Math.round(draft.canvas.width * scale);
-  const height = Math.round(draft.canvas.height * scale);
+  const { width, height } = layoutDimensions(draft.canvas);
   const stroke = Math.max(1, Math.round(Math.min(width, height) / 225));
   const font = Math.max(9, Math.min(20, Math.round(Math.min(width, height) / 42)));
   const colors = { subject: '#AB1D63', object: '#145BC4', text: '#4821A2', panel: '#117A59', background: '#565E65' };
@@ -250,15 +296,7 @@ export async function layoutPreview(draft, file, overlay) {
     const frame = '<rect ' + rect + ' fill="' + bg + '" fill-opacity=".10" stroke="' + color + '" stroke-width="' + stroke + '"/>';
     let label;
     if (layer.kind === 'text') {
-      const lines = layer.text.split(/\r?\n/);
-      const measurement = Math.max(1, ...lines.map((line) => [...line].reduce((width, ch) => width + (/[^\x00-\x7f]/.test(ch) ? 1 : .66), 0)));
-      const size = Math.max(1, Math.min((p.width - 8) / measurement, p.height / (lines.length * 1.24 + .32)));
-      const alignment = layer.align ?? 'center';
-      const anchor = { left: 'start', center: 'middle', right: 'end' }[alignment];
-      const left = { left: p.left + 4, center: p.left + p.width / 2, right: p.left + p.width - 4 }[alignment];
-      const baseline = p.top + (p.height - lines.length * size * 1.24) / 2 + size;
-      label = lines.map((line, row) => '<text x="' + left + '" y="' + (baseline + row * size * 1.24) +
-        '" text-anchor="' + anchor + '" font-family="serif" font-size="' + size + '" fill="' + color + '">' + escapeXml(line) + '</text>').join('');
+      label = drawLettering(layer, p, color);
     } else {
       label = '<text x="' + (p.left + stroke + 4) + '" y="' + (p.top + font + stroke + 1) +
         '" font-family="sans-serif" font-size="' + font + '" fill="' + color + '" stroke="#fff" stroke-width="2" paint-order="stroke">' +

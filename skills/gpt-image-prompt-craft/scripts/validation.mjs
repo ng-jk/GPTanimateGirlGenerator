@@ -166,3 +166,28 @@ test('reference board keeps selected crop colors and row-major order', async (t)
   assert.equal(malformed.status, 1);
   assert.match(malformed.stderr, /normalized region/);
 });
+
+
+test('placement guide follows authored silhouettes and z order', async (t) => {
+  const folder = await directory(t);
+  const source = join(folder, 'draft.json');
+  const output = join(folder, 'placement.png');
+  const draft = await load(example('placement-cover'));
+  assert.deepEqual(lint(draft), []);
+  draft.canvas = { width: 200, height: 300 };
+  draft.layout = [
+    { id: 'triangle', kind: 'subject', box: [0, 0, 1, 1], z: 2, description: 'blue triangular foreground',
+      guide: { shape: 'polygon', fill: '#0000ff', points: [[0,0],[1,0],[0,1]] } },
+    { id: 'backdrop', kind: 'background', box: [0, 0, 1, 1], z: 1, description: 'red field',
+      guide: { fill: '#ff0000' } },
+  ];
+  await writeFile(source, JSON.stringify(draft));
+  const result = cli('plate', source, '--out', output);
+  assert.equal(result.status, 0, result.stderr);
+  const a = await sharp(output).extract({ left: 25, top: 25, width: 1, height: 1 }).removeAlpha().raw().toBuffer();
+  const b = await sharp(output).extract({ left: 175, top: 275, width: 1, height: 1 }).removeAlpha().raw().toBuffer();
+  assert.deepEqual([...a], [0, 0, 255]);
+  assert.deepEqual([...b], [255, 0, 0]);
+  draft.layout[0].guide.points[0] = [-.1, 0];
+  assert.ok(lint(draft).some(({ path }) => path === 'layout.0.guide.points'));
+});

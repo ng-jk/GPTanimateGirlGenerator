@@ -1,0 +1,668 @@
+{
+  "mode": "generate",
+  "brief": "Create one complete original tall printed Japanese fantasy manga cover. An original adult pale-orchid-haired sword courier with short swept diagonal bangs and a sapphire wing hair barrette. She leans forward from a large cape and abstract faceted light-blue rail armor. Her two slender fantasy blades cross at different depths. The near blade has a broad smooth silver curve across the page; the second thin blade points upward to the right. No round shield. New deep-blue tunic with red piping and several simple gold shapes.",
+  "focal": "Lively facial expression and the graphic action read",
+  "canvas": {
+    "width": 1056,
+    "height": 1824
+  },
+  "references": [
+    {
+      "id": "shape-layout",
+      "file": "../reference-inputs/blade-tool-plate.png",
+      "role": "layout",
+      "use": "An original manually authored placement plate. Hold proportions, cropping and major silhouette crossings. Turn primitive regions into organic detailed hand-painted manga artwork."
+    },
+    {
+      "id": "ink-material",
+      "file": "../reference-inputs/blade-board.png",
+      "role": "finish",
+      "use": "A contact sheet of isolated sampled features. Use close-ups exclusively as painting authority for eyelids, hands, material light planes and selected color accents. Never reproduce the board as visible panels."
+    }
+  ],
+  "decisions": {
+    "moment": "A forward lunge with tilted head and focused expression. The curved bright sword crosses the image from high on the left to lower on the right.",
+    "values": "Pink and white face/head toward upper right, indigo blue upper garment, silver light planes in lower half, limited black masses at top title.",
+    "light": "Diffuse cream face key; edges of silver swords have distinct transitions between light blue and white, with cobalt in shadow. Gold decoration bold only on guard and buttons.",
+    "space": "Dramatic diagonal, compact head higher than shoulders, pale plate not round. Restore the broad upper pink sweep behind the masthead and the crossing long pale blades.",
+    "color": "Pink hair in pale warm shapes, muted red accents, clean blue-white jacket and geometric cool blue field. A limited gold-ochre contrast.",
+    "material": "Soft solid-vs-paint contrasts, broad pale steel instead of decorative chrome, silk scarf muted reflectance, thin dark contours around limbs and more broken light along painted folds.",
+    "finish": "Keen scarlet eyes and small ink mouth painted with barely a few strokes. Large and uneven warm light islands on pink hair with softer lavender transitions, more expressive block shapes than polished filaments."
+  },
+  "layout": [
+    {
+      "id": "cape-swing",
+      "kind": "object",
+      "box": [
+        0,
+        0,
+        1,
+        0.346
+      ],
+      "z": -1,
+      "description": "Broad low-chroma lavender and pink cape/hair ribbons move left and above the head, with some overlap behind the masthead.",
+      "guide": {
+        "fill": "#d7a6c9",
+        "shape": "polygon",
+        "points": [
+          [
+            0,
+            0.04335260115606936
+          ],
+          [
+            0.284,
+            0.06358381502890173
+          ],
+          [
+            0.48,
+            0.4364161849710983
+          ],
+          [
+            0.557,
+            0.41040462427745666
+          ],
+          [
+            0.66,
+            0.20520231213872833
+          ],
+          [
+            0.798,
+            0
+          ],
+          [
+            0.894,
+            0
+          ],
+          [
+            0.764,
+            0.48554913294797697
+          ],
+          [
+            0.872,
+            0.6358381502890174
+          ],
+          [
+            1,
+            0.30924855491329484
+          ],
+          [
+            1,
+            0.5751445086705202
+          ],
+          [
+            0.834,
+            1
+          ],
+          [
+            0.388,
+            0.9306358381502892
+          ],
+          [
+            0.183,
+            0.6820809248554913
+          ],
+          [
+            0,
+            0.6040462427745665
+          ]
+        ]
+      }
+    },
+    {
+      "id": "far-blue",
+      "kind": "subject",
+      "box": [
+        0,
+        0.364,
+        0.538,
+        0.636
+      ],
+      "z": 3,
+      "description": "Large pale blue and silver costume armor on the far lower left, caught in strong upward motion.",
+      "guide": {
+        "fill": "#86accf",
+        "shape": "polygon",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.44237918215613375,
+            0.03144654088050317
+          ],
+          [
+            0.8178438661710037,
+            0.24685534591194971
+          ],
+          [
+            1,
+            0.5833333333333334
+          ],
+          [
+            0.9144981412639405,
+            0.9685534591194969
+          ],
+          [
+            0.6115241635687733,
+            1
+          ],
+          [
+            0.10223048327137546,
+            0.9842767295597484
+          ],
+          [
+            0,
+            0.8679245283018868
+          ]
+        ]
+      }
+    },
+    {
+      "id": "body",
+      "kind": "subject",
+      "box": [
+        0,
+        0.245,
+        1,
+        0.47
+      ],
+      "z": 4,
+      "description": "Adult navy jacket lunges toward the viewer. Heroine's shoulders stretch across the upper third and armored pelvis turns left.",
+      "guide": {
+        "fill": "#304c80",
+        "shape": "polygon",
+        "points": [
+          [
+            0.013,
+            0.025531914893617044
+          ],
+          [
+            0.21,
+            0
+          ],
+          [
+            0.357,
+            0.0680851063829788
+          ],
+          [
+            0.52,
+            0.11489361702127658
+          ],
+          [
+            0.74,
+            0.13191489361702127
+          ],
+          [
+            0.875,
+            0.0680851063829788
+          ],
+          [
+            1,
+            0.0808510638297872
+          ],
+          [
+            0.986,
+            0.22765957446808507
+          ],
+          [
+            0.784,
+            0.2765957446808511
+          ],
+          [
+            0.824,
+            0.5553191489361703
+          ],
+          [
+            0.744,
+            0.772340425531915
+          ],
+          [
+            0.624,
+            1
+          ],
+          [
+            0.413,
+            0.9000000000000001
+          ],
+          [
+            0.27,
+            0.5404255319148936
+          ],
+          [
+            0.337,
+            0.3106382978723405
+          ],
+          [
+            0.128,
+            0.29787234042553196
+          ],
+          [
+            0,
+            0.20851063829787242
+          ]
+        ]
+      }
+    },
+    {
+      "id": "head",
+      "kind": "subject",
+      "box": [
+        0.459,
+        0.146,
+        0.352,
+        0.207
+      ],
+      "z": 5,
+      "description": "Expressive adult heroine with small nose and firm red-pink eyes. Head tilted forward, oriented to viewer.",
+      "guide": {
+        "fill": "#efbaad",
+        "shape": "ellipse"
+      }
+    },
+    {
+      "id": "hair",
+      "kind": "subject",
+      "box": [
+        0.397,
+        0.078,
+        0.45099999999999996,
+        0.201
+      ],
+      "z": 6,
+      "description": "Windblown pale orchid hair forms large clusters. Bangs break above the brow and taper softly.",
+      "guide": {
+        "fill": "#d38db3",
+        "shape": "polygon",
+        "points": [
+          [
+            0,
+            0.7761194029850748
+          ],
+          [
+            0.11751662971175166,
+            0.33333333333333326
+          ],
+          [
+            0.39467849223946777,
+            0
+          ],
+          [
+            0.696230598669623,
+            0.09452736318407962
+          ],
+          [
+            0.9401330376940132,
+            0.32835820895522383
+          ],
+          [
+            1,
+            0.7363184079601991
+          ],
+          [
+            0.8980044345898006,
+            0.9950248756218906
+          ],
+          [
+            0.7827050997782705,
+            0.746268656716418
+          ],
+          [
+            0.631929046563193,
+            0.9203980099502487
+          ],
+          [
+            0.516629711751663,
+            0.6218905472636815
+          ],
+          [
+            0.36363636363636376,
+            0.9054726368159203
+          ],
+          [
+            0.2549889135254989,
+            0.7213930348258707
+          ],
+          [
+            0.09312638580931261,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "near-shield",
+      "kind": "object",
+      "box": [
+        0.49,
+        0.532,
+        0.51,
+        0.46799999999999997
+      ],
+      "z": 7,
+      "description": "A tall irregular faceted light-gray blue kite-shaped guard/armor plate angles across the lower right, distinct from the two blades.",
+      "guide": {
+        "fill": "#a9bed9",
+        "shape": "polygon",
+        "points": [
+          [
+            0,
+            0.16239316239316232
+          ],
+          [
+            0.37254901960784326,
+            0.10256410256410242
+          ],
+          [
+            0.8215686274509805,
+            0
+          ],
+          [
+            1,
+            0.1559829059829059
+          ],
+          [
+            0.8941176470588235,
+            0.48717948717948717
+          ],
+          [
+            0.7607843137254902,
+            0.8952991452991452
+          ],
+          [
+            0.5313725490196078,
+            1
+          ],
+          [
+            0.3098039215686275,
+            0.8888888888888887
+          ],
+          [
+            0.1411764705882354,
+            0.7735042735042735
+          ],
+          [
+            0.02156862745098041,
+            0.4508547008547008
+          ]
+        ]
+      }
+    },
+    {
+      "id": "blade-two",
+      "kind": "object",
+      "box": [
+        0.384,
+        0.432,
+        0.616,
+        0.291
+      ],
+      "z": 8,
+      "description": "A subordinate narrow pale steel-blue blade slopes upward toward the right edge, crossing behind foreground blade.",
+      "guide": {
+        "fill": "#d1dee9",
+        "shape": "polygon",
+        "points": [
+          [
+            0,
+            0.9072164948453607
+          ],
+          [
+            0.3717532467532467,
+            0.5738831615120275
+          ],
+          [
+            0.6785714285714286,
+            0.26116838487972516
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.10309278350515473
+          ],
+          [
+            0.7337662337662337,
+            0.4020618556701033
+          ],
+          [
+            0.49025974025974034,
+            0.563573883161512
+          ],
+          [
+            0.18344155844155843,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "blade-one",
+      "kind": "object",
+      "box": [
+        0.103,
+        0.339,
+        0.897,
+        0.3539999999999999
+      ],
+      "z": 9,
+      "description": "Dominant curved broad silver blade sweeps from left below the upper raised forearm across the center then out to the right. Blue-gray shadow on inside curve.",
+      "guide": {
+        "fill": "#f3f5f7",
+        "shape": "polygon",
+        "points": [
+          [
+            0.004459308807134898,
+            0
+          ],
+          [
+            0.21739130434782608,
+            0.30790960451977406
+          ],
+          [
+            0.47826086956521746,
+            0.5395480225988701
+          ],
+          [
+            0.7034559643255295,
+            0.731638418079096
+          ],
+          [
+            0.89520624303233,
+            0.8022598870056498
+          ],
+          [
+            1,
+            0.8135593220338985
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.8896321070234114,
+            0.9802259887005652
+          ],
+          [
+            0.7224080267558528,
+            0.8983050847457629
+          ],
+          [
+            0.5150501672240803,
+            0.728813559322034
+          ],
+          [
+            0.2853957636566332,
+            0.46327683615819215
+          ],
+          [
+            0.12263099219620958,
+            0.22881355932203384
+          ],
+          [
+            0,
+            0.05649717514124284
+          ]
+        ]
+      }
+    },
+    {
+      "id": "guard",
+      "kind": "object",
+      "box": [
+        0.013,
+        0.294,
+        0.17,
+        0.09
+      ],
+      "z": 10,
+      "description": "Small plain warm-gold circular sword guard, with no oversized jewel or holes.",
+      "guide": {
+        "fill": "#d9a845",
+        "shape": "ellipse"
+      }
+    },
+    {
+      "id": "title",
+      "kind": "text",
+      "box": [
+        0,
+        0.003,
+        1,
+        0.233
+      ],
+      "z": 0,
+      "description": "Wide black high-contrast lowercase serif title, dominant across the top, with the figure overlapping.",
+      "guide": {
+        "fill": "#100d12"
+      },
+      "text": "flare",
+      "align": "left"
+    },
+    {
+      "id": "heading-black",
+      "kind": "text",
+      "box": [
+        0.354,
+        0.012,
+        0.38,
+        0.057
+      ],
+      "z": 1,
+      "description": "Tightly spaced black Japanese title over the right half.",
+      "guide": {
+        "fill": "#131019"
+      },
+      "text": "城門奇譚の",
+      "align": "right"
+    },
+    {
+      "id": "heading-red",
+      "kind": "text",
+      "box": [
+        0.742,
+        0.012,
+        0.24,
+        0.054
+      ],
+      "z": 1,
+      "description": "Red emphasis in Japanese at the far upper right.",
+      "guide": {
+        "fill": "#cf2634"
+      },
+      "text": "フレア",
+      "align": "left"
+    },
+    {
+      "id": "credit",
+      "kind": "text",
+      "box": [
+        0.014,
+        0.475,
+        0.28,
+        0.137
+      ],
+      "z": 15,
+      "description": "Small Japanese roles and larger creator names across four closely stacked black lines on white.",
+      "guide": {
+        "fill": "#171519"
+      },
+      "text": "原作\n城門企画\n漫画\n御影ハル",
+      "align": "center"
+    },
+    {
+      "id": "badge-border",
+      "kind": "object",
+      "box": [
+        0.075,
+        0.625,
+        0.115,
+        0.067
+      ],
+      "z": 15,
+      "description": "A circular white-number volume mark in the designated whitespace with black and cream rings.",
+      "guide": {
+        "fill": "#181218",
+        "shape": "ellipse"
+      }
+    },
+    {
+      "id": "badge-fill",
+      "kind": "object",
+      "box": [
+        0.08399999999999999,
+        0.63,
+        0.097,
+        0.057
+      ],
+      "z": 16,
+      "description": "Saturated colored interior of the numbered disk.",
+      "guide": {
+        "fill": "#ac355c",
+        "shape": "ellipse"
+      }
+    },
+    {
+      "id": "number",
+      "kind": "text",
+      "box": [
+        0.075,
+        0.625,
+        0.115,
+        0.067
+      ],
+      "z": 17,
+      "description": "A white restrained serif numeral in the disk.",
+      "guide": {
+        "fill": "#fffaf1"
+      },
+      "text": "10",
+      "align": "center"
+    },
+    {
+      "id": "imprint",
+      "kind": "text",
+      "box": [
+        0,
+        0.948,
+        0.37,
+        0.04
+      ],
+      "z": 18,
+      "description": "Tiny black condensed logo at the page edge.",
+      "guide": {
+        "fill": "#16141c"
+      },
+      "text": "GATEWARD COMICS",
+      "align": "left"
+    }
+  ],
+  "exclude": [
+    "diagram geometry or labels",
+    "extra lettering",
+    "photorealistic rendering",
+    "reuse of character specific identity or source artwork"
+  ]
+}

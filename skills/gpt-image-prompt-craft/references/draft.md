@@ -12,13 +12,13 @@
 | `decisions.material` | What happens at the surface, including how hard a reflected edge or shadow is. |
 | `decisions.finish` | Ink, paint, grain, retouching and the details that stay recessive. |
 | `references` | Ordered list of `{id,file,role,use}`. Role is `style`, `layout`, `subject`, `finish`, `target`, or `insert`. Scope each attachment to observable properties. Paths can be absolute or relative to the draft. |
-| `layout` | Optional `{id,kind,box,z,description,text?,align?,within?}` entries. Kinds are `subject`, `object`, `text`, `panel`, and `background`. |
+| `layout` | Optional `{id,kind,box,z,description,text?,align?,within?,guide?}` entries. Kinds are `subject`, `object`, `text`, `panel`, and `background`. |
 | `palette` | Optional `{hex,use}` samples. Assign each swatch to a shape or material. |
 | `change`, `preserve`, `exclude` | Arrays of concrete visible properties. In an edit both change and preserve are required and the sole `target` must be the first input. |
 
 ## Layout and model dialect
 
-Coordinates are normalized `[left, top, width, height]` measured from the top left. z increases toward the viewer. Tie values represent the same approximate depth. A non-panel region can use `within` to name its panel and must fit inside it. Put the exact spelling, line breaks, and punctuation in `text` on lettering entries. Set `align` to `left`, `center` or `right` to express alignment. The preview centers text by default and shows scale and placement using a generic serif. Describe desired coverage or layering in prose too. A rectangle shows an extent, while the brief explains the silhouette.
+Coordinates are normalized `[left, top, width, height]` measured from the top left. z increases toward the viewer. Tie values represent the same approximate depth. A non-panel region can use `within` to name its panel and must fit inside it. Put the exact spelling, line breaks, and punctuation in `text` on lettering entries. Set `align` to `left`, `center` or `right` to express alignment. The preview centers text by default and shows scale and placement using a generic serif. Describe desired coverage or layering in prose too. A rectangle shows an extent, while the brief explains the silhouette. Optional `guide` fields draw flat color regions for the [placement attachment](placement.md).
 
 Run `layout` and inspect the preview. The optional source overlay should share the same aspect ratio as the draft. Cross-check each text region and visible intersection. In the compiled prompt, GPT Image receives natural-language descriptions and percentages. Providers can return dimensions that differ from the design canvas. The API compiler requests an exact GPT Image 2 size when supported and uses automatic sizing otherwise. MOSS centered coordinates, its 16px placement grid, model-specific flags and tag rules are outside this contract.
 

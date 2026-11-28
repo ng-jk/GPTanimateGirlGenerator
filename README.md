@@ -20,7 +20,7 @@ node scripts/craft.mjs layout examples/two-panel.json --out layout.png
 node scripts/craft.mjs --help
 ```
 
-For a reference-led prompt, copy [the cover draft](skills/gpt-image-prompt-craft/examples/manga-cover.json) and set its reference path to the cropped source image. Use `probe` and `crop` to inspect it, and `board` to assemble close-up references for the generated painting. Use `verify` and `review` after rendering, then `apply` to revise a single measured decision. The compiler supports ChatGPT text, a Codex imagegen payload, and an Image API request manifest. Exact text and bounded composition are optional draft fields. [Draft contract](skills/gpt-image-prompt-craft/references/draft.md) · [Visual review](skills/gpt-image-prompt-craft/references/review.md) · [OpenAI Image API guide](https://developers.openai.com/api/docs/guides/image-generation)
+For a reference-led prompt, copy [the cover draft](skills/gpt-image-prompt-craft/examples/manga-cover.json) and set its reference path to the cropped source image. Use `probe` and `crop` to inspect it, `board` for close-up paint references, and `plate` for a flat guide to subject shapes and overlaps. Use `verify` and `review` after rendering, then `apply` to revise a single measured decision. The compiler supports ChatGPT text, a Codex imagegen payload, and an Image API request manifest. Exact text and bounded composition are optional draft fields. [Draft contract](skills/gpt-image-prompt-craft/references/draft.md) · [Visual review](skills/gpt-image-prompt-craft/references/review.md) · [OpenAI Image API guide](https://developers.openai.com/api/docs/guides/image-generation)
 
 ## Manga cover benchmark
 
