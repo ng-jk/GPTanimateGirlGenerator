@@ -384,14 +384,24 @@ test('placement guide follows authored silhouettes and z order', async (t) => {
       guide: { shape: 'polygon', fill: '#0000ff', points: [[0,0],[1,0],[0,1]] } },
     { id: 'backdrop', kind: 'background', box: [0, 0, 1, 1], z: 1, description: 'red field',
       guide: { fill: '#ff0000' } },
+    { id: 'path', kind: 'object', box: [0, 0, 1, 1], z: 3, description: 'yellow open path',
+      guide: { shape: 'polyline', fill: '#ffff00', strokeWidth: .04, points: [[.1,.6],[.75,.6],[.75,.85]] } },
   ];
   await writeFile(source, JSON.stringify(draft));
   const result = cli('plate', source, '--out', output);
   assert.equal(result.status, 0, result.stderr);
   const a = await sharp(output).extract({ left: 25, top: 25, width: 1, height: 1 }).removeAlpha().raw().toBuffer();
   const b = await sharp(output).extract({ left: 175, top: 275, width: 1, height: 1 }).removeAlpha().raw().toBuffer();
+  const line = await sharp(output).extract({ left: 100, top: 180, width: 1, height: 1 }).removeAlpha().raw().toBuffer();
+  const open = await sharp(output).extract({ left: 80, top: 215, width: 1, height: 1 }).removeAlpha().raw().toBuffer();
   assert.deepEqual([...a], [0, 0, 255]);
   assert.deepEqual([...b], [255, 0, 0]);
+  assert.deepEqual([...line], [255, 255, 0]);
+  assert.deepEqual([...open], [255, 0, 0]);
   draft.layout[0].guide.points[0] = [-.1, 0];
+  draft.layout[2].guide.strokeWidth = 0;
+  draft.layout[2].guide.points = [[.1, .6]];
   assert.ok(lint(draft).some(({ path }) => path === 'layout.0.guide.points'));
+  assert.ok(lint(draft).some(({ path }) => path === 'layout.2.guide.strokeWidth'));
+  assert.ok(lint(draft).some(({ path }) => path === 'layout.2.guide.points'));
 });

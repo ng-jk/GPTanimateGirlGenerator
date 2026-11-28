@@ -1,0 +1,594 @@
+{
+  "mode": "edit",
+  "brief": "Redraw the figure placement on one finished original Flare manga jacket in a tall narrow 944:1648 composition. Move the same original instrument maker toward a large staggered diagonal in air. Keep the separate crest, title, badge and publisher identity.",
+  "focal": "The slightly tilted blue-haired face high on the right beneath a compact translucent pink lens",
+  "canvas": {
+    "width": 944,
+    "height": 1648
+  },
+  "decisions": {
+    "moment": "The same adult instrument maker twists in midair. Her upper-left pale palm stands open near the top, while the other turns up at the right edge and its outer fingers leave the trim. Two dark-clad legs bend back at different angles, with the nearer knee passing through the lower edge and the other bent shin returning at left.",
+    "values": "Large indigo figure and black title on white. At thumbnail size the upper face, pink lens and pale angled gloves lead. A broken charcoal diagonal extends down-left. White returns in several narrow channels along the torso and between the knees.",
+    "light": "A restrained rosy falloff from the lens is strongest across the blue crown and cuff near the upper right. Cool opaque blues and violet-gray describe the rolled fabric planes. The robe remains predominantly cool charcoal and deep blue.",
+    "space": "Tight portrait trim presses into the right glove, lower left bent shin and forward lower knee. Head spans about half the width, high on the right. Torso diagonally tapers left so the shoulders do not square up like a crouch. A near silver loop passes behind the legs then through a white channel near the lower-right credits. A lighter loop passes behind the elbows and vanishes at the torso silhouette.",
+    "color": "White paper, near-black serif, cool blue hair, soft pink lens, deep blue-violet uniform, red binding, small gold fittings and cool blue-silver chain.",
+    "material": "Draw coherent cylindrical chain links with changing orientations. Cloth uses several irregular opaque planes, harder fold edges and small flat reflections. The pink apparatus remains a soft translucent lens with a pale core and compact halo.",
+    "finish": "Hand-colored manga finish with strong contact ink, tapered interior lines, dark textile masses and subdued rim light. Keep the serif masthead behind the near hand and hair, badge partly reaching the right trim, and the existing Japanese credits and imprint clear."
+  },
+  "references": [
+    {
+      "id": "artwork",
+      "file": "../reference-inputs/rings-soft-diffusion.png",
+      "role": "target",
+      "use": "Existing original Flare jacket. Keep the adult heroine's face design, editorial strings, and painted visual identity while changing the geometry below."
+    },
+    {
+      "id": "placement",
+      "file": "../reference-inputs/rings-trim-gesture.png",
+      "role": "layout",
+      "use": "Authored silhouette and gesture plate. Blocks and open lines show trim contacts, relative masses and flow. They are placement marks for finished illustration."
+    }
+  ],
+  "preserve": [
+    "The original face design, compact blue side locks, chest pins and outfit identity",
+    "The translucent rose lens and its quiet glow",
+    "The original lowercase flare, exact Japanese lettering, number 7 and GATEWARD COMICS"
+  ],
+  "change": [
+    "The scale and diagonal of the full figure within the trim",
+    "The two different leg bends and tighter edge crop",
+    "A broken upper and lower chain route with interrupted white gaps",
+    "The badge location at the right trim"
+  ],
+  "exclude": [
+    "A centered symmetric crouch",
+    "An unbroken cape expanse",
+    "A glossy carved metal compass"
+  ],
+  "layout": [
+    {
+      "id": "high-far-chain",
+      "kind": "object",
+      "box": [
+        0,
+        0.45485,
+        1,
+        0.1853
+      ],
+      "z": 0,
+      "description": "Far loose path from left shoulder into right white opening behind body.",
+      "guide": {
+        "shape": "polyline",
+        "fill": "#8D9CB2",
+        "strokeWidth": 0.070157,
+        "points": [
+          [
+            0,
+            0.135726
+          ],
+          [
+            0.105,
+            0.038586
+          ],
+          [
+            0.22,
+            0.162709
+          ],
+          [
+            0.4,
+            0.351592
+          ],
+          [
+            0.62,
+            0.729358
+          ],
+          [
+            0.77,
+            0.961414
+          ],
+          [
+            0.92,
+            0.837291
+          ],
+          [
+            1,
+            0.621425
+          ]
+        ]
+      }
+    },
+    {
+      "id": "low-near-chain",
+      "kind": "object",
+      "box": [
+        0,
+        0.69955,
+        1,
+        0.2659
+      ],
+      "z": 0,
+      "description": "Separated lower return curving under body and through lower-right paper.",
+      "guide": {
+        "shape": "polyline",
+        "fill": "#637A94",
+        "strokeWidth": 0.071455,
+        "points": [
+          [
+            0,
+            0.076909
+          ],
+          [
+            0.12,
+            0.189733
+          ],
+          [
+            0.3,
+            0.471794
+          ],
+          [
+            0.52,
+            0.847875
+          ],
+          [
+            0.73,
+            0.9607
+          ],
+          [
+            0.88,
+            0.829071
+          ],
+          [
+            0.965,
+            0.528206
+          ],
+          [
+            0.99,
+            0.0393
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rear-leg",
+      "kind": "subject",
+      "box": [
+        0,
+        0.58,
+        0.44,
+        0.42
+      ],
+      "z": 2,
+      "description": "Rear raised shin returns beyond the left trim.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#313950",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.318182,
+            0.02381
+          ],
+          [
+            0.5,
+            0.333333
+          ],
+          [
+            0.795455,
+            0.428571
+          ],
+          [
+            1,
+            0.571429
+          ],
+          [
+            0.818182,
+            0.880952
+          ],
+          [
+            0.522727,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0.761905
+          ],
+          [
+            0.25,
+            0.547619
+          ],
+          [
+            0.090909,
+            0.357143
+          ]
+        ]
+      }
+    },
+    {
+      "id": "front-knee",
+      "kind": "subject",
+      "box": [
+        0.22,
+        0.61,
+        0.54,
+        0.39
+      ],
+      "z": 3,
+      "description": "Foreground thigh ends partly outside the bottom trim.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#282C48",
+        "points": [
+          [
+            0.240741,
+            0.102564
+          ],
+          [
+            0.722222,
+            0
+          ],
+          [
+            1,
+            0.282051
+          ],
+          [
+            0.907407,
+            0.564103
+          ],
+          [
+            0.592593,
+            1
+          ],
+          [
+            0.055556,
+            1
+          ],
+          [
+            0,
+            0.794872
+          ],
+          [
+            0.12037,
+            0.487179
+          ]
+        ]
+      }
+    },
+    {
+      "id": "body",
+      "kind": "subject",
+      "box": [
+        0.28,
+        0.365,
+        0.64,
+        0.44
+      ],
+      "z": 4,
+      "description": "Upper torso presses right and tapers diagonally down-left.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#34476E",
+        "points": [
+          [
+            0.195313,
+            0.113636
+          ],
+          [
+            0.53125,
+            0
+          ],
+          [
+            0.859375,
+            0.095455
+          ],
+          [
+            1,
+            0.329545
+          ],
+          [
+            0.78125,
+            0.618182
+          ],
+          [
+            0.453125,
+            0.761364
+          ],
+          [
+            0.328125,
+            1
+          ],
+          [
+            0,
+            0.943182
+          ],
+          [
+            0.03125,
+            0.715909
+          ],
+          [
+            0.015625,
+            0.488636
+          ]
+        ]
+      }
+    },
+    {
+      "id": "high-sleeve",
+      "kind": "subject",
+      "box": [
+        0,
+        0.252,
+        0.435,
+        0.278
+      ],
+      "z": 5,
+      "description": "Upper-left sleeve joins the lifted glove at a diagonal.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#34486F",
+        "points": [
+          [
+            0,
+            0.42446
+          ],
+          [
+            0.262069,
+            0.136691
+          ],
+          [
+            0.452874,
+            0
+          ],
+          [
+            0.62069,
+            0.082734
+          ],
+          [
+            0.54023,
+            0.356115
+          ],
+          [
+            0.712644,
+            0.496403
+          ],
+          [
+            1,
+            0.604317
+          ],
+          [
+            0.767816,
+            1
+          ],
+          [
+            0.374713,
+            0.899281
+          ],
+          [
+            0,
+            0.730216
+          ]
+        ]
+      }
+    },
+    {
+      "id": "side-sleeve",
+      "kind": "subject",
+      "box": [
+        0.8,
+        0.34,
+        0.2,
+        0.28
+      ],
+      "z": 5,
+      "description": "Far sleeve and raised cuff meet the right edge.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#354566",
+        "points": [
+          [
+            0.29,
+            0.107143
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.45,
+            0.996429
+          ],
+          [
+            0,
+            0.757143
+          ],
+          [
+            0.2,
+            0.4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hair",
+      "kind": "subject",
+      "box": [
+        0.318,
+        0.209,
+        0.56,
+        0.272
+      ],
+      "z": 6,
+      "description": "Large tilted blue hair mass at center right.",
+      "guide": {
+        "shape": "ellipse",
+        "fill": "#7099C6"
+      }
+    },
+    {
+      "id": "face",
+      "kind": "subject",
+      "box": [
+        0.447,
+        0.304,
+        0.375,
+        0.173
+      ],
+      "z": 7,
+      "description": "Motif-bearing face below the lens.",
+      "guide": {
+        "shape": "ellipse",
+        "fill": "#F1C5B6"
+      }
+    },
+    {
+      "id": "upper-glove",
+      "kind": "subject",
+      "box": [
+        0.107,
+        0.052,
+        0.226,
+        0.258
+      ],
+      "z": 8,
+      "description": "Splayed upper-left hand reaches almost to the upper margin.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#D6E8F9",
+        "points": [
+          [
+            0,
+            0.926357
+          ],
+          [
+            0.079646,
+            0.651163
+          ],
+          [
+            0.128319,
+            0.251938
+          ],
+          [
+            0.30531,
+            0.046512
+          ],
+          [
+            0.393805,
+            0.484496
+          ],
+          [
+            0.482301,
+            0
+          ],
+          [
+            0.623894,
+            0.050388
+          ],
+          [
+            0.637168,
+            0.434109
+          ],
+          [
+            0.752212,
+            0.155039
+          ],
+          [
+            0.880531,
+            0.25969
+          ],
+          [
+            0.721239,
+            0.569767
+          ],
+          [
+            0.867257,
+            0.449612
+          ],
+          [
+            1,
+            0.573643
+          ],
+          [
+            0.707965,
+            0.864341
+          ],
+          [
+            0.517699,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "edge-glove",
+      "kind": "subject",
+      "box": [
+        0.869,
+        0.251,
+        0.131,
+        0.16
+      ],
+      "z": 8,
+      "description": "Right hand angles up with outer fingers cropped.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#D6E8F9",
+        "points": [
+          [
+            0,
+            0.80625
+          ],
+          [
+            0.091603,
+            0.5375
+          ],
+          [
+            0.442748,
+            0.3
+          ],
+          [
+            0.770992,
+            0.15625
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.74375
+          ],
+          [
+            0.496183,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rose-lens",
+      "kind": "object",
+      "box": [
+        0.52,
+        0.072,
+        0.31,
+        0.16
+      ],
+      "z": 9,
+      "description": "Short soft pink focal shape and halo between palms.",
+      "guide": {
+        "shape": "ellipse",
+        "fill": "#DD85A8"
+      }
+    }
+  ]
+}

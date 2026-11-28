@@ -402,8 +402,13 @@ function guideMark(layer, p) {
     return '<ellipse cx="' + (p.left + p.width / 2) + '" cy="' + (p.top + p.height / 2) +
       '" rx="' + (p.width / 2) + '" ry="' + (p.height / 2) + '" fill="' + fill + '"/>';
   }
-  if (layer.guide.shape === 'polygon') {
+  if (layer.guide.shape === 'polygon' || layer.guide.shape === 'polyline') {
     const points = layer.guide.points.map(([x, y]) => (p.left + x * p.width) + ',' + (p.top + y * p.height)).join(' ');
+    if (layer.guide.shape === 'polyline') {
+      const width = layer.guide.strokeWidth * Math.min(p.width, p.height);
+      return '<polyline points="' + points + '" fill="none" stroke="' + fill + '" stroke-width="' +
+        width + '" stroke-linecap="round" stroke-linejoin="round"/>';
+    }
     return '<polygon points="' + points + '" fill="' + fill + '"/>';
   }
   return '<rect x="' + p.left + '" y="' + p.top + '" width="' + p.width +

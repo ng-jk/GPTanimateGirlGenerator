@@ -244,6 +244,16 @@ The follow-up packs used the toolkit's `blind` command to randomize candidate le
 
 The selected final sleeve earned 76 and 79 for style and 90 and 91 for illustration. The selected throne earned 78 and 86 for style and 91 and 93 for illustration. The softer compass ranked first in all three direct comparisons at 83–84 for style and received 86, 89 and 91 for illustration. The earlier compass remains in the shortlist. The ledger includes 190 generated trials and 201 blind rechecks. [Trial ledger](trials.json)
 
+## Open gesture paths and edge crops
+
+Two compass comparisons tested the same compiled brief with and without a placement attachment. The guide used open paths for two chain routes and flat silhouettes for the diagonal figure. With full-page bounds in the prompt, its style score was 80 against 78 for prose alone. With tighter bounds, it scored 81 against 78. The guided layouts better placed the rear boot, raised glove and edge-cropped seal. Both guided finishes remained below 90 for illustration in their initial reviews. [Compass guide](drafts/rings-trim-gesture-pair.json) · [Tighter compass bounds](drafts/rings-trim-tight-bounds.json)
+
+Both leap comparisons also favored the guide over the matching prose by one to three style points. The selected control still led both groups because it filled more of the lower page with cobalt folds. Both revised skirts left more open space around the boots. [Leap guide](drafts/leap-skirt-gesture-pair.json) · [Tighter leap bounds](drafts/leap-skirt-tight-bounds.json)
+
+The compass repaint improved illustration from 88 to 91 in its matched review, with style moving from 81 to 79. The smoother waist and sleeve paint erased some crease variation. A localized uneven pink glow improved style from 75 to 77 in its matched review, with illustration at 86. The leap repaint diffused the highlights but flattened several folds and scored 79 for style and 87 for illustration. No new cover entered the shortlist. [Trial ledger](trials.json)
+
+The built-in renders from the eight layout trials came back at 989 × 1591 or 988 × 1591 even though the draft requested 944 × 1648. The compass narrowed by about 12% from its starting aspect ratio, and the leap widened by about 8%. The three local finish passes preserved their input dimensions. The glow edit changed 3.34% of sampled pixels outside its planned region. The ledger now contains 201 generated trials and 211 blind rechecks. [Exact prompts](gesture-path-experiments.json) · [Canvas and detail measurements](gesture-path-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

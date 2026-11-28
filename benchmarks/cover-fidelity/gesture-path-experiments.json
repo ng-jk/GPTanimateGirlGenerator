@@ -1,0 +1,236 @@
+{
+  "tool": "Codex built-in GPT Image",
+  "method": "Matched compiled prose and layout-attachment pairs with broad and tight bounds, followed by paint-only and glow-only corrections on generated covers.",
+  "guides": [
+    {
+      "file": "rings-trim-gesture.png",
+      "draft": "drafts/rings-trim-gesture-pair.json",
+      "sha256": "248d66770cd6d09721efba424dfe6294498b18972e82f28510ae04bcae9c9c65"
+    },
+    {
+      "file": "leap-skirt-gesture.png",
+      "draft": "drafts/leap-skirt-gesture-pair.json",
+      "sha256": "a76444b714ed656515066b364fe52d1cec33291a29bb1a2d1183bfccea9676ed"
+    }
+  ],
+  "trials": [
+    {
+      "name": "rings-trim-gesture-prose",
+      "base": "rings-soft-diffusion",
+      "reference": "ref-17",
+      "draft": "drafts/rings-trim-gesture-pair.json",
+      "attachments": [
+        "rings-soft-diffusion.png"
+      ],
+      "bounds": "broad",
+      "mode": "prose",
+      "editRegions": [
+        [
+          0,
+          0.03,
+          1,
+          0.97
+        ]
+      ],
+      "prompt": "Redraw the figure placement on one finished original Flare manga jacket in a tall narrow 944:1648 composition. Move the same original instrument maker toward a large staggered diagonal in air. Keep the separate crest, title, badge and publisher identity.\n\nUse a 944 × 1648 design canvas (width × height).\n\nFocal read: The slightly tilted blue-haired face high on the right beneath a compact translucent pink lens\n\nMoment and subject: The same adult instrument maker twists in midair. Her upper-left pale palm stands open near the top, while the other turns up at the right edge and its outer fingers leave the trim. Two dark-clad legs bend back at different angles, with the nearer knee passing through the lower edge and the other bent shin returning at left.\n\nValue structure: Large indigo figure and black title on white. At thumbnail size the upper face, pink lens and pale angled gloves lead. A broken charcoal diagonal extends down-left. White returns in several narrow channels along the torso and between the knees.\n\nLight and falloff: A restrained rosy falloff from the lens is strongest across the blue crown and cuff near the upper right. Cool opaque blues and violet-gray describe the rolled fabric planes. The robe remains predominantly cool charcoal and deep blue.\n\nFraming and depth: Tight portrait trim presses into the right glove, lower left bent shin and forward lower knee. Head spans about half the width, high on the right. Torso diagonally tapers left so the shoulders do not square up like a crouch. A near silver loop passes behind the legs then through a white channel near the lower-right credits. A lighter loop passes behind the elbows and vanishes at the torso silhouette.\n\nColor roles: White paper, near-black serif, cool blue hair, soft pink lens, deep blue-violet uniform, red binding, small gold fittings and cool blue-silver chain.\n\nSurface behavior: Draw coherent cylindrical chain links with changing orientations. Cloth uses several irregular opaque planes, harder fold edges and small flat reflections. The pink apparatus remains a soft translucent lens with a pale core and compact halo.\n\nDrawing and finish: Hand-colored manga finish with strong contact ink, tapered interior lines, dark textile masses and subdued rim light. Keep the serif masthead behind the near hand and hair, badge partly reaching the right trim, and the existing Japanese credits and imprint clear.\n\nImage inputs in attachment order:\nImage 1 (target): Existing original Flare jacket. Keep the adult heroine's face design, editorial strings, and painted visual identity while changing the geometry below.\n\nComposition from back to front. Positions are approximate shares of the full canvas from its upper-left corner.\nhigh-far-chain — left 0%, top 0%, width 100%, height 100%. Far loose path from left shoulder into right white opening behind body.\nlow-near-chain — left 0%, top 0%, width 100%, height 100%. Separated lower return curving under body and through lower-right paper.\nrear-leg — left 0%, top 0%, width 100%, height 100%. Rear raised shin returns beyond the left trim.\nfront-knee — left 0%, top 0%, width 100%, height 100%. Foreground thigh ends partly outside the bottom trim.\nbody — left 0%, top 0%, width 100%, height 100%. Upper torso presses right and tapers diagonally down-left.\nhigh-sleeve — left 0%, top 0%, width 100%, height 100%. Upper-left sleeve joins the lifted glove at a diagonal.\nside-sleeve — left 0%, top 0%, width 100%, height 100%. Far sleeve and raised cuff meet the right edge.\nhair — left 31.8%, top 20.9%, width 56%, height 27.2%. Large tilted blue hair mass at center right.\nface — left 44.7%, top 30.4%, width 37.5%, height 17.3%. Motif-bearing face below the lens.\nupper-glove — left 0%, top 0%, width 100%, height 100%. Splayed upper-left hand reaches almost to the upper margin.\nedge-glove — left 0%, top 0%, width 100%, height 100%. Right hand angles up with outer fingers cropped.\nrose-lens — left 52%, top 7.2%, width 31%, height 16%. Short soft pink focal shape and halo between palms.\n\nChange only these elements:\n- The scale and diagonal of the full figure within the trim\n- The two different leg bends and tighter edge crop\n- A broken upper and lower chain route with interrupted white gaps\n- The badge location at the right trim\n\nPreserve these elements:\n- The original face design, compact blue side locks, chest pins and outfit identity\n- The translucent rose lens and its quiet glow\n- The original lowercase flare, exact Japanese lettering, number 7 and GATEWARD COMICS\n\nKeep the image free of A centered symmetric crouch, An unbroken cape expanse, A glossy carved metal compass."
+    },
+    {
+      "name": "rings-trim-gesture-guided",
+      "base": "rings-soft-diffusion",
+      "reference": "ref-17",
+      "draft": "drafts/rings-trim-gesture-pair.json",
+      "attachments": [
+        "rings-soft-diffusion.png",
+        "rings-trim-gesture.png"
+      ],
+      "bounds": "broad",
+      "mode": "layout-attachment",
+      "editRegions": [
+        [
+          0,
+          0.03,
+          1,
+          0.97
+        ]
+      ],
+      "prompt": "Redraw the figure placement on one finished original Flare manga jacket in a tall narrow 944:1648 composition. Move the same original instrument maker toward a large staggered diagonal in air. Keep the separate crest, title, badge and publisher identity.\n\nUse a 944 × 1648 design canvas (width × height).\n\nFocal read: The slightly tilted blue-haired face high on the right beneath a compact translucent pink lens\n\nMoment and subject: The same adult instrument maker twists in midair. Her upper-left pale palm stands open near the top, while the other turns up at the right edge and its outer fingers leave the trim. Two dark-clad legs bend back at different angles, with the nearer knee passing through the lower edge and the other bent shin returning at left.\n\nValue structure: Large indigo figure and black title on white. At thumbnail size the upper face, pink lens and pale angled gloves lead. A broken charcoal diagonal extends down-left. White returns in several narrow channels along the torso and between the knees.\n\nLight and falloff: A restrained rosy falloff from the lens is strongest across the blue crown and cuff near the upper right. Cool opaque blues and violet-gray describe the rolled fabric planes. The robe remains predominantly cool charcoal and deep blue.\n\nFraming and depth: Tight portrait trim presses into the right glove, lower left bent shin and forward lower knee. Head spans about half the width, high on the right. Torso diagonally tapers left so the shoulders do not square up like a crouch. A near silver loop passes behind the legs then through a white channel near the lower-right credits. A lighter loop passes behind the elbows and vanishes at the torso silhouette.\n\nColor roles: White paper, near-black serif, cool blue hair, soft pink lens, deep blue-violet uniform, red binding, small gold fittings and cool blue-silver chain.\n\nSurface behavior: Draw coherent cylindrical chain links with changing orientations. Cloth uses several irregular opaque planes, harder fold edges and small flat reflections. The pink apparatus remains a soft translucent lens with a pale core and compact halo.\n\nDrawing and finish: Hand-colored manga finish with strong contact ink, tapered interior lines, dark textile masses and subdued rim light. Keep the serif masthead behind the near hand and hair, badge partly reaching the right trim, and the existing Japanese credits and imprint clear.\n\nImage inputs in attachment order:\nImage 1 (target): Existing original Flare jacket. Keep the adult heroine's face design, editorial strings, and painted visual identity while changing the geometry below.\nImage 2 (layout): Authored silhouette and gesture plate. Blocks and open lines show trim contacts, relative masses and flow. They are placement marks for finished illustration.\n\nComposition from back to front. Positions are approximate shares of the full canvas from its upper-left corner.\nhigh-far-chain — left 0%, top 0%, width 100%, height 100%. Far loose path from left shoulder into right white opening behind body.\nlow-near-chain — left 0%, top 0%, width 100%, height 100%. Separated lower return curving under body and through lower-right paper.\nrear-leg — left 0%, top 0%, width 100%, height 100%. Rear raised shin returns beyond the left trim.\nfront-knee — left 0%, top 0%, width 100%, height 100%. Foreground thigh ends partly outside the bottom trim.\nbody — left 0%, top 0%, width 100%, height 100%. Upper torso presses right and tapers diagonally down-left.\nhigh-sleeve — left 0%, top 0%, width 100%, height 100%. Upper-left sleeve joins the lifted glove at a diagonal.\nside-sleeve — left 0%, top 0%, width 100%, height 100%. Far sleeve and raised cuff meet the right edge.\nhair — left 31.8%, top 20.9%, width 56%, height 27.2%. Large tilted blue hair mass at center right.\nface — left 44.7%, top 30.4%, width 37.5%, height 17.3%. Motif-bearing face below the lens.\nupper-glove — left 0%, top 0%, width 100%, height 100%. Splayed upper-left hand reaches almost to the upper margin.\nedge-glove — left 0%, top 0%, width 100%, height 100%. Right hand angles up with outer fingers cropped.\nrose-lens — left 52%, top 7.2%, width 31%, height 16%. Short soft pink focal shape and halo between palms.\n\nChange only these elements:\n- The scale and diagonal of the full figure within the trim\n- The two different leg bends and tighter edge crop\n- A broken upper and lower chain route with interrupted white gaps\n- The badge location at the right trim\n\nPreserve these elements:\n- The original face design, compact blue side locks, chest pins and outfit identity\n- The translucent rose lens and its quiet glow\n- The original lowercase flare, exact Japanese lettering, number 7 and GATEWARD COMICS\n\nKeep the image free of A centered symmetric crouch, An unbroken cape expanse, A glossy carved metal compass."
+    },
+    {
+      "name": "leap-skirt-gesture-prose",
+      "base": "leap-splayed-gesture-guide",
+      "reference": "ref-21",
+      "draft": "drafts/leap-skirt-gesture-pair.json",
+      "attachments": [
+        "leap-splayed-gesture-guide.png"
+      ],
+      "bounds": "broad",
+      "mode": "prose",
+      "editRegions": [
+        [
+          0,
+          0.47,
+          1,
+          0.53
+        ]
+      ],
+      "prompt": "Redraw the lower silhouette of one finished original Flare manga jacket. Preserve the exuberant adult acrobat's slanted face and two-arm gesture. Change her skirt into a compact tailored shape with large rim folds and two distinct cropped bent boots.\n\nUse a 944 × 1648 design canvas (width × height).\n\nFocal read: The joyful face, crossed pale sleeve and near directing glove form one clear action\n\nMoment and subject: The adult acrobat is airborne with her lifted arm leaving the top edge. In front of her upper chest, the other arm reaches right and the gloved hand shows two distinct leading fingers. Her body twists into two different leg bends. The rear boot rises at the left edge. The nearer boot angles down-right from behind the skirt and exits at the lower right.\n\nValue structure: Near-black title on white. One compact deep cobalt body mass leads into broad skirt shadow planes. Low pink and periwinkle paper accents occur only near the two cropped legs. Brightest small structural blue-white accents sit at the crossing sleeve and cuff.\n\nLight and falloff: Show a warm reflected face and opaque blue-white patches on the crossed sleeve. Two shorter blue patches land on curved skirt folds. Keep the center skirt panel darker and glaze a thin cool reflection on the outside hem.\n\nFraming and depth: Torso diamond below the face, ending at mid-page. Lower silhouette starts as an outward turn at the left hip and a raised curved sweep over the right thigh. Shape the skirt as a compact bell with truncated edges. A white wedge between the left boot and the skirt separates them. Bring the original credit stack onto the right skirt plane at a readable scale with a fine pale ink edge. Preserve the low-left publisher and left number badge.\n\nColor roles: White paper, black letter field, cobalt indigo coat and skirt, controlled warm red edging, yellow-gold hardware, off-white glove and pale blue stripe.\n\nSurface behavior: Each large skirt fold has a flatter body, one bounded opaque blue patch and one line stopping inside a shadow. Two deep overlapping folds exist near the edges. Give the skirt one long red-edged asymmetric center panel. Paint boot leather in fewer smaller facets than the skirt.\n\nDrawing and finish: Crisp expressive manga ink with varying line thickness, quietly painted shadow planes, and large clean edges. Existing arm and face stay recognizable, and all exact lettering survives.\n\nImage inputs in attachment order:\nImage 1 (target): Existing original Flare jacket. Keep the adult heroine's face design, editorial strings, and painted visual identity while changing the geometry below.\n\nComposition from back to front. Positions are approximate shares of the full canvas from its upper-left corner.\nleft-boot — left 0%, top 0%, width 100%, height 100%. Bent rear boot peeks at left with a white channel above the skirt.\ndownward-boot — left 0%, top 0%, width 100%, height 100%. Near leg drops right and is cropped by the lower trim.\nskirt-outer — left 0%, top 0%, width 100%, height 100%. Compact upper bell skirt with large left and right turned edges.\ncenter-skirt — left 0%, top 0%, width 100%, height 100%. Dark central panel tapers and changes direction near the bottom.\nred-panel-turn — left 0%, top 0%, width 100%, height 100%. Route for a broken accent along two portions of the main panel edge.\nsleeve-gesture — left 0%, top 0%, width 100%, height 100%. Crossed arm's blue-white direction from left shoulder to right wrist.\nface-anchor — left 14.5%, top 14%, width 34%, height 22%. Large face preserving its original expression.\n\nChange only these elements:\n- Replace the swaying wide skirt with a compact dark fold structure and a knee under each side\n- Both bent boots show at opposite edges, with air above the rear one\n- Move the existing credits to the right skirt plane and preserve clean letters\n\nPreserve these elements:\n- Her adult face, lifted arm, crossed sleeve and current directional gesture\n- The original lowercase flare, exact Japanese type, gold number 5 and GATEWARD COMICS\n- The current indigo, red and yellow-gold palette\n\nKeep the image free of A single large reflective fan, Extra gold accessories, An added foreground hand."
+    },
+    {
+      "name": "leap-skirt-gesture-guided",
+      "base": "leap-splayed-gesture-guide",
+      "reference": "ref-21",
+      "draft": "drafts/leap-skirt-gesture-pair.json",
+      "attachments": [
+        "leap-splayed-gesture-guide.png",
+        "leap-skirt-gesture.png"
+      ],
+      "bounds": "broad",
+      "mode": "layout-attachment",
+      "editRegions": [
+        [
+          0,
+          0.47,
+          1,
+          0.53
+        ]
+      ],
+      "prompt": "Redraw the lower silhouette of one finished original Flare manga jacket. Preserve the exuberant adult acrobat's slanted face and two-arm gesture. Change her skirt into a compact tailored shape with large rim folds and two distinct cropped bent boots.\n\nUse a 944 × 1648 design canvas (width × height).\n\nFocal read: The joyful face, crossed pale sleeve and near directing glove form one clear action\n\nMoment and subject: The adult acrobat is airborne with her lifted arm leaving the top edge. In front of her upper chest, the other arm reaches right and the gloved hand shows two distinct leading fingers. Her body twists into two different leg bends. The rear boot rises at the left edge. The nearer boot angles down-right from behind the skirt and exits at the lower right.\n\nValue structure: Near-black title on white. One compact deep cobalt body mass leads into broad skirt shadow planes. Low pink and periwinkle paper accents occur only near the two cropped legs. Brightest small structural blue-white accents sit at the crossing sleeve and cuff.\n\nLight and falloff: Show a warm reflected face and opaque blue-white patches on the crossed sleeve. Two shorter blue patches land on curved skirt folds. Keep the center skirt panel darker and glaze a thin cool reflection on the outside hem.\n\nFraming and depth: Torso diamond below the face, ending at mid-page. Lower silhouette starts as an outward turn at the left hip and a raised curved sweep over the right thigh. Shape the skirt as a compact bell with truncated edges. A white wedge between the left boot and the skirt separates them. Bring the original credit stack onto the right skirt plane at a readable scale with a fine pale ink edge. Preserve the low-left publisher and left number badge.\n\nColor roles: White paper, black letter field, cobalt indigo coat and skirt, controlled warm red edging, yellow-gold hardware, off-white glove and pale blue stripe.\n\nSurface behavior: Each large skirt fold has a flatter body, one bounded opaque blue patch and one line stopping inside a shadow. Two deep overlapping folds exist near the edges. Give the skirt one long red-edged asymmetric center panel. Paint boot leather in fewer smaller facets than the skirt.\n\nDrawing and finish: Crisp expressive manga ink with varying line thickness, quietly painted shadow planes, and large clean edges. Existing arm and face stay recognizable, and all exact lettering survives.\n\nImage inputs in attachment order:\nImage 1 (target): Existing original Flare jacket. Keep the adult heroine's face design, editorial strings, and painted visual identity while changing the geometry below.\nImage 2 (layout): Authored silhouette and gesture plate. Blocks and open lines show trim contacts, relative masses and flow. They are placement marks for finished illustration.\n\nComposition from back to front. Positions are approximate shares of the full canvas from its upper-left corner.\nleft-boot — left 0%, top 0%, width 100%, height 100%. Bent rear boot peeks at left with a white channel above the skirt.\ndownward-boot — left 0%, top 0%, width 100%, height 100%. Near leg drops right and is cropped by the lower trim.\nskirt-outer — left 0%, top 0%, width 100%, height 100%. Compact upper bell skirt with large left and right turned edges.\ncenter-skirt — left 0%, top 0%, width 100%, height 100%. Dark central panel tapers and changes direction near the bottom.\nred-panel-turn — left 0%, top 0%, width 100%, height 100%. Route for a broken accent along two portions of the main panel edge.\nsleeve-gesture — left 0%, top 0%, width 100%, height 100%. Crossed arm's blue-white direction from left shoulder to right wrist.\nface-anchor — left 14.5%, top 14%, width 34%, height 22%. Large face preserving its original expression.\n\nChange only these elements:\n- Replace the swaying wide skirt with a compact dark fold structure and a knee under each side\n- Both bent boots show at opposite edges, with air above the rear one\n- Move the existing credits to the right skirt plane and preserve clean letters\n\nPreserve these elements:\n- Her adult face, lifted arm, crossed sleeve and current directional gesture\n- The original lowercase flare, exact Japanese type, gold number 5 and GATEWARD COMICS\n- The current indigo, red and yellow-gold palette\n\nKeep the image free of A single large reflective fan, Extra gold accessories, An added foreground hand."
+    },
+    {
+      "name": "rings-trim-tight-bounds-prose",
+      "base": "rings-soft-diffusion",
+      "reference": "ref-17",
+      "draft": "drafts/rings-trim-tight-bounds.json",
+      "attachments": [
+        "rings-soft-diffusion.png"
+      ],
+      "bounds": "tight",
+      "mode": "prose",
+      "editRegions": [
+        [
+          0,
+          0.03,
+          1,
+          0.97
+        ]
+      ],
+      "prompt": "Redraw the figure placement on one finished original Flare manga jacket in a tall narrow 944:1648 composition. Move the same original instrument maker toward a large staggered diagonal in air. Keep the separate crest, title, badge and publisher identity.\n\nUse a 944 × 1648 design canvas (width × height).\n\nFocal read: The slightly tilted blue-haired face high on the right beneath a compact translucent pink lens\n\nMoment and subject: The same adult instrument maker twists in midair. Her upper-left pale palm stands open near the top, while the other turns up at the right edge and its outer fingers leave the trim. Two dark-clad legs bend back at different angles, with the nearer knee passing through the lower edge and the other bent shin returning at left.\n\nValue structure: Large indigo figure and black title on white. At thumbnail size the upper face, pink lens and pale angled gloves lead. A broken charcoal diagonal extends down-left. White returns in several narrow channels along the torso and between the knees.\n\nLight and falloff: A restrained rosy falloff from the lens is strongest across the blue crown and cuff near the upper right. Cool opaque blues and violet-gray describe the rolled fabric planes. The robe remains predominantly cool charcoal and deep blue.\n\nFraming and depth: Tight portrait trim presses into the right glove, lower left bent shin and forward lower knee. Head spans about half the width, high on the right. Torso diagonally tapers left so the shoulders do not square up like a crouch. A near silver loop passes behind the legs then through a white channel near the lower-right credits. A lighter loop passes behind the elbows and vanishes at the torso silhouette.\n\nColor roles: White paper, near-black serif, cool blue hair, soft pink lens, deep blue-violet uniform, red binding, small gold fittings and cool blue-silver chain.\n\nSurface behavior: Draw coherent cylindrical chain links with changing orientations. Cloth uses several irregular opaque planes, harder fold edges and small flat reflections. The pink apparatus remains a soft translucent lens with a pale core and compact halo.\n\nDrawing and finish: Hand-colored manga finish with strong contact ink, tapered interior lines, dark textile masses and subdued rim light. Keep the serif masthead behind the near hand and hair, badge partly reaching the right trim, and the existing Japanese credits and imprint clear.\n\nImage inputs in attachment order:\nImage 1 (target): Existing original Flare jacket. Keep the adult heroine's face design, editorial strings, and painted visual identity while changing the geometry below.\n\nComposition from back to front. Positions are approximate shares of the full canvas from its upper-left corner.\nhigh-far-chain — left 0%, top 45.485%, width 100%, height 18.53%. Far loose path from left shoulder into right white opening behind body.\nlow-near-chain — left 0%, top 69.955%, width 100%, height 26.59%. Separated lower return curving under body and through lower-right paper.\nrear-leg — left 0%, top 58%, width 44%, height 42%. Rear raised shin returns beyond the left trim.\nfront-knee — left 22%, top 61%, width 54%, height 39%. Foreground thigh ends partly outside the bottom trim.\nbody — left 28%, top 36.5%, width 64%, height 44%. Upper torso presses right and tapers diagonally down-left.\nhigh-sleeve — left 0%, top 25.2%, width 43.5%, height 27.8%. Upper-left sleeve joins the lifted glove at a diagonal.\nside-sleeve — left 80%, top 34%, width 20%, height 28%. Far sleeve and raised cuff meet the right edge.\nhair — left 31.8%, top 20.9%, width 56%, height 27.2%. Large tilted blue hair mass at center right.\nface — left 44.7%, top 30.4%, width 37.5%, height 17.3%. Motif-bearing face below the lens.\nupper-glove — left 10.7%, top 5.2%, width 22.6%, height 25.8%. Splayed upper-left hand reaches almost to the upper margin.\nedge-glove — left 86.9%, top 25.1%, width 13.1%, height 16%. Right hand angles up with outer fingers cropped.\nrose-lens — left 52%, top 7.2%, width 31%, height 16%. Short soft pink focal shape and halo between palms.\n\nChange only these elements:\n- The scale and diagonal of the full figure within the trim\n- The two different leg bends and tighter edge crop\n- A broken upper and lower chain route with interrupted white gaps\n- The badge location at the right trim\n\nPreserve these elements:\n- The original face design, compact blue side locks, chest pins and outfit identity\n- The translucent rose lens and its quiet glow\n- The original lowercase flare, exact Japanese lettering, number 7 and GATEWARD COMICS\n\nKeep the image free of A centered symmetric crouch, An unbroken cape expanse, A glossy carved metal compass."
+    },
+    {
+      "name": "rings-trim-tight-bounds-guided",
+      "base": "rings-soft-diffusion",
+      "reference": "ref-17",
+      "draft": "drafts/rings-trim-tight-bounds.json",
+      "attachments": [
+        "rings-soft-diffusion.png",
+        "rings-trim-gesture.png"
+      ],
+      "bounds": "tight",
+      "mode": "layout-attachment",
+      "editRegions": [
+        [
+          0,
+          0.03,
+          1,
+          0.97
+        ]
+      ],
+      "prompt": "Redraw the figure placement on one finished original Flare manga jacket in a tall narrow 944:1648 composition. Move the same original instrument maker toward a large staggered diagonal in air. Keep the separate crest, title, badge and publisher identity.\n\nUse a 944 × 1648 design canvas (width × height).\n\nFocal read: The slightly tilted blue-haired face high on the right beneath a compact translucent pink lens\n\nMoment and subject: The same adult instrument maker twists in midair. Her upper-left pale palm stands open near the top, while the other turns up at the right edge and its outer fingers leave the trim. Two dark-clad legs bend back at different angles, with the nearer knee passing through the lower edge and the other bent shin returning at left.\n\nValue structure: Large indigo figure and black title on white. At thumbnail size the upper face, pink lens and pale angled gloves lead. A broken charcoal diagonal extends down-left. White returns in several narrow channels along the torso and between the knees.\n\nLight and falloff: A restrained rosy falloff from the lens is strongest across the blue crown and cuff near the upper right. Cool opaque blues and violet-gray describe the rolled fabric planes. The robe remains predominantly cool charcoal and deep blue.\n\nFraming and depth: Tight portrait trim presses into the right glove, lower left bent shin and forward lower knee. Head spans about half the width, high on the right. Torso diagonally tapers left so the shoulders do not square up like a crouch. A near silver loop passes behind the legs then through a white channel near the lower-right credits. A lighter loop passes behind the elbows and vanishes at the torso silhouette.\n\nColor roles: White paper, near-black serif, cool blue hair, soft pink lens, deep blue-violet uniform, red binding, small gold fittings and cool blue-silver chain.\n\nSurface behavior: Draw coherent cylindrical chain links with changing orientations. Cloth uses several irregular opaque planes, harder fold edges and small flat reflections. The pink apparatus remains a soft translucent lens with a pale core and compact halo.\n\nDrawing and finish: Hand-colored manga finish with strong contact ink, tapered interior lines, dark textile masses and subdued rim light. Keep the serif masthead behind the near hand and hair, badge partly reaching the right trim, and the existing Japanese credits and imprint clear.\n\nImage inputs in attachment order:\nImage 1 (target): Existing original Flare jacket. Keep the adult heroine's face design, editorial strings, and painted visual identity while changing the geometry below.\nImage 2 (layout): Authored silhouette and gesture plate. Blocks and open lines show trim contacts, relative masses and flow. They are placement marks for finished illustration.\n\nComposition from back to front. Positions are approximate shares of the full canvas from its upper-left corner.\nhigh-far-chain — left 0%, top 45.485%, width 100%, height 18.53%. Far loose path from left shoulder into right white opening behind body.\nlow-near-chain — left 0%, top 69.955%, width 100%, height 26.59%. Separated lower return curving under body and through lower-right paper.\nrear-leg — left 0%, top 58%, width 44%, height 42%. Rear raised shin returns beyond the left trim.\nfront-knee — left 22%, top 61%, width 54%, height 39%. Foreground thigh ends partly outside the bottom trim.\nbody — left 28%, top 36.5%, width 64%, height 44%. Upper torso presses right and tapers diagonally down-left.\nhigh-sleeve — left 0%, top 25.2%, width 43.5%, height 27.8%. Upper-left sleeve joins the lifted glove at a diagonal.\nside-sleeve — left 80%, top 34%, width 20%, height 28%. Far sleeve and raised cuff meet the right edge.\nhair — left 31.8%, top 20.9%, width 56%, height 27.2%. Large tilted blue hair mass at center right.\nface — left 44.7%, top 30.4%, width 37.5%, height 17.3%. Motif-bearing face below the lens.\nupper-glove — left 10.7%, top 5.2%, width 22.6%, height 25.8%. Splayed upper-left hand reaches almost to the upper margin.\nedge-glove — left 86.9%, top 25.1%, width 13.1%, height 16%. Right hand angles up with outer fingers cropped.\nrose-lens — left 52%, top 7.2%, width 31%, height 16%. Short soft pink focal shape and halo between palms.\n\nChange only these elements:\n- The scale and diagonal of the full figure within the trim\n- The two different leg bends and tighter edge crop\n- A broken upper and lower chain route with interrupted white gaps\n- The badge location at the right trim\n\nPreserve these elements:\n- The original face design, compact blue side locks, chest pins and outfit identity\n- The translucent rose lens and its quiet glow\n- The original lowercase flare, exact Japanese lettering, number 7 and GATEWARD COMICS\n\nKeep the image free of A centered symmetric crouch, An unbroken cape expanse, A glossy carved metal compass."
+    },
+    {
+      "name": "leap-skirt-tight-bounds-prose",
+      "base": "leap-splayed-gesture-guide",
+      "reference": "ref-21",
+      "draft": "drafts/leap-skirt-tight-bounds.json",
+      "attachments": [
+        "leap-splayed-gesture-guide.png"
+      ],
+      "bounds": "tight",
+      "mode": "prose",
+      "editRegions": [
+        [
+          0,
+          0.47,
+          1,
+          0.53
+        ]
+      ],
+      "prompt": "Redraw the lower silhouette of one finished original Flare manga jacket. Preserve the exuberant adult acrobat's slanted face and two-arm gesture. Change her skirt into a compact tailored shape with large rim folds and two distinct cropped bent boots.\n\nUse a 944 × 1648 design canvas (width × height).\n\nFocal read: The joyful face, crossed pale sleeve and near directing glove form one clear action\n\nMoment and subject: The adult acrobat is airborne with her lifted arm leaving the top edge. In front of her upper chest, the other arm reaches right and the gloved hand shows two distinct leading fingers. Her body twists into two different leg bends. The rear boot rises at the left edge. The nearer boot angles down-right from behind the skirt and exits at the lower right.\n\nValue structure: Near-black title on white. One compact deep cobalt body mass leads into broad skirt shadow planes. Low pink and periwinkle paper accents occur only near the two cropped legs. Brightest small structural blue-white accents sit at the crossing sleeve and cuff.\n\nLight and falloff: Show a warm reflected face and opaque blue-white patches on the crossed sleeve. Two shorter blue patches land on curved skirt folds. Keep the center skirt panel darker and glaze a thin cool reflection on the outside hem.\n\nFraming and depth: Torso diamond below the face, ending at mid-page. Lower silhouette starts as an outward turn at the left hip and a raised curved sweep over the right thigh. Shape the skirt as a compact bell with truncated edges. A white wedge between the left boot and the skirt separates them. Bring the original credit stack onto the right skirt plane at a readable scale with a fine pale ink edge. Preserve the low-left publisher and left number badge.\n\nColor roles: White paper, black letter field, cobalt indigo coat and skirt, controlled warm red edging, yellow-gold hardware, off-white glove and pale blue stripe.\n\nSurface behavior: Each large skirt fold has a flatter body, one bounded opaque blue patch and one line stopping inside a shadow. Two deep overlapping folds exist near the edges. Give the skirt one long red-edged asymmetric center panel. Paint boot leather in fewer smaller facets than the skirt.\n\nDrawing and finish: Crisp expressive manga ink with varying line thickness, quietly painted shadow planes, and large clean edges. Existing arm and face stay recognizable, and all exact lettering survives.\n\nImage inputs in attachment order:\nImage 1 (target): Existing original Flare jacket. Keep the adult heroine's face design, editorial strings, and painted visual identity while changing the geometry below.\n\nComposition from back to front. Positions are approximate shares of the full canvas from its upper-left corner.\nleft-boot — left 0%, top 57.1%, width 14.2%, height 22.6%. Bent rear boot peeks at left with a white channel above the skirt.\ndownward-boot — left 72.6%, top 74.9%, width 27.4%, height 25.1%. Near leg drops right and is cropped by the lower trim.\nskirt-outer — left 5.6%, top 46.8%, width 94.4%, height 52.9%. Compact upper bell skirt with large left and right turned edges.\ncenter-skirt — left 28.2%, top 53.3%, width 45.1%, height 44.1%. Dark central panel tapers and changes direction near the bottom.\nred-panel-turn — left 30.44%, top 53.34%, width 43.02%, height 45.32%. Route for a broken accent along two portions of the main panel edge.\nsleeve-gesture — left 21.83%, top 27.03%, width 57.84%, height 9.54%. Crossed arm's blue-white direction from left shoulder to right wrist.\nface-anchor — left 14.5%, top 14%, width 34%, height 22%. Large face preserving its original expression.\n\nChange only these elements:\n- Replace the swaying wide skirt with a compact dark fold structure and a knee under each side\n- Both bent boots show at opposite edges, with air above the rear one\n- Move the existing credits to the right skirt plane and preserve clean letters\n\nPreserve these elements:\n- Her adult face, lifted arm, crossed sleeve and current directional gesture\n- The original lowercase flare, exact Japanese type, gold number 5 and GATEWARD COMICS\n- The current indigo, red and yellow-gold palette\n\nKeep the image free of A single large reflective fan, Extra gold accessories, An added foreground hand."
+    },
+    {
+      "name": "leap-skirt-tight-bounds-guided",
+      "base": "leap-splayed-gesture-guide",
+      "reference": "ref-21",
+      "draft": "drafts/leap-skirt-tight-bounds.json",
+      "attachments": [
+        "leap-splayed-gesture-guide.png",
+        "leap-skirt-gesture.png"
+      ],
+      "bounds": "tight",
+      "mode": "layout-attachment",
+      "editRegions": [
+        [
+          0,
+          0.47,
+          1,
+          0.53
+        ]
+      ],
+      "prompt": "Redraw the lower silhouette of one finished original Flare manga jacket. Preserve the exuberant adult acrobat's slanted face and two-arm gesture. Change her skirt into a compact tailored shape with large rim folds and two distinct cropped bent boots.\n\nUse a 944 × 1648 design canvas (width × height).\n\nFocal read: The joyful face, crossed pale sleeve and near directing glove form one clear action\n\nMoment and subject: The adult acrobat is airborne with her lifted arm leaving the top edge. In front of her upper chest, the other arm reaches right and the gloved hand shows two distinct leading fingers. Her body twists into two different leg bends. The rear boot rises at the left edge. The nearer boot angles down-right from behind the skirt and exits at the lower right.\n\nValue structure: Near-black title on white. One compact deep cobalt body mass leads into broad skirt shadow planes. Low pink and periwinkle paper accents occur only near the two cropped legs. Brightest small structural blue-white accents sit at the crossing sleeve and cuff.\n\nLight and falloff: Show a warm reflected face and opaque blue-white patches on the crossed sleeve. Two shorter blue patches land on curved skirt folds. Keep the center skirt panel darker and glaze a thin cool reflection on the outside hem.\n\nFraming and depth: Torso diamond below the face, ending at mid-page. Lower silhouette starts as an outward turn at the left hip and a raised curved sweep over the right thigh. Shape the skirt as a compact bell with truncated edges. A white wedge between the left boot and the skirt separates them. Bring the original credit stack onto the right skirt plane at a readable scale with a fine pale ink edge. Preserve the low-left publisher and left number badge.\n\nColor roles: White paper, black letter field, cobalt indigo coat and skirt, controlled warm red edging, yellow-gold hardware, off-white glove and pale blue stripe.\n\nSurface behavior: Each large skirt fold has a flatter body, one bounded opaque blue patch and one line stopping inside a shadow. Two deep overlapping folds exist near the edges. Give the skirt one long red-edged asymmetric center panel. Paint boot leather in fewer smaller facets than the skirt.\n\nDrawing and finish: Crisp expressive manga ink with varying line thickness, quietly painted shadow planes, and large clean edges. Existing arm and face stay recognizable, and all exact lettering survives.\n\nImage inputs in attachment order:\nImage 1 (target): Existing original Flare jacket. Keep the adult heroine's face design, editorial strings, and painted visual identity while changing the geometry below.\nImage 2 (layout): Authored silhouette and gesture plate. Blocks and open lines show trim contacts, relative masses and flow. They are placement marks for finished illustration.\n\nComposition from back to front. Positions are approximate shares of the full canvas from its upper-left corner.\nleft-boot — left 0%, top 57.1%, width 14.2%, height 22.6%. Bent rear boot peeks at left with a white channel above the skirt.\ndownward-boot — left 72.6%, top 74.9%, width 27.4%, height 25.1%. Near leg drops right and is cropped by the lower trim.\nskirt-outer — left 5.6%, top 46.8%, width 94.4%, height 52.9%. Compact upper bell skirt with large left and right turned edges.\ncenter-skirt — left 28.2%, top 53.3%, width 45.1%, height 44.1%. Dark central panel tapers and changes direction near the bottom.\nred-panel-turn — left 30.44%, top 53.34%, width 43.02%, height 45.32%. Route for a broken accent along two portions of the main panel edge.\nsleeve-gesture — left 21.83%, top 27.03%, width 57.84%, height 9.54%. Crossed arm's blue-white direction from left shoulder to right wrist.\nface-anchor — left 14.5%, top 14%, width 34%, height 22%. Large face preserving its original expression.\n\nChange only these elements:\n- Replace the swaying wide skirt with a compact dark fold structure and a knee under each side\n- Both bent boots show at opposite edges, with air above the rear one\n- Move the existing credits to the right skirt plane and preserve clean letters\n\nPreserve these elements:\n- Her adult face, lifted arm, crossed sleeve and current directional gesture\n- The original lowercase flare, exact Japanese type, gold number 5 and GATEWARD COMICS\n- The current indigo, red and yellow-gold palette\n\nKeep the image free of A single large reflective fan, Extra gold accessories, An added foreground hand."
+    },
+    {
+      "name": "rings-gesture-rounded-paint",
+      "base": "rings-trim-gesture-guided",
+      "reference": "ref-17",
+      "attachments": [
+        "rings-trim-gesture-guided.png"
+      ],
+      "mode": "local-retouch",
+      "editRegions": [
+        [
+          0.025,
+          0.27,
+          0.967,
+          0.66
+        ]
+      ],
+      "prompt": "Retouch the dark indigo cloth on image 1, the original finished Flare manga cover. Keep its current entire portrait trim, same large diagonal figure, face and hair, two cropped gloves, crescent clips, chain orientation, left boot and lower knee, translucent small pink lens, lettering, all outlines and gold and red fittings. Repaint the sleeves, abdomen, skirt and forward knee, preserving every silhouette. Make the base dark charcoal blue with restrained cool slate over the widest turns and subdued violet blue in contact shadows. Replace small interlocking triangles with broad rounded opaque planes. At the elbow use one short curved dark ink crease and a larger hazy blue-gray fold separated by a crisp shadow edge. Paint the left flank and waist with two low-contrast folds tapering back to the red seam. The lower knee has quiet deep slate volume with a bounded sky blue edge. Keep one muted rose bounce on a shoulder facing the lens. Matte-satin hand-colored manga paint, clean anatomy, a few controlled near-hard boundaries and soft transitions inside each large form. Preserve the non-cloth areas of the existing completed cover."
+    },
+    {
+      "name": "leap-skirt-rounded-paint",
+      "base": "leap-splayed-gesture-guide",
+      "reference": "ref-21",
+      "attachments": [
+        "leap-splayed-gesture-guide.png"
+      ],
+      "mode": "local-retouch",
+      "editRegions": [
+        [
+          0,
+          0.52,
+          1,
+          0.48
+        ]
+      ],
+      "prompt": "Retouch only the large blue skirt in image 1, the existing original Flare manga jacket. Preserve the full-bleed silhouette, upper figure, directional pose, gloves, face and hair, white paper, exact tall trim and complete lettering, badge and imprint. Keep the near front hem long and broad. Turn the fast angular cyan slashes and peach streaks on the skirt into three bounded luminous fields of opaque cornflower-to-indigo paint that follow the broad existing curved folds. Keep the middle curve predominantly dark blue-violet. Place one irregular gently rounded reflection on the upper left turn, another cooler short milk-blue patch along a distant fold, and one muted violet reflection at right. The remaining cloth is satin with modest shading and broad uninterrupted colored shapes. Keep a few fine tapering ink marks at fold origins, a sharp overlap where the dark right fold crosses, and original slim red edges. The large red-edged central panel stays navy and connects to the belt. Leave the rest of the cover untouched."
+    },
+    {
+      "name": "rings-gesture-uneven-glow",
+      "base": "rings-trim-tight-bounds-guided",
+      "reference": "ref-17",
+      "attachments": [
+        "rings-trim-tight-bounds-guided.png"
+      ],
+      "mode": "local-retouch",
+      "editRegions": [
+        [
+          0.45,
+          0.08,
+          0.37,
+          0.16
+        ]
+      ],
+      "prompt": "Retouch the pink focal shape above the blue-haired adult on image 1, the original Flare manga cover. Keep its center between the hands, its scale, the cropped diagonal figure, face, outfit, chain, editorial lettering, dark serif masthead and tall trim exactly as they are. Paint the pink form as a smooth softly glowing membrane with an off-center wide pale opening and two smaller unequal deep white-pink interior openings. Let the outer shape swell slightly on the upper left and taper into a small short pointed curve on the lower right, with one suspended droplet beyond the curl. Separate the inside openings using broad darker rose painted channels with varied thickness. Pink translucent material catches pale lilac on one edge. Keep the outer halo softly feathered and small enough to preserve the black masthead's legibility. Clean, bounded hand-colored manga paint with a few selective edges. The surrounding face and hair, chain, cropped badge, gloves, text and complete framing stay unchanged."
+    }
+  ]
+}

@@ -106,17 +106,23 @@ export function lint(draft) {
       const guide = layer.guide;
       const shape = guide?.shape ?? 'rect';
       if (!guide || Array.isArray(guide) || typeof guide !== 'object' || typeof guide.fill !== 'string' || !hexPattern.test(guide.fill) ||
-          !['rect', 'ellipse', 'polygon'].includes(shape) || (layer.kind === 'text' && shape !== 'rect')) {
-        error('layout', prefix + '.guide', 'Give a six-digit fill and a rect, ellipse or polygon for the placement guide.');
-      } else if (shape === 'polygon') {
+          !['rect', 'ellipse', 'polygon', 'polyline'].includes(shape) || (layer.kind === 'text' && shape !== 'rect')) {
+        error('layout', prefix + '.guide', 'Give a six-digit color and a rect, ellipse, polygon or polyline for the placement guide.');
+      } else if (shape === 'polygon' || shape === 'polyline') {
         const points = guide.points;
-        if (!Array.isArray(points) || points.length < 3 || points.length > 120 || points.some((point) =>
+        const minimum = shape === 'polyline' ? 2 : 3;
+        if (!Array.isArray(points) || points.length < minimum || points.length > 120 || points.some((point) =>
           !Array.isArray(point) || point.length !== 2 || !point.every((v) => Number.isFinite(v) && v >= 0 && v <= 1)
         )) {
-          error('layout', prefix + '.guide.points', 'A polygon needs 3–120 [x,y] points normalized within its own region.');
+          error('layout', prefix + '.guide.points', 'A ' + shape + ' needs ' + minimum + '–120 [x,y] points normalized within its own region.');
         }
       } else if (guide.points !== undefined) {
-        error('layout', prefix + '.guide.points', 'Only a polygon can specify points.');
+        error('layout', prefix + '.guide.points', 'Only a polygon or polyline can specify points.');
+      }
+      if (shape === 'polyline' && (!Number.isFinite(guide.strokeWidth) || guide.strokeWidth <= 0 || guide.strokeWidth > .3)) {
+        error('layout', prefix + '.guide.strokeWidth', 'Set polyline width above 0 and at most 0.3 of the region’s shorter edge.');
+      } else if (shape !== 'polyline' && guide?.strokeWidth !== undefined) {
+        error('layout', prefix + '.guide.strokeWidth', 'Only a polyline can specify stroke width.');
       }
     }
   }
