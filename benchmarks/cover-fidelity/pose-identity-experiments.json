@@ -1,0 +1,206 @@
+{
+  "tool": "Codex built-in GPT Image",
+  "method": "For three base covers, compare the same pose correction with prose alone or an identity-only crop from the generated artwork. Three related follow-ups test material or prop corrections. An additional retouch tests an open hand entering the crop. No source artwork was used as a generation attachment.",
+  "trials": [
+    {
+      "name": "duet-higher-attendant",
+      "base": "duet-anchor-redraw",
+      "reference": "ref-18",
+      "editRegions": [
+        [
+          0.035,
+          0.025,
+          0.7,
+          0.63
+        ]
+      ],
+      "prompt": "Image 1 is the only edit target and controls the character and cover. On the existing complete tall manga cover, edit only the standing dark-haired adult attendant at the upper left. The other adult, her face, chair, book and pale diagonal knee, lower trim, issue badge and exactly all original typesetting and Japanese title remain fixed. The standing woman is currently bent a little too low. Pivot her visibly at the hips, lifting the entire torso into a shallower lean and lifting the top of her dark hair to roughly 6% down the page. Her face center should land near x 43%, y 21%, about 11% of page height higher than the seated woman's face, preserving her downward gaze. Adjust the neck and shoulder and arm naturally together. Reduce the head scale very slightly (around ten percent) so the dark uniform length and upper chair read more prominently. Do not just stretch or cut the hair. In the resulting open space, add slender clean white negative space between the two heads and above the existing gold armrest. Preserve the same parted dark navy hair, cool locks, expressive downcast eyes, subtler seams, warm red trim and quiet gold accents. Strong dark graphite contour breaks and lightly brushed hair keep the existing painted style. Keep her original left edge and forearm occlusion below the upper torso. Return the full jacket as one image, with the current lower figure preserved exactly."
+    },
+    {
+      "name": "rings-higher-arc",
+      "base": "rings-board-control",
+      "reference": "ref-17",
+      "editRegions": [
+        [
+          0.17,
+          0,
+          0.67,
+          0.7
+        ],
+        [
+          0.19,
+          0.68,
+          0.81,
+          0.32
+        ]
+      ],
+      "prompt": "Image 1 is the only edit target and controls the character and cover. Edit this finished original cover using its exact type, adult character, cobalt hair, face and gloves. Preserve exact placement of the left lifted open palm and the striking large black masthead, original headline, volume mark, all credits and the imprint. In this outstretched pose, shorten the perspective distance of the bright pink circular compass from the character by moving it to the right by about a fifth of its width and up by half its diameter. It should read near x 56%, y 14% relative to the full image. Keep the compass a single round luminous shape, an irregular bright-pink outer dial, pale peach inner ring and a compact white-pink core. Draw the traveling gesture in her other arm to support it, keeping a visible white strip between her head and the item, so hair and item do not fuse. Keep broad pink bounced light localized at the bright ring, with clear dark cobalt separation on the garment. In the lower half, shorten and compact the big near dark knee just enough that its top starts around 76% page height and the visible teal-blue uniform and red piping can read behind it. Retain the diagonal leaning torso, distinct face and original anatomy. The white paper margins and exact letters remain. Return the whole finished page."
+    },
+    {
+      "name": "profile-weighted-contour",
+      "base": "profile-editorial-weight",
+      "reference": "ref-15",
+      "editRegions": [
+        [
+          0.04,
+          0.015,
+          0.96,
+          0.69
+        ],
+        [
+          0.49,
+          0.48,
+          0.34,
+          0.52
+        ]
+      ],
+      "prompt": "Image 1 is the only edit target and controls the character and cover. Make a controlled pose and silhouette correction on this complete finished tall cover. Edit the upper hair and sleeve of the same original adult book courier. Keep upward profile, exact facial landmarks and expression, dark cap and collar, palette family, low book and white glove, exact lettering, circular issue mark, credits, imprint, lower trim and long body diagonal. Keep the gaze direction and silhouette of the face. Lift the face and cap one small step toward the masthead, about 2–3% of the page height, leaving a narrow paper break. Make the light hair behind her gather into a lower wind-swept wave rather than high flyaways: a tight bend at the nape with a broad airy sand-beige lock extending horizontally toward the left, then a darker softly painted olive-lavender underside and a few irregular outer shapes for motion. Avoid extra individual hairs and maintain a high white paper break. Clarify the arm below the shoulder. One long, soft pale cyan stripe traces the sleeve's clear outside contour down its diagonal, ends at the existing thin coral-red cuff which now follows the entire folded cuff edge, and leaves a dark navy line at the inside sleeve. Use bold dark ink only along the selected silhouette, taper internal strokes at the elbow. Preserve the existing printed and drawn areas elsewhere and return the complete cover."
+    },
+    {
+      "name": "duet-pose-face-crop",
+      "base": "duet-anchor-redraw",
+      "reference": "ref-18",
+      "editRegions": [
+        [
+          0.035,
+          0.025,
+          0.7,
+          0.63
+        ]
+      ],
+      "prompt": "Image 1 is the only edit target and controls the character and cover. Image 2 is an enlargement cut from Image 1 showing the same original character. Use it only to retain facial proportions, iris and immediate ink details during the edit. Keep the face position and scale specified below, and read placement, lettering and the full crop from Image 1. On the existing complete tall manga cover, edit only the standing dark-haired adult attendant at the upper left. The other adult, her face, chair, book and pale diagonal knee, lower trim, issue badge and exactly all original typesetting and Japanese title remain fixed. The standing woman is currently bent a little too low. Pivot her visibly at the hips, lifting the entire torso into a shallower lean and lifting the top of her dark hair to roughly 6% down the page. Her face center should land near x 43%, y 21%, about 11% of page height higher than the seated woman's face, preserving her downward gaze. Adjust the neck and shoulder and arm naturally together. Reduce the head scale very slightly (around ten percent) so the dark uniform length and upper chair read more prominently. Do not just stretch or cut the hair. In the resulting open space, add slender clean white negative space between the two heads and above the existing gold armrest. Preserve the same parted dark navy hair, cool locks, expressive downcast eyes, subtler seams, warm red trim and quiet gold accents. Strong dark graphite contour breaks and lightly brushed hair keep the existing painted style. Keep her original left edge and forearm occlusion below the upper torso. Return the full jacket as one image, with the current lower figure preserved exactly.",
+      "crop": {
+        "source": "duet-anchor-redraw.png",
+        "region": [
+          0.29,
+          0.075,
+          0.39,
+          0.225
+        ],
+        "sha256": "3ad589ae3d2d734847fe2a0a9662ec9d8e840d0565d2a4fa4c6cddf43620073f"
+      }
+    },
+    {
+      "name": "rings-pose-face-crop",
+      "base": "rings-board-control",
+      "reference": "ref-17",
+      "editRegions": [
+        [
+          0.17,
+          0,
+          0.67,
+          0.7
+        ],
+        [
+          0.19,
+          0.68,
+          0.81,
+          0.32
+        ]
+      ],
+      "prompt": "Image 1 is the only edit target and controls the character and cover. Image 2 is an enlargement cut from Image 1 showing the same original character. Use it only to retain facial proportions, iris and immediate ink details during the edit. Keep the face position and scale specified below, and read placement, lettering and the full crop from Image 1. Edit this finished original cover using its exact type, adult character, cobalt hair, face and gloves. Preserve exact placement of the left lifted open palm and the striking large black masthead, original headline, volume mark, all credits and the imprint. In this outstretched pose, shorten the perspective distance of the bright pink circular compass from the character by moving it to the right by about a fifth of its width and up by half its diameter. It should read near x 56%, y 14% relative to the full image. Keep the compass a single round luminous shape, an irregular bright-pink outer dial, pale peach inner ring and a compact white-pink core. Draw the traveling gesture in her other arm to support it, keeping a visible white strip between her head and the item, so hair and item do not fuse. Keep broad pink bounced light localized at the bright ring, with clear dark cobalt separation on the garment. In the lower half, shorten and compact the big near dark knee just enough that its top starts around 76% page height and the visible teal-blue uniform and red piping can read behind it. Retain the diagonal leaning torso, distinct face and original anatomy. The white paper margins and exact letters remain. Return the whole finished page.",
+      "crop": {
+        "source": "rings-board-control.png",
+        "region": [
+          0.43,
+          0.24,
+          0.42,
+          0.32
+        ],
+        "sha256": "59e706852b94b063ffd6146a1023f1a3cdb6eed49952c8657b3017321fe9daaf"
+      }
+    },
+    {
+      "name": "profile-pose-face-crop",
+      "base": "profile-editorial-weight",
+      "reference": "ref-15",
+      "editRegions": [
+        [
+          0.04,
+          0.015,
+          0.96,
+          0.69
+        ],
+        [
+          0.49,
+          0.48,
+          0.34,
+          0.52
+        ]
+      ],
+      "prompt": "Image 1 is the only edit target and controls the character and cover. Image 2 is an enlargement cut from Image 1 showing the same original character. Use it only to retain facial proportions, iris and immediate ink details during the edit. Keep the face position and scale specified below, and read placement, lettering and the full crop from Image 1. Make a controlled pose and silhouette correction on this complete finished tall cover. Edit the upper hair and sleeve of the same original adult book courier. Keep upward profile, exact facial landmarks and expression, dark cap and collar, palette family, low book and white glove, exact lettering, circular issue mark, credits, imprint, lower trim and long body diagonal. Keep the gaze direction and silhouette of the face. Lift the face and cap one small step toward the masthead, about 2–3% of the page height, leaving a narrow paper break. Make the light hair behind her gather into a lower wind-swept wave rather than high flyaways: a tight bend at the nape with a broad airy sand-beige lock extending horizontally toward the left, then a darker softly painted olive-lavender underside and a few irregular outer shapes for motion. Avoid extra individual hairs and maintain a high white paper break. Clarify the arm below the shoulder. One long, soft pale cyan stripe traces the sleeve's clear outside contour down its diagonal, ends at the existing thin coral-red cuff which now follows the entire folded cuff edge, and leaves a dark navy line at the inside sleeve. Use bold dark ink only along the selected silhouette, taper internal strokes at the elbow. Preserve the existing printed and drawn areas elsewhere and return the complete cover.",
+      "crop": {
+        "source": "profile-editorial-weight.png",
+        "region": [
+          0.59,
+          0.032,
+          0.38,
+          0.33
+        ],
+        "sha256": "a34b9b550f9acb2489bd8898411fa2db0c2a438f35de0abead67bfa08bc022b0"
+      }
+    },
+    {
+      "name": "duet-cool-chair-rail",
+      "base": "duet-higher-attendant",
+      "reference": "ref-18",
+      "editRegions": [
+        [
+          0.32,
+          0.38,
+          0.68,
+          0.62
+        ]
+      ],
+      "prompt": "Retouch only the metal chair in Image 1, the complete original tall manga jacket and sole edit target. Preserve both adult figures, their exact eyes and hands, the clear gap between heads, knee, blue book, serif title, issue mark, all credits and the complete imprint. Keep the same chair shape and scale, but organize it as a dark gold-bronze main rail with alternating cool violet-blue and warm amber planes. The support behind the seated head recedes into warm ochre with a narrow broken pink-white rim. On the shiny diagonal rail under the fingers, keep the strong highlight inside one uneven narrow cream-gold strip. About two-thirds of the rail remains mid ochre, cool bronze and a slimmer cobalt reflection. Let the blue-violet near the inside edge reflect the dark uniform, with one decisive dark contour beside the foreground sleeve. One short hard bright cut near the chair collar is enough. Preserve clear outlines of all fingers, with their narrow cast shadows breaking at the rounded rail. No uniform fluid gold glare or new hardware. Keep exact printed details and full portrait framing unchanged."
+    },
+    {
+      "name": "rings-pink-lens",
+      "base": "rings-pose-face-crop",
+      "reference": "ref-17",
+      "editRegions": [
+        [
+          0.35,
+          0.025,
+          0.5,
+          0.26
+        ]
+      ],
+      "prompt": "Image 1 is the only edit target and supplies the complete original tall manga cover. Retouch only the hovering compass above the face. Do not move the compass center, the sleeves or hands, independent adult character, header, lower figure, typography, badge or margins. Keep one compact circular compass, shortening its protruding golden suspension loop and thinning its brass rim. Change its emphasis into a low-contrast brass interior with fewer small compass marks, behind three brighter irregular concentric pink and peach rings and a pale central lens. Each ring follows the existing foreshortened circular plane, with a different gap and short glow; small cool highlights separate inner ring from pale rose at edges. Reduce the extensions of the existing floating ribbons, leaving white air around the compass and distinctly between the bottom ring and the cobalt hair. Retain a tight small warm reflection on the raised glove and narrow pink on the adjacent hair without repainting them. A painted round luminous optical device in a finished manga illustration. Return the entire artwork."
+    },
+    {
+      "name": "profile-soft-hair-white",
+      "base": "profile-weighted-contour",
+      "reference": "ref-15",
+      "editRegions": [
+        [
+          0,
+          0.065,
+          1,
+          0.31
+        ],
+        [
+          0.24,
+          0.29,
+          0.34,
+          0.48
+        ]
+      ],
+      "prompt": "Locally rework the blowing hair wave and cyan sleeve light in this complete original tall manga cover, the only edit target. Preserve the same adult face, chin and eye position, light brows, dark cap, posture, book and cuff anatomy, title, badge, exact credits, imprint and all untouched shapes. In the horizontal hair wave behind the neck, shorten the farthest-reaching narrow strands and soften the large bright yellow canary peaks into fewer warm ash-beige ribbons. Retain one compact cream broken light on the bent top of the main ribbon and one smaller pale rose-gray falloff in the lower shade. Shape the side hair into a lower, broader wave with two offset curls and a narrow white opening between them. Use a short dark weighted ink edge only where locks overlap. The page has enough white paper above and below the wave. On the nearby front sleeve keep the long cyan accent from shoulder toward the cuff, but blend the interior and shorten its abrupt brightest segment to the upper third, with a brief quiet echo near the cuff. Retain dark curved cloth, coral cuff and exact current hand and lettering. Return the whole original cover."
+    },
+    {
+      "name": "action-close-hand",
+      "base": "action-panel-full",
+      "reference": "ref-08",
+      "editRegions": [
+        [
+          0,
+          0.21,
+          0.43,
+          0.32
+        ]
+      ],
+      "prompt": "Image 1 is the sole edit target, an existing complete tall original manga jacket. Edit only the extended bare forearm entering frame left, while preserving the exact adult heroine, her head position, hair, expression, torso, raised shoulder and opposite arm, chains and all existing graphic elements. Keep the elongated straight upper arm, with the present shoulder fixed. Give the right hand enough room to read at the left bleed by foreshortening the forearm slightly and smoothly bending the wrist upward a few degrees. Near x 0–12%, y 24–39%, show the pink underside of a natural open reaching palm in perspective with a partial thumb and two independently drawn soft bent fingers crossing the left crop. The fingers project beyond the trim together and remain well separated from the face. Keep a warm pale interior palm, cool mauve underside where the hand turns, and one tapered contour break near the thumb joint. Let any existing chain remain behind the arm. Preserve the jacket ink and cyan sheen, dark folds, stripes, all exact type and page edges elsewhere. Do not shift the face or expand the canvas. Return one complete tall finished cover."
+    }
+  ]
+}

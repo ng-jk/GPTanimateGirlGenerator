@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **86.1/100** for style, with a range of **83–91/100**. Two blind reviewers gave the selected sword cover 91. The raised-head cartographer enters the selection at 85 for style, 91 for illustration and 95 for manga-cover type. The selected records report illustration quality from 90 to 94 and manga-cover type from 91 to 97. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json)
+The ten selected new-artwork studies average **86.2/100** for style, with a range of **83–91/100**. Two blind reviewers gave the selected sword cover 91. The higher-compass cover enters the selection at 87 for style, 91 for illustration and 95 for manga-cover type. The selected records report illustration quality from 90 to 94 and manga-cover type from 91 to 97. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json)
 
 ## Close-up reference board experiments
 
@@ -171,6 +171,14 @@ Ten further retouches tested lower-right hair locks, a billowing skirt and refle
 Opening a narrow white slit between the sword cover's locks exposed the chain behind them. One reviewer gave the revised cover 90 for style and 93 for illustration, one style point ahead of the selected sword in the same comparison. Another gave it 85 for style and preferred the selected sword's broader cobalt and cyan planes. The selected sword remains in the set. For the leap, three paired reviews favored the prose repaint's quieter cobalt folds. It scored 79, 88 and 77 for style, with illustration scores of 88, 91 and 90. Its fold bands remained longer and more uniform than the reference, and the selected leap cover remains in the set.
 
 The wider blue reflection on the tide cover scored 87 for style and 92 for illustration in one comparison. A second reviewer gave it 78 for style and saw the broad oval highlight as a loss of fabric structure. The crease revision introduced a short tapering fold with 0.42% of sampled pixels changing outside the planned edits. It scored 84 in two independent reviews. The direct comparison favored the selected tide cover at 87 for style because the elbow and thigh showed clearer value breaks. The ten-cover selection remains at 86.1 on average. [Exact prompts and guide recipes](material-guide-experiments.json) · [Edit measurements](material-guide-drift.json) · [128 trials and 107 blind rechecks](trials.json)
+
+## Pose edits with an identity crop
+
+Three comparisons used the same pose instructions with and without a close-up of the character from the generated edit target. The cropped version of the duet scored 80 for style against 77 for prose alone, and its rear shoulder and torso formed a more continuous gesture. The profile moved from 72 to 73 with the crop. Both retouches lost the original's hair overlap with the masthead, and the original scored 75 in that comparison.
+
+The higher-compass edit made with prose scored 87 and 86 for style against 86 and 85 for the earlier cover in two paired reviews. Reviewers preferred the relationship among the tilted face, higher compass and cupped hand, and scored illustration quality at 91 and 92. Both reviewers scored the identity-crop edit lower for style, seeing a more centered arm arch. The simplified pink lens lost the dial detail and scored 83 for style.
+
+The action edit restored the hand at the trim and rose from 85 to 87 in its paired style review, with illustration at 89. The lower hair repaint and dark bronze chair changed the intended local regions, yet the profile lost selective pale highlights and the chair lost the reference's broad yellow-gold light. These ten edits bring the benchmark to 138 trials and 118 blind rechecks. [Exact prompts and crop recipes](pose-identity-experiments.json) · [Edit measurements](pose-identity-drift.json) · [Full trial ledger](trials.json)
 
 ## Run the benchmark
 

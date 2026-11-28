@@ -29,3 +29,15 @@ Run `layout` and inspect the preview. The optional source overlay should share t
 3. Use `probe` on the full crop and meaningful patches. Quantify white space, midtone area, dominant swatches, and edge concentration where these matter. Recheck which shapes produce the values. A similar histogram can come from a different layout or different art.
 4. Translate facts into directions. For example, keep the title roughly one quarter of page height, leave the lower-left area open for a two-tier credit, put the bright band only on the outside fold, or reserve glossy gold for a single foreground accent. Keep sample-specific numbers local to that study.
 5. Use `verify` on a render. If the gap is widespread, inspect camera and value structure first. When the structure holds, make one correction with the affected region, slot and evidence.
+
+## Keeping a face through a pose edit
+
+Start with the full generated artwork as the first image and sole `target`. State the new face location, scale, gaze and relationship to nearby shapes in `change`. Put the distinguishing facial features that should carry through in `preserve`.
+
+If the face keeps changing, use `crop` on that same generated artwork. Frame the eyes, face contour and a little hair. Attach the crop as a second image with role `subject`. In its `use`, limit it to the face details and say that the full target and written position still determine page framing, size and overlap. Trim neighboring faces and unrelated props out of that crop wherever possible.
+
+```shell
+node scripts/craft.mjs crop original-cover.png --region 0.29,0.075,0.39,0.225 --out detail
+```
+
+These region coordinates describe one cover. Measure them for each new target. Try the same edit once with the full target alone and once with the crop. Check both face continuity and the requested pose, since a closer face can come with a less successful silhouette or gesture.
