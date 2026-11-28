@@ -55,6 +55,47 @@ test('panel containment, literal lettering and edit invariants reject malformed 
   assert.throws(() => compile(draft), /exactly one target/);
 });
 
+test('matched compile variants remove only the optional attachment and its prompt line', async (t) => {
+  const draft = await load(example('manga-cover'));
+  draft.mode = 'edit';
+  draft.change = ['Use a narrower highlight on the outer fold.'];
+  draft.preserve = ['Preserve the lettering and silhouette.'];
+  draft.references[0].role = 'target';
+  const editTarget = draft.references[0].id;
+  draft.references.push(
+    { id: 'paint', file: 'paint.png', role: 'finish', use: 'Use the broken highlights.' },
+    { id: 'face', file: 'face.png', role: 'subject', use: 'Use the same facial proportions.' },
+  );
+  const folder = await directory(t);
+  const file = join(folder, 'pose.json');
+  await writeFile(file, JSON.stringify(draft));
+
+  const fullRun = cli('compile', file, '--target', 'codex');
+  const controlRun = cli('compile', file, '--target', 'codex', '--without-reference', 'paint');
+  assert.equal(fullRun.status, 0, fullRun.stderr);
+  assert.equal(controlRun.status, 0, controlRun.stderr);
+  const full = JSON.parse(fullRun.stdout);
+  const control = JSON.parse(controlRun.stdout);
+  assert.deepEqual(control.referenced_image_paths, [full.referenced_image_paths[0], full.referenced_image_paths[2]]);
+  assert.equal(control.prompt, full.prompt
+    .replace('Image 2 (finish): Use the broken highlights.\n', '')
+    .replace('Image 3 (subject)', 'Image 2 (subject)'));
+  assert.equal(draft.references.length, 3);
+  const missingTarget = cli('compile', file, '--without-reference', editTarget);
+  assert.equal(missingTarget.status, 1);
+  assert.match(missingTarget.stderr, /edit target is required/);
+  const unknownReference = cli('compile', file, '--without-reference', 'absent');
+  assert.equal(unknownReference.status, 1);
+  assert.match(unknownReference.stderr, /Unknown reference ID/);
+
+  const generation = await load(example('two-panel'));
+  generation.references = [draft.references[1]];
+  const generated = compile(generation, { withoutReference: 'paint' });
+  assert.equal(generated.request.endpoint, '/v1/images/generations');
+  assert.deepEqual(generated.request.files, []);
+  assert.doesNotMatch(generated.prompt, /Image inputs in attachment order/);
+});
+
 test('a correction updates one decision and leaves the prior draft intact', async () => {
   const draft = await load(example('manga-cover'));
   const correction = await load(example('correction'));

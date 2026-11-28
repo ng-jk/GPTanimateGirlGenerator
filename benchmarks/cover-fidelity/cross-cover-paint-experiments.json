@@ -1,0 +1,210 @@
+{
+  "tool": "Codex built-in GPT Image",
+  "method": "Matched local retouch with or without a different full-page paint source, followed by distinct rescoring trials. For new renders the candidate is a composition reference rather than an edit target.",
+  "trials": [
+    {
+      "name": "epee-plane-prose",
+      "base": "epee-eye-steel",
+      "reference": "ref-03",
+      "editRegions": [
+        [
+          0.18,
+          0.2,
+          0.52,
+          0.33
+        ],
+        [
+          0.72,
+          0.71,
+          0.28,
+          0.29
+        ]
+      ],
+      "prompt": "Image 1 is the complete generated cover and sole edit target. Repaint only the hair crown, fringe, and lower-right trail on this complete original sword cover. Keep the same adult sentinel, exact pose, color identity, eye direction, hands, chain, lettering, gold and steel, blue sword in front of the hair, issue mark and framing. Work in the visual language of opaque manga color illustration. Replace blended pink surface sheen at the crown with one uneven cool dark lapis-lavender color plane that turns along the curving locks, and a few smaller irregular warm pale gold-pink chips where the curved hair catches light. Let shadow ends go soft, and keep a few firm tapered graphite strokes along actual occlusions. Keep the central large pale fringe and her eyes clean. Below the gloved foreground hand at right, preserve the blue and violet weight, and make a pink-violet lock crossing over it with a taper, a slit of white between their far edges, and one muted cyan broken brush light below the pink. Reduce the largest cream highlight. Keep the same related values and existing pink-lavender hair, without making the head brighter overall. Exact complete original publisher mark remains over colored hair. A single intact tall manga jacket.",
+      "method": "prose"
+    },
+    {
+      "name": "epee-plane-cross-cover",
+      "base": "epee-eye-steel",
+      "reference": "ref-03",
+      "editRegions": [
+        [
+          0.18,
+          0.2,
+          0.52,
+          0.33
+        ],
+        [
+          0.72,
+          0.71,
+          0.28,
+          0.29
+        ]
+      ],
+      "prompt": "Image 1 is the complete generated cover and sole edit target. Image 2 is a different cover used only as a finish example. Study the selective hard edges within broad color planes, short irregular highlights and weighted ink. Keep every identity, composition, accessory, and text from Image 1. Repaint only the hair crown, fringe, and lower-right trail on this complete original sword cover. Keep the same adult sentinel, exact pose, color identity, eye direction, hands, chain, lettering, gold and steel, blue sword in front of the hair, issue mark and framing. Work in the visual language of opaque manga color illustration. Replace blended pink surface sheen at the crown with one uneven cool dark lapis-lavender color plane that turns along the curving locks, and a few smaller irregular warm pale gold-pink chips where the curved hair catches light. Let shadow ends go soft, and keep a few firm tapered graphite strokes along actual occlusions. Keep the central large pale fringe and her eyes clean. Below the gloved foreground hand at right, preserve the blue and violet weight, and make a pink-violet lock crossing over it with a taper, a slit of white between their far edges, and one muted cyan broken brush light below the pink. Reduce the largest cream highlight. Keep the same related values and existing pink-lavender hair, without making the head brighter overall. Exact complete original publisher mark remains over colored hair. A single intact tall manga jacket.",
+      "method": "different full cover for finish",
+      "additionalInput": "ref-13",
+      "role": "finish only"
+    },
+    {
+      "name": "throne-plane-prose",
+      "base": "throne-open-fringe",
+      "reference": "ref-14",
+      "editRegions": [
+        [
+          0.08,
+          0.3,
+          0.82,
+          0.38
+        ],
+        [
+          0.26,
+          0.51,
+          0.54,
+          0.47
+        ]
+      ],
+      "prompt": "Image 1 is the complete generated cover and sole edit target. Repaint only the draped navy cloth and red cape of the original finished seated-commander cover. Preserve the seated adult, eyes and fringe, fingers, pose, crossed-leg silhouette, exact gold buttons and braid, chair geometry, masthead, Japanese headline, credits, issue badge and imprint. Keep the dark navy wool and red cape. In the forward knee, cut the brighter lilac to one broad low-chroma irregular lobed plane on the upper bend, with an angled darker fold immediately below; add only a much smaller reflected light on the lower knee. Quiet the long glossy cape crests into two broader red cloth planes with narrow patches of warm pink at a few fold turns. Emphasize broad matte navy-black and crimson masses with selective blue violet and soft angular boundaries. Layer the angular painted shadows within the shape and let them soften toward deep darks. Keep metal gold mostly localized to existing buttons and seams. Quiet textured opaque illustration finish. Whole original portrait cover with all graphics and no new markings.",
+      "method": "prose"
+    },
+    {
+      "name": "throne-plane-cross-cover",
+      "base": "throne-open-fringe",
+      "reference": "ref-14",
+      "editRegions": [
+        [
+          0.08,
+          0.3,
+          0.82,
+          0.38
+        ],
+        [
+          0.26,
+          0.51,
+          0.54,
+          0.47
+        ]
+      ],
+      "prompt": "Image 1 is the complete generated cover and sole edit target. Image 2 is a different cover used only as a finish example. Study the selective hard edges within broad color planes, short irregular highlights and weighted ink. Keep every identity, composition, accessory, and text from Image 1. Repaint only the draped navy cloth and red cape of the original finished seated-commander cover. Preserve the seated adult, eyes and fringe, fingers, pose, crossed-leg silhouette, exact gold buttons and braid, chair geometry, masthead, Japanese headline, credits, issue badge and imprint. Keep the dark navy wool and red cape. In the forward knee, cut the brighter lilac to one broad low-chroma irregular lobed plane on the upper bend, with an angled darker fold immediately below; add only a much smaller reflected light on the lower knee. Quiet the long glossy cape crests into two broader red cloth planes with narrow patches of warm pink at a few fold turns. Emphasize broad matte navy-black and crimson masses with selective blue violet and soft angular boundaries. Layer the angular painted shadows within the shape and let them soften toward deep darks. Keep metal gold mostly localized to existing buttons and seams. Quiet textured opaque illustration finish. Whole original portrait cover with all graphics and no new markings.",
+      "method": "different full cover for finish",
+      "additionalInput": "ref-09",
+      "role": "finish only"
+    },
+    {
+      "name": "tide-plane-prose",
+      "base": "tide-rounded-cloth",
+      "reference": "ref-07",
+      "editRegions": [
+        [
+          0,
+          0.39,
+          0.56,
+          0.24
+        ],
+        [
+          0.2,
+          0.79,
+          0.49,
+          0.21
+        ]
+      ],
+      "prompt": "Image 1 is the complete generated cover and sole edit target. Refine the sleeve and near blue stocking of this complete original tall cover. Preserve the same original adult character, face, pose, chains, red cuff, shoulder details, original costume boundaries, glove, bare thigh, masthead, credits, issue disc and publisher mark. Keep the current cobalt royal-blue and navy. Build a pale sky-blue to lilac-white painted band from under the left shoulder hardware toward the elbow, with one firm small crest and two softened short falloffs. Keep the short angled dark elbow creases articulated and stop the light before the near red cuff. On the forward blue thigh, hold one broad mid-cobalt illuminated front plane, with slightly irregular blue-lilac on its upper bend and a tapered darker plane change below. Keep the existing direction of its dark crease and shorten the cyan light before it falls into that crease. Roll the shade into deep navy below. Distinguish soft painted cloth, warm gold, and satin sheen with different widths of falloff rather than uniform shine. The image remains a complete polished cover with typography intact.",
+      "method": "prose"
+    },
+    {
+      "name": "tide-plane-cross-cover",
+      "base": "tide-rounded-cloth",
+      "reference": "ref-07",
+      "editRegions": [
+        [
+          0,
+          0.39,
+          0.56,
+          0.24
+        ],
+        [
+          0.2,
+          0.79,
+          0.49,
+          0.21
+        ]
+      ],
+      "prompt": "Image 1 is the complete generated cover and sole edit target. Image 2 is a different cover used only as a finish example. Study the selective hard edges within broad color planes, short irregular highlights and weighted ink. Keep every identity, composition, accessory, and text from Image 1. Refine the sleeve and near blue stocking of this complete original tall cover. Preserve the same original adult character, face, pose, chains, red cuff, shoulder details, original costume boundaries, glove, bare thigh, masthead, credits, issue disc and publisher mark. Keep the current cobalt royal-blue and navy. Build a pale sky-blue to lilac-white painted band from under the left shoulder hardware toward the elbow, with one firm small crest and two softened short falloffs. Keep the short angled dark elbow creases articulated and stop the light before the near red cuff. On the forward blue thigh, hold one broad mid-cobalt illuminated front plane, with slightly irregular blue-lilac on its upper bend and a tapered darker plane change below. Keep the existing direction of its dark crease and shorten the cyan light before it falls into that crease. Roll the shade into deep navy below. Distinguish soft painted cloth, warm gold, and satin sheen with different widths of falloff rather than uniform shine. The image remains a complete polished cover with typography intact.",
+      "method": "different full cover for finish",
+      "additionalInput": "ref-21",
+      "role": "finish only"
+    },
+    {
+      "name": "tide-cross-series-redraw",
+      "base": "tide-rounded-cloth",
+      "reference": "ref-07",
+      "editRegions": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "additionalInput": "ref-21",
+      "origin": "new-render",
+      "method": "new drawing with separate composition and paint inputs",
+      "prompt": "Draw a complete new Japanese fantasy manga cover featuring an original adult short-haired chain courier. Use Image 1 only as a broad arrangement for a white field, large title, bent arm entering from left, torso, belt and foreground diagonal. Draw new forms and ideas throughout. Image 2 is a different scene demonstrating the paint and ink: use its uneven blue planes, restrained lilac highlights, short weight changes in ink, and open white. Use Image 2 solely for how the paint and ink behave. Design a new original adult woman with swept celadon-olive hair, recognizable loose points, hazel-green eyes, a quietly confident small smile, a smart straight-neck dark cobalt uniform, warm gold epaulettes, fine vermilion hem, bent upper arm and self-assured white-gloved hand at her belt. Right shoulder and head toward upper-right. Her face sits near x 60%, y 23%, is compact and canted left, with the top of hair behind the large black lettering field. In a moderately foreshortened view, leave large white bays around the figure and paint her foreground thigh and stocking on a long sideward diagonal filling the lower cover almost to the right trim. Paint warm pale pink skin as a low broad mass, not a narrow crescent. The upper sleeve has one pale sky-lilac band broken into broad sky blue and dark cobalt at the elbow. Near blue stocking has an irregular blue plane, short tapering indigo crease, small white-blue edge and a soft violet reflection. Keep foil gold in small patches and avoid an overall gloss. Use original silver chain links behind and a compact colored issue mark on the upper-left reading \"3\". Include exact publishing elements: extremely large upright black \"flare\" behind hair, headline \"城門奇譚のフレア\" with final katakana red, stacked right-side \"原作 / 城門企画\" and \"漫画 / 御影ハル\", bold small lower-left \"GATEWARD COMICS\" with a little red accent. Off-white paper, restrained editorial credits. One intact tall portrait cover with distinctly original face, costume details, anatomy, folds and chain shapes."
+    },
+    {
+      "name": "throne-open-light-redraw",
+      "base": "throne-open-fringe",
+      "reference": "ref-14",
+      "editRegions": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "additionalInput": "ref-09",
+      "origin": "new-render",
+      "method": "new drawing with separate composition and paint inputs",
+      "prompt": "Create an original complete vertical fantasy manga jacket featuring a new adult officer sitting at formal ease. Image 1 suggests the broad staged seated pose, crossed legs, cover title arrangement and chair. Draw her from scratch with an original bearing, face, crossed legs, white-gloved forearms, dark smooth bob and coat. Image 2 supplies only painted finish and line behavior: colored planes with angular contours diminishing into soft contact shadows, large connected dark blue/black fabric areas, punctuating vermilion and gold, and selective defined pale reflections around focal points. Establish high centrally placed almond-shaped alert eyes at y 28% and a soft watchful mouth under shaded, asymmetrical ink-black navy bangs. Her long narrow sleeves relax out and down, forearms resting naturally on a chair with two light gilt rails slanting up behind her. Use an original deep blue stone-inlaid chair, a muted turquoise-gray back panel with generous white on either side and behind the tall black title. One broad wine-red cape drops behind the wrists. The dark lower third is compact and has one larger dark front knee beside a smaller rear leg. Shape lavender light into a wide asymmetrical lobed bend on the high knee, broken by a shallow dark contour and a smaller lilac patch below. Controlled opaque brush transitions on cloth. Preserve the independent original character and decorative designs. Typography: a tall black lowercase \"flare\" masthead from left bleed to right, behind hair and geometry; headline \"城門奇譚のフレア\" black with final word vivid red. Small right stack \"原作\" then \"城門企画\", short horizontal rule, \"漫画\" then \"御影ハル\". Left wine-pink circled volume \"8\" and small black footer \"GATEWARD COMICS\" by lower left. Portrait cover, clean margins, dark blue, carmine, pale gold, white and soft lavender. No gray texture over the typography."
+    },
+    {
+      "name": "epee-cream-cast-shadow",
+      "base": "epee-plane-prose",
+      "reference": "ref-03",
+      "editRegions": [
+        [
+          0.22,
+          0.2,
+          0.46,
+          0.22
+        ]
+      ],
+      "origin": "generated-retouch",
+      "method": "local correction from blind review",
+      "prompt": "Use Image 1 as the sole edit target and return the complete finished original manga cover. Retouch only the upper hair crown between the raised navy sleeve and the forehead. Keep the same woman and every hair contour, fringe, pale skin, exact red eye shapes, face position, existing cobalt and pink tail with a white lock slit, steel blade, hands, gold, chain, printed title/number/credits/imprint and page. Keep the shaded violet base and reserve a clear curved indigo-purple cast shadow so the middle crown stays dark. Along the uppermost part of the lit crown directly below the tucked loop, paint one broken pale cream-pink plane, an irregular warm band following the hair’s outer turn. Immediately beneath this one light cap, the curved cool blue-violet mid-crown shadow band clearly separates light crown and light fringe. The shadow should cover a broad winding diagonal and taper into the existing dark on both sides. On the brighter lower bit of fringe leave only a few small separated pale warm gold chips, allowing mauve to hold. The three steps light cap, cool middle shadow, warmer fringe should read at thumbnail. Preserve varied edge treatment, mostly soft blended surfaces with only a few firm shape starts. Preserve the exact rest of the image, including light on the raised sleeve."
+    },
+    {
+      "name": "tide-redraw-broad-modeling",
+      "base": "tide-cross-series-redraw",
+      "reference": "ref-07",
+      "editRegions": [
+        [
+          0,
+          0.335,
+          0.98,
+          0.3
+        ],
+        [
+          0.27,
+          0.77,
+          0.73,
+          0.23
+        ]
+      ],
+      "origin": "generated-retouch",
+      "method": "local correction of new redraw",
+      "prompt": "Image 1 is the exact existing tall original manga cover to return, with only local paint corrections on the cobalt uniform. Keep the new adult chain courier's original identity, face, earring, silver chain, outline, fingers, costume details, belt, pose, broad bare thigh, masthead, black/red title text, credits, number and footer. The left sleeve currently has a blunt lilac/cyan band that reads as a separate sewn armband. Remove the artificial boundary by integrating those two colors into one broad airbrushed pale-lilac-to-cyan reflection following the curve of the same continuous dark blue sleeve. Maintain the actual elbow creases as a few short pointed navy marks. Eliminate the rigid cyan and pink sleeve patch borders while retaining pale light next to the existing warm gold shoulder. In the rest of the blue jacket, soften the hard small facets into a few broad opaque modeled cobalt surfaces, retaining contours, crease shadows, original ornaments, and red seams. Keep one or two angular turned planes at the waist. On the blue stocking at the lower foreground, keep the existing off-center shallow crease cropped at bottom, put a quiet broad sky-blue reflection above it with a subtle lilac edge, and blend the remaining dark navy smoothly into the round form. Keep pale blue and clean blue distributed in visible broad shapes. Preserve original lettering and all untouched regions in the complete vertical cover."
+    }
+  ]
+}

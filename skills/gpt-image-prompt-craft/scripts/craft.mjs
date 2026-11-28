@@ -8,7 +8,7 @@ import { evaluate, evaluateBatch } from './review.mjs';
 const usage = `GPT Image Prompt Craft
 
   craft lint DRAFT
-  craft compile DRAFT [--target chatgpt|codex|api] [--out FILE] [--model ID] [--quality high]
+  craft compile DRAFT [--target chatgpt|codex|api] [--without-reference ID] [--out FILE] [--model ID] [--quality high]
   craft layout DRAFT --out FILE.png [--overlay REFERENCE]
   craft plate DRAFT --out FILE.png
   craft board BOARD.json --out FILE.png
@@ -29,6 +29,7 @@ const options = {
   out: { type: 'string' },
   model: { type: 'string' },
   quality: { type: 'string' },
+  'without-reference': { type: 'string' },
   overlay: { type: 'string' },
   region: { type: 'string' },
   'ref-region': { type: 'string', multiple: true },
@@ -41,7 +42,7 @@ const options = {
 
 const spec = {
   lint: { paths: 1, options: [] },
-  compile: { paths: 1, options: ['target', 'out', 'model', 'quality'] },
+  compile: { paths: 1, options: ['target', 'out', 'model', 'quality', 'without-reference'] },
   layout: { paths: 1, options: ['out', 'overlay'], out: true },
   plate: { paths: 1, options: ['out'], out: true },
   board: { paths: 1, options: ['out'], out: true },
@@ -94,7 +95,11 @@ async function main() {
     case 'compile': {
       const target = values.target ?? 'chatgpt';
       if (!['chatgpt', 'codex', 'api'].includes(target)) throw new Error('Target must be chatgpt, codex or api.');
-      const product = compile(await load(first), values);
+      const product = compile(await load(first), {
+        model: values.model,
+        quality: values.quality,
+        withoutReference: values['without-reference'],
+      });
       const base = dirname(resolve(first));
       const attachmentPaths = product.references.map(({ file }) => resolve(base, file));
       const result = target === 'chatgpt' ? product.prompt : target === 'api'

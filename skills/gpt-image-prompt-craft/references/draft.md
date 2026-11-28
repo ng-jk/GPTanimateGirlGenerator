@@ -30,6 +30,17 @@ Run `layout` and inspect the preview. The optional source overlay should share t
 4. Translate facts into directions. For example, keep the title roughly one quarter of page height, leave the lower-left area open for a two-tier credit, put the bright band only on the outside fold, or reserve glossy gold for a single foreground accent. Keep sample-specific numbers local to that study.
 5. Use `verify` on a render. If the gap is widespread, inspect camera and value structure first. When the structure holds, make one correction with the affected region, slot and evidence.
 
+## Testing one optional reference
+
+Compile an edit draft twice to see what a finish attachment contributes. Put the full edit target first, set the additional image's role to `finish`, and give it an ID such as `paint`. Put image-specific instructions in each reference's `use` field so they follow the attachment when the compiler renumbers the list. Keep camera, paint and preservation directions the same across both runs.
+
+```shell
+node scripts/craft.mjs compile draft.json --target codex --out with-paint.json
+node scripts/craft.mjs compile draft.json --target codex --without-reference paint --out control.json
+```
+
+The control omits the reference and its instruction, and keeps the remaining attachments in order. Run both prompts and send the outputs in a shuffled order for visual comparison. Compare the result against the generated target as well as the style reference, especially where a full-page attachment contains its own face, lettering or composition.
+
 ## Keeping a face through a pose edit
 
 Start with the full generated artwork as the first image and sole `target`. State the new face location, scale, gaze and relationship to nearby shapes in `change`. Put the distinguishing facial features that should carry through in `preserve`.

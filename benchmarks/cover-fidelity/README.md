@@ -180,6 +180,20 @@ The higher-compass edit made with prose scored 87 and 86 for style against 86 an
 
 The action edit restored the hand at the trim and rose from 85 to 87 in its paired style review, with illustration at 89. The lower hair repaint and dark bronze chair changed the intended local regions, yet the profile lost selective pale highlights and the chair lost the reference's broad yellow-gold light. These ten edits bring the benchmark to 138 trials and 118 blind rechecks. [Exact prompts and crop recipes](pose-identity-experiments.json) · [Edit measurements](pose-identity-drift.json) · [Full trial ledger](trials.json)
 
+## Different series covers as paint references
+
+Three matched repaint pairs tested whether a full image from another scene could guide finish. The optional attachment increased changes outside the planned regions in every pair.
+
+| Cover | Style with prose /100 | Style with added image /100 | Changed outside edit with prose | Changed outside edit with added image |
+| --- | ---: | ---: | ---: | ---: |
+| Sword | 90 | 89 | 7.00% | 16.59% |
+| Throne | 79 | 80 | 8.72% | 10.03% |
+| Tide | 76 | 78 | 0.62% | 10.24% |
+
+For the sword, prose opened the lower hair silhouette. A subsequent crown repaint added the clearest blue-violet shadow and earned 94 for illustration, while the same reviewer preferred the selected sword for style, 86 to 85. The throne and tide retained more reference-like fabric in the selected controls. The full redraws shifted fabric and silhouette despite maintaining the title system. A later tide repaint blended the hard sleeve band back into the fabric and scored 79 for style and 90 for illustration. Reviewers found no identifiable exact irregular marks shared with either source at the scales they compared.
+
+The ten-cover selection remains at **86.2 for style**. The compiler can now produce a control from the same draft with `--without-reference paint`. The example shows how to set up that comparison. Exact generation prompts for these trials are recorded separately. [Example paired draft](drafts/cross-cover-paint-pair.json) · [Exact generation prompts](cross-cover-paint-experiments.json) · [Edit measurements](cross-cover-paint-drift.json) · [148 trials and 127 blind rechecks](trials.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

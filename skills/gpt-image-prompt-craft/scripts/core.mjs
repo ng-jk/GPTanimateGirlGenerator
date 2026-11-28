@@ -182,7 +182,7 @@ export function apiSize({ width, height }) {
   return 'auto';
 }
 
-export function compile(draft, { model = 'gpt-image-2', quality = 'high' } = {}) {
+export function compile(draft, { model = 'gpt-image-2', quality = 'high', withoutReference } = {}) {
   const issues = lint(draft);
   if (issues.some(({ level }) => level === 'error')) {
     throw new Error(issues.filter(({ level }) => level === 'error').map(({ path, message }) => path + ': ' + message).join('\n'));
@@ -191,7 +191,13 @@ export function compile(draft, { model = 'gpt-image-2', quality = 'high' } = {})
     throw new Error('Use a GPT Image model and quality low, medium, high or auto.');
   }
   const { width, height } = draft.canvas;
-  const refs = (draft.references ?? []).map((ref, i) => ({ index: i + 1, ...ref }));
+  const inputs = draft.references ?? [];
+  if (withoutReference !== undefined) {
+    const omitted = inputs.find(({ id }) => id === withoutReference);
+    if (!omitted) throw new Error('Unknown reference ID: ' + withoutReference);
+    if (omitted.role === 'target') throw new Error('The edit target is required in both prompt variants.');
+  }
+  const refs = inputs.filter(({ id }) => id !== withoutReference).map((ref, i) => ({ ...ref, index: i + 1 }));
   const sections = [
     draft.brief.trim(),
     'Use a ' + width + ' × ' + height + ' design canvas (width × height).',
