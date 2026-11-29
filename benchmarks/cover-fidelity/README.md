@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **83.6/100** for style, with a range of **76–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **84.1/100** for style, with a range of **75–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -592,7 +592,17 @@ Tide's three first edits carried the knee across the far sleeve and through the 
 
 For Steel Warden, the text edit led the first matched comparison at 81, compared with 79 for lines and 76 for filled planes. A follow-up extended the cool armor backing through the right crop under the stepped silver plate. It beat the outgoing cover 84 to 74 and 84 to 77. It changed 1.72% of sampled pixels outside its intended window. The side is now mostly blue, and the source has more white, warm gold and cobalt variation through the same edge strip. The selected cover also keeps the gold and cyan too close together. [Blind comparisons](occlusion-contacts-paired.json) · [Edit measurements](occlusion-contacts-measurements.json)
 
-Both follow-ups won their direct comparisons and met the illustration and cover-type minimums. The shortlist uses the lower style review for each replacement and now averages 83.6, up from 82.8. Zero meet the 100/100 style target. The ledger contains 557 complete cover renders and 767 blind rechecks. [Updated ten-cover selection](reviews.json)
+Both follow-ups won their direct comparisons and met the illustration and cover-type minimums. The shortlist used the lower style review for each replacement and averaged 83.6, up from 82.8. Zero met the 100/100 style target. At this stage the ledger contained 557 complete cover renders and 767 blind rechecks.
+
+## Moving the far glove and rebuilding the stocking cuff
+
+Rings and Tide each used one text-only edit and one edit with the same request plus a full-size transparent placement guide. Two independent reviewers assessed each pair alongside the starting cover. Each text-only edit then received one focused follow-up and two further blind reviews. All six renders held the reference aspect ratio within 0.07%. [Prompts and guide recipes](shape-junctions-experiments.json) · [Frame and edit measurements](shape-junctions-measurements.json)
+
+Rings' text edit lowered the far arm, cleared the masthead and took the sleeve through the right trim. It beat the outgoing cover in all four direct comparisons by 3 to 9 style points. Its four style scores were 72, 77, 79 and 75, with illustration scores of at least 90. The guide matched the text edit once on style and trailed it once. Moving the palm another five percent down in a follow-up opened too much space below the badge and left the elbow inside the trim. Both follow-up reviewers preferred the first text edit. The selected cover still needs a more frontal palm and cleaner chain overlap. [Blind comparisons](shape-junctions-paired.json)
+
+Tide's two first edits both scored 80 for style in both matched reviews. The guide gave the red binding a sharper turn, while one reviewer scored its illustration finish 87 because the gold tab was large and flat. The follow-up to the text edit kept the small fitting and turned the red binding visibly around the cuff. It beat the outgoing cover 83 to 77 and 85 to 80 and changed 0.89% of sampled pixels outside the planned window. Reviewers still saw a shallower cuff and brighter metal than the source. [Blind comparisons](shape-junctions-paired.json) · [Edit measurements](shape-junctions-measurements.json)
+
+Both selected edits won their direct comparisons and met the illustration and cover-type minimums in every review. The selection uses the lower middle style review for Rings and the lower review for Tide. The ten-cover style average rose from 83.6 to 84.1. Zero covers meet the 100/100 style target. The ledger contains 563 renders and 785 blind rechecks. [Ten-cover selection](reviews.json)
 
 ## Run the benchmark
 

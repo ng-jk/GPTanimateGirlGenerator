@@ -1,0 +1,114 @@
+{
+  "method": "A matched pair for each of two generated covers. Use the same native GPT Image target and local edit instructions, with or without a full-size transparent placement guide marking three parts of the desired shape. Generate one image per condition. In a follow-up for each cover, retouch the text-only edit using the first reviewers' geometry and paint feedback.",
+  "origin": "generated-retouch",
+  "lanes": {
+    "rings": {
+      "reference": "ref-17",
+      "anchor": "rings-type-ground-local-print.png",
+      "priorShortlist": "rings-type-ground-local-print.png",
+      "reviewRegions": "phase60/rings-regions.json",
+      "editRegion": [
+        0.593,
+        0.163,
+        0.407,
+        0.588
+      ],
+      "edgeProbe": [
+        0.82,
+        0.382,
+        0.18,
+        0.308
+      ],
+      "guides": {
+        "guide": "drafts/rings-shape-junction-guide.json"
+      },
+      "conditions": [
+        {
+          "candidate": "rings-shape-junction-text.png",
+          "condition": "text",
+          "attachments": [
+            "rings-type-ground-local-print.png"
+          ],
+          "prompt": "Keep the tall 106:183 page and exact existing original adult heroine, her expression, head tilt, near left arm and glove, chest, coat, legs, floating emblem, large masthead, badge, credits and print. Lower the far arm currently raised high at viewer's right, drawing its original shoulder entering a lower clean diagonal. Let the far elbow and outer blue sleeve run through the right page edge, the sleeve round up beside the head, and an open glove appear just below the volume badge at around 43 percent page height, partially cut by the right trim. Relate it to the lower right edge of the head rather than the top title. Turn the glove inward with pale cold-blue planes and preserve its original red cuff. Clear the white and lettering behind the old raised far hand. Let the existing far chain tuck behind the relocated sleeve convincingly, preserving all other links, figural areas, color and lettering. Do not move the near glove or repaint the face. Return the full page."
+        },
+        {
+          "candidate": "rings-shape-junction-guide.png",
+          "condition": "guide",
+          "attachments": [
+            "rings-type-ground-local-print.png",
+            "rings-shape-junction-guide.png"
+          ],
+          "prompt": "Keep the tall 106:183 page and exact existing original adult heroine, her expression, head tilt, near left arm and glove, chest, coat, legs, floating emblem, large masthead, badge, credits and print. Lower the far arm currently raised high at viewer's right, drawing its original shoulder entering a lower clean diagonal. Let the far elbow and outer blue sleeve run through the right page edge, the sleeve round up beside the head, and an open glove appear just below the volume badge at around 43 percent page height, partially cut by the right trim. Relate it to the lower right edge of the head rather than the top title. Turn the glove inward with pale cold-blue planes and preserve its original red cuff. Clear the white and lettering behind the old raised far hand. Let the existing far chain tuck behind the relocated sleeve convincingly, preserving all other links, figural areas, color and lettering. Do not move the near glove or repaint the face. Return the full page. Image 2 is a sparse full-page placement guide. The dark area is the new far sleeve, the narrow red shape is the existing cuff, and the pale shape is the partly cropped glove. Use their local positions and overlapping shapes only. Paint from Image 1, preserve its figure and all areas outside the stated arm correction, and keep its paper and lettering."
+        },
+        {
+          "candidate": "rings-shape-junction-lowered-palm.png",
+          "condition": "lowered palm",
+          "attachments": [
+            "rings-shape-junction-text.png"
+          ],
+          "prompt": "Retouch this single exact printed cover at its existing tall 106:183 trim. Move only the far right palm, cuff and the bend where they meet the far sleeve downward about five percent of page height. Leave a clear white space below the volume badge. Center the visible broad upturned pale-blue palm at about 96 percent of the page width and 44 percent of the page height. Let the gently bent fingertips continue through the right side beyond trim so that the cropped, inward-facing palm is the strongest shape. The red cuff sits lower beneath it. Let the returning lower indigo sleeve continue to the right cut below the cuff. Integrate the edge with the nearby chain by carrying the visible chain straight into the sleeve occlusion without exposed stray partial links. Keep the inked bends, cool pale glove planes, surrounding sleeve illumination and muted small highlights coherent. Preserve the left glove, face, hair, torso, lower silhouette, lettering, paper, frame, and all unrelated art exactly. Return the entire tall cover.",
+          "editRegion": [
+            0.693,
+            0.291,
+            0.307,
+            0.39
+          ]
+        }
+      ]
+    },
+    "tide": {
+      "reference": "ref-07",
+      "anchor": "tide-occlusion-cyan-edge.png",
+      "priorShortlist": "tide-occlusion-cyan-edge.png",
+      "reviewRegions": "phase58/tide-regions.json",
+      "editRegion": [
+        0.13,
+        0.793,
+        0.487,
+        0.207
+      ],
+      "edgeProbe": [
+        0.24,
+        0.822,
+        0.33,
+        0.167
+      ],
+      "guides": {
+        "guide": "drafts/tide-shape-junction-guide.json"
+      },
+      "conditions": [
+        {
+          "candidate": "tide-shape-junction-text.png",
+          "condition": "text",
+          "attachments": [
+            "tide-occlusion-cyan-edge.png"
+          ],
+          "prompt": "Keep the exact original full-bleed 106:183 cover and the existing near knee crossing the far sleeve, its cyan farther edge, face, torso, pose, hands, typography and all unrelated paint. Redraw only the current narrow rounded red line along the upper edge of the blue stocking in the upper-left portion of the foreground knee. Replace that narrow line with a separate broad angular cobalt cuff cap. Start with an opaque cool blue face where the blue cloth meets the near thigh, a slightly slanted angular upper turn and one folded deep blue underside. Add a narrow muted coral binding following the new stepped turn and a tiny flat aged-gold tab at the upper corner. Keep the existing pale thigh, the knee's position and outline, its cool highlights, the present sleeve and right-edge blue layering. Preserve all other garment borders, text, and colors. Return the full complete tall printed cover."
+        },
+        {
+          "candidate": "tide-shape-junction-guide.png",
+          "condition": "guide",
+          "attachments": [
+            "tide-occlusion-cyan-edge.png",
+            "tide-shape-junction-guide.png"
+          ],
+          "prompt": "Keep the exact original full-bleed 106:183 cover and the existing near knee crossing the far sleeve, its cyan farther edge, face, torso, pose, hands, typography and all unrelated paint. Redraw only the current narrow rounded red line along the upper edge of the blue stocking in the upper-left portion of the foreground knee. Replace that narrow line with a separate broad angular cobalt cuff cap. Start with an opaque cool blue face where the blue cloth meets the near thigh, a slightly slanted angular upper turn and one folded deep blue underside. Add a narrow muted coral binding following the new stepped turn and a tiny flat aged-gold tab at the upper corner. Keep the existing pale thigh, the knee's position and outline, its cool highlights, the present sleeve and right-edge blue layering. Preserve all other garment borders, text, and colors. Return the full complete tall printed cover. Image 2 shows just the blue cuff face, narrow coral binding and tiny gold tab in their intended positions. Follow these geometry cues and use Image 1 for the actual painting and all other contours and colors. Transparent areas are empty guidance."
+        },
+        {
+          "candidate": "tide-shape-junction-folded-binding.png",
+          "condition": "folded binding",
+          "attachments": [
+            "tide-shape-junction-text.png"
+          ],
+          "prompt": "Retouch the entire exact tall 106:183 printed cover, keeping the current generated art and framing. Edit only the short upper corner of the broad blue foreground stocking cuff where its coral piping meets the existing tiny gold clasp. Turn the narrow coral piping down and diagonally right along the exposed short outer face of that folded cuff, going visibly around the corner just beside the clasp. Connect the turn to the continuing seam without a dangling red end. The wrap is cobalt with an opaque satin blue upper face, a dark blue fold underside, and a subtle cool transition. Keep the existing small shaded gold clasp and its position. Preserve the recognizable broad cuff, the exposed pale thigh, all existing knee silhouette, the blue rim at the far right, the near knee overlap over the far sleeve, the pose, face, torso, all type, and all areas outside this small join. Return the whole exact full-bleed cover.",
+          "editRegion": [
+            0.21,
+            0.81,
+            0.345,
+            0.19
+          ]
+        }
+      ]
+    }
+  }
+}
