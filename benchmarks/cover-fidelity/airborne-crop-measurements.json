@@ -1,0 +1,701 @@
+{
+  "finding": "Outside-box changes are measured on aligned canvases. Region features describe image properties and do not measure style fidelity.",
+  "trials": [
+    {
+      "candidate": "rings-tall-shape-prose.png",
+      "base": "rings-trim-tight-bounds-guided.png",
+      "reference": "ref-17",
+      "recipe": "regions/rings-tall-chain.json",
+      "canvas": {
+        "before": [
+          989,
+          1591
+        ],
+        "after": [
+          989,
+          1591
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0.443,
+          0.069,
+          0.373,
+          0.147
+        ],
+        [
+          0,
+          0.653,
+          1,
+          0.347
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 398,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 102909,
+          "meanChannelDelta": 0.1494,
+          "changedShare": 0.4129
+        },
+        "protected": {
+          "pixels": 151811,
+          "meanChannelDelta": 0.0187,
+          "changedShare": 0.0529
+        }
+      },
+      "regions": [
+        {
+          "label": "Pink lens, upper glove and hair",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6493,
+              "source": 0.6664,
+              "delta": -0.0171
+            },
+            "meanSaturation": {
+              "render": 0.2082,
+              "source": 0.1541,
+              "delta": 0.0541
+            },
+            "strongEdgeShare": {
+              "render": 0.0993,
+              "source": 0.0785,
+              "delta": 0.0208
+            }
+          }
+        },
+        {
+          "label": "Leg separation, chain and lower block",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5858,
+              "source": 0.4502,
+              "delta": 0.1356
+            },
+            "meanSaturation": {
+              "render": 0.2615,
+              "source": 0.2696,
+              "delta": -0.0081
+            },
+            "strongEdgeShare": {
+              "render": 0.0569,
+              "source": 0.0698,
+              "delta": -0.0129
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "rings-tall-shape-lens-donor.png",
+      "base": "rings-trim-tight-bounds-guided.png",
+      "reference": "ref-17",
+      "recipe": "regions/rings-tall-chain.json",
+      "canvas": {
+        "before": [
+          989,
+          1591
+        ],
+        "after": [
+          989,
+          1591
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0.443,
+          0.069,
+          0.373,
+          0.147
+        ],
+        [
+          0,
+          0.653,
+          1,
+          0.347
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 398,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 102909,
+          "meanChannelDelta": 0.1335,
+          "changedShare": 0.3871
+        },
+        "protected": {
+          "pixels": 151811,
+          "meanChannelDelta": 0.0192,
+          "changedShare": 0.059
+        }
+      },
+      "regions": [
+        {
+          "label": "Pink lens, upper glove and hair",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6556,
+              "source": 0.6664,
+              "delta": -0.0108
+            },
+            "meanSaturation": {
+              "render": 0.2067,
+              "source": 0.1541,
+              "delta": 0.0526
+            },
+            "strongEdgeShare": {
+              "render": 0.0983,
+              "source": 0.0785,
+              "delta": 0.0198
+            }
+          }
+        },
+        {
+          "label": "Leg separation, chain and lower block",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5544,
+              "source": 0.4502,
+              "delta": 0.1042
+            },
+            "meanSaturation": {
+              "render": 0.2799,
+              "source": 0.2696,
+              "delta": 0.0103
+            },
+            "strongEdgeShare": {
+              "render": 0.0582,
+              "source": 0.0698,
+              "delta": -0.0116
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "rings-tall-chain-anchor.png",
+      "base": "rings-anchor-chain-frame.png",
+      "reference": "ref-17",
+      "recipe": "regions/rings-tall-chain.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0.49,
+          0.042,
+          0.352,
+          0.202
+        ],
+        [
+          0,
+          0.599,
+          1,
+          0.401
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 109288,
+          "meanChannelDelta": 0.1861,
+          "changedShare": 0.4799
+        },
+        "protected": {
+          "pixels": 121112,
+          "meanChannelDelta": 0.0513,
+          "changedShare": 0.1534
+        }
+      },
+      "regions": [
+        {
+          "label": "Pink lens, upper glove and hair",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6556,
+              "source": 0.6664,
+              "delta": -0.0108
+            },
+            "meanSaturation": {
+              "render": 0.2092,
+              "source": 0.1541,
+              "delta": 0.0551
+            },
+            "strongEdgeShare": {
+              "render": 0.1156,
+              "source": 0.0785,
+              "delta": 0.0371
+            }
+          }
+        },
+        {
+          "label": "Leg separation, chain and lower block",
+          "measures": {
+            "meanLuma": {
+              "render": 0.591,
+              "source": 0.4502,
+              "delta": 0.1408
+            },
+            "meanSaturation": {
+              "render": 0.2377,
+              "source": 0.2696,
+              "delta": -0.0319
+            },
+            "strongEdgeShare": {
+              "render": 0.0795,
+              "source": 0.0698,
+              "delta": 0.0097
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "rings-tall-icy-crown.png",
+      "base": "rings-tall-shape-lens-donor.png",
+      "reference": "ref-17",
+      "recipe": "regions/rings-tall-chain.json",
+      "canvas": {
+        "before": [
+          989,
+          1591
+        ],
+        "after": [
+          989,
+          1591
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0.27,
+          0.198,
+          0.576,
+          0.256
+        ],
+        [
+          0.161,
+          0.039,
+          0.241,
+          0.276
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 398,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 51010,
+          "meanChannelDelta": 0.0525,
+          "changedShare": 0.3915
+        },
+        "protected": {
+          "pixels": 203710,
+          "meanChannelDelta": 0.0139,
+          "changedShare": 0.047
+        }
+      },
+      "regions": [
+        {
+          "label": "Pink lens, upper glove and hair",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6849,
+              "source": 0.6664,
+              "delta": 0.0185
+            },
+            "meanSaturation": {
+              "render": 0.1745,
+              "source": 0.1541,
+              "delta": 0.0204
+            },
+            "strongEdgeShare": {
+              "render": 0.0911,
+              "source": 0.0785,
+              "delta": 0.0126
+            }
+          }
+        },
+        {
+          "label": "Leg separation, chain and lower block",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5598,
+              "source": 0.4502,
+              "delta": 0.1096
+            },
+            "meanSaturation": {
+              "render": 0.2721,
+              "source": 0.2696,
+              "delta": 0.0025
+            },
+            "strongEdgeShare": {
+              "render": 0.0571,
+              "source": 0.0698,
+              "delta": -0.0127
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "rings-tall-coral-seal.png",
+      "base": "rings-tall-chain-anchor.png",
+      "reference": "ref-17",
+      "recipe": "regions/rings-tall-chain.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0.815,
+          0.169,
+          0.181,
+          0.159
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 6732,
+          "meanChannelDelta": 0.1767,
+          "changedShare": 0.3736
+        },
+        "protected": {
+          "pixels": 223668,
+          "meanChannelDelta": 0.0099,
+          "changedShare": 0.0066
+        }
+      },
+      "regions": [
+        {
+          "label": "Pink lens, upper glove and hair",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6488,
+              "source": 0.6664,
+              "delta": -0.0176
+            },
+            "meanSaturation": {
+              "render": 0.2208,
+              "source": 0.1541,
+              "delta": 0.0667
+            },
+            "strongEdgeShare": {
+              "render": 0.1147,
+              "source": 0.0785,
+              "delta": 0.0362
+            }
+          }
+        },
+        {
+          "label": "Leg separation, chain and lower block",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5927,
+              "source": 0.4502,
+              "delta": 0.1425
+            },
+            "meanSaturation": {
+              "render": 0.2387,
+              "source": 0.2696,
+              "delta": -0.0309
+            },
+            "strongEdgeShare": {
+              "render": 0.0784,
+              "source": 0.0698,
+              "delta": 0.0086
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "rings-compact-chain-sweep.png",
+      "base": "rings-pink-glass-priority.png",
+      "reference": "ref-17",
+      "recipe": "regions/rings-tall-chain.json",
+      "canvas": {
+        "before": [
+          1053,
+          1494
+        ],
+        "after": [
+          1053,
+          1494
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0,
+          0.455,
+          0.725,
+          0.512
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 451,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 107256,
+          "meanChannelDelta": 0.1428,
+          "changedShare": 0.231
+        },
+        "protected": {
+          "pixels": 181384,
+          "meanChannelDelta": 0.0187,
+          "changedShare": 0.0419
+        }
+      },
+      "regions": [
+        {
+          "label": "Pink lens, upper glove and hair",
+          "measures": {
+            "meanLuma": {
+              "render": 0.677,
+              "source": 0.6664,
+              "delta": 0.0106
+            },
+            "meanSaturation": {
+              "render": 0.2016,
+              "source": 0.1541,
+              "delta": 0.0475
+            },
+            "strongEdgeShare": {
+              "render": 0.0929,
+              "source": 0.0785,
+              "delta": 0.0144
+            }
+          }
+        },
+        {
+          "label": "Leg separation, chain and lower block",
+          "measures": {
+            "meanLuma": {
+              "render": 0.549,
+              "source": 0.4502,
+              "delta": 0.0988
+            },
+            "meanSaturation": {
+              "render": 0.2926,
+              "source": 0.2696,
+              "delta": 0.023
+            },
+            "strongEdgeShare": {
+              "render": 0.0462,
+              "source": 0.0698,
+              "delta": -0.0236
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "rings-tall-clear-volume.png",
+      "base": "rings-tall-icy-crown.png",
+      "reference": "ref-17",
+      "recipe": "regions/rings-tall-chain.json",
+      "canvas": {
+        "before": [
+          989,
+          1591
+        ],
+        "after": [
+          989,
+          1591
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0.794,
+          0.158,
+          0.206,
+          0.112
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 398,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 5904,
+          "meanChannelDelta": 0.2264,
+          "changedShare": 0.4859
+        },
+        "protected": {
+          "pixels": 248816,
+          "meanChannelDelta": 0.012,
+          "changedShare": 0.0152
+        }
+      },
+      "regions": [
+        {
+          "label": "Pink lens, upper glove and hair",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6846,
+              "source": 0.6664,
+              "delta": 0.0182
+            },
+            "meanSaturation": {
+              "render": 0.1736,
+              "source": 0.1541,
+              "delta": 0.0195
+            },
+            "strongEdgeShare": {
+              "render": 0.0907,
+              "source": 0.0785,
+              "delta": 0.0122
+            }
+          }
+        },
+        {
+          "label": "Leg separation, chain and lower block",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5669,
+              "source": 0.4502,
+              "delta": 0.1167
+            },
+            "meanSaturation": {
+              "render": 0.2604,
+              "source": 0.2696,
+              "delta": -0.0092
+            },
+            "strongEdgeShare": {
+              "render": 0.0557,
+              "source": 0.0698,
+              "delta": -0.0141
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "rings-tall-soft-lobed-glow.png",
+      "base": "rings-tall-clear-volume.png",
+      "reference": "ref-17",
+      "recipe": "regions/rings-tall-chain.json",
+      "canvas": {
+        "before": [
+          989,
+          1591
+        ],
+        "after": [
+          989,
+          1591
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0.46,
+          0.072,
+          0.348,
+          0.139
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 398,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 12510,
+          "meanChannelDelta": 0.0781,
+          "changedShare": 0.4531
+        },
+        "protected": {
+          "pixels": 242210,
+          "meanChannelDelta": 0.011,
+          "changedShare": 0.0202
+        }
+      },
+      "regions": [
+        {
+          "label": "Pink lens, upper glove and hair",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6795,
+              "source": 0.6664,
+              "delta": 0.0131
+            },
+            "meanSaturation": {
+              "render": 0.1773,
+              "source": 0.1541,
+              "delta": 0.0232
+            },
+            "strongEdgeShare": {
+              "render": 0.0848,
+              "source": 0.0785,
+              "delta": 0.0063
+            }
+          }
+        },
+        {
+          "label": "Leg separation, chain and lower block",
+          "measures": {
+            "meanLuma": {
+              "render": 0.57,
+              "source": 0.4502,
+              "delta": 0.1198
+            },
+            "meanSaturation": {
+              "render": 0.2548,
+              "source": 0.2696,
+              "delta": -0.0148
+            },
+            "strongEdgeShare": {
+              "render": 0.0534,
+              "source": 0.0698,
+              "delta": -0.0164
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

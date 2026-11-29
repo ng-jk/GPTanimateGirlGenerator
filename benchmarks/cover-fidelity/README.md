@@ -284,6 +284,16 @@ For the profile, the prose contours won a second blind comparison at 81, ahead o
 
 For the courier, a reflection-only edit moved the hair from bright amber toward cooler slate and retained the original face. Two reviewers scored it 86 for style, one point ahead of the outgoing courier in each matched review. It earned 92 and 91 for illustration. Its crown still needs an uneven breakup of the broader cool sheen. The ledger contains 240 generated studies and 273 blind rechecks. [Edit measurements](contour-shape-measurements.json) · [Trial ledger](trials.json)
 
+## Airborne silhouette, chain and pink light
+
+Two previously generated tall covers served as editing targets. On the same starting cover, adding a second generated cover as a pink-light finish sample scored 84 for style and 91 for illustration, against 81 and 89 for prose alone. Both recovered the turned near leg, lifted rear boot and lower chain. The second image helped the light read as separate pale pockets. A separate tall edit restored the chain and diagonal silhouette at 87 for style, 91 for illustration and 92 for cover type.
+
+The icy crown reached 91 for style in its first review and 82 in its recheck, with a cramped volume badge in both. Insetting the badge raised cover type from 84 to 92 in a direct comparison. Three other reviews scored the inset version 86, 91 and 92 for cover type. The more diffuse pink effect won both style comparisons against the included covers at 86 and 88 but scored 87 for cover type in both.
+
+The compact chain edit led its first group at 89 style, 92 illustration and 94 cover type. Its later illustration scores were 86, 89 and 88. The taller coral-seal version met both illustration and cover-type minimums in three reviews, while its two comparisons with the selected cover split on style. The older compact cover stays selected. Reviewers agreed that the new tall silhouettes reproduce the pose and chain rhythm more closely and identified a consistent need to recover the softer open-eyed face and avoid crowding around the badge.
+
+All eight edits held their input dimensions. The coral seal changed 0.66% of sampled pixels outside its planned region, and the inset badge changed 1.52%. The ledger contains 248 generated studies and 294 blind rechecks. [Exact prompts](airborne-crop-experiments.json) · [Edit measurements](airborne-crop-measurements.json) · [Trial ledger](trials.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
