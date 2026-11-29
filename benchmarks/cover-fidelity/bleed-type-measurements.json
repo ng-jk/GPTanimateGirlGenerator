@@ -1,0 +1,1175 @@
+{
+  "finding": "Outside-box changes are measured on aligned canvases. Region features describe image properties and do not measure style fidelity.",
+  "trials": [
+    {
+      "candidate": "reach-print-bleed-prose.png",
+      "base": "reach-drawing-soft-nails.png",
+      "reference": "ref-13",
+      "recipe": "regions/reach-bleed-print.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0,
+          0,
+          1,
+          0.222
+        ],
+        [
+          0.77,
+          0.416,
+          0.23,
+          0.245
+        ],
+        [
+          0,
+          0.948,
+          0.356,
+          0.052
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 68980,
+          "meanChannelDelta": 0.1445,
+          "changedShare": 0.2536
+        },
+        "protected": {
+          "pixels": 161420,
+          "meanChannelDelta": 0.0122,
+          "changedShare": 0.0048
+        }
+      },
+      "regions": [
+        {
+          "label": "Masthead and hair surface",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6271,
+              "source": 0.6077,
+              "delta": 0.0194
+            },
+            "meanSaturation": {
+              "render": 0.2394,
+              "source": 0.3427,
+              "delta": -0.1033
+            },
+            "strongEdgeShare": {
+              "render": 0.1396,
+              "source": 0.1013,
+              "delta": 0.0383
+            }
+          }
+        },
+        {
+          "label": "Creator lines and issue mark",
+          "measures": {
+            "meanLuma": {
+              "render": 0.8291,
+              "source": 0.7993,
+              "delta": 0.0298
+            },
+            "meanSaturation": {
+              "render": 0.1223,
+              "source": 0.1357,
+              "delta": -0.0134
+            },
+            "strongEdgeShare": {
+              "render": 0.0674,
+              "source": 0.0854,
+              "delta": -0.018
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "throne-print-bleed-prose.png",
+      "base": "throne-drawing-soft-nose.png",
+      "reference": "ref-14",
+      "recipe": "regions/throne-bleed-print.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0,
+          0,
+          1,
+          0.23
+        ],
+        [
+          0.779,
+          0.194,
+          0.221,
+          0.13
+        ],
+        [
+          0,
+          0.942,
+          0.313,
+          0.058
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 62374,
+          "meanChannelDelta": 0.2009,
+          "changedShare": 0.3265
+        },
+        "protected": {
+          "pixels": 168026,
+          "meanChannelDelta": 0.0125,
+          "changedShare": 0.009
+        }
+      },
+      "regions": [
+        {
+          "label": "Masthead and head overlap",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4134,
+              "source": 0.4706,
+              "delta": -0.0572
+            },
+            "meanSaturation": {
+              "render": 0.2926,
+              "source": 0.4465,
+              "delta": -0.1539
+            },
+            "strongEdgeShare": {
+              "render": 0.078,
+              "source": 0.1021,
+              "delta": -0.0241
+            }
+          }
+        },
+        {
+          "label": "Overprinted creator column",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6514,
+              "source": 0.7164,
+              "delta": -0.065
+            },
+            "meanSaturation": {
+              "render": 0.2189,
+              "source": 0.2336,
+              "delta": -0.0147
+            },
+            "strongEdgeShare": {
+              "render": 0.0842,
+              "source": 0.0674,
+              "delta": 0.0168
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "profile-print-bleed-prose.png",
+      "base": "profile-sleeve-compression.png",
+      "reference": "ref-15",
+      "recipe": "regions/profile-bleed-print.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0,
+          0,
+          1,
+          0.237
+        ],
+        [
+          0,
+          0.346,
+          0.28,
+          0.278
+        ],
+        [
+          0.653,
+          0.947,
+          0.347,
+          0.053
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 77049,
+          "meanChannelDelta": 0.115,
+          "changedShare": 0.1846
+        },
+        "protected": {
+          "pixels": 153351,
+          "meanChannelDelta": 0.0111,
+          "changedShare": 0.0061
+        }
+      },
+      "regions": [
+        {
+          "label": "Masthead behind cap and hair",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5769,
+              "source": 0.5521,
+              "delta": 0.0248
+            },
+            "meanSaturation": {
+              "render": 0.1868,
+              "source": 0.1255,
+              "delta": 0.0613
+            },
+            "strongEdgeShare": {
+              "render": 0.0891,
+              "source": 0.0975,
+              "delta": -0.0084
+            }
+          }
+        },
+        {
+          "label": "Left issue mark and credits",
+          "measures": {
+            "meanLuma": {
+              "render": 0.8561,
+              "source": 0.7676,
+              "delta": 0.0885
+            },
+            "meanSaturation": {
+              "render": 0.0723,
+              "source": 0.1428,
+              "delta": -0.0705
+            },
+            "strongEdgeShare": {
+              "render": 0.0617,
+              "source": 0.0689,
+              "delta": -0.0072
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "reach-print-bleed-proof.png",
+      "base": "reach-drawing-soft-nails.png",
+      "reference": "ref-13",
+      "recipe": "regions/reach-bleed-print.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0,
+          0,
+          1,
+          0.222
+        ],
+        [
+          0.77,
+          0.416,
+          0.23,
+          0.245
+        ],
+        [
+          0,
+          0.948,
+          0.356,
+          0.052
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 68980,
+          "meanChannelDelta": 0.1983,
+          "changedShare": 0.3566
+        },
+        "protected": {
+          "pixels": 161420,
+          "meanChannelDelta": 0.0144,
+          "changedShare": 0.0184
+        }
+      },
+      "regions": [
+        {
+          "label": "Masthead and hair surface",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6043,
+              "source": 0.6077,
+              "delta": -0.0034
+            },
+            "meanSaturation": {
+              "render": 0.2672,
+              "source": 0.3427,
+              "delta": -0.0755
+            },
+            "strongEdgeShare": {
+              "render": 0.134,
+              "source": 0.1013,
+              "delta": 0.0327
+            }
+          }
+        },
+        {
+          "label": "Creator lines and issue mark",
+          "measures": {
+            "meanLuma": {
+              "render": 0.8278,
+              "source": 0.7993,
+              "delta": 0.0285
+            },
+            "meanSaturation": {
+              "render": 0.1233,
+              "source": 0.1357,
+              "delta": -0.0124
+            },
+            "strongEdgeShare": {
+              "render": 0.0682,
+              "source": 0.0854,
+              "delta": -0.0172
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "throne-print-bleed-proof.png",
+      "base": "throne-drawing-soft-nose.png",
+      "reference": "ref-14",
+      "recipe": "regions/throne-bleed-print.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0,
+          0,
+          1,
+          0.23
+        ],
+        [
+          0.779,
+          0.194,
+          0.221,
+          0.13
+        ],
+        [
+          0,
+          0.942,
+          0.313,
+          0.058
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 62374,
+          "meanChannelDelta": 0.213,
+          "changedShare": 0.3673
+        },
+        "protected": {
+          "pixels": 168026,
+          "meanChannelDelta": 0.0119,
+          "changedShare": 0.0064
+        }
+      },
+      "regions": [
+        {
+          "label": "Masthead and head overlap",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4273,
+              "source": 0.4706,
+              "delta": -0.0433
+            },
+            "meanSaturation": {
+              "render": 0.271,
+              "source": 0.4465,
+              "delta": -0.1755
+            },
+            "strongEdgeShare": {
+              "render": 0.0869,
+              "source": 0.1021,
+              "delta": -0.0152
+            }
+          }
+        },
+        {
+          "label": "Overprinted creator column",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6894,
+              "source": 0.7164,
+              "delta": -0.027
+            },
+            "meanSaturation": {
+              "render": 0.1737,
+              "source": 0.2336,
+              "delta": -0.0599
+            },
+            "strongEdgeShare": {
+              "render": 0.0693,
+              "source": 0.0674,
+              "delta": 0.0019
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "profile-print-bleed-proof.png",
+      "base": "profile-sleeve-compression.png",
+      "reference": "ref-15",
+      "recipe": "regions/profile-bleed-print.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0,
+          0,
+          1,
+          0.237
+        ],
+        [
+          0,
+          0.346,
+          0.28,
+          0.278
+        ],
+        [
+          0.653,
+          0.947,
+          0.347,
+          0.053
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 77049,
+          "meanChannelDelta": 0.2032,
+          "changedShare": 0.2851
+        },
+        "protected": {
+          "pixels": 153351,
+          "meanChannelDelta": 0.0143,
+          "changedShare": 0.0075
+        }
+      },
+      "regions": [
+        {
+          "label": "Masthead behind cap and hair",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6327,
+              "source": 0.5521,
+              "delta": 0.0806
+            },
+            "meanSaturation": {
+              "render": 0.1968,
+              "source": 0.1255,
+              "delta": 0.0713
+            },
+            "strongEdgeShare": {
+              "render": 0.0853,
+              "source": 0.0975,
+              "delta": -0.0122
+            }
+          }
+        },
+        {
+          "label": "Left issue mark and credits",
+          "measures": {
+            "meanLuma": {
+              "render": 0.8657,
+              "source": 0.7676,
+              "delta": 0.0981
+            },
+            "meanSaturation": {
+              "render": 0.0678,
+              "source": 0.1428,
+              "delta": -0.075
+            },
+            "strongEdgeShare": {
+              "render": 0.062,
+              "source": 0.0689,
+              "delta": -0.0069
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "reach-print-soft-crown.png",
+      "base": "reach-print-bleed-proof.png",
+      "reference": "ref-13",
+      "recipe": "regions/reach-bleed-print.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0.169,
+          0.161,
+          0.557,
+          0.158
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 20604,
+          "meanChannelDelta": 0.0703,
+          "changedShare": 0.4182
+        },
+        "protected": {
+          "pixels": 209796,
+          "meanChannelDelta": 0.011,
+          "changedShare": 0.0089
+        }
+      },
+      "regions": [
+        {
+          "label": "Masthead and hair surface",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5912,
+              "source": 0.6077,
+              "delta": -0.0165
+            },
+            "meanSaturation": {
+              "render": 0.2716,
+              "source": 0.3427,
+              "delta": -0.0711
+            },
+            "strongEdgeShare": {
+              "render": 0.123,
+              "source": 0.1013,
+              "delta": 0.0217
+            }
+          }
+        },
+        {
+          "label": "Creator lines and issue mark",
+          "measures": {
+            "meanLuma": {
+              "render": 0.8293,
+              "source": 0.7993,
+              "delta": 0.03
+            },
+            "meanSaturation": {
+              "render": 0.125,
+              "source": 0.1357,
+              "delta": -0.0107
+            },
+            "strongEdgeShare": {
+              "render": 0.0684,
+              "source": 0.0854,
+              "delta": -0.017
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "throne-print-ivory-backrest.png",
+      "base": "throne-print-bleed-prose.png",
+      "reference": "ref-14",
+      "recipe": "regions/throne-bleed-print.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0,
+          0,
+          1,
+          0.374
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 86400,
+          "meanChannelDelta": 0.0677,
+          "changedShare": 0.2283
+        },
+        "protected": {
+          "pixels": 144000,
+          "meanChannelDelta": 0.0094,
+          "changedShare": 0.0023
+        }
+      },
+      "regions": [
+        {
+          "label": "Masthead and head overlap",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4346,
+              "source": 0.4706,
+              "delta": -0.036
+            },
+            "meanSaturation": {
+              "render": 0.2813,
+              "source": 0.4465,
+              "delta": -0.1652
+            },
+            "strongEdgeShare": {
+              "render": 0.0922,
+              "source": 0.1021,
+              "delta": -0.0099
+            }
+          }
+        },
+        {
+          "label": "Overprinted creator column",
+          "measures": {
+            "meanLuma": {
+              "render": 0.7475,
+              "source": 0.7164,
+              "delta": 0.0311
+            },
+            "meanSaturation": {
+              "render": 0.165,
+              "source": 0.2336,
+              "delta": -0.0686
+            },
+            "strongEdgeShare": {
+              "render": 0.0881,
+              "source": 0.0674,
+              "delta": 0.0207
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "throne-print-horizontal-roles.png",
+      "base": "throne-print-bleed-prose.png",
+      "reference": "ref-14",
+      "recipe": "regions/throne-bleed-print.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0.786,
+          0.188,
+          0.214,
+          0.154
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 7722,
+          "meanChannelDelta": 0.2499,
+          "changedShare": 0.463
+        },
+        "protected": {
+          "pixels": 222678,
+          "meanChannelDelta": 0.0093,
+          "changedShare": 0.0039
+        }
+      },
+      "regions": [
+        {
+          "label": "Masthead and head overlap",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4196,
+              "source": 0.4706,
+              "delta": -0.051
+            },
+            "meanSaturation": {
+              "render": 0.3027,
+              "source": 0.4465,
+              "delta": -0.1438
+            },
+            "strongEdgeShare": {
+              "render": 0.0744,
+              "source": 0.1021,
+              "delta": -0.0277
+            }
+          }
+        },
+        {
+          "label": "Overprinted creator column",
+          "measures": {
+            "meanLuma": {
+              "render": 0.7344,
+              "source": 0.7164,
+              "delta": 0.018
+            },
+            "meanSaturation": {
+              "render": 0.1572,
+              "source": 0.2336,
+              "delta": -0.0764
+            },
+            "strongEdgeShare": {
+              "render": 0.0699,
+              "source": 0.0674,
+              "delta": 0.0025
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "profile-print-muted-hair.png",
+      "base": "profile-print-bleed-prose.png",
+      "reference": "ref-15",
+      "recipe": "regions/profile-bleed-print.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0,
+          0.078,
+          0.985,
+          0.283
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 64965,
+          "meanChannelDelta": 0.0653,
+          "changedShare": 0.2782
+        },
+        "protected": {
+          "pixels": 165435,
+          "meanChannelDelta": 0.0099,
+          "changedShare": 0.0028
+        }
+      },
+      "regions": [
+        {
+          "label": "Masthead behind cap and hair",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5666,
+              "source": 0.5521,
+              "delta": 0.0145
+            },
+            "meanSaturation": {
+              "render": 0.1865,
+              "source": 0.1255,
+              "delta": 0.061
+            },
+            "strongEdgeShare": {
+              "render": 0.0747,
+              "source": 0.0975,
+              "delta": -0.0228
+            }
+          }
+        },
+        {
+          "label": "Left issue mark and credits",
+          "measures": {
+            "meanLuma": {
+              "render": 0.8559,
+              "source": 0.7676,
+              "delta": 0.0883
+            },
+            "meanSaturation": {
+              "render": 0.0714,
+              "source": 0.1428,
+              "delta": -0.0714
+            },
+            "strongEdgeShare": {
+              "render": 0.0624,
+              "source": 0.0689,
+              "delta": -0.0065
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "throne-print-ivory-stack.png",
+      "base": "throne-print-ivory-backrest.png",
+      "reference": "ref-14",
+      "recipe": "regions/throne-bleed-print.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0.789,
+          0.185,
+          0.211,
+          0.147
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 7220,
+          "meanChannelDelta": 0.2514,
+          "changedShare": 0.4834
+        },
+        "protected": {
+          "pixels": 223180,
+          "meanChannelDelta": 0.0095,
+          "changedShare": 0.0048
+        }
+      },
+      "regions": [
+        {
+          "label": "Masthead and head overlap",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4406,
+              "source": 0.4706,
+              "delta": -0.03
+            },
+            "meanSaturation": {
+              "render": 0.2852,
+              "source": 0.4465,
+              "delta": -0.1613
+            },
+            "strongEdgeShare": {
+              "render": 0.0877,
+              "source": 0.1021,
+              "delta": -0.0144
+            }
+          }
+        },
+        {
+          "label": "Overprinted creator column",
+          "measures": {
+            "meanLuma": {
+              "render": 0.8126,
+              "source": 0.7164,
+              "delta": 0.0962
+            },
+            "meanSaturation": {
+              "render": 0.1233,
+              "source": 0.2336,
+              "delta": -0.1103
+            },
+            "strongEdgeShare": {
+              "render": 0.07,
+              "source": 0.0674,
+              "delta": 0.0026
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "reach-print-soft-folds.png",
+      "base": "reach-print-bleed-proof.png",
+      "reference": "ref-13",
+      "recipe": "regions/reach-bleed-print.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0.302,
+          0.455,
+          0.452,
+          0.299
+        ],
+        [
+          0,
+          0.767,
+          0.977,
+          0.233
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 84288,
+          "meanChannelDelta": 0.0652,
+          "changedShare": 0.3988
+        },
+        "protected": {
+          "pixels": 146112,
+          "meanChannelDelta": 0.0146,
+          "changedShare": 0.0395
+        }
+      },
+      "regions": [
+        {
+          "label": "Masthead and hair surface",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6063,
+              "source": 0.6077,
+              "delta": -0.0014
+            },
+            "meanSaturation": {
+              "render": 0.2659,
+              "source": 0.3427,
+              "delta": -0.0768
+            },
+            "strongEdgeShare": {
+              "render": 0.1345,
+              "source": 0.1013,
+              "delta": 0.0332
+            }
+          }
+        },
+        {
+          "label": "Creator lines and issue mark",
+          "measures": {
+            "meanLuma": {
+              "render": 0.8284,
+              "source": 0.7993,
+              "delta": 0.0291
+            },
+            "meanSaturation": {
+              "render": 0.1241,
+              "source": 0.1357,
+              "delta": -0.0116
+            },
+            "strongEdgeShare": {
+              "render": 0.0685,
+              "source": 0.0854,
+              "delta": -0.0169
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "profile-print-broken-lock-light.png",
+      "base": "profile-print-muted-hair.png",
+      "reference": "ref-15",
+      "recipe": "regions/profile-bleed-print.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0.006,
+          0.164,
+          0.69,
+          0.174
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 28137,
+          "meanChannelDelta": 0.0581,
+          "changedShare": 0.2592
+        },
+        "protected": {
+          "pixels": 202263,
+          "meanChannelDelta": 0.0094,
+          "changedShare": 0.0015
+        }
+      },
+      "regions": [
+        {
+          "label": "Masthead behind cap and hair",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5696,
+              "source": 0.5521,
+              "delta": 0.0175
+            },
+            "meanSaturation": {
+              "render": 0.1803,
+              "source": 0.1255,
+              "delta": 0.0548
+            },
+            "strongEdgeShare": {
+              "render": 0.0723,
+              "source": 0.0975,
+              "delta": -0.0252
+            }
+          }
+        },
+        {
+          "label": "Left issue mark and credits",
+          "measures": {
+            "meanLuma": {
+              "render": 0.8561,
+              "source": 0.7676,
+              "delta": 0.0885
+            },
+            "meanSaturation": {
+              "render": 0.0715,
+              "source": 0.1428,
+              "delta": -0.0713
+            },
+            "strongEdgeShare": {
+              "render": 0.0617,
+              "source": 0.0689,
+              "delta": -0.0072
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

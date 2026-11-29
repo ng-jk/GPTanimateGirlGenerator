@@ -1,0 +1,363 @@
+{
+  "mode": "generate",
+  "canvas": {
+    "width": 940,
+    "height": 1673
+  },
+  "brief": "Draw a graphic placement proof for one original Flare manga jacket.",
+  "focal": "Large cropped serif masthead with distinct subtitle and editorial accents.",
+  "decisions": {
+    "moment": "The existing character stays in motion where the letterforms pass behind the subject.",
+    "values": "The black masthead supplies the large top ink mass with a white paper field.",
+    "light": "Read this flat schematic under even light; use no painted illumination from the guide.",
+    "space": "Overscan the full-width top masthead. Gray stands for existing near-art occlusion, not a new shape to paint.",
+    "color": "Black and red print inks with a muted badge. Gray indicates occupied artwork.",
+    "material": "Flat sharp print geometry on paper. Preserve the art materials from the actual cover.",
+    "finish": "Show exact words, relative graphic weights, and trim location."
+  },
+  "layout": [
+    {
+      "id": "continuous-masthead",
+      "kind": "text",
+      "box": [
+        0,
+        0.016,
+        1,
+        0.241
+      ],
+      "text": "flare",
+      "z": 1,
+      "description": "Single dark roman word spanning both bleed edges.",
+      "guide": {
+        "fill": "#141316",
+        "widthScale": 1.56,
+        "heightScale": 1.38,
+        "bold": true
+      }
+    },
+    {
+      "id": "cap-and-hair-overlap",
+      "kind": "object",
+      "box": [
+        0.643,
+        0.051,
+        0.351,
+        0.216
+      ],
+      "z": 9,
+      "description": "Original hat and face interrupt the right part of the title.",
+      "guide": {
+        "shape": "ellipse",
+        "fill": "#BAB8BF"
+      }
+    },
+    {
+      "id": "strands-overlap",
+      "kind": "object",
+      "box": [
+        0.026,
+        0.147,
+        0.753,
+        0.151
+      ],
+      "z": 10,
+      "description": "Original traces of windblown hair cross the lower serif strokes.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#BAB8BF",
+        "points": [
+          [
+            0,
+            0.61
+          ],
+          [
+            0.15,
+            0.48
+          ],
+          [
+            0.32,
+            0.53
+          ],
+          [
+            0.52,
+            0.22
+          ],
+          [
+            0.7,
+            0.25
+          ],
+          [
+            0.89,
+            0
+          ],
+          [
+            1,
+            0.05
+          ],
+          [
+            0.84,
+            0.32
+          ],
+          [
+            0.63,
+            0.5
+          ],
+          [
+            0.51,
+            0.55
+          ],
+          [
+            0.34,
+            0.74
+          ],
+          [
+            0.21,
+            0.87
+          ],
+          [
+            0.09,
+            1
+          ],
+          [
+            0,
+            0.92
+          ]
+        ]
+      }
+    },
+    {
+      "id": "japanese-title",
+      "kind": "text",
+      "box": [
+        0.41,
+        0.001,
+        0.41,
+        0.047
+      ],
+      "text": "城門奇譚の",
+      "z": 30,
+      "description": "Compact black Japanese heading over the Roman masthead.",
+      "guide": {
+        "fill": "#141316",
+        "bold": true
+      }
+    },
+    {
+      "id": "japanese-title-red",
+      "kind": "text",
+      "box": [
+        0.811,
+        0.001,
+        0.178,
+        0.047
+      ],
+      "text": "フレア",
+      "z": 31,
+      "description": "Red ending to the Japanese title.",
+      "guide": {
+        "fill": "#A52B3B",
+        "bold": true
+      }
+    },
+    {
+      "id": "role-1",
+      "kind": "text",
+      "box": [
+        0.005,
+        0.488,
+        0.24,
+        0.019
+      ],
+      "text": "原作",
+      "z": 24,
+      "description": "Small centered credit role.",
+      "guide": {
+        "fill": "#141316",
+        "widthScale": 1.1
+      }
+    },
+    {
+      "id": "role-rule-1",
+      "kind": "object",
+      "box": [
+        0.0626,
+        0.509,
+        0.1248,
+        0.0017
+      ],
+      "z": 24,
+      "description": "Short fine rule separates the role and name.",
+      "guide": {
+        "fill": "#454248"
+      }
+    },
+    {
+      "id": "creator-1",
+      "kind": "text",
+      "box": [
+        0.005,
+        0.51,
+        0.24,
+        0.035
+      ],
+      "text": "城門企画",
+      "z": 25,
+      "description": "Heavier centered Mincho name.",
+      "guide": {
+        "fill": "#141316",
+        "bold": true,
+        "widthScale": 1.15
+      }
+    },
+    {
+      "id": "role-2",
+      "kind": "text",
+      "box": [
+        0.005,
+        0.5489999999999999,
+        0.24,
+        0.019
+      ],
+      "text": "漫画",
+      "z": 24,
+      "description": "Small centered credit role.",
+      "guide": {
+        "fill": "#141316",
+        "widthScale": 1.1
+      }
+    },
+    {
+      "id": "role-rule-2",
+      "kind": "object",
+      "box": [
+        0.0626,
+        0.57,
+        0.1248,
+        0.0017
+      ],
+      "z": 24,
+      "description": "Short fine rule separates the role and name.",
+      "guide": {
+        "fill": "#454248"
+      }
+    },
+    {
+      "id": "creator-2",
+      "kind": "text",
+      "box": [
+        0.005,
+        0.571,
+        0.24,
+        0.035
+      ],
+      "text": "御影ハル",
+      "z": 25,
+      "description": "Heavier centered Mincho name.",
+      "guide": {
+        "fill": "#141316",
+        "bold": true,
+        "widthScale": 1.15
+      }
+    },
+    {
+      "id": "badge-outer",
+      "kind": "object",
+      "box": [
+        0.026,
+        0.371,
+        0.151,
+        0.084
+      ],
+      "z": 13,
+      "description": "Concentric line of the volume badge.",
+      "guide": {
+        "shape": "ellipse",
+        "fill": "#1A1B20"
+      }
+    },
+    {
+      "id": "badge-middle",
+      "kind": "object",
+      "box": [
+        0.031285,
+        0.37394,
+        0.14043,
+        0.07812
+      ],
+      "z": 14,
+      "description": "Concentric line of the volume badge.",
+      "guide": {
+        "shape": "ellipse",
+        "fill": "#D16570"
+      }
+    },
+    {
+      "id": "badge-inner",
+      "kind": "object",
+      "box": [
+        0.035815,
+        0.37646,
+        0.13137,
+        0.07308
+      ],
+      "z": 15,
+      "description": "Concentric line of the volume badge.",
+      "guide": {
+        "shape": "ellipse",
+        "fill": "#EDDD9F"
+      }
+    },
+    {
+      "id": "badge-center",
+      "kind": "object",
+      "box": [
+        0.03959,
+        0.37856,
+        0.12382,
+        0.06888000000000001
+      ],
+      "z": 16,
+      "description": "Concentric line of the volume badge.",
+      "guide": {
+        "shape": "ellipse",
+        "fill": "#429E86"
+      }
+    },
+    {
+      "id": "volume-number",
+      "kind": "text",
+      "box": [
+        0.042609999999999995,
+        0.37688,
+        0.11778,
+        0.07224
+      ],
+      "text": "4",
+      "z": 17,
+      "description": "White serif issue numeral.",
+      "guide": {
+        "fill": "#FFFFFF",
+        "bold": true
+      }
+    },
+    {
+      "id": "publisher-imprint",
+      "kind": "text",
+      "box": [
+        0.663,
+        0.958,
+        0.313,
+        0.03
+      ],
+      "text": "GATEWARD COMICS",
+      "z": 32,
+      "description": "Compact black sans-serif with open letter spacing.",
+      "guide": {
+        "fill": "#141316",
+        "font": "sans-serif",
+        "bold": true,
+        "widthScale": 1.19
+      }
+    }
+  ]
+}

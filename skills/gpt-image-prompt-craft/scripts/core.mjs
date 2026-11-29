@@ -124,6 +124,19 @@ export function lint(draft) {
       } else if (shape !== 'polyline' && guide?.strokeWidth !== undefined) {
         error('layout', prefix + '.guide.strokeWidth', 'Only a polyline can specify stroke width.');
       }
+      const font = guide?.font;
+      if (font !== undefined && (layer.kind !== 'text' || !['serif', 'sans-serif', 'monospace'].includes(font))) {
+        error('layout', prefix + '.guide.font', 'Text guides can use serif, sans-serif, or monospace.');
+      }
+      if (guide?.bold !== undefined && (layer.kind !== 'text' || typeof guide.bold !== 'boolean')) {
+        error('layout', prefix + '.guide.bold', 'Text guide bold must be a Boolean.');
+      }
+      for (const scale of ['widthScale', 'heightScale']) {
+        const value = guide?.[scale];
+        if (value !== undefined && (layer.kind !== 'text' || !Number.isFinite(value) || value < 0.5 || value > 4)) {
+          error('layout', prefix + '.guide.' + scale, 'Text guide ' + scale + ' must be between 0.5 and 4.');
+        }
+      }
     }
   }
 

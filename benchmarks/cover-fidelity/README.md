@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **83.7/100** for style, with a range of **76–89/100**. The selected illustration scores range from 90 to 94 and manga-cover type from 92 to 95. The softer reaching fingertips and throne nose plane won their direct comparisons and entered the shortlist. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **84.5/100** for style, with a range of **82–89/100**. The selected illustration scores range from 90 to 94 and manga-cover type from 91 to 95. The reaching masthead proof, ivory throne backrest with horizontal credits, and muted profile locks entered the shortlist using their latest direct reviews. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -267,6 +267,14 @@ The earlier compact pink compass won direct comparisons at 82, 84 and 83 against
 Three local edit pairs compared prose with the same corrections plus grayscale detail boards from other covers. The reaching-hand board retained a shallow sideways hook on one finger and a fuller forward-facing bend on the other. It scored 83 for style in two blind comparisons, one point above prose in each. The grouped throne fringe scored 81 with the board and 80 with prose in its first comparison. The profile eye board narrowed the lid and scored 70, below prose at 71 and the control at 72. The muted taupe hair edit improved hue while making the locks more uniformly fine. [Board recipes](boards) · [Exact prompts](grayscale-drawing-experiments.json)
 
 Softening the reaching fingertips' nail highlights scored 81 and 84 for style, with illustration at 90 and 93. Lowering the throne nose highlight after the fringe edit scored 86 and 82 for style, with illustration at 92 and 90. Both entered the shortlist after winning their respective direct comparisons. The nail pass changed 0.58% of sampled pixels outside its edit box relative to the curved-finger version. The nose pass changed 0.39% outside its box relative to the grouped fringe. The ledger contains 221 color renders and 244 blind rechecks. [Crop and drift measurements](grayscale-drawing-measurements.json) · [Trial ledger](trials.json)
+
+## Masthead bleed and editorial framing
+
+Three matched-input studies compared prose with a synthesized print proof and supplementary instructions. The reaching cover scored 80 with prose and 82 with the proof. The throne scored 82 with prose and 80 with the proof. The profile scored 77 with prose and 72 with the proof. The reaching proof broadened the black masthead and separated the credit tiers. The throne proof added a white title outline, and the profile proof left a white strip above the masthead. Each condition used a single generation. [Exact prompts and proof recipes](bleed-type-experiments.json)
+
+The reaching proof ranked first in three blind comparisons at 80–83 for style, with illustration scores of 89, 92 and 92. The ivory and gold backrest with horizontal credit tiers won two comparisons at 82 and 85 for style, with illustration at 91 and 90. Muted profile locks won the final three-way comparison at 83 for style, 90 for illustration and 91 for cover type. A separate reviewer preferred the broken-highlight profile, which received illustration scores of 92, 87 and 89 across its reviews.
+
+All 13 edits held their input dimensions. The reaching proof changed 1.84% of sampled pixels outside the planned regions, the throne credit stack 0.48%, and the muted profile locks 0.28%. The ledger contains 234 generated studies and 265 blind rechecks. [Edit measurements](bleed-type-measurements.json) · [Trial ledger](trials.json)
 
 ## Run the benchmark
 

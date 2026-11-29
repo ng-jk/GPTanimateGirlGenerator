@@ -448,3 +448,46 @@ test('placement guide follows authored silhouettes and z order', async (t) => {
   assert.ok(lint(draft).some(({ path }) => path === 'layout.2.guide.strokeWidth'));
   assert.ok(lint(draft).some(({ path }) => path === 'layout.2.guide.points'));
 });
+
+test('lettering guides expand around the alignment anchor and clip at the region', async (t) => {
+  const folder = await directory(t);
+  const path = join(folder, 'cover.json');
+  const draft = await load(example('placement-cover'));
+  draft.canvas = { width: 360, height: 420 };
+  const masthead = {
+    id: 'masthead', kind: 'text', text: 'MMMM', z: 1,
+    box: [.2, .2, .6, .4], description: 'A heavy wordmark at the top.',
+    guide: { fill: '#000000', font: 'serif', bold: true },
+  };
+  draft.layout = [masthead];
+  const draw = async (name) => {
+    const output = join(folder, name);
+    await writeFile(path, JSON.stringify(draft));
+    const result = cli('plate', path, '--out', output);
+    assert.equal(result.status, 0, result.stderr);
+    const { data, info: { width, height, channels } } = await sharp(output).raw().toBuffer({ resolveWithObject: true });
+    let left = width, right = 0, top = height, bottom = 0;
+    for (let y = 0; y < height; y++) {
+      for (let x = 0; x < width; x++) {
+        if (data[(y * width + x) * channels] > 30) continue;
+        left = Math.min(left, x);
+        right = Math.max(right, x);
+        top = Math.min(top, y);
+        bottom = Math.max(bottom, y);
+      }
+    }
+    return { left, right, top, bottom };
+  };
+  const normal = await draw('normal.png');
+  Object.assign(masthead.guide, { widthScale: 1.85, heightScale: 1.4 });
+  const expanded = await draw('expanded.png');
+  assert.ok(expanded.right - expanded.left > normal.right - normal.left);
+  assert.ok(expanded.top < normal.top);
+  assert.ok(Math.abs(expanded.bottom - normal.bottom) <= 2);
+  assert.ok(expanded.left >= 72 && expanded.right < 288 && expanded.top >= 84);
+  Object.assign(masthead.guide, { widthScale: 5, heightScale: 'wide', font: 'unknown', bold: 'yes' });
+  const errors = lint(draft).map(({ path }) => path);
+  for (const field of ['widthScale', 'heightScale', 'font', 'bold']) {
+    assert.ok(errors.includes('layout.0.guide.' + field));
+  }
+});

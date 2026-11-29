@@ -453,8 +453,17 @@ function drawLettering(layer, p, color) {
   const anchor = { left: 'start', center: 'middle', right: 'end' }[alignment];
   const left = { left: p.left + 4, center: p.left + p.width / 2, right: p.left + p.width - 4 }[alignment];
   const baseline = p.top + (p.height - lines.length * size * 1.24) / 2 + size;
-  return lines.map((line, row) => '<text x="' + left + '" y="' + (baseline + row * size * 1.24) +
-    '" text-anchor="' + anchor + '" font-family="serif" font-size="' + size + '" fill="' + color + '">' + escapeXml(line) + '</text>').join('');
+  const font = layer.guide?.font ?? 'serif';
+  const widthScale = layer.guide?.widthScale ?? 1;
+  const heightScale = layer.guide?.heightScale ?? 1;
+  const weight = layer.guide?.bold ? ' font-weight="bold"' : '';
+  return lines.map((line, row) => {
+    const y = baseline + row * size * 1.24;
+    const transform = widthScale === 1 && heightScale === 1 ? '' : ' transform="translate(' + left + ',' + y +
+      ') scale(' + widthScale + ',' + heightScale + ') translate(' + -left + ',' + -y + ')"';
+    return '<text x="' + left + '" y="' + y + '" text-anchor="' + anchor + '" font-family="' + font +
+      '" font-size="' + size + '" fill="' + color + '"' + weight + transform + '>' + escapeXml(line) + '</text>';
+  }).join('');
 }
 
 function guideMark(layer, p) {

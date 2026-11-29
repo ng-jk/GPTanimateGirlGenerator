@@ -29,6 +29,8 @@ Compile the control with `--without-reference` and compare both outputs. A guide
 
 Use a proof when oversized type needs to crop or interleave with a subject, or when credits must move onto a painted surface. Put the text in two or three distinct regions and show just the nearby art shape that controls occlusion. Use `z` to place type behind hair or in front of cloth. Give the exact wording, desired font weight and where the foreground interrupts the letters in the edit draft. The proof font is a placeholder.
 
+For a single word that intentionally runs through the page trim, give its text region the full page width and set `guide.widthScale` above 1. The preview stretches the line horizontally around its alignment anchor. Use `guide.heightScale` to change glyph height around the baseline. The region clips any overhang. Inspect the crop and describe the amount of bleed in the prompt. Set `guide.font` to `sans-serif` for a publisher imprint or use the default serif for a masthead. Set `guide.bold` for heavier ink.
+
 Inspect the entire cover after moving the text. For on-art credits, check that the original copy was removed, each rule groups the right lines, and any pale halo is thin enough to reveal the fabric under it. Use the prose control to check whether the proof pushed the model toward its placeholder font or excessive backing.
 
 ```shell
