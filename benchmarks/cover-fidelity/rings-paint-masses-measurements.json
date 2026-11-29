@@ -1,0 +1,582 @@
+{
+  "method": "Compare trim and registered input drift after each edit. Measure luma, saturation and neighboring edges in hand-matched cover crops for diagnosis.",
+  "lanes": {
+    "rings": {
+      "reference": "ref-17",
+      "sourceSha256": "e67fbdd649b3ca829b14580a34972cb00696481eacf078932e6ed2423ba4bb6b",
+      "anchor": "rings-shape-junction-text.png",
+      "targetSha256": "29fbcc5545ea668f23621dce6b8f0f6862de5ddd04fa22dee5486a42e543d4db",
+      "board": {
+        "recipe": "boards/rings-quiet-paint.json",
+        "attachment": "rings-quiet-paint.png",
+        "sha256": "904eaddf02290427275580225e076697d0ffa5cbfbf39677440504b70a7e001a"
+      },
+      "reviewRegions": [
+        {
+          "label": "Crown and blue hair groups",
+          "reference": [
+            0.265,
+            0.209,
+            0.622,
+            0.329
+          ],
+          "candidate": [
+            0.211,
+            0.236,
+            0.575,
+            0.307
+          ]
+        },
+        {
+          "label": "Reflected light on chest and sleeves",
+          "reference": [
+            0.06,
+            0.371,
+            0.85,
+            0.364
+          ],
+          "candidate": [
+            0.031,
+            0.371,
+            0.925,
+            0.371
+          ]
+        },
+        {
+          "label": "Chain and right sleeve overlap",
+          "reference": [
+            0.689,
+            0.456,
+            0.311,
+            0.438
+          ],
+          "candidate": [
+            0.497,
+            0.484,
+            0.503,
+            0.375
+          ]
+        },
+        {
+          "label": "Type, upper glove and ink edges",
+          "reference": [
+            0,
+            0,
+            1,
+            0.235
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.244
+          ]
+        }
+      ],
+      "sourceRegions": {
+        "Crown and blue hair groups": {
+          "meanLuma": 0.654,
+          "meanSaturation": 0.2995,
+          "saturatedShare": 0.1602,
+          "meanBlueMinusRed": 0.1183,
+          "strongEdgeShare": 0.0714
+        },
+        "Reflected light on chest and sleeves": {
+          "meanLuma": 0.4395,
+          "meanSaturation": 0.3492,
+          "saturatedShare": 0.1305,
+          "meanBlueMinusRed": 0.0488,
+          "strongEdgeShare": 0.0645
+        },
+        "Chain and right sleeve overlap": {
+          "meanLuma": 0.5868,
+          "meanSaturation": 0.2222,
+          "saturatedShare": 0.0448,
+          "meanBlueMinusRed": 0.0906,
+          "strongEdgeShare": 0.0784
+        }
+      },
+      "targetRegions": {
+        "Crown and blue hair groups": {
+          "meanLuma": 0.6826,
+          "meanSaturation": 0.3681,
+          "saturatedShare": 0.2775,
+          "meanBlueMinusRed": 0.1659,
+          "strongEdgeShare": 0.0846
+        },
+        "Reflected light on chest and sleeves": {
+          "meanLuma": 0.5368,
+          "meanSaturation": 0.3878,
+          "saturatedShare": 0.1991,
+          "meanBlueMinusRed": 0.0768,
+          "strongEdgeShare": 0.066
+        },
+        "Chain and right sleeve overlap": {
+          "meanLuma": 0.649,
+          "meanSaturation": 0.2419,
+          "saturatedShare": 0.0811,
+          "meanBlueMinusRed": 0.0826,
+          "strongEdgeShare": 0.0412
+        }
+      },
+      "frames": [
+        {
+          "candidate": "rings-quiet-paint-hair.png",
+          "condition": "hair only",
+          "attachment": "rings-shape-junction-text.png",
+          "sha256": "aab725d86dc8e738f15573672ae2c49c7d2b09713012107bc68548194040d1ce",
+          "inputSha256": "29fbcc5545ea668f23621dce6b8f0f6862de5ddd04fa22dee5486a42e543d4db",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "editRegions": [
+            [
+              0.213,
+              0.242,
+              0.572,
+              0.31
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 42600,
+              "meanChannelDelta": 0.0748,
+              "changedShare": 0.4401
+            },
+            "outside": {
+              "pixels": 194200,
+              "meanChannelDelta": 0.009,
+              "changedShare": 0.0134
+            }
+          },
+          "regional": {
+            "Crown and blue hair groups": {
+              "meanLuma": 0.6602,
+              "meanSaturation": 0.3316,
+              "saturatedShare": 0.227,
+              "meanBlueMinusRed": 0.1162,
+              "strongEdgeShare": 0.0613
+            },
+            "Reflected light on chest and sleeves": {
+              "meanLuma": 0.5253,
+              "meanSaturation": 0.3763,
+              "saturatedShare": 0.1814,
+              "meanBlueMinusRed": 0.056,
+              "strongEdgeShare": 0.0611
+            },
+            "Chain and right sleeve overlap": {
+              "meanLuma": 0.6434,
+              "meanSaturation": 0.2334,
+              "saturatedShare": 0.066,
+              "meanBlueMinusRed": 0.0713,
+              "strongEdgeShare": 0.0417
+            }
+          }
+        },
+        {
+          "candidate": "rings-quiet-paint-text.png",
+          "condition": "hair cloth and iron",
+          "attachment": "rings-shape-junction-text.png",
+          "sha256": "0d46b268c4c656e5b17b3b5b797f7fa13ebe4aaed494aae3593a17d80a7157c5",
+          "inputSha256": "29fbcc5545ea668f23621dce6b8f0f6862de5ddd04fa22dee5486a42e543d4db",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "editRegions": [
+            [
+              0.213,
+              0.242,
+              0.572,
+              0.31
+            ],
+            [
+              0,
+              0.288,
+              1,
+              0.358
+            ],
+            [
+              0.005,
+              0.52,
+              0.785,
+              0.48
+            ],
+            [
+              0.492,
+              0.615,
+              0.374,
+              0.314
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 162550,
+              "meanChannelDelta": 0.0627,
+              "changedShare": 0.4808
+            },
+            "outside": {
+              "pixels": 74250,
+              "meanChannelDelta": 0.0104,
+              "changedShare": 0.031
+            }
+          },
+          "regional": {
+            "Crown and blue hair groups": {
+              "meanLuma": 0.6396,
+              "meanSaturation": 0.3162,
+              "saturatedShare": 0.1835,
+              "meanBlueMinusRed": 0.089,
+              "strongEdgeShare": 0.0582
+            },
+            "Reflected light on chest and sleeves": {
+              "meanLuma": 0.4993,
+              "meanSaturation": 0.3451,
+              "saturatedShare": 0.1427,
+              "meanBlueMinusRed": 0.026,
+              "strongEdgeShare": 0.0619
+            },
+            "Chain and right sleeve overlap": {
+              "meanLuma": 0.6307,
+              "meanSaturation": 0.2046,
+              "saturatedShare": 0.0433,
+              "meanBlueMinusRed": 0.0445,
+              "strongEdgeShare": 0.0435
+            }
+          }
+        },
+        {
+          "candidate": "rings-quiet-paint-board.png",
+          "condition": "hair cloth and iron with sampled palette",
+          "attachment": "rings-shape-junction-text.png",
+          "sha256": "d9e905d734ee685ed06d71ea433edae08e250a1c5af012abb682564de3991f19",
+          "inputSha256": "29fbcc5545ea668f23621dce6b8f0f6862de5ddd04fa22dee5486a42e543d4db",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "editRegions": [
+            [
+              0.213,
+              0.242,
+              0.572,
+              0.31
+            ],
+            [
+              0,
+              0.288,
+              1,
+              0.358
+            ],
+            [
+              0.005,
+              0.52,
+              0.785,
+              0.48
+            ],
+            [
+              0.492,
+              0.615,
+              0.374,
+              0.314
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 162550,
+              "meanChannelDelta": 0.06,
+              "changedShare": 0.4251
+            },
+            "outside": {
+              "pixels": 74250,
+              "meanChannelDelta": 0.013,
+              "changedShare": 0.043
+            }
+          },
+          "regional": {
+            "Crown and blue hair groups": {
+              "meanLuma": 0.6481,
+              "meanSaturation": 0.2947,
+              "saturatedShare": 0.1442,
+              "meanBlueMinusRed": 0.0826,
+              "strongEdgeShare": 0.0565
+            },
+            "Reflected light on chest and sleeves": {
+              "meanLuma": 0.5099,
+              "meanSaturation": 0.3328,
+              "saturatedShare": 0.1184,
+              "meanBlueMinusRed": 0.034,
+              "strongEdgeShare": 0.0592
+            },
+            "Chain and right sleeve overlap": {
+              "meanLuma": 0.637,
+              "meanSaturation": 0.1988,
+              "saturatedShare": 0.0298,
+              "meanBlueMinusRed": 0.0484,
+              "strongEdgeShare": 0.0392
+            }
+          }
+        },
+        {
+          "candidate": "rings-quiet-paint-broken-crown.png",
+          "condition": "broken crown light",
+          "attachment": "rings-quiet-paint-text.png",
+          "sha256": "d4dff9fd6628b2367d4acb75054593a2e951665c2fedacbed63f4e20176460d8",
+          "inputSha256": "0d46b268c4c656e5b17b3b5b797f7fa13ebe4aaed494aae3593a17d80a7157c5",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "editRegions": [
+            [
+              0.236,
+              0.242,
+              0.504,
+              0.184
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 22253,
+              "meanChannelDelta": 0.0517,
+              "changedShare": 0.2477
+            },
+            "outside": {
+              "pixels": 214547,
+              "meanChannelDelta": 0.0079,
+              "changedShare": 0.0069
+            }
+          },
+          "regional": {
+            "Crown and blue hair groups": {
+              "meanLuma": 0.6597,
+              "meanSaturation": 0.2992,
+              "saturatedShare": 0.1637,
+              "meanBlueMinusRed": 0.0833,
+              "strongEdgeShare": 0.0553
+            },
+            "Reflected light on chest and sleeves": {
+              "meanLuma": 0.5019,
+              "meanSaturation": 0.3378,
+              "saturatedShare": 0.1359,
+              "meanBlueMinusRed": 0.0233,
+              "strongEdgeShare": 0.0608
+            },
+            "Chain and right sleeve overlap": {
+              "meanLuma": 0.6324,
+              "meanSaturation": 0.1991,
+              "saturatedShare": 0.0413,
+              "meanBlueMinusRed": 0.0439,
+              "strongEdgeShare": 0.0426
+            }
+          }
+        },
+        {
+          "candidate": "rings-quiet-paint-separated-legs.png",
+          "condition": "separate lower figure shapes",
+          "attachment": "rings-quiet-paint-text.png",
+          "sha256": "54d414f902caa95f0e9a3cc25aef71c79dd47a2197e1ed5f7d268ead0a33496d",
+          "inputSha256": "0d46b268c4c656e5b17b3b5b797f7fa13ebe4aaed494aae3593a17d80a7157c5",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "editRegions": [
+            [
+              0,
+              0.683,
+              0.803,
+              0.317
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 60494,
+              "meanChannelDelta": 0.1728,
+              "changedShare": 0.4809
+            },
+            "outside": {
+              "pixels": 176306,
+              "meanChannelDelta": 0.0109,
+              "changedShare": 0.0133
+            }
+          },
+          "regional": {
+            "Crown and blue hair groups": {
+              "meanLuma": 0.6492,
+              "meanSaturation": 0.3089,
+              "saturatedShare": 0.1685,
+              "meanBlueMinusRed": 0.0893,
+              "strongEdgeShare": 0.0576
+            },
+            "Reflected light on chest and sleeves": {
+              "meanLuma": 0.5073,
+              "meanSaturation": 0.3394,
+              "saturatedShare": 0.1368,
+              "meanBlueMinusRed": 0.0267,
+              "strongEdgeShare": 0.061
+            },
+            "Chain and right sleeve overlap": {
+              "meanLuma": 0.6416,
+              "meanSaturation": 0.1992,
+              "saturatedShare": 0.0445,
+              "meanBlueMinusRed": 0.0453,
+              "strongEdgeShare": 0.0431
+            }
+          }
+        }
+      ]
+    }
+  }
+}

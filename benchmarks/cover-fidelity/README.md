@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **84.1/100** for style, with a range of **75–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **84.7/100** for style, with a range of **81–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -602,7 +602,17 @@ Rings' text edit lowered the far arm, cleared the masthead and took the sleeve t
 
 Tide's two first edits both scored 80 for style in both matched reviews. The guide gave the red binding a sharper turn, while one reviewer scored its illustration finish 87 because the gold tab was large and flat. The follow-up to the text edit kept the small fitting and turned the red binding visibly around the cuff. It beat the outgoing cover 83 to 77 and 85 to 80 and changed 0.89% of sampled pixels outside the planned window. Reviewers still saw a shallower cuff and brighter metal than the source. [Blind comparisons](shape-junctions-paired.json) · [Edit measurements](shape-junctions-measurements.json)
 
-Both selected edits won their direct comparisons and met the illustration and cover-type minimums in every review. The selection uses the lower middle style review for Rings and the lower review for Tide. The ten-cover style average rose from 83.6 to 84.1. Zero covers meet the 100/100 style target. The ledger contains 563 renders and 785 blind rechecks. [Ten-cover selection](reviews.json)
+Both selected edits won their direct comparisons and met the illustration and cover-type minimums in every review. The selection used the lower middle style review for Rings and the lower review for Tide. The ten-cover style average rose from 83.6 to 84.1. Zero covers met the 100/100 style target. This stage brought the ledger to 563 renders and 785 blind rechecks.
+
+## Grouping pale crown light and restoring lower diagonals
+
+The three initial Rings edits started from the same cover. One regrouped the hair and repainted the crown. Another also muted reflections on navy cloth and repainted chain links as green-gray iron. A third used the broader request with a four-tile sampled palette. Two follow-ups separately added a broken pale band to the crown or separated the lower cloth into a short hem and two stocking contours. All five kept the source aspect ratio within 0.07%. [Prompts and palette recipe](rings-paint-masses-experiments.json) · [Frame and local measurements](rings-paint-masses-measurements.json)
+
+In the matched crown crop, strongly saturated pixels fell from 27.75% on the starting cover to 22.70% after the hair-only edit, 18.35% after the broader text edit and 14.42% with the sampled palette. The source crop reads 16.02%. The palette version beat the broader text-only edit 83 to 81 and 83 to 80. The hair-only comparison with the broader text edit split, 84 to 79 and 82 to 86. Reviewers could still see differences in broken crown edges and the shadow between chain links. [Blind comparisons](rings-paint-masses-paired.json) · [Crop measurements](rings-paint-masses-measurements.json)
+
+The pale-band follow-up changed 0.69% of sampled pixels outside its planned window. The separated-legs version opened the white gap and short hem, but both thighs slanted down in parallel. Reviewer scores for its style ranged from 74 to 87. Restoring the lower pose also requires the raised knee crossing the hem. [Blind comparisons](rings-paint-masses-paired.json) · [Edit measurements](rings-paint-masses-measurements.json)
+
+The sampled-palette edit beat the previous shortlist cover 83 to 71 and 83 to 78, and the hair-only finalist 83 to 77 and 80 to 78. It split four direct comparisons against the pale-band follow-up. The palette edit enters the shortlist with a lower-middle style score of 81 and an illustration score of 93. The ten-cover average rose from 84.1 to 84.7, with zero at 100/100. The ledger now contains 568 renders and 810 blind rechecks. [Ten-cover selection](reviews.json) · [Blind comparisons](rings-paint-masses-paired.json)
 
 ## Run the benchmark
 

@@ -1,0 +1,135 @@
+{
+  "method": "Compare a local crown repaint with the same request extended to navy cloth and chain. Repeat the broader request with one optional low-resolution sampled palette. Keep the same full printed target in all conditions. Two follow-ups on the broader text-only edit independently change the crown highlight and lower silhouette.",
+  "origin": "generated-retouch",
+  "lanes": {
+    "rings": {
+      "reference": "ref-17",
+      "anchor": "rings-shape-junction-text.png",
+      "priorShortlist": "rings-shape-junction-text.png",
+      "reviewRegions": "phase65/rings-regions.json",
+      "board": {
+        "recipe": "boards/rings-quiet-paint.json",
+        "attachment": "rings-quiet-paint.png"
+      },
+      "conditions": [
+        {
+          "candidate": "rings-quiet-paint-hair.png",
+          "condition": "hair only",
+          "attachments": [
+            "rings-shape-junction-text.png"
+          ],
+          "prompt": "Retouch this exact full printed portrait cover at its original 106:183 trim. Keep the exact layout, editorial ink, wording and paper, both glove gestures including the far sleeve crossing the right edge, badge, pink emblem, character identity, facial expression, gold fasteners, uniform design and every current silhouette and overlap. Preserve the light paper, deliberate darks and full height. Return the entire cover. Repaint the blue hair within its existing silhouette. Give the crown broad milky blue-gray light planes and one soft rose-lilac return, then carry a few large curved steel-blue middle planes with dark blue tapered divisions. Keep an opaque pale chalk sheen near the crown and quieter powder-blue bands above the deep underside. With two or three decisive contour strokes per lock and only a few fine lines in shadow, let the large stacked masses lead the read. Carry the soft rose reflection only where the upper planes can face the emblem. Keep the two ornaments and bangs in their exact places and preserve the face and lashes. Keep all non-hair color and painting unchanged.",
+          "editRegions": [
+            [
+              0.213,
+              0.242,
+              0.572,
+              0.31
+            ]
+          ]
+        },
+        {
+          "candidate": "rings-quiet-paint-text.png",
+          "condition": "hair cloth and iron",
+          "attachments": [
+            "rings-shape-junction-text.png"
+          ],
+          "prompt": "Retouch this exact full printed portrait cover at its original 106:183 trim. Keep the exact layout, editorial ink, wording and paper, both glove gestures including the far sleeve crossing the right edge, badge, pink emblem, character identity, facial expression, gold fasteners, uniform design and every current silhouette and overlap. Preserve the light paper, deliberate darks and full height. Return the entire cover. Repaint the blue hair within its existing silhouette. Give the crown broad milky blue-gray light planes and one soft rose-lilac return, then carry a few large curved steel-blue middle planes with dark blue tapered divisions. Keep an opaque pale chalk sheen near the crown and quieter powder-blue bands above the deep underside. With two or three decisive contour strokes per lock and only a few fine lines in shadow, let the large stacked masses lead the read. Carry the soft rose reflection only where the upper planes can face the emblem. Keep the two ornaments and bangs in their exact places and preserve the face and lashes. Match the quieter upper finish across the navy uniform and the iron chain. Hold the existing tunic and sleeve shapes, using broad deep blue-charcoal fabric planes and locally edged, dark folds. Restrict reflected rose to short dusty-purple patches on upward-facing folds, leaving the undersides cool and very dark. Keep exact seams, red binding and button locations. Give the links a cooler green-gray iron tone, softly broken flat upper highlights and thin dark under-edges, with the same link positions and overlaps. Close any tiny stray shard of metal immediately above the far-right inner elbow so the chain becomes continuously visible below that sleeve. Preserve wrist, hand and face painting.",
+          "editRegions": [
+            [
+              0.213,
+              0.242,
+              0.572,
+              0.31
+            ],
+            [
+              0,
+              0.288,
+              1,
+              0.358
+            ],
+            [
+              0.005,
+              0.52,
+              0.785,
+              0.48
+            ],
+            [
+              0.492,
+              0.615,
+              0.374,
+              0.314
+            ]
+          ]
+        },
+        {
+          "candidate": "rings-quiet-paint-board.png",
+          "condition": "hair cloth and iron with sampled palette",
+          "attachments": [
+            "rings-shape-junction-text.png",
+            "rings-quiet-paint.png"
+          ],
+          "prompt": "Retouch this exact full printed portrait cover at its original 106:183 trim. Keep the exact layout, editorial ink, wording and paper, both glove gestures including the far sleeve crossing the right edge, badge, pink emblem, character identity, facial expression, gold fasteners, uniform design and every current silhouette and overlap. Preserve the light paper, deliberate darks and full height. Return the entire cover. Repaint the blue hair within its existing silhouette. Give the crown broad milky blue-gray light planes and one soft rose-lilac return, then carry a few large curved steel-blue middle planes with dark blue tapered divisions. Keep an opaque pale chalk sheen near the crown and quieter powder-blue bands above the deep underside. With two or three decisive contour strokes per lock and only a few fine lines in shadow, let the large stacked masses lead the read. Carry the soft rose reflection only where the upper planes can face the emblem. Keep the two ornaments and bangs in their exact places and preserve the face and lashes. Match the quieter upper finish across the navy uniform and the iron chain. Hold the existing tunic and sleeve shapes, using broad deep blue-charcoal fabric planes and locally edged, dark folds. Restrict reflected rose to short dusty-purple patches on upward-facing folds, leaving the undersides cool and very dark. Keep exact seams, red binding and button locations. Give the links a cooler green-gray iron tone, softly broken flat upper highlights and thin dark under-edges, with the same link positions and overlaps. Close any tiny stray shard of metal immediately above the far-right inner elbow so the chain becomes continuously visible below that sleeve. Preserve wrist, hand and face painting. Image 2 shows only sampled pigment families and relative light depth. Its four panels are crown blue and chalk at upper left, torso rose against navy at upper right, the dark sleeve and cooler edges at lower left, and green-gray iron at lower right. Use these hues and relative values in the existing shapes of Image 1.",
+          "editRegions": [
+            [
+              0.213,
+              0.242,
+              0.572,
+              0.31
+            ],
+            [
+              0,
+              0.288,
+              1,
+              0.358
+            ],
+            [
+              0.005,
+              0.52,
+              0.785,
+              0.48
+            ],
+            [
+              0.492,
+              0.615,
+              0.374,
+              0.314
+            ]
+          ]
+        },
+        {
+          "candidate": "rings-quiet-paint-broken-crown.png",
+          "condition": "broken crown light",
+          "attachments": [
+            "rings-quiet-paint-text.png"
+          ],
+          "prompt": "Retouch this exact complete full printed 106:183 cover. Change only the interior paint of the blue crown and the upper part of the bangs. Keep the crown silhouette, all existing major locks, hairpins, eye overlap, modest blue-gray saturation, muted navy fabric and mottled green-gray chain exactly in place. Put one clearly visible high-value powder-blue to nearly white highlight band across the upper crown and into the tops of a few front locks. Give its pale opaque paint a cool cloud-blue ground and a faint rose-lilac reflection. Where major locks cross it, break the band into three or four broad uneven connected chunks with occasional dark blue tapered slits, not little points. Let the chunks transition to the existing slate blues along a few clearly cut broad planes. Use a small number of short highlights on deep facing planes and preserve all current edges, dark strands at the outer forms, and paint below the hairline. Leave typography, light paper, both gloves, chain, clothing, character and pose untouched. Return the full tall cover.",
+          "editRegions": [
+            [
+              0.236,
+              0.242,
+              0.504,
+              0.184
+            ]
+          ]
+        },
+        {
+          "candidate": "rings-quiet-paint-separated-legs.png",
+          "condition": "separate lower figure shapes",
+          "attachments": [
+            "rings-quiet-paint-text.png"
+          ],
+          "prompt": "Retouch this exact full-length 106:183 printed manga cover. Keep the entire existing upper two thirds exactly: original adult heroine, hair, face, shoulders, torso, glove pose, sleeve crossing, chains above the waist, emblem, paper, masthead and volume badge. Redesign only the existing broad continuous navy cloth shape below the waist into the heroine's short fitted uniform coat hem and two distinct bent graphite-navy leg silhouettes. The diagonally tilted red-edged coat hem swings across her hips just below the existing narrow belt, with two or three small angular cloth panels. Draw the first bent thigh and dark stocking at the far left as a short descending diagonal toward the bottom-left. Draw the second bent thigh and dark stocking from center slightly down and left, fuller and clipped through the bottom. A narrow bright wedge of bare paper enters between their dark rounded forms from the lower edge and tapers at the knee contact, so both leg silhouettes can be read independently. Add only small red seams at the stocking top that fit the existing uniform. Paint cropped dark cloth with broad violet-gray plane transitions and few narrow edge accents from the existing upper fabric. Preserve her pose above the waist, the scale of the character, the exact masthead and lower-right credit and imprint placements, and the chain routing behind the lower figure. Keep a white pocket around the credits and the exact unbordered tall paper trim. Return the entire tall cover.",
+          "editRegions": [
+            [
+              0,
+              0.683,
+              0.803,
+              0.317
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
