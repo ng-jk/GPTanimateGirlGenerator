@@ -1,0 +1,697 @@
+{
+  "method": "Frame ratio checks for the prepared crop and whole-cover outputs. Only compare pixel changes outside the nominated edit rectangle when the actual full-page input and edit ratios are within 2%. The prepared crops are not cover trials.",
+  "lanes": {
+    "blade": {
+      "reference": "ref-19",
+      "sourceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+      "target": "blade-narrow-finish-donor.png",
+      "targetSha256": "25e4821a9c7feae62cc3a225c3a991f301e3f2c5ca326a3c766f7be9778235d6",
+      "priorShortlist": "blade-narrow-finish-donor.png",
+      "priorSha256": "25e4821a9c7feae62cc3a225c3a991f301e3f2c5ca326a3c766f7be9778235d6",
+      "crop": [
+        0,
+        0.502,
+        1,
+        0.498
+      ],
+      "reviewRegions": [
+        {
+          "label": "Lower-left armor planes",
+          "reference": [
+            0,
+            0.65,
+            0.465,
+            0.35
+          ],
+          "candidate": [
+            0,
+            0.64,
+            0.485,
+            0.36
+          ]
+        },
+        {
+          "label": "Foreground arc and right plate",
+          "reference": [
+            0.36,
+            0.49,
+            0.64,
+            0.51
+          ],
+          "candidate": [
+            0.34,
+            0.49,
+            0.66,
+            0.51
+          ]
+        },
+        {
+          "label": "Blue-violet chest and ornaments",
+          "reference": [
+            0.16,
+            0.257,
+            0.71,
+            0.301
+          ],
+          "candidate": [
+            0.16,
+            0.252,
+            0.71,
+            0.311
+          ]
+        },
+        {
+          "label": "Title and left credit placement",
+          "reference": [
+            0,
+            0,
+            0.51,
+            0.665
+          ],
+          "candidate": [
+            0,
+            0,
+            0.51,
+            0.68
+          ]
+        }
+      ],
+      "preparation": {
+        "candidate": "blade-formed-surface-crop.png",
+        "inputCropSha256": "8bd20e6ed9ff44df57640369ba2cba53a26070d5475623c6d0e1b7f3bf0c758b",
+        "boardSha256": "364011c684b9405d525d76b8c745c78c68a46c6df6fb2f9efe4af354e64e4e92",
+        "insertSha256": "ded35c06ec65e965bbc75aa84af70dfa4960e0c3d0a890a98fefed07ec39c8f7",
+        "insertFrame": {
+          "design": {
+            "width": 1000,
+            "height": 861
+          },
+          "actual": {
+            "width": 1352,
+            "height": 1163
+          },
+          "exactPixels": false,
+          "aspectChangePercent": 0.0922,
+          "tolerancePercent": 2,
+          "withinTolerance": true
+        }
+      },
+      "sourceDetail": {
+        "meanLuma": 0.5382,
+        "meanSaturation": 0.4568,
+        "meanBlueMinusRed": 0.1426,
+        "strongEdgeShare": 0.0705
+      },
+      "targetDetail": {
+        "meanLuma": 0.5513,
+        "meanSaturation": 0.4418,
+        "meanBlueMinusRed": 0.2786,
+        "strongEdgeShare": 0.0589
+      },
+      "frames": [
+        {
+          "candidate": "blade-formed-surface-direct.png",
+          "condition": "direct",
+          "editInput": "blade-narrow-finish-donor.png",
+          "inputSha256": "25e4821a9c7feae62cc3a225c3a991f301e3f2c5ca326a3c766f7be9778235d6",
+          "scope": [
+            0,
+            0.502,
+            1,
+            0.498
+          ],
+          "sha256": "6d327d1c56934dcea9400535de72bbdf226f2f4ddacc4c72009e439fd88cd863",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "targetFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "detail": {
+            "meanLuma": 0.6061,
+            "meanSaturation": 0.3308,
+            "meanBlueMinusRed": 0.1822,
+            "strongEdgeShare": 0.0566
+          },
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 118030,
+              "meanChannelDelta": 0.1133,
+              "changedShare": 0.5019
+            },
+            "outside": {
+              "pixels": 118770,
+              "meanChannelDelta": 0.0202,
+              "changedShare": 0.0593
+            }
+          }
+        },
+        {
+          "candidate": "blade-formed-surface-board.png",
+          "condition": "board",
+          "editInput": "blade-narrow-finish-donor.png",
+          "inputSha256": "25e4821a9c7feae62cc3a225c3a991f301e3f2c5ca326a3c766f7be9778235d6",
+          "scope": [
+            0,
+            0.502,
+            1,
+            0.498
+          ],
+          "sha256": "4ca3b1f8eec5306c6dc4103777aafd93cdc8945cb73975712399213683f07f5b",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "targetFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "detail": {
+            "meanLuma": 0.6436,
+            "meanSaturation": 0.3232,
+            "meanBlueMinusRed": 0.1833,
+            "strongEdgeShare": 0.0529
+          },
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 118030,
+              "meanChannelDelta": 0.1211,
+              "changedShare": 0.5448
+            },
+            "outside": {
+              "pixels": 118770,
+              "meanChannelDelta": 0.023,
+              "changedShare": 0.067
+            }
+          }
+        },
+        {
+          "candidate": "blade-formed-surface-insert.png",
+          "condition": "insert",
+          "editInput": "blade-narrow-finish-donor.png",
+          "inputSha256": "25e4821a9c7feae62cc3a225c3a991f301e3f2c5ca326a3c766f7be9778235d6",
+          "scope": [
+            0,
+            0.502,
+            1,
+            0.498
+          ],
+          "sha256": "2a7108537af1e62ff1d9e7e1c293503c96f2658dded2d3d251ea6e0a4093aefb",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "targetFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "detail": {
+            "meanLuma": 0.6003,
+            "meanSaturation": 0.3474,
+            "meanBlueMinusRed": 0.1917,
+            "strongEdgeShare": 0.0558
+          },
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 118030,
+              "meanChannelDelta": 0.1063,
+              "changedShare": 0.493
+            },
+            "outside": {
+              "pixels": 118770,
+              "meanChannelDelta": 0.0157,
+              "changedShare": 0.0295
+            }
+          }
+        },
+        {
+          "candidate": "blade-formed-surface-contacts.png",
+          "condition": "localized follow-up",
+          "editInput": "blade-narrow-finish-donor.png",
+          "inputSha256": "25e4821a9c7feae62cc3a225c3a991f301e3f2c5ca326a3c766f7be9778235d6",
+          "scope": [
+            0,
+            0.669,
+            0.585,
+            0.331
+          ],
+          "sha256": "14f85303a4ac078271371ab2e37a93a7085e9aad06320686e20b6ffad4f36998",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "targetFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "detail": {
+            "meanLuma": 0.5317,
+            "meanSaturation": 0.4662,
+            "meanBlueMinusRed": 0.2837,
+            "strongEdgeShare": 0.0586
+          },
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 46004,
+              "meanChannelDelta": 0.0459,
+              "changedShare": 0.1532
+            },
+            "outside": {
+              "pixels": 190796,
+              "meanChannelDelta": 0.0127,
+              "changedShare": 0.0164
+            }
+          }
+        }
+      ]
+    },
+    "tide": {
+      "reference": "ref-07",
+      "sourceSha256": "706f03025ae670fe2115c15a531dac8953ef2c8b2fb3a50080c15e9ddfa677f5",
+      "target": "tide-knee-turn-swatch.png",
+      "targetSha256": "5ac058c0ec5d3e9d7bc7a567e2a06969e813fd4e028b1ed0a08420e10aba0d3c",
+      "priorShortlist": "tide-knee-turn-swatch.png",
+      "priorSha256": "5ac058c0ec5d3e9d7bc7a567e2a06969e813fd4e028b1ed0a08420e10aba0d3c",
+      "crop": [
+        0.145,
+        0.662,
+        0.855,
+        0.338
+      ],
+      "reviewRegions": [
+        {
+          "label": "Outer knee and blue planes",
+          "reference": [
+            0.483,
+            0.755,
+            0.517,
+            0.245
+          ],
+          "candidate": [
+            0.365,
+            0.76,
+            0.635,
+            0.24
+          ]
+        },
+        {
+          "label": "Near glove and thigh contact",
+          "reference": [
+            0.03,
+            0.608,
+            0.69,
+            0.362
+          ],
+          "candidate": [
+            0,
+            0.627,
+            0.73,
+            0.366
+          ]
+        },
+        {
+          "label": "Face and oversized masthead",
+          "reference": [
+            0.231,
+            0.018,
+            0.769,
+            0.373
+          ],
+          "candidate": [
+            0.2,
+            0.018,
+            0.8,
+            0.38
+          ]
+        },
+        {
+          "label": "Blue torso and red seam",
+          "reference": [
+            0.197,
+            0.323,
+            0.758,
+            0.442
+          ],
+          "candidate": [
+            0.212,
+            0.334,
+            0.772,
+            0.472
+          ]
+        }
+      ],
+      "preparation": {
+        "candidate": "tide-formed-surface-crop.png",
+        "inputCropSha256": "f9a5e9511989abe9e89ca99baaa8fa7b24733431c45b662157cbc68a4705c858",
+        "boardSha256": "c57a3031f541bd229a90e8d4f241c2849258293cedbf564b6c0383f112e62b33",
+        "insertSha256": "0db62568b9fa99249f19e883e6e0bc6ca633f6801e1d7c7386bf2ee822a40fa5",
+        "insertFrame": {
+          "design": {
+            "width": 1000,
+            "height": 646
+          },
+          "actual": {
+            "width": 1561,
+            "height": 1008
+          },
+          "exactPixels": false,
+          "aspectChangePercent": 0.0403,
+          "tolerancePercent": 2,
+          "withinTolerance": true
+        }
+      },
+      "sourceDetail": {
+        "meanLuma": 0.4775,
+        "meanSaturation": 0.5063,
+        "meanBlueMinusRed": 0.2347,
+        "strongEdgeShare": 0.0095
+      },
+      "targetDetail": {
+        "meanLuma": 0.3992,
+        "meanSaturation": 0.6581,
+        "meanBlueMinusRed": 0.3745,
+        "strongEdgeShare": 0.0203
+      },
+      "frames": [
+        {
+          "candidate": "tide-formed-surface-direct.png",
+          "condition": "direct",
+          "editInput": "tide-knee-turn-swatch.png",
+          "inputSha256": "5ac058c0ec5d3e9d7bc7a567e2a06969e813fd4e028b1ed0a08420e10aba0d3c",
+          "scope": [
+            0.145,
+            0.662,
+            0.855,
+            0.338
+          ],
+          "sha256": "d2ddccd62f81d50afef316f930534ccfea7e34d6a97b9c07fc7ae0671b7ba2be",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "targetFrame": {
+            "design": {
+              "width": 981,
+              "height": 1603
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -5.4077,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "edgeBands": [],
+          "detail": {
+            "meanLuma": 0.3506,
+            "meanSaturation": 0.6915,
+            "meanBlueMinusRed": 0.339,
+            "strongEdgeShare": 0.0193
+          },
+          "differences": null
+        },
+        {
+          "candidate": "tide-formed-surface-board.png",
+          "condition": "board",
+          "editInput": "tide-knee-turn-swatch.png",
+          "inputSha256": "5ac058c0ec5d3e9d7bc7a567e2a06969e813fd4e028b1ed0a08420e10aba0d3c",
+          "scope": [
+            0.145,
+            0.662,
+            0.855,
+            0.338
+          ],
+          "sha256": "3585172ae6bd0f03525691a7daee878f27192fa5653a7b0f072b3c6e1084496f",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 956,
+              "height": 1646
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 0.2705,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "targetFrame": {
+            "design": {
+              "width": 981,
+              "height": 1603
+            },
+            "actual": {
+              "width": 956,
+              "height": 1646
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -5.0942,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "edgeBands": [],
+          "detail": {
+            "meanLuma": 0.3593,
+            "meanSaturation": 0.6688,
+            "meanBlueMinusRed": 0.3235,
+            "strongEdgeShare": 0.0208
+          },
+          "differences": null
+        },
+        {
+          "candidate": "tide-formed-surface-insert.png",
+          "condition": "insert",
+          "editInput": "tide-knee-turn-swatch.png",
+          "inputSha256": "5ac058c0ec5d3e9d7bc7a567e2a06969e813fd4e028b1ed0a08420e10aba0d3c",
+          "scope": [
+            0.145,
+            0.662,
+            0.855,
+            0.338
+          ],
+          "sha256": "cd11e48fc77d2b123db514b041596911a75adf678c506f920ab3d58d0ba7601d",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 955,
+              "height": 1647
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 0.1048,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "targetFrame": {
+            "design": {
+              "width": 981,
+              "height": 1603
+            },
+            "actual": {
+              "width": 955,
+              "height": 1647
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -5.2511,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "edgeBands": [],
+          "detail": {
+            "meanLuma": 0.3446,
+            "meanSaturation": 0.686,
+            "meanBlueMinusRed": 0.3228,
+            "strongEdgeShare": 0.0196
+          },
+          "differences": null
+        },
+        {
+          "candidate": "tide-formed-surface-knee-spark.png",
+          "condition": "localized follow-up",
+          "editInput": "tide-formed-surface-board.png",
+          "inputSha256": "3585172ae6bd0f03525691a7daee878f27192fa5653a7b0f072b3c6e1084496f",
+          "scope": [
+            0.62,
+            0.827,
+            0.38,
+            0.173
+          ],
+          "sha256": "cd24c164422960185c053e054d92d6de8b0010a9595d9809e4403c016f1e74b7",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 956,
+              "height": 1645
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 0.3315,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "targetFrame": {
+            "design": {
+              "width": 956,
+              "height": 1646
+            },
+            "actual": {
+              "width": 956,
+              "height": 1645
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 0.0608,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "detail": {
+            "meanLuma": 0.3659,
+            "meanSaturation": 0.6873,
+            "meanBlueMinusRed": 0.3722,
+            "strongEdgeShare": 0.0208
+          },
+          "differences": {
+            "sample": {
+              "width": 372,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 15762,
+              "meanChannelDelta": 0.0363,
+              "changedShare": 0.3588
+            },
+            "outside": {
+              "pixels": 222318,
+              "meanChannelDelta": 0.0136,
+              "changedShare": 0.0338
+            }
+          }
+        }
+      ]
+    }
+  }
+}

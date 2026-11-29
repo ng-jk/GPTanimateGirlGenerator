@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **84.2/100** for style, with a range of **78–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **84.1/100** for style, with a range of **78–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -541,6 +541,16 @@ Profile Runner and Throne first used a generated portrait crop and a four-tile r
 Both shorter prompts for each cover held the input at 954 × 1648. With the prepared crop in the second attachment, the profile changed 13.29% of sampled pixels outside the portrait rectangle, compared with 23.76% for its text-only edit. The corresponding throne figures were 6.72% and 20.54%. Changes in prompt wording and how trim was specified accompanied the shorter prompts. The throne insert improved its drawing score by one point against its edit target but fell to 81 from 83 overall. [Frame and edit measurements](portrait-marks-measurements.json) · [Blind comparisons](portrait-marks-paired.json)
 
 The short profile edit with the prepared crop scored 82, 85 and 86 for style, with illustration at 92–95 and cover type at 98. It beat the previous selection 82 to 76 and 86 to 76 in two direct comparisons. Reviewers preferred its more selective ink and larger hair groups, and still saw a long hard jaw shadow, glossy uniform highlights and a book that misses the edge. The shortlist uses the median style review of 85. Its ten covers average 84.2 for style and zero pass the 100/100 gate. The ledger contains 516 full-cover renders and 682 blind rechecks. [Updated ten-cover selection](reviews.json)
+
+## Carrying local metal and cloth paint into the full cover
+
+Two prepared crops used local material boards to repaint Steel Warden's lower armor and Tide's cobalt knee. The crops changed their aspect ratios by less than 0.1%. Each full cover then used the same short edit with the target alone, the source-detail board, or the prepared local repaint. The additional images improved the score relative to text alone on both covers in the first matched comparisons. For Steel Warden, the prepared crop changed 2.95% of sampled pixels outside the planned edit, compared with 5.93% for the text-only edit. [Exact prompts and board recipes](formed-surface-edits-experiments.json) · [Trim and drift measurements](formed-surface-edits-measurements.json)
+
+Steel Warden's board repaint had clearer opaque facets than its text control, with larger rounded overlaps and softer reflections than the existing selection. A narrower correction clarified two inked plate overlaps and widened the existing gold edge, scoring 82 to 79 against the selected cover in one review and 77 to 81 in the repeat. Reviewers still saw the gold as a bevel, where the reference shows a separate bracket. The existing selection held. [Blind comparisons](formed-surface-edits-paired.json)
+
+The three Tide passes brought the page to within 0.28% of the source aspect ratio, from an original 5.65% wider at equal height. A follow-up added a compact cyan reflection at the knee bend while holding the tall crop to within 0.34% of the reference. It won 80 to 79 and 80 to 75 against the previous selection, with illustration at 92 and 94 and cover type at 97 and 96. Reviewers still saw simpler knee construction, a missing longer rim reflection and different edge contacts. [Blind comparisons](formed-surface-edits-paired.json)
+
+The revised Tide enters the shortlist at 80, one point below the outgoing cover's archival review despite winning both direct comparisons. The ten-cover average moves from 84.2 to 84.1, with zero passing the strict style gate. The ledger contains 524 cover renders and 698 blind rechecks. [Updated ten-cover selection](reviews.json) · [Trial ledger](trials.json)
 
 ## Run the benchmark
 
