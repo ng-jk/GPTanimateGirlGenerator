@@ -1,0 +1,68 @@
+{
+  "mode": "generate",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Export the tall full-size transparent folio placement.",
+  "focal": "One dark printed volume disc beneath the left end of the masthead.",
+  "decisions": {
+    "moment": "Hold the pose.",
+    "values": "Navy disk with thin pale edge.",
+    "light": "Flat print fills.",
+    "space": "Place the disk close to left trim.",
+    "color": "Muted bronze, ivory and dark blue.",
+    "material": "Opaque flat swatches only.",
+    "finish": "Clear canvas outside the badge."
+  },
+  "layout": [
+    {
+      "id": "exterior-ochre",
+      "kind": "object",
+      "box": [
+        0.011,
+        0.213,
+        0.139,
+        0.0805
+      ],
+      "z": 0,
+      "description": "The near-edge outer rim.",
+      "guide": {
+        "fill": "#9C6B38",
+        "shape": "ellipse"
+      }
+    },
+    {
+      "id": "ivory-keyline",
+      "kind": "object",
+      "box": [
+        0.018,
+        0.217,
+        0.125,
+        0.0724
+      ],
+      "z": 1,
+      "description": "The narrow inner light division.",
+      "guide": {
+        "fill": "#E7DBBC",
+        "shape": "ellipse"
+      }
+    },
+    {
+      "id": "navy-field",
+      "kind": "object",
+      "box": [
+        0.023,
+        0.2199,
+        0.115,
+        0.0666
+      ],
+      "z": 2,
+      "description": "Dark printed disk interior.",
+      "guide": {
+        "fill": "#243255",
+        "shape": "ellipse"
+      }
+    }
+  ]
+}

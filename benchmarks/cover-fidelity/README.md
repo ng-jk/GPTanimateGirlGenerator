@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **84.9/100** for style, with a range of **82–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **84.0/100** for style, with a range of **78–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -658,7 +658,17 @@ Both Steel Warden methods moved the inset onto silver. The text-only edit led th
 
 Tide's guide gave the pale cuff more thickness around the stocking. It split comparisons with the outgoing cover, 83 to 80 and 85 to 86. Extending the red welt clarified the turn, but the raised leg still tilted uphill and hid more of the rear sleeve. Both reviews scored that follow-up 88 for illustration. A future geometry edit can use the outgoing cover's lower knee and visible rear forearm as fixed landmarks. [Blind comparisons](lower-geometry-edits-paired.json)
 
-The shortlist remains at 84.9 on average, with zero covers meeting the 100/100 style target. The ledger contains 598 renders and 903 blind rechecks. [Ten-cover selection](reviews.json)
+The shortlist stayed at 84.9 on average, with zero covers meeting the 100/100 style target. The ledger then contained 598 renders and 903 blind rechecks.
+
+## Revising the two-person diagonal and seated glove contacts
+
+Duet and Throne tested the same local silhouette edits with and without a full-size transparent placement guide. Both text-only versions kept the narrower input, about 3.0% below the source width-to-height ratio. Both guides and all three follow-ups returned a ratio within 0.07% of the source. [Exact inputs and prompts](figure-contact-edits-experiments.json) · [Frame and measurements](figure-contact-edits-measurements.json)
+
+Duet's text edit opened the white gap and made the leaning shoulder and sleeve read continuously. It led the guide 79 to 77 and 81 to 80. A folio proof brought that version to the source trim and added a navy disc with a white number. The final edit moved the credits onto the chair, rounded the visible armrest terminal and softened the gold directly behind the print. It beat the reframe 78 to 75 and 85 to 84, and the outgoing cover 78 to 73 and 85 to 77. Both reviewers gave it 91 for illustration. The central armrest is now flatter and more uniformly amber than the source. [Blind comparisons](figure-contact-edits-paired.json)
+
+Throne's guide brought both gloves in around the raised knee and led the text edit 85 to 80 and 85 to 83. Shortening the left fingertips split the two follow-up comparisons with the guided edit. Both received a finish score below 90 in one recheck. The existing Throne cover stays selected. [Blind comparisons](figure-contact-edits-paired.json)
+
+Duet enters at the lower style review of 78. The outgoing cover's archived score was 87 and its two direct rechecks in the final groups were 73 and 77. The selection average is 84.0, down from 84.9. Zero meet the 100/100 style target. The ledger contains 605 renders and 926 blind rechecks. [Ten-cover selection](reviews.json)
 
 ## Run the benchmark
 

@@ -1,0 +1,780 @@
+{
+  "method": "Compare trim and actual input drift. Report near-white share, mean luminance and blue-minus-red balance in the portrait, folio, chair terminal and glove contact windows. Both pale paint and paper can contribute to near-white share.",
+  "lanes": {
+    "duet": {
+      "reference": "ref-18",
+      "sourceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+      "anchor": "duet-anchor-redraw.png",
+      "targetSha256": "0228c285c8ece620b1150cdd30b8b91ab0b01960d503ecc661c070e08b0a9328",
+      "priorSha256": "0228c285c8ece620b1150cdd30b8b91ab0b01960d503ecc661c070e08b0a9328",
+      "reviewRegions": [
+        {
+          "label": "Upper portrait and black masthead",
+          "reference": [
+            0.11,
+            0,
+            0.889,
+            0.408
+          ],
+          "candidate": [
+            0.11,
+            0,
+            0.889,
+            0.408
+          ]
+        },
+        {
+          "label": "White gap between the two faces",
+          "reference": [
+            0.375,
+            0.067,
+            0.601,
+            0.467
+          ],
+          "candidate": [
+            0.375,
+            0.067,
+            0.601,
+            0.467
+          ]
+        },
+        {
+          "label": "Leaning shoulder, cuff and wrist",
+          "reference": [
+            0,
+            0.105,
+            0.599,
+            0.55
+          ],
+          "candidate": [
+            0,
+            0.116,
+            0.599,
+            0.56
+          ]
+        },
+        {
+          "label": "Seated figure and chair credits",
+          "reference": [
+            0,
+            0.347,
+            1,
+            0.653
+          ],
+          "candidate": [
+            0,
+            0.347,
+            1,
+            0.653
+          ]
+        }
+      ],
+      "probes": {
+        "white gap beside the profiles": [
+          0.618,
+          0.196,
+          0.177,
+          0.191
+        ],
+        "short upper portrait window": [
+          0.39,
+          0.059,
+          0.29,
+          0.186
+        ],
+        "left volume disc window": [
+          0.018,
+          0.213,
+          0.115,
+          0.088
+        ],
+        "lower chair terminal window": [
+          0.503,
+          0.923,
+          0.244,
+          0.075
+        ]
+      },
+      "sourceRegions": {
+        "white gap beside the profiles": {
+          "nearWhiteShare": 0.5005,
+          "meanLuma": 0.7107,
+          "meanBlueMinusRed": -0.011
+        },
+        "short upper portrait window": {
+          "nearWhiteShare": 0.097,
+          "meanLuma": 0.4909,
+          "meanBlueMinusRed": 0.0439
+        },
+        "left volume disc window": {
+          "nearWhiteShare": 0.3232,
+          "meanLuma": 0.5223,
+          "meanBlueMinusRed": 0.0359
+        },
+        "lower chair terminal window": {
+          "nearWhiteShare": 0.2249,
+          "meanLuma": 0.6362,
+          "meanBlueMinusRed": -0.2466
+        }
+      },
+      "targetRegions": {
+        "white gap beside the profiles": {
+          "nearWhiteShare": 0.2635,
+          "meanLuma": 0.7066,
+          "meanBlueMinusRed": -0.0717
+        },
+        "short upper portrait window": {
+          "nearWhiteShare": 0.1511,
+          "meanLuma": 0.3968,
+          "meanBlueMinusRed": 0.0007
+        },
+        "left volume disc window": {
+          "nearWhiteShare": 0.7423,
+          "meanLuma": 0.8269,
+          "meanBlueMinusRed": -0.0441
+        },
+        "lower chair terminal window": {
+          "nearWhiteShare": 0.3817,
+          "meanLuma": 0.7704,
+          "meanBlueMinusRed": -0.2458
+        }
+      },
+      "guides": {
+        "guide": {
+          "recipe": "drafts/duet-figure-contact-guide.json",
+          "sha256": "fb3b14c75259ad34bd0d16d9989fade8143a4de17d5c3c0ba87ee3b0db1dca94",
+          "size": {
+            "width": 954,
+            "height": 1648
+          }
+        },
+        "folio": {
+          "recipe": "drafts/duet-figure-contact-folio-proof.json",
+          "sha256": "14f589935da30f887bac0314fbb6e573e25e8c0126cb3e3def944b3ce3cbb6e6",
+          "size": {
+            "width": 954,
+            "height": 1648
+          }
+        }
+      },
+      "frames": [
+        {
+          "candidate": "duet-figure-contact-text.png",
+          "condition": "text",
+          "attachment": "duet-anchor-redraw.png",
+          "sha256": "8c59c1854d2396f956386867140fb67bfbebda1a18865c2f325ea7828baa5e13",
+          "inputSha256": "0228c285c8ece620b1150cdd30b8b91ab0b01960d503ecc661c070e08b0a9328",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 940,
+              "height": 1673
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -2.9988,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "inputFrame": {
+            "design": {
+              "width": 940,
+              "height": 1674
+            },
+            "actual": {
+              "width": 940,
+              "height": 1673
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 0.0598,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [
+            {
+              "side": "top",
+              "tone": "white",
+              "pixels": 19,
+              "thicknessPercent": 1.1357,
+              "interiorToneShare": 0.7777
+            }
+          ],
+          "patches": {
+            "white gap beside the profiles": {
+              "nearWhiteShare": 0.5447,
+              "meanLuma": 0.8463,
+              "meanBlueMinusRed": -0.0494
+            },
+            "short upper portrait window": {
+              "nearWhiteShare": 0.2338,
+              "meanLuma": 0.5031,
+              "meanBlueMinusRed": -0.0239
+            },
+            "left volume disc window": {
+              "nearWhiteShare": 0.7394,
+              "meanLuma": 0.8234,
+              "meanBlueMinusRed": -0.0473
+            },
+            "lower chair terminal window": {
+              "nearWhiteShare": 0.3852,
+              "meanLuma": 0.7761,
+              "meanBlueMinusRed": -0.2539
+            }
+          },
+          "editRegion": [
+            0,
+            0.02,
+            0.838,
+            0.612
+          ],
+          "differences": {
+            "sample": {
+              "width": 359,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 118293,
+              "meanChannelDelta": 0.123,
+              "changedShare": 0.3291
+            },
+            "outside": {
+              "pixels": 111467,
+              "meanChannelDelta": 0.0144,
+              "changedShare": 0.0255
+            }
+          }
+        },
+        {
+          "candidate": "duet-figure-contact-guide.png",
+          "condition": "guide",
+          "attachment": "duet-anchor-redraw.png",
+          "sha256": "af3e1b37b03f039a2aa99a791889e59a7863021eb67d865567a6d1ec5400d69e",
+          "inputSha256": "0228c285c8ece620b1150cdd30b8b91ab0b01960d503ecc661c070e08b0a9328",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 940,
+              "height": 1674
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 3.0905,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "edgeBands": [],
+          "patches": {
+            "white gap beside the profiles": {
+              "nearWhiteShare": 0.5635,
+              "meanLuma": 0.8371,
+              "meanBlueMinusRed": -0.0454
+            },
+            "short upper portrait window": {
+              "nearWhiteShare": 0.1934,
+              "meanLuma": 0.4709,
+              "meanBlueMinusRed": -0.0232
+            },
+            "left volume disc window": {
+              "nearWhiteShare": 0.7139,
+              "meanLuma": 0.8087,
+              "meanBlueMinusRed": -0.0595
+            },
+            "lower chair terminal window": {
+              "nearWhiteShare": 0.281,
+              "meanLuma": 0.7468,
+              "meanBlueMinusRed": -0.3299
+            }
+          },
+          "editRegion": [
+            0,
+            0.02,
+            0.838,
+            0.612
+          ],
+          "differences": null
+        },
+        {
+          "candidate": "duet-figure-contact-dark-folio.png",
+          "condition": "source-ratio trim and dark blue folio",
+          "attachment": "duet-figure-contact-text.png",
+          "sha256": "9b14a915d4a4d754e81f4b697de40c454f3c9c445542608c078eb7047ba130a8",
+          "inputSha256": "8c59c1854d2396f956386867140fb67bfbebda1a18865c2f325ea7828baa5e13",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 940,
+              "height": 1673
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 3.0289,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "edgeBands": [],
+          "patches": {
+            "white gap beside the profiles": {
+              "nearWhiteShare": 0.5761,
+              "meanLuma": 0.8427,
+              "meanBlueMinusRed": -0.0501
+            },
+            "short upper portrait window": {
+              "nearWhiteShare": 0.2212,
+              "meanLuma": 0.4971,
+              "meanBlueMinusRed": -0.0258
+            },
+            "left volume disc window": {
+              "nearWhiteShare": 0.2534,
+              "meanLuma": 0.4807,
+              "meanBlueMinusRed": 0.0941
+            },
+            "lower chair terminal window": {
+              "nearWhiteShare": 0.28,
+              "meanLuma": 0.7514,
+              "meanBlueMinusRed": -0.351
+            }
+          },
+          "editRegion": [
+            0,
+            0.187,
+            0.216,
+            0.15
+          ],
+          "differences": null
+        },
+        {
+          "candidate": "duet-figure-contact-chair-credits.png",
+          "condition": "gold armrest and on-art credits",
+          "attachment": "duet-figure-contact-dark-folio.png",
+          "sha256": "0435306bb3752c5937c5d546c2cdad7accd0ed25c105509132d0cb6e0cac3c68",
+          "inputSha256": "9b14a915d4a4d754e81f4b697de40c454f3c9c445542608c078eb7047ba130a8",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "white gap beside the profiles": {
+              "nearWhiteShare": 0.5745,
+              "meanLuma": 0.8415,
+              "meanBlueMinusRed": -0.0535
+            },
+            "short upper portrait window": {
+              "nearWhiteShare": 0.2216,
+              "meanLuma": 0.5021,
+              "meanBlueMinusRed": -0.0256
+            },
+            "left volume disc window": {
+              "nearWhiteShare": 0.254,
+              "meanLuma": 0.4847,
+              "meanBlueMinusRed": 0.0958
+            },
+            "lower chair terminal window": {
+              "nearWhiteShare": 0.2573,
+              "meanLuma": 0.6741,
+              "meanBlueMinusRed": -0.3977
+            }
+          },
+          "editRegion": [
+            0.508,
+            0.718,
+            0.492,
+            0.282
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 33123,
+              "meanChannelDelta": 0.1339,
+              "changedShare": 0.4774
+            },
+            "outside": {
+              "pixels": 203677,
+              "meanChannelDelta": 0.0137,
+              "changedShare": 0.0248
+            }
+          }
+        }
+      ]
+    },
+    "throne": {
+      "reference": "ref-14",
+      "sourceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+      "anchor": "throne-print-ivory-stack.png",
+      "targetSha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+      "priorSha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+      "reviewRegions": [
+        {
+          "label": "Left gloved forearm and knee",
+          "reference": [
+            0,
+            0.505,
+            0.541,
+            0.366
+          ],
+          "candidate": [
+            0,
+            0.514,
+            0.541,
+            0.376
+          ]
+        },
+        {
+          "label": "Right glove, chair and knee",
+          "reference": [
+            0.479,
+            0.502,
+            0.521,
+            0.391
+          ],
+          "candidate": [
+            0.479,
+            0.502,
+            0.521,
+            0.391
+          ]
+        },
+        {
+          "label": "Near knee and pale reflections",
+          "reference": [
+            0.15,
+            0.585,
+            0.747,
+            0.415
+          ],
+          "candidate": [
+            0.15,
+            0.575,
+            0.747,
+            0.425
+          ]
+        },
+        {
+          "label": "Face, print and upper cape",
+          "reference": [
+            0,
+            0,
+            1,
+            0.567
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.567
+          ]
+        }
+      ],
+      "probes": {
+        "left hand at near knee": [
+          0.284,
+          0.669,
+          0.146,
+          0.129
+        ],
+        "right hand at near knee": [
+          0.638,
+          0.656,
+          0.146,
+          0.132
+        ]
+      },
+      "sourceRegions": {
+        "left hand at near knee": {
+          "nearWhiteShare": 0.0001,
+          "meanLuma": 0.3396,
+          "meanBlueMinusRed": 0.083
+        },
+        "right hand at near knee": {
+          "nearWhiteShare": 0.0205,
+          "meanLuma": 0.3732,
+          "meanBlueMinusRed": 0.1202
+        }
+      },
+      "targetRegions": {
+        "left hand at near knee": {
+          "nearWhiteShare": 0.0004,
+          "meanLuma": 0.2204,
+          "meanBlueMinusRed": 0.0712
+        },
+        "right hand at near knee": {
+          "nearWhiteShare": 0.0157,
+          "meanLuma": 0.3905,
+          "meanBlueMinusRed": 0.1326
+        }
+      },
+      "guides": {
+        "guide": {
+          "recipe": "drafts/throne-figure-contact-guide.json",
+          "sha256": "1a13c9cf3033ad139ee16fbcf66b7253830b94eb315e6ec6b6ef178b324f1658",
+          "size": {
+            "width": 954,
+            "height": 1648
+          }
+        }
+      },
+      "frames": [
+        {
+          "candidate": "throne-figure-contact-text.png",
+          "condition": "text",
+          "attachment": "throne-print-ivory-stack.png",
+          "sha256": "82ab048677c98b153c3586985499efb42784f247db452a68734295e159906be5",
+          "inputSha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 940,
+              "height": 1673
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -2.9988,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "inputFrame": {
+            "design": {
+              "width": 940,
+              "height": 1673
+            },
+            "actual": {
+              "width": 940,
+              "height": 1673
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "left hand at near knee": {
+              "nearWhiteShare": 0.0198,
+              "meanLuma": 0.2827,
+              "meanBlueMinusRed": 0.0904
+            },
+            "right hand at near knee": {
+              "nearWhiteShare": 0.0261,
+              "meanLuma": 0.3872,
+              "meanBlueMinusRed": 0.0982
+            }
+          },
+          "editRegion": [
+            0,
+            0.584,
+            1,
+            0.269
+          ],
+          "differences": {
+            "sample": {
+              "width": 360,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 62280,
+              "meanChannelDelta": 0.0953,
+              "changedShare": 0.2611
+            },
+            "outside": {
+              "pixels": 168120,
+              "meanChannelDelta": 0.0132,
+              "changedShare": 0.0143
+            }
+          }
+        },
+        {
+          "candidate": "throne-figure-contact-guide.png",
+          "condition": "guide",
+          "attachment": "throne-print-ivory-stack.png",
+          "sha256": "1a13c9cf3033ad139ee16fbcf66b7253830b94eb315e6ec6b6ef178b324f1658",
+          "inputSha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 940,
+              "height": 1673
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 3.0289,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "edgeBands": [],
+          "patches": {
+            "left hand at near knee": {
+              "nearWhiteShare": 0.0095,
+              "meanLuma": 0.3607,
+              "meanBlueMinusRed": 0.1118
+            },
+            "right hand at near knee": {
+              "nearWhiteShare": 0.0075,
+              "meanLuma": 0.4575,
+              "meanBlueMinusRed": 0.0825
+            }
+          },
+          "editRegion": [
+            0,
+            0.584,
+            1,
+            0.269
+          ],
+          "differences": null
+        },
+        {
+          "candidate": "throne-figure-contact-knee-shadow.png",
+          "condition": "shortened glove into knee contact",
+          "attachment": "throne-figure-contact-guide.png",
+          "sha256": "19008b6387f176a3083d1d7fc6229b73a4337e5db9da7350869ddb78a3fd2e12",
+          "inputSha256": "1a13c9cf3033ad139ee16fbcf66b7253830b94eb315e6ec6b6ef178b324f1658",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "left hand at near knee": {
+              "nearWhiteShare": 0.0128,
+              "meanLuma": 0.3362,
+              "meanBlueMinusRed": 0.0939
+            },
+            "right hand at near knee": {
+              "nearWhiteShare": 0.0101,
+              "meanLuma": 0.4604,
+              "meanBlueMinusRed": 0.0755
+            }
+          },
+          "editRegion": [
+            0.153,
+            0.644,
+            0.296,
+            0.171
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 12210,
+              "meanChannelDelta": 0.0524,
+              "changedShare": 0.2104
+            },
+            "outside": {
+              "pixels": 224590,
+              "meanChannelDelta": 0.0138,
+              "changedShare": 0.0277
+            }
+          }
+        }
+      ]
+    }
+  }
+}

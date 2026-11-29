@@ -1,0 +1,45 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Retouch this exact printed manga cover of the same two original adults in the chair and standing beside it. Correct the scale and gesture of only the leaning figure so the two faces read as distinct silhouettes across a long white gap.",
+  "focal": "The same two figure or chair planes and their revised local connection.",
+  "decisions": {
+    "moment": "Keep the scene intent and correct the named layered figure contact.",
+    "values": "Strong white space beside dark shapes and small pale opaque highlights.",
+    "light": "Retain source-like directional soft fill and short hard contact shadows.",
+    "space": "Keep the existing camera and the specified overlap.",
+    "color": "Carry over the exact palette and color behavior of the edit target.",
+    "material": "Opaque broad planes separated by selective tapered ink.",
+    "finish": "Preserve the tall trimmed jacket, exact original wording and all other editorial details."
+  },
+  "references": [
+    {
+      "id": "target",
+      "file": "../reference-inputs/duet-anchor-redraw.png",
+      "role": "target",
+      "use": "Use this complete original cover for all current art and exact printed elements."
+    },
+    {
+      "id": "shape",
+      "file": "../reference-inputs/duet-figure-contact-guide.png",
+      "role": "layout",
+      "use": "The schematic solid shapes mark only the edited person's new head, upper torso and the route to the fixed sleeve end. Use their scale and diagonal to set pose and separation. Use Image 1 for the same adult characters, hair, paint, clothing, title, chair and all other details."
+    }
+  ],
+  "change": [
+    "Keep the relaxed seated figure entirely fixed. Move the leaning dark-haired figure's head slightly left and about seven percent of the page upward, and reduce only that head group by roughly nine percent. Tilt that figure's face down toward the same seated character and keep their recognizable warm face, short dark hair, temple ornament and expression. The far left shoulder is raised, and the same visible sleeve carries a clearer long diagonal down-left from shoulder to wrist.",
+    "Rebuild only the leaning shoulder, neck and upper torso to meet the relocated head. Give the two figures a wider visible white diagonal gap between brows and chins. Keep the existing leaning wrist on its existing low left support by the chair and connect the sleeve with a believable elbow and its same cuff.",
+    "Keep the upper crown partly in front of the existing black masthead, retaining the exact upper title and full type hierarchy. Repaint the vacated footprint as the existing white paper or black display shape. Use opaque blue-navy cloth value shapes and small pale directional reflections that agree with the rest of the cover."
+  ],
+  "preserve": [
+    "Match the specified tall 106:183 full-bleed paper ratio. The input is a little narrower. Retain full height and every important edge contact while fitting the 954 × 1648 proportions. Keep all unmentioned silhouettes, wordmark, editorial wording, badge, credits, color hierarchy and the original overall pose."
+  ],
+  "exclude": [
+    "a border or separator strip",
+    "an inset margin",
+    "changed editorial wording"
+  ]
+}
