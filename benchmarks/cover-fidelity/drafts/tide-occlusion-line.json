@@ -1,0 +1,102 @@
+{
+  "mode": "generate",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Draw a local geometry reference for the overlap of two forms.",
+  "focal": "Where the existing near form occludes the far form.",
+  "decisions": {
+    "moment": "Keep the existing action.",
+    "values": "Use distinct flat guide marks.",
+    "light": "Show only the shape contact.",
+    "space": "Hold the intended relative location on a full vertical page.",
+    "color": "Use contrasting marks for each of the two forms.",
+    "material": "Draw a simple flat schematic.",
+    "finish": "Keep the surrounding page clear."
+  },
+  "layout": [
+    {
+      "id": "near-edge",
+      "kind": "object",
+      "box": [
+        0.416,
+        0.786,
+        0.584,
+        0.214
+      ],
+      "z": 0,
+      "description": "A visible schematic junction between existing forms.",
+      "guide": {
+        "fill": "#B71B61",
+        "shape": "polyline",
+        "points": [
+          [
+            0.035,
+            0.314
+          ],
+          [
+            0.188,
+            0.218
+          ],
+          [
+            0.344,
+            0.229
+          ],
+          [
+            0.495,
+            0.312
+          ],
+          [
+            0.664,
+            0.441
+          ],
+          [
+            0.847,
+            0.531
+          ],
+          [
+            1,
+            0.57
+          ]
+        ],
+        "strokeWidth": 0.014
+      }
+    },
+    {
+      "id": "far-sleeve-stop",
+      "kind": "object",
+      "box": [
+        0.416,
+        0.786,
+        0.584,
+        0.214
+      ],
+      "z": 1,
+      "description": "A visible schematic junction between existing forms.",
+      "guide": {
+        "fill": "#1A7899",
+        "shape": "polyline",
+        "points": [
+          [
+            0.706,
+            0.047
+          ],
+          [
+            0.735,
+            0.158
+          ],
+          [
+            0.78,
+            0.345
+          ],
+          [
+            0.841,
+            0.511
+          ]
+        ],
+        "strokeWidth": 0.014
+      }
+    }
+  ]
+}

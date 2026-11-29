@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **82.8/100** for style, with a range of **74–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **83.6/100** for style, with a range of **76–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -583,6 +583,16 @@ Nine blind groups covered Rings, Steel Warden, and Tide, with the current cover 
 Both Rings paint edits made the enclosed pale cells more legible. The prepared crop version scored 77 to 72 and 80 to 76 in its direct comparisons. In the repeat, the prepared crop and text-only versions received manga-cover scores of 89 and 88, below the required 90. The Steel Warden ochre return restored a broad gold face beside the cyan inset and won 83 to 80 and 79 to 76. It changed 2.00% of sampled pixels outside its edit window. Reviewers still saw a larger continuous gold wedge and fewer angular plate joins than in the reference. [Paired comparisons](archival-rechecks-paired.json) · [Edit measurements and hashes](archival-rechecks-measurements.json)
 
 Both Tide reframes and all three other trial renders came within 0.07% of the reference ratio. The Tide reframe with the broader knee reflection scored 74 to 71 and 80 to 77 against the prior cover. Reviewers preferred the new cool surface and identified a visible paper channel between knee and sleeve where the source overlaps those shapes. The selected update records the lower style score from the two reviews, 74. Steel Warden likewise enters at its lower score, 79. These replacements won direct comparisons and bring the archival average from 83.3 to 82.8. None meets the 100/100 style threshold. The ledger contains 549 cover renders and 748 blind rechecks. [Updated ten-cover selection](reviews.json) · [Trial ledger](trials.json)
+
+## Rebuilding overlap at the right page edge
+
+Tide and Steel Warden each used a matched edit with text alone, a two-line guide, or a two-plane guide. The guides were transparent outside the local marks and matched the target's dimensions. All eight renders, including two follow-ups, came within 0.07% of the source ratio. [Exact prompts and guide recipes](occlusion-contacts-experiments.json) · [Trim and edit measurements](occlusion-contacts-measurements.json)
+
+Tide's three first edits carried the knee across the far sleeve and through the right edge. The filled-plane version led the matched comparison at 78, compared with 76 for lines and 74 for text alone. Adding a pale cyan farther plane beat that filled-plane version 82 to 78 and 77 to 75, and beat the outgoing shortlist cover 82 to 74 and 77 to 71. Near-white share in the sampled right-edge window fell from 62.80% on the outgoing cover to 12.87% on the selected cover. The source reads as zero in that window. Reviewers still saw a brighter, taller cyan wedge than the source's shallow blue strip. [Blind comparisons](occlusion-contacts-paired.json) · [Right-edge measurements](occlusion-contacts-measurements.json)
+
+For Steel Warden, the text edit led the first matched comparison at 81, compared with 79 for lines and 76 for filled planes. A follow-up extended the cool armor backing through the right crop under the stepped silver plate. It beat the outgoing cover 84 to 74 and 84 to 77. It changed 1.72% of sampled pixels outside its intended window. The side is now mostly blue, and the source has more white, warm gold and cobalt variation through the same edge strip. The selected cover also keeps the gold and cyan too close together. [Blind comparisons](occlusion-contacts-paired.json) · [Edit measurements](occlusion-contacts-measurements.json)
+
+Both follow-ups won their direct comparisons and met the illustration and cover-type minimums. The shortlist uses the lower style review for each replacement and now averages 83.6, up from 82.8. Zero meet the 100/100 style target. The ledger contains 557 complete cover renders and 767 blind rechecks. [Updated ten-cover selection](reviews.json)
 
 ## Run the benchmark
 
