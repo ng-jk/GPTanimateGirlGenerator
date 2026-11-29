@@ -1,0 +1,834 @@
+{
+  "method": "Compare trim and actual input drift. Report near-white share, mean luminance, saturation and blue-minus-red balance in the crown and fringe paint windows. The rectangular windows can include several local hair values.",
+  "lanes": {
+    "epee": {
+      "reference": "ref-03",
+      "sourceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+      "anchor": "epee-cool-grip-blue-band.png",
+      "targetSha256": "4a9f567b7a7a567e4cd1fe573a5b71956f02eefe98f4ce1ccde4ca66347ae3f9",
+      "priorSha256": "4a9f567b7a7a567e4cd1fe573a5b71956f02eefe98f4ce1ccde4ca66347ae3f9",
+      "reviewRegions": [
+        {
+          "label": "Crown shadow and opaque light",
+          "reference": [
+            0.223,
+            0.171,
+            0.403,
+            0.18
+          ],
+          "candidate": [
+            0.224,
+            0.175,
+            0.433,
+            0.182
+          ]
+        },
+        {
+          "label": "Fringe locks, eye and contour",
+          "reference": [
+            0.237,
+            0.264,
+            0.397,
+            0.207
+          ],
+          "candidate": [
+            0.221,
+            0.263,
+            0.432,
+            0.216
+          ]
+        },
+        {
+          "label": "Guard, steel blade and hands",
+          "reference": [
+            0.461,
+            0.008,
+            0.504,
+            0.703
+          ],
+          "candidate": [
+            0.49,
+            0.001,
+            0.504,
+            0.708
+          ]
+        },
+        {
+          "label": "Hair sweep and full lower crop",
+          "reference": [
+            0,
+            0.429,
+            0.999,
+            0.571
+          ],
+          "candidate": [
+            0,
+            0.432,
+            1,
+            0.568
+          ]
+        }
+      ],
+      "probes": {
+        "upper crown light": [
+          0.308,
+          0.211,
+          0.196,
+          0.031
+        ],
+        "crown shadow turn": [
+          0.297,
+          0.24,
+          0.209,
+          0.035
+        ],
+        "forehead fringe": [
+          0.363,
+          0.278,
+          0.177,
+          0.06
+        ]
+      },
+      "sourceRegions": {
+        "upper crown light": {
+          "nearWhiteShare": 0.1579,
+          "meanLuma": 0.7696,
+          "meanBlueMinusRed": -0.0657,
+          "meanSaturation": 0.2172
+        },
+        "crown shadow turn": {
+          "nearWhiteShare": 0.0019,
+          "meanLuma": 0.4408,
+          "meanBlueMinusRed": 0.0849,
+          "meanSaturation": 0.4772
+        },
+        "forehead fringe": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.6899,
+          "meanBlueMinusRed": -0.0737,
+          "meanSaturation": 0.2789
+        }
+      },
+      "targetRegions": {
+        "upper crown light": {
+          "nearWhiteShare": 0.1433,
+          "meanLuma": 0.7496,
+          "meanBlueMinusRed": -0.0941,
+          "meanSaturation": 0.2245
+        },
+        "crown shadow turn": {
+          "nearWhiteShare": 0.008,
+          "meanLuma": 0.4023,
+          "meanBlueMinusRed": 0.0026,
+          "meanSaturation": 0.5751
+        },
+        "forehead fringe": {
+          "nearWhiteShare": 0.0139,
+          "meanLuma": 0.666,
+          "meanBlueMinusRed": -0.0342,
+          "meanSaturation": 0.3057
+        }
+      },
+      "guides": {
+        "value": {
+          "recipe": "drafts/epee-crown-planes-plate.json",
+          "sha256": "50e47db724ddca7ede8c0bc0fedd433ed3a0c9060acd8bee756831bd27131e3b",
+          "size": {
+            "width": 954,
+            "height": 1648
+          }
+        }
+      },
+      "board": {
+        "attachment": "epee-crown-planes-board.png",
+        "recipe": "boards/epee-crown-planes-board.json",
+        "sha256": "3c3bb7be0a8297372cbacd29c66b5b157811dee9d7ee84b489ccbbfcba831306"
+      },
+      "frames": [
+        {
+          "candidate": "epee-crown-planes-board.png",
+          "condition": "finish board",
+          "attachment": "epee-cool-grip-blue-band.png",
+          "sha256": "3c3bb7be0a8297372cbacd29c66b5b157811dee9d7ee84b489ccbbfcba831306",
+          "inputSha256": "4a9f567b7a7a567e4cd1fe573a5b71956f02eefe98f4ce1ccde4ca66347ae3f9",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1649
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "upper crown light": {
+              "nearWhiteShare": 0.129,
+              "meanLuma": 0.7253,
+              "meanBlueMinusRed": -0.0989,
+              "meanSaturation": 0.2464
+            },
+            "crown shadow turn": {
+              "nearWhiteShare": 0.0032,
+              "meanLuma": 0.4053,
+              "meanBlueMinusRed": 0.1113,
+              "meanSaturation": 0.548
+            },
+            "forehead fringe": {
+              "nearWhiteShare": 0.0039,
+              "meanLuma": 0.5817,
+              "meanBlueMinusRed": -0.0604,
+              "meanSaturation": 0.4022
+            }
+          },
+          "editRegion": [
+            0.239,
+            0.182,
+            0.402,
+            0.26
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 25050,
+              "meanChannelDelta": 0.0543,
+              "changedShare": 0.3194
+            },
+            "outside": {
+              "pixels": 211750,
+              "meanChannelDelta": 0.0148,
+              "changedShare": 0.0277
+            }
+          }
+        },
+        {
+          "candidate": "epee-crown-planes-mapped.png",
+          "condition": "finish board and crown value plate",
+          "attachment": "epee-cool-grip-blue-band.png",
+          "sha256": "3d42b25729491d69bb87b6bf71542bd8d4d9df9d732da9d37366965932879cea",
+          "inputSha256": "4a9f567b7a7a567e4cd1fe573a5b71956f02eefe98f4ce1ccde4ca66347ae3f9",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1649
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "upper crown light": {
+              "nearWhiteShare": 0.1419,
+              "meanLuma": 0.7355,
+              "meanBlueMinusRed": -0.08,
+              "meanSaturation": 0.2334
+            },
+            "crown shadow turn": {
+              "nearWhiteShare": 0.0122,
+              "meanLuma": 0.5138,
+              "meanBlueMinusRed": 0.0373,
+              "meanSaturation": 0.4545
+            },
+            "forehead fringe": {
+              "nearWhiteShare": 0.0036,
+              "meanLuma": 0.6057,
+              "meanBlueMinusRed": -0.0423,
+              "meanSaturation": 0.3624
+            }
+          },
+          "editRegion": [
+            0.239,
+            0.182,
+            0.402,
+            0.26
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 25050,
+              "meanChannelDelta": 0.0614,
+              "changedShare": 0.3276
+            },
+            "outside": {
+              "pixels": 211750,
+              "meanChannelDelta": 0.0223,
+              "changedShare": 0.0703
+            }
+          }
+        },
+        {
+          "candidate": "epee-crown-planes-fringe-chips.png",
+          "condition": "reviewer-directed local edit",
+          "attachment": "epee-crown-planes-board.png",
+          "sha256": "5c0eb8fc14ca7574f4a360246dfafdaebfe09fa3da6da8b8eda616c4fe17883b",
+          "inputSha256": "3c3bb7be0a8297372cbacd29c66b5b157811dee9d7ee84b489ccbbfcba831306",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1649
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "upper crown light": {
+              "nearWhiteShare": 0.1351,
+              "meanLuma": 0.7143,
+              "meanBlueMinusRed": -0.0901,
+              "meanSaturation": 0.2442
+            },
+            "crown shadow turn": {
+              "nearWhiteShare": 0.0004,
+              "meanLuma": 0.3919,
+              "meanBlueMinusRed": 0.1397,
+              "meanSaturation": 0.5454
+            },
+            "forehead fringe": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.5644,
+              "meanBlueMinusRed": -0.0226,
+              "meanSaturation": 0.4033
+            }
+          },
+          "editRegion": [
+            0.247,
+            0.208,
+            0.404,
+            0.22
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 21150,
+              "meanChannelDelta": 0.0588,
+              "changedShare": 0.3457
+            },
+            "outside": {
+              "pixels": 215650,
+              "meanChannelDelta": 0.0125,
+              "changedShare": 0.0184
+            }
+          }
+        }
+      ]
+    },
+    "reach": {
+      "reference": "ref-13",
+      "sourceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+      "anchor": "reach-curved-coarse-hair-masses.png",
+      "targetSha256": "9b517600afe293d9f3758f4badb7c51ca7501d13ba46c301c97705e6872c0664",
+      "priorSha256": "9b517600afe293d9f3758f4badb7c51ca7501d13ba46c301c97705e6872c0664",
+      "reviewRegions": [
+        {
+          "label": "Crown light and dark breaks",
+          "reference": [
+            0.136,
+            0.099,
+            0.563,
+            0.252
+          ],
+          "candidate": [
+            0.176,
+            0.145,
+            0.516,
+            0.212
+          ]
+        },
+        {
+          "label": "Fringe and original face",
+          "reference": [
+            0.241,
+            0.195,
+            0.498,
+            0.28
+          ],
+          "candidate": [
+            0.2,
+            0.23,
+            0.482,
+            0.237
+          ]
+        },
+        {
+          "label": "Head, back hand and masthead",
+          "reference": [
+            0.01,
+            0,
+            0.99,
+            0.422
+          ],
+          "candidate": [
+            0.005,
+            0,
+            0.995,
+            0.449
+          ]
+        },
+        {
+          "label": "Near hand and uniform folds",
+          "reference": [
+            0,
+            0.421,
+            0.857,
+            0.543
+          ],
+          "candidate": [
+            0,
+            0.447,
+            0.82,
+            0.523
+          ]
+        }
+      ],
+      "probes": {
+        "left crest paint": [
+          0.276,
+          0.206,
+          0.132,
+          0.033
+        ],
+        "right crown paint": [
+          0.449,
+          0.211,
+          0.105,
+          0.032
+        ],
+        "fringe coral midtone": [
+          0.344,
+          0.247,
+          0.236,
+          0.059
+        ]
+      },
+      "sourceRegions": {
+        "left crest paint": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.5699,
+          "meanBlueMinusRed": -0.4247,
+          "meanSaturation": 0.4947
+        },
+        "right crown paint": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.6132,
+          "meanBlueMinusRed": -0.3406,
+          "meanSaturation": 0.4198
+        },
+        "fringe coral midtone": {
+          "nearWhiteShare": 0.1069,
+          "meanLuma": 0.6342,
+          "meanBlueMinusRed": -0.2112,
+          "meanSaturation": 0.3348
+        }
+      },
+      "targetRegions": {
+        "left crest paint": {
+          "nearWhiteShare": 0.0031,
+          "meanLuma": 0.5892,
+          "meanBlueMinusRed": -0.3718,
+          "meanSaturation": 0.4947
+        },
+        "right crown paint": {
+          "nearWhiteShare": 0.0021,
+          "meanLuma": 0.6112,
+          "meanBlueMinusRed": -0.3682,
+          "meanSaturation": 0.4766
+        },
+        "fringe coral midtone": {
+          "nearWhiteShare": 0.0005,
+          "meanLuma": 0.5075,
+          "meanBlueMinusRed": -0.5114,
+          "meanSaturation": 0.5806
+        }
+      },
+      "guides": {
+        "value": {
+          "recipe": "drafts/reach-crown-planes-plate.json",
+          "sha256": "4b916d86ef69a7d2005ee01b1feaf92dfaa7e6947500f0c30ebed6bcaf7d5acd",
+          "size": {
+            "width": 954,
+            "height": 1648
+          }
+        }
+      },
+      "board": {
+        "attachment": "reach-crown-planes-board.png",
+        "recipe": "boards/reach-crown-planes-board.json",
+        "sha256": "628c8cf70109d6518d2d1804d779f28d228cb557c4797cc326ae8408e3e66e1a"
+      },
+      "frames": [
+        {
+          "candidate": "reach-crown-planes-board.png",
+          "condition": "finish board",
+          "attachment": "reach-curved-coarse-hair-masses.png",
+          "sha256": "977b6de7d9da26f128d111646d4829e2c6376211b2ad99d981ab2323602599fc",
+          "inputSha256": "9b517600afe293d9f3758f4badb7c51ca7501d13ba46c301c97705e6872c0664",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 940,
+              "height": 1673
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -2.9988,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "inputFrame": {
+            "design": {
+              "width": 940,
+              "height": 1673
+            },
+            "actual": {
+              "width": 940,
+              "height": 1673
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "left crest paint": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.6976,
+              "meanBlueMinusRed": -0.3541,
+              "meanSaturation": 0.3828
+            },
+            "right crown paint": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.6495,
+              "meanBlueMinusRed": -0.4016,
+              "meanSaturation": 0.4393
+            },
+            "fringe coral midtone": {
+              "nearWhiteShare": 0.0001,
+              "meanLuma": 0.5442,
+              "meanBlueMinusRed": -0.4779,
+              "meanSaturation": 0.5363
+            }
+          },
+          "editRegion": [
+            0.183,
+            0.157,
+            0.483,
+            0.28
+          ],
+          "differences": {
+            "sample": {
+              "width": 360,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 31500,
+              "meanChannelDelta": 0.0398,
+              "changedShare": 0.1736
+            },
+            "outside": {
+              "pixels": 198900,
+              "meanChannelDelta": 0.0108,
+              "changedShare": 0.0089
+            }
+          }
+        },
+        {
+          "candidate": "reach-crown-planes-mapped.png",
+          "condition": "finish board and crown value plate",
+          "attachment": "reach-curved-coarse-hair-masses.png",
+          "sha256": "5a0913f020f50dd67678de67310955f9189f9b01179b2d795544dbb677b24269",
+          "inputSha256": "9b517600afe293d9f3758f4badb7c51ca7501d13ba46c301c97705e6872c0664",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 940,
+              "height": 1673
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 3.0289,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "edgeBands": [],
+          "patches": {
+            "left crest paint": {
+              "nearWhiteShare": 0.0002,
+              "meanLuma": 0.7123,
+              "meanBlueMinusRed": -0.3358,
+              "meanSaturation": 0.354
+            },
+            "right crown paint": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.5875,
+              "meanBlueMinusRed": -0.4833,
+              "meanSaturation": 0.5117
+            },
+            "fringe coral midtone": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.5445,
+              "meanBlueMinusRed": -0.497,
+              "meanSaturation": 0.5525
+            }
+          },
+          "editRegion": [
+            0.183,
+            0.157,
+            0.483,
+            0.28
+          ],
+          "differences": null
+        },
+        {
+          "candidate": "reach-crown-planes-low-rear-arm.png",
+          "condition": "reviewer-directed local edit",
+          "attachment": "reach-crown-planes-mapped.png",
+          "sha256": "42e7ed2fb4a3b7363c660365485ceb30a195af5380f9d91473fbb6c4c2665154",
+          "inputSha256": "5a0913f020f50dd67678de67310955f9189f9b01179b2d795544dbb677b24269",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "left crest paint": {
+              "nearWhiteShare": 0.0006,
+              "meanLuma": 0.7078,
+              "meanBlueMinusRed": -0.3471,
+              "meanSaturation": 0.3632
+            },
+            "right crown paint": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.585,
+              "meanBlueMinusRed": -0.4926,
+              "meanSaturation": 0.5189
+            },
+            "fringe coral midtone": {
+              "nearWhiteShare": 0.0001,
+              "meanLuma": 0.5459,
+              "meanBlueMinusRed": -0.5055,
+              "meanSaturation": 0.5573
+            }
+          },
+          "editRegion": [
+            0.563,
+            0.115,
+            0.437,
+            0.347
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 36126,
+              "meanChannelDelta": 0.1481,
+              "changedShare": 0.3964
+            },
+            "outside": {
+              "pixels": 200674,
+              "meanChannelDelta": 0.0133,
+              "changedShare": 0.0197
+            }
+          }
+        },
+        {
+          "candidate": "reach-crown-planes-steel-drape.png",
+          "condition": "subdued chain arc and drape beside horizontal arm",
+          "attachment": "reach-crown-planes-low-rear-arm.png",
+          "sha256": "a6b92e72c5b6f177a28d2773fa7bae623a130ef2141c1b3cbe038005d57d942b",
+          "inputSha256": "42e7ed2fb4a3b7363c660365485ceb30a195af5380f9d91473fbb6c4c2665154",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "left crest paint": {
+              "nearWhiteShare": 0.0012,
+              "meanLuma": 0.703,
+              "meanBlueMinusRed": -0.3575,
+              "meanSaturation": 0.3724
+            },
+            "right crown paint": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.5844,
+              "meanBlueMinusRed": -0.5022,
+              "meanSaturation": 0.5259
+            },
+            "fringe coral midtone": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.5491,
+              "meanBlueMinusRed": -0.5124,
+              "meanSaturation": 0.5605
+            }
+          },
+          "editRegion": [
+            0.598,
+            0.087,
+            0.402,
+            0.4
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 38293,
+              "meanChannelDelta": 0.0337,
+              "changedShare": 0.0859
+            },
+            "outside": {
+              "pixels": 198507,
+              "meanChannelDelta": 0.01,
+              "changedShare": 0.0095
+            }
+          }
+        }
+      ]
+    }
+  }
+}

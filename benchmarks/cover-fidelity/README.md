@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **82.5/100** for style, with a range of **76–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.4/100** for style, with a range of **75–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -724,6 +724,16 @@ The proof won both matched comparisons for each cover. It gave Action a more com
 Action's follow-up lowered the chain to open a white pocket around the red badge. The chain still grazes the disk and one reviewer saw a pointed link end below it. Duet's follow-up feathered the hard credit outline and kept the printed words legible against gold. The remaining halo is warmer than the near-white one in the source. Both follow-ups beat their initial proof version and the previous selected cover in both comparisons. [Blind comparisons](print-accents-paired.json)
 
 Action enters the selection at style 80 and illustration 90. Duet enters at style 76 and illustration 92. The two changes offset in the archived ratings, keeping the ten-cover average at 82.5. The ledger contains 629 cover renders and 998 blind rechecks. Zero covers meet the 100/100 style target. [Ten-cover selection](reviews.json)
+
+## Painting the crown and restoring the rear chain
+
+Épée and Reaching Cartographer used one compact repaint prompt each. Both conditions used the same four-tile paint board. The second condition added a transparent full-size plate mapping the pale crown, darker turn and smaller broken accents. These were single renders per condition. [Exact prompts, boards and plates](crown-planes-experiments.json)
+
+On Épée, the board alone led 82 to 80 and 84 to 82 against the added plate. Its dark blue-violet turn stayed clearer, and 2.77% of sampled pixels changed outside the edit window, compared with 7.03% with the plate. Against the selected Épée, the board won three comparisons and lost one. The later cream flecks detached from the underlying fringe paint and received 89 for finish in one review. The existing Épée remains selected. [Trim, color and drift evidence](crown-planes-measurements.json) · [Blind comparisons](crown-planes-paired.json)
+
+On Reaching Cartographer, adding the full-size plate brought the page within 0.07% of the source aspect ratio. The board alone stayed about 3% narrower. The initial paint edits lost their comparisons against the selected cover. Lowering the rear forearm opened white space around the credits, but the upper chain became too horizontal. The final edit restored a sloping silver-gray arc and a short return beside the lowered wrist, with 0.95% sampled change outside the edited area. It led the arm-only edit 75 to 73 and 82 to 79, and the outgoing cover 75 to 73 and 82 to 80. Both final reviews gave it 90 for illustration. The rear grip still reads as a fist, and part of the chain fades before the credit column. [Blind comparisons](crown-planes-paired.json)
+
+The new Reaching Cartographer enters at the lower style score of 75. The earlier archive score of 86 came from a different group of reviewers. The change brings the recorded ten-cover average to 81.4, with zero covers at the 100/100 target. The ledger contains 636 finished renders and 1,021 blind rechecks. [Ten-cover selection](reviews.json)
 
 ## Run the benchmark
 

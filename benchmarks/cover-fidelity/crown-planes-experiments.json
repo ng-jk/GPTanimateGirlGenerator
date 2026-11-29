@@ -1,0 +1,173 @@
+{
+  "method": "For each cover, run the same focused crown and fringe repaint with the incumbent generated cover and a four-tile paint board. The matched alternate adds a full-size transparent plate marking the size of the bright mass, darker turn and interrupted smaller reflections. The plate marks value placement only. Keep the original pose, outline, face, setting and editorial artwork. The last two trials address a reviewer-directed fringe paint correction on Épée and a lower rear arm on Reaching Cartographer. The second Reach follow-up rebuilds the diagonal and descending chain returns around the lowered wrist.",
+  "origin": "generated-retouch",
+  "lanes": {
+    "epee": {
+      "reference": "ref-03",
+      "anchor": "epee-cool-grip-blue-band.png",
+      "priorShortlist": "epee-cool-grip-blue-band.png",
+      "reviewRegions": "phase76/epee-regions.json",
+      "editRegion": [
+        0.239,
+        0.182,
+        0.402,
+        0.26
+      ],
+      "probes": {
+        "upper crown light": [
+          0.308,
+          0.211,
+          0.196,
+          0.031
+        ],
+        "crown shadow turn": [
+          0.297,
+          0.24,
+          0.209,
+          0.035
+        ],
+        "forehead fringe": [
+          0.363,
+          0.278,
+          0.177,
+          0.06
+        ]
+      },
+      "guides": {
+        "value": "drafts/epee-crown-planes-plate.json"
+      },
+      "board": {
+        "attachment": "epee-crown-planes-board.png",
+        "recipe": "boards/epee-crown-planes-board.json"
+      },
+      "draft": "drafts/epee-crown-planes-edit.json",
+      "conditions": [
+        {
+          "candidate": "epee-crown-planes-board.png",
+          "condition": "finish board",
+          "attachments": [
+            "epee-cool-grip-blue-band.png",
+            "epee-crown-planes-board.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRefine the crown and front lock paint on this exact original adult Épée manga cover.\n\nChange only these elements:\n- Repaint the rose-lilac crown and visible forward locks on the original character only. Give the top of the crown a relatively broad warm ivory-pink light, in two merging bends with a few short pearl glints. Keep rose as the core middletone. Under that light place an arc of muted dark blue-violet at the crown turn, from the raised sleeve contact across the head, with a compact abrupt edge at the left sleeve and a shorter soft turn at the right. Match the original existing contour of the hair and preserve the hair color at its edges.\n- Group the fringe over the forehead into four clear overlapping locks. In each, place one long muted lilac volume patch or short warm reflected edge, with dark narrow gaps at genuine overlaps. Replace tiny repeated strands with only a short tapered crease where hair crosses hair. Use a few cream and rose paint breaks instead of a continuous parallel shine. Leave the original adult face, gaze, lower streaming hair, raised gloves and sword intact.\n\nPreserve these elements:\n- Keep the exact adult identity, eye shape, expression, gold guard and cool steel, foil, props, trim, all credits, black display letters, red and black masthead and pose unchanged.\n- Return the full unbordered 106:183 printed page with every other region of the original artwork.\n\nImage inputs in attachment order:\nImage 1 (target): Use the exact existing printed cover and original adult character. Hold every established shape, letter and gesture outside the named crown and front hair.\nImage 2 (finish): Use the isolated cropped paint examples for edge softness, shape size and relative pale versus dark paint. Keep the face and own existing hair silhouette from Image 1.\n\nKeep the image free of flat triangles in final paint, multiple parallel electric streaks, new lettering, a border or margin."
+        },
+        {
+          "candidate": "epee-crown-planes-mapped.png",
+          "condition": "finish board and crown value plate",
+          "attachments": [
+            "epee-cool-grip-blue-band.png",
+            "epee-crown-planes-board.png",
+            "epee-crown-planes-plate.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRefine the crown and front lock paint on this exact original adult Épée manga cover.\n\nChange only these elements:\n- Repaint the rose-lilac crown and visible forward locks on the original character only. Give the top of the crown a relatively broad warm ivory-pink light, in two merging bends with a few short pearl glints. Keep rose as the core middletone. Under that light place an arc of muted dark blue-violet at the crown turn, from the raised sleeve contact across the head, with a compact abrupt edge at the left sleeve and a shorter soft turn at the right. Match the original existing contour of the hair and preserve the hair color at its edges.\n- Group the fringe over the forehead into four clear overlapping locks. In each, place one long muted lilac volume patch or short warm reflected edge, with dark narrow gaps at genuine overlaps. Replace tiny repeated strands with only a short tapered crease where hair crosses hair. Use a few cream and rose paint breaks instead of a continuous parallel shine. Leave the original adult face, gaze, lower streaming hair, raised gloves and sword intact.\n\nPreserve these elements:\n- Keep the exact adult identity, eye shape, expression, gold guard and cool steel, foil, props, trim, all credits, black display letters, red and black masthead and pose unchanged.\n- Return the full unbordered 106:183 printed page with every other region of the original artwork.\n\nImage inputs in attachment order:\nImage 1 (target): Use the exact existing printed cover and original adult character. Hold every established shape, letter and gesture outside the named crown and front hair.\nImage 2 (finish): Use the isolated cropped paint examples for edge softness, shape size and relative pale versus dark paint. Keep the face and own existing hair silhouette from Image 1.\nImage 3 (layout): The sparse transparent placement guide marks the approximate extent and direction of lighter top planes, darker color turns and smaller breaks. Paint those values as part of the existing hair in Image 1. Use Image 2 for pigment edges, not the plate polygons.\n\nKeep the image free of flat triangles in final paint, multiple parallel electric streaks, new lettering, a border or margin."
+        },
+        {
+          "candidate": "epee-crown-planes-fringe-chips.png",
+          "condition": "reviewer-directed local edit",
+          "attachments": [
+            "epee-crown-planes-board.png"
+          ],
+          "draft": "drafts/epee-crown-planes-fringe-chips.json",
+          "editRegion": [
+            0.247,
+            0.208,
+            0.404,
+            0.22
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nAdd separated warm ivory paint breaks on the existing Épée fringe.\n\nChange only these elements:\n- Change only the painted front fringe above the eyes. Keep the fairly broad pale pink crown and the deep indigo shadow below it. Replace the long thin parallel fringe shine with one main opaque pale pink patch following the angled turn of two front locks. Within the light area add only two small irregular cream-yellow flecks and a short warm pale edge where the right lock turns toward the blade.\n- Paint firm starts on the crease side and short muted mauve half-tones on the curves. Preserve dark ink alcoves between locks, existing bangs silhouettes, eye corners and brows. Keep every change inside the existing painted hair.\n\nPreserve these elements:\n- Keep the exact adult identity, eye shape, expression, gold guard and cool steel, foil, props, trim, all credits, black display letters, red and black masthead and pose unchanged.\n- Return the full unbordered 106:183 printed page with every other region of the original artwork.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete generated cover for the exact existing adult character, original art, typography, framing and all unmentioned shapes.\n\nKeep the image free of flat triangles in final paint, multiple parallel electric streaks, new lettering, a border or margin."
+        }
+      ]
+    },
+    "reach": {
+      "reference": "ref-13",
+      "anchor": "reach-curved-coarse-hair-masses.png",
+      "priorShortlist": "reach-curved-coarse-hair-masses.png",
+      "reviewRegions": "phase76/reach-regions.json",
+      "editRegion": [
+        0.183,
+        0.157,
+        0.483,
+        0.28
+      ],
+      "probes": {
+        "left crest paint": [
+          0.276,
+          0.206,
+          0.132,
+          0.033
+        ],
+        "right crown paint": [
+          0.449,
+          0.211,
+          0.105,
+          0.032
+        ],
+        "fringe coral midtone": [
+          0.344,
+          0.247,
+          0.236,
+          0.059
+        ]
+      },
+      "guides": {
+        "value": "drafts/reach-crown-planes-plate.json"
+      },
+      "board": {
+        "attachment": "reach-crown-planes-board.png",
+        "recipe": "boards/reach-crown-planes-board.json"
+      },
+      "draft": "drafts/reach-crown-planes-edit.json",
+      "conditions": [
+        {
+          "candidate": "reach-crown-planes-board.png",
+          "condition": "finish board",
+          "attachments": [
+            "reach-curved-coarse-hair-masses.png",
+            "reach-crown-planes-board.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRefine the crown and front lock paint on this exact original adult Reaching Cartographer manga cover.\n\nChange only these elements:\n- Repaint the broad coral crown and front fringe only. Keep the original flowing outline, the hair knot, ponytail and ribbon absolutely fixed. Put one main broken pale peach-cool pink reflection just left of the part across the upper fringe and adjacent crown. Use two wide irregular light shapes that flow across several neighboring coral locks, with an ivory-pink crest toward the upper left and a smaller cool pink opening toward the right, about 19% to 27% down the page. Break the light at lock roots instead of painting an unbroken shiny sawtooth stripe.\n- Make the main crown midtone luminous peach coral, with some muted warm rust between groups and very small violet-rose turns beneath the main paint. Keep three or four broad frontal locks and short pen lines only at their real tip and overlap joints. Let the lower edges of major light masses turn softly away into coral. Preserve the original adult face, eyes, forehand, sleeve and coat paint and every other element.\n\nPreserve these elements:\n- Keep exact original masthead words, role credits, blue volume badge, dark blue uniform folds, crown outline, ponytail, both hands, steel links, lower sash and full printed trim. Fit the full art to the tall 106:183 print trim with no borders or lost wording.\n- Return the full unbordered 106:183 printed page with every other region of the original artwork.\n\nImage inputs in attachment order:\nImage 1 (target): Use the exact existing printed cover and original adult character. Hold every established shape, letter and gesture outside the named crown and front hair.\nImage 2 (finish): Use the isolated cropped paint examples for edge softness, shape size and relative pale versus dark paint. Keep the face and own existing hair silhouette from Image 1.\n\nKeep the image free of flat triangles in final paint, multiple parallel electric streaks, new lettering, a border or margin."
+        },
+        {
+          "candidate": "reach-crown-planes-mapped.png",
+          "condition": "finish board and crown value plate",
+          "attachments": [
+            "reach-curved-coarse-hair-masses.png",
+            "reach-crown-planes-board.png",
+            "reach-crown-planes-plate.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRefine the crown and front lock paint on this exact original adult Reaching Cartographer manga cover.\n\nChange only these elements:\n- Repaint the broad coral crown and front fringe only. Keep the original flowing outline, the hair knot, ponytail and ribbon absolutely fixed. Put one main broken pale peach-cool pink reflection just left of the part across the upper fringe and adjacent crown. Use two wide irregular light shapes that flow across several neighboring coral locks, with an ivory-pink crest toward the upper left and a smaller cool pink opening toward the right, about 19% to 27% down the page. Break the light at lock roots instead of painting an unbroken shiny sawtooth stripe.\n- Make the main crown midtone luminous peach coral, with some muted warm rust between groups and very small violet-rose turns beneath the main paint. Keep three or four broad frontal locks and short pen lines only at their real tip and overlap joints. Let the lower edges of major light masses turn softly away into coral. Preserve the original adult face, eyes, forehand, sleeve and coat paint and every other element.\n\nPreserve these elements:\n- Keep exact original masthead words, role credits, blue volume badge, dark blue uniform folds, crown outline, ponytail, both hands, steel links, lower sash and full printed trim. Fit the full art to the tall 106:183 print trim with no borders or lost wording.\n- Return the full unbordered 106:183 printed page with every other region of the original artwork.\n\nImage inputs in attachment order:\nImage 1 (target): Use the exact existing printed cover and original adult character. Hold every established shape, letter and gesture outside the named crown and front hair.\nImage 2 (finish): Use the isolated cropped paint examples for edge softness, shape size and relative pale versus dark paint. Keep the face and own existing hair silhouette from Image 1.\nImage 3 (layout): The sparse transparent placement guide marks the approximate extent and direction of lighter top planes, darker color turns and smaller breaks. Paint those values as part of the existing hair in Image 1. Use Image 2 for pigment edges, not the plate polygons.\n\nKeep the image free of flat triangles in final paint, multiple parallel electric streaks, new lettering, a border or margin."
+        },
+        {
+          "candidate": "reach-crown-planes-low-rear-arm.png",
+          "condition": "reviewer-directed local edit",
+          "attachments": [
+            "reach-crown-planes-mapped.png"
+          ],
+          "draft": "drafts/reach-crown-planes-low-rear-arm.json",
+          "editRegion": [
+            0.563,
+            0.115,
+            0.437,
+            0.347
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nLower the rear wrist and arm into a forward horizontal gesture on the exact existing Reaching Cartographer cover.\n\nChange only these elements:\n- Change only the rear arm at the upper right. Keep its blue upper-sleeve root anchored. Rotate the rear forearm down toward horizontal so the gold cuff and grasping hand are at about the height of the eyes, around 28% down the page. The existing arm starts beside the right shoulder, sweeps just to the right above the stacked credits and then returns in a compact angular wrist. Bring the outer part of its existing chain grip softly through the right trim. Keep the rear hand visibly smaller than the foreground glove.\n- Retain the original cyan-steel chain color and continue it through the previous route as a natural looser curve behind the head. The rear pale wrist and gold cuff keep small soft highlights and a believable hinged profile. Restore quiet white background behind the old raised forearm. Keep the existing coral hair, pale crown light and strands fixed, and keep the fully lettered existing page.\n\nPreserve these elements:\n- Keep exact front hand, short gold cuffs, masthead and all existing names, the current crown highlights, face, navy costume, sash, legs and full 106:183 print trim. Preserve every part outside the revised rear arm and chain.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete generated cover for the exact existing adult character, original art, typography, framing and all unmentioned shapes.\n\nKeep the image free of flat triangles in final paint, multiple parallel electric streaks, new lettering, a border or margin."
+        },
+        {
+          "candidate": "reach-crown-planes-steel-drape.png",
+          "condition": "subdued chain arc and drape beside horizontal arm",
+          "attachments": [
+            "reach-crown-planes-low-rear-arm.png"
+          ],
+          "draft": "drafts/reach-crown-planes-steel-drape.json",
+          "editRegion": [
+            0.598,
+            0.087,
+            0.402,
+            0.4
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRestore the upper diagonal and right-side return of the existing chain on this original Reaching Cartographer cover.\n\nChange only these elements:\n- Adjust only the upper-right chain and the small return beside the existing rear wrist. The pale upper-right white field needs a freely suspended run of a few cool silver-gray links. Emerge just below the right end of the black display type, make an oblique descent behind the now nearly horizontal far forearm and connect naturally to the already held links at the right paper edge. Leave a visible strip of white between chain and the face, with its arc ending outside the trim.\n- Let a short lower return drop near-vertically behind the wrist and just right of the blue sleeve, before disappearing behind the printed credit space. Its continuation remains physically connected. Give each link a pale broad blue-gray reflection with a little green-gray midtone, taking down the electric cyan and keeping the metal darker than the blank paper. Keep the exact chain grip, cuff and most lower links where they are.\n\nPreserve these elements:\n- Hold the rear arm at eye height, upper hair, near palm and cuff, costume, sash, all faces and silhouettes and every word. Keep the exact full 106:183 portrait page and all lettering.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete generated printed cover. Preserve the lowered rear forearm, leading palm, exact face and hair, figure and editorial art.\n\nKeep the image free of flat triangles in final paint, multiple parallel electric streaks, new lettering, a border or margin."
+        }
+      ]
+    }
+  }
+}

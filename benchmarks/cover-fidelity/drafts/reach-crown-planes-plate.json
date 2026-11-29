@@ -1,0 +1,232 @@
+{
+  "mode": "generate",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Export the original crown light and shadow placement as a sparse print-scale plate.",
+  "focal": "Broad highlights and broken color shapes inside the existing crown silhouette.",
+  "decisions": {
+    "moment": "Preserve the existing adult character, page-scale silhouette, costume and action.",
+    "values": "Use one clearly legible light mass and a grouped reflected shadow around the crown.",
+    "light": "Follow the original light and the supplied finish samples.",
+    "space": "Retain the position of the whole head, all printed landmarks and the page crop.",
+    "color": "Keep the original hair identity and work within its color family.",
+    "material": "Use mixed hard and soft edges, small separated contact strokes, and opaque hair lights.",
+    "finish": "Return the entire slim, full-bleed printed cover."
+  },
+  "layout": [
+    {
+      "id": "crest-opaque-light",
+      "kind": "object",
+      "box": [
+        0.257,
+        0.19,
+        0.176,
+        0.061
+      ],
+      "z": 2,
+      "description": "crest opaque light",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#F4C7CC",
+        "points": [
+          [
+            0,
+            0.721311
+          ],
+          [
+            0.176136,
+            0.47541
+          ],
+          [
+            0.392045,
+            0.196721
+          ],
+          [
+            0.636364,
+            0.016393
+          ],
+          [
+            0.869318,
+            0
+          ],
+          [
+            1,
+            0.131148
+          ],
+          [
+            0.886364,
+            0.311475
+          ],
+          [
+            0.647727,
+            0.42623
+          ],
+          [
+            0.4375,
+            0.606557
+          ],
+          [
+            0.267045,
+            0.95082
+          ],
+          [
+            0.125,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "smaller-pink-turn",
+      "kind": "object",
+      "box": [
+        0.426,
+        0.201,
+        0.148,
+        0.038
+      ],
+      "z": 3,
+      "description": "smaller pink turn",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#ECAFC4",
+        "points": [
+          [
+            0,
+            0.105263
+          ],
+          [
+            0.25,
+            0
+          ],
+          [
+            0.506757,
+            0.157895
+          ],
+          [
+            0.831081,
+            0.368421
+          ],
+          [
+            1,
+            0.657895
+          ],
+          [
+            0.898649,
+            1
+          ],
+          [
+            0.702703,
+            0.842105
+          ],
+          [
+            0.533784,
+            0.684211
+          ],
+          [
+            0.277027,
+            0.710526
+          ],
+          [
+            0.094595,
+            0.526316
+          ]
+        ]
+      }
+    },
+    {
+      "id": "muted-coral-transition",
+      "kind": "object",
+      "box": [
+        0.27,
+        0.219,
+        0.129,
+        0.051
+      ],
+      "z": 1,
+      "description": "muted coral transition",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#AD5359",
+        "points": [
+          [
+            0,
+            0.607843
+          ],
+          [
+            0.387597,
+            0.196078
+          ],
+          [
+            0.751938,
+            0.058824
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0.906977,
+            0.352941
+          ],
+          [
+            0.627907,
+            0.647059
+          ],
+          [
+            0.356589,
+            0.980392
+          ],
+          [
+            0.116279,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "right-violet-break",
+      "kind": "object",
+      "box": [
+        0.503,
+        0.228,
+        0.084,
+        0.03
+      ],
+      "z": 4,
+      "description": "right violet break",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#A2596C",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.571429,
+            0
+          ],
+          [
+            1,
+            0.533333
+          ],
+          [
+            0.940476,
+            1
+          ],
+          [
+            0.595238,
+            0.766667
+          ],
+          [
+            0.27381,
+            0.466667
+          ]
+        ]
+      }
+    }
+  ]
+}
