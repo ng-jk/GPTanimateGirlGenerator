@@ -1,0 +1,148 @@
+{
+  "method": "Six renders compare figure replacement, figure restaging, and a new drawing with the same full-cover reference. Two more selectively repaint the new profile drawing with the same text description, with and without a four-tile material reference. One render per condition.",
+  "originNote": "Origins record the role assigned to input artwork in the prompt and attachment order. The fresh and repaint conditions can still visibly echo source composition and contours.",
+  "lanes": {
+    "profile": {
+      "reference": "ref-15",
+      "anchor": "profile-wide-finish-reframe.png",
+      "figureRegion": [
+        0,
+        0.041,
+        1,
+        0.959
+      ],
+      "conditions": [
+        {
+          "candidate": "profile-figure-replace.png",
+          "condition": "replace",
+          "origin": "source-retouch",
+          "attachments": [
+            {
+              "file": "ref-15.png",
+              "role": "editable source cover"
+            }
+          ],
+          "prompt": "Use image 1 as the editable full cover and retain its page edges and editorial anchors. Replace the entire illustrated person with the new original character including their face, hair, outfit and gloves. Redraw their painted forms and contours while holding the rest of the composition. The new heroine is an adult cartographer, with a blunt cool silver-blue fringe and two long tied wave groups streaming behind her shoulders, moss-gray eyes, a small bronze sail-shaped cap clasp and a focused expression. She wears a dark petrol coat with a wide pale sleeve stripe, narrow rust cuff trim, a dusty rose lining and pale gloves, and carries an aged gray-plum field atlas with subdued gilt. The new drawing and facial construction should be visible at enlarged scale. Use issue 4.\n\nDraw her as a high right-side head turning back over her shoulder, a swept pale lock crossing navy shoulder, softly bent near arm with a pale glove reaching the bottom trim and a straight farther arm with the cropped book at the right trim. Keep the quiet white wedge and the original book-to-footer separation.\n\nThe printed cover is full bleed at width 106 parts by height 183 parts. Put oversized high-contrast lowercase black “slate” in the same page header, with the large upright l and the end letters trimmed where the source cuts them. Let the figure overlap the middle letters. Use the small two-color top line 光都特務の in black and フレイム in red, centered stacked credits 原作 ミナトハル and 漫画 雨宮奈月 with short black rules, and GATEWARD COMICS in the same small spaced imprint position. Maintain the original blank-space rhythm, overlap and round volume badge.\n\nRender as a finished manga jacket with irregular thin-to-thick taper in the dark contour, large cohesive painted forms, a few short opaque accent strokes and alternating hard and lost reflected edges. Use the actual reference for color placement, stroke density and differences between skin, cloth and metal. Keep broad dark planes distinct. Avoid a uniform surface sheen."
+        },
+        {
+          "candidate": "profile-figure-restage.png",
+          "condition": "restage",
+          "origin": "source-retouch",
+          "attachments": [
+            {
+              "file": "ref-15.png",
+              "role": "editable source cover"
+            }
+          ],
+          "prompt": "Use image 1 as the editable full cover and retain its page edges and editorial anchors. Replace the entire person with the new original character and redraw the pose, visible arms, costume and affected painted areas. The new heroine is an adult cartographer, with a blunt cool silver-blue fringe and two long tied wave groups streaming behind her shoulders, moss-gray eyes, a small bronze sail-shaped cap clasp and a focused expression. She wears a dark petrol coat with a wide pale sleeve stripe, narrow rust cuff trim, a dusty rose lining and pale gloves, and carries an aged gray-plum field atlas with subdued gilt. The new drawing and facial construction should be visible at enlarged scale. Use issue 4.\n\nTurn the same new character slightly toward the viewer, showing more of the left cheek. Let her lower hand cross in front of the coat and the far gloved hand tilt the atlas down as it leaves the right trim. Keep head scale and broad silhouette placement, the white wedge, title and book clipping, and the bottom imprint anchor.\n\nThe printed cover is full bleed at width 106 parts by height 183 parts. Put oversized high-contrast lowercase black “slate” in the same page header, with the large upright l and the end letters trimmed where the source cuts them. Let the figure overlap the middle letters. Use the small two-color top line 光都特務の in black and フレイム in red, centered stacked credits 原作 ミナトハル and 漫画 雨宮奈月 with short black rules, and GATEWARD COMICS in the same small spaced imprint position. Maintain the original blank-space rhythm, overlap and round volume badge.\n\nRender as a finished manga jacket with irregular thin-to-thick taper in the dark contour, large cohesive painted forms, a few short opaque accent strokes and alternating hard and lost reflected edges. Use the actual reference for color placement, stroke density and differences between skin, cloth and metal. Keep broad dark planes distinct. Avoid a uniform surface sheen."
+        },
+        {
+          "candidate": "profile-figure-fresh.png",
+          "condition": "fresh",
+          "origin": "new-render",
+          "attachments": [
+            {
+              "file": "ref-15.png",
+              "role": "cover style and composition reference"
+            }
+          ],
+          "prompt": "Create a new original cover and draw the entire figure, background, props and paint anew. Use image 1 as a reference for page hierarchy and artistic treatment. The new heroine is an adult cartographer, with a blunt cool silver-blue fringe and two long tied wave groups streaming behind her shoulders, moss-gray eyes, a small bronze sail-shaped cap clasp and a focused expression. She wears a dark petrol coat with a wide pale sleeve stripe, narrow rust cuff trim, a dusty rose lining and pale gloves, and carries an aged gray-plum field atlas with subdued gilt. The new drawing and facial construction should be visible at enlarged scale. Use issue 4.\n\nDraw her as a high right-side head turning back over her shoulder, a swept pale lock crossing navy shoulder, softly bent near arm with a pale glove reaching the bottom trim and a straight farther arm with the cropped book at the right trim. Keep the quiet white wedge and the original book-to-footer separation.\n\nThe printed cover is full bleed at width 106 parts by height 183 parts. Put oversized high-contrast lowercase black “slate” in the same page header, with the large upright l and the end letters trimmed where the source cuts them. Let the figure overlap the middle letters. Use the small two-color top line 光都特務の in black and フレイム in red, centered stacked credits 原作 ミナトハル and 漫画 雨宮奈月 with short black rules, and GATEWARD COMICS in the same small spaced imprint position. Maintain the original blank-space rhythm, overlap and round volume badge.\n\nRender as a finished manga jacket with irregular thin-to-thick taper in the dark contour, large cohesive painted forms, a few short opaque accent strokes and alternating hard and lost reflected edges. Use the actual reference for color placement, stroke density and differences between skin, cloth and metal. Keep broad dark planes distinct. Avoid a uniform surface sheen."
+        },
+        {
+          "candidate": "profile-fresh-paint-text.png",
+          "condition": "repaint with text only",
+          "origin": "generated-retouch",
+          "attachments": [
+            {
+              "file": "profile-figure-fresh.png",
+              "role": "editable generated cover"
+            }
+          ],
+          "prompt": "Retouch this exact original adult cartographer manga cover with the silver-blue tied hair. Preserve the existing face, gaze, figure proportions, hands and glove silhouettes, pose, background, editorial hierarchy and all lettering. Keep the tall 106:183 aspect ratio and frame position. Repaint only the dark blue coat, pale gloves, rose lining and the atlas surfaces within their existing outlines. Replace the scattered angular shading on the navy coat with broad dark petrol-blue planes that turn smoothly into rich blue-teal, using only a few short broken cyan reflections and fine tapered fold accents. Keep the pale ivory-blue stripe. On the existing gloves, use pale cool periwinkle and ivory crease planes with crisp short edges, subtle blue reflected light and a controlled rust-red cuff. Make the lining a brighter pale dusty rose with clean gradation and a few small tapered shadows. Preserve the existing book shape, geometry and visible clasp. Repaint the book with a broad quiet gray-plum leather field, subdued small irregular gilt and cool closely spaced fine lines on the exposed page edges. Keep the original illustrated identity and ink unchanged outside the targeted materials. Return a single full printed jacket, all the way to its edges, without a setting or border."
+        },
+        {
+          "candidate": "profile-fresh-paint-board.png",
+          "condition": "repaint with material board",
+          "origin": "generated-retouch",
+          "attachments": [
+            {
+              "file": "profile-figure-fresh.png",
+              "role": "editable generated cover"
+            },
+            {
+              "file": "profile-figure-paint.png",
+              "role": "local material reference",
+              "recipe": "boards/profile-figure-paint.json"
+            }
+          ],
+          "prompt": "Retouch this exact original adult cartographer manga cover with the silver-blue tied hair. Preserve the existing face, gaze, figure proportions, hands and glove silhouettes, pose, background, editorial hierarchy and all lettering. Keep the tall 106:183 aspect ratio and frame position. Repaint only the dark blue coat, pale gloves, rose lining and the atlas surfaces within their existing outlines. Replace the scattered angular shading on the navy coat with broad dark petrol-blue planes that turn smoothly into rich blue-teal, using only a few short broken cyan reflections and fine tapered fold accents. Keep the pale ivory-blue stripe. On the existing gloves, use pale cool periwinkle and ivory crease planes with crisp short edges, subtle blue reflected light and a controlled rust-red cuff. Make the lining a brighter pale dusty rose with clean gradation and a few small tapered shadows. Preserve the existing book shape, geometry and visible clasp. Repaint the book with a broad quiet gray-plum leather field, subdued small irregular gilt and cool closely spaced fine lines on the exposed page edges. Keep the original illustrated identity and ink unchanged outside the targeted materials. Return a single full printed jacket, all the way to its edges, without a setting or border. Image 2 shows local paint materials. Read upper left for cloth and stripe, upper right for glove and cuff, lower left for paper and leather, and lower right for rose lining. Use only image 1 for the character, object shapes, crop and lettering. Image 2 is a material reference for the four named paint regions."
+        }
+      ],
+      "paintComparison": {
+        "anchor": "profile-figure-fresh.png",
+        "regions": {
+          "mainSleeve": [
+            0.242,
+            0.232,
+            0.47,
+            0.562
+          ],
+          "farSleeveAndBook": [
+            0.686,
+            0.403,
+            0.314,
+            0.569
+          ]
+        }
+      }
+    },
+    "throne": {
+      "reference": "ref-14",
+      "anchor": "throne-print-ivory-stack.png",
+      "figureRegion": [
+        0,
+        0.071,
+        1,
+        0.929
+      ],
+      "conditions": [
+        {
+          "candidate": "throne-figure-replace.png",
+          "condition": "replace",
+          "origin": "source-retouch",
+          "attachments": [
+            {
+              "file": "ref-14.png",
+              "role": "editable source cover"
+            }
+          ],
+          "prompt": "Use image 1 as the editable full cover and retain its page edges and editorial anchors. Replace the entire illustrated person with the new original character including their face, hair, outfit and gloves. Redraw their painted forms and contours while holding the rest of the composition. The new protagonist is an adult regent with dark aubergine hair in two broad swept waves, a middle part with angled bangs, green-gray irises and a small copper-edged crimson knot in her hair. Paint a deep blue-violet uniform with offset old-gold collar tabs, a vermilion mantle, and pale blue-white gloves. Draw her as a different character with a calm upturned face, relaxed mouth and visibly new costume seams. Use issue 2.\n\nKeep the seated frontal composition: a centered head overlaps the big title, shoulders fill the trim, the two hands touch straight gray-blue armrests, and dark crossed trousers fill the lower frame. Keep the smaller stepped lilac knee reflection. Preserve a muted pale bronze-and-blue throne surround with a pale opening behind the head.\n\nThe printed cover is full bleed at width 106 parts by height 183 parts. Put oversized high-contrast lowercase black “slate” in the same page header, with the large upright l and the end letters trimmed where the source cuts them. Let the figure overlap the middle letters. Use the small two-color top line 光都特務の in black and フレイム in red, centered stacked credits 原作 ミナトハル and 漫画 雨宮奈月 with short black rules, and GATEWARD COMICS in the same small spaced imprint position. Maintain the original blank-space rhythm, overlap and round volume badge.\n\nRender as a finished manga jacket with irregular thin-to-thick taper in the dark contour, large cohesive painted forms, a few short opaque accent strokes and alternating hard and lost reflected edges. Use the actual reference for color placement, stroke density and differences between skin, cloth and metal. Keep broad dark planes distinct. Avoid a uniform surface sheen."
+        },
+        {
+          "candidate": "throne-figure-restage.png",
+          "condition": "restage",
+          "origin": "source-retouch",
+          "attachments": [
+            {
+              "file": "ref-14.png",
+              "role": "editable source cover"
+            }
+          ],
+          "prompt": "Use image 1 as the editable full cover and retain its page edges and editorial anchors. Replace the entire person with the new original character and redraw the pose, visible arms, costume and affected painted areas. The new protagonist is an adult regent with dark aubergine hair in two broad swept waves, a middle part with angled bangs, green-gray irises and a small copper-edged crimson knot in her hair. Paint a deep blue-violet uniform with offset old-gold collar tabs, a vermilion mantle, and pale blue-white gloves. Draw her as a different character with a calm upturned face, relaxed mouth and visibly new costume seams. Use issue 2.\n\nRotate the seated shoulders a little toward the left. One white glove rests on the armrest and the other lies across the charcoal knee. Let the raised knee sit left of center and the mantle form two broad red folds to the right. Keep the central scale and the same high head and crop contacts, masthead, badge, credits and imprint.\n\nThe printed cover is full bleed at width 106 parts by height 183 parts. Put oversized high-contrast lowercase black “slate” in the same page header, with the large upright l and the end letters trimmed where the source cuts them. Let the figure overlap the middle letters. Use the small two-color top line 光都特務の in black and フレイム in red, centered stacked credits 原作 ミナトハル and 漫画 雨宮奈月 with short black rules, and GATEWARD COMICS in the same small spaced imprint position. Maintain the original blank-space rhythm, overlap and round volume badge.\n\nRender as a finished manga jacket with irregular thin-to-thick taper in the dark contour, large cohesive painted forms, a few short opaque accent strokes and alternating hard and lost reflected edges. Use the actual reference for color placement, stroke density and differences between skin, cloth and metal. Keep broad dark planes distinct. Avoid a uniform surface sheen."
+        },
+        {
+          "candidate": "throne-figure-fresh.png",
+          "condition": "fresh",
+          "origin": "new-render",
+          "attachments": [
+            {
+              "file": "ref-14.png",
+              "role": "cover style and composition reference"
+            }
+          ],
+          "prompt": "Create a new original cover and draw the entire figure, background, props and paint anew. Use image 1 as a reference for page hierarchy and artistic treatment. The new protagonist is an adult regent with dark aubergine hair in two broad swept waves, a middle part with angled bangs, green-gray irises and a small copper-edged crimson knot in her hair. Paint a deep blue-violet uniform with offset old-gold collar tabs, a vermilion mantle, and pale blue-white gloves. Draw her as a different character with a calm upturned face, relaxed mouth and visibly new costume seams. Use issue 2.\n\nKeep the seated frontal composition: a centered head overlaps the big title, shoulders fill the trim, the two hands touch straight gray-blue armrests, and dark crossed trousers fill the lower frame. Keep the smaller stepped lilac knee reflection. Preserve a muted pale bronze-and-blue throne surround with a pale opening behind the head.\n\nThe printed cover is full bleed at width 106 parts by height 183 parts. Put oversized high-contrast lowercase black “slate” in the same page header, with the large upright l and the end letters trimmed where the source cuts them. Let the figure overlap the middle letters. Use the small two-color top line 光都特務の in black and フレイム in red, centered stacked credits 原作 ミナトハル and 漫画 雨宮奈月 with short black rules, and GATEWARD COMICS in the same small spaced imprint position. Maintain the original blank-space rhythm, overlap and round volume badge.\n\nRender as a finished manga jacket with irregular thin-to-thick taper in the dark contour, large cohesive painted forms, a few short opaque accent strokes and alternating hard and lost reflected edges. Use the actual reference for color placement, stroke density and differences between skin, cloth and metal. Keep broad dark planes distinct. Avoid a uniform surface sheen."
+        }
+      ]
+    }
+  }
+}

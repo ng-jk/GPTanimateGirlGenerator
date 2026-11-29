@@ -1,0 +1,779 @@
+{
+  "method": "Dimension and edge band checks for all renders. Pixel-aligned changes are measured only when aspect ratios match within 2%. Color summaries use matching normalized windows and can include adjacent material and framing changes.",
+  "profileMaterialBoardSha256": "7376408fb115e9dca87c258accb495df02f7c0568391257e6671e2709db0c918",
+  "lanes": {
+    "profile": {
+      "reference": "ref-15",
+      "sourceHash": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+      "anchor": "profile-wide-finish-reframe.png",
+      "anchorHash": "e6380b26bb00c5f0beaf63595ce99572682f780f35125fed0d7d9673882e2853",
+      "figureRegion": [
+        0,
+        0.041,
+        1,
+        0.959
+      ],
+      "reviewRegions": [
+        {
+          "label": "Edited object and adjacent paint",
+          "reference": [
+            0.817,
+            0.803,
+            0.183,
+            0.145
+          ],
+          "candidate": [
+            0.817,
+            0.803,
+            0.183,
+            0.145
+          ]
+        },
+        {
+          "label": "Hair, face and black title",
+          "reference": [
+            0,
+            0.034,
+            1,
+            0.413
+          ],
+          "candidate": [
+            0,
+            0.034,
+            1,
+            0.413
+          ]
+        },
+        {
+          "label": "Near stripe and navy sleeve",
+          "reference": [
+            0.242,
+            0.232,
+            0.47,
+            0.562
+          ],
+          "candidate": [
+            0.242,
+            0.232,
+            0.47,
+            0.562
+          ]
+        },
+        {
+          "label": "Far sleeve and book trim",
+          "reference": [
+            0.686,
+            0.403,
+            0.314,
+            0.569
+          ],
+          "candidate": [
+            0.686,
+            0.403,
+            0.314,
+            0.569
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "candidate": "profile-figure-replace.png",
+          "origin": "source-retouch",
+          "sha256": "ebfb444aada090688b90ba0b27533156baaaafd743ed75682dbb5863245aefdc",
+          "fromSource": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "sourceComparison": {
+            "drift": {
+              "sample": {
+                "width": 371,
+                "height": 640,
+                "channelThreshold": 24
+              },
+              "edit": {
+                "pixels": 227794,
+                "meanChannelDelta": 0.2078,
+                "changedShare": 0.5755
+              },
+              "outsideRegion": {
+                "pixels": 9646,
+                "meanChannelDelta": 0.0955,
+                "changedShare": 0.195
+              }
+            },
+            "edges": {
+              "sample": {
+                "width": 371,
+                "height": 640,
+                "lumaThreshold": 0.16,
+                "tolerancePixels": 2
+              },
+              "original": {
+                "edgePixels": 36542,
+                "matched": 25232,
+                "matchShare": 0.6905
+              },
+              "output": {
+                "edgePixels": 37646,
+                "matched": 23790,
+                "matchShare": 0.6319
+              }
+            }
+          }
+        },
+        {
+          "candidate": "profile-figure-restage.png",
+          "origin": "source-retouch",
+          "sha256": "a429bf146491f315f83d2050fe1b1ed3d0f43381640c6c3d1514da17b9041697",
+          "fromSource": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "sourceComparison": {
+            "drift": {
+              "sample": {
+                "width": 371,
+                "height": 640,
+                "channelThreshold": 24
+              },
+              "edit": {
+                "pixels": 227794,
+                "meanChannelDelta": 0.227,
+                "changedShare": 0.6005
+              },
+              "outsideRegion": {
+                "pixels": 9646,
+                "meanChannelDelta": 0.0806,
+                "changedShare": 0.1723
+              }
+            },
+            "edges": {
+              "sample": {
+                "width": 371,
+                "height": 640,
+                "lumaThreshold": 0.16,
+                "tolerancePixels": 2
+              },
+              "original": {
+                "edgePixels": 36542,
+                "matched": 24693,
+                "matchShare": 0.6757
+              },
+              "output": {
+                "edgePixels": 39230,
+                "matched": 23350,
+                "matchShare": 0.5952
+              }
+            }
+          }
+        },
+        {
+          "candidate": "profile-figure-fresh.png",
+          "origin": "new-render",
+          "sha256": "138176c895859bd67e50170be78df2f98487201b84287ba32244dae382409554",
+          "fromSource": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "sourceComparison": {
+            "drift": {
+              "sample": {
+                "width": 371,
+                "height": 640,
+                "channelThreshold": 24
+              },
+              "edit": {
+                "pixels": 227794,
+                "meanChannelDelta": 0.1931,
+                "changedShare": 0.5335
+              },
+              "outsideRegion": {
+                "pixels": 9646,
+                "meanChannelDelta": 0.1126,
+                "changedShare": 0.218
+              }
+            },
+            "edges": {
+              "sample": {
+                "width": 371,
+                "height": 640,
+                "lumaThreshold": 0.16,
+                "tolerancePixels": 2
+              },
+              "original": {
+                "edgePixels": 36542,
+                "matched": 24688,
+                "matchShare": 0.6756
+              },
+              "output": {
+                "edgePixels": 34433,
+                "matched": 22653,
+                "matchShare": 0.6579
+              }
+            }
+          }
+        },
+        {
+          "candidate": "profile-fresh-paint-text.png",
+          "origin": "generated-retouch",
+          "sha256": "fff9d6d318abc76c2213e5af971f7910131f09b40029de692b8397845b2cc68a",
+          "fromSource": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "sourceComparison": {
+            "drift": {
+              "sample": {
+                "width": 371,
+                "height": 640,
+                "channelThreshold": 24
+              },
+              "edit": {
+                "pixels": 227794,
+                "meanChannelDelta": 0.1901,
+                "changedShare": 0.5244
+              },
+              "outsideRegion": {
+                "pixels": 9646,
+                "meanChannelDelta": 0.1132,
+                "changedShare": 0.2187
+              }
+            },
+            "edges": {
+              "sample": {
+                "width": 371,
+                "height": 640,
+                "lumaThreshold": 0.16,
+                "tolerancePixels": 2
+              },
+              "original": {
+                "edgePixels": 36542,
+                "matched": 24903,
+                "matchShare": 0.6815
+              },
+              "output": {
+                "edgePixels": 35453,
+                "matched": 22888,
+                "matchShare": 0.6456
+              }
+            }
+          },
+          "paint": {
+            "fromTarget": {
+              "design": {
+                "width": 954,
+                "height": 1648
+              },
+              "actual": {
+                "width": 954,
+                "height": 1648
+              },
+              "exactPixels": true,
+              "aspectChangePercent": 0,
+              "tolerancePercent": 2,
+              "withinTolerance": true
+            },
+            "comparison": {
+              "drift": {
+                "sample": {
+                  "width": 370,
+                  "height": 640,
+                  "channelThreshold": 24
+                },
+                "edit": {
+                  "pixels": 103225,
+                  "meanChannelDelta": 0.0427,
+                  "changedShare": 0.2398
+                },
+                "outsideRegion": {
+                  "pixels": 133575,
+                  "meanChannelDelta": 0.0293,
+                  "changedShare": 0.1199
+                }
+              },
+              "edges": {
+                "sample": {
+                  "width": 370,
+                  "height": 640,
+                  "lumaThreshold": 0.16,
+                  "tolerancePixels": 2
+                },
+                "original": {
+                  "edgePixels": 34399,
+                  "matched": 34119,
+                  "matchShare": 0.9919
+                },
+                "output": {
+                  "edgePixels": 35551,
+                  "matched": 34741,
+                  "matchShare": 0.9772
+                }
+              }
+            },
+            "colors": {
+              "mainSleeve": {
+                "meanLuma": 0.4694,
+                "meanSaturation": 0.4983,
+                "meanBlueMinusRed": 0.132,
+                "strongEdgeShare": 0.0526
+              },
+              "farSleeveAndBook": {
+                "meanLuma": 0.6652,
+                "meanSaturation": 0.231,
+                "meanBlueMinusRed": 0.0427,
+                "strongEdgeShare": 0.0476
+              }
+            }
+          }
+        },
+        {
+          "candidate": "profile-fresh-paint-board.png",
+          "origin": "generated-retouch",
+          "sha256": "ee7525223a64d83db5ba6b4ea9ba0b5e7af24ea40d2c147acf43f3da347027a3",
+          "fromSource": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "sourceComparison": {
+            "drift": {
+              "sample": {
+                "width": 371,
+                "height": 640,
+                "channelThreshold": 24
+              },
+              "edit": {
+                "pixels": 227794,
+                "meanChannelDelta": 0.1861,
+                "changedShare": 0.5108
+              },
+              "outsideRegion": {
+                "pixels": 9646,
+                "meanChannelDelta": 0.1123,
+                "changedShare": 0.2185
+              }
+            },
+            "edges": {
+              "sample": {
+                "width": 371,
+                "height": 640,
+                "lumaThreshold": 0.16,
+                "tolerancePixels": 2
+              },
+              "original": {
+                "edgePixels": 36542,
+                "matched": 24832,
+                "matchShare": 0.6795
+              },
+              "output": {
+                "edgePixels": 35523,
+                "matched": 23147,
+                "matchShare": 0.6516
+              }
+            }
+          },
+          "paint": {
+            "fromTarget": {
+              "design": {
+                "width": 954,
+                "height": 1648
+              },
+              "actual": {
+                "width": 954,
+                "height": 1648
+              },
+              "exactPixels": true,
+              "aspectChangePercent": 0,
+              "tolerancePercent": 2,
+              "withinTolerance": true
+            },
+            "comparison": {
+              "drift": {
+                "sample": {
+                  "width": 370,
+                  "height": 640,
+                  "channelThreshold": 24
+                },
+                "edit": {
+                  "pixels": 103225,
+                  "meanChannelDelta": 0.0502,
+                  "changedShare": 0.2908
+                },
+                "outsideRegion": {
+                  "pixels": 133575,
+                  "meanChannelDelta": 0.0308,
+                  "changedShare": 0.1182
+                }
+              },
+              "edges": {
+                "sample": {
+                  "width": 370,
+                  "height": 640,
+                  "lumaThreshold": 0.16,
+                  "tolerancePixels": 2
+                },
+                "original": {
+                  "edgePixels": 34399,
+                  "matched": 34114,
+                  "matchShare": 0.9917
+                },
+                "output": {
+                  "edgePixels": 35315,
+                  "matched": 34639,
+                  "matchShare": 0.9809
+                }
+              }
+            },
+            "colors": {
+              "mainSleeve": {
+                "meanLuma": 0.4825,
+                "meanSaturation": 0.4737,
+                "meanBlueMinusRed": 0.1431,
+                "strongEdgeShare": 0.0547
+              },
+              "farSleeveAndBook": {
+                "meanLuma": 0.6766,
+                "meanSaturation": 0.2157,
+                "meanBlueMinusRed": 0.0445,
+                "strongEdgeShare": 0.0479
+              }
+            }
+          }
+        }
+      ],
+      "paintStudy": {
+        "anchor": "profile-figure-fresh.png",
+        "regions": {
+          "mainSleeve": [
+            0.242,
+            0.232,
+            0.47,
+            0.562
+          ],
+          "farSleeveAndBook": [
+            0.686,
+            0.403,
+            0.314,
+            0.569
+          ]
+        },
+        "targetHash": "138176c895859bd67e50170be78df2f98487201b84287ba32244dae382409554",
+        "sourceColors": {
+          "mainSleeve": {
+            "meanLuma": 0.4667,
+            "meanSaturation": 0.4666,
+            "meanBlueMinusRed": 0.1119,
+            "strongEdgeShare": 0.0499
+          },
+          "farSleeveAndBook": {
+            "meanLuma": 0.7418,
+            "meanSaturation": 0.181,
+            "meanBlueMinusRed": 0.0436,
+            "strongEdgeShare": 0.0537
+          }
+        },
+        "targetColors": {
+          "mainSleeve": {
+            "meanLuma": 0.46,
+            "meanSaturation": 0.3395,
+            "meanBlueMinusRed": 0.0772,
+            "strongEdgeShare": 0.0504
+          },
+          "farSleeveAndBook": {
+            "meanLuma": 0.6704,
+            "meanSaturation": 0.1578,
+            "meanBlueMinusRed": 0.0219,
+            "strongEdgeShare": 0.0515
+          }
+        }
+      }
+    },
+    "throne": {
+      "reference": "ref-14",
+      "sourceHash": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+      "anchor": "throne-print-ivory-stack.png",
+      "anchorHash": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+      "figureRegion": [
+        0,
+        0.071,
+        1,
+        0.929
+      ],
+      "reviewRegions": [
+        {
+          "label": "Edited object and adjacent paint",
+          "reference": [
+            0.525,
+            0.087,
+            0.119,
+            0.259
+          ],
+          "candidate": [
+            0.525,
+            0.087,
+            0.119,
+            0.259
+          ]
+        },
+        {
+          "label": "Masthead and head overlap",
+          "reference": [
+            0,
+            0,
+            1,
+            0.256
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.256
+          ]
+        },
+        {
+          "label": "Overprinted creator column",
+          "reference": [
+            0.741,
+            0.197,
+            0.259,
+            0.204
+          ],
+          "candidate": [
+            0.741,
+            0.197,
+            0.259,
+            0.204
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "candidate": "throne-figure-replace.png",
+          "origin": "source-retouch",
+          "sha256": "1d2c04470c810e1a1ea55394b2ec0e5b60f66d761c0595022e492d0afcfd57d5",
+          "fromSource": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "sourceComparison": {
+            "drift": {
+              "sample": {
+                "width": 371,
+                "height": 640,
+                "channelThreshold": 24
+              },
+              "edit": {
+                "pixels": 220745,
+                "meanChannelDelta": 0.1447,
+                "changedShare": 0.584
+              },
+              "outsideRegion": {
+                "pixels": 16695,
+                "meanChannelDelta": 0.1006,
+                "changedShare": 0.3675
+              }
+            },
+            "edges": {
+              "sample": {
+                "width": 371,
+                "height": 640,
+                "lumaThreshold": 0.16,
+                "tolerancePixels": 2
+              },
+              "original": {
+                "edgePixels": 36343,
+                "matched": 26766,
+                "matchShare": 0.7365
+              },
+              "output": {
+                "edgePixels": 33799,
+                "matched": 25288,
+                "matchShare": 0.7482
+              }
+            }
+          }
+        },
+        {
+          "candidate": "throne-figure-restage.png",
+          "origin": "source-retouch",
+          "sha256": "434eb7328869dbb7c3046713c52d816c86cca9e2b7d3d6cc36a89c876ea960ed",
+          "fromSource": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "sourceComparison": {
+            "drift": {
+              "sample": {
+                "width": 371,
+                "height": 640,
+                "channelThreshold": 24
+              },
+              "edit": {
+                "pixels": 220745,
+                "meanChannelDelta": 0.1908,
+                "changedShare": 0.6682
+              },
+              "outsideRegion": {
+                "pixels": 16695,
+                "meanChannelDelta": 0.1467,
+                "changedShare": 0.4099
+              }
+            },
+            "edges": {
+              "sample": {
+                "width": 371,
+                "height": 640,
+                "lumaThreshold": 0.16,
+                "tolerancePixels": 2
+              },
+              "original": {
+                "edgePixels": 36343,
+                "matched": 24966,
+                "matchShare": 0.687
+              },
+              "output": {
+                "edgePixels": 36716,
+                "matched": 23993,
+                "matchShare": 0.6535
+              }
+            }
+          }
+        },
+        {
+          "candidate": "throne-figure-fresh.png",
+          "origin": "new-render",
+          "sha256": "cf6561ab2de7d06f310448cafee5bd7fca81cddfcc6333e54d7657b74ffa7310",
+          "fromSource": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "sourceComparison": {
+            "drift": {
+              "sample": {
+                "width": 371,
+                "height": 640,
+                "channelThreshold": 24
+              },
+              "edit": {
+                "pixels": 220745,
+                "meanChannelDelta": 0.18,
+                "changedShare": 0.6386
+              },
+              "outsideRegion": {
+                "pixels": 16695,
+                "meanChannelDelta": 0.1728,
+                "changedShare": 0.5152
+              }
+            },
+            "edges": {
+              "sample": {
+                "width": 371,
+                "height": 640,
+                "lumaThreshold": 0.16,
+                "tolerancePixels": 2
+              },
+              "original": {
+                "edgePixels": 36343,
+                "matched": 25481,
+                "matchShare": 0.7011
+              },
+              "output": {
+                "edgePixels": 39382,
+                "matched": 24948,
+                "matchShare": 0.6335
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -514,6 +514,16 @@ The plum book, slate wrap and pink glow each beat their previous prop design in 
 
 The selected ten source edits use the lower review score for each replacement. The set now averages 96.4 for style, compared with 96.5 in the previous set, and ranges from 95 to 97. Scores of 98 were recorded on individual book and ribbon reviews. The strict 100/100 gate accepts zero. The ledger contains 488 renders and 647 blind rechecks. [Updated ten-cover selection](local-pigment-reviews.json)
 
+## Redrawing a figure and repainting its materials
+
+Profile Runner and Throne each tested three prompts with the same full-cover reference. Two conditions used the cover as an editable image to replace the person or change the pose. The third asked GPT Image to draw the entire cover anew. Two further renders used the freshly drawn profile cover as the edit target and repainted its coat, gloves, lining and book with the same color instructions. One of those passes also used a four-tile material board. The board reproduces byte for byte when built from the recorded recipe and the local `profile-hue-plum.png` donor. [Exact prompts](figure-scope-experiments.json) · [Board recipe](boards/profile-figure-paint.json)
+
+In the matched comparisons, the fresh profile scored 74 against the prior profile's 81. The fresh throne scored 83 against the prior throne's 84. The throne replacement kept the page hierarchy and scored 86 against 84 in one review and 81 against 84 in the other. Reviewers described different face, hand, hair and prop lines across the new figures and recurring differences in paint, especially matte grain, angular shadows and the shape of glossy reflections. [Blind reviews](figure-scope-paired.json)
+
+Starting from the fresh profile, the text-only repaint scored 80 and the board repaint scored 83 against the unpainted control's 77. A second reviewer scored the same two repaints 76 and 78. The board gave the coat broader navy and teal tones, cooled the book edge and muted the gilt. The sleeve and gloves still blended too smoothly, and the book remained inset at the right edge. Both repaints held the edit target's proportions, but roughly 12% of sampled pixels outside the two designated paint windows changed above threshold. [Blind reviews](figure-scope-paired.json) · [Framing, color and drift measurements](figure-scope-measurements.json)
+
+The previous ten-cover selections remain in place. No new render reaches 100 for style. The ledger contains 496 renders and 657 blind rechecks. [New artwork selection](reviews.json) · [Source edit selection](local-pigment-reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
