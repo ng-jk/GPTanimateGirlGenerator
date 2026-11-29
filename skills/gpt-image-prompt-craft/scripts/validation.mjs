@@ -681,6 +681,30 @@ test('placement guide follows authored silhouettes and z order', async (t) => {
   assert.ok(lint(draft).some(({ path }) => path === 'layout.2.guide.points'));
 });
 
+test('transparent placement proofs preserve the canvas and leave unmarked pixels clear', async (t) => {
+  const folder = await directory(t);
+  const path = join(folder, 'draft.json');
+  const output = join(folder, 'proof.png');
+  const opaque = join(folder, 'paper.png');
+  const draft = await load(example('placement-cover'));
+  draft.canvas = { width: 120, height: 200 };
+  draft.layout = [{ id: 'field', kind: 'object', box: [.25, .25, .5, .5], z: 0,
+    description: 'Dark blue placement placeholder.', guide: { fill: '#101E50' } }];
+  await writeFile(path, JSON.stringify(draft));
+
+  const result = cli('plate', path, '--out', output, '--full-size', '--transparent');
+  assert.equal(result.status, 0, result.stderr);
+  const regular = cli('plate', path, '--out', opaque, '--full-size');
+  assert.equal(regular.status, 0, regular.stderr);
+  const { data, info } = await sharp(output).raw().toBuffer({ resolveWithObject: true });
+  assert.deepEqual([info.width, info.height, info.channels], [120, 200, 4]);
+  assert.equal(data[3], 0);
+  const center = (100 * info.width + 60) * 4;
+  assert.deepEqual([...data.subarray(center, center + 4)], [16, 30, 80, 255]);
+  assert.deepEqual(await sharp(output).flatten({ background: '#ffffff' }).raw().toBuffer(),
+    await sharp(opaque).flatten({ background: '#ffffff' }).raw().toBuffer());
+});
+
 test('full-size placement and frame checks use the draft canvas and oriented image dimensions', async (t) => {
   const folder = await directory(t);
   const draft = await load(example('placement-cover'));

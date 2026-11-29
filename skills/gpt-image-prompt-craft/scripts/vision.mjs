@@ -623,7 +623,7 @@ function guideMark(layer, p) {
     '" height="' + p.height + '" fill="' + fill + '"/>';
 }
 
-export async function placementGuide(draft, file, { fullSize = false } = {}) {
+export async function placementGuide(draft, file, { fullSize = false, transparent = false } = {}) {
   const { width, height } = fullSize ? draft.canvas : layoutDimensions(draft.canvas);
   if (width * height > limitInputPixels) throw new Error('The full-size placement guide exceeds 50 million pixels.');
   const ordered = (draft.layout ?? []).filter((layer) => layer.guide).sort((a, b) => a.z - b.z);
@@ -635,8 +635,9 @@ export async function placementGuide(draft, file, { fullSize = false } = {}) {
     return '<defs><clipPath id="' + clip + '">' + rect + '</clipPath></defs><g clip-path="url(#' + clip + ')">' +
       guideMark(layer, p) + '</g>';
   }).join('');
+  const ground = transparent ? '' : '<rect width="100%" height="100%" fill="#ffffff"/>';
   const svg = Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" width="' + width + '" height="' + height +
-    '"><rect width="100%" height="100%" fill="#ffffff"/>' + marks + '</svg>');
+    '">' + ground + marks + '</svg>');
   await sharp(svg).png().toFile(file);
 }
 

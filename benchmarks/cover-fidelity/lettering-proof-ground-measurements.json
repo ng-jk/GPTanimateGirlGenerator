@@ -1,0 +1,603 @@
+{
+  "method": "Compare guide pixels after flattening transparency against white, then measure aligned render changes outside the planned regions against the actual edit input. A ratio shift larger than 2% prevents the drift comparison.",
+  "lanes": {
+    "blade": {
+      "sourceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+      "targetSha256": "8ab85666d83014e223ec8894672438d366271c5db39baa957715edaaa1fa1ede",
+      "priorSha256": "25e4821a9c7feae62cc3a225c3a991f301e3f2c5ca326a3c766f7be9778235d6",
+      "reviewRegions": [
+        {
+          "label": "Masthead over hair",
+          "reference": [
+            0,
+            0,
+            1,
+            0.315
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.315
+          ]
+        },
+        {
+          "label": "Face and near guard",
+          "reference": [
+            0,
+            0.105,
+            1,
+            0.45
+          ],
+          "candidate": [
+            0,
+            0.105,
+            1,
+            0.45
+          ]
+        },
+        {
+          "label": "Blue plates, hilt and left credit",
+          "reference": [
+            0,
+            0.448,
+            0.73,
+            0.445
+          ],
+          "candidate": [
+            0,
+            0.448,
+            0.73,
+            0.445
+          ]
+        },
+        {
+          "label": "Foreground steel and bottom corners",
+          "reference": [
+            0.23,
+            0.514,
+            0.77,
+            0.486
+          ],
+          "candidate": [
+            0.23,
+            0.514,
+            0.77,
+            0.486
+          ]
+        }
+      ],
+      "proof": {
+        "width": 1060,
+        "height": 1830,
+        "clearShare": 0.9000845447984328,
+        "maxChannelDifference": 2,
+        "opaqueSha256": "19a462d6d3a26ba9cd222609dc3205e9535b8634f7dbcb4331cd2bc46c530e09",
+        "transparentSha256": "43aa22f7d17fc0c152189cdc61c7a3caae0965475dfd6ba2101a0d9d42ca49a5"
+      },
+      "frames": [
+        {
+          "candidate": "blade-type-ground-opaque.png",
+          "condition": "opaque",
+          "attachment": "blade-unlettered-art.png",
+          "sha256": "c36135357e669ce65479f3b8ac70c520c0f57b66f5d3a11fe62a041c1d4a78bf",
+          "inputSha256": "5d5f07535deb9046641dd932e1a401a54e70f1e855d335c56be15985e2b8535f",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 955,
+              "height": 1647
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 0.1048,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 955,
+              "height": 1647
+            },
+            "actual": {
+              "width": 955,
+              "height": 1647
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "editWindows": [
+            [
+              0,
+              0,
+              1,
+              0.265
+            ],
+            [
+              0.01,
+              0.472,
+              0.304,
+              0.16
+            ],
+            [
+              0.048,
+              0.625,
+              0.177,
+              0.102
+            ],
+            [
+              0,
+              0.945,
+              0.41,
+              0.047
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 83642,
+              "meanChannelDelta": 0.3542,
+              "changedShare": 0.9153
+            },
+            "outside": {
+              "pixels": 153798,
+              "meanChannelDelta": 0.2482,
+              "changedShare": 0.8256
+            }
+          }
+        },
+        {
+          "candidate": "blade-type-ground-transparent.png",
+          "condition": "transparent",
+          "attachment": "blade-unlettered-art.png",
+          "sha256": "34661b2bb4deddbc0ef2f499d4949032da75e01e0a06f8de88c0a807e35c3cef",
+          "inputSha256": "5d5f07535deb9046641dd932e1a401a54e70f1e855d335c56be15985e2b8535f",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 955,
+              "height": 1647
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 0.1048,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 955,
+              "height": 1647
+            },
+            "actual": {
+              "width": 955,
+              "height": 1647
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "editWindows": [
+            [
+              0,
+              0,
+              1,
+              0.265
+            ],
+            [
+              0.01,
+              0.472,
+              0.304,
+              0.16
+            ],
+            [
+              0.048,
+              0.625,
+              0.177,
+              0.102
+            ],
+            [
+              0,
+              0.945,
+              0.41,
+              0.047
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 83642,
+              "meanChannelDelta": 0.3421,
+              "changedShare": 0.9147
+            },
+            "outside": {
+              "pixels": 153798,
+              "meanChannelDelta": 0.2531,
+              "changedShare": 0.8341
+            }
+          }
+        },
+        {
+          "candidate": "blade-type-ground-local-print.png",
+          "condition": "local print correction",
+          "attachment": "blade-narrow-finish-donor.png",
+          "sha256": "1e2063a178fbd7f2e26c8670f58ca0bfd7288923bc36fd9fa991ed6bb507d1f7",
+          "inputSha256": "25e4821a9c7feae62cc3a225c3a991f301e3f2c5ca326a3c766f7be9778235d6",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "editWindows": [
+            [
+              0,
+              0.446,
+              0.402,
+              0.293
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 28012,
+              "meanChannelDelta": 0.0781,
+              "changedShare": 0.196
+            },
+            "outside": {
+              "pixels": 208788,
+              "meanChannelDelta": 0.012,
+              "changedShare": 0.0141
+            }
+          }
+        }
+      ]
+    },
+    "rings": {
+      "sourceSha256": "e67fbdd649b3ca829b14580a34972cb00696481eacf078932e6ed2423ba4bb6b",
+      "targetSha256": "560063837df845c8c614d6b222b80d8054d46a436b1cf57dcb3e4a11bd0a7db2",
+      "priorSha256": "629292bfd76b1dfa47b49144d58df2c6fbd477a31f3a7640e14eb1e8d3f91b7c",
+      "reviewRegions": [
+        {
+          "label": "Emblem and black title",
+          "reference": [
+            0.431,
+            0,
+            0.569,
+            0.29
+          ],
+          "candidate": [
+            0.34,
+            0,
+            0.66,
+            0.293
+          ]
+        },
+        {
+          "label": "Face and blue hair",
+          "reference": [
+            0.228,
+            0.218,
+            0.772,
+            0.38
+          ],
+          "candidate": [
+            0.215,
+            0.21,
+            0.785,
+            0.39
+          ]
+        },
+        {
+          "label": "Right trim and raised hand",
+          "reference": [
+            0.52,
+            0.089,
+            0.48,
+            0.399
+          ],
+          "candidate": [
+            0.48,
+            0.094,
+            0.52,
+            0.411
+          ]
+        },
+        {
+          "label": "Lower credit and chain contact",
+          "reference": [
+            0.527,
+            0.685,
+            0.473,
+            0.315
+          ],
+          "candidate": [
+            0.504,
+            0.673,
+            0.496,
+            0.327
+          ]
+        }
+      ],
+      "proof": {
+        "width": 1060,
+        "height": 1830,
+        "clearShare": 0.8994942777605939,
+        "maxChannelDifference": 2,
+        "opaqueSha256": "3d37251f39517b4eac92f9063fca78e02a038cc4b87bca1b8fd0d6ad7c7747aa",
+        "transparentSha256": "260849c78b1f6029a2ca1c6951897405527cd2afcb7801365656b1c93e82b174"
+      },
+      "frames": [
+        {
+          "candidate": "rings-type-ground-opaque.png",
+          "condition": "opaque",
+          "attachment": "rings-unlettered-art.png",
+          "sha256": "3614aa12288d0d2ba9640c15e372df5792cac4ec9eb2699a83117eaefd216917",
+          "inputSha256": "692b7d363531ce1af424d20812c03f9af1059e309b5d5132b3e547627d0c160c",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 955,
+              "height": 1647
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 0.1048,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 955,
+              "height": 1647
+            },
+            "actual": {
+              "width": 955,
+              "height": 1647
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "editWindows": [
+            [
+              0,
+              0,
+              1,
+              0.265
+            ],
+            [
+              0.69,
+              0.745,
+              0.31,
+              0.179
+            ],
+            [
+              0.871,
+              0.252,
+              0.129,
+              0.099
+            ],
+            [
+              0.614,
+              0.949,
+              0.386,
+              0.037
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 82766,
+              "meanChannelDelta": 0.318,
+              "changedShare": 0.6967
+            },
+            "outside": {
+              "pixels": 154674,
+              "meanChannelDelta": 0.1765,
+              "changedShare": 0.5965
+            }
+          }
+        },
+        {
+          "candidate": "rings-type-ground-transparent.png",
+          "condition": "transparent",
+          "attachment": "rings-unlettered-art.png",
+          "sha256": "33b334af26a8d7dcda7f9a796687852cb84e710433b8ed1a3115966fbce47250",
+          "inputSha256": "692b7d363531ce1af424d20812c03f9af1059e309b5d5132b3e547627d0c160c",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 955,
+              "height": 1647
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.2259,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "editWindows": [
+            [
+              0,
+              0,
+              1,
+              0.265
+            ],
+            [
+              0.69,
+              0.745,
+              0.31,
+              0.179
+            ],
+            [
+              0.871,
+              0.252,
+              0.129,
+              0.099
+            ],
+            [
+              0.614,
+              0.949,
+              0.386,
+              0.037
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 82766,
+              "meanChannelDelta": 0.3216,
+              "changedShare": 0.6877
+            },
+            "outside": {
+              "pixels": 154674,
+              "meanChannelDelta": 0.1639,
+              "changedShare": 0.5628
+            }
+          }
+        },
+        {
+          "candidate": "rings-type-ground-local-print.png",
+          "condition": "local print correction",
+          "attachment": "rings-trim-reframe.png",
+          "sha256": "9fd9b0174f7b489f559abcc9485e2fc9d2ca7f0ceae5829813d6c856ba4d3479",
+          "inputSha256": "629292bfd76b1dfa47b49144d58df2c6fbd477a31f3a7640e14eb1e8d3f91b7c",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "editWindows": [
+            [
+              0.785,
+              0.229,
+              0.215,
+              0.16
+            ],
+            [
+              0.572,
+              0.722,
+              0.428,
+              0.278
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 36542,
+              "meanChannelDelta": 0.0821,
+              "changedShare": 0.1562
+            },
+            "outside": {
+              "pixels": 200258,
+              "meanChannelDelta": 0.013,
+              "changedShare": 0.0205
+            }
+          }
+        }
+      ]
+    }
+  }
+}

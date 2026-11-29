@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **83.4/100** for style, with a range of **77–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **83.3/100** for style, with a range of **76–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -567,6 +567,14 @@ Steel Warden and Rings each used a six-tile material board to generate an unlett
 The text-only lettering pass changed 2.42% of sampled pixels outside the named print windows on Steel Warden and 5.65% on Rings. With the type proof attached, the corresponding changes were 80.79% and 60.61%. Steel Warden's proof version moved the face lower and repainted surrounding armor. On Rings the proof opened more space between the crown and the masthead. The staged text version scored higher than the proof version in both first-round comparisons. [Frame and edit measurements](staged-lettering-measurements.json) · [Blind comparisons](staged-lettering-paired.json)
 
 The staged text Steel Warden scored 78 to 76 and 75 to 71 against the one-pass control. The same comparison split on Rings. The follow-up on Steel Warden added part of an independently readable rear diagonal, which still merged into the armor. On Rings the crown remained below the display type after the upper-contact edit. Neither new cover won its direct comparison with the relevant shortlist cover. The ten-cover average stays at 83.4, with zero at the 100/100 style threshold. The ledger contains 538 complete cover renders and 717 blind rechecks. [Blind comparisons](staged-lettering-paired.json) · [Selected reviews](reviews.json)
+
+## Comparing transparent and white lettering proofs
+
+Both proofs came from the same draft and measured 1060 × 1830. About 90% of the pixels in each transparent proof were fully clear. Flattening it over white reproduced the opaque version to within two levels per eight-bit channel. Each lane compared one render per proof with the same prompt and original unlettered target. The earlier text-only lettering render joined each blind pack. [Exact prompts and recipes](lettering-proof-ground-experiments.json) · [Guide and image measurements](lettering-proof-ground-measurements.json)
+
+The transparent proofs scored 69 against 71 for Steel Warden and 63 against 65 for Rings. The text-only versions scored 77 and 71 in those comparisons. The transparent and white proof edits changed 83.41% and 82.56% of sampled pixels outside the print windows for Steel Warden, and 56.28% and 59.65% for Rings. The one-sample comparisons show that a clear proof still led to repainting on both covers. [Blind comparisons](lettering-proof-ground-paired.json) · [Guide export](../../skills/gpt-image-prompt-craft/references/placement.md#placement-proofs-for-cover-type)
+
+A text-only edit directly on each shortlist cover changed 1.41% and 2.05% outside the local badge and credit windows. Steel Warden tied its starting cover at 75. Rings won 80 to 76 and 76 to 72 in direct comparisons. Reviewers preferred the partial badge crop, ruled credits and more open imprint. The emblem still lacks separate pale cells and the chain curves away from the print. Rings enters the selection at the lower of its two style reviews. The ten-cover average is 83.3, with zero at 100. The ledger contains 544 cover renders and 726 blind rechecks. [Blind comparisons](lettering-proof-ground-paired.json) · [Selected reviews](reviews.json)
 
 ## Run the benchmark
 

@@ -41,6 +41,12 @@ node scripts/craft.mjs plate examples/placement-cover.json --out placement.png
 
 Use `layout` for labeled boundaries and `plate` for an uncluttered attachment. Guides originate in the draft's geometry.
 
+Add `--transparent` to export the authored marks on a clear PNG layer. The layer keeps the canvas size and any explicit guide fills, including white marks. This is useful when placing a proof over artwork in a graphics editor. For testing a transparent proof as a GPT Image attachment, compare it with a white-ground proof and a text-only control.
+
+```shell
+node scripts/craft.mjs plate examples/placement-cover.json --full-size --transparent --out placement-overlay.png
+```
+
 ## Check the paper shape
 
 Add `--full-size` to `plate` to export a positioning attachment at the draft's exact pixel dimensions. The default plate has a long edge of at most 1400 pixels. Both commands draw the same authored shapes.

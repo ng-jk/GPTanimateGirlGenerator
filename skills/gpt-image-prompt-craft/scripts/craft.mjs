@@ -10,7 +10,7 @@ const usage = `GPT Image Prompt Craft
   craft lint DRAFT
   craft compile DRAFT [--target chatgpt|codex|api] [--compact-edit] [--without-reference ID]... [--out FILE] [--model ID] [--quality high] [--fit-canvas] [--mask FILE.png]
   craft layout DRAFT --out FILE.png [--overlay REFERENCE]
-  craft plate DRAFT --out FILE.png [--full-size]
+  craft plate DRAFT --out FILE.png [--full-size] [--transparent]
   craft board BOARD.json --out FILE.png
   craft probe IMAGE [--region left,top,width,height] [--out FILE.json]
   craft frame DRAFT IMAGE [--tolerance PERCENT] [--check-bleed] [--out FILE.json]
@@ -38,6 +38,7 @@ const options = {
   'compact-edit': { type: 'boolean' },
   'fit-canvas': { type: 'boolean' },
   'full-size': { type: 'boolean' },
+  transparent: { type: 'boolean' },
   tolerance: { type: 'string' },
   'check-bleed': { type: 'boolean' },
   mask: { type: 'string' },
@@ -58,7 +59,7 @@ const spec = {
   lint: { paths: 1, options: [] },
   compile: { paths: 1, options: ['target', 'out', 'model', 'quality', 'compact-edit', 'without-reference', 'fit-canvas', 'mask'] },
   layout: { paths: 1, options: ['out', 'overlay'], out: true },
-  plate: { paths: 1, options: ['out', 'full-size'], out: true },
+  plate: { paths: 1, options: ['out', 'full-size', 'transparent'], out: true },
   board: { paths: 1, options: ['out'], out: true },
   probe: { paths: 1, options: ['region', 'out'] },
   frame: { paths: 2, options: ['tolerance', 'check-bleed', 'out'] },
@@ -167,7 +168,7 @@ async function main() {
       const draft = await load(first);
       compile(draft);
       const { placementGuide } = await import('./vision.mjs');
-      return placementGuide(draft, values.out, { fullSize: values['full-size'] });
+      return placementGuide(draft, values.out, { fullSize: values['full-size'], transparent: values.transparent });
     }
     case 'board': {
       const { referenceBoard } = await import('./vision.mjs');
