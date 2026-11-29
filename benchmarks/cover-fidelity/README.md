@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **84.5/100** for style, with a range of **82–89/100**. The selected illustration scores range from 90 to 94 and manga-cover type from 91 to 95. The reaching masthead proof, ivory throne backrest with horizontal credits, and muted profile locks entered the shortlist using their latest direct reviews. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **84.3/100** for style, with a range of **82–87/100**. The selected illustration scores range from 90 to 94 and manga-cover type from 92 to 95. The cooler courier crown and the profile's prose contour edit entered the shortlist after winning two direct reviews each. The earlier courier still holds the highest recorded score among covers previously selected, at 89 in its original review. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -275,6 +275,14 @@ Three matched-input studies compared prose with a synthesized print proof and su
 The reaching proof ranked first in three blind comparisons at 80–83 for style, with illustration scores of 89, 92 and 92. The ivory and gold backrest with horizontal credit tiers won two comparisons at 82 and 85 for style, with illustration at 91 and 90. Muted profile locks won the final three-way comparison at 83 for style, 90 for illustration and 91 for cover type. A separate reviewer preferred the broken-highlight profile, which received illustration scores of 92, 87 and 89 across its reviews.
 
 All 13 edits held their input dimensions. The reaching proof changed 1.84% of sampled pixels outside the planned regions, the throne credit stack 0.48%, and the muted profile locks 0.28%. The ledger contains 234 generated studies and 265 blind rechecks. [Edit measurements](bleed-type-measurements.json) · [Trial ledger](trials.json)
+
+## Facial contours and grouped crown reflections
+
+Two comparisons held the edit target constant and tested prose with and without an authored guide. The guide marked the visible iris, tapered lash, and nearby paint shapes on the original canvas. The profile scored 84 with prose, 83 with the guide, and 79 for the starting cover. The prose edit kept the separate lashes and clearer cheek-lock contour. The guide produced a heavier upper lid with a smaller visible iris. The action cover scored 82 with prose and 79 with the guide, against 87 for the control. Its broader redraws lost the source's varied color across hair locks and soft cheek modeling. The generation samples tested one render per condition. [Exact prompts and guide recipes](contour-shape-experiments.json)
+
+For the profile, the prose contours won a second blind comparison at 81, ahead of the cheek repaint at 80 and the prior cover at 74. Both reviewers gave the prose edit 91 for illustration. The cheek repaint changed 1.68% of sampled pixels outside its intended rectangle, compared with 0.19% for the initial prose retouch outside its own rectangle. The second reviewer traced the loss to brighter cyan in the shoulder and hip.
+
+For the courier, a reflection-only edit moved the hair from bright amber toward cooler slate and retained the original face. Two reviewers scored it 86 for style, one point ahead of the outgoing courier in each matched review. It earned 92 and 91 for illustration. Its crown still needs an uneven breakup of the broader cool sheen. The ledger contains 240 generated studies and 273 blind rechecks. [Edit measurements](contour-shape-measurements.json) · [Trial ledger](trials.json)
 
 ## Run the benchmark
 
