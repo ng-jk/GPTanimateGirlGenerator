@@ -1,0 +1,47 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Refine only the publisher and issue print on this exact original manga cover, Duet.",
+  "focal": "Compact controlled editorial accents with the exact original reading order.",
+  "decisions": {
+    "moment": "Keep all original adult figures, pose and illustrated action.",
+    "values": "Flat printed ink and clear hierarchy around the illustration.",
+    "light": "Retain the existing light on every painted surface.",
+    "space": "Use the specified full-cover print regions and original crop.",
+    "color": "Match the indicated inks and keep the existing artwork palette.",
+    "material": "Print the letters and discs as clean solid ink with narrow keylines.",
+    "finish": "Retain the exact full-bleed trim and all printed language."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/duet-local-finish-text.png",
+      "use": "Use this complete original cover for the original illustration, title, characters and exact adult designs. Keep the art contours and paint unchanged."
+    },
+    {
+      "id": "print",
+      "role": "layout",
+      "file": "../reference-inputs/duet-print-accents-plate.png",
+      "use": "A transparent exact-scale press proof showing only the new placement, ink colors, outlines and relative sizes for the three small print groups. Match them on Image 1 and preserve all original paint and headline shapes. Use convincing Mincho and display serif print shapes."
+    }
+  ],
+  "change": [
+    "Retain volume 9. Print a flat blue-navy disc about 16% of page width with a compact white serif 9, a black outer ring, a narrow dark warm-red ring and a fine muted brass keyline. Place it close to the left trim, center about 8% from left and 28.5% down, just beneath the black masthead with white between. Remove the previous badge and leave the existing paper and figure intact.",
+    "Enlarge the existing black Mincho names (城門企画, 御影ハル) while keeping the roles 原作 and 漫画 smaller and centered. Pair each role and name across one fine tapered horizontal rule. Center the first pair around 82% of width and the second around 81%. Set them right over the existing warm gold foreground chair and its edge, from 73% to 87% down. The second name may overlap the gold boundary into the existing white. Use a thin close ivory keyline to separate black print from gold while leaving the local chair paint visible. Remove every old credit duplicate while restoring the exact curved paint behind it.",
+    "Set the exact publisher imprint GATEWARD COMICS in slightly letterspaced black condensed small caps close to the bottom-right trim and use a short vermilion plus at its right end. Keep both baselines level and the same bottom margin."
+  ],
+  "preserve": [
+    "Keep both original adult characters and their expressions, diagonal, hands, book, gold chair curves and exact highlights, black and red masthead lettering and tall 106:183 full-bleed paper.",
+    "Return the complete tall cover with every other element of Image 1 fixed."
+  ],
+  "exclude": [
+    "an outer border",
+    "opaque boxes under credits",
+    "duplicate credit or badge marks",
+    "unintended new writing"
+  ]
+}

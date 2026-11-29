@@ -1,0 +1,47 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Refine only the publisher and issue print on this exact original manga cover, Action.",
+  "focal": "Compact controlled editorial accents with the exact original reading order.",
+  "decisions": {
+    "moment": "Keep all original adult figures, pose and illustrated action.",
+    "values": "Flat printed ink and clear hierarchy around the illustration.",
+    "light": "Retain the existing light on every painted surface.",
+    "space": "Use the specified full-cover print regions and original crop.",
+    "color": "Match the indicated inks and keep the existing artwork palette.",
+    "material": "Print the letters and discs as clean solid ink with narrow keylines.",
+    "finish": "Retain the exact full-bleed trim and all printed language."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/action-trim-gesture-skirt.png",
+      "use": "Use this complete original cover for the original illustration, title, characters and exact adult designs. Keep the art contours and paint unchanged."
+    },
+    {
+      "id": "print",
+      "role": "layout",
+      "file": "../reference-inputs/action-print-accents-plate.png",
+      "use": "A transparent exact-scale press proof showing only the new placement, ink colors, outlines and relative sizes for the three small print groups. Match them on Image 1 and preserve all original paint and headline shapes. Use convincing Mincho and display serif print shapes."
+    }
+  ],
+  "change": [
+    "Replace the existing pale right volume badge with a flat vermilion disk centered about 91% from the left and 28% down. Use a thin black outer ring, then a thin warm yellow inner band and a thin emerald keyline around the red field, with the exact centered white serif numeral 1. Keep the badge completely in frame with little white margin at right. Remove the old badge at its old spot and continue the same links and white paper naturally behind it.",
+    "Keep the exact original Japanese credit strings as two centered pairs. Set the first reading 原作 then 城門企画 above the second reading 漫画 then 御影ハル, in black Mincho type. Give names twice the role label weight and use a fine centered tapered rule beneath each label. Move the whole credit stack slightly down and toward the vest, around 20% from the left centered from 54% to 70% down. Let the outer ends of the first pair overlap the existing chain and lower cloth edge with a restrained ivory keyline around any ink printed over paint. Remove the old copy and preserve chain and garment color underneath.",
+    "Set the exact publisher imprint GATEWARD COMICS in black, condensed tracked capitals along the bottom-left trim, followed immediately by a small vermilion plus. Preserve the original gap from the bottom trim near 2%. Make the small words clear over the boot or chain without covering them with a box."
+  ],
+  "preserve": [
+    "Keep the original adult face, crown, palm, jacket, thigh wedge, hem and chain shape, the white paper and all original top display text. Preserve the 106:183 full-bleed trim.",
+    "Return the complete tall cover with every other element of Image 1 fixed."
+  ],
+  "exclude": [
+    "an outer border",
+    "opaque boxes under credits",
+    "duplicate credit or badge marks",
+    "unintended new writing"
+  ]
+}

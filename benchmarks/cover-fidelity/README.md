@@ -710,6 +710,21 @@ Two local follow-ups started from the selected covers. Action's palm edit split 
 
 Keep the modeled paint as an edit target when the principal style gap is the width, color or edge of a reflection. Give the light a specific fold location, one firm edge at contact and a short transition into the surrounding midtone. Compare all changes at thumbnail and detail scales. The selection remains at 82.5 style on average, with zero covers at 100. The ledger contains 623 finished covers and 980 blind rechecks. [Ten-cover selection](reviews.json)
 
+## Separating the volume marks from nearby artwork
+
+Action and Duet each tested an at-scale transparent press proof against the same text without the proof. Both edits drew three small print groups on the existing generated cover, including the colored volume badge, two ruled credit pairs and the publisher imprint. The plate carried only the ink shapes and their relative type sizes. The original generated cover remained the first attachment. [Prompts and press-proof drafts](print-accents-experiments.json)
+
+| Cover | Text alone /100 | Transparent proof /100 | Previous cover in the two follow-up reviews | Selected follow-up in the same reviews |
+| --- | ---: | ---: | ---: | ---: |
+| Action | 77, 78 | 79, 79 | 74, 77 | 80, 81 |
+| Duet | 78, 72 | 79, 73 | 72, 74 | 76, 76 |
+
+The proof won both matched comparisons for each cover. It gave Action a more compact white numeral, lower centered credit pairs and a small red publisher mark. Duet gained a darker layered badge rim, more prominent names and a more condensed imprint. Across the four first renders, 0.89% to 1.84% of sampled pixels outside the print windows changed above threshold. All six renders held the source aspect ratio within 0.07%. [Frame, print and drift measurements](print-accents-measurements.json)
+
+Action's follow-up lowered the chain to open a white pocket around the red badge. The chain still grazes the disk and one reviewer saw a pointed link end below it. Duet's follow-up feathered the hard credit outline and kept the printed words legible against gold. The remaining halo is warmer than the near-white one in the source. Both follow-ups beat their initial proof version and the previous selected cover in both comparisons. [Blind comparisons](print-accents-paired.json)
+
+Action enters the selection at style 80 and illustration 90. Duet enters at style 76 and illustration 92. The two changes offset in the archived ratings, keeping the ten-cover average at 82.5. The ledger contains 629 cover renders and 998 blind rechecks. Zero covers meet the 100/100 style target. [Ten-cover selection](reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

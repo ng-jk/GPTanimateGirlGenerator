@@ -1,0 +1,1640 @@
+{
+  "action": {
+    "againstText": {
+      "anchor": "action-print-accents-text.png",
+      "references": [
+        "ref-08"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, print accents action methods",
+        "independent blind visual reviewer, print accents action repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "action-print-accents-proof.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 79,
+            "median": 79,
+            "maximum": 79
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 1.5,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 91,
+            "median": 91.5,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 96,
+            "median": 96,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, print accents action methods",
+              "anchorStyle": 77,
+              "style": 79,
+              "quality": 91,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, print accents action repeat",
+              "anchorStyle": 78,
+              "style": 79,
+              "quality": 92,
+              "type": 96
+            }
+          ]
+        },
+        {
+          "candidate": "action-trim-gesture-skirt.png",
+          "reviewed": 2,
+          "wins": 0,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 72,
+            "median": 73,
+            "maximum": 74
+          },
+          "pairedStyleDifference": {
+            "minimum": -5,
+            "median": -4.5,
+            "maximum": -4
+          },
+          "quality": {
+            "minimum": 91,
+            "median": 91.5,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 91,
+            "median": 92,
+            "maximum": 93
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, print accents action methods",
+              "anchorStyle": 77,
+              "style": 72,
+              "quality": 91,
+              "type": 91
+            },
+            {
+              "reviewer": "independent blind visual reviewer, print accents action repeat",
+              "anchorStyle": 78,
+              "style": 74,
+              "quality": 92,
+              "type": 93
+            }
+          ]
+        }
+      ]
+    },
+    "againstPrior": {
+      "anchor": "action-trim-gesture-skirt.png",
+      "references": [
+        "ref-08"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, print accents action methods",
+        "independent blind visual reviewer, print accents action repeat",
+        "independent blind visual reviewer, print accents action local",
+        "independent blind visual reviewer, print accents action local repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "action-print-accents-text.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 77,
+            "median": 77.5,
+            "maximum": 78
+          },
+          "pairedStyleDifference": {
+            "minimum": 4,
+            "median": 4.5,
+            "maximum": 5
+          },
+          "quality": {
+            "minimum": 91,
+            "median": 91.5,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 95,
+            "median": 95.5,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, print accents action methods",
+              "anchorStyle": 72,
+              "style": 77,
+              "quality": 91,
+              "type": 95
+            },
+            {
+              "reviewer": "independent blind visual reviewer, print accents action repeat",
+              "anchorStyle": 74,
+              "style": 78,
+              "quality": 92,
+              "type": 96
+            }
+          ]
+        },
+        {
+          "candidate": "action-print-accents-proof.png",
+          "reviewed": 4,
+          "wins": 4,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 79,
+            "median": 79,
+            "maximum": 80
+          },
+          "pairedStyleDifference": {
+            "minimum": 3,
+            "median": 5,
+            "maximum": 7
+          },
+          "quality": {
+            "minimum": 91,
+            "median": 91,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 95,
+            "median": 96,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, print accents action methods",
+              "anchorStyle": 72,
+              "style": 79,
+              "quality": 91,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, print accents action repeat",
+              "anchorStyle": 74,
+              "style": 79,
+              "quality": 92,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, print accents action local",
+              "anchorStyle": 74,
+              "style": 79,
+              "quality": 91,
+              "type": 95
+            },
+            {
+              "reviewer": "independent blind visual reviewer, print accents action local repeat",
+              "anchorStyle": 77,
+              "style": 80,
+              "quality": 91,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "action-print-accents-badge-clearance.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 80,
+            "median": 80.5,
+            "maximum": 81
+          },
+          "pairedStyleDifference": {
+            "minimum": 4,
+            "median": 5,
+            "maximum": 6
+          },
+          "quality": {
+            "minimum": 90,
+            "median": 91,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 96,
+            "median": 97,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, print accents action local",
+              "anchorStyle": 74,
+              "style": 80,
+              "quality": 90,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, print accents action local repeat",
+              "anchorStyle": 77,
+              "style": 81,
+              "quality": 92,
+              "type": 98
+            }
+          ]
+        }
+      ]
+    },
+    "reviews": {
+      "action-methods": [
+        {
+          "candidate": "action-print-accents-text.png",
+          "origin": "generated-retouch",
+          "variant": "print accents, text",
+          "references": [
+            "ref-08"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents action methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "Shared diagonal and title overlap with lower head and broader skirt."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Navy, cyan, gold and red are close with darker blue shadows."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Fine hair strands, larger palm and more articulated lashes remain."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Hard chrome and faceted cloth replace softer reflections."
+            },
+            "typography": {
+              "score": 16,
+              "evidence": "Centered credits and red mark read. Numeral is taller and lighter."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Reduce the numeral to about 43 percent of the badge diameter with a heavier serif.",
+          "sha256": "6d49f7896f1f2cadfedb58e8fd7170caabcebe9709def6193562da967cf8e191"
+        },
+        {
+          "candidate": "action-print-accents-proof.png",
+          "origin": "generated-retouch",
+          "variant": "print accents, transparent press proof",
+          "references": [
+            "ref-08"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents action methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "Shared silhouette with heavy chain contact at the right of the head."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Dark blues and red align with slightly deep badge colors."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Fine ink, detailed hand and angular folds remain."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Polished chain and faceted gold differ from source paint."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Compact numeral, lower credits and red plus work. Yellow ring is heavy."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Route the upper chain under the volume circle to put it in a clear white pocket.",
+          "sha256": "069a04d71db51a17e8c6da713492d6f1dafdc7843b031314c11a37a93bf0b10d"
+        },
+        {
+          "candidate": "action-trim-gesture-skirt.png",
+          "origin": "generated-retouch",
+          "variant": "trim and silhouette, Shorter lower-right skirt and air pocket after restoring the reaching gesture.",
+          "sha256": "7342fd4af96937c933bec53594f7e551fced05e5cdb71c48b315391f28a8739a",
+          "references": [
+            "ref-08"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents action methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "Original crop with higher left credits opening a different gap."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "White badge loses a red counterweight."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Fine flyaways and palm differ from broader shapes."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Mirror chain and hard highlights persist."
+            },
+            "typography": {
+              "score": 12,
+              "evidence": "Thin gold rule, left flush credits and black numeral weaken hierarchy."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 91,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Make the badge a red filled medallion with black, yellow and teal rings and a compact white numeral."
+        }
+      ],
+      "action-repeat": [
+        {
+          "candidate": "action-print-accents-proof.png",
+          "origin": "generated-retouch",
+          "variant": "print accents, transparent press proof",
+          "references": [
+            "ref-08"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents action repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Sweeping reach and bent leg work. Wider skirt and heavy links crowd gaps."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Navy, magenta and red fit with less cyan low."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Finer locks and smaller eye give a more detailed drawing."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Mirror chain and broad hard folds differ from softer paint."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Compact numeral, centered pairs and red imprint are close."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Reroute the chain to leave uninterrupted white around the badge.",
+          "sha256": "069a04d71db51a17e8c6da713492d6f1dafdc7843b031314c11a37a93bf0b10d"
+        },
+        {
+          "candidate": "action-print-accents-text.png",
+          "origin": "generated-retouch",
+          "variant": "print accents, text",
+          "references": [
+            "ref-08"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents action repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Reach and skirt diagonal hold with a busier chain at right."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Red and yellow badge help. Dark indigo dominates the skirt."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Ear and palm creases and hair wisps are more intricate."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Sharp blue facets and long chrome highlights are smoother."
+            },
+            "typography": {
+              "score": 16,
+              "evidence": "Paired rules and imprint work. Tall numeral dominates its circle."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Reduce the numeral to about 40 percent of the badge diameter and center it.",
+          "sha256": "6d49f7896f1f2cadfedb58e8fd7170caabcebe9709def6193562da967cf8e191"
+        },
+        {
+          "candidate": "action-trim-gesture-skirt.png",
+          "origin": "generated-retouch",
+          "variant": "trim and silhouette, Shorter lower-right skirt and air pocket after restoring the reaching gesture.",
+          "sha256": "7342fd4af96937c933bec53594f7e551fced05e5cdb71c48b315391f28a8739a",
+          "references": [
+            "ref-08"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents action repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Crop and reach hold. The skirt is wider and chain heavier."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "White and gold replace a concentrated red and green accent."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Fine hair, lashes and palm are more articulated."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Hard reflection bands and polished links differ from source."
+            },
+            "typography": {
+              "score": 13,
+              "evidence": "Thin gold ring, left credits and unmarked imprint change the editorial hierarchy."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 93,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Give the badge a saturated red disk with thin green and yellow rings, black outer edge, and compact white numeral."
+        }
+      ],
+      "action-local": [
+        {
+          "candidate": "action-trim-gesture-skirt.png",
+          "origin": "generated-retouch",
+          "variant": "trim and silhouette, Shorter lower-right skirt and air pocket after restoring the reaching gesture.",
+          "sha256": "7342fd4af96937c933bec53594f7e551fced05e5cdb71c48b315391f28a8739a",
+          "references": [
+            "ref-08"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents action local",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 14,
+              "evidence": "Diagonal, cropped reach and leg hold. Wider skirt and chain alter white space."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Navy, magenta, red and gold align. White badge drops a vivid accent."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Finer hair and more palm and ear detail remain."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Bright steel and smooth skin differ from softer paint."
+            },
+            "typography": {
+              "score": 14,
+              "evidence": "Cropped serif and title work. White badge, flush credits and plain imprint differ."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 91,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Replace the white and gold badge with red, a white numeral and thin teal, yellow and black rings."
+        },
+        {
+          "candidate": "action-print-accents-badge-clearance.png",
+          "origin": "generated-retouch",
+          "variant": "print accents, reviewer-directed local edit",
+          "references": [
+            "ref-08"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents action local",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Lowered chain creates a white badge pocket. Skirt stays wider and waist smaller."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Red badge returns an accent. Cloth is more cobalt than source."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Fine detail persists and a pointed chain end reads incomplete."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Chain has stronger chrome shine. Skirt facets are harder."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Badge, credits and imprint align. Chain crowds lower credits."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Draw a complete locking oval at the pointed chain end and preserve the white gap.",
+          "sha256": "56f171d6bf971ef2a96ec510b0be444c4b8cb112560b0066e161ebe601a4fbf9"
+        },
+        {
+          "candidate": "action-print-accents-proof.png",
+          "origin": "generated-retouch",
+          "variant": "print accents, transparent press proof",
+          "references": [
+            "ref-08"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents action local",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 14,
+              "evidence": "Badge overlaps two large links and closes the white pocket."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Red and teal restore accent with cooler and darker lower half."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Continuous links and clear figure. Palm and hair ink stay more intricate."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Metal and skirt paint remain smooth and bright."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Colored badge, centered credits and plus work. Print competes with links."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Run shoulder-height chain below the badge with complete links and clear white margin.",
+          "sha256": "069a04d71db51a17e8c6da713492d6f1dafdc7843b031314c11a37a93bf0b10d"
+        }
+      ],
+      "action-local-repeat": [
+        {
+          "candidate": "action-print-accents-badge-clearance.png",
+          "origin": "generated-retouch",
+          "variant": "print accents, reviewer-directed local edit",
+          "references": [
+            "ref-08"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents action local repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Reach echoes source. Broader skirt is heavier and chain grazes disk."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Navy, cyan, red and violet align with more dark cloth."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Fine strands and palm creases add internal detail."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Glossy chain and braid and smoother skin change the surfaces."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Centered roles, red badge and red mark read. Lower credit overlaps a chain."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Lower the upper arc by half a link to clear the entire badge.",
+          "sha256": "56f171d6bf971ef2a96ec510b0be444c4b8cb112560b0066e161ebe601a4fbf9"
+        },
+        {
+          "candidate": "action-print-accents-proof.png",
+          "origin": "generated-retouch",
+          "variant": "print accents, transparent press proof",
+          "references": [
+            "ref-08"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents action local repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "Pose and skirt flare hold. The raised chain compresses the white gap behind the badge."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Navy and red fit with dark folds and bright right-hand links."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Hair tapers and folds read with finer wisps and palm marks."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Bright links draw attention beside the face."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Badge and credits follow source print while the overlap softens badge separation."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Route the right-hand chain down from collar height to isolate the badge.",
+          "sha256": "069a04d71db51a17e8c6da713492d6f1dafdc7843b031314c11a37a93bf0b10d"
+        },
+        {
+          "candidate": "action-trim-gesture-skirt.png",
+          "origin": "generated-retouch",
+          "variant": "trim and silhouette, Shorter lower-right skirt and air pocket after restoring the reaching gesture.",
+          "sha256": "7342fd4af96937c933bec53594f7e551fced05e5cdb71c48b315391f28a8739a",
+          "references": [
+            "ref-08"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents action local repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Higher flush credits clear the chain but the skirt takes more lower-left space."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Navy and red fit. The white badge removes red above."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Narrow hair and fine palm render more detail."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Smooth skin and bright metal are more polished."
+            },
+            "typography": {
+              "score": 15,
+              "evidence": "Large title reads with altered badge, rules and imprint."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Use a red badge, white numeral and black, yellow and teal rings."
+        }
+      ]
+    }
+  },
+  "duet": {
+    "againstText": {
+      "anchor": "duet-print-accents-text.png",
+      "references": [
+        "ref-18"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, print accents duet methods",
+        "independent blind visual reviewer, print accents duet repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "duet-local-finish-text.png",
+          "reviewed": 2,
+          "wins": 0,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 69,
+            "median": 72,
+            "maximum": 75
+          },
+          "pairedStyleDifference": {
+            "minimum": -3,
+            "median": -3,
+            "maximum": -3
+          },
+          "quality": {
+            "minimum": 90,
+            "median": 90.5,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 92,
+            "median": 92,
+            "maximum": 92
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, print accents duet methods",
+              "anchorStyle": 78,
+              "style": 75,
+              "quality": 90,
+              "type": 92
+            },
+            {
+              "reviewer": "independent blind visual reviewer, print accents duet repeat",
+              "anchorStyle": 72,
+              "style": 69,
+              "quality": 91,
+              "type": 92
+            }
+          ]
+        },
+        {
+          "candidate": "duet-print-accents-proof.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 73,
+            "median": 76,
+            "maximum": 79
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 1,
+            "maximum": 1
+          },
+          "quality": {
+            "minimum": 90,
+            "median": 90.5,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 96,
+            "median": 96.5,
+            "maximum": 97
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, print accents duet methods",
+              "anchorStyle": 78,
+              "style": 79,
+              "quality": 90,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, print accents duet repeat",
+              "anchorStyle": 72,
+              "style": 73,
+              "quality": 91,
+              "type": 97
+            }
+          ]
+        }
+      ]
+    },
+    "againstPrior": {
+      "anchor": "duet-local-finish-text.png",
+      "references": [
+        "ref-18"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, print accents duet methods",
+        "independent blind visual reviewer, print accents duet repeat",
+        "independent blind visual reviewer, print accents duet local",
+        "independent blind visual reviewer, print accents duet local repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "duet-print-accents-proof.png",
+          "reviewed": 4,
+          "wins": 4,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 73,
+            "median": 75,
+            "maximum": 79
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 3.5,
+            "maximum": 4
+          },
+          "quality": {
+            "minimum": 90,
+            "median": 91.5,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 95,
+            "median": 96,
+            "maximum": 97
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, print accents duet methods",
+              "anchorStyle": 75,
+              "style": 79,
+              "quality": 90,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, print accents duet repeat",
+              "anchorStyle": 69,
+              "style": 73,
+              "quality": 91,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, print accents duet local",
+              "anchorStyle": 72,
+              "style": 75,
+              "quality": 92,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, print accents duet local repeat",
+              "anchorStyle": 74,
+              "style": 75,
+              "quality": 92,
+              "type": 95
+            }
+          ]
+        },
+        {
+          "candidate": "duet-print-accents-text.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 72,
+            "median": 75,
+            "maximum": 78
+          },
+          "pairedStyleDifference": {
+            "minimum": 3,
+            "median": 3,
+            "maximum": 3
+          },
+          "quality": {
+            "minimum": 90,
+            "median": 90.5,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 95,
+            "median": 95.5,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, print accents duet methods",
+              "anchorStyle": 75,
+              "style": 78,
+              "quality": 90,
+              "type": 95
+            },
+            {
+              "reviewer": "independent blind visual reviewer, print accents duet repeat",
+              "anchorStyle": 69,
+              "style": 72,
+              "quality": 91,
+              "type": 96
+            }
+          ]
+        },
+        {
+          "candidate": "duet-print-accents-gold-keyline.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 76,
+            "median": 76,
+            "maximum": 76
+          },
+          "pairedStyleDifference": {
+            "minimum": 2,
+            "median": 3,
+            "maximum": 4
+          },
+          "quality": {
+            "minimum": 92,
+            "median": 92,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 95,
+            "median": 96,
+            "maximum": 97
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, print accents duet local",
+              "anchorStyle": 72,
+              "style": 76,
+              "quality": 92,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, print accents duet local repeat",
+              "anchorStyle": 74,
+              "style": 76,
+              "quality": 92,
+              "type": 95
+            }
+          ]
+        }
+      ]
+    },
+    "reviews": {
+      "duet-methods": [
+        {
+          "candidate": "duet-local-finish-text.png",
+          "origin": "generated-retouch",
+          "variant": "local finish, text",
+          "sha256": "4b0f97f957b07e265038d50c83e98393b55f8af9fd435e4b2079844965a8e5cd",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents duet methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 14,
+              "evidence": "Lean and recline diagonal work with a lower head and wider gap."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Black, red and gold match with warmer skin and bolder navy."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Face and hair use finer lines than source."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Gold shapes read with smoother chair reflections and sharper skin accents."
+            },
+            "typography": {
+              "score": 13,
+              "evidence": "Title hierarchy holds. Small credits, pale badge rim and light footer reduce print weight."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 92,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Make the two names about forty percent bigger and keep the role labels small."
+        },
+        {
+          "candidate": "duet-print-accents-proof.png",
+          "origin": "generated-retouch",
+          "variant": "print accents, transparent press proof",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents duet methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 14,
+              "evidence": "Diagonals and knee crop hold with the seated head farther right."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Black, red and gold read with more blue and warmer skin."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Narrower profiles and fine hair retain a more intricate finish."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Gold hotspots are convincing but surfaces remain polished."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Rings, compact rules and condensed imprint fit best. Credit outline is hard."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Replace the hard outline on the credit names with a slightly broader soft white halo.",
+          "sha256": "6f232a72b649262606cfe16e2e18795361f84b47e567a73431bbdfe4ea04df01"
+        },
+        {
+          "candidate": "duet-print-accents-text.png",
+          "origin": "generated-retouch",
+          "variant": "print accents, text",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents duet methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 14,
+              "evidence": "Same diagonals with less center overlap and more white beneath the chair."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Scarlet, navy and gold read with brighter violet and a teal badge."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Finer hand and face marks add faceting."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Armrest reflections and skin paint are smoother."
+            },
+            "typography": {
+              "score": 16,
+              "evidence": "Credit size and red footer mark work. Plain rules and wide footer differ."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Shorten both rules and add a small downward ornament at the center.",
+          "sha256": "eff4b45009f5556299d0b20e7f42343cfa09758bf637c91df790d775a477089a"
+        }
+      ],
+      "duet-repeat": [
+        {
+          "candidate": "duet-local-finish-text.png",
+          "origin": "generated-retouch",
+          "variant": "local finish, text",
+          "sha256": "4b0f97f957b07e265038d50c83e98393b55f8af9fd435e4b2079844965a8e5cd",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents duet repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "Diagonals hold, with wider gap between faces and more white at lower right."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Navy, red and gold match broadly with warmer skin and yellower chair."
+            },
+            "drawing": {
+              "score": 13,
+              "evidence": "Face and hair detail are finer and fingers taper farther."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Smooth gold reflections and sharp trim glints differ."
+            },
+            "typography": {
+              "score": 12,
+              "evidence": "Pale rim and small credits and imprint weaken volume hierarchy."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 92,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Enlarge the names by approximately one half and add a soft white halo."
+        },
+        {
+          "candidate": "duet-print-accents-proof.png",
+          "origin": "generated-retouch",
+          "variant": "print accents, transparent press proof",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents duet repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "Standing figure starts lower with more white among heads and below chair."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Main color masses match with warmer skin and violet hair."
+            },
+            "drawing": {
+              "score": 13,
+              "evidence": "Fine wisps and articulated knuckles make contours more delicate."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Hard glints punctuate smooth long gold bands."
+            },
+            "typography": {
+              "score": 16,
+              "evidence": "Layered badge, heavy credits and condensed footer fit. Title remains inset."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Enlarge the serif masthead to meet the top and side trims, behind the upper figure.",
+          "sha256": "6f232a72b649262606cfe16e2e18795361f84b47e567a73431bbdfe4ea04df01"
+        },
+        {
+          "candidate": "duet-print-accents-text.png",
+          "origin": "generated-retouch",
+          "variant": "print accents, text",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents duet repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "Separated heads and large white wedge remain."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Navy, red and gold align with more cyan in the badge."
+            },
+            "drawing": {
+              "score": 13,
+              "evidence": "Lashes, fine strands and joints are more detailed."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Smooth gold bands and pinpoint glints remain polished."
+            },
+            "typography": {
+              "score": 15,
+              "evidence": "Credit scale is close. Wide footer and narrow badge rings reduce similarity."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Use a wider black rim, brick-red ring, and cream keyline around an indigo center.",
+          "sha256": "eff4b45009f5556299d0b20e7f42343cfa09758bf637c91df790d775a477089a"
+        }
+      ],
+      "duet-local": [
+        {
+          "candidate": "duet-print-accents-proof.png",
+          "origin": "generated-retouch",
+          "variant": "print accents, transparent press proof",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents duet local",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "Diagonal poses hold with wider white and more lower-left crop."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Navy, red, gold and pink align with more violet hair and broad yellow areas."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Fine strands, narrow eyes and defined fingers give detailed ink."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Long even chair reflections replace irregular dark and rose paint."
+            },
+            "typography": {
+              "score": 16,
+              "evidence": "Strong print hierarchy, with a hard white credit stroke."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Use a softly feathered neutral white halo beyond the credit lettering.",
+          "sha256": "6f232a72b649262606cfe16e2e18795361f84b47e567a73431bbdfe4ea04df01"
+        },
+        {
+          "candidate": "duet-local-finish-text.png",
+          "origin": "generated-retouch",
+          "variant": "local finish, text",
+          "sha256": "4b0f97f957b07e265038d50c83e98393b55f8af9fd435e4b2079844965a8e5cd",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents duet local",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "Lean and recline are readable with lower starting head and wider chair-side white."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Colors align with richer amber and violet."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Soft lips and fine strands give a polished rendering."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Smooth chair gradients and sharp trim produce more even gloss."
+            },
+            "typography": {
+              "score": 13,
+              "evidence": "Pale ring and compact credit stack shift emphasis."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 93,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Enlarge the two names by thirty percent and keep role labels small."
+        },
+        {
+          "candidate": "duet-print-accents-gold-keyline.png",
+          "origin": "generated-retouch",
+          "variant": "print accents, reviewer-directed local edit",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents duet local",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "Diagonals and chair anchor align with wider white and lower-left crop."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "White, navy, red and gold align with more violet and orange."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Fine eyes, ink and folds add line detail."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Tight rim glints and smooth chair sweep create polished gold."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Dark ring, two-tier credits and small imprint read well. Halo looks yellow."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Keep the soft falloff but use a neutral white halo where the last name meets the paper.",
+          "sha256": "e01eeba13a1693f138f3563d3d8c273a0dbd9907a65d4329058bef71d7936dfe"
+        }
+      ],
+      "duet-local-repeat": [
+        {
+          "candidate": "duet-print-accents-proof.png",
+          "origin": "generated-retouch",
+          "variant": "print accents, transparent press proof",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents duet local repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 14,
+              "evidence": "Diagonals hold. The upper crown sits lower and the center has more white."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Navy, red and gold are close with warmer amber and uniform salmon."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Fine strands and modeled face differ from heavier source ink."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Broader smooth metal bands and small glints replace irregular shadows."
+            },
+            "typography": {
+              "score": 15,
+              "evidence": "Rings and footer work. Credit outlines are hard and the title sits inside trim."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Replace the hard credit stroke with a soft white halo over the gold.",
+          "sha256": "6f232a72b649262606cfe16e2e18795361f84b47e567a73431bbdfe4ea04df01"
+        },
+        {
+          "candidate": "duet-print-accents-gold-keyline.png",
+          "origin": "generated-retouch",
+          "variant": "print accents, reviewer-directed local edit",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents duet local repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 14,
+              "evidence": "Figure diagonals and book overlap lead the eye with a larger white gap."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Red and navy align with brighter gold and warm skin."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Fine outlines and hair lighting soften the drawing."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Smooth gold bands and cloth and skin gradients dominate."
+            },
+            "typography": {
+              "score": 16,
+              "evidence": "Bold credits, rings and condensed footer work. Halo skews yellow."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Use a paper-white halo with the same black letters, placement and size.",
+          "sha256": "e01eeba13a1693f138f3563d3d8c273a0dbd9907a65d4329058bef71d7936dfe"
+        },
+        {
+          "candidate": "duet-local-finish-text.png",
+          "origin": "generated-retouch",
+          "variant": "local finish, text",
+          "sha256": "4b0f97f957b07e265038d50c83e98393b55f8af9fd435e4b2079844965a8e5cd",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, print accents duet local repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 14,
+              "evidence": "Figural diagonals remain but lower crop is deeper and center gap wider."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Amber and peach read with dark finger contacts."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Fine contours and long smooth fingers differ from broader source ink."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Finger shadows ground the hand. Gold is smooth and uniformly amber."
+            },
+            "typography": {
+              "score": 13,
+              "evidence": "Small credits, pale badge edge and low wide imprint lose weight."
+            }
+          },
+          "quality": {
+            "score": 93,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 92,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Enlarge the names and let the lower name cross the gold rim over a soft white halo."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,807 @@
+{
+  "method": "Compare trim and actual input drift. Report near-white share, mean luminance and blue-minus-red balance in the folio, rules and imprint patches. Rectangular probes can include both ink and painted art.",
+  "lanes": {
+    "action": {
+      "reference": "ref-08",
+      "sourceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+      "anchor": "action-trim-gesture-skirt.png",
+      "targetSha256": "7342fd4af96937c933bec53594f7e551fced05e5cdb71c48b315391f28a8739a",
+      "priorSha256": "7342fd4af96937c933bec53594f7e551fced05e5cdb71c48b315391f28a8739a",
+      "reviewRegions": [
+        {
+          "label": "Badge palette and nearby chain",
+          "reference": [
+            0.738,
+            0.215,
+            0.262,
+            0.167
+          ],
+          "candidate": [
+            0.756,
+            0.183,
+            0.244,
+            0.174
+          ]
+        },
+        {
+          "label": "Credit stack crossing the paint",
+          "reference": [
+            0,
+            0.516,
+            0.461,
+            0.22
+          ],
+          "candidate": [
+            0,
+            0.498,
+            0.441,
+            0.237
+          ]
+        },
+        {
+          "label": "Publisher and lower trim",
+          "reference": [
+            0,
+            0.899,
+            0.518,
+            0.101
+          ],
+          "candidate": [
+            0,
+            0.898,
+            0.441,
+            0.102
+          ]
+        },
+        {
+          "label": "Preserved illustration and movement",
+          "reference": [
+            0.001,
+            0.065,
+            0.998,
+            0.906
+          ],
+          "candidate": [
+            0.001,
+            0.065,
+            0.998,
+            0.906
+          ]
+        }
+      ],
+      "probes": {
+        "volume center ink": [
+          0.873,
+          0.248,
+          0.096,
+          0.072
+        ],
+        "author lettering and rules": [
+          0.049,
+          0.555,
+          0.29,
+          0.125
+        ],
+        "bottom imprint": [
+          0.009,
+          0.951,
+          0.353,
+          0.033
+        ]
+      },
+      "sourceRegions": {
+        "volume center ink": {
+          "nearWhiteShare": 0.0384,
+          "meanLuma": 0.3869,
+          "meanBlueMinusRed": -0.546
+        },
+        "author lettering and rules": {
+          "nearWhiteShare": 0.4786,
+          "meanLuma": 0.6868,
+          "meanBlueMinusRed": 0.0189
+        },
+        "bottom imprint": {
+          "nearWhiteShare": 0.2774,
+          "meanLuma": 0.616,
+          "meanBlueMinusRed": 0.0063
+        }
+      },
+      "targetRegions": {
+        "volume center ink": {
+          "nearWhiteShare": 0.6188,
+          "meanLuma": 0.7704,
+          "meanBlueMinusRed": -0.0401
+        },
+        "author lettering and rules": {
+          "nearWhiteShare": 0.6932,
+          "meanLuma": 0.7793,
+          "meanBlueMinusRed": 0.0112
+        },
+        "bottom imprint": {
+          "nearWhiteShare": 0.2939,
+          "meanLuma": 0.4664,
+          "meanBlueMinusRed": 0.0807
+        }
+      },
+      "guides": {
+        "press": {
+          "recipe": "drafts/action-print-accents-plate.json",
+          "sha256": "fe5190c39c7e03b30dae76439f9bebcea3c67d7f7ca365831c734a00a8c6bee8",
+          "size": {
+            "width": 954,
+            "height": 1648
+          }
+        }
+      },
+      "frames": [
+        {
+          "candidate": "action-print-accents-text.png",
+          "condition": "text",
+          "attachment": "action-trim-gesture-skirt.png",
+          "sha256": "6d49f7896f1f2cadfedb58e8fd7170caabcebe9709def6193562da967cf8e191",
+          "inputSha256": "7342fd4af96937c933bec53594f7e551fced05e5cdb71c48b315391f28a8739a",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "volume center ink": {
+              "nearWhiteShare": 0.2408,
+              "meanLuma": 0.4818,
+              "meanBlueMinusRed": -0.4256
+            },
+            "author lettering and rules": {
+              "nearWhiteShare": 0.6957,
+              "meanLuma": 0.778,
+              "meanBlueMinusRed": 0.0138
+            },
+            "bottom imprint": {
+              "nearWhiteShare": 0.2851,
+              "meanLuma": 0.4588,
+              "meanBlueMinusRed": 0.0786
+            }
+          },
+          "editRegions": [
+            [
+              0.75,
+              0.189,
+              0.25,
+              0.161
+            ],
+            [
+              0.01,
+              0.516,
+              0.429,
+              0.219
+            ],
+            [
+              0,
+              0.936,
+              0.382,
+              0.064
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 38054,
+              "meanChannelDelta": 0.1642,
+              "changedShare": 0.2615
+            },
+            "outside": {
+              "pixels": 198746,
+              "meanChannelDelta": 0.0125,
+              "changedShare": 0.0089
+            }
+          }
+        },
+        {
+          "candidate": "action-print-accents-proof.png",
+          "condition": "transparent press proof",
+          "attachment": "action-trim-gesture-skirt.png",
+          "sha256": "069a04d71db51a17e8c6da713492d6f1dafdc7843b031314c11a37a93bf0b10d",
+          "inputSha256": "7342fd4af96937c933bec53594f7e551fced05e5cdb71c48b315391f28a8739a",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "volume center ink": {
+              "nearWhiteShare": 0.1976,
+              "meanLuma": 0.4942,
+              "meanBlueMinusRed": -0.3251
+            },
+            "author lettering and rules": {
+              "nearWhiteShare": 0.702,
+              "meanLuma": 0.7862,
+              "meanBlueMinusRed": 0.0093
+            },
+            "bottom imprint": {
+              "nearWhiteShare": 0.2921,
+              "meanLuma": 0.4608,
+              "meanBlueMinusRed": 0.0785
+            }
+          },
+          "editRegions": [
+            [
+              0.75,
+              0.189,
+              0.25,
+              0.161
+            ],
+            [
+              0.01,
+              0.516,
+              0.429,
+              0.219
+            ],
+            [
+              0,
+              0.936,
+              0.382,
+              0.064
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 38054,
+              "meanChannelDelta": 0.1561,
+              "changedShare": 0.2716
+            },
+            "outside": {
+              "pixels": 198746,
+              "meanChannelDelta": 0.0112,
+              "changedShare": 0.0161
+            }
+          }
+        },
+        {
+          "candidate": "action-print-accents-badge-clearance.png",
+          "condition": "reviewer-directed local edit",
+          "attachment": "action-print-accents-proof.png",
+          "sha256": "56f171d6bf971ef2a96ec510b0be444c4b8cb112560b0066e161ebe601a4fbf9",
+          "inputSha256": "069a04d71db51a17e8c6da713492d6f1dafdc7843b031314c11a37a93bf0b10d",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "volume center ink": {
+              "nearWhiteShare": 0.2377,
+              "meanLuma": 0.5147,
+              "meanBlueMinusRed": -0.3302
+            },
+            "author lettering and rules": {
+              "nearWhiteShare": 0.7094,
+              "meanLuma": 0.7893,
+              "meanBlueMinusRed": 0.0137
+            },
+            "bottom imprint": {
+              "nearWhiteShare": 0.2911,
+              "meanLuma": 0.4581,
+              "meanBlueMinusRed": 0.081
+            }
+          },
+          "editRegions": [
+            [
+              0.64,
+              0.168,
+              0.36,
+              0.33
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 28408,
+              "meanChannelDelta": 0.0936,
+              "changedShare": 0.2449
+            },
+            "outside": {
+              "pixels": 208392,
+              "meanChannelDelta": 0.0116,
+              "changedShare": 0.0127
+            }
+          }
+        }
+      ]
+    },
+    "duet": {
+      "reference": "ref-18",
+      "sourceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+      "anchor": "duet-local-finish-text.png",
+      "targetSha256": "4b0f97f957b07e265038d50c83e98393b55f8af9fd435e4b2079844965a8e5cd",
+      "priorSha256": "4b0f97f957b07e265038d50c83e98393b55f8af9fd435e4b2079844965a8e5cd",
+      "reviewRegions": [
+        {
+          "label": "Left badge and masthead gap",
+          "reference": [
+            0,
+            0.19,
+            0.25,
+            0.169
+          ],
+          "candidate": [
+            0,
+            0.173,
+            0.262,
+            0.185
+          ]
+        },
+        {
+          "label": "Credits printed on the chair",
+          "reference": [
+            0.645,
+            0.697,
+            0.355,
+            0.211
+          ],
+          "candidate": [
+            0.545,
+            0.715,
+            0.455,
+            0.206
+          ]
+        },
+        {
+          "label": "Lower chair and publisher",
+          "reference": [
+            0.509,
+            0.879,
+            0.491,
+            0.121
+          ],
+          "candidate": [
+            0.482,
+            0.881,
+            0.518,
+            0.119
+          ]
+        },
+        {
+          "label": "Two figures and untouched paint",
+          "reference": [
+            0.016,
+            0.025,
+            0.983,
+            0.809
+          ],
+          "candidate": [
+            0.016,
+            0.025,
+            0.983,
+            0.809
+          ]
+        }
+      ],
+      "probes": {
+        "navy volume and rings": [
+          0.022,
+          0.246,
+          0.122,
+          0.077
+        ],
+        "credit over warm chair": [
+          0.65,
+          0.754,
+          0.296,
+          0.123
+        ],
+        "bottom imprint": [
+          0.668,
+          0.951,
+          0.325,
+          0.035
+        ]
+      },
+      "sourceRegions": {
+        "navy volume and rings": {
+          "nearWhiteShare": 0.0899,
+          "meanLuma": 0.3922,
+          "meanBlueMinusRed": 0.0248
+        },
+        "credit over warm chair": {
+          "nearWhiteShare": 0.1695,
+          "meanLuma": 0.6314,
+          "meanBlueMinusRed": -0.1795
+        },
+        "bottom imprint": {
+          "nearWhiteShare": 0.4616,
+          "meanLuma": 0.7225,
+          "meanBlueMinusRed": -0.0787
+        }
+      },
+      "targetRegions": {
+        "navy volume and rings": {
+          "nearWhiteShare": 0.4836,
+          "meanLuma": 0.6539,
+          "meanBlueMinusRed": 0.0634
+        },
+        "credit over warm chair": {
+          "nearWhiteShare": 0.2531,
+          "meanLuma": 0.6528,
+          "meanBlueMinusRed": -0.3303
+        },
+        "bottom imprint": {
+          "nearWhiteShare": 0.907,
+          "meanLuma": 0.9397,
+          "meanBlueMinusRed": -0.0179
+        }
+      },
+      "guides": {
+        "press": {
+          "recipe": "drafts/duet-print-accents-plate.json",
+          "sha256": "067da037e1dfd37fb79d7e74c79536a11d0b79895e1d97ff9e6bcf3715158b4a",
+          "size": {
+            "width": 954,
+            "height": 1648
+          }
+        }
+      },
+      "frames": [
+        {
+          "candidate": "duet-print-accents-text.png",
+          "condition": "text",
+          "attachment": "duet-local-finish-text.png",
+          "sha256": "eff4b45009f5556299d0b20e7f42343cfa09758bf637c91df790d775a477089a",
+          "inputSha256": "4b0f97f957b07e265038d50c83e98393b55f8af9fd435e4b2079844965a8e5cd",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "navy volume and rings": {
+              "nearWhiteShare": 0.5005,
+              "meanLuma": 0.6039,
+              "meanBlueMinusRed": 0.0496
+            },
+            "credit over warm chair": {
+              "nearWhiteShare": 0.2374,
+              "meanLuma": 0.659,
+              "meanBlueMinusRed": -0.323
+            },
+            "bottom imprint": {
+              "nearWhiteShare": 0.895,
+              "meanLuma": 0.9328,
+              "meanBlueMinusRed": -0.0211
+            }
+          },
+          "editRegions": [
+            [
+              0,
+              0.188,
+              0.179,
+              0.162
+            ],
+            [
+              0.557,
+              0.724,
+              0.443,
+              0.183
+            ],
+            [
+              0.65,
+              0.933,
+              0.35,
+              0.067
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 31910,
+              "meanChannelDelta": 0.1021,
+              "changedShare": 0.317
+            },
+            "outside": {
+              "pixels": 204890,
+              "meanChannelDelta": 0.0135,
+              "changedShare": 0.0184
+            }
+          }
+        },
+        {
+          "candidate": "duet-print-accents-proof.png",
+          "condition": "transparent press proof",
+          "attachment": "duet-local-finish-text.png",
+          "sha256": "6f232a72b649262606cfe16e2e18795361f84b47e567a73431bbdfe4ea04df01",
+          "inputSha256": "4b0f97f957b07e265038d50c83e98393b55f8af9fd435e4b2079844965a8e5cd",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [
+            {
+              "side": "top",
+              "tone": "white",
+              "pixels": 20,
+              "thicknessPercent": 1.2136,
+              "interiorToneShare": 0.7673
+            }
+          ],
+          "patches": {
+            "navy volume and rings": {
+              "nearWhiteShare": 0.4562,
+              "meanLuma": 0.6027,
+              "meanBlueMinusRed": 0.0261
+            },
+            "credit over warm chair": {
+              "nearWhiteShare": 0.2569,
+              "meanLuma": 0.6414,
+              "meanBlueMinusRed": -0.2907
+            },
+            "bottom imprint": {
+              "nearWhiteShare": 0.8264,
+              "meanLuma": 0.8886,
+              "meanBlueMinusRed": -0.0231
+            }
+          },
+          "editRegions": [
+            [
+              0,
+              0.188,
+              0.179,
+              0.162
+            ],
+            [
+              0.557,
+              0.724,
+              0.443,
+              0.183
+            ],
+            [
+              0.65,
+              0.933,
+              0.35,
+              0.067
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 31910,
+              "meanChannelDelta": 0.1054,
+              "changedShare": 0.3153
+            },
+            "outside": {
+              "pixels": 204890,
+              "meanChannelDelta": 0.0128,
+              "changedShare": 0.0165
+            }
+          }
+        },
+        {
+          "candidate": "duet-print-accents-gold-keyline.png",
+          "condition": "reviewer-directed local edit",
+          "attachment": "duet-print-accents-proof.png",
+          "sha256": "e01eeba13a1693f138f3563d3d8c273a0dbd9907a65d4329058bef71d7936dfe",
+          "inputSha256": "6f232a72b649262606cfe16e2e18795361f84b47e567a73431bbdfe4ea04df01",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [
+            {
+              "side": "top",
+              "tone": "white",
+              "pixels": 20,
+              "thicknessPercent": 1.2136,
+              "interiorToneShare": 0.7683
+            }
+          ],
+          "patches": {
+            "navy volume and rings": {
+              "nearWhiteShare": 0.4583,
+              "meanLuma": 0.6091,
+              "meanBlueMinusRed": 0.0284
+            },
+            "credit over warm chair": {
+              "nearWhiteShare": 0.2374,
+              "meanLuma": 0.6618,
+              "meanBlueMinusRed": -0.2992
+            },
+            "bottom imprint": {
+              "nearWhiteShare": 0.8256,
+              "meanLuma": 0.8875,
+              "meanBlueMinusRed": -0.0236
+            }
+          },
+          "editRegions": [
+            [
+              0.557,
+              0.724,
+              0.443,
+              0.183
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 19352,
+              "meanChannelDelta": 0.0226,
+              "changedShare": 0.1189
+            },
+            "outside": {
+              "pixels": 217448,
+              "meanChannelDelta": 0.0111,
+              "changedShare": 0.0071
+            }
+          }
+        }
+      ]
+    }
+  }
+}

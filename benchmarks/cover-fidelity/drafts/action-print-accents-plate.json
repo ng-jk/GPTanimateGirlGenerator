@@ -1,0 +1,338 @@
+{
+  "mode": "generate",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Make an at-scale transparent proof of local colored and black print accents.",
+  "focal": "A compact volume medallion, two linked credit pairs and a red publisher terminal.",
+  "decisions": {
+    "moment": "Keep all original adult figures, pose and illustrated action.",
+    "values": "Flat printed ink and clear hierarchy around the illustration.",
+    "light": "Retain the existing light on every painted surface.",
+    "space": "Use the specified full-cover print regions and original crop.",
+    "color": "Match the indicated inks and keep the existing artwork palette.",
+    "material": "Print the letters and discs as clean solid ink with narrow keylines.",
+    "finish": "Retain the exact full-bleed trim and all printed language."
+  },
+  "layout": [
+    {
+      "id": "badge-ring-0",
+      "kind": "object",
+      "box": [
+        0.8315,
+        0.23582099514563104,
+        0.163,
+        0.09435800970873787
+      ],
+      "z": 0,
+      "description": "Concentric printed volume ink.",
+      "guide": {
+        "shape": "ellipse",
+        "fill": "#161710"
+      }
+    },
+    {
+      "id": "badge-ring-1",
+      "kind": "object",
+      "box": [
+        0.8400000000000001,
+        0.2407415048543689,
+        0.14600000000000002,
+        0.08451699029126215
+      ],
+      "z": 1,
+      "description": "Concentric printed volume ink.",
+      "guide": {
+        "shape": "ellipse",
+        "fill": "#F1B936"
+      }
+    },
+    {
+      "id": "badge-ring-2",
+      "kind": "object",
+      "box": [
+        0.8485,
+        0.24566201456310677,
+        0.129,
+        0.07467597087378641
+      ],
+      "z": 2,
+      "description": "Concentric printed volume ink.",
+      "guide": {
+        "shape": "ellipse",
+        "fill": "#2A9669"
+      }
+    },
+    {
+      "id": "badge-ring-3",
+      "kind": "object",
+      "box": [
+        0.857,
+        0.25058252427184463,
+        0.112,
+        0.06483495145631069
+      ],
+      "z": 3,
+      "description": "Concentric printed volume ink.",
+      "guide": {
+        "shape": "ellipse",
+        "fill": "#D91B2B"
+      }
+    },
+    {
+      "id": "volume-numeral",
+      "kind": "text",
+      "box": [
+        0.8410000000000001,
+        0.24,
+        0.144,
+        0.084
+      ],
+      "z": 8,
+      "align": "center",
+      "text": "1",
+      "description": "volume numeral",
+      "guide": {
+        "fill": "#FFFAE7",
+        "font": "serif",
+        "bold": true,
+        "heightScale": 1.02
+      }
+    },
+    {
+      "id": "creator-role",
+      "kind": "text",
+      "box": [
+        0.16399999999999998,
+        0.541,
+        0.092,
+        0.025
+      ],
+      "z": 8,
+      "align": "center",
+      "text": "原作",
+      "description": "creator role",
+      "guide": {
+        "fill": "#16120F",
+        "font": "serif",
+        "bold": true,
+        "outline": {
+          "color": "#F8F3DD",
+          "width": 0.085
+        }
+      }
+    },
+    {
+      "id": "creator-rule",
+      "kind": "object",
+      "box": [
+        0.144,
+        0.5680000000000001,
+        0.132,
+        0.006
+      ],
+      "z": 7,
+      "description": "Tapered rule under the role label.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#191613",
+        "points": [
+          [
+            0,
+            0.45
+          ],
+          [
+            0.46,
+            0.36
+          ],
+          [
+            0.5,
+            0
+          ],
+          [
+            0.54,
+            0.36
+          ],
+          [
+            1,
+            0.45
+          ],
+          [
+            0.54,
+            0.63
+          ],
+          [
+            0.5,
+            1
+          ],
+          [
+            0.46,
+            0.63
+          ]
+        ]
+      }
+    },
+    {
+      "id": "creator-name",
+      "kind": "text",
+      "box": [
+        0.057499999999999996,
+        0.5720000000000001,
+        0.305,
+        0.047
+      ],
+      "z": 8,
+      "align": "center",
+      "text": "城門企画",
+      "description": "creator name",
+      "guide": {
+        "fill": "#16120F",
+        "font": "serif",
+        "bold": true,
+        "outline": {
+          "color": "#F8F3DD",
+          "width": 0.085
+        }
+      }
+    },
+    {
+      "id": "artist-role",
+      "kind": "text",
+      "box": [
+        0.15200000000000002,
+        0.62,
+        0.09,
+        0.025
+      ],
+      "z": 8,
+      "align": "center",
+      "text": "漫画",
+      "description": "artist role",
+      "guide": {
+        "fill": "#16120F",
+        "font": "serif",
+        "bold": true,
+        "outline": {
+          "color": "#F8F3DD",
+          "width": 0.085
+        }
+      }
+    },
+    {
+      "id": "artist-rule",
+      "kind": "object",
+      "box": [
+        0.125,
+        0.648,
+        0.144,
+        0.006
+      ],
+      "z": 7,
+      "description": "Tapered rule under the role label.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#191613",
+        "points": [
+          [
+            0,
+            0.45
+          ],
+          [
+            0.46,
+            0.36
+          ],
+          [
+            0.5,
+            0
+          ],
+          [
+            0.54,
+            0.36
+          ],
+          [
+            1,
+            0.45
+          ],
+          [
+            0.54,
+            0.63
+          ],
+          [
+            0.5,
+            1
+          ],
+          [
+            0.46,
+            0.63
+          ]
+        ]
+      }
+    },
+    {
+      "id": "artist-name",
+      "kind": "text",
+      "box": [
+        0.04450000000000001,
+        0.651,
+        0.305,
+        0.049
+      ],
+      "z": 8,
+      "align": "center",
+      "text": "御影ハル",
+      "description": "artist name",
+      "guide": {
+        "fill": "#16120F",
+        "font": "serif",
+        "bold": true,
+        "outline": {
+          "color": "#F8F3DD",
+          "width": 0.085
+        }
+      }
+    },
+    {
+      "id": "publisher",
+      "kind": "text",
+      "box": [
+        0.003,
+        0.947,
+        0.293,
+        0.034
+      ],
+      "z": 8,
+      "align": "center",
+      "text": "GATEWARD COMICS",
+      "description": "publisher",
+      "guide": {
+        "fill": "#16120F",
+        "font": "sans-serif",
+        "bold": true,
+        "tracking": 0.17,
+        "heightScale": 1.26,
+        "widthScale": 0.91
+      }
+    },
+    {
+      "id": "publisher-red-mark",
+      "kind": "text",
+      "box": [
+        0.28300000000000003,
+        0.946,
+        0.039,
+        0.037
+      ],
+      "z": 8,
+      "align": "center",
+      "text": "+",
+      "description": "publisher red mark",
+      "guide": {
+        "fill": "#D81F29",
+        "font": "sans-serif",
+        "bold": true,
+        "heightScale": 1.14
+      }
+    }
+  ]
+}
