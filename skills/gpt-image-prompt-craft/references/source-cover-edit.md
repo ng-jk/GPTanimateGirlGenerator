@@ -1,0 +1,13 @@
+# Edit a finished cover in place
+
+Use this workflow when the desired output is an alternate design that retains the supplied cover’s illustration, page proportions and editorial layout. Enter the first image as `target` in an edit draft. For a separately drawn cover, use a generation draft with the supplied cover in the `style` role.
+
+At full size, mark the title and portrait intersections, printed disc, credit stack and imprint. Count the visible characters in each line and measure where each line touches the trim. Record lettering from the source as visual content. Follow the user’s requested wording in the new draft.
+
+In `change`, give the literal replacement lines, case, relative type size, colors and character spacing. Describe the contour of the big type as well as its font family. For example, set a high-contrast lowercase display serif with tall ascenders touching the top trim, broad rounded counters, a cropped first letter and hair passing in front of the middle letters. Describe the red line’s brush edges, and keep the centered role labels and short rules of the lower credits.
+
+If the character changes, name the individual paint shapes or features to adjust. Keep the nearby contour weight, highlight pattern and material continuity in `preserve`. A change to a small fringe or accessory gives the model fewer painted intersections to redraw than replacing the full head. If the intended change reaches the silhouette, write where the new edge meets the trim and the visible shapes behind it.
+
+Run the draft and check the entire trim, then inspect the targeted details and one painted area outside the planned changes. `drift` compares aligned differences inside and outside the supplied rectangles. `edges` can show whether protected boundaries moved. Skip aligned measurements when the returned aspect ratio differs by more than 2%. For API editing, an optional mask can mark the permitted regions. [Mask usage](draft.md#guide-a-local-api-edit-with-a-mask)
+
+Record work generated from the supplied illustration as `source-retouch` in visual reviews. Give every version a fresh blind comparison against the reference. Check the lettering and image finish at the same time, because matching old paint closely can leave a mismatched face or new type that breaks the original overlap. [Review protocol](review.md)

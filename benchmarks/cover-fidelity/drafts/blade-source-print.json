@@ -1,0 +1,43 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 1060,
+    "height": 1830
+  },
+  "brief": "Create an alternate volume with an adult field marshal in the supplied sweeping sword pose.",
+  "focal": "The slanted eye above the broken white and blue sword arc.",
+  "decisions": {
+    "moment": "Hold the source's same extended rear hand, foreground blade sweep and body angle. Retain the same material joins and two sword diagonals.",
+    "values": "Use the existing local light, middle and dark value groups. Within the face edit, keep the same amounts of pale skin, cheeks, eyes and hair. Retain the source's material values across the rest of the page.",
+    "light": "Keep every original light direction, paint transition and shadow. In each edit, retain the original irregular breaks between direct lights, midtones and reflected light.",
+    "space": "Keep the first image's exact tall paperback layout, its 106:183 paper proportion and all edge contacts. Preserve black strokes underneath the foreground hair. Keep all positions of the badge, credits and publisher imprint.",
+    "color": "Preserve icy pale hair against violet-pink reflected light. Give the iris a muted vermilion-amber center while preserving original value. Use near-source ochre and white in the small insignia.",
+    "material": "Keep the exact width and painted shape of the white bevel, irregular cyan patches, dark steel band, navy reflections, warm fittings and lower interlocking pale-blue plates.",
+    "finish": "Use varied tapering ink and irregular paint boundaries from the first image. Retain printed page edges and return the whole jacket."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/ref-19.png",
+      "use": "This painted jacket provides the exact original composition, figure scale, color boundaries and paper trim for an alternate design. Match the paint inside each small change with the neighboring existing strokes."
+    }
+  ],
+  "change": [
+    "Repart two short bangs inside the exact light pink hair silhouette and change iris hue to vermilion-amber. Place a small ivory clasp and change one gold insignia inside the same area.",
+    "Set lowercase black serif flare in the existing large title band. The f extends into left trim. Upper l rises to the top edge. The e extends through right trim wherever the original title touches it. The hair masks the same area of the letters.",
+    "Set 光都特務の in black and フレイム in red using the same stroke widths, red brush forms, and exact masthead line placement.",
+    "Set 10 in the existing volume disc with identical font style, letter height, rings and center.",
+    "Set ミナトハル beneath 原作 and 雨宮奈月 beneath 漫画. Keep the centered role labels, short ornamental rules, white edge halo and original text size.",
+    "Set GATEWARD COMICS in the existing condensed black line with the same wide tracking and a small red star."
+  ],
+  "preserve": [
+    "Preserve all plates, joining shapes, sharp bright reflection breaks, blade silhouette, warm fittings, cloth and the far hand. Match every thin dark contact line and quiet highlight area.",
+    "Keep the attached art's exact 1060 by 1830 crop, geometry and spacing. Preserve the existing color planes and ink stroke taper outside the described changes."
+  ],
+  "exclude": [
+    "reader or phone overlays",
+    "additional type",
+    "global sharpening or added line detail"
+  ]
+}

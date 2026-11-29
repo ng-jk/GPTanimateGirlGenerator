@@ -1,0 +1,352 @@
+{
+  "design": {
+    "width": 1060,
+    "height": 1830
+  },
+  "lanes": {
+    "reach": {
+      "reference": "ref-08",
+      "sourceHash": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+      "independentArtControl": "action-contour-cool-crown.png",
+      "results": [
+        {
+          "candidate": "reach-source-base.png",
+          "sha256": "955533f0f41dd5b20df8601f370183105ef7ff9fb9457132d516d12f024aae0e",
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "alignedChange": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 120774,
+              "meanChannelDelta": 0.2658,
+              "changedShare": 0.5715
+            },
+            "protected": {
+              "pixels": 116666,
+              "meanChannelDelta": 0.0559,
+              "changedShare": 0.1859
+            }
+          },
+          "referenceEdgeMatch": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "lumaThreshold": 0.16,
+              "tolerancePixels": 2
+            },
+            "region": [
+              0.265,
+              0.389,
+              0.38,
+              0.153
+            ],
+            "reference": {
+              "edgePixels": 1438,
+              "matched": 1374,
+              "matchShare": 0.9555
+            },
+            "render": {
+              "edgePixels": 1530,
+              "matched": 1419,
+              "matchShare": 0.9275
+            }
+          }
+        },
+        {
+          "candidate": "reach-source-print.png",
+          "sha256": "5749eb9bf26bb993017d3865cb1887a179895d43c19df05075749c48784a79f7",
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 938,
+              "height": 1677
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -3.4361,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "alignedChange": null,
+          "referenceEdgeMatch": null
+        }
+      ]
+    },
+    "throne": {
+      "reference": "ref-14",
+      "sourceHash": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+      "independentArtControl": "throne-print-ivory-stack.png",
+      "results": [
+        {
+          "candidate": "throne-source-base.png",
+          "sha256": "4fbd401757d2676b9e1114873b48c4b78c78aa953202ceeddea8a1f7485d1bd8",
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "alignedChange": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 85594,
+              "meanChannelDelta": 0.2202,
+              "changedShare": 0.4886
+            },
+            "protected": {
+              "pixels": 151846,
+              "meanChannelDelta": 0.0236,
+              "changedShare": 0.0907
+            }
+          },
+          "referenceEdgeMatch": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "lumaThreshold": 0.16,
+              "tolerancePixels": 2
+            },
+            "region": [
+              0.322,
+              0.47,
+              0.36,
+              0.147
+            ],
+            "reference": {
+              "edgePixels": 1238,
+              "matched": 1238,
+              "matchShare": 1
+            },
+            "render": {
+              "edgePixels": 1233,
+              "matched": 1233,
+              "matchShare": 1
+            }
+          }
+        },
+        {
+          "candidate": "throne-source-print.png",
+          "sha256": "ff610fb85a0598f5dbaec22d0d052c70d87ed497a3c9e02b6b849d2454438bf7",
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 938,
+              "height": 1677
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -3.4361,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "alignedChange": null,
+          "referenceEdgeMatch": null
+        }
+      ]
+    },
+    "profile": {
+      "reference": "ref-15",
+      "sourceHash": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+      "independentArtControl": "profile-wide-finish-reframe.png",
+      "results": [
+        {
+          "candidate": "profile-source-base.png",
+          "sha256": "e96a206a1398243193f0d367e1ffa1e733384499748a36b3eb1684fad719dea1",
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "alignedChange": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 83185,
+              "meanChannelDelta": 0.2557,
+              "changedShare": 0.4876
+            },
+            "protected": {
+              "pixels": 154255,
+              "meanChannelDelta": 0.0319,
+              "changedShare": 0.0909
+            }
+          },
+          "referenceEdgeMatch": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "lumaThreshold": 0.16,
+              "tolerancePixels": 2
+            },
+            "region": [
+              0.277,
+              0.349,
+              0.252,
+              0.274
+            ],
+            "reference": {
+              "edgePixels": 2525,
+              "matched": 2523,
+              "matchShare": 0.9992
+            },
+            "render": {
+              "edgePixels": 2644,
+              "matched": 2632,
+              "matchShare": 0.9955
+            }
+          }
+        },
+        {
+          "candidate": "profile-source-print.png",
+          "sha256": "44e7809a212bc9f613f1c56713d25fe3f34fe24f9f560229f79404a44babe79b",
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 938,
+              "height": 1677
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -3.4361,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "alignedChange": null,
+          "referenceEdgeMatch": null
+        }
+      ]
+    },
+    "blade": {
+      "reference": "ref-19",
+      "sourceHash": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+      "independentArtControl": "blade-narrow-finish-donor.png",
+      "results": [
+        {
+          "candidate": "blade-source-base.png",
+          "sha256": "64c14d0edf252f11e6d2c793349078b8a2d7aeb5219c3ee0f239ff01c686774c",
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "alignedChange": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 94140,
+              "meanChannelDelta": 0.2539,
+              "changedShare": 0.5555
+            },
+            "protected": {
+              "pixels": 143300,
+              "meanChannelDelta": 0.0377,
+              "changedShare": 0.1508
+            }
+          },
+          "referenceEdgeMatch": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "lumaThreshold": 0.16,
+              "tolerancePixels": 2
+            },
+            "region": [
+              0.408,
+              0.629,
+              0.348,
+              0.306
+            ],
+            "reference": {
+              "edgePixels": 5835,
+              "matched": 5828,
+              "matchShare": 0.9988
+            },
+            "render": {
+              "edgePixels": 6148,
+              "matched": 6114,
+              "matchShare": 0.9945
+            }
+          }
+        },
+        {
+          "candidate": "blade-source-print.png",
+          "sha256": "75c6fe87afb37f3a615bda1566b36af3b57f74fd50380c6390b92231b13ac4fa",
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 938,
+              "height": 1677
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -3.4361,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "alignedChange": null,
+          "referenceEdgeMatch": null
+        }
+      ]
+    }
+  }
+}

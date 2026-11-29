@@ -36,6 +36,8 @@ For local edits through the Image API, the CLI can create a PNG mask and compile
 
 For exact trim studies, export `plate --full-size` and run `frame DRAFT RENDER` on the result to compare its aspect ratio with the draft. [Placement and trim checks](skills/gpt-image-prompt-craft/references/placement.md#check-the-paper-shape)
 
+To create an alternate design on a supplied painted cover, keep it as the first edit target and describe local lettering and character changes. The workflow captures where the existing editorial layers meet the trim, and checks whether existing paint moves outside the requested areas. [Cover-edit workflow](skills/gpt-image-prompt-craft/references/source-cover-edit.md)
+
 ## Earlier browser app
 
 The previous Cover Studio browser app and ten illustrations are retained in this repository. Its gallery used an earlier rubric and threshold of 90. To run the app, copy `.env.example` to `.env`, set `OPENAI_API_KEY` for billable generation and review, and run `npm start`. The gallery works without a key. [Open Cover Studio](http://127.0.0.1:4077)

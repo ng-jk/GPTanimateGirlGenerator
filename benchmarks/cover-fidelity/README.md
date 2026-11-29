@@ -438,6 +438,14 @@ Profile Runner's direct reframe preserved the right-edge book crop and restored 
 
 Steel Warden's short paint transfer with the wider cover attached won 78 to 76, 74 to 73, and 80 to 76. It also led the sampled-board edit by one point in their shared review and matched the desired trim. Its rear hand still falls outside the page and its steel reflections are too uniform. The target-only compiled edit won its two style comparisons and scored 89 for illustration in one. The two selected replacements use the lower middle qualifying review for each. The ledger now contains 412 full-cover studies and 537 blind rechecks. [Blind comparisons](narrow-finish-transfer-paired.json)
 
+## Alternate covers edited from supplied artwork
+
+Four supplied pages each served as the first edit image for two GPT Image passes. The first changed the character design and introduced uppercase display type. The second used a compiled draft to keep the changes smaller and set lowercase display type with a similar letter height, crop and credit rhythm. Each condition used one render. The two conditions changed both character scope and typography. [Prompts, edit regions and input order](source-retouch-experiments.json) · [Reusable workflow](../../skills/gpt-image-prompt-craft/references/source-cover-edit.md)
+
+The lowercase local edit led all four three-way blind comparisons. Its scores were 93 for the reaching pose, 95 for the throne scene, 93 for the profile and 92 for the blade. Illustration scores ranged from 92 to 95 and manga format from 97 to 99. The reviewers saw closer paint, ink and print treatment, with differences in face contours, letter cropping and some highlights. These four alternate designs retain the supplied illustrations' staging and paint. [Blind comparisons](source-retouch-paired.json) · [Selected alternate reviews](source-retouch-reviews.json)
+
+The short uppercase edits stayed within 0.13% of the reference aspect ratio. Their protected-region checks found 9.07% to 18.59% of sampled pixels changed above the color threshold outside the planned regions. The four compiled lowercase versions returned the same 938 × 1677 dimensions, 3.44% narrower in proportion than the references. Aligned drift measurements were skipped for those four. The full ledger contains 420 renders and 549 blind rechecks. [Framing and drift measurements](source-retouch-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
