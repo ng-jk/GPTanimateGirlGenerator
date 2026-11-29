@@ -1,0 +1,1330 @@
+{
+  "tide": {
+    "betweenRepeats": {
+      "anchor": "tide-fold-example-sleeve-midtone-repeat-1.png",
+      "references": [
+        "ref-07"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, reflection repeatability tide methods",
+        "independent blind visual reviewer, reflection repeatability tide repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "tide-fold-example-sleeve-midtone-repeat-2.png",
+          "reviewed": 2,
+          "wins": 1,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 80,
+            "median": 81.5,
+            "maximum": 83
+          },
+          "pairedStyleDifference": {
+            "minimum": -2,
+            "median": -0.5,
+            "maximum": 1
+          },
+          "quality": {
+            "minimum": 90,
+            "median": 91.5,
+            "maximum": 93
+          },
+          "type": {
+            "minimum": 96,
+            "median": 97,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, reflection repeatability tide methods",
+              "anchorStyle": 82,
+              "style": 80,
+              "quality": 90,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, reflection repeatability tide repeat",
+              "anchorStyle": 82,
+              "style": 83,
+              "quality": 93,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "tide-shape-junction-folded-binding.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 83,
+            "median": 83.5,
+            "maximum": 84
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 1.5,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 91,
+            "median": 91.5,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 96,
+            "median": 97,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, reflection repeatability tide methods",
+              "anchorStyle": 82,
+              "style": 83,
+              "quality": 91,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, reflection repeatability tide repeat",
+              "anchorStyle": 82,
+              "style": 84,
+              "quality": 92,
+              "type": 98
+            }
+          ]
+        }
+      ]
+    },
+    "againstPrior": {
+      "anchor": "tide-shape-junction-folded-binding.png",
+      "references": [
+        "ref-07"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, reflection repeatability tide methods",
+        "independent blind visual reviewer, reflection repeatability tide repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "tide-fold-example-sleeve-midtone-repeat-2.png",
+          "reviewed": 2,
+          "wins": 0,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 80,
+            "median": 81.5,
+            "maximum": 83
+          },
+          "pairedStyleDifference": {
+            "minimum": -3,
+            "median": -2,
+            "maximum": -1
+          },
+          "quality": {
+            "minimum": 90,
+            "median": 91.5,
+            "maximum": 93
+          },
+          "type": {
+            "minimum": 96,
+            "median": 97,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, reflection repeatability tide methods",
+              "anchorStyle": 83,
+              "style": 80,
+              "quality": 90,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, reflection repeatability tide repeat",
+              "anchorStyle": 84,
+              "style": 83,
+              "quality": 93,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "tide-fold-example-sleeve-midtone-repeat-1.png",
+          "reviewed": 2,
+          "wins": 0,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 82,
+            "median": 82,
+            "maximum": 82
+          },
+          "pairedStyleDifference": {
+            "minimum": -2,
+            "median": -1.5,
+            "maximum": -1
+          },
+          "quality": {
+            "minimum": 91,
+            "median": 91.5,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 96,
+            "median": 97,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, reflection repeatability tide methods",
+              "anchorStyle": 83,
+              "style": 82,
+              "quality": 92,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, reflection repeatability tide repeat",
+              "anchorStyle": 84,
+              "style": 82,
+              "quality": 91,
+              "type": 98
+            }
+          ]
+        }
+      ]
+    },
+    "reviews": {
+      "tide-methods": [
+        {
+          "candidate": "tide-fold-example-sleeve-midtone-repeat-2.png",
+          "origin": "generated-retouch",
+          "variant": "reflection repeatability, repeat-2",
+          "references": [
+            "ref-07"
+          ],
+          "reviewer": "independent blind visual reviewer, reflection repeatability tide methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Diagonal, arm and masthead fit, with a larger blue leg and right gap."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Dark ultramarine dominates with brighter trim and yellower metal."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Hard lashes and continuous glove outlines are sharper."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Deep creases interrupt broad smooth light."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Volume hierarchy holds with a smaller bright badge."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Widen the blue-cyan foreground reflection and soften the shadow edge.",
+          "sha256": "aa3b2bb9423ad39f4a441ac74de629196a8e8af8f81fbef744c2eb43867a5709"
+        },
+        {
+          "candidate": "tide-fold-example-sleeve-midtone-repeat-1.png",
+          "origin": "generated-retouch",
+          "variant": "reflection repeatability, repeat-1",
+          "references": [
+            "ref-07"
+          ],
+          "reviewer": "independent blind visual reviewer, reflection repeatability tide methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Low leg band and inset far arm open more white at right."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Cool light extends into waist and sleeve, with darker cobalt base."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Angular lashes and dark sleeve contour stay firm."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Sleeve midtones turn more convincingly, with faceted glove and brass."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Main type order fits with smaller imprint and badge."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Add a broad cool plane to the thigh and reflected color near the cuff.",
+          "sha256": "8caa591a341f27913f00f30c4a6540055360beacc530d282519cff06900c7abd"
+        },
+        {
+          "candidate": "tide-shape-junction-folded-binding.png",
+          "origin": "generated-retouch",
+          "variant": "shape junction, folded binding",
+          "sha256": "c158b0217f12823a8351ce0c7b8c3312bb3f8b3de5acbfb467dd5310071389f8",
+          "references": [
+            "ref-07"
+          ],
+          "reviewer": "independent blind visual reviewer, reflection repeatability tide methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Broad blue crop and fewer right-side links change the silhouette."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Cyan-blue side returns are closer with darker shadow and red."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Rim accents and harder face edges differ from selective source ink."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Thin bright sleeve rim feels glossy compared with painted light."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Strong display and red heading, with plain credit rules."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Spread and break the cyan rim into a broad painted elbow reflection."
+        }
+      ],
+      "tide-repeat": [
+        {
+          "candidate": "tide-fold-example-sleeve-midtone-repeat-1.png",
+          "origin": "generated-retouch",
+          "variant": "reflection repeatability, repeat-1",
+          "references": [
+            "ref-07"
+          ],
+          "reviewer": "independent blind visual reviewer, reflection repeatability tide repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Upper overlap fits while dark thigh moves pale opening left."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Sleeve and thigh stay darker, with less cyan."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Hard lash and glove marks exceed selective source detail."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Smooth blue gradation loses separately painted planes."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Serif and credit structure fit, with heavier top weight."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Use a lighter blue midtone with broad broken reflections.",
+          "sha256": "8caa591a341f27913f00f30c4a6540055360beacc530d282519cff06900c7abd"
+        },
+        {
+          "candidate": "tide-shape-junction-folded-binding.png",
+          "origin": "generated-retouch",
+          "variant": "shape junction, folded binding",
+          "sha256": "c158b0217f12823a8351ce0c7b8c3312bb3f8b3de5acbfb467dd5310071389f8",
+          "references": [
+            "ref-07"
+          ],
+          "reviewer": "independent blind visual reviewer, reflection repeatability tide repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Tilt and elbow read, with a flatter blue lower band."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Cyan catches recover some cool light, with a hot elbow rim."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Sharp elbow and glove ink have more even weight."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Thin glowing band appears smoother and more uniform."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Print hierarchy fits with stronger black near top left."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Widen and desaturate the elbow rim into blue-white paint shapes."
+        },
+        {
+          "candidate": "tide-fold-example-sleeve-midtone-repeat-2.png",
+          "origin": "generated-retouch",
+          "variant": "reflection repeatability, repeat-2",
+          "references": [
+            "ref-07"
+          ],
+          "reviewer": "independent blind visual reviewer, reflection repeatability tide repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Strong diagonal and overlap, with wider horizontal foreground."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Quieter sleeve gives deeper lower-right blue than source."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Elbow crease and waist marks remain sharp."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Forearm blend is convincing, but thigh lacks separate planes."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Volume and credits fit with cleaner, longer rules."
+            }
+          },
+          "quality": {
+            "score": 93,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Split the thigh into broad blue and violet with one broken reflection.",
+          "sha256": "aa3b2bb9423ad39f4a441ac74de629196a8e8af8f81fbef744c2eb43867a5709"
+        }
+      ]
+    }
+  },
+  "throne": {
+    "betweenRepeats": {
+      "anchor": "throne-fold-example-rear-knee-light-repeat-1.png",
+      "references": [
+        "ref-14"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, reflection repeatability throne methods",
+        "independent blind visual reviewer, reflection repeatability throne repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "throne-fold-example-rear-knee-light-repeat-2.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 83,
+            "median": 84,
+            "maximum": 85
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 1,
+            "maximum": 1
+          },
+          "quality": {
+            "minimum": 92,
+            "median": 92,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97.5,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, reflection repeatability throne methods",
+              "anchorStyle": 82,
+              "style": 83,
+              "quality": 92,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, reflection repeatability throne repeat",
+              "anchorStyle": 84,
+              "style": 85,
+              "quality": 92,
+              "type": 97
+            }
+          ]
+        },
+        {
+          "candidate": "throne-print-ivory-stack.png",
+          "reviewed": 2,
+          "wins": 0,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 81,
+            "median": 82,
+            "maximum": 83
+          },
+          "pairedStyleDifference": {
+            "minimum": -1,
+            "median": -1,
+            "maximum": -1
+          },
+          "quality": {
+            "minimum": 90,
+            "median": 90.5,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97.5,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, reflection repeatability throne methods",
+              "anchorStyle": 82,
+              "style": 81,
+              "quality": 90,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, reflection repeatability throne repeat",
+              "anchorStyle": 84,
+              "style": 83,
+              "quality": 91,
+              "type": 97
+            }
+          ]
+        }
+      ]
+    },
+    "againstPrior": {
+      "anchor": "throne-print-ivory-stack.png",
+      "references": [
+        "ref-14"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, reflection repeatability throne methods",
+        "independent blind visual reviewer, reflection repeatability throne repeat",
+        "independent blind visual reviewer, reflection repeatability throne frame",
+        "independent blind visual reviewer, reflection repeatability throne frame repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "throne-fold-example-rear-knee-light-repeat-1.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 82,
+            "median": 83,
+            "maximum": 84
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 1,
+            "maximum": 1
+          },
+          "quality": {
+            "minimum": 91,
+            "median": 91.5,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97.5,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, reflection repeatability throne methods",
+              "anchorStyle": 81,
+              "style": 82,
+              "quality": 91,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, reflection repeatability throne repeat",
+              "anchorStyle": 83,
+              "style": 84,
+              "quality": 92,
+              "type": 97
+            }
+          ]
+        },
+        {
+          "candidate": "throne-fold-example-rear-knee-light-repeat-2.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 83,
+            "median": 84,
+            "maximum": 85
+          },
+          "pairedStyleDifference": {
+            "minimum": 2,
+            "median": 2,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 92,
+            "median": 92,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97.5,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, reflection repeatability throne methods",
+              "anchorStyle": 81,
+              "style": 83,
+              "quality": 92,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, reflection repeatability throne repeat",
+              "anchorStyle": 83,
+              "style": 85,
+              "quality": 92,
+              "type": 97
+            }
+          ]
+        },
+        {
+          "candidate": "throne-repeat-trim-words.png",
+          "reviewed": 2,
+          "wins": 1,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 79,
+            "median": 80,
+            "maximum": 81
+          },
+          "pairedStyleDifference": {
+            "minimum": -1,
+            "median": 0,
+            "maximum": 1
+          },
+          "quality": {
+            "minimum": 89,
+            "median": 89.5,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 96,
+            "median": 96.5,
+            "maximum": 97
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, reflection repeatability throne frame",
+              "anchorStyle": 80,
+              "style": 81,
+              "quality": 89,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, reflection repeatability throne frame repeat",
+              "anchorStyle": 80,
+              "style": 79,
+              "quality": 90,
+              "type": 97
+            }
+          ]
+        },
+        {
+          "candidate": "throne-repeat-trim-guide.png",
+          "reviewed": 2,
+          "wins": 1,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 79,
+            "median": 80,
+            "maximum": 81
+          },
+          "pairedStyleDifference": {
+            "minimum": -1,
+            "median": 0,
+            "maximum": 1
+          },
+          "quality": {
+            "minimum": 89,
+            "median": 89.5,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 96,
+            "median": 96.5,
+            "maximum": 97
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, reflection repeatability throne frame",
+              "anchorStyle": 80,
+              "style": 81,
+              "quality": 89,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, reflection repeatability throne frame repeat",
+              "anchorStyle": 80,
+              "style": 79,
+              "quality": 90,
+              "type": 97
+            }
+          ]
+        }
+      ]
+    },
+    "reviews": {
+      "throne-methods": [
+        {
+          "candidate": "throne-fold-example-rear-knee-light-repeat-1.png",
+          "origin": "generated-retouch",
+          "variant": "reflection repeatability, repeat-1",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, reflection repeatability throne methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Frontal chair, cape and knees fit with broader thigh and hanging gloves."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Red, navy and ice blue fit with warmer face and cooler legs."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Hair strands and glove creases add detail."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Soft front gradient and rear crescent feel airbrushed."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Oversized title fits with larger number and white footer."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Compress the near-knee highlight into a stepped lavender cap.",
+          "sha256": "5ee5767739a4c95dd9e539e91c20f170f659eb7c45f9602636cc13464de9460e"
+        },
+        {
+          "candidate": "throne-fold-example-rear-knee-light-repeat-2.png",
+          "origin": "generated-retouch",
+          "variant": "reflection repeatability, repeat-2",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, reflection repeatability throne methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Centered layout fits with wider thigh and gloves farther outward."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Core scarlet and gold fit, with peach skin and blue-gray legs."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Dense fine hair and elbow ornament depart."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Separated rear-knee patches are closest, with a tiny angular lower chip."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Masthead and Japanese hierarchy fit, with a white footer."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Simplify cape highlights into a few broad fold planes.",
+          "sha256": "ec938d62a1165b721891b32ed5c78616e4abc254c922af214044330ef29b33a9"
+        },
+        {
+          "candidate": "throne-print-ivory-stack.png",
+          "origin": "generated-retouch",
+          "variant": "follow-up retouch",
+          "sha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, reflection repeatability throne methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Chair and crossed leg hold, with a longer foreground diagonal."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Blue-gray legs and warmer red both diverge."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Finer glove marks and strands look busier."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Long vertical reflection misses compact source knee light."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Strong volume cues with taller badge and isolated publisher line."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Replace the diffuse rear streak with a small lilac patch and crease."
+        }
+      ],
+      "throne-repeat": [
+        {
+          "candidate": "throne-print-ivory-stack.png",
+          "origin": "generated-retouch",
+          "variant": "follow-up retouch",
+          "sha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, reflection repeatability throne repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Throne and leg cross fit with gloves farther from center."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Carmine and warm skin are stronger."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Hair and gloves have finer marks."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Rear highlight trails into a long tapered sheen."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Good volume typography with isolated imprint."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Compress the long shine into an irregular mauve patch."
+        },
+        {
+          "candidate": "throne-fold-example-rear-knee-light-repeat-1.png",
+          "origin": "generated-retouch",
+          "variant": "reflection repeatability, repeat-1",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, reflection repeatability throne repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Cape and knee diagonal hold with more open lap."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Brighter blue and gold compete with the face."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Epaulettes and glove contours are denser."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "A tighter knee cap reads well, though its crescent suggests a second fold."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Credits and badge fit with more even spacing."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Merge the crescent into one lobed reflection.",
+          "sha256": "5ee5767739a4c95dd9e539e91c20f170f659eb7c45f9602636cc13464de9460e"
+        },
+        {
+          "candidate": "throne-fold-example-rear-knee-light-repeat-2.png",
+          "origin": "generated-retouch",
+          "variant": "reflection repeatability, repeat-2",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, reflection repeatability throne repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Masthead and raised knee fit with long hanging fingers."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Slate and scarlet stay brighter than source."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Strand and cuff accents are finer."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Compact cap is closest, with a floating fleck and smooth front sheen."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Strong display and issue disk with quieter imprint."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Shrink the near-knee cap and add a short outer-edge reflection.",
+          "sha256": "ec938d62a1165b721891b32ed5c78616e4abc254c922af214044330ef29b33a9"
+        }
+      ],
+      "throne-frame": [
+        {
+          "candidate": "throne-repeat-trim-words.png",
+          "origin": "generated-retouch",
+          "variant": "reflection repeatability, trim-words",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, reflection repeatability throne frame",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Centered raised knee and throne fit with lower hanging wrists."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Deeper blue legs and warmer skin shift values."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Fine hair and knuckle details are denser."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Some small violet marks remain within a broad smooth gradient."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Close letter hierarchy with a white boxed imprint."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Make both knee lights compact and irregular, with short creases.",
+          "sha256": "b406f8d5d492afa18feae98649e3758843bcd8de1b0586a88ce59e79fca6be42"
+        },
+        {
+          "candidate": "throne-print-ivory-stack.png",
+          "origin": "generated-retouch",
+          "variant": "follow-up retouch",
+          "sha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, reflection repeatability throne frame",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Frontal symmetry fits with broader foreground leg and lower fingers."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Red and navy fit with cooler blue legs and brighter cape."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Knuckle marks and neckline details remain denser."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Rear knee reads as a long diagonal streak."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Strong volume hierarchy with red-gold badge and separate footer."
+            }
+          },
+          "quality": {
+            "score": 88,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Remove the long under-knee streak and localize its light."
+        },
+        {
+          "candidate": "throne-repeat-trim-guide.png",
+          "origin": "generated-retouch",
+          "variant": "reflection repeatability, trim-guide",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, reflection repeatability throne frame",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Crossed-knee throne silhouette fits with gloves hanging far out."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Navy and gold are close with warmer pink and hotter scarlet."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Parallel fingers and strands add fine marks."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Short lower violet mark sits in a broad gradient, with bright metal glare."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Cover cues remain close with a boxed imprint."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Use compact irregular violet shapes and fewer sharp bright highlights.",
+          "sha256": "23dcfee84ba99dded64a5e127479e54b160770a1db3264524bfd3a8e5e959046"
+        }
+      ],
+      "throne-frame-repeat": [
+        {
+          "candidate": "throne-repeat-trim-guide.png",
+          "origin": "generated-retouch",
+          "variant": "reflection repeatability, trim-guide",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, reflection repeatability throne frame repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Frontal throne and crossed knee fit with less open red seat."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Foreground reads slate-blue rather than charcoal."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "More hair, glove and cape detail adds lines."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Two small highlights sit on a nearly even blue plane."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Strong volume system with reduced black masthead depth."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Give the stockings compact lilac reflections and dark surrounding paint.",
+          "sha256": "23dcfee84ba99dded64a5e127479e54b160770a1db3264524bfd3a8e5e959046"
+        },
+        {
+          "candidate": "throne-print-ivory-stack.png",
+          "origin": "generated-retouch",
+          "variant": "follow-up retouch",
+          "sha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, reflection repeatability throne frame repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Similar centered stance with vertical fingertips and broader foreground."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Warmer face and brighter red than the source."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Heavier eye, glove and trim linework differs."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Long lower-leg reflection gives volume with an overly geometric taper."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Convincing title and credit hierarchy with a white imprint."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Shorten the lower-leg streak into a compact irregular light."
+        },
+        {
+          "candidate": "throne-repeat-trim-words.png",
+          "origin": "generated-retouch",
+          "variant": "reflection repeatability, trim-words",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, reflection repeatability throne frame repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Centered throne holds with hanging gloves and reduced seat opening."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Cool slate and warmer skin differ from charcoal and pale pink."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Glove marks and cape creases remain more angular."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "A pair of isolated reflections leaves the wider plane too even."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Masthead and badge fit with smaller tidier credits."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Add one short selected rim accent and deeper cool shadow.",
+          "sha256": "b406f8d5d492afa18feae98649e3758843bcd8de1b0586a88ce59e79fca6be42"
+        }
+      ]
+    }
+  }
+}

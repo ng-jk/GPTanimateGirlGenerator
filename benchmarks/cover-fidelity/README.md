@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.5/100** for style, with a range of **78–85/100**. Illustration scores range from 90 to 94 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.3/100** for style, with a range of **78–83/100**. Illustration scores range from 90 to 94 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -858,6 +858,14 @@ Tide's before-and-after condition split with the crop alone at 81 to 79 and 80 t
 Throne's crop alone led the example at 84 to 82 and 81 to 78. A separate rear-knee edit led the existing cover in four matched reviews, with style scores of 86, 85, 85 and 81. It was about 3% narrower than the reference and received 89 and 88 for finish in two reviews. Reframing with a prior wider render brought the aspect ratio to within 0.13% of the source. Its sharper knee cap scored 82 and 78 for style and 87 and 83 for finish. [Blind comparisons](fold-example-transfer-paired.json) · [Frame and color measurements](fold-example-transfer-measurements.json)
 
 The ten-cover selection stays at 81.5 on average, with zero at 100. The ledger contains 706 full-cover renders and 1,233 blind rechecks. [Ten-cover selection](reviews.json) · [Full ledger](trials.json)
+
+## Repeating the same reflection edit
+
+Tide and Throne each received two new renders with their previous exact prompt and identical edit target. The compiled inputs matched the previous requests and all six new cover files had distinct hashes. Blind packs included the active cover. This tests consistency over two additional draws per prompt. [Exact prompts](reflection-repeatability-experiments.json) · [Frame and paint measurements](reflection-repeatability-measurements.json)
+
+Tide's repeats scored 82 and 82, and 80 and 83. The current cover scored 83 and 84 in the shared reviews. Differences were concentrated in the width of the sleeve light and how dark the sleeve stayed against the paper. Throne's repeats scored 82 and 84, and 83 and 85. Both beat the current cover's 81 and 83. Reviewers preferred the second repeat's separated knee reflections and gave it 92 for finish in both reviews. [Blind comparisons](reflection-repeatability-paired.json)
+
+Throne's framing-only attempts scored 81 and 79 each. The first came back about 3.00% narrower than the source and the guide-assisted version about 3.06% narrower. The second repeat is about 2.84% narrower, compared with 3.00% for the outgoing cover. It enters the provisional shortlist because it improves the ratio and wins both matched style comparisons while meeting the finish and cover-type minimums. A provisional replacement can keep or reduce an existing trim difference above 2%. The strict style gate still requires 100/100. The archived mean moves from 81.5 to 81.3 because the older Throne score of 85 came from a different review group. The ledger holds 712 completed renders and 1,245 blind rechecks. [Ten-cover selection](reviews.json) · [Full ledger](trials.json)
 
 ## Run the benchmark
 

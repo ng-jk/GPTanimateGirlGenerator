@@ -1,0 +1,150 @@
+{
+  "method": "Produce two new renders per lane with exactly the payload of an existing selected local edit study. Compare them blindly with the current cover. Test a framing-only shot on Throne’s stronger repeat with text alone and with a prior correctly proportioned guide.",
+  "origin": "generated-retouch",
+  "previous": "fold-example-transfer-experiments.json",
+  "lanes": {
+    "tide": {
+      "reference": "ref-07",
+      "anchor": "tide-shape-junction-folded-binding.png",
+      "reviewRegions": "regions/tide-fold-example.json",
+      "original": "tide-fold-example-sleeve-midtone.png",
+      "draft": "drafts/tide-fold-example-sleeve-midtone.json",
+      "editRegions": [
+        [
+          0.703,
+          0.475,
+          0.297,
+          0.362
+        ]
+      ],
+      "conditions": [
+        {
+          "candidate": "tide-fold-example-sleeve-midtone-repeat-1.png",
+          "condition": "repeat-1",
+          "attachments": [
+            "tide-shape-junction-folded-binding.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nBroaden one quiet reflected blue plane on Tide’s far sleeve.\n\nChange only these elements:\n- Repaint only the lowered far sleeve visible at the right below the brass shoulder, as it travels behind the large foreground leg. Keep its exact length, taper, silhouette and blue color family. Merge the narrow bright electric-blue rim near the inside of the sleeve into a wider low-contrast periwinkle-blue plane along the rounded elbow-to-wrist turn. Keep a thinner dark cobalt contact next to the body and a short muted slate reflection near the cuff.\n- Follow the existing diagonal fold with one short angular boundary and soften the light quickly into its dark blue surroundings. Keep the entire foreground knee, red binding and pale cyan edge seam exactly as drawn, along with the chain, cuff, original exterior line and all remaining illustration and print.\n\nPreserve these elements:\n- Preserve the exact original adult pose, shape of both arms and hands, face, uniform and all parts outside the named far sleeve paint. Keep every original letter and the 106:183 full-bleed crop. Return the complete cover.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this complete original generated cover and keep it as the artwork.\n\nKeep the image free of borders, extra lettering, new patterns or repeated bright bands."
+        },
+        {
+          "candidate": "tide-fold-example-sleeve-midtone-repeat-2.png",
+          "condition": "repeat-2",
+          "attachments": [
+            "tide-shape-junction-folded-binding.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nBroaden one quiet reflected blue plane on Tide’s far sleeve.\n\nChange only these elements:\n- Repaint only the lowered far sleeve visible at the right below the brass shoulder, as it travels behind the large foreground leg. Keep its exact length, taper, silhouette and blue color family. Merge the narrow bright electric-blue rim near the inside of the sleeve into a wider low-contrast periwinkle-blue plane along the rounded elbow-to-wrist turn. Keep a thinner dark cobalt contact next to the body and a short muted slate reflection near the cuff.\n- Follow the existing diagonal fold with one short angular boundary and soften the light quickly into its dark blue surroundings. Keep the entire foreground knee, red binding and pale cyan edge seam exactly as drawn, along with the chain, cuff, original exterior line and all remaining illustration and print.\n\nPreserve these elements:\n- Preserve the exact original adult pose, shape of both arms and hands, face, uniform and all parts outside the named far sleeve paint. Keep every original letter and the 106:183 full-bleed crop. Return the complete cover.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this complete original generated cover and keep it as the artwork.\n\nKeep the image free of borders, extra lettering, new patterns or repeated bright bands."
+        }
+      ]
+    },
+    "throne": {
+      "reference": "ref-14",
+      "anchor": "throne-print-ivory-stack.png",
+      "reviewRegions": "regions/throne-fold-example.json",
+      "original": "throne-fold-example-rear-knee-light.png",
+      "draft": "drafts/throne-fold-example-rear-knee-light.json",
+      "editRegions": [
+        [
+          0.233,
+          0.772,
+          0.412,
+          0.228
+        ]
+      ],
+      "conditions": [
+        {
+          "candidate": "throne-fold-example-rear-knee-light-repeat-1.png",
+          "condition": "repeat-1",
+          "attachments": [
+            "throne-print-ivory-stack.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nPlace one quiet rounded lilac reflection inside Throne’s lower supporting knee.\n\nChange only these elements:\n- Keep the existing crossed legs exactly as drawn. Repaint only the visible lower supporting knee, the small lower navy curve seen below and left of the large front knee. Place one irregular compact lilac-gray reflected patch just inside the upper bend. Keep the light off the outer rim and stop it well before the legs touch. Give it a small stepped lower edge and one brief soft fade into deep charcoal-blue.\n- Add a very short muted blue support plane below that small patch without joining them into a stripe. Keep the large raised front knee, its lavender cap and all of its painted contours and highlights completely intact. Preserve the gloves, cape, silver armchair, and all other art and lettering.\n\nPreserve these elements:\n- Preserve the original adult seated figure and exact cross-legged pose. Keep the white gloves, red cape, chair, title, credits, badge and imprint as drawn and keep the exact 106:183 full-bleed paper. Return the entire original cover.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this complete original generated cover and keep it as the artwork.\n\nKeep the image free of borders, extra lettering, new patterns or repeated bright bands."
+        },
+        {
+          "candidate": "throne-fold-example-rear-knee-light-repeat-2.png",
+          "condition": "repeat-2",
+          "attachments": [
+            "throne-print-ivory-stack.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nPlace one quiet rounded lilac reflection inside Throne’s lower supporting knee.\n\nChange only these elements:\n- Keep the existing crossed legs exactly as drawn. Repaint only the visible lower supporting knee, the small lower navy curve seen below and left of the large front knee. Place one irregular compact lilac-gray reflected patch just inside the upper bend. Keep the light off the outer rim and stop it well before the legs touch. Give it a small stepped lower edge and one brief soft fade into deep charcoal-blue.\n- Add a very short muted blue support plane below that small patch without joining them into a stripe. Keep the large raised front knee, its lavender cap and all of its painted contours and highlights completely intact. Preserve the gloves, cape, silver armchair, and all other art and lettering.\n\nPreserve these elements:\n- Preserve the original adult seated figure and exact cross-legged pose. Keep the white gloves, red cape, chair, title, credits, badge and imprint as drawn and keep the exact 106:183 full-bleed paper. Return the entire original cover.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this complete original generated cover and keep it as the artwork.\n\nKeep the image free of borders, extra lettering, new patterns or repeated bright bands."
+        },
+        {
+          "candidate": "throne-repeat-trim-words.png",
+          "condition": "trim-words",
+          "attachments": [
+            "throne-fold-example-rear-knee-light-repeat-2.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nWiden the complete original Throne page slightly to the exact 106:183 ratio without repainting the illustration.\n\nChange only these elements:\n- Keep the existing composition as Image 1. Return the finished full page at 477 parts wide per 824 parts tall, approximately 3 percent wider than Image 1. Extend only the original cape, chair, and paper a fraction across the two vertical edges so the image continues naturally to the trim. Keep the exact vertical crop and all center artwork.\n\nPreserve these elements:\n- Keep the original portrait, gloves, title, volume badge, credits, both knee highlights and every original center detail just as they appear in Image 1. Keep a clean full-bleed image with no side bars, new marks, line breaks or border.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this complete original generated cover and keep it as the artwork.\n\nKeep the image free of borders, extra lettering, new patterns or repeated bright bands.",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": []
+          },
+          "editRegions": [
+            [
+              0,
+              0,
+              0.035,
+              1
+            ],
+            [
+              0.965,
+              0,
+              0.035,
+              1
+            ]
+          ]
+        },
+        {
+          "candidate": "throne-repeat-trim-guide.png",
+          "condition": "trim-guide",
+          "attachments": [
+            "throne-fold-example-rear-knee-light-repeat-2.png",
+            "throne-fold-example-reframe.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nWiden the complete original Throne page slightly to the exact 106:183 ratio without repainting the illustration.\n\nChange only these elements:\n- Keep the existing composition as Image 1. Return the finished full page at 477 parts wide per 824 parts tall, approximately 3 percent wider than Image 1. Extend only the original cape, chair, and paper a fraction across the two vertical edges so the image continues naturally to the trim. Keep the exact vertical crop and all center artwork.\n\nPreserve these elements:\n- Keep the original portrait, gloves, title, volume badge, credits, both knee highlights and every original center detail just as they appear in Image 1. Keep a clean full-bleed image with no side bars, new marks, line breaks or border.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this complete original generated cover and keep it as the artwork.\nImage 2 (layout): Use this second generated cover for its complete slightly wider page shape only. Every visible object, all lettering, and the exact paint on both knees follow the first image.\n\nKeep the image free of borders, extra lettering, new patterns or repeated bright bands.",
+          "changes": {
+            "added": [
+              "trim"
+            ],
+            "removed": [],
+            "replaced": []
+          },
+          "editRegions": [
+            [
+              0,
+              0,
+              0.035,
+              1
+            ],
+            [
+              0.965,
+              0,
+              0.035,
+              1
+            ]
+          ]
+        }
+      ],
+      "reframe": {
+        "draft": "drafts/throne-repeat-trim.json",
+        "matrix": "drafts/throne-repeat-trim-matrix.json",
+        "target": "throne-fold-example-rear-knee-light-repeat-2.png",
+        "guide": "throne-fold-example-reframe.png",
+        "editRegions": [
+          [
+            0,
+            0,
+            0.035,
+            1
+          ],
+          [
+            0.965,
+            0,
+            0.035,
+            1
+          ]
+        ]
+      }
+    }
+  }
+}
