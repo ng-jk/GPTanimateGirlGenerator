@@ -1,0 +1,732 @@
+{
+  "method": "Compare both the supplied source and the immediate edit target. Skip aligned pixel comparisons when the aspect ratio changes by more than two percent.",
+  "lanes": {
+    "epee": {
+      "reference": "ref-03",
+      "sourceHash": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+      "anchor": "epee-source-object.png",
+      "priorHash": "f6078a8398b35356439e0f45555c2c12768abaccb71caf68165976f0b6cc442a",
+      "editRegion": [
+        0.305,
+        0.442,
+        0.305,
+        0.121
+      ],
+      "reviewRegions": [
+        {
+          "label": "Edited object and adjacent paint",
+          "reference": [
+            0.305,
+            0.442,
+            0.305,
+            0.121
+          ],
+          "candidate": [
+            0.305,
+            0.442,
+            0.305,
+            0.121
+          ]
+        },
+        {
+          "label": "Upper type and main figure",
+          "reference": [
+            0,
+            0,
+            1,
+            0.48
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.48
+          ]
+        },
+        {
+          "label": "Lower surface and imprint",
+          "reference": [
+            0.016,
+            0.54,
+            0.984,
+            0.46
+          ],
+          "candidate": [
+            0.016,
+            0.54,
+            0.984,
+            0.46
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "candidate": "epee-metal-brief.png",
+          "attachment": "ref-03.png",
+          "sha256": "075afc57bba07406c45c469b6e8993bf2ac0aee6c540af859f363638ef71bb08",
+          "fromSource": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "fromTarget": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "driftFromSource": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 9006,
+              "meanChannelDelta": 0.0509,
+              "changedShare": 0.274
+            },
+            "protected": {
+              "pixels": 228434,
+              "meanChannelDelta": 0.0339,
+              "changedShare": 0.1438
+            }
+          },
+          "driftFromTarget": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 9006,
+              "meanChannelDelta": 0.0509,
+              "changedShare": 0.274
+            },
+            "protected": {
+              "pixels": 228434,
+              "meanChannelDelta": 0.0339,
+              "changedShare": 0.1438
+            }
+          }
+        },
+        {
+          "candidate": "epee-metal-paint-sample.png",
+          "attachment": "ref-03.png",
+          "sha256": "b7d10390c55f892c6e5253c2ea6afba3c237b7266c663557c12834a9814064ea",
+          "fromSource": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "fromTarget": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "driftFromSource": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 9006,
+              "meanChannelDelta": 0.0716,
+              "changedShare": 0.3679
+            },
+            "protected": {
+              "pixels": 228434,
+              "meanChannelDelta": 0.0342,
+              "changedShare": 0.1551
+            }
+          },
+          "driftFromTarget": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 9006,
+              "meanChannelDelta": 0.0716,
+              "changedShare": 0.3679
+            },
+            "protected": {
+              "pixels": 228434,
+              "meanChannelDelta": 0.0342,
+              "changedShare": 0.1551
+            }
+          }
+        },
+        {
+          "candidate": "epee-metal-inner-mark.png",
+          "attachment": "ref-03.png",
+          "sha256": "9790dcf8c17444e986ce42a892274bd30028214a10e5d412a5529ededdc328a8",
+          "fromSource": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "fromTarget": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "driftFromSource": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 9006,
+              "meanChannelDelta": 0.0601,
+              "changedShare": 0.2991
+            },
+            "protected": {
+              "pixels": 228434,
+              "meanChannelDelta": 0.0427,
+              "changedShare": 0.1551
+            }
+          },
+          "driftFromTarget": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 9006,
+              "meanChannelDelta": 0.0601,
+              "changedShare": 0.2991
+            },
+            "protected": {
+              "pixels": 228434,
+              "meanChannelDelta": 0.0427,
+              "changedShare": 0.1551
+            }
+          }
+        }
+      ]
+    },
+    "cartographer": {
+      "reference": "ref-13",
+      "sourceHash": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+      "anchor": "cartographer-source-object.png",
+      "priorHash": "c44fda0b36d4ea7e864327b820e2370ec3aa460d82a638f9a2fdb318e5a7f92b",
+      "editRegion": [
+        0,
+        0.548,
+        0.406,
+        0.21
+      ],
+      "reviewRegions": [
+        {
+          "label": "Edited object and adjacent paint",
+          "reference": [
+            0,
+            0.548,
+            0.406,
+            0.21
+          ],
+          "candidate": [
+            0,
+            0.548,
+            0.406,
+            0.21
+          ]
+        },
+        {
+          "label": "Upper type and main figure",
+          "reference": [
+            0,
+            0,
+            1,
+            0.48
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.48
+          ]
+        },
+        {
+          "label": "Lower surface and imprint",
+          "reference": [
+            0.016,
+            0.54,
+            0.984,
+            0.46
+          ],
+          "candidate": [
+            0.016,
+            0.54,
+            0.984,
+            0.46
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "candidate": "cartographer-metal-brief.png",
+          "attachment": "ref-13.png",
+          "sha256": "96111c7a8f2fd56699d8cd8723394348fe4add5639cdfab3835404b051219f5c",
+          "fromSource": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "fromTarget": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "driftFromSource": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 20536,
+              "meanChannelDelta": 0.0252,
+              "changedShare": 0.0828
+            },
+            "protected": {
+              "pixels": 216904,
+              "meanChannelDelta": 0.0239,
+              "changedShare": 0.0941
+            }
+          },
+          "driftFromTarget": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 20536,
+              "meanChannelDelta": 0.0252,
+              "changedShare": 0.0828
+            },
+            "protected": {
+              "pixels": 216904,
+              "meanChannelDelta": 0.0239,
+              "changedShare": 0.0941
+            }
+          }
+        },
+        {
+          "candidate": "cartographer-metal-paint-sample.png",
+          "attachment": "ref-13.png",
+          "sha256": "e2ad42ebea0f0c57a9b186ea251ef1e070d4a7bd3e4beda086d5ce1db2aaef47",
+          "fromSource": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "fromTarget": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "driftFromSource": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 20536,
+              "meanChannelDelta": 0.0254,
+              "changedShare": 0.0894
+            },
+            "protected": {
+              "pixels": 216904,
+              "meanChannelDelta": 0.0207,
+              "changedShare": 0.068
+            }
+          },
+          "driftFromTarget": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 20536,
+              "meanChannelDelta": 0.0254,
+              "changedShare": 0.0894
+            },
+            "protected": {
+              "pixels": 216904,
+              "meanChannelDelta": 0.0207,
+              "changedShare": 0.068
+            }
+          }
+        }
+      ]
+    },
+    "tide": {
+      "reference": "ref-07",
+      "sourceHash": "706f03025ae670fe2115c15a531dac8953ef2c8b2fb3a50080c15e9ddfa677f5",
+      "anchor": "tide-source-object.png",
+      "priorHash": "e7a95a63e5ff59d4246618412a232b45bf69b9106597569a438991d87582a337",
+      "editRegion": [
+        0.467,
+        0.664,
+        0.231,
+        0.128
+      ],
+      "reviewRegions": [
+        {
+          "label": "Edited object and adjacent paint",
+          "reference": [
+            0.467,
+            0.664,
+            0.231,
+            0.128
+          ],
+          "candidate": [
+            0.467,
+            0.664,
+            0.231,
+            0.128
+          ]
+        },
+        {
+          "label": "Upper type and main figure",
+          "reference": [
+            0,
+            0,
+            1,
+            0.48
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.48
+          ]
+        },
+        {
+          "label": "Lower surface and imprint",
+          "reference": [
+            0.016,
+            0.54,
+            0.984,
+            0.46
+          ],
+          "candidate": [
+            0.016,
+            0.54,
+            0.984,
+            0.46
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "candidate": "tide-metal-brief.png",
+          "attachment": "ref-07.png",
+          "sha256": "aa12060e4dd8070f332c8e163307a235f1383570482bf26944f2d95c2695268f",
+          "fromSource": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "fromTarget": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "driftFromSource": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 7138,
+              "meanChannelDelta": 0.0494,
+              "changedShare": 0.2495
+            },
+            "protected": {
+              "pixels": 230302,
+              "meanChannelDelta": 0.027,
+              "changedShare": 0.1067
+            }
+          },
+          "driftFromTarget": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 7138,
+              "meanChannelDelta": 0.0494,
+              "changedShare": 0.2495
+            },
+            "protected": {
+              "pixels": 230302,
+              "meanChannelDelta": 0.027,
+              "changedShare": 0.1067
+            }
+          }
+        },
+        {
+          "candidate": "tide-metal-paint-sample.png",
+          "attachment": "ref-07.png",
+          "sha256": "7a03c33a76cc6cf77921c69b878ba8ee173b0e1f7489218cbe1151b27aeff8f5",
+          "fromSource": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "fromTarget": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "driftFromSource": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 7138,
+              "meanChannelDelta": 0.0438,
+              "changedShare": 0.2634
+            },
+            "protected": {
+              "pixels": 230302,
+              "meanChannelDelta": 0.0229,
+              "changedShare": 0.0873
+            }
+          },
+          "driftFromTarget": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 7138,
+              "meanChannelDelta": 0.0438,
+              "changedShare": 0.2634
+            },
+            "protected": {
+              "pixels": 230302,
+              "meanChannelDelta": 0.0229,
+              "changedShare": 0.0873
+            }
+          }
+        },
+        {
+          "candidate": "tide-metal-inner-mark.png",
+          "attachment": "ref-07.png",
+          "sha256": "f62bb618f532dbcc1c33b81be7875481c12a0a495aaf69f330dda7e755b79957",
+          "fromSource": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "fromTarget": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "driftFromSource": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 7138,
+              "meanChannelDelta": 0.039,
+              "changedShare": 0.183
+            },
+            "protected": {
+              "pixels": 230302,
+              "meanChannelDelta": 0.0148,
+              "changedShare": 0.0243
+            }
+          },
+          "driftFromTarget": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 7138,
+              "meanChannelDelta": 0.039,
+              "changedShare": 0.183
+            },
+            "protected": {
+              "pixels": 230302,
+              "meanChannelDelta": 0.0148,
+              "changedShare": 0.0243
+            }
+          }
+        }
+      ]
+    }
+  }
+}

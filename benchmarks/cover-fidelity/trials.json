@@ -21822,6 +21822,374 @@
       },
       "nextCorrection": "Restore the narrower source crop and keep the clean bottom edge.",
       "sha256": "4b020d26953c93f50526dfe209bb0c22186c37f57ecf5fd7c6fb0c15b0c3fcd4"
+    },
+    {
+      "candidate": "epee-metal-brief.png",
+      "origin": "source-retouch",
+      "variant": "small metal detail from the supplied cover",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, matching adjacent metal epee",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 20,
+          "evidence": "Same page placement."
+        },
+        "values": {
+          "score": 19,
+          "evidence": "Close muted olive values."
+        },
+        "drawing": {
+          "score": 18,
+          "evidence": "Intermediate contour crispness."
+        },
+        "material": {
+          "score": 19,
+          "evidence": "Rounded brass leaves have softer highlights but an even edge."
+        },
+        "typography": {
+          "score": 19,
+          "evidence": "Original hierarchy slightly sharper."
+        }
+      },
+      "quality": {
+        "score": 98,
+        "evidence": "Blind visual assessment of illustration finish and join quality."
+      },
+      "type": {
+        "score": 99,
+        "evidence": "Blind visual recognition of printed manga-volume treatment."
+      },
+      "nextCorrection": "Break the badge highlight with differing weights and lengths.",
+      "sha256": "075afc57bba07406c45c469b6e8993bf2ac0aee6c540af859f363638ef71bb08"
+    },
+    {
+      "candidate": "epee-metal-paint-sample.png",
+      "origin": "source-retouch",
+      "variant": "small metal detail from the supplied cover",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, matching adjacent metal epee",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 20,
+          "evidence": "Same cover arrangement."
+        },
+        "values": {
+          "score": 18,
+          "evidence": "More delineated jacket and metal values."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "Hard jaw, glove and hair contours."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "Segmented gold facets have high contrast."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "More acute small-letter edges."
+        }
+      },
+      "quality": {
+        "score": 98,
+        "evidence": "Blind visual assessment of illustration finish and join quality."
+      },
+      "type": {
+        "score": 99,
+        "evidence": "Blind visual recognition of printed manga-volume treatment."
+      },
+      "nextCorrection": "Taper the jaw, glove and piping edges into the surrounding shadow.",
+      "sha256": "b7d10390c55f892c6e5253c2ea6afba3c237b7266c663557c12834a9814064ea"
+    },
+    {
+      "candidate": "epee-metal-inner-mark.png",
+      "origin": "source-retouch",
+      "variant": "internal mark within the existing hardware",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, matching adjacent metal epee inner",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 20,
+          "evidence": "Same silhouette and print arrangement."
+        },
+        "values": {
+          "score": 19,
+          "evidence": "Olive shading matches well."
+        },
+        "drawing": {
+          "score": 18,
+          "evidence": "Bigger smooth curves and cleaner inlay."
+        },
+        "material": {
+          "score": 19,
+          "evidence": "Round plaque has less fragmented relief."
+        },
+        "typography": {
+          "score": 19,
+          "evidence": "Type edges slightly sharper."
+        }
+      },
+      "quality": {
+        "score": 98,
+        "evidence": "Blind visual assessment of illustration finish and join quality."
+      },
+      "type": {
+        "score": 99,
+        "evidence": "Blind visual recognition of printed manga-volume treatment."
+      },
+      "nextCorrection": "Add short uneven face highlights inside the curls.",
+      "sha256": "9790dcf8c17444e986ce42a892274bd30028214a10e5d412a5529ededdc328a8"
+    },
+    {
+      "candidate": "cartographer-metal-brief.png",
+      "origin": "source-retouch",
+      "variant": "small metal detail from the supplied cover",
+      "references": [
+        "ref-13"
+      ],
+      "reviewer": "independent blind visual reviewer, matching adjacent metal cartographer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 20,
+          "evidence": "Same gesture, title and furniture."
+        },
+        "values": {
+          "score": 19,
+          "evidence": "Small darker curved cuff accent."
+        },
+        "drawing": {
+          "score": 19,
+          "evidence": "Contour slightly crisper at the wrist."
+        },
+        "material": {
+          "score": 19,
+          "evidence": "Short score is darker than nearby paint."
+        },
+        "typography": {
+          "score": 20,
+          "evidence": "No visible print-style difference."
+        }
+      },
+      "quality": {
+        "score": 97,
+        "evidence": "Blind visual assessment of illustration finish and join quality."
+      },
+      "type": {
+        "score": 100,
+        "evidence": "Blind visual recognition of printed manga-volume treatment."
+      },
+      "nextCorrection": "Add a tapered warm reflected accent to the engraved line.",
+      "sha256": "96111c7a8f2fd56699d8cd8723394348fe4add5639cdfab3835404b051219f5c"
+    },
+    {
+      "candidate": "cartographer-metal-paint-sample.png",
+      "origin": "source-retouch",
+      "variant": "small metal detail from the supplied cover",
+      "references": [
+        "ref-13"
+      ],
+      "reviewer": "independent blind visual reviewer, matching adjacent metal cartographer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 20,
+          "evidence": "Same negative space, frame and hierarchy."
+        },
+        "values": {
+          "score": 19,
+          "evidence": "Broader warm bloom surrounds incision."
+        },
+        "drawing": {
+          "score": 19,
+          "evidence": "Closer taper with a clean short altered line."
+        },
+        "material": {
+          "score": 19,
+          "evidence": "Incised edge integrates except for stronger bloom."
+        },
+        "typography": {
+          "score": 20,
+          "evidence": "Same printed type."
+        }
+      },
+      "quality": {
+        "score": 98,
+        "evidence": "Blind visual assessment of illustration finish and join quality."
+      },
+      "type": {
+        "score": 100,
+        "evidence": "Blind visual recognition of printed manga-volume treatment."
+      },
+      "nextCorrection": "Subdue the orange bloom around the upper glint.",
+      "sha256": "e2ad42ebea0f0c57a9b186ea251ef1e070d4a7bd3e4beda086d5ce1db2aaef47"
+    },
+    {
+      "candidate": "tide-metal-brief.png",
+      "origin": "source-retouch",
+      "variant": "small metal detail from the supplied cover",
+      "references": [
+        "ref-07"
+      ],
+      "reviewer": "independent blind visual reviewer, matching adjacent metal tide",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 20,
+          "evidence": "Same cover hierarchy and trim."
+        },
+        "values": {
+          "score": 18,
+          "evidence": "Harder transitions into blue shadows."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "Very continuous glove, piping and thigh ink."
+        },
+        "material": {
+          "score": 18,
+          "evidence": "Close bronze area, firmer surface edges than source."
+        },
+        "typography": {
+          "score": 19,
+          "evidence": "Type is visibly crisper."
+        }
+      },
+      "quality": {
+        "score": 96,
+        "evidence": "Blind visual assessment of illustration finish and join quality."
+      },
+      "type": {
+        "score": 99,
+        "evidence": "Blind visual recognition of printed manga-volume treatment."
+      },
+      "nextCorrection": "Taper and break the dark skin-to-cloth outlines.",
+      "sha256": "aa12060e4dd8070f332c8e163307a235f1383570482bf26944f2d95c2695268f"
+    },
+    {
+      "candidate": "tide-metal-paint-sample.png",
+      "origin": "source-retouch",
+      "variant": "small metal detail from the supplied cover",
+      "references": [
+        "ref-07"
+      ],
+      "reviewer": "independent blind visual reviewer, matching adjacent metal tide",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 20,
+          "evidence": "Same pose, graphic placement and crop."
+        },
+        "values": {
+          "score": 19,
+          "evidence": "Skin, cloth and rim lights close."
+        },
+        "drawing": {
+          "score": 18,
+          "evidence": "Some firmer contours around glove and chains."
+        },
+        "material": {
+          "score": 18,
+          "evidence": "Long polished rim differs from broken bronze paint."
+        },
+        "typography": {
+          "score": 19,
+          "evidence": "Same hierarchy with finer sharper edge type."
+        }
+      },
+      "quality": {
+        "score": 96,
+        "evidence": "Blind visual assessment of illustration finish and join quality."
+      },
+      "type": {
+        "score": 99,
+        "evidence": "Blind visual recognition of printed manga-volume treatment."
+      },
+      "nextCorrection": "Blend the long rim reflection into shorter warm shapes.",
+      "sha256": "7a03c33a76cc6cf77921c69b878ba8ee173b0e1f7489218cbe1151b27aeff8f5"
+    },
+    {
+      "candidate": "tide-metal-inner-mark.png",
+      "origin": "source-retouch",
+      "variant": "internal mark within the existing hardware",
+      "references": [
+        "ref-07"
+      ],
+      "reviewer": "independent blind visual reviewer, matching adjacent metal tide inner",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 20,
+          "evidence": "Same trim and title–figure overlap."
+        },
+        "values": {
+          "score": 19,
+          "evidence": "Close overall balance, with a brighter amber rim."
+        },
+        "drawing": {
+          "score": 19,
+          "evidence": "Original oval and prong remain; triangle impression sharpens part of leather."
+        },
+        "material": {
+          "score": 19,
+          "evidence": "Smooth bronze with a brighter rim."
+        },
+        "typography": {
+          "score": 20,
+          "evidence": "Same visible type treatment."
+        }
+      },
+      "quality": {
+        "score": 96,
+        "evidence": "Blind visual assessment of illustration finish and join quality."
+      },
+      "type": {
+        "score": 99,
+        "evidence": "Blind visual recognition of printed manga-volume treatment."
+      },
+      "nextCorrection": "Soften the rim and subdue the triangular indentation.",
+      "sha256": "f62bb618f532dbcc1c33b81be7875481c12a0a495aaf69f330dda7e755b79957"
     }
   ],
   "crossChecks": [
@@ -30876,6 +31244,160 @@
         "type": 96
       },
       "note": "Remove the gray bottom sliver while keeping the artwork crop."
+    },
+    {
+      "candidate": "epee-source-object.png",
+      "reference": "ref-03",
+      "group": "epee",
+      "scores": {
+        "style": 95,
+        "quality": 97,
+        "type": 99
+      },
+      "note": "Mute the hot points toward subdued olive-brass."
+    },
+    {
+      "candidate": "epee-source-object.png",
+      "reference": "ref-03",
+      "group": "epee-inner",
+      "scores": {
+        "style": 94,
+        "quality": 99,
+        "type": 99
+      },
+      "note": "Break and mute the bright bevel with olive shadow."
+    },
+    {
+      "candidate": "epee-metal-brief.png",
+      "reference": "ref-03",
+      "group": "epee-inner",
+      "scores": {
+        "style": 96,
+        "quality": 99,
+        "type": 99
+      },
+      "note": "Taper the darkest leaf veins into the neighboring paint."
+    },
+    {
+      "candidate": "epee-metal-inner-mark.png",
+      "reference": "ref-03",
+      "group": "epee-repeat",
+      "scores": {
+        "style": 96,
+        "quality": 98,
+        "type": 100
+      },
+      "note": "Interrupt the scroll's gold edge with small dark gaps and uneven glints."
+    },
+    {
+      "candidate": "epee-source-object.png",
+      "reference": "ref-03",
+      "group": "epee-repeat",
+      "scores": {
+        "style": 95,
+        "quality": 98,
+        "type": 100
+      },
+      "note": "Reduce the yellow glint area over a subdued olive-gold shadow."
+    },
+    {
+      "candidate": "cartographer-source-object.png",
+      "reference": "ref-13",
+      "group": "cartographer",
+      "scores": {
+        "style": 96,
+        "quality": 98,
+        "type": 100
+      },
+      "note": "Narrow the white glint to the right bevel and lower groove contrast."
+    },
+    {
+      "candidate": "cartographer-metal-paint-sample.png",
+      "reference": "ref-13",
+      "group": "cartographer-repeat",
+      "scores": {
+        "style": 97,
+        "quality": 98,
+        "type": 99
+      },
+      "note": "Soften the groove lip into the orange midtone."
+    },
+    {
+      "candidate": "cartographer-metal-brief.png",
+      "reference": "ref-13",
+      "group": "cartographer-repeat",
+      "scores": {
+        "style": 97,
+        "quality": 98,
+        "type": 99
+      },
+      "note": "Add a fine warm reflected light at the far edge."
+    },
+    {
+      "candidate": "cartographer-source-object.png",
+      "reference": "ref-13",
+      "group": "cartographer-repeat",
+      "scores": {
+        "style": 97,
+        "quality": 99,
+        "type": 99
+      },
+      "note": "Taper the continuous groove through the right-hand reflection."
+    },
+    {
+      "candidate": "tide-source-object.png",
+      "reference": "ref-07",
+      "group": "tide",
+      "scores": {
+        "style": 96,
+        "quality": 96,
+        "type": 99
+      },
+      "note": "Broaden the belt glints and soften dark crevices like the epaulet."
+    },
+    {
+      "candidate": "tide-source-object.png",
+      "reference": "ref-07",
+      "group": "tide-inner",
+      "scores": {
+        "style": 94,
+        "quality": 95,
+        "type": 99
+      },
+      "note": "Consolidate the braid's glints into broader low-contrast shapes."
+    },
+    {
+      "candidate": "tide-metal-paint-sample.png",
+      "reference": "ref-07",
+      "group": "tide-inner",
+      "scores": {
+        "style": 93,
+        "quality": 96,
+        "type": 99
+      },
+      "note": "Soften the edge contrast around glove and red trim."
+    },
+    {
+      "candidate": "tide-source-object.png",
+      "reference": "ref-07",
+      "group": "tide-repeat",
+      "scores": {
+        "style": 94,
+        "quality": 96,
+        "type": 99
+      },
+      "note": "Broaden the gold reflections and soften the darker braid grooves."
+    },
+    {
+      "candidate": "tide-metal-inner-mark.png",
+      "reference": "ref-07",
+      "group": "tide-repeat",
+      "scores": {
+        "style": 97,
+        "quality": 98,
+        "type": 99
+      },
+      "note": "Soften the upper-left rim into the source's broad warm reflection."
     }
   ]
 }

@@ -1,0 +1,370 @@
+{
+  "epee": {
+    "anchor": "epee-source-object.png",
+    "references": [
+      "ref-03"
+    ],
+    "reviewers": [
+      "independent blind visual reviewer, matching adjacent metal epee",
+      "independent blind visual reviewer, matching adjacent metal epee inner",
+      "independent blind visual reviewer, matching adjacent metal epee repeat"
+    ],
+    "comparisons": [
+      {
+        "candidate": "epee-metal-paint-sample.png",
+        "reviewed": 1,
+        "wins": 0,
+        "ties": 0,
+        "losses": 1,
+        "style": {
+          "minimum": 90,
+          "median": 90,
+          "maximum": 90
+        },
+        "pairedStyleDifference": {
+          "minimum": -5,
+          "median": -5,
+          "maximum": -5
+        },
+        "quality": {
+          "minimum": 98,
+          "median": 98,
+          "maximum": 98
+        },
+        "type": {
+          "minimum": 99,
+          "median": 99,
+          "maximum": 99
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, matching adjacent metal epee",
+            "anchorStyle": 95,
+            "style": 90,
+            "quality": 98,
+            "type": 99
+          }
+        ]
+      },
+      {
+        "candidate": "epee-metal-brief.png",
+        "reviewed": 2,
+        "wins": 1,
+        "ties": 1,
+        "losses": 0,
+        "style": {
+          "minimum": 95,
+          "median": 95.5,
+          "maximum": 96
+        },
+        "pairedStyleDifference": {
+          "minimum": 0,
+          "median": 1,
+          "maximum": 2
+        },
+        "quality": {
+          "minimum": 98,
+          "median": 98.5,
+          "maximum": 99
+        },
+        "type": {
+          "minimum": 99,
+          "median": 99,
+          "maximum": 99
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, matching adjacent metal epee",
+            "anchorStyle": 95,
+            "style": 95,
+            "quality": 98,
+            "type": 99
+          },
+          {
+            "reviewer": "independent blind visual reviewer, matching adjacent metal epee inner",
+            "anchorStyle": 94,
+            "style": 96,
+            "quality": 99,
+            "type": 99
+          }
+        ]
+      },
+      {
+        "candidate": "epee-metal-inner-mark.png",
+        "reviewed": 2,
+        "wins": 2,
+        "ties": 0,
+        "losses": 0,
+        "style": {
+          "minimum": 95,
+          "median": 95.5,
+          "maximum": 96
+        },
+        "pairedStyleDifference": {
+          "minimum": 1,
+          "median": 1,
+          "maximum": 1
+        },
+        "quality": {
+          "minimum": 98,
+          "median": 98,
+          "maximum": 98
+        },
+        "type": {
+          "minimum": 99,
+          "median": 99.5,
+          "maximum": 100
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, matching adjacent metal epee inner",
+            "anchorStyle": 94,
+            "style": 95,
+            "quality": 98,
+            "type": 99
+          },
+          {
+            "reviewer": "independent blind visual reviewer, matching adjacent metal epee repeat",
+            "anchorStyle": 95,
+            "style": 96,
+            "quality": 98,
+            "type": 100
+          }
+        ]
+      }
+    ]
+  },
+  "cartographer": {
+    "anchor": "cartographer-source-object.png",
+    "references": [
+      "ref-13"
+    ],
+    "reviewers": [
+      "independent blind visual reviewer, matching adjacent metal cartographer",
+      "independent blind visual reviewer, matching adjacent metal cartographer repeat"
+    ],
+    "comparisons": [
+      {
+        "candidate": "cartographer-metal-brief.png",
+        "reviewed": 2,
+        "wins": 1,
+        "ties": 1,
+        "losses": 0,
+        "style": {
+          "minimum": 97,
+          "median": 97,
+          "maximum": 97
+        },
+        "pairedStyleDifference": {
+          "minimum": 0,
+          "median": 0.5,
+          "maximum": 1
+        },
+        "quality": {
+          "minimum": 97,
+          "median": 97.5,
+          "maximum": 98
+        },
+        "type": {
+          "minimum": 99,
+          "median": 99.5,
+          "maximum": 100
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, matching adjacent metal cartographer",
+            "anchorStyle": 96,
+            "style": 97,
+            "quality": 97,
+            "type": 100
+          },
+          {
+            "reviewer": "independent blind visual reviewer, matching adjacent metal cartographer repeat",
+            "anchorStyle": 97,
+            "style": 97,
+            "quality": 98,
+            "type": 99
+          }
+        ]
+      },
+      {
+        "candidate": "cartographer-metal-paint-sample.png",
+        "reviewed": 2,
+        "wins": 1,
+        "ties": 1,
+        "losses": 0,
+        "style": {
+          "minimum": 97,
+          "median": 97,
+          "maximum": 97
+        },
+        "pairedStyleDifference": {
+          "minimum": 0,
+          "median": 0.5,
+          "maximum": 1
+        },
+        "quality": {
+          "minimum": 98,
+          "median": 98,
+          "maximum": 98
+        },
+        "type": {
+          "minimum": 99,
+          "median": 99.5,
+          "maximum": 100
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, matching adjacent metal cartographer",
+            "anchorStyle": 96,
+            "style": 97,
+            "quality": 98,
+            "type": 100
+          },
+          {
+            "reviewer": "independent blind visual reviewer, matching adjacent metal cartographer repeat",
+            "anchorStyle": 97,
+            "style": 97,
+            "quality": 98,
+            "type": 99
+          }
+        ]
+      }
+    ]
+  },
+  "tide": {
+    "anchor": "tide-source-object.png",
+    "references": [
+      "ref-07"
+    ],
+    "reviewers": [
+      "independent blind visual reviewer, matching adjacent metal tide",
+      "independent blind visual reviewer, matching adjacent metal tide inner",
+      "independent blind visual reviewer, matching adjacent metal tide repeat"
+    ],
+    "comparisons": [
+      {
+        "candidate": "tide-metal-paint-sample.png",
+        "reviewed": 2,
+        "wins": 0,
+        "ties": 0,
+        "losses": 2,
+        "style": {
+          "minimum": 93,
+          "median": 93.5,
+          "maximum": 94
+        },
+        "pairedStyleDifference": {
+          "minimum": -2,
+          "median": -1.5,
+          "maximum": -1
+        },
+        "quality": {
+          "minimum": 96,
+          "median": 96,
+          "maximum": 96
+        },
+        "type": {
+          "minimum": 99,
+          "median": 99,
+          "maximum": 99
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, matching adjacent metal tide",
+            "anchorStyle": 96,
+            "style": 94,
+            "quality": 96,
+            "type": 99
+          },
+          {
+            "reviewer": "independent blind visual reviewer, matching adjacent metal tide inner",
+            "anchorStyle": 94,
+            "style": 93,
+            "quality": 96,
+            "type": 99
+          }
+        ]
+      },
+      {
+        "candidate": "tide-metal-brief.png",
+        "reviewed": 1,
+        "wins": 0,
+        "ties": 0,
+        "losses": 1,
+        "style": {
+          "minimum": 92,
+          "median": 92,
+          "maximum": 92
+        },
+        "pairedStyleDifference": {
+          "minimum": -4,
+          "median": -4,
+          "maximum": -4
+        },
+        "quality": {
+          "minimum": 96,
+          "median": 96,
+          "maximum": 96
+        },
+        "type": {
+          "minimum": 99,
+          "median": 99,
+          "maximum": 99
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, matching adjacent metal tide",
+            "anchorStyle": 96,
+            "style": 92,
+            "quality": 96,
+            "type": 99
+          }
+        ]
+      },
+      {
+        "candidate": "tide-metal-inner-mark.png",
+        "reviewed": 2,
+        "wins": 2,
+        "ties": 0,
+        "losses": 0,
+        "style": {
+          "minimum": 97,
+          "median": 97,
+          "maximum": 97
+        },
+        "pairedStyleDifference": {
+          "minimum": 3,
+          "median": 3,
+          "maximum": 3
+        },
+        "quality": {
+          "minimum": 96,
+          "median": 97,
+          "maximum": 98
+        },
+        "type": {
+          "minimum": 99,
+          "median": 99,
+          "maximum": 99
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, matching adjacent metal tide inner",
+            "anchorStyle": 94,
+            "style": 97,
+            "quality": 96,
+            "type": 99
+          },
+          {
+            "reviewer": "independent blind visual reviewer, matching adjacent metal tide repeat",
+            "anchorStyle": 94,
+            "style": 97,
+            "quality": 98,
+            "type": 99
+          }
+        ]
+      }
+    ]
+  }
+}

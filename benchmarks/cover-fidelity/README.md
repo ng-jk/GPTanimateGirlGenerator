@@ -498,6 +498,14 @@ The selected book edit retained the original gold rails, page edge and glove ove
 
 The combined blade prompt cleared the original viewer-interface mark and scored 90 against its 95 control. The separate blade cleanup left a faint trace and scored 84. The separate ribbon cleanup removed the gray display sliver and scored 91 against its 97 control after widening the composition. The selected blade and ribbon retain their original capture marks. The updated ten source edits average 96.4 for style and range from 95 to 98. None qualifies at 100. The ledger contains 474 renders and 622 blind rechecks. [Updated ten-cover selection](prop-contact-detail-reviews.json)
 
+## Using nearby painted metal as a reference
+
+Three matched pairs tested a brief local hardware edit and the same prompt with an additional paragraph describing existing metal paint in the cover. Two follow-up renders tested a small mark inside the original hardware outline. All eight renders stayed within 0.13% of the source proportions, with no detected full-length edge strips. [Exact prompts](adjacent-metal-paint-experiments.json) · [Trim and drift measurements](adjacent-metal-paint-measurements.json)
+
+The revised belt buckle retained the smooth oval, leather tab and short prong and added a triangular stamp. It scored 97 against 94 in two blind reviews. In aligned samples it changed 2.43% of pixels outside the planned area above the threshold. Reviewers still saw a sharper amber reflection. The cuff variants led their first comparison and tied the prior edit in the repeat. The new collar scroll led two comparisons by a point, but it broadened the outline where the prompt called for an internal mark. The selected update uses the belt edit. [Blind comparisons](adjacent-metal-paint-paired.json)
+
+The ten source edits now average 96.5 for style and range from 95 to 98. The 100/100 style gate accepts zero. The ledger contains 482 renders and 636 blind rechecks. [Updated ten-cover selection](adjacent-metal-paint-reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
