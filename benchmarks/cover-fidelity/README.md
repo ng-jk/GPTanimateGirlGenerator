@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.4/100** for style, with a range of **75–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.1/100** for style, with a range of **75–85/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -760,6 +760,16 @@ On Throne, the two board treatments split their direct comparisons. Both darkene
 On Leap, the solid board led the detailed board 71 to 70 and 74 to 73. It split comparisons with the selected cover. The more muted blue-violet skirt and deeper welt helped, while long woven highlights still read more like satin than the source's separate painted patches. The text-only follow-up produced repeated diagonal bands and was about 3.06% narrower than the source. [Trim, local color and drift](paint-swatches-measurements.json)
 
 The original Throne and Leap covers stay selected. The benchmark contains 652 finished renders and 1,071 blind rechecks. The ten-cover average remains 81.4 style, with zero covers at 100/100. [Ten-cover selection](reviews.json)
+
+## Rechecking portrait and sword variants before repainting
+
+Épée and Profile Runner each brought two original-art archive challengers into two new independent comparisons. The current Épée led both older covers in both groups. Its cyan glove and better crown contrast held up, while the left hair loop left a conspicuous white opening and the blade had a long diffuse sheen. Profile Runner's older portrait insert split its two comparisons with the current cover. Reviewers saw good face and fabric paint on the older insert and a crop advantage on the current cover's book and far arm. [Archive and edit comparisons](archive-informed-edits-paired.json)
+
+The Épée text control filled the left opening behind the existing pink lock and gave the blade a shorter, more faceted reflection. It led the placement plate in both groups. It beat the prior selected cover three times and tied once, with recorded style scores of 83, 88, 84 and 83. The warm-fringe follow-up split its comparisons against the incumbent, with the longer pale highlight softening the desired paint breakup. [Prompts and guide recipes](archive-informed-edits-experiments.json)
+
+The Profile Runner finish board brought the hair closer to the reference's warm gray and pale cream while retaining the existing book crop. It beat the text edit in both groups and the outgoing cover in all four shared groups. Reviewers rated it 83, 79, 79 and 75 for style. The softened eyelid follow-up tied it in both groups. The board edit stays selected. The front sleeve and hip retain longer shiny blue reflections than the source. All six finished renders held the reference ratio within 0.13%. [Crop, color and drift measurements](archive-informed-edits-measurements.json)
+
+The two replacements enter at 83 and 79 style under the lower-middle selection rule. The ten-cover average falls from 81.4 to 81.1 because the older Épée score came from a different reviewer and was higher than the new recorded score. Zero covers meet 100/100. The ledger contains 658 finished renders and 1,101 blind rechecks. [Ten-cover selection](reviews.json) · [Full ledger](trials.json)
 
 ## Run the benchmark
 
