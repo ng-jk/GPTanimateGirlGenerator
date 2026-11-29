@@ -1,0 +1,47 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Repaint the illustration on this exact original Profile Runner manga cover with selectively inked, opaque colored planes.",
+  "focal": "Clean page-scale values and specific material changes inside the established silhouette.",
+  "decisions": {
+    "moment": "Retain the original adult character, expression and pose.",
+    "values": "Keep the white paper dominant and the masthead black.",
+    "light": "Follow the approved reference for the treatment of light on the existing forms.",
+    "space": "Hold the established contours, existing overlaps and editorial positions.",
+    "color": "Preserve the original character design and work within its existing palette.",
+    "material": "Use discrete pigment shapes at the scale of each form with only short local value transitions.",
+    "finish": "Return the complete tall printed cover with sharp, exact lettering."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/profile-material-rebuild-underpainting.png",
+      "use": "Use this complete printed cover for its exact original character contours, color identities, position, crop, lettering and other editorial artwork."
+    },
+    {
+      "id": "finish",
+      "role": "finish",
+      "file": "../reference-inputs/profile-material-rebuild-board.png",
+      "use": "Read these six isolated crops only for paint handling, extent and strength of reflected light, and the scale and frequency of ink marks. Apply them to the different original adult and exact established silhouette in Image 1."
+    }
+  ],
+  "change": [
+    "Group the existing silver-lavender hair into contiguous opaque shadow and midtone locks. Use cool gray-violet in the deeper groups and short warm ivory highlights where the curve turns. Keep the large dark-vs-light divisions and outer silhouette. Commit to a few short contour tapers and small hair contacts around the cheek.",
+    "Use pale cream and quiet blush for the face, with a small warm nose contour, compact lid shadow and a fine upper-lash taper. Keep the same eye shape, lip pose, jacket collar and expression.",
+    "Keep the existing rounded navy-teal hip volume with one wide subdued soft light turn and two short crease marks. Along the sleeves use scattered opaque cool-blue and muted teal fold patches that are short, uneven and align with fabric tension. Leave blue-black cloth between them and make the far forearm slightly lighter teal near the red cuff. Give the white gloves defined cool blue shadow planes with quiet softer turns. The thin pale stripe remains narrowly lit. Keep the book and grip touching the right trim.",
+    "Keep both cuff anchors, the book and white grip crossing the lower-right trim, the existing hips and the long pale stripe."
+  ],
+  "preserve": [
+    "Preserve tall 106:183 full-bleed paper, original character identity and outer silhouette, face design, pose and gesture, every title and imprint letter, issue badge, ink registration and all whitespace. Return the entire cover."
+  ],
+  "exclude": [
+    "extra pieces of type",
+    "a margin or border",
+    "long unbroken glossy stripes",
+    "hard edge on every color boundary"
+  ]
+}

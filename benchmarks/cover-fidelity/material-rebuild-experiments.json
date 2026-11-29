@@ -1,0 +1,168 @@
+{
+  "method": "For each cover, remove gloss and internal shading in a native GPT Image preparation pass while preserving the adult character, editorial artwork and full silhouette. Compare one full-cover repaint directly from the selected render with the same repaint from that sparse underpainting. Attach the same six-tile board, prompt and target role to both finish passes. Include the incumbent in both blinded evaluations and exclude preparation assets from the full-cover trial ledger. A review-directed follow-up uses the selected original as target on each cover, with only the palm or one sleeve edit.",
+  "origin": "generated-retouch",
+  "lanes": {
+    "action": {
+      "reference": "ref-08",
+      "anchor": "action-trim-gesture-skirt.png",
+      "priorShortlist": "action-trim-gesture-skirt.png",
+      "reviewRegions": "phase74/action-regions.json",
+      "editRegion": [
+        0,
+        0.04,
+        1,
+        0.96
+      ],
+      "probes": {
+        "primary skirt plane": [
+          0.33,
+          0.731,
+          0.37,
+          0.118
+        ],
+        "dark crown masses": [
+          0.237,
+          0.104,
+          0.237,
+          0.11
+        ],
+        "pale arm": [
+          0.216,
+          0.357,
+          0.186,
+          0.056
+        ]
+      },
+      "board": {
+        "attachment": "action-material-rebuild-board.png",
+        "recipe": "boards/action-material-rebuild-board.json"
+      },
+      "preparation": {
+        "candidate": "action-material-rebuild-underpainting.png",
+        "draft": "drafts/action-material-rebuild-underpainting.json",
+        "attachments": [
+          "action-trim-gesture-skirt.png"
+        ],
+        "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nPrepare a reduced-color underpainting of this exact original Action manga jacket.\n\nChange only these elements:\n- Convert only the illustration into a sparse matte underpainting. Use a base color and one broad quiet shadow mass per material, plus a pale continuous skin and glove light. Remove existing specular lines, airbrushed transitions, tiny reflected glints and most decorative internal hair and cloth lines. Keep important fine face, hand and seam contact marks. Preserve the exact contours of hair, face, clothes and props and the original local color families. Leave all print and white paper untouched.\n- Keep the raised thumb and edge-cropped fingers, the bent boot, the thigh wedge at lower right, the silver chain route and red-bound hem.\n\nPreserve these elements:\n- Preserve tall 106:183 full-bleed paper, original character identity and outer silhouette, face design, pose and gesture, every title and imprint letter, issue badge, ink registration and all whitespace. Return the entire cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this entire adult-character cover for its exact editorial artwork and all outer boundaries, contacts and shape anchors.\n\nKeep the image free of gray cast on the paper, changed lettering, moved anatomy, a frame or inset border."
+      },
+      "conditions": [
+        {
+          "candidate": "action-material-rebuild-direct.png",
+          "condition": "direct",
+          "attachments": [
+            "action-trim-gesture-skirt.png",
+            "action-material-rebuild-board.png"
+          ],
+          "draft": "drafts/action-material-rebuild-direct.json",
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRepaint the illustration on this exact original Action manga cover with selectively inked, opaque colored planes.\n\nChange only these elements:\n- In the navy hair group the internal strands into a few broad cool masses with interrupted blue lights. Keep the existing purple tips and short rosy light close to the face, using two grouped rose-violet turns in place of isolated glossy strands. Keep the original crown, facial contour and silhouette.\n- Give the raised palm a single warm light plane, clean muted peach midtone and a compact violet-rose shadow under the turn. Use a few short ink contacts. Carry the same soft turn around the cheek using pale cream and muted rose.\n- Keep the large jacket and skirt shadow blue-navy. On the two broadest skirt folds, put broad muted cyan-teal paint patches only on the illuminated planes, with one restrained soft lilac-pink reflection at a turn. Start a few patches with a short firm edge and soften as they turn. Model real volumes instead of adding fine parallel stripes. Brushed cool-gray steel links and small dull gold details stay secondary.\n- Keep the raised thumb and edge-cropped fingers, the bent boot, the thigh wedge at lower right, the silver chain route and red-bound hem.\n\nPreserve these elements:\n- Preserve tall 106:183 full-bleed paper, original character identity and outer silhouette, face design, pose and gesture, every title and imprint letter, issue badge, ink registration and all whitespace. Return the entire cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete printed cover for its exact original character contours, color identities, position, crop, lettering and other editorial artwork.\nImage 2 (finish): Read these six isolated crops only for paint handling, extent and strength of reflected light, and the scale and frequency of ink marks. Apply them to the different original adult and exact established silhouette in Image 1.\n\nKeep the image free of extra pieces of type, a margin or border, long unbroken glossy stripes, hard edge on every color boundary."
+        },
+        {
+          "candidate": "action-material-rebuild-staged.png",
+          "condition": "staged",
+          "attachments": [
+            "action-material-rebuild-underpainting.png",
+            "action-material-rebuild-board.png"
+          ],
+          "draft": "drafts/action-material-rebuild-staged.json",
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRepaint the illustration on this exact original Action manga cover with selectively inked, opaque colored planes.\n\nChange only these elements:\n- In the navy hair group the internal strands into a few broad cool masses with interrupted blue lights. Keep the existing purple tips and short rosy light close to the face, using two grouped rose-violet turns in place of isolated glossy strands. Keep the original crown, facial contour and silhouette.\n- Give the raised palm a single warm light plane, clean muted peach midtone and a compact violet-rose shadow under the turn. Use a few short ink contacts. Carry the same soft turn around the cheek using pale cream and muted rose.\n- Keep the large jacket and skirt shadow blue-navy. On the two broadest skirt folds, put broad muted cyan-teal paint patches only on the illuminated planes, with one restrained soft lilac-pink reflection at a turn. Start a few patches with a short firm edge and soften as they turn. Model real volumes instead of adding fine parallel stripes. Brushed cool-gray steel links and small dull gold details stay secondary.\n- Keep the raised thumb and edge-cropped fingers, the bent boot, the thigh wedge at lower right, the silver chain route and red-bound hem.\n\nPreserve these elements:\n- Preserve tall 106:183 full-bleed paper, original character identity and outer silhouette, face design, pose and gesture, every title and imprint letter, issue badge, ink registration and all whitespace. Return the entire cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete printed cover for its exact original character contours, color identities, position, crop, lettering and other editorial artwork.\nImage 2 (finish): Read these six isolated crops only for paint handling, extent and strength of reflected light, and the scale and frequency of ink marks. Apply them to the different original adult and exact established silhouette in Image 1.\n\nKeep the image free of extra pieces of type, a margin or border, long unbroken glossy stripes, hard edge on every color boundary."
+        },
+        {
+          "candidate": "action-material-rebuild-palm.png",
+          "condition": "reviewer-directed local edit",
+          "attachments": [
+            "action-trim-gesture-skirt.png"
+          ],
+          "draft": "drafts/action-material-rebuild-palm.json",
+          "editRegion": [
+            0,
+            0.315,
+            0.336,
+            0.185
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRetouch the existing adult Action manga cover to simplify the light and ink inside the edge-cropped palm.\n\nChange only these elements:\n- Edit only the interior paint of the open palm and finger bases at the left edge. Keep every fingertip crop, thumb tip, web and wrist silhouette exactly where it is. Unite the existing separate pink muscle patches into one connected muted dusty rose shade running from the palm underside under the thumb toward the wrist. Lay one broad softly turned peach-ivory plane across the rest of the hand and let the two planes meet with one short warm blended transition.\n- Remove miniature secondary palm creases. Keep only two short tapered warm-ink marks where thumb and palm turn, plus one thin cream rim near the lit outer edge where it directly catches light. Do not change the attached forearm paint outside the smallest join.\n\nPreserve these elements:\n- Preserve tall 106:183 full-bleed paper, original character identity and outer silhouette, face design, pose and gesture, every title and imprint letter, issue badge, ink registration and all whitespace. Return the entire cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete printed cover for its exact original character contours, color identities, position, crop, lettering and other editorial artwork.\n\nKeep the image free of extra pieces of type, a margin or border, long unbroken glossy stripes, hard edge on every color boundary."
+        }
+      ]
+    },
+    "profile": {
+      "reference": "ref-15",
+      "anchor": "profile-fore-edge-guide.png",
+      "priorShortlist": "profile-fore-edge-guide.png",
+      "reviewRegions": "phase74/profile-regions.json",
+      "editRegion": [
+        0,
+        0.04,
+        1,
+        0.96
+      ],
+      "probes": {
+        "lower hip paint": [
+          0.408,
+          0.648,
+          0.232,
+          0.156
+        ],
+        "far forearm color": [
+          0.726,
+          0.546,
+          0.101,
+          0.213
+        ],
+        "near sleeve stripe and paint": [
+          0.279,
+          0.366,
+          0.213,
+          0.274
+        ]
+      },
+      "board": {
+        "attachment": "profile-material-rebuild-board.png",
+        "recipe": "boards/profile-material-rebuild-board.json"
+      },
+      "preparation": {
+        "candidate": "profile-material-rebuild-underpainting.png",
+        "draft": "drafts/profile-material-rebuild-underpainting.json",
+        "attachments": [
+          "profile-fore-edge-guide.png"
+        ],
+        "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nPrepare a reduced-color underpainting of this exact original Profile Runner manga jacket.\n\nChange only these elements:\n- Convert only the illustration into a sparse matte underpainting. Use a base color and one broad quiet shadow mass per material, plus a pale continuous skin and glove light. Remove existing specular lines, airbrushed transitions, tiny reflected glints and most decorative internal hair and cloth lines. Keep important fine face, hand and seam contact marks. Preserve the exact contours of hair, face, clothes and props and the original local color families. Leave all print and white paper untouched.\n- Keep both cuff anchors, the book and white grip crossing the lower-right trim, the existing hips and the long pale stripe.\n\nPreserve these elements:\n- Preserve tall 106:183 full-bleed paper, original character identity and outer silhouette, face design, pose and gesture, every title and imprint letter, issue badge, ink registration and all whitespace. Return the entire cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this entire adult-character cover for its exact editorial artwork and all outer boundaries, contacts and shape anchors.\n\nKeep the image free of gray cast on the paper, changed lettering, moved anatomy, a frame or inset border."
+      },
+      "conditions": [
+        {
+          "candidate": "profile-material-rebuild-direct.png",
+          "condition": "direct",
+          "attachments": [
+            "profile-fore-edge-guide.png",
+            "profile-material-rebuild-board.png"
+          ],
+          "draft": "drafts/profile-material-rebuild-direct.json",
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRepaint the illustration on this exact original Profile Runner manga cover with selectively inked, opaque colored planes.\n\nChange only these elements:\n- Group the existing silver-lavender hair into contiguous opaque shadow and midtone locks. Use cool gray-violet in the deeper groups and short warm ivory highlights where the curve turns. Keep the large dark-vs-light divisions and outer silhouette. Commit to a few short contour tapers and small hair contacts around the cheek.\n- Use pale cream and quiet blush for the face, with a small warm nose contour, compact lid shadow and a fine upper-lash taper. Keep the same eye shape, lip pose, jacket collar and expression.\n- Keep the existing rounded navy-teal hip volume with one wide subdued soft light turn and two short crease marks. Along the sleeves use scattered opaque cool-blue and muted teal fold patches that are short, uneven and align with fabric tension. Leave blue-black cloth between them and make the far forearm slightly lighter teal near the red cuff. Give the white gloves defined cool blue shadow planes with quiet softer turns. The thin pale stripe remains narrowly lit. Keep the book and grip touching the right trim.\n- Keep both cuff anchors, the book and white grip crossing the lower-right trim, the existing hips and the long pale stripe.\n\nPreserve these elements:\n- Preserve tall 106:183 full-bleed paper, original character identity and outer silhouette, face design, pose and gesture, every title and imprint letter, issue badge, ink registration and all whitespace. Return the entire cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete printed cover for its exact original character contours, color identities, position, crop, lettering and other editorial artwork.\nImage 2 (finish): Read these six isolated crops only for paint handling, extent and strength of reflected light, and the scale and frequency of ink marks. Apply them to the different original adult and exact established silhouette in Image 1.\n\nKeep the image free of extra pieces of type, a margin or border, long unbroken glossy stripes, hard edge on every color boundary."
+        },
+        {
+          "candidate": "profile-material-rebuild-staged.png",
+          "condition": "staged",
+          "attachments": [
+            "profile-material-rebuild-underpainting.png",
+            "profile-material-rebuild-board.png"
+          ],
+          "draft": "drafts/profile-material-rebuild-staged.json",
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRepaint the illustration on this exact original Profile Runner manga cover with selectively inked, opaque colored planes.\n\nChange only these elements:\n- Group the existing silver-lavender hair into contiguous opaque shadow and midtone locks. Use cool gray-violet in the deeper groups and short warm ivory highlights where the curve turns. Keep the large dark-vs-light divisions and outer silhouette. Commit to a few short contour tapers and small hair contacts around the cheek.\n- Use pale cream and quiet blush for the face, with a small warm nose contour, compact lid shadow and a fine upper-lash taper. Keep the same eye shape, lip pose, jacket collar and expression.\n- Keep the existing rounded navy-teal hip volume with one wide subdued soft light turn and two short crease marks. Along the sleeves use scattered opaque cool-blue and muted teal fold patches that are short, uneven and align with fabric tension. Leave blue-black cloth between them and make the far forearm slightly lighter teal near the red cuff. Give the white gloves defined cool blue shadow planes with quiet softer turns. The thin pale stripe remains narrowly lit. Keep the book and grip touching the right trim.\n- Keep both cuff anchors, the book and white grip crossing the lower-right trim, the existing hips and the long pale stripe.\n\nPreserve these elements:\n- Preserve tall 106:183 full-bleed paper, original character identity and outer silhouette, face design, pose and gesture, every title and imprint letter, issue badge, ink registration and all whitespace. Return the entire cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete printed cover for its exact original character contours, color identities, position, crop, lettering and other editorial artwork.\nImage 2 (finish): Read these six isolated crops only for paint handling, extent and strength of reflected light, and the scale and frequency of ink marks. Apply them to the different original adult and exact established silhouette in Image 1.\n\nKeep the image free of extra pieces of type, a margin or border, long unbroken glossy stripes, hard edge on every color boundary."
+        },
+        {
+          "candidate": "profile-material-rebuild-sleeve.png",
+          "condition": "reviewer-directed local edit",
+          "attachments": [
+            "profile-fore-edge-guide.png"
+          ],
+          "draft": "drafts/profile-material-rebuild-sleeve.json",
+          "editRegion": [
+            0.22,
+            0.253,
+            0.401,
+            0.539
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRetouch the near sleeve crease lights on the existing adult Profile Runner manga cover.\n\nChange only these elements:\n- Edit only the dark front sleeve directly beside the existing white stripe, from just below shoulder to above the red cuff. Keep the blue-black base and the rounded arm volume. Interrupt the long neon cyan reflection, leaving three uneven muted blue-teal highlight fragments where fabric tension turns the sleeve near shoulder, elbow and wrist. The elbow highlight is a small broad oblique patch with a crisp crease-side start and a short soft midtone falloff.\n- Leave the stripe, both cuff anchors, body and hip and the far arm untouched. Make the small reflections agree with the adult courier’s existing garment and light. Avoid flat hard-edged triangles, wide cyan stripes and large saturated airbrushed patches.\n\nPreserve these elements:\n- Preserve tall 106:183 full-bleed paper, original character identity and outer silhouette, face design, pose and gesture, every title and imprint letter, issue badge, ink registration and all whitespace. Return the entire cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete printed cover for its exact original character contours, color identities, position, crop, lettering and other editorial artwork.\n\nKeep the image free of extra pieces of type, a margin or border, long unbroken glossy stripes, hard edge on every color boundary."
+        }
+      ]
+    }
+  }
+}

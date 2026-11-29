@@ -695,6 +695,21 @@ In Profile Runner, lightening the cheek and reducing edge marks in the two initi
 
 Both replacements enter at style 80 on their conservative recorded reviews. The ten-cover average is 83.7, compared with 84.0 before the replacements. Zero meet the 100/100 style target. The ledger contains 611 renders and 944 blind rechecks. [Ten-cover selection](reviews.json)
 
+## Repainting from a reduced-color underpainting
+
+Action and Profile Runner each received a direct full illustration repaint and a repaint from a reduced-color underpainting made with GPT Image. Within each pair the finish prompt and the six-tile paint board were identical. The only changed input was the first image. The preparation pass retained the editorial composition and replaced internal gloss and shading with simpler shape masses. Each condition had one render. [Prompts and board recipes](material-rebuild-experiments.json)
+
+| Compared repaint | Direct style /100 | Staged style /100 | Selected cover in the same reviews |
+| --- | ---: | ---: | ---: |
+| Action | 79, 79 | 70, 69 | 81, 78 |
+| Profile Runner | 74, 77 | 77, 80 | 80, 83 |
+
+Action's staged version simplified some palm and hair lines. Its braid, links and cloth lost reflected light and tonal range. Both reviews scored it below 85 for finish. Profile Runner's staged version kept the softer hip turn and beat the direct repaint in both comparisons, but the existing cover retained stronger material separation and finish. Both profile repaints scored below the required illustration minimum in their first two reviews. [Blind comparisons](material-rebuild-paired.json)
+
+Two local follow-ups started from the selected covers. Action's palm edit split the two style comparisons and scored 88 for finish in one. Profile Runner's sleeve edit shortened the bright reflection but lost both style comparisons. Reviewers saw broader gradients where the source uses small irregular fold highlights. Sampled drift outside the edits was 0.92% for Action and 0.90% for Profile Runner. All six new finished renders held the source aspect ratio within 0.13%. [Frame, color and drift measurements](material-rebuild-measurements.json)
+
+Keep the modeled paint as an edit target when the principal style gap is the width, color or edge of a reflection. Give the light a specific fold location, one firm edge at contact and a short transition into the surrounding midtone. Compare all changes at thumbnail and detail scales. The selection remains at 82.5 style on average, with zero covers at 100. The ledger contains 623 finished covers and 980 blind rechecks. [Ten-cover selection](reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
