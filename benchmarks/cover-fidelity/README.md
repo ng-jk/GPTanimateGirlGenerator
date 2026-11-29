@@ -312,6 +312,16 @@ Moving the Japanese credit block from white to the navy skirt added centered rol
 
 All eight studies kept the input dimensions. The overprint changed 2.41% of sampled pixels outside its intended region. The ledger contains 262 generated studies and 319 blind rechecks. [Edit measurements](leap-apron-measurements.json) · [Trial ledger](trials.json)
 
+## Storm Scout braid, badge and cuff overlap
+
+Two edits tested the same lower diagonal with prose alone or with a generated cover as an overlap cue. The added cue restored a pale gap above the cobalt leg, scoring 84 for style against 82 for prose alone. The selected cover led the comparison at 88. A softer face and broad fringe repaint scored 79. Reviewers preferred the broken highlights in the starting face and the editorial layout of the earlier serif badge version. [Exact prompts and attachments](tide-trim-experiments.json)
+
+The dustier rose badge and lower-left imprint scored 87 for style in their initial comparison. The follow-up with tapered gold braid reached 88 style, 90 illustration and 92 cover type before lower scores in rechecks. For the separate lower-cuff edit, a contact shadow and continuous red piping raised style from 85 to 86 in the direct comparison, and illustration from 89 to 90.
+
+Carrying the braid and rose badge over to the extended cuff won three direct style comparisons at 86, 90 and 89. Its illustration scores were 89, 85 and 88. The single-binding repaint scored 87 and 88 for style, with illustration at 86 and 87. The selected Storm Scout remains in the shortlist. Reviewers consistently pointed to the wide lower diagonal and flexible golden shoulder trim as strengths of the combined render.
+
+All ten edits held their input dimensions. The tapered braid changed 0.23% of sampled pixels outside its planned rectangles. The combined edit changed 0.64%. The ledger contains 272 generated studies and 339 blind rechecks. [Edit measurements](tide-trim-measurements.json) · [Trial ledger](trials.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

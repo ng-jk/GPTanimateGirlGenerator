@@ -1,0 +1,208 @@
+{
+  "tool": "Codex built-in GPT Image",
+  "method": "Compare matched lower-silhouette edits with and without a previously generated cover as a placement cue. Compare face and hair rendering, then test cloth, badge, imprint and epaulette details independently. The archive source was only used for review.",
+  "trials": [
+    {
+      "name": "tide-descending-crossing-prose",
+      "base": "tide-rounded-cloth",
+      "reference": "ref-07",
+      "attachments": [
+        "tide-rounded-cloth.png"
+      ],
+      "editRegions": [
+        [
+          0,
+          0.727,
+          1,
+          0.273
+        ]
+      ],
+      "prompt": "Retouch the lower figure from just below the belt in Image 1, an existing original Flare manga cover. Keep the adult Storm Scout's exact face, uniform, upper body, diagonal belt, the splayed hand resting on the near hip, raised elbow, upper chains, and all black and red title and creator copy. Change how the near bent leg crosses the bottom: the fitted opaque cobalt riding layer starts near the diagonal red-edged opening at the lower center and moves downward to the right trim, where its thigh and bend are cropped by the right and bottom edges. The shin angle feels like a descending turn, with just enough rounded knee shape to read through the blue. Keep the far straight sleeve behind it; its lower edge disappears behind the leg instead of pointing through open background. Leave a clean shallow white wedge just above the right thigh. Paint two broad lights on curved navy cloth, a muted sky-blue near the upper leg and a small cool violet reflection in the turn. Keep red edging specific and narrow, with blue shadow and a short crease, and keep the same amount of garment coverage. No extra props. Retain the exact original tall canvas and output the full cover."
+    },
+    {
+      "name": "tide-descending-crossing-donor",
+      "base": "tide-rounded-cloth",
+      "reference": "ref-07",
+      "attachments": [
+        "tide-rounded-cloth.png",
+        "tide-edge-diagonal.png"
+      ],
+      "editRegions": [
+        [
+          0,
+          0.727,
+          1,
+          0.273
+        ]
+      ],
+      "prompt": "Retouch the lower figure from just below the belt in Image 1, an existing original Flare manga cover. Keep the adult Storm Scout's exact face, uniform, upper body, diagonal belt, the splayed hand resting on the near hip, raised elbow, upper chains, and all black and red title and creator copy. Change how the near bent leg crosses the bottom: the fitted opaque cobalt riding layer starts near the diagonal red-edged opening at the lower center and moves downward to the right trim, where its thigh and bend are cropped by the right and bottom edges. The shin angle feels like a descending turn, with just enough rounded knee shape to read through the blue. Keep the far straight sleeve behind it; its lower edge disappears behind the leg instead of pointing through open background. Leave a clean shallow white wedge just above the right thigh. Paint two broad lights on curved navy cloth, a muted sky-blue near the upper leg and a small cool violet reflection in the turn. Keep red edging specific and narrow, with blue shadow and a short crease, and keep the same amount of garment coverage. No extra props. Retain the exact original tall canvas and output the full cover. Image 2 is an alternate generated cover used only to show how the lower cobalt figure overlaps the sleeve and continues through the right trim. Rotate the nearer leg farther downward to the right than shown in that sample. Keep Image 1 as the sole authority on everything above the belt and on the page framing."
+    },
+    {
+      "name": "tide-soft-face-broad-fringe",
+      "base": "tide-rounded-cloth",
+      "reference": "ref-07",
+      "attachments": [
+        "tide-rounded-cloth.png"
+      ],
+      "editRegions": [
+        [
+          0.305,
+          0.078,
+          0.521,
+          0.299
+        ]
+      ],
+      "prompt": "Retouch only the face and the short olive-blond hair of the adult character on Image 1, an original manga cover. Keep the exact pose, tilt, eye and chin positions, glance, kind of smile, hairstyle, outline, and earrings. Group the small linear hair reflections into three broader irregular cream and pale cyan highlights across the named crown and fringe surfaces. Use golden olive and pale yellow-green midtones, with olive contact shadows between large locks. Paint a soft opaque peach face with one narrow warm rose crescent from the fringe. Make the nose a quieter short contour and remove the hard bright triangular highlight. Keep the teal irises, but make a restrained yellow-green lower crescent inside each and curl the upper lashes into a thinner tapered point. Preserve the chin shape, page color, typography, entire uniform, chains and every other feature. Return the full original tall cover, same canvas size."
+    },
+    {
+      "name": "tide-corded-epaulettes",
+      "base": "tide-rounded-cloth",
+      "reference": "ref-07",
+      "attachments": [
+        "tide-rounded-cloth.png"
+      ],
+      "editRegions": [
+        [
+          0.252,
+          0.335,
+          0.324,
+          0.107
+        ],
+        [
+          0.729,
+          0.422,
+          0.21,
+          0.125
+        ]
+      ],
+      "prompt": "Retouch only the two existing gold epaulettes above the cobalt uniform on Image 1, an original manga cover. Keep their exact footprint, shoulder contour and warm gold values, same number of main tassels and same perspective. Within each lower gold end replace the plank-like smooth face with simple tiny paired diagonal folds indicating thick gold cord. Make each end round and soft, broad in the lit top plane and warm amber toward the bottom. Use irregular broken honey-ivory glints across the rounded cord turns, and small warm contact shadows between the ends. The shoulder border stays one gently curved, braided gold line. Keep metal details restrained and every other element exactly as it is, including the entire face, cobalt gradients, costume geometry, white field, chain, disc, typography and page framing. Return the full existing tall cover."
+    },
+    {
+      "name": "tide-roundel-dusty-rose",
+      "base": "tide-serif-roundel",
+      "reference": "ref-07",
+      "attachments": [
+        "tide-serif-roundel.png"
+      ],
+      "editRegions": [
+        [
+          0,
+          0.226,
+          0.176,
+          0.106
+        ],
+        [
+          0,
+          0.958,
+          0.323,
+          0.042
+        ]
+      ],
+      "prompt": "Make two tiny print edits on this original Flare manga cover; preserve all figure art. Give the small left issue disc a dusty muted rose center, a very narrow gold ring, a deep green-black ring and its same white serif numeral '3'. Increase its diameter by about a fifth, toward the left trim. Keep the ring edges crisp and a small line of white clearance. Keep the bottom-left 'GATEWARD COMICS' where it sits, with a narrower soft cream halo so the letters are separate and the surrounding cobalt art is clear. Retain the small coral mark beside the imprint. Preserve its proportions, all other text, face and expression, chain, costume paints and exact full original cover dimensions."
+    },
+    {
+      "name": "tide-roundel-shaped-cuff",
+      "base": "tide-serif-roundel",
+      "reference": "ref-07",
+      "attachments": [
+        "tide-serif-roundel.png"
+      ],
+      "editRegions": [
+        [
+          0.136,
+          0.773,
+          0.861,
+          0.227
+        ]
+      ],
+      "prompt": "On Image 1, an original manga cover, keep the existing adult Storm Scout's entire upper figure, all typography and original print layout. Retouch only the lower blue riding layer and its red piping. Read the existing blue garment as a fitted curved layer. Its top edge stays visibly red, rising from near the center of the image into one folded blue cuff, then falling along the same bent leg toward the right trim. Extend the blue leg across the lower-right edge while keeping a broad pale space between that blue cuff and the existing outer skirt seam, equal in area to Image 1. At the far right it crosses in front of the hanging sleeve, leaving a shallow white margin above. Treat the red cuff as a narrow soft wrapping seam. Put a broad cool periwinkle highlight on the cuff face and a quieter rounded cobalt highlight under the cuff. Keep the exact original well-defined blue cloth and pose above this small region, no changes to badge, chain, print, upper art or page shape. Output the full tall page."
+    },
+    {
+      "name": "tide-rose-roundel-tapered-braid",
+      "base": "tide-roundel-dusty-rose",
+      "reference": "ref-07",
+      "attachments": [
+        "tide-roundel-dusty-rose.png"
+      ],
+      "editRegions": [
+        [
+          0.251,
+          0.334,
+          0.324,
+          0.108
+        ],
+        [
+          0.729,
+          0.423,
+          0.21,
+          0.124
+        ]
+      ],
+      "prompt": "Edit only the gold shoulder fringes on this finished original manga cover. In their exact existing silhouette, paint the long gold ends as tapered cords with narrow longitudinal ribbing and just a hint of paired diagonal relief, as if embroidered gold braid. Keep each end narrow, not bubbly. Below the curved top band use small irregular warm cream planes at the tips of the raised ridges, deep amber-orange in the narrow troughs, and soft ochre half tones between. Keep the same clean low edge of the shoulder trim, no expanded shapes. The left badge, lower-left publisher mark with its pale edging, opaque cobalt uniform, all gestures, crop, facial art, chain, masthead, every detail outside the two small gold regions, and whole cover stay exactly as shown."
+    },
+    {
+      "name": "tide-cuff-contact-shadow",
+      "base": "tide-roundel-shaped-cuff",
+      "reference": "ref-07",
+      "attachments": [
+        "tide-roundel-shaped-cuff.png"
+      ],
+      "editRegions": [
+        [
+          0.167,
+          0.833,
+          0.543,
+          0.147
+        ]
+      ],
+      "prompt": "Make a tiny localized cloth edit on the red-bordered blue cuff across the existing lower foreground leg in Image 1. Keep the cuff's original path and follow it with one narrow darker cobalt-violet contact shadow underneath. At the far right bend carry the same narrow red piping through the curved turn so the two blue cloth planes join cleanly and the cuff reads connected to the opaque garment. Keep the existing pale field above the cuff, the full leg silhouette, exact diagonal, sleeve, face, all lettering and entire art framing exactly where they are. Leave the gold, chain and badge intact. Return the full original cover at the same size."
+    },
+    {
+      "name": "tide-cuff-with-braid-and-rose",
+      "base": "tide-cuff-contact-shadow",
+      "reference": "ref-07",
+      "attachments": [
+        "tide-cuff-contact-shadow.png",
+        "tide-rose-roundel-tapered-braid.png"
+      ],
+      "editRegions": [
+        [
+          0,
+          0.228,
+          0.181,
+          0.103
+        ],
+        [
+          0.251,
+          0.334,
+          0.324,
+          0.108
+        ],
+        [
+          0.729,
+          0.423,
+          0.21,
+          0.124
+        ]
+      ],
+      "prompt": "Image 1 is the original finished Storm Scout Flare cover to edit. Keep its exact longer cobalt leg diagonal, red-edged folded lower cuff, sleeve and white gaps, hip glove, pose and closed smile, lower-left publisher and entire full-size tall frame. Retouch only the two gold shoulder fringes and the left volume disc. Image 2 is a treatment sample for those three details only. Repaint the existing shoulder slats as tapering sewn gold cords of slightly different lengths with a few stronger yellow highlights and deep honey-amber roots, keeping their exact shoulder positions and silhouette. Break the embroidery into loose groups of thinner cords and preserve the darker contact under their bases. Use the muted dusty rose circle, thin pale gold line and deep green-black ring with white serif '3' from Image 2. Retain Image 1's existing numerals and artwork everywhere else. Keep the red cuff, tail, leg and print in the identical exact arrangement. Return one complete tall cover."
+    },
+    {
+      "name": "tide-braided-single-cuff",
+      "base": "tide-cuff-with-braid-and-rose",
+      "reference": "ref-07",
+      "attachments": [
+        "tide-cuff-with-braid-and-rose.png"
+      ],
+      "editRegions": [
+        [
+          0.152,
+          0.825,
+          0.561,
+          0.158
+        ]
+      ],
+      "prompt": "Refine only the tiny curved cuff across the foreground blue garment on this original Storm Scout manga cover. Keep the same complete leg silhouette, pale panel above, and direction through the lower right trim. Draw the blue cuff as a flat single layer wrapped around the curved form, with a shallow pale periwinkle edge light and one narrow, continuous red binding along its top edge. Tone down the second red line on the lower side into deep cobalt occlusion. Keep the broadened blue plane continuous with the leg underneath. Give the cuff one angular forward turn near its right end. Preserve exactly the current badge, woven gold cords, crop, pose, background, lens and eye expression, all typography, every other drawing, and all garment coverage. Return the complete existing portrait canvas."
+    }
+  ]
+}
