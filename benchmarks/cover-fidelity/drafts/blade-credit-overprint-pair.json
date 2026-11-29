@@ -1,0 +1,41 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Retouch the left creator credits, issue seal and publisher imprint on the existing original Steel Warden manga cover.",
+  "focal": "The left printed creator credits align to a small crimson issue seal while the drawing and large masthead stay unchanged.",
+  "decisions": {
+    "moment": "Keep the same original adult warden moving across the upper blade and shield, with the same sword hands.",
+    "values": "Set black names and small labels on the blue foreground. Use a restrained ivory outline only to separate the names from the shadow forms.",
+    "light": "All white and cool-blue steel reflections and pink motion stay as in Image 1. The new printing sits flat on the existing paint.",
+    "space": "Maintain the exact 954 by 1648 artwork crop. Keep all edges, overlaps and lettering except the three printed groups. The two creator tiers occupy x 0–29% and y 46.9–61.5%. Set the issue disk directly beneath, centered near x 14% y 67%. Align the publisher along bottom left at y 97%, nearly flush to trim.",
+    "color": "Print black with a thin pale outline. Use deep crimson for the issue disk, a tightly spaced pale blue rim and a blue-black outer ring. Keep the original red publisher symbol.",
+    "material": "Ink has precisely separated black glyphs, two hairline rules and a narrow pale keyline. The outlined words do not erase the art beneath.",
+    "finish": "Set exactly 原作 and 城門企画, then 漫画 and 御影ハル, with larger names and smaller centered roles. Keep white 10 inside the circle and black tracked GATEWARD COMICS with the original red + mark at lower left."
+  },
+  "references": [
+    {
+      "id": "artwork",
+      "file": "../reference-inputs/blade-editorial-accents.png",
+      "role": "target",
+      "use": "Complete original art and print. Use it for all identity, anatomy, perspective, surfaces, colors, title and page crop."
+    },
+    {
+      "id": "proof",
+      "file": "../reference-inputs/blade-credit-overprint-proof.png",
+      "role": "layout",
+      "use": "Read only location, word weight, spacing, pale keylines, roundel proportions and plus position. Flat blue proof shapes describe where overprint may cross artwork. Leave the artwork in image 1 unchanged."
+    }
+  ],
+  "change": [
+    "Replace the previous two creator tiers with larger near-left black outlined names and compact ruled roles.",
+    "Set the crimson volume seal, thin icy rim and near-black keyline below the two tiers.",
+    "Reprint the lower-left publisher with tracked black interior letters edged in pale white, followed by the original red mark."
+  ],
+  "preserve": [
+    "Original cover art, full-frame crop, large Latin flare masthead, Japanese title line, drawn hair and figure, sword guard and silver blades, shield and garment.",
+    "Existing creator spelling, publisher text, issue numeral and original exact cover colors outside the print groups."
+  ]
+}

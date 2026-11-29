@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **84.8/100** for style, with a range of **81–87/100**. Illustration scores range from 90 to 94 and manga-cover type from 92 to 96. Storm Scout uses the softer face and glove repaint. It won both direct comparisons against the outgoing cover. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **84.6/100** for style, with a range of **81–87/100**. Illustration scores range from 90 to 92 and manga-cover type from 92 to 96. Steel Warden uses the larger creator credits and darker blade spine. It won all three direct comparisons against the outgoing cover. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -363,6 +363,14 @@ The wider imprint won three direct comparisons against the outgoing shortlist co
 The one-pass color redraw scored 73 for style. The color passes over new grayscale drawing scored 79–81 on their first comparisons, with illustration at 91–94. The incoming cover scored 85 in each of the two color comparisons. The grayscale approach kept the 940 × 1673 output and had a nearby strong transition for 97.3–99.7% of strong ink edges in the sampled sleeve, glove and foreground leg crops. Reviewers still identified matte cloth, pointed gold fringe and different hair color. Restoring green hair and a red-edged facing reached 79 and 83 for style in two comparisons. [Exact prompts](tide-line-mass-experiments.json) · [Color pass draft](drafts/tide-line-mass-color.json) · [Edge measurements](tide-line-mass-measurements.json)
 
 The direct repaint of the incoming cover grouped the bright cheek and glove marks into softer pink and lavender planes. It scored 81 to 77 and 81 to 75 in two matched blind reviews. Both gave it 90 for illustration and at least 93 for cover type. Its first review is recorded in the shortlist. The broader repaint that also adjusted the gold scored 80 and 79 for style. The selected repaint held the existing canvas and changed 3.06% of sampled pixels outside the planned rectangles. The cool outer sleeve band, compact credit stack and larger white opening beside the far sleeve still differ from the source. The ledger contains 318 generated studies and 417 blind rechecks. [Paired comparison report](tide-line-mass-paired.json) · [Trial ledger](trials.json)
+
+## Steel Warden masthead, overprinted credits and steel spine
+
+Enlarging the masthead on the incoming cover moved the dark pixel share in the top 28% of the page from 11.2% to 23.6%. The corresponding source share was 28.6%. The edit scored 80 for style against 72 for its target and 84 for the earlier editorial variant. Its isolated title change left the smaller credits and unaccented publisher imprint in place. [Exact prompts](blade-overprint-and-spine-experiments.json) · [Measurements](blade-overprint-and-spine-measurements.json)
+
+The credit-only comparison used the same compiled prompt with an optional authored proof that showed black lettering, an ivory outline and wider publisher spacing. The proof version scored 78 for style against 76 with the target alone. Both widened the aspect ratio by 7.38% and received 89 for illustration. The separate tall prose edit scored 80 with 89 for illustration. The outcomes reflect one sample per condition. [Print proof](drafts/blade-credit-overprint-proof.json) · [Compiled draft](drafts/blade-credit-overprint-pair.json)
+
+The combined credit and dark blade-spine edit held its original canvas and changed 1.43% of sampled pixels outside the planned rectangles. Its five style reviews ranged from 79 to 86. It beat the outgoing cover 85 to 73, 79 to 67, and 82 to 70. The shortlist records its median style review at 82 with illustration at 91 and cover type at 96. Follow-ups with simplified armor, a higher face, a darker cheek contour and a warmer bevel produced mixed illustration scores. The broad pale armor and soft blade reflections remain distinct from the source. The ledger contains 328 generated studies and 434 blind rechecks. [Paired comparison report](blade-overprint-and-spine-paired.json) · [Trial ledger](trials.json)
 
 ## Run the benchmark
 

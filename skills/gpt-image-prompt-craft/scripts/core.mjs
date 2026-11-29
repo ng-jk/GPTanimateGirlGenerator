@@ -137,6 +137,16 @@ export function lint(draft) {
           error('layout', prefix + '.guide.' + scale, 'Text guide ' + scale + ' must be between 0.5 and 4.');
         }
       }
+      const tracking = guide?.tracking;
+      if (tracking !== undefined && (layer.kind !== 'text' || !Number.isFinite(tracking) || tracking < -.25 || tracking > .5)) {
+        error('layout', prefix + '.guide.tracking', 'Text guide tracking must be between -0.25 and 0.5 em.');
+      }
+      const outline = guide?.outline;
+      if (outline !== undefined && (layer.kind !== 'text' || !outline || typeof outline !== 'object' || isList(outline) ||
+          typeof outline.color !== 'string' || !hexPattern.test(outline.color) ||
+          !Number.isFinite(outline.width) || outline.width <= 0 || outline.width > .25)) {
+        error('layout', prefix + '.guide.outline', 'A text outline needs a six-digit color and width above 0 and at most 0.25 em.');
+      }
     }
   }
 

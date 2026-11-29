@@ -634,3 +634,54 @@ test('lettering guides expand around the alignment anchor and clip at the region
     assert.ok(errors.includes('layout.0.guide.' + field));
   }
 });
+
+test('placement proof shows measured letter spacing and a readable outline', async (t) => {
+  const folder = await directory(t);
+  const path = join(folder, 'ink.json');
+  const draft = await load(example('placement-cover'));
+  draft.canvas = { width: 480, height: 400 };
+  const print = {
+    id: 'imprint', kind: 'text', text: 'EDIT', z: 1,
+    box: [.1, .3, .8, .16], description: 'Publisher imprint.',
+    guide: { fill: '#121212', font: 'sans-serif', bold: true },
+  };
+  draft.layout = [print];
+
+  const render = async (name) => {
+    const output = join(folder, name);
+    await writeFile(path, JSON.stringify(draft));
+    const result = cli('plate', path, '--out', output);
+    assert.equal(result.status, 0, result.stderr);
+    const { data, info: { width, height, channels } } = await sharp(output).raw().toBuffer({ resolveWithObject: true });
+    let left = width;
+    let right = -1;
+    let outlinePixels = 0;
+    for (let y = 0; y < height; y++) {
+      for (let x = 0; x < width; x++) {
+        const offset = (y * width + x) * channels;
+        const [r, g, b] = data.subarray(offset, offset + 3);
+        if (r < 42 && g < 42 && b < 42) {
+          left = Math.min(left, x);
+          right = Math.max(right, x);
+        }
+        if (g >= 112 && g > r + 55 && g > b + 55) outlinePixels++;
+      }
+    }
+    return { width: right - left, midpoint: (left + right) / 2, outlinePixels };
+  };
+
+  const normal = await render('normal.png');
+  print.guide.tracking = .18;
+  const tracked = await render('tracked.png');
+  assert.ok(tracked.width > normal.width + 10);
+  assert.ok(Math.abs(tracked.midpoint - normal.midpoint) <= 4);
+  print.guide.outline = { color: '#23B34E', width: .12 };
+  const outlined = await render('outlined.png');
+  assert.ok(outlined.outlinePixels > 50);
+  assert.ok(Math.abs(outlined.width - tracked.width) <= 2);
+  assert.equal(normal.outlinePixels, 0);
+
+  print.guide.tracking = .8;
+  print.guide.outline = { color: 'white', width: 0 };
+  assert.deepEqual(lint(draft).map(({ path }) => path), ['layout.0.guide.tracking', 'layout.0.guide.outline']);
+});

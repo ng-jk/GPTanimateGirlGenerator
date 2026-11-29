@@ -502,7 +502,12 @@ function layoutDimensions(canvas) {
 
 function drawLettering(layer, p, color) {
   const lines = layer.text.split(/\r?\n/);
-  const measurement = Math.max(1, ...lines.map((line) => [...line].reduce((width, ch) => width + (/[^\x00-\x7f]/.test(ch) ? 1 : .66), 0)));
+  const tracking = layer.guide?.tracking ?? 0;
+  const measurement = Math.max(1, ...lines.map((line) => {
+    const characters = [...line];
+    const glyphWidth = characters.reduce((width, ch) => width + (/[^\x00-\x7f]/.test(ch) ? 1 : .66), 0);
+    return glyphWidth + Math.max(0, characters.length - 1) * tracking;
+  }));
   const size = Math.max(1, Math.min((p.width - 8) / measurement, p.height / (lines.length * 1.24 + .32)));
   const alignment = layer.align ?? 'center';
   const anchor = { left: 'start', center: 'middle', right: 'end' }[alignment];
@@ -512,12 +517,16 @@ function drawLettering(layer, p, color) {
   const widthScale = layer.guide?.widthScale ?? 1;
   const heightScale = layer.guide?.heightScale ?? 1;
   const weight = layer.guide?.bold ? ' font-weight="bold"' : '';
+  const spacing = tracking === 0 ? '' : ' letter-spacing="' + tracking * size + '"';
+  const outline = layer.guide?.outline;
+  const stroke = outline ? ' stroke="' + outline.color + '" stroke-width="' + outline.width * size +
+    '" stroke-linejoin="round" paint-order="stroke fill"' : '';
   return lines.map((line, row) => {
     const y = baseline + row * size * 1.24;
     const transform = widthScale === 1 && heightScale === 1 ? '' : ' transform="translate(' + left + ',' + y +
       ') scale(' + widthScale + ',' + heightScale + ') translate(' + -left + ',' + -y + ')"';
     return '<text x="' + left + '" y="' + y + '" text-anchor="' + anchor + '" font-family="' + font +
-      '" font-size="' + size + '" fill="' + color + '"' + weight + transform + '>' + escapeXml(line) + '</text>';
+      '" font-size="' + size + '" fill="' + color + '"' + weight + spacing + stroke + transform + '>' + escapeXml(line) + '</text>';
   }).join('');
 }
 

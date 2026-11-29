@@ -31,6 +31,8 @@ Use a proof when oversized type needs to crop or interleave with a subject, or w
 
 For a single word that intentionally runs through the page trim, give its text region the full page width and set `guide.widthScale` above 1. The preview stretches the line horizontally around its alignment anchor. Use `guide.heightScale` to change glyph height around the baseline. The region clips any overhang. Inspect the crop and describe the amount of bleed in the prompt. Set `guide.font` to `sans-serif` for a publisher imprint or use the default serif for a masthead. Set `guide.bold` for heavier ink.
 
+Set `guide.tracking` in em to show a tighter or more open letter spacing, from −0.25 to 0.5. Use `guide.outline` with a six-digit `color` and `width` in em, greater than zero and at most 0.25, to show a light keyline around dark text over artwork. Add the same visual instruction to the draft's text region description when generating the cover. These settings control the local proof. GPT Image reads the proof as an attachment.
+
 Inspect the entire cover after moving the text. For on-art credits, check that the original copy was removed, each rule groups the right lines, and any pale halo is thin enough to reveal the fabric under it. Use the prose control to check whether the proof pushed the model toward its placeholder font or excessive backing.
 
 ```shell
