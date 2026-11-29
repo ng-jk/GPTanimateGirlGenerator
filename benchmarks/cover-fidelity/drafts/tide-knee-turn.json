@@ -1,0 +1,128 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 940,
+    "height": 1673
+  },
+  "brief": "Repaint only the highlight and adjacent shadow across one existing blue knee at the lower right of the original FLARE issue 3 cover.",
+  "focal": "A soft cobalt middle plane bends around the near knee and ends in one short dark crease below the existing red edge.",
+  "decisions": {
+    "moment": "The original adult tide officer, gesture, chain, bent knee and sleeve overlap stay in place.",
+    "values": "Keep the lower-right boot recognizably dark blue. Lift a short section around the existing cool rim into a medium cobalt plane. Keep the rounded thigh front pale and all values outside the boot.",
+    "light": "Replace the continuous narrow electric edge on the forward side with one relatively broad soft blue highlight, tapered into a subtle cyan tip. Finish the plane against one uneven deep-blue crease at the knee.",
+    "space": "Return the entire original 940 by 1673 crop at exactly the same page edges. Change only blue paint on the boot in the lower right, in the area x 47–99 percent and y 87–99 percent. Keep the contour, red cuff, leg shape and overlap with the far sleeve in the same pixels.",
+    "color": "Indigo, dark cobalt, middle ultramarine and restrained blue-green on the small brightest edge. Retain existing red piping, the warmer skin plane and surrounding white paper.",
+    "material": "One broad painted satin turn with a gently diffused outer edge and one firm boundary where the fold falls into shadow. Reduce thin gloss streaks. Preserve the original boot drawing.",
+    "finish": "One finished full cover with the complete original drawing and typography surrounding this local repaint. Match the edge quality to the existing illustration and keep the issue badge and imprint readable."
+  },
+  "references": [
+    {
+      "id": "art",
+      "role": "target",
+      "file": "../reference-inputs/tide-layout-first-raised-knee.png",
+      "use": "The original generated illustration, exact canvas and all style and design outside the blue knee edit."
+    },
+    {
+      "id": "crease-guide",
+      "role": "layout",
+      "file": "../placements/tide-knee-turn.png",
+      "use": "Low flat shape guide holding the blue painted plane and crease positions in the full-page coordinate system. Transfer the middle of the light plane and the short dark stop onto the existing knee only."
+    },
+    {
+      "id": "cloth-source",
+      "role": "finish",
+      "file": "../reference-inputs/tide-source-knee-light.png",
+      "use": "Reference for the width and edge transitions of the blue painted knee reflection. Keep the original figure, red piping and precise crop from the first image."
+    }
+  ],
+  "change": [
+    "Widen one portion of the existing cyan line into a softer cobalt reflection and give the plane a short dark fold at its end."
+  ],
+  "preserve": [
+    "The original leg and boot outline, red cuff, far sleeve overlap, matched blue hues, chain, face, title, credits, badge, imprint and all four trim edges."
+  ],
+  "layout": [
+    {
+      "id": "kneecap-anchor",
+      "kind": "object",
+      "box": [
+        0.478,
+        0.873,
+        0.522,
+        0.127
+      ],
+      "z": 0,
+      "description": "Existing blue knee and lower-right canvas trim.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#213c86",
+        "points": [
+          [0, 0.91],
+          [0.18, 0.62],
+          [0.36, 0.28],
+          [0.63, 0.06],
+          [0.86, 0],
+          [1, 0.21],
+          [1, 1],
+          [0, 1]
+        ]
+      }
+    },
+    {
+      "id": "wide-blue-turn",
+      "kind": "object",
+      "box": [
+        0.518,
+        0.899,
+        0.391,
+        0.081
+      ],
+      "z": 1,
+      "description": "Short mid-blue plane that bends over the existing knee.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#4e80c3",
+        "points": [
+          [0, 0.84],
+          [0.19, 0.59],
+          [0.38, 0.29],
+          [0.58, 0.07],
+          [0.77, 0],
+          [1, 0.21],
+          [0.83, 0.29],
+          [0.66, 0.43],
+          [0.52, 0.59],
+          [0.41, 0.61],
+          [0.15, 1]
+        ]
+      }
+    },
+    {
+      "id": "dark-stop",
+      "kind": "object",
+      "box": [
+        0.739,
+        0.924,
+        0.201,
+        0.042
+      ],
+      "z": 2,
+      "description": "Short dark crease below the end of the blue light.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#24477e",
+        "points": [
+          [0, 0.78],
+          [0.29, 0.51],
+          [0.51, 0.21],
+          [0.81, 0],
+          [1, 0.07],
+          [0.88, 0.44],
+          [0.66, 0.52],
+          [0.35, 0.78],
+          [0.18, 1]
+        ]
+      }
+    }
+  ]
+}

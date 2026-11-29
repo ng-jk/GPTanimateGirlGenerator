@@ -396,6 +396,14 @@ Profile Runner's full-reference redraw scored 82 for style against 79 for the pr
 
 Tide's full-reference redraw scored 77 and 83 in two comparisons. Reviewers noted angular shadows on the blue cloth. Raising the foreground knee on the previous cover kept its 940 × 1673 canvas, narrowed the white opening beside the far sleeve and won 81 to 77 and 85 to 82. The cyan rim and glossy blue fabric remain more pronounced than in the reference. The shortlist uses the lower of the two qualifying matched scores for each replacement. The ledger contains 358 full-cover studies and 467 blind rechecks. [Matched comparisons](two-cover-layout-first-paired.json) · [Canvas and detail measurements](two-cover-layout-first-measurements.json)
 
+## Profile Runner sleeve creases and Tide knee light
+
+Both draft comparisons held the same text decisions and varied the extra attachment. One version kept just the existing cover, one added an authored shape guide, and one added a local reference crop. A brief direct edit and a follow-up completed each five-image sequence. The built-in GPT Image tool returned the whole page in all cases. One render represents each condition. [Profile Runner draft](drafts/profile-crease-direction.json) · [Tide draft](drafts/tide-knee-turn.json) · [Exact prompts and attachment order](local-blue-finish-experiments.json)
+
+Profile Runner's crop-assisted repaint won 84 to 78 and 86 to 81 over the previous cover. Reviewers preferred the short, irregular teal crease lights. They still saw an isolated far-elbow flash and a dark band between that flash and the cuff. The winning cover widened the aspect ratio by 4.29% and kept the book cropped at the right edge. The follow-up softened its own starting image with 2.28% of sampled pixels outside the edit rectangle crossing the color-change threshold. It scored 82 in the same comparison as the winning repaint's 86.
+
+Tide's crop-assisted repaint won 81 to 75 and 85 to 82. Its broad blue knee reflection was closer, with an overly crisp dark crescent. The winning cover widened by 8.92%. The brief direct edit kept 940 × 1673 and changed 0.69% of sampled pixels above the threshold outside the planned region. It lost 81 to 84 in its first comparison. Both crop-assisted repaints entered the shortlist using the lower of their qualifying paired scores. The ledger contains 368 full-cover studies and 479 blind rechecks. [Blind comparisons](local-blue-finish-paired.json) · [Canvas and drift evidence](local-blue-finish-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

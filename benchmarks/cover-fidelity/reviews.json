@@ -94,13 +94,13 @@
       "sha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32"
     },
     {
-      "candidate": "profile-layout-first-face-crop.png",
+      "candidate": "profile-crease-direction-swatch.png",
       "origin": "generated-retouch",
-      "variant": "face simplification with a local paint reference",
+      "variant": "compiled repaint with a source paint crop",
       "references": [
         "ref-15"
       ],
-      "reviewer": "independent blind visual reviewer, round 39 profile face crop",
+      "reviewer": "independent blind visual reviewer, round 40 profile finishes",
       "method": "independent-visual",
       "scales": {
         "thumbnail": true,
@@ -108,36 +108,36 @@
       },
       "axes": {
         "layout": {
-          "score": 18,
-          "evidence": "The S curve and placement align, with a shallower black masthead."
+          "score": 17,
+          "evidence": "The main hierarchy is preserved, with wider lower framing and shallow title."
         },
         "values": {
-          "score": 16,
-          "evidence": "A pale face and shaded pink edge are close, with darker blue cloth."
+          "score": 17,
+          "evidence": "Short bright blue marks lift the shoulders, elbow and wrist."
         },
         "drawing": {
-          "score": 17,
-          "evidence": "The wide outlined eye, cheek lock and small mouth fit, with broader glove fingers."
+          "score": 16,
+          "evidence": "Eyes and hair layers fit, with broader groups of strands."
         },
         "material": {
-          "score": 14,
-          "evidence": "Flat facial color is closer, while the hair and coat retain broad gloss."
+          "score": 17,
+          "evidence": "Angular broken reflections are close, with small intense cyan flashes."
         },
         "typography": {
-          "score": 16,
-          "evidence": "A large Didone serif and red topper stay close, with long rules and simpler badge."
+          "score": 17,
+          "evidence": "Serif and black-red rhythm are close, with a more inset masthead."
         }
       },
       "quality": {
-        "score": 91,
+        "score": 92,
         "evidence": "Independent visual assessment of the complete cover and three details."
       },
       "type": {
         "score": 96,
         "evidence": "Independent visual assessment of the manga cover format."
       },
-      "nextCorrection": "Repaint the navy sleeve with smaller edged cobalt and teal shapes.",
-      "sha256": "3aef76965415ddc933b3766c145eb3314ef4d36fb8078c191d47805abda28da8"
+      "nextCorrection": "Spread rear sleeve flashes into a softer irregular teal band.",
+      "sha256": "5063a23a1d2440a4dd7366c28cfe2db1e8875d4a96c9207e06f5bc5c0a086266"
     },
     {
       "candidate": "reach-curved-coarse-hair-masses.png",
@@ -417,13 +417,13 @@
       "sha256": "4a9f567b7a7a567e4cd1fe573a5b71956f02eefe98f4ce1ccde4ca66347ae3f9"
     },
     {
-      "candidate": "tide-layout-first-raised-knee.png",
+      "candidate": "tide-knee-turn-swatch.png",
       "origin": "generated-retouch",
-      "variant": "raised knee and boot retouch",
+      "variant": "compiled repaint with a source paint crop",
       "references": [
         "ref-07"
       ],
-      "reviewer": "independent blind visual reviewer, round 39 tide knee",
+      "reviewer": "independent blind visual reviewer, round 40 tide finishes",
       "method": "independent-visual",
       "scales": {
         "thumbnail": true,
@@ -432,23 +432,23 @@
       "axes": {
         "layout": {
           "score": 17,
-          "evidence": "The knee crosses the descending arm and fills the right edge, with a broader lower band."
+          "evidence": "The title overlap and hook of the knee are close, with more foreground blue."
         },
         "values": {
           "score": 16,
-          "evidence": "Cyan light and pale thigh against navy align; deeper blues and paler shadows differ."
+          "evidence": "A pale blue crest and dark outer fold approach the reference's grouping."
         },
         "drawing": {
           "score": 16,
-          "evidence": "The cuff and thigh read cleanly, with a more regular curve and fewer seam marks."
+          "evidence": "A short crescent reads as a bent knee, with harder fringe and lashes."
         },
         "material": {
           "score": 15,
-          "evidence": "Narrow glossy streaks are harder than the source's painted planes."
+          "evidence": "A broad cloth sheen is closer, with a dark recessed crease and higher chroma."
         },
         "typography": {
           "score": 17,
-          "evidence": "The typography hierarchy aligns, with bright red and a reversed footer."
+          "evidence": "Prominent serif, badge and credits align despite stronger rules and footer."
         }
       },
       "quality": {
@@ -456,11 +456,11 @@
         "evidence": "Independent visual assessment of the complete cover and three details."
       },
       "type": {
-        "score": 97,
+        "score": 94,
         "evidence": "Independent visual assessment of the manga cover format."
       },
-      "nextCorrection": "Widen the cyan rim into a blue turning plane that fades into a knee crease.",
-      "sha256": "81d3cf0a242139b30cbd8afd1414ba5aef9edce27c576523b3bb97503e471512"
+      "nextCorrection": "Soften and shorten the dark crease at the outer knee.",
+      "sha256": "5ac058c0ec5d3e9d7bc7a567e2a06969e813fd4e028b1ed0a08420e10aba0d3c"
     }
   ],
   "originPolicy": "new-artwork"

@@ -1,0 +1,1467 @@
+{
+  "method": "Aligned drift and edge overlap are reported only within 2% aspect ratio. The edit rectangles include the surrounding part of each claimed edit. Color, line and page changes within them still need visual assessment.",
+  "lanes": {
+    "profile": {
+      "reference": "ref-15",
+      "control": "profile-layout-first-face-crop.png",
+      "editRegions": [
+        [
+          0.211,
+          0.272,
+          0.455,
+          0.505
+        ],
+        [
+          0.67,
+          0.422,
+          0.231,
+          0.402
+        ]
+      ],
+      "renders": [
+        {
+          "candidate": "profile-layout-first-face-crop.png",
+          "canvas": {
+            "width": 982,
+            "height": 1602
+          },
+          "aspectChangePercent": 0,
+          "target": "profile-layout-first-face-crop.png",
+          "targetAspectChangePercent": 0,
+          "targetEditRegions": [
+            [
+              0.211,
+              0.272,
+              0.455,
+              0.505
+            ],
+            [
+              0.67,
+              0.422,
+              0.231,
+              0.402
+            ]
+          ],
+          "drift": null,
+          "protectedHeadAndTitleEdges": null,
+          "sourceComparison": [
+            {
+              "label": "Near sleeve and intact stripe",
+              "features": {
+                "meanLuma": {
+                  "render": 0.502,
+                  "source": 0.4713,
+                  "difference": 0.0307
+                },
+                "brightShare": {
+                  "render": 0.2659,
+                  "source": 0.2385,
+                  "difference": 0.0274
+                },
+                "meanSaturation": {
+                  "render": 0.3866,
+                  "source": 0.4618,
+                  "difference": -0.0752
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.0334,
+                  "source": 0.1103,
+                  "difference": -0.0769
+                },
+                "strongEdgeShare": {
+                  "render": 0.043,
+                  "source": 0.049,
+                  "difference": -0.006
+                }
+              }
+            },
+            {
+              "label": "Far sleeve turn and lower cuff",
+              "features": {
+                "meanLuma": {
+                  "render": 0.6361,
+                  "source": 0.7308,
+                  "difference": -0.0947
+                },
+                "brightShare": {
+                  "render": 0.4984,
+                  "source": 0.6067,
+                  "difference": -0.1083
+                },
+                "meanSaturation": {
+                  "render": 0.2678,
+                  "source": 0.2245,
+                  "difference": 0.0433
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.0197,
+                  "source": 0.0609,
+                  "difference": -0.0412
+                },
+                "strongEdgeShare": {
+                  "render": 0.0351,
+                  "source": 0.0389,
+                  "difference": -0.0038
+                }
+              }
+            },
+            {
+              "label": "Protected head and title",
+              "features": {
+                "meanLuma": {
+                  "render": 0.58,
+                  "source": 0.5718,
+                  "difference": 0.0082
+                },
+                "brightShare": {
+                  "render": 0.4548,
+                  "source": 0.4475,
+                  "difference": 0.0073
+                },
+                "meanSaturation": {
+                  "render": 0.2183,
+                  "source": 0.1444,
+                  "difference": 0.0739
+                },
+                "meanBlueMinusRed": {
+                  "render": -0.0621,
+                  "source": -0.0256,
+                  "difference": -0.0365
+                },
+                "strongEdgeShare": {
+                  "render": 0.1035,
+                  "source": 0.0935,
+                  "difference": 0.01
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "profile-crease-direction-short.png",
+          "canvas": {
+            "width": 1003,
+            "height": 1569
+          },
+          "aspectChangePercent": 4.29,
+          "target": "profile-layout-first-face-crop.png",
+          "targetAspectChangePercent": 4.29,
+          "targetEditRegions": [
+            [
+              0.211,
+              0.272,
+              0.455,
+              0.505
+            ],
+            [
+              0.67,
+              0.422,
+              0.231,
+              0.402
+            ]
+          ],
+          "drift": null,
+          "protectedHeadAndTitleEdges": null,
+          "sourceComparison": [
+            {
+              "label": "Near sleeve and intact stripe",
+              "features": {
+                "meanLuma": {
+                  "render": 0.4957,
+                  "source": 0.4713,
+                  "difference": 0.0244
+                },
+                "brightShare": {
+                  "render": 0.2851,
+                  "source": 0.2385,
+                  "difference": 0.0466
+                },
+                "meanSaturation": {
+                  "render": 0.4275,
+                  "source": 0.4618,
+                  "difference": -0.0343
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.0333,
+                  "source": 0.1103,
+                  "difference": -0.077
+                },
+                "strongEdgeShare": {
+                  "render": 0.0415,
+                  "source": 0.049,
+                  "difference": -0.0075
+                }
+              }
+            },
+            {
+              "label": "Far sleeve turn and lower cuff",
+              "features": {
+                "meanLuma": {
+                  "render": 0.6582,
+                  "source": 0.7308,
+                  "difference": -0.0726
+                },
+                "brightShare": {
+                  "render": 0.5375,
+                  "source": 0.6067,
+                  "difference": -0.0692
+                },
+                "meanSaturation": {
+                  "render": 0.2761,
+                  "source": 0.2245,
+                  "difference": 0.0516
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.0192,
+                  "source": 0.0609,
+                  "difference": -0.0417
+                },
+                "strongEdgeShare": {
+                  "render": 0.0352,
+                  "source": 0.0389,
+                  "difference": -0.0037
+                }
+              }
+            },
+            {
+              "label": "Protected head and title",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5896,
+                  "source": 0.5718,
+                  "difference": 0.0178
+                },
+                "brightShare": {
+                  "render": 0.4708,
+                  "source": 0.4475,
+                  "difference": 0.0233
+                },
+                "meanSaturation": {
+                  "render": 0.2185,
+                  "source": 0.1444,
+                  "difference": 0.0741
+                },
+                "meanBlueMinusRed": {
+                  "render": -0.0637,
+                  "source": -0.0256,
+                  "difference": -0.0381
+                },
+                "strongEdgeShare": {
+                  "render": 0.0993,
+                  "source": 0.0935,
+                  "difference": 0.0058
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "profile-crease-direction-no-guide.png",
+          "canvas": {
+            "width": 1003,
+            "height": 1568
+          },
+          "aspectChangePercent": 4.35,
+          "target": "profile-layout-first-face-crop.png",
+          "targetAspectChangePercent": 4.35,
+          "targetEditRegions": [
+            [
+              0.211,
+              0.272,
+              0.455,
+              0.505
+            ],
+            [
+              0.67,
+              0.422,
+              0.231,
+              0.402
+            ]
+          ],
+          "drift": null,
+          "protectedHeadAndTitleEdges": null,
+          "sourceComparison": [
+            {
+              "label": "Near sleeve and intact stripe",
+              "features": {
+                "meanLuma": {
+                  "render": 0.489,
+                  "source": 0.4713,
+                  "difference": 0.0177
+                },
+                "brightShare": {
+                  "render": 0.278,
+                  "source": 0.2385,
+                  "difference": 0.0395
+                },
+                "meanSaturation": {
+                  "render": 0.4492,
+                  "source": 0.4618,
+                  "difference": -0.0126
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.0363,
+                  "source": 0.1103,
+                  "difference": -0.074
+                },
+                "strongEdgeShare": {
+                  "render": 0.0387,
+                  "source": 0.049,
+                  "difference": -0.0103
+                }
+              }
+            },
+            {
+              "label": "Far sleeve turn and lower cuff",
+              "features": {
+                "meanLuma": {
+                  "render": 0.648,
+                  "source": 0.7308,
+                  "difference": -0.0828
+                },
+                "brightShare": {
+                  "render": 0.5278,
+                  "source": 0.6067,
+                  "difference": -0.0789
+                },
+                "meanSaturation": {
+                  "render": 0.2955,
+                  "source": 0.2245,
+                  "difference": 0.071
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.0228,
+                  "source": 0.0609,
+                  "difference": -0.0381
+                },
+                "strongEdgeShare": {
+                  "render": 0.0331,
+                  "source": 0.0389,
+                  "difference": -0.0058
+                }
+              }
+            },
+            {
+              "label": "Protected head and title",
+              "features": {
+                "meanLuma": {
+                  "render": 0.592,
+                  "source": 0.5718,
+                  "difference": 0.0202
+                },
+                "brightShare": {
+                  "render": 0.4766,
+                  "source": 0.4475,
+                  "difference": 0.0291
+                },
+                "meanSaturation": {
+                  "render": 0.2135,
+                  "source": 0.1444,
+                  "difference": 0.0691
+                },
+                "meanBlueMinusRed": {
+                  "render": -0.0597,
+                  "source": -0.0256,
+                  "difference": -0.0341
+                },
+                "strongEdgeShare": {
+                  "render": 0.0992,
+                  "source": 0.0935,
+                  "difference": 0.0057
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "profile-crease-direction-plate.png",
+          "canvas": {
+            "width": 1003,
+            "height": 1569
+          },
+          "aspectChangePercent": 4.29,
+          "target": "profile-layout-first-face-crop.png",
+          "targetAspectChangePercent": 4.29,
+          "targetEditRegions": [
+            [
+              0.211,
+              0.272,
+              0.455,
+              0.505
+            ],
+            [
+              0.67,
+              0.422,
+              0.231,
+              0.402
+            ]
+          ],
+          "drift": null,
+          "protectedHeadAndTitleEdges": null,
+          "sourceComparison": [
+            {
+              "label": "Near sleeve and intact stripe",
+              "features": {
+                "meanLuma": {
+                  "render": 0.4928,
+                  "source": 0.4713,
+                  "difference": 0.0215
+                },
+                "brightShare": {
+                  "render": 0.2826,
+                  "source": 0.2385,
+                  "difference": 0.0441
+                },
+                "meanSaturation": {
+                  "render": 0.4257,
+                  "source": 0.4618,
+                  "difference": -0.0361
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.0243,
+                  "source": 0.1103,
+                  "difference": -0.086
+                },
+                "strongEdgeShare": {
+                  "render": 0.0395,
+                  "source": 0.049,
+                  "difference": -0.0095
+                }
+              }
+            },
+            {
+              "label": "Far sleeve turn and lower cuff",
+              "features": {
+                "meanLuma": {
+                  "render": 0.6435,
+                  "source": 0.7308,
+                  "difference": -0.0873
+                },
+                "brightShare": {
+                  "render": 0.5155,
+                  "source": 0.6067,
+                  "difference": -0.0912
+                },
+                "meanSaturation": {
+                  "render": 0.2848,
+                  "source": 0.2245,
+                  "difference": 0.0603
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.0151,
+                  "source": 0.0609,
+                  "difference": -0.0458
+                },
+                "strongEdgeShare": {
+                  "render": 0.0343,
+                  "source": 0.0389,
+                  "difference": -0.0046
+                }
+              }
+            },
+            {
+              "label": "Protected head and title",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5863,
+                  "source": 0.5718,
+                  "difference": 0.0145
+                },
+                "brightShare": {
+                  "render": 0.4682,
+                  "source": 0.4475,
+                  "difference": 0.0207
+                },
+                "meanSaturation": {
+                  "render": 0.2119,
+                  "source": 0.1444,
+                  "difference": 0.0675
+                },
+                "meanBlueMinusRed": {
+                  "render": -0.0672,
+                  "source": -0.0256,
+                  "difference": -0.0416
+                },
+                "strongEdgeShare": {
+                  "render": 0.1019,
+                  "source": 0.0935,
+                  "difference": 0.0084
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "profile-crease-direction-swatch.png",
+          "canvas": {
+            "width": 1003,
+            "height": 1569
+          },
+          "aspectChangePercent": 4.29,
+          "target": "profile-layout-first-face-crop.png",
+          "targetAspectChangePercent": 4.29,
+          "targetEditRegions": [
+            [
+              0.211,
+              0.272,
+              0.455,
+              0.505
+            ],
+            [
+              0.67,
+              0.422,
+              0.231,
+              0.402
+            ]
+          ],
+          "drift": null,
+          "protectedHeadAndTitleEdges": null,
+          "sourceComparison": [
+            {
+              "label": "Near sleeve and intact stripe",
+              "features": {
+                "meanLuma": {
+                  "render": 0.4916,
+                  "source": 0.4713,
+                  "difference": 0.0203
+                },
+                "brightShare": {
+                  "render": 0.3247,
+                  "source": 0.2385,
+                  "difference": 0.0862
+                },
+                "meanSaturation": {
+                  "render": 0.4187,
+                  "source": 0.4618,
+                  "difference": -0.0431
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.0291,
+                  "source": 0.1103,
+                  "difference": -0.0812
+                },
+                "strongEdgeShare": {
+                  "render": 0.0404,
+                  "source": 0.049,
+                  "difference": -0.0086
+                }
+              }
+            },
+            {
+              "label": "Far sleeve turn and lower cuff",
+              "features": {
+                "meanLuma": {
+                  "render": 0.6249,
+                  "source": 0.7308,
+                  "difference": -0.1059
+                },
+                "brightShare": {
+                  "render": 0.4904,
+                  "source": 0.6067,
+                  "difference": -0.1163
+                },
+                "meanSaturation": {
+                  "render": 0.2973,
+                  "source": 0.2245,
+                  "difference": 0.0728
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.0202,
+                  "source": 0.0609,
+                  "difference": -0.0407
+                },
+                "strongEdgeShare": {
+                  "render": 0.0336,
+                  "source": 0.0389,
+                  "difference": -0.0053
+                }
+              }
+            },
+            {
+              "label": "Protected head and title",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5838,
+                  "source": 0.5718,
+                  "difference": 0.012
+                },
+                "brightShare": {
+                  "render": 0.4619,
+                  "source": 0.4475,
+                  "difference": 0.0144
+                },
+                "meanSaturation": {
+                  "render": 0.2088,
+                  "source": 0.1444,
+                  "difference": 0.0644
+                },
+                "meanBlueMinusRed": {
+                  "render": -0.0648,
+                  "source": -0.0256,
+                  "difference": -0.0392
+                },
+                "strongEdgeShare": {
+                  "render": 0.1033,
+                  "source": 0.0935,
+                  "difference": 0.0098
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "profile-crease-direction-forearm-glaze.png",
+          "canvas": {
+            "width": 1003,
+            "height": 1568
+          },
+          "aspectChangePercent": 4.35,
+          "target": "profile-crease-direction-short.png",
+          "targetAspectChangePercent": 0.06,
+          "targetEditRegions": [
+            [
+              0.646,
+              0.446,
+              0.256,
+              0.373
+            ]
+          ],
+          "drift": {
+            "sample": {
+              "width": 409,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edited": {
+              "pixels": 25200,
+              "meanChannelDelta": 0.0244,
+              "changedShare": 0.098
+            },
+            "protected": {
+              "pixels": 236560,
+              "meanChannelDelta": 0.0123,
+              "changedShare": 0.0228
+            }
+          },
+          "protectedHeadAndTitleEdges": {
+            "beforeEdges": {
+              "edgePixels": 18203,
+              "matched": 18186,
+              "matchShare": 0.9991
+            },
+            "afterEdges": {
+              "edgePixels": 17978,
+              "matched": 17977,
+              "matchShare": 0.9999
+            }
+          },
+          "sourceComparison": [
+            {
+              "label": "Near sleeve and intact stripe",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5018,
+                  "source": 0.4713,
+                  "difference": 0.0305
+                },
+                "brightShare": {
+                  "render": 0.3041,
+                  "source": 0.2385,
+                  "difference": 0.0656
+                },
+                "meanSaturation": {
+                  "render": 0.4402,
+                  "source": 0.4618,
+                  "difference": -0.0216
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.0368,
+                  "source": 0.1103,
+                  "difference": -0.0735
+                },
+                "strongEdgeShare": {
+                  "render": 0.039,
+                  "source": 0.049,
+                  "difference": -0.01
+                }
+              }
+            },
+            {
+              "label": "Far sleeve turn and lower cuff",
+              "features": {
+                "meanLuma": {
+                  "render": 0.6629,
+                  "source": 0.7308,
+                  "difference": -0.0679
+                },
+                "brightShare": {
+                  "render": 0.5366,
+                  "source": 0.6067,
+                  "difference": -0.0701
+                },
+                "meanSaturation": {
+                  "render": 0.2873,
+                  "source": 0.2245,
+                  "difference": 0.0628
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.0227,
+                  "source": 0.0609,
+                  "difference": -0.0382
+                },
+                "strongEdgeShare": {
+                  "render": 0.0303,
+                  "source": 0.0389,
+                  "difference": -0.0086
+                }
+              }
+            },
+            {
+              "label": "Protected head and title",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5909,
+                  "source": 0.5718,
+                  "difference": 0.0191
+                },
+                "brightShare": {
+                  "render": 0.4733,
+                  "source": 0.4475,
+                  "difference": 0.0258
+                },
+                "meanSaturation": {
+                  "render": 0.2239,
+                  "source": 0.1444,
+                  "difference": 0.0795
+                },
+                "meanBlueMinusRed": {
+                  "render": -0.0661,
+                  "source": -0.0256,
+                  "difference": -0.0405
+                },
+                "strongEdgeShare": {
+                  "render": 0.0955,
+                  "source": 0.0935,
+                  "difference": 0.002
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "tide": {
+      "reference": "ref-07",
+      "control": "tide-layout-first-raised-knee.png",
+      "editRegions": [
+        [
+          0.458,
+          0.859,
+          0.542,
+          0.141
+        ]
+      ],
+      "renders": [
+        {
+          "candidate": "tide-layout-first-raised-knee.png",
+          "canvas": {
+            "width": 940,
+            "height": 1673
+          },
+          "aspectChangePercent": 0,
+          "target": "tide-layout-first-raised-knee.png",
+          "targetAspectChangePercent": 0,
+          "targetEditRegions": [
+            [
+              0.458,
+              0.859,
+              0.542,
+              0.141
+            ]
+          ],
+          "drift": null,
+          "protectedHeadAndTitleEdges": null,
+          "sourceComparison": [
+            {
+              "label": "Blue knee plane and red edge",
+              "features": {
+                "meanLuma": {
+                  "render": 0.287,
+                  "source": 0.4899,
+                  "difference": -0.2029
+                },
+                "brightShare": {
+                  "render": 0.1013,
+                  "source": 0.2274,
+                  "difference": -0.1261
+                },
+                "meanSaturation": {
+                  "render": 0.792,
+                  "source": 0.4925,
+                  "difference": 0.2995
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.4811,
+                  "source": 0.2107,
+                  "difference": 0.2704
+                },
+                "strongEdgeShare": {
+                  "render": 0.0188,
+                  "source": 0.0101,
+                  "difference": 0.0087
+                }
+              }
+            },
+            {
+              "label": "Foreground knee and sleeve gap",
+              "features": {
+                "meanLuma": {
+                  "render": 0.4387,
+                  "source": 0.4994,
+                  "difference": -0.0607
+                },
+                "brightShare": {
+                  "render": 0.2441,
+                  "source": 0.2268,
+                  "difference": 0.0173
+                },
+                "meanSaturation": {
+                  "render": 0.6335,
+                  "source": 0.4794,
+                  "difference": 0.1541
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.3635,
+                  "source": 0.2027,
+                  "difference": 0.1608
+                },
+                "strongEdgeShare": {
+                  "render": 0.0432,
+                  "source": 0.0378,
+                  "difference": 0.0054
+                }
+              }
+            },
+            {
+              "label": "Protected head and title",
+              "features": {
+                "meanLuma": {
+                  "render": 0.686,
+                  "source": 0.6847,
+                  "difference": 0.0013
+                },
+                "brightShare": {
+                  "render": 0.6314,
+                  "source": 0.6089,
+                  "difference": 0.0225
+                },
+                "meanSaturation": {
+                  "render": 0.2405,
+                  "source": 0.2793,
+                  "difference": -0.0388
+                },
+                "meanBlueMinusRed": {
+                  "render": -0.0597,
+                  "source": -0.0538,
+                  "difference": -0.0059
+                },
+                "strongEdgeShare": {
+                  "render": 0.1035,
+                  "source": 0.0891,
+                  "difference": 0.0144
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "tide-knee-turn-short.png",
+          "canvas": {
+            "width": 940,
+            "height": 1673
+          },
+          "aspectChangePercent": 0,
+          "target": "tide-layout-first-raised-knee.png",
+          "targetAspectChangePercent": 0,
+          "targetEditRegions": [
+            [
+              0.458,
+              0.859,
+              0.542,
+              0.141
+            ]
+          ],
+          "drift": {
+            "sample": {
+              "width": 360,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edited": {
+              "pixels": 17836,
+              "meanChannelDelta": 0.0381,
+              "changedShare": 0.1633
+            },
+            "protected": {
+              "pixels": 212564,
+              "meanChannelDelta": 0.0083,
+              "changedShare": 0.0069
+            }
+          },
+          "protectedHeadAndTitleEdges": {
+            "beforeEdges": {
+              "edgePixels": 22518,
+              "matched": 22516,
+              "matchShare": 0.9999
+            },
+            "afterEdges": {
+              "edgePixels": 22588,
+              "matched": 22584,
+              "matchShare": 0.9998
+            }
+          },
+          "sourceComparison": [
+            {
+              "label": "Blue knee plane and red edge",
+              "features": {
+                "meanLuma": {
+                  "render": 0.2901,
+                  "source": 0.4899,
+                  "difference": -0.1998
+                },
+                "brightShare": {
+                  "render": 0.0942,
+                  "source": 0.2274,
+                  "difference": -0.1332
+                },
+                "meanSaturation": {
+                  "render": 0.7954,
+                  "source": 0.4925,
+                  "difference": 0.3029
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.4921,
+                  "source": 0.2107,
+                  "difference": 0.2814
+                },
+                "strongEdgeShare": {
+                  "render": 0.014,
+                  "source": 0.0101,
+                  "difference": 0.0039
+                }
+              }
+            },
+            {
+              "label": "Foreground knee and sleeve gap",
+              "features": {
+                "meanLuma": {
+                  "render": 0.4391,
+                  "source": 0.4994,
+                  "difference": -0.0603
+                },
+                "brightShare": {
+                  "render": 0.2413,
+                  "source": 0.2268,
+                  "difference": 0.0145
+                },
+                "meanSaturation": {
+                  "render": 0.6383,
+                  "source": 0.4794,
+                  "difference": 0.1589
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.3731,
+                  "source": 0.2027,
+                  "difference": 0.1704
+                },
+                "strongEdgeShare": {
+                  "render": 0.0401,
+                  "source": 0.0378,
+                  "difference": 0.0023
+                }
+              }
+            },
+            {
+              "label": "Protected head and title",
+              "features": {
+                "meanLuma": {
+                  "render": 0.6863,
+                  "source": 0.6847,
+                  "difference": 0.0016
+                },
+                "brightShare": {
+                  "render": 0.6306,
+                  "source": 0.6089,
+                  "difference": 0.0217
+                },
+                "meanSaturation": {
+                  "render": 0.2446,
+                  "source": 0.2793,
+                  "difference": -0.0347
+                },
+                "meanBlueMinusRed": {
+                  "render": -0.0607,
+                  "source": -0.0538,
+                  "difference": -0.0069
+                },
+                "strongEdgeShare": {
+                  "render": 0.1024,
+                  "source": 0.0891,
+                  "difference": 0.0133
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "tide-knee-turn-no-guide.png",
+          "canvas": {
+            "width": 981,
+            "height": 1603
+          },
+          "aspectChangePercent": 8.92,
+          "target": "tide-layout-first-raised-knee.png",
+          "targetAspectChangePercent": 8.92,
+          "targetEditRegions": [
+            [
+              0.458,
+              0.859,
+              0.542,
+              0.141
+            ]
+          ],
+          "drift": null,
+          "protectedHeadAndTitleEdges": null,
+          "sourceComparison": [
+            {
+              "label": "Blue knee plane and red edge",
+              "features": {
+                "meanLuma": {
+                  "render": 0.2558,
+                  "source": 0.4899,
+                  "difference": -0.2341
+                },
+                "brightShare": {
+                  "render": 0.084,
+                  "source": 0.2274,
+                  "difference": -0.1434
+                },
+                "meanSaturation": {
+                  "render": 0.7277,
+                  "source": 0.4925,
+                  "difference": 0.2352
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.3943,
+                  "source": 0.2107,
+                  "difference": 0.1836
+                },
+                "strongEdgeShare": {
+                  "render": 0.015,
+                  "source": 0.0101,
+                  "difference": 0.0049
+                }
+              }
+            },
+            {
+              "label": "Foreground knee and sleeve gap",
+              "features": {
+                "meanLuma": {
+                  "render": 0.4034,
+                  "source": 0.4994,
+                  "difference": -0.096
+                },
+                "brightShare": {
+                  "render": 0.2289,
+                  "source": 0.2268,
+                  "difference": 0.0021
+                },
+                "meanSaturation": {
+                  "render": 0.5784,
+                  "source": 0.4794,
+                  "difference": 0.099
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.3117,
+                  "source": 0.2027,
+                  "difference": 0.109
+                },
+                "strongEdgeShare": {
+                  "render": 0.0385,
+                  "source": 0.0378,
+                  "difference": 0.0007
+                }
+              }
+            },
+            {
+              "label": "Protected head and title",
+              "features": {
+                "meanLuma": {
+                  "render": 0.6546,
+                  "source": 0.6847,
+                  "difference": -0.0301
+                },
+                "brightShare": {
+                  "render": 0.6073,
+                  "source": 0.6089,
+                  "difference": -0.0016
+                },
+                "meanSaturation": {
+                  "render": 0.2497,
+                  "source": 0.2793,
+                  "difference": -0.0296
+                },
+                "meanBlueMinusRed": {
+                  "render": -0.0674,
+                  "source": -0.0538,
+                  "difference": -0.0136
+                },
+                "strongEdgeShare": {
+                  "render": 0.1002,
+                  "source": 0.0891,
+                  "difference": 0.0111
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "tide-knee-turn-plate.png",
+          "canvas": {
+            "width": 981,
+            "height": 1603
+          },
+          "aspectChangePercent": 8.92,
+          "target": "tide-layout-first-raised-knee.png",
+          "targetAspectChangePercent": 8.92,
+          "targetEditRegions": [
+            [
+              0.458,
+              0.859,
+              0.542,
+              0.141
+            ]
+          ],
+          "drift": null,
+          "protectedHeadAndTitleEdges": null,
+          "sourceComparison": [
+            {
+              "label": "Blue knee plane and red edge",
+              "features": {
+                "meanLuma": {
+                  "render": 0.3801,
+                  "source": 0.4899,
+                  "difference": -0.1098
+                },
+                "brightShare": {
+                  "render": 0.2,
+                  "source": 0.2274,
+                  "difference": -0.0274
+                },
+                "meanSaturation": {
+                  "render": 0.686,
+                  "source": 0.4925,
+                  "difference": 0.1935
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.4213,
+                  "source": 0.2107,
+                  "difference": 0.2106
+                },
+                "strongEdgeShare": {
+                  "render": 0.014,
+                  "source": 0.0101,
+                  "difference": 0.0039
+                }
+              }
+            },
+            {
+              "label": "Foreground knee and sleeve gap",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5316,
+                  "source": 0.4994,
+                  "difference": 0.0322
+                },
+                "brightShare": {
+                  "render": 0.3625,
+                  "source": 0.2268,
+                  "difference": 0.1357
+                },
+                "meanSaturation": {
+                  "render": 0.5281,
+                  "source": 0.4794,
+                  "difference": 0.0487
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.306,
+                  "source": 0.2027,
+                  "difference": 0.1033
+                },
+                "strongEdgeShare": {
+                  "render": 0.0344,
+                  "source": 0.0378,
+                  "difference": -0.0034
+                }
+              }
+            },
+            {
+              "label": "Protected head and title",
+              "features": {
+                "meanLuma": {
+                  "render": 0.7078,
+                  "source": 0.6847,
+                  "difference": 0.0231
+                },
+                "brightShare": {
+                  "render": 0.6565,
+                  "source": 0.6089,
+                  "difference": 0.0476
+                },
+                "meanSaturation": {
+                  "render": 0.2254,
+                  "source": 0.2793,
+                  "difference": -0.0539
+                },
+                "meanBlueMinusRed": {
+                  "render": -0.0548,
+                  "source": -0.0538,
+                  "difference": -0.001
+                },
+                "strongEdgeShare": {
+                  "render": 0.0992,
+                  "source": 0.0891,
+                  "difference": 0.0101
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "tide-knee-turn-swatch.png",
+          "canvas": {
+            "width": 981,
+            "height": 1603
+          },
+          "aspectChangePercent": 8.92,
+          "target": "tide-layout-first-raised-knee.png",
+          "targetAspectChangePercent": 8.92,
+          "targetEditRegions": [
+            [
+              0.458,
+              0.859,
+              0.542,
+              0.141
+            ]
+          ],
+          "drift": null,
+          "protectedHeadAndTitleEdges": null,
+          "sourceComparison": [
+            {
+              "label": "Blue knee plane and red edge",
+              "features": {
+                "meanLuma": {
+                  "render": 0.3069,
+                  "source": 0.4899,
+                  "difference": -0.183
+                },
+                "brightShare": {
+                  "render": 0.0985,
+                  "source": 0.2274,
+                  "difference": -0.1289
+                },
+                "meanSaturation": {
+                  "render": 0.7635,
+                  "source": 0.4925,
+                  "difference": 0.271
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.4555,
+                  "source": 0.2107,
+                  "difference": 0.2448
+                },
+                "strongEdgeShare": {
+                  "render": 0.0146,
+                  "source": 0.0101,
+                  "difference": 0.0045
+                }
+              }
+            },
+            {
+              "label": "Foreground knee and sleeve gap",
+              "features": {
+                "meanLuma": {
+                  "render": 0.4448,
+                  "source": 0.4994,
+                  "difference": -0.0546
+                },
+                "brightShare": {
+                  "render": 0.2446,
+                  "source": 0.2268,
+                  "difference": 0.0178
+                },
+                "meanSaturation": {
+                  "render": 0.6319,
+                  "source": 0.4794,
+                  "difference": 0.1525
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.3565,
+                  "source": 0.2027,
+                  "difference": 0.1538
+                },
+                "strongEdgeShare": {
+                  "render": 0.0398,
+                  "source": 0.0378,
+                  "difference": 0.002
+                }
+              }
+            },
+            {
+              "label": "Protected head and title",
+              "features": {
+                "meanLuma": {
+                  "render": 0.6892,
+                  "source": 0.6847,
+                  "difference": 0.0045
+                },
+                "brightShare": {
+                  "render": 0.6334,
+                  "source": 0.6089,
+                  "difference": 0.0245
+                },
+                "meanSaturation": {
+                  "render": 0.2319,
+                  "source": 0.2793,
+                  "difference": -0.0474
+                },
+                "meanBlueMinusRed": {
+                  "render": -0.061,
+                  "source": -0.0538,
+                  "difference": -0.0072
+                },
+                "strongEdgeShare": {
+                  "render": 0.1044,
+                  "source": 0.0891,
+                  "difference": 0.0153
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "tide-knee-turn-broad-cuff.png",
+          "canvas": {
+            "width": 981,
+            "height": 1603
+          },
+          "aspectChangePercent": 8.92,
+          "target": "tide-knee-turn-short.png",
+          "targetAspectChangePercent": 8.92,
+          "targetEditRegions": [
+            [
+              0.458,
+              0.859,
+              0.542,
+              0.141
+            ]
+          ],
+          "drift": null,
+          "protectedHeadAndTitleEdges": null,
+          "sourceComparison": [
+            {
+              "label": "Blue knee plane and red edge",
+              "features": {
+                "meanLuma": {
+                  "render": 0.325,
+                  "source": 0.4899,
+                  "difference": -0.1649
+                },
+                "brightShare": {
+                  "render": 0.1711,
+                  "source": 0.2274,
+                  "difference": -0.0563
+                },
+                "meanSaturation": {
+                  "render": 0.721,
+                  "source": 0.4925,
+                  "difference": 0.2285
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.3476,
+                  "source": 0.2107,
+                  "difference": 0.1369
+                },
+                "strongEdgeShare": {
+                  "render": 0.0125,
+                  "source": 0.0101,
+                  "difference": 0.0024
+                }
+              }
+            },
+            {
+              "label": "Foreground knee and sleeve gap",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5041,
+                  "source": 0.4994,
+                  "difference": 0.0047
+                },
+                "brightShare": {
+                  "render": 0.3445,
+                  "source": 0.2268,
+                  "difference": 0.1177
+                },
+                "meanSaturation": {
+                  "render": 0.5538,
+                  "source": 0.4794,
+                  "difference": 0.0744
+                },
+                "meanBlueMinusRed": {
+                  "render": 0.2798,
+                  "source": 0.2027,
+                  "difference": 0.0771
+                },
+                "strongEdgeShare": {
+                  "render": 0.0346,
+                  "source": 0.0378,
+                  "difference": -0.0032
+                }
+              }
+            },
+            {
+              "label": "Protected head and title",
+              "features": {
+                "meanLuma": {
+                  "render": 0.7036,
+                  "source": 0.6847,
+                  "difference": 0.0189
+                },
+                "brightShare": {
+                  "render": 0.6508,
+                  "source": 0.6089,
+                  "difference": 0.0419
+                },
+                "meanSaturation": {
+                  "render": 0.2304,
+                  "source": 0.2793,
+                  "difference": -0.0489
+                },
+                "meanBlueMinusRed": {
+                  "render": -0.0599,
+                  "source": -0.0538,
+                  "difference": -0.0061
+                },
+                "strongEdgeShare": {
+                  "render": 0.1024,
+                  "source": 0.0891,
+                  "difference": 0.0133
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
