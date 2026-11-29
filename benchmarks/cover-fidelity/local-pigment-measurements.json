@@ -1,0 +1,693 @@
+{
+  "method": "Whole-cover framing and color changes, with aligned edge matching and mean color in the named detail rectangle.",
+  "lanes": {
+    "blade": {
+      "reference": "ref-19",
+      "sourceHash": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+      "anchor": "blade-prop-direct.png",
+      "priorHash": "08597ba1b4d29e4ee26da5f1041d7158abd378de5923167041cc18fa5fb2f47d",
+      "editRegion": [
+        0.604,
+        0.313,
+        0.142,
+        0.096
+      ],
+      "reviewRegions": [
+        {
+          "label": "Edited object and adjacent paint",
+          "reference": [
+            0.604,
+            0.313,
+            0.142,
+            0.096
+          ],
+          "candidate": [
+            0.604,
+            0.313,
+            0.142,
+            0.096
+          ]
+        },
+        {
+          "label": "Lower-left plate junctions",
+          "reference": [
+            0.012,
+            0.608,
+            0.68,
+            0.392
+          ],
+          "candidate": [
+            0.012,
+            0.608,
+            0.68,
+            0.392
+          ]
+        },
+        {
+          "label": "Sword arc and right plate",
+          "reference": [
+            0.285,
+            0.401,
+            0.715,
+            0.572
+          ],
+          "candidate": [
+            0.285,
+            0.401,
+            0.715,
+            0.572
+          ]
+        },
+        {
+          "label": "Protected face and masthead",
+          "reference": [
+            0,
+            0,
+            1,
+            0.369
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.369
+          ]
+        }
+      ],
+      "sourcePigment": {
+        "meanLuma": 0.4091,
+        "meanSaturation": 0.4266,
+        "meanBlueMinusRed": -0.0056,
+        "strongEdgeShare": 0.0037
+      },
+      "priorPigment": {
+        "meanLuma": 0.4081,
+        "meanSaturation": 0.4344,
+        "meanBlueMinusRed": -0.0059,
+        "strongEdgeShare": 0.0042
+      },
+      "frames": [
+        {
+          "candidate": "blade-hue-warm.png",
+          "attachment": "ref-19.png",
+          "sha256": "975c93b6b3a5ad222c9d604ae4df01c89d7dd190d32e26544c350f76c8447455",
+          "fromSource": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "localPigment": {
+            "meanLuma": 0.4098,
+            "meanSaturation": 0.4507,
+            "meanBlueMinusRed": -0.0189,
+            "strongEdgeShare": 0.0053
+          },
+          "driftFromSource": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 3286,
+              "meanChannelDelta": 0.0318,
+              "changedShare": 0.1677
+            },
+            "protected": {
+              "pixels": 234154,
+              "meanChannelDelta": 0.027,
+              "changedShare": 0.0986
+            }
+          },
+          "edgeOverlap": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "lumaThreshold": 0.16,
+              "tolerancePixels": 2
+            },
+            "source": {
+              "edgePixels": 535,
+              "matched": 525,
+              "matchShare": 0.9813
+            },
+            "render": {
+              "edgePixels": 547,
+              "matched": 546,
+              "matchShare": 0.9982
+            }
+          }
+        },
+        {
+          "candidate": "blade-hue-olive.png",
+          "attachment": "ref-19.png",
+          "sha256": "32bfe8543d6faba740578104a12e3d93ed8349e4325b75d7786c3ac23848080a",
+          "fromSource": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "localPigment": {
+            "meanLuma": 0.4102,
+            "meanSaturation": 0.4681,
+            "meanBlueMinusRed": -0.0004,
+            "strongEdgeShare": 0.0054
+          },
+          "driftFromSource": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 3286,
+              "meanChannelDelta": 0.0307,
+              "changedShare": 0.1059
+            },
+            "protected": {
+              "pixels": 234154,
+              "meanChannelDelta": 0.0297,
+              "changedShare": 0.1138
+            }
+          },
+          "edgeOverlap": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "lumaThreshold": 0.16,
+              "tolerancePixels": 2
+            },
+            "source": {
+              "edgePixels": 535,
+              "matched": 516,
+              "matchShare": 0.9645
+            },
+            "render": {
+              "edgePixels": 511,
+              "matched": 507,
+              "matchShare": 0.9922
+            }
+          }
+        }
+      ]
+    },
+    "leap": {
+      "reference": "ref-21",
+      "sourceHash": "b71ac3d8f7e27d970f4eec1a9a2c67356bfa3f2b062f652eec8ec812a98d96a2",
+      "anchor": "leap-source-object.png",
+      "priorHash": "68d201f5121ade048a697a6edadb53ffda0369dc15763e4d2df13baa32a611d2",
+      "editRegion": [
+        0.14,
+        0.012,
+        0.402,
+        0.212
+      ],
+      "reviewRegions": [
+        {
+          "label": "Edited object and adjacent paint",
+          "reference": [
+            0.14,
+            0.012,
+            0.402,
+            0.212
+          ],
+          "candidate": [
+            0.14,
+            0.012,
+            0.402,
+            0.212
+          ]
+        },
+        {
+          "label": "Upper type and main figure",
+          "reference": [
+            0,
+            0,
+            1,
+            0.48
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.48
+          ]
+        },
+        {
+          "label": "Lower surface and imprint",
+          "reference": [
+            0.016,
+            0.54,
+            0.984,
+            0.46
+          ],
+          "candidate": [
+            0.016,
+            0.54,
+            0.984,
+            0.46
+          ]
+        }
+      ],
+      "sourcePigment": {
+        "meanLuma": 0.4874,
+        "meanSaturation": 0.3303,
+        "meanBlueMinusRed": 0.1308,
+        "strongEdgeShare": 0.0765
+      },
+      "priorPigment": {
+        "meanLuma": 0.4899,
+        "meanSaturation": 0.3812,
+        "meanBlueMinusRed": 0.1378,
+        "strongEdgeShare": 0.0754
+      },
+      "frames": [
+        {
+          "candidate": "leap-hue-slate.png",
+          "attachment": "ref-21.png",
+          "sha256": "bc77293a0eef53b81578aea1e86e62995f55d14c4256d159a3285b972624560f",
+          "fromSource": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "localPigment": {
+            "meanLuma": 0.4938,
+            "meanSaturation": 0.3614,
+            "meanBlueMinusRed": 0.1439,
+            "strongEdgeShare": 0.0789
+          },
+          "driftFromSource": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 20687,
+              "meanChannelDelta": 0.032,
+              "changedShare": 0.1279
+            },
+            "protected": {
+              "pixels": 216753,
+              "meanChannelDelta": 0.0161,
+              "changedShare": 0.0513
+            }
+          },
+          "edgeOverlap": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "lumaThreshold": 0.16,
+              "tolerancePixels": 2
+            },
+            "source": {
+              "edgePixels": 7712,
+              "matched": 7703,
+              "matchShare": 0.9988
+            },
+            "render": {
+              "edgePixels": 7639,
+              "matched": 7636,
+              "matchShare": 0.9996
+            }
+          }
+        },
+        {
+          "candidate": "leap-hue-violet.png",
+          "attachment": "ref-21.png",
+          "sha256": "fc8d4d284a0552bd78dbe3be44beeeb7a811df6914a217cd2fa482904650da13",
+          "fromSource": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "localPigment": {
+            "meanLuma": 0.4892,
+            "meanSaturation": 0.3755,
+            "meanBlueMinusRed": 0.1328,
+            "strongEdgeShare": 0.0713
+          },
+          "driftFromSource": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 20687,
+              "meanChannelDelta": 0.0277,
+              "changedShare": 0.0871
+            },
+            "protected": {
+              "pixels": 216753,
+              "meanChannelDelta": 0.0134,
+              "changedShare": 0.0261
+            }
+          },
+          "edgeOverlap": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "lumaThreshold": 0.16,
+              "tolerancePixels": 2
+            },
+            "source": {
+              "edgePixels": 7712,
+              "matched": 7698,
+              "matchShare": 0.9982
+            },
+            "render": {
+              "edgePixels": 7489,
+              "matched": 7489,
+              "matchShare": 1
+            }
+          }
+        }
+      ]
+    },
+    "profile": {
+      "reference": "ref-15",
+      "sourceHash": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+      "anchor": "profile-detail-shallow.png",
+      "priorHash": "a5f48e421eeddfb4ac5bfdc45e9ef07dab9b025f5753cfcb0b703c04a0075c9c",
+      "editRegion": [
+        0.817,
+        0.803,
+        0.183,
+        0.145
+      ],
+      "reviewRegions": [
+        {
+          "label": "Edited object and adjacent paint",
+          "reference": [
+            0.817,
+            0.803,
+            0.183,
+            0.145
+          ],
+          "candidate": [
+            0.817,
+            0.803,
+            0.183,
+            0.145
+          ]
+        },
+        {
+          "label": "Hair, face and black title",
+          "reference": [
+            0,
+            0.034,
+            1,
+            0.413
+          ],
+          "candidate": [
+            0,
+            0.034,
+            1,
+            0.413
+          ]
+        },
+        {
+          "label": "Near stripe and navy sleeve",
+          "reference": [
+            0.242,
+            0.232,
+            0.47,
+            0.562
+          ],
+          "candidate": [
+            0.242,
+            0.232,
+            0.47,
+            0.562
+          ]
+        },
+        {
+          "label": "Far sleeve and book trim",
+          "reference": [
+            0.686,
+            0.403,
+            0.314,
+            0.569
+          ],
+          "candidate": [
+            0.686,
+            0.403,
+            0.314,
+            0.569
+          ]
+        }
+      ],
+      "sourcePigment": {
+        "meanLuma": 0.5675,
+        "meanSaturation": 0.1393,
+        "meanBlueMinusRed": -0.0193,
+        "strongEdgeShare": 0.0071
+      },
+      "priorPigment": {
+        "meanLuma": 0.4897,
+        "meanSaturation": 0.2057,
+        "meanBlueMinusRed": -0.0346,
+        "strongEdgeShare": 0.015
+      },
+      "frames": [
+        {
+          "candidate": "profile-hue-plum.png",
+          "attachment": "ref-15.png",
+          "sha256": "8a7b492630301efff1c8e48aeb0aaebcef57c40b28ea32415ba70aa8cbeb16ac",
+          "fromSource": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "localPigment": {
+            "meanLuma": 0.5305,
+            "meanSaturation": 0.2304,
+            "meanBlueMinusRed": -0.0679,
+            "strongEdgeShare": 0.0158
+          },
+          "driftFromSource": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 6392,
+              "meanChannelDelta": 0.0433,
+              "changedShare": 0.1214
+            },
+            "protected": {
+              "pixels": 231048,
+              "meanChannelDelta": 0.0136,
+              "changedShare": 0.0244
+            }
+          },
+          "edgeOverlap": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "lumaThreshold": 0.16,
+              "tolerancePixels": 2
+            },
+            "source": {
+              "edgePixels": 1796,
+              "matched": 1796,
+              "matchShare": 1
+            },
+            "render": {
+              "edgePixels": 1913,
+              "matched": 1910,
+              "matchShare": 0.9984
+            }
+          }
+        }
+      ]
+    },
+    "rings": {
+      "reference": "ref-17",
+      "sourceHash": "e67fbdd649b3ca829b14580a34972cb00696481eacf078932e6ed2423ba4bb6b",
+      "anchor": "rings-prop-continuity.png",
+      "priorHash": "0804f2d22a9c90bd583f3d3d9591c5bb9f730f326578e9e0e75ca2c492fa211e",
+      "editRegion": [
+        0.528,
+        0.044,
+        0.344,
+        0.203
+      ],
+      "reviewRegions": [
+        {
+          "label": "Edited object and adjacent paint",
+          "reference": [
+            0.528,
+            0.044,
+            0.344,
+            0.203
+          ],
+          "candidate": [
+            0.528,
+            0.044,
+            0.344,
+            0.203
+          ]
+        },
+        {
+          "label": "Upper type and main figure",
+          "reference": [
+            0,
+            0,
+            1,
+            0.48
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.48
+          ]
+        },
+        {
+          "label": "Lower surface and imprint",
+          "reference": [
+            0.016,
+            0.54,
+            0.984,
+            0.46
+          ],
+          "candidate": [
+            0.016,
+            0.54,
+            0.984,
+            0.46
+          ]
+        }
+      ],
+      "sourcePigment": {
+        "meanLuma": 0.6842,
+        "meanSaturation": 0.2115,
+        "meanBlueMinusRed": -0.0942,
+        "strongEdgeShare": 0.0229
+      },
+      "priorPigment": {
+        "meanLuma": 0.6743,
+        "meanSaturation": 0.2287,
+        "meanBlueMinusRed": -0.1063,
+        "strongEdgeShare": 0.0297
+      },
+      "frames": [
+        {
+          "candidate": "rings-hue-pink.png",
+          "attachment": "ref-17.png",
+          "sha256": "250cdf2e110730c96d3fe65bf6d74474a1be7d4c0a778453b9af2dee3e2f74ae",
+          "fromSource": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "localPigment": {
+            "meanLuma": 0.6856,
+            "meanSaturation": 0.2196,
+            "meanBlueMinusRed": -0.1175,
+            "strongEdgeShare": 0.0254
+          },
+          "driftFromSource": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 16899,
+              "meanChannelDelta": 0.028,
+              "changedShare": 0.0843
+            },
+            "protected": {
+              "pixels": 220541,
+              "meanChannelDelta": 0.0173,
+              "changedShare": 0.0363
+            }
+          },
+          "edgeOverlap": {
+            "sample": {
+              "width": 371,
+              "height": 640,
+              "lumaThreshold": 0.16,
+              "tolerancePixels": 2
+            },
+            "source": {
+              "edgePixels": 3970,
+              "matched": 3966,
+              "matchShare": 0.999
+            },
+            "render": {
+              "edgePixels": 3956,
+              "matched": 3950,
+              "matchShare": 0.9985
+            }
+          }
+        }
+      ]
+    }
+  }
+}

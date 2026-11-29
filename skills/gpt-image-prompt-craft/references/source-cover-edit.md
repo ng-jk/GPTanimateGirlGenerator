@@ -16,6 +16,8 @@ When a follow-up correction changes paint that was already close, try the same c
 
 To match a material already in the cover, name one nearby surface and the observable behavior to carry over, such as the length of its bronze reflection or how its edge fades into leather. If an edit is meant to retain an outline, inspect the new mark and the whole silhouette separately.
 
+For a color alternative, name the existing paint area and the hue to substitute. State which dark and light shapes, brush edges, lines and directional reflections stay in place. Compare the resulting values and contours with the original at full size. A matching outline can still contain a flatter or brighter paint treatment.
+
 Treat interface marks from a source capture as their own edit. Specify the underlying paper, ink or color that continues through the mark. Inspect the cleaned area and recheck full-cover framing and paint before adopting the result.
 
 Run the draft and check the entire trim, then inspect the targeted details and one painted area outside the planned changes. On a full-bleed cover, `frame --check-bleed` can flag neutral strips introduced by an edit. `drift` compares aligned differences inside and outside the supplied rectangles. `edges` can show whether protected boundaries moved. Skip aligned measurements when the returned aspect ratio differs by more than 2%. For API editing, an optional mask can mark the permitted regions. [Mask usage](draft.md#guide-a-local-api-edit-with-a-mask)

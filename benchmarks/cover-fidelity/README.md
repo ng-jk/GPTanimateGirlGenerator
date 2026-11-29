@@ -506,6 +506,14 @@ The revised belt buckle retained the smooth oval, leather tab and short prong an
 
 The ten source edits now average 96.5 for style and range from 95 to 98. The 100/100 style gate accepts zero. The ledger contains 482 renders and 636 blind rechecks. [Updated ten-cover selection](adjacent-metal-paint-reviews.json)
 
+## Changing pigment inside existing shapes
+
+Six GPT Image renders used the supplied covers and asked for a local hue change within existing painted shapes. All six stayed within 0.13% of the source aspect ratio, with no detected full-length edge strips. The three selected variants matched at least 99.88% of the strong source edges in their aligned detail windows. The book rectangle's mean luma fell from 0.568 to 0.531 despite the prompt asking to hold brightness. [Exact prompts](local-pigment-experiments.json) · [Color, edge and framing measurements](local-pigment-measurements.json)
+
+The plum book, slate wrap and pink glow each beat their previous prop design in both independent comparisons. Reviewers saw the earlier ornament, stripe route and inner glow contours retained, with new pigment. Differences in local brightness, highlight direction and bloom remain. Both blade variants kept the tab shapes and scored 93 against the prior blade's 97 in their matched comparison. [Paired blind reviews](local-pigment-paired.json)
+
+The selected ten source edits use the lower review score for each replacement. The set now averages 96.4 for style, compared with 96.5 in the previous set, and ranges from 95 to 97. Scores of 98 were recorded on individual book and ribbon reviews. The strict 100/100 gate accepts zero. The ledger contains 488 renders and 647 blind rechecks. [Updated ten-cover selection](local-pigment-reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
