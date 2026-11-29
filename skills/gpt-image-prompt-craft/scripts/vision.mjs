@@ -672,7 +672,7 @@ export async function layoutPreview(draft, file, overlay) {
 }
 
 function validSampleGrid(size) {
-  return Number.isInteger(size) && size >= 4 && size <= 32;
+  return size === 1 || (Number.isInteger(size) && size >= 4 && size <= 32);
 }
 
 export async function referenceBoard(spec, directory, output) {
@@ -684,7 +684,7 @@ export async function referenceBoard(spec, directory, output) {
     throw new Error('Use 1–4 columns and a Boolean labels value.');
   }
   if (sampleGrid !== undefined && !validSampleGrid(sampleGrid)) {
-    throw new Error('Use a sampleGrid between 4 and 32 for broad color and light shapes.');
+    throw new Error('Use a sampleGrid of 1 for a solid color swatch, or 4–32 for sampled shapes.');
   }
   const destination = resolve(output);
   for (const [i, tile] of tiles.entries()) {
@@ -696,7 +696,7 @@ export async function referenceBoard(spec, directory, output) {
       throw new Error('Tile ' + (i + 1) + ' monochrome must be a Boolean.');
     }
     if (tile.sampleGrid !== undefined && tile.sampleGrid !== false && !validSampleGrid(tile.sampleGrid)) {
-      throw new Error('Tile ' + (i + 1) + ' sampleGrid must be false or an integer between 4 and 32.');
+      throw new Error('Tile ' + (i + 1) + ' sampleGrid must be false, 1, or an integer between 4 and 32.');
     }
     if (resolve(directory, tile.file) === destination) throw new Error('The board must use a new file path.');
   }
@@ -718,14 +718,22 @@ export async function referenceBoard(spec, directory, output) {
     const left = gutter + (i % columns) * (cellWidth + gutter);
     const top = gutter + Math.floor(i / columns) * rowHeight;
     const region = pixelBox(tile.region, source.width, source.height);
-    const view = sharp(source.data, { raw: source }).extract(region)
-      .resize(cellWidth, cellHeight, { fit: 'contain', background: '#ffffff' });
-    if (tile.monochrome) view.greyscale();
-    let input = await view.png().toBuffer();
     const grid = tile.sampleGrid ?? sampleGrid;
-    if (grid) {
-      const samples = await sharp(input).resize(grid, grid, { fit: 'fill' }).png().toBuffer();
-      input = await sharp(samples).resize(cellWidth, cellHeight, { fit: 'fill', kernel: 'cubic' }).png().toBuffer();
+    const view = sharp(source.data, { raw: source }).extract(region);
+    if (tile.monochrome) view.greyscale();
+    let input;
+    if (grid === 1) {
+      const crop = await view.png().toBuffer();
+      const { channels } = await sharp(crop).stats();
+      const [red, green = red, blue = red] = channels.map(({ mean }) => mean);
+      input = await sharp({ create: { width: cellWidth, height: cellHeight, channels: 3,
+        background: hex([red, green, blue]) } }).png().toBuffer();
+    } else {
+      input = await view.resize(cellWidth, cellHeight, { fit: 'contain', background: '#ffffff' }).png().toBuffer();
+      if (grid) {
+        const samples = await sharp(input).resize(grid, grid, { fit: 'fill' }).png().toBuffer();
+        input = await sharp(samples).resize(cellWidth, cellHeight, { fit: 'fill', kernel: 'cubic' }).png().toBuffer();
+      }
     }
     layers.push({ input, left, top });
     if (labels) {

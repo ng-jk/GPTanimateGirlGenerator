@@ -751,6 +751,16 @@ A separate rear plate pass from the opened version partly restored the blue back
 
 The final edit beat the incumbent 77 to 73 and 80 to 75. Reviewers preferred the white opening between the far glove and the rising blade. Its finish scores were 86 and 89. The broad lower plate and fragmented facial ink still need work. The incumbent remains selected. The benchmark contains 646 finished covers and 1,053 blind rechecks. The ten-cover style average remains 81.4, with zero covers passing the 100/100 gate. [Blind comparisons](blade-open-silhouette-paired.json) · [Ten-cover selection](reviews.json)
 
+## Comparing solid paint swatches with full-detail crops
+
+Throne and Leap each used a single compact draft and two versions of the same eight-tile board. One kept the crop detail. The other used `sampleGrid: 1` to show only the average RGB color inside each crop, excluding board padding. Both requests kept the same text, original cover, crop coordinates and sample order. [Drafts, matrices and board recipes](paint-swatches-experiments.json)
+
+On Throne, the two board treatments split their direct comparisons. Both darkened the cape and dimmed the knee too far, and both lost against the selected cover. A separate two-shape plate restored the source trim to within 0.07% and kept the original red cape. Its lilac knee marks looked detached from the rounded form. Reviewers scored that follow-up 85 and 86 for finish. [Blind comparisons](paint-swatches-paired.json)
+
+On Leap, the solid board led the detailed board 71 to 70 and 74 to 73. It split comparisons with the selected cover. The more muted blue-violet skirt and deeper welt helped, while long woven highlights still read more like satin than the source's separate painted patches. The text-only follow-up produced repeated diagonal bands and was about 3.06% narrower than the source. [Trim, local color and drift](paint-swatches-measurements.json)
+
+The original Throne and Leap covers stay selected. The benchmark contains 652 finished renders and 1,071 blind rechecks. The ten-cover average remains 81.4 style, with zero covers at 100/100. [Ten-cover selection](reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

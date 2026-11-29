@@ -1,0 +1,196 @@
+{
+  "method": "Test the new solid swatch sampling against unmodified detail tiles on two original GPT Image covers. Each condition uses the same compact draft and same ordered set of eight color sample regions. The solid swatches retain only average color in each crop and can be followed without copying any fold or shading geometry. The matching full-detail condition retains the original texture and edges inside those regions. After the matched tests, make a concentrated edit from the selected full cover on each lane. Use a local shape plate for the narrower throne target and keep the leap in text only.",
+  "origin": "generated-retouch",
+  "lanes": {
+    "throne": {
+      "reference": "ref-14",
+      "anchor": "throne-print-ivory-stack.png",
+      "priorShortlist": "throne-print-ivory-stack.png",
+      "reviewRegions": "phase79/throne-regions.json",
+      "editRegions": [
+        [
+          0.005,
+          0.36,
+          0.99,
+          0.347
+        ],
+        [
+          0.28,
+          0.586,
+          0.658,
+          0.387
+        ]
+      ],
+      "draft": "drafts/throne-paint-swatches.json",
+      "matrix": "drafts/throne-paint-swatches-matrix.json",
+      "probes": {
+        "left red body": [
+          0.024,
+          0.508,
+          0.111,
+          0.067
+        ],
+        "knee pale light": [
+          0.513,
+          0.615,
+          0.162,
+          0.089
+        ],
+        "knee dark turn": [
+          0.474,
+          0.731,
+          0.113,
+          0.109
+        ]
+      },
+      "boards": {
+        "detail": "boards/throne-paint-swatches-detail-board.json",
+        "solid": "boards/throne-paint-swatches-solid-board.json"
+      },
+      "guides": {
+        "knee": "drafts/throne-paint-swatches-knee-proof.json"
+      },
+      "matrixBaseline": "detail",
+      "conditions": [
+        {
+          "candidate": "throne-paint-swatches-detail.png",
+          "condition": "detail",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": []
+          },
+          "attachments": [
+            "throne-print-ivory-stack.png",
+            "throne-paint-swatches-detail-board.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRefine selected painted cloth on the exact existing original Throne manga cover.\n\nChange only these elements:\n- Repaint only the red cape and the upper face of the near raised knee. The top four tiles show the cape light, red midtone, turned red and tucked shadow. Make the cape read as broad separate carmine midtones beneath each shoulder, small pale muted red lights pinched against existing creases, and a deep wine-red shadow under a few folds. Keep red visible across the large areas. Break up the long fluorescent edging into small irregular reflections and preserve the original cloth weight and seams.\n- On the raised near knee use the lower four tiles as crest, lilac turn, blue-gray midtone and shadow. For the existing knee, use one smaller muted lilac crest, one short softer spill at the joint turn and an uninterrupted dark navy plane below. Split any broad highlight into two uneven close patches whose edges follow the real rounded knee. Keep both gloves unchanged and retain the original knee silhouette and anatomical volume.\n\nPreserve these elements:\n- Keep the original adult face and hair, pose, seated silhouette, silver and gold chair, knees and cuffs, all gold hardware, editorial lettering, imprint and issue badge. Return fully framed at tall 106:183, without losing any existing edge contact.\n\nImage inputs in attachment order:\nImage 1 (target): Use this exact full adult figure and the original printed artwork, pose, leg contours, and all type.\nImage 2 (finish): Use the eight isolated samples only for the shadows, midtones and light colors of the named fabrics. Render convincing adult anatomy and painted volume from Image 1 and written fold instructions. The labels are for paint identification only.\n\nKeep the image free of new writing, a flat color diagram in the cover, an inset border, repeated thin electric highlights."
+        },
+        {
+          "candidate": "throne-paint-swatches-solid.png",
+          "condition": "solid",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": [
+              "paint"
+            ]
+          },
+          "attachments": [
+            "throne-print-ivory-stack.png",
+            "throne-paint-swatches-solid-board.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRefine selected painted cloth on the exact existing original Throne manga cover.\n\nChange only these elements:\n- Repaint only the red cape and the upper face of the near raised knee. The top four tiles show the cape light, red midtone, turned red and tucked shadow. Make the cape read as broad separate carmine midtones beneath each shoulder, small pale muted red lights pinched against existing creases, and a deep wine-red shadow under a few folds. Keep red visible across the large areas. Break up the long fluorescent edging into small irregular reflections and preserve the original cloth weight and seams.\n- On the raised near knee use the lower four tiles as crest, lilac turn, blue-gray midtone and shadow. For the existing knee, use one smaller muted lilac crest, one short softer spill at the joint turn and an uninterrupted dark navy plane below. Split any broad highlight into two uneven close patches whose edges follow the real rounded knee. Keep both gloves unchanged and retain the original knee silhouette and anatomical volume.\n\nPreserve these elements:\n- Keep the original adult face and hair, pose, seated silhouette, silver and gold chair, knees and cuffs, all gold hardware, editorial lettering, imprint and issue badge. Return fully framed at tall 106:183, without losing any existing edge contact.\n\nImage inputs in attachment order:\nImage 1 (target): Use this exact full adult figure and the original printed artwork, pose, leg contours, and all type.\nImage 2 (finish): Use the eight isolated samples only for the shadows, midtones and light colors of the named fabrics. Render convincing adult anatomy and painted volume from Image 1 and written fold instructions. The labels are for paint identification only.\n\nKeep the image free of new writing, a flat color diagram in the cover, an inset border, repeated thin electric highlights."
+        },
+        {
+          "candidate": "throne-paint-swatches-split-knee.png",
+          "condition": "focused paint adjustment after blind review",
+          "draft": "drafts/throne-paint-swatches-split-knee.json",
+          "editRegions": [
+            [
+              0.356,
+              0.571,
+              0.447,
+              0.399
+            ]
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nBreak the existing near-knee highlight into two small curved patches on this exact original adult Throne cover.\n\nChange only these elements:\n- Repaint only the current lavender light at the crest of the raised knee around three fifths of the way down. Confine the light to a short gray-lilac crest, with a softly lobed and broken lower edge across the turn. Leave a smaller muted violet patch just below it separated by a narrow blue-gray breathing gap. Carry a very thin violet reflection a short way down the knee-side seam, leaving most of the shin a calm dark blue-gray.\n- Keep existing matte stocking and fitted shape, hand contacts, cuff and chair unchanged. Keep the original scarlet cape paint and all surrounding art.\n\nPreserve these elements:\n- Keep the original adult face and hair, pose, seated silhouette, silver and gold chair, knees and cuffs, all gold hardware, editorial lettering, imprint and issue badge. Return fully framed at tall 106:183, without losing any existing edge contact.\n\nImage inputs in attachment order:\nImage 1 (target): Use this exact full adult figure and the original printed artwork, pose, leg contours, and all type.\nImage 2 (layout): Only a full-size 106:183 transparent positioning diagram for the two near-knee light masses. Use its page shape and locations, and use the original adult character and existing satin stocking and folds from Image 1.\n\nKeep the image free of new writing, a flat color diagram in the cover, an inset border, repeated thin electric highlights.",
+          "attachments": [
+            "throne-print-ivory-stack.png",
+            "throne-paint-swatches-knee-proof.png"
+          ]
+        }
+      ]
+    },
+    "leap": {
+      "reference": "ref-21",
+      "anchor": "leap-diffuse-blue-elbow-flash.png",
+      "priorShortlist": "leap-diffuse-blue-elbow-flash.png",
+      "reviewRegions": "phase79/leap-regions.json",
+      "editRegions": [
+        [
+          0.008,
+          0.585,
+          0.985,
+          0.415
+        ]
+      ],
+      "draft": "drafts/leap-paint-swatches.json",
+      "matrix": "drafts/leap-paint-swatches-matrix.json",
+      "probes": {
+        "main cobalt midtone": [
+          0.354,
+          0.719,
+          0.238,
+          0.149
+        ],
+        "lower navy turn": [
+          0.362,
+          0.842,
+          0.237,
+          0.12
+        ],
+        "pale side reflections": [
+          0.672,
+          0.72,
+          0.199,
+          0.139
+        ]
+      },
+      "boards": {
+        "detail": "boards/leap-paint-swatches-detail-board.json",
+        "solid": "boards/leap-paint-swatches-solid-board.json"
+      },
+      "matrixBaseline": "detail",
+      "conditions": [
+        {
+          "candidate": "leap-paint-swatches-detail.png",
+          "condition": "detail",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": []
+          },
+          "attachments": [
+            "leap-diffuse-blue-elbow-flash.png",
+            "leap-paint-swatches-detail-board.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRefine selected painted cloth on the exact existing original Leap manga cover.\n\nChange only these elements:\n- Repaint only the skirt below the gold belt of the same original adult action cover. The eight swatches show opaque cobalt, muted slate, deeper navy, small cool side lights and red welt colors in two rows. Replace the one large circular lower blue glow with three defined irregular muted blue-gray paint groups following existing fold lines. Put the largest light on a real broad fold turning toward the viewer and place a smaller patch where a lower fold crests. Keep deep navy and blue visible between the groups, with one crisp fold-side start and short softer returns.\n- Retain the existing skirt silhouette, scallops, both legs and all foreground action. The red welt follows its original edges with one muted scarlet face and an oxblood side. In the two deep seams keep dark ink shaded rather than black throughout. Recover the cloth volume with grouped values and a few short side reflections. Keep the upper costume, glove and reflected elbow flash untouched.\n\nPreserve these elements:\n- Keep the exact original adult face and pose, hair and gold hardware, near gloves, elbow stripe, lower boot and red welt silhouettes, credit stack, badge, masthead, publisher mark and unbordered 106:183 cover crop.\n\nImage inputs in attachment order:\nImage 1 (target): Use this exact full adult figure and the original printed artwork, pose, leg contours, and all type.\nImage 2 (finish): Use the eight isolated samples only for the shadows, midtones and light colors of the named fabrics. Render convincing adult anatomy and painted volume from Image 1 and written fold instructions. The labels are for paint identification only.\n\nKeep the image free of new writing, a flat color diagram in the cover, an inset border, repeated thin electric highlights."
+        },
+        {
+          "candidate": "leap-paint-swatches-solid.png",
+          "condition": "solid",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": [
+              "paint"
+            ]
+          },
+          "attachments": [
+            "leap-diffuse-blue-elbow-flash.png",
+            "leap-paint-swatches-solid-board.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRefine selected painted cloth on the exact existing original Leap manga cover.\n\nChange only these elements:\n- Repaint only the skirt below the gold belt of the same original adult action cover. The eight swatches show opaque cobalt, muted slate, deeper navy, small cool side lights and red welt colors in two rows. Replace the one large circular lower blue glow with three defined irregular muted blue-gray paint groups following existing fold lines. Put the largest light on a real broad fold turning toward the viewer and place a smaller patch where a lower fold crests. Keep deep navy and blue visible between the groups, with one crisp fold-side start and short softer returns.\n- Retain the existing skirt silhouette, scallops, both legs and all foreground action. The red welt follows its original edges with one muted scarlet face and an oxblood side. In the two deep seams keep dark ink shaded rather than black throughout. Recover the cloth volume with grouped values and a few short side reflections. Keep the upper costume, glove and reflected elbow flash untouched.\n\nPreserve these elements:\n- Keep the exact original adult face and pose, hair and gold hardware, near gloves, elbow stripe, lower boot and red welt silhouettes, credit stack, badge, masthead, publisher mark and unbordered 106:183 cover crop.\n\nImage inputs in attachment order:\nImage 1 (target): Use this exact full adult figure and the original printed artwork, pose, leg contours, and all type.\nImage 2 (finish): Use the eight isolated samples only for the shadows, midtones and light colors of the named fabrics. Render convincing adult anatomy and painted volume from Image 1 and written fold instructions. The labels are for paint identification only.\n\nKeep the image free of new writing, a flat color diagram in the cover, an inset border, repeated thin electric highlights."
+        },
+        {
+          "candidate": "leap-paint-swatches-broken-skirt-plane.png",
+          "condition": "focused paint adjustment after blind review",
+          "draft": "drafts/leap-paint-swatches-broken-skirt-plane.json",
+          "editRegions": [
+            [
+              0.23,
+              0.641,
+              0.551,
+              0.352
+            ]
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nDivide the large smooth blue highlight inside the original red skirt welt into smaller painted fold planes.\n\nChange only these elements:\n- Repaint only the broad lower cobalt fabric within the red inner border. Break up the smooth round blue reflection and place one short muted slate-blue lavender midtone at the upper-right fold break. Carry it down in two unequal facets that follow the original folds. Let the lower two separated blue-violet dabs remain small, low contrast and tilted in the direction of the hem. Leave original indigo visible between the lights.\n- Start each light with a slightly firm crease edge and soften its return into the same cobalt fabric, keeping the exact red welt, cloth croppings and leg silhouette, credits and publisher mark, elbow flash and all original upper art.\n\nPreserve these elements:\n- Keep the exact original adult face and pose, hair and gold hardware, near gloves, elbow stripe, lower boot and red welt silhouettes, credit stack, badge, masthead, publisher mark and unbordered 106:183 cover crop.\n\nImage inputs in attachment order:\nImage 1 (target): Use this exact full adult figure and the original printed artwork, pose, leg contours, and all type.\n\nKeep the image free of new writing, a flat color diagram in the cover, an inset border, repeated thin electric highlights.",
+          "attachments": [
+            "leap-diffuse-blue-elbow-flash.png"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -465,6 +465,25 @@ test('reference board keeps selected crop colors and row-major order', async (t)
   assert.match(malformed.stderr, /normalized region/);
 });
 
+test('a solid swatch uses only the crop average and fills the tile without paper padding', async (t) => {
+  const folder = await directory(t);
+  const pixels = Buffer.from([255, 0, 0, 255, 0, 0, 0, 0, 255, 0, 0, 255]);
+  await sharp(pixels, { raw: { width: 4, height: 1, channels: 3 } }).png().toFile(join(folder, 'source.png'));
+  const spec = join(folder, 'swatches.json');
+  const output = join(folder, 'swatches.png');
+  await writeFile(spec, JSON.stringify({ columns: 2, labels: false, sampleGrid: 1, tiles: [
+    { file: 'source.png', region: [0, 0, 1, 1] },
+    { file: 'source.png', region: [.5, 0, .5, 1], sampleGrid: false },
+  ] }));
+  const result = cli('board', spec, '--out', output);
+  assert.equal(result.status, 0, result.stderr);
+  const sample = async (left, top) => [...await sharp(output).extract({ left, top, width: 1, height: 1 }).removeAlpha().raw().toBuffer()];
+  assert.deepEqual(await sample(24, 24), [128, 0, 128]);
+  assert.deepEqual(await sample(456, 446), [128, 0, 128]);
+  assert.deepEqual(await sample(720, 224), [0, 0, 255]);
+  assert.deepEqual(await sample(500, 24), [255, 255, 255]);
+});
+
 test('a sampled reference board smooths fine lines while retaining broad color differences', async (t) => {
   const folder = await directory(t);
   const source = join(folder, 'stripes.png');
@@ -512,12 +531,12 @@ test('a sampled reference board smooths fine lines while retaining broad color d
   await writeFile(spec, JSON.stringify({ ...recipe, tiles: [{ ...recipe.tiles[0], sampleGrid: 3 }, recipe.tiles[1]] }));
   const invalidTile = cli('board', spec, '--out', mixed);
   assert.equal(invalidTile.status, 1);
-  assert.match(invalidTile.stderr, /Tile 1 sampleGrid must be false or an integer between 4 and 32/);
+  assert.match(invalidTile.stderr, /Tile 1 sampleGrid must be false, 1, or an integer between 4 and 32/);
 
   await writeFile(spec, JSON.stringify({ ...recipe, sampleGrid: 0 }));
   const invalid = cli('board', spec, '--out', sampled);
   assert.equal(invalid.status, 1);
-  assert.match(invalid.stderr, /sampleGrid between 4 and 32/);
+  assert.match(invalid.stderr, /sampleGrid of 1 for a solid color swatch, or 4–32/);
 });
 
 test('matched details compare different positions and produce one reference-render row per pair', async (t) => {

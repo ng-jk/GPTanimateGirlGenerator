@@ -1,0 +1,853 @@
+{
+  "method": "Measure trim, color and local drift in the target cloth rectangles. Multiple folds may contribute to one sample.",
+  "lanes": {
+    "throne": {
+      "reference": "ref-14",
+      "sourceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+      "anchor": "throne-print-ivory-stack.png",
+      "targetSha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+      "reviewRegions": [
+        {
+          "label": "Cape red paint and shoulder",
+          "reference": [
+            0,
+            0.363,
+            1,
+            0.316
+          ],
+          "candidate": [
+            0,
+            0.348,
+            1,
+            0.353
+          ]
+        },
+        {
+          "label": "Near knee and blue-gray stock",
+          "reference": [
+            0.229,
+            0.555,
+            0.715,
+            0.445
+          ],
+          "candidate": [
+            0.242,
+            0.558,
+            0.719,
+            0.442
+          ]
+        },
+        {
+          "label": "Gloves and chair highlights",
+          "reference": [
+            0.005,
+            0.579,
+            0.992,
+            0.351
+          ],
+          "candidate": [
+            0.005,
+            0.591,
+            0.992,
+            0.346
+          ]
+        },
+        {
+          "label": "Face and title at trim",
+          "reference": [
+            0.014,
+            0.015,
+            0.982,
+            0.353
+          ],
+          "candidate": [
+            0.012,
+            0.015,
+            0.988,
+            0.362
+          ]
+        }
+      ],
+      "probes": {
+        "left red body": [
+          0.024,
+          0.508,
+          0.111,
+          0.067
+        ],
+        "knee pale light": [
+          0.513,
+          0.615,
+          0.162,
+          0.089
+        ],
+        "knee dark turn": [
+          0.474,
+          0.731,
+          0.113,
+          0.109
+        ]
+      },
+      "sourceRegions": {
+        "left red body": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.2133,
+          "meanBlueMinusRed": -0.4421,
+          "meanSaturation": 0.8097,
+          "p10": 0.1608,
+          "p50": 0.1882,
+          "p90": 0.3255
+        },
+        "knee pale light": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.4678,
+          "meanBlueMinusRed": 0.0863,
+          "meanSaturation": 0.2283,
+          "p10": 0.2235,
+          "p50": 0.4863,
+          "p90": 0.7255
+        },
+        "knee dark turn": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.2101,
+          "meanBlueMinusRed": 0.0876,
+          "meanSaturation": 0.3338,
+          "p10": 0.1569,
+          "p50": 0.2196,
+          "p90": 0.2549
+        }
+      },
+      "targetRegions": {
+        "left red body": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.2565,
+          "meanBlueMinusRed": -0.4819,
+          "meanSaturation": 0.8319,
+          "p10": 0.1373,
+          "p50": 0.2118,
+          "p90": 0.4863
+        },
+        "knee pale light": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.4659,
+          "meanBlueMinusRed": 0.1536,
+          "meanSaturation": 0.3305,
+          "p10": 0.3373,
+          "p50": 0.4667,
+          "p90": 0.6196
+        },
+        "knee dark turn": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.2981,
+          "meanBlueMinusRed": 0.174,
+          "meanSaturation": 0.4258,
+          "p10": 0.2824,
+          "p50": 0.302,
+          "p90": 0.3137
+        }
+      },
+      "boards": {
+        "detail": {
+          "recipe": "boards/throne-paint-swatches-detail-board.json",
+          "attachment": "throne-paint-swatches-detail-board.png",
+          "sha256": "d1d19339071ff634c18fea2bf8b103f518c793f530722f64deac0f38b57e7331"
+        },
+        "solid": {
+          "recipe": "boards/throne-paint-swatches-solid-board.json",
+          "attachment": "throne-paint-swatches-solid-board.png",
+          "sha256": "6248d9aa647d08e732529af3c325f7103560ad16d548ec5df125c375e1d47612"
+        }
+      },
+      "guides": {
+        "knee": {
+          "recipe": "drafts/throne-paint-swatches-knee-proof.json",
+          "attachment": "throne-paint-swatches-knee-proof.png",
+          "sha256": "b827801d3930ab4f010023572422aa8c38f124fd920f972682c1345e7db1618d"
+        }
+      },
+      "frames": [
+        {
+          "candidate": "throne-paint-swatches-detail.png",
+          "condition": "detail",
+          "attachment": "throne-print-ivory-stack.png",
+          "sha256": "e5342d74a7d5c8f9142b6f6e802085fe9db9e2f2450919b31e6493fb6715bea6",
+          "inputSha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 940,
+              "height": 1673
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -2.9988,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "inputFrame": {
+            "design": {
+              "width": 940,
+              "height": 1673
+            },
+            "actual": {
+              "width": 940,
+              "height": 1673
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "left red body": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.1404,
+              "meanBlueMinusRed": -0.2961,
+              "meanSaturation": 0.8577,
+              "p10": 0.0627,
+              "p50": 0.1176,
+              "p90": 0.2471
+            },
+            "knee pale light": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.2404,
+              "meanBlueMinusRed": 0.127,
+              "meanSaturation": 0.4307,
+              "p10": 0.1804,
+              "p50": 0.2275,
+              "p90": 0.3647
+            },
+            "knee dark turn": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.1786,
+              "meanBlueMinusRed": 0.1334,
+              "meanSaturation": 0.4855,
+              "p10": 0.1765,
+              "p50": 0.1804,
+              "p90": 0.1843
+            }
+          },
+          "editRegions": [
+            [
+              0.005,
+              0.36,
+              0.99,
+              0.347
+            ],
+            [
+              0.28,
+              0.586,
+              0.658,
+              0.387
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 360,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 120294,
+              "meanChannelDelta": 0.0766,
+              "changedShare": 0.5048
+            },
+            "outside": {
+              "pixels": 110106,
+              "meanChannelDelta": 0.0191,
+              "changedShare": 0.0628
+            }
+          }
+        },
+        {
+          "candidate": "throne-paint-swatches-solid.png",
+          "condition": "solid",
+          "attachment": "throne-print-ivory-stack.png",
+          "sha256": "b469d54adea706ba48569a421d0a1387b88fb46513306aa9290eafbf56bf82c6",
+          "inputSha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 940,
+              "height": 1674
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -3.0567,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "inputFrame": {
+            "design": {
+              "width": 940,
+              "height": 1673
+            },
+            "actual": {
+              "width": 940,
+              "height": 1674
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0597,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "left red body": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.159,
+              "meanBlueMinusRed": -0.337,
+              "meanSaturation": 0.8553,
+              "p10": 0.0902,
+              "p50": 0.1412,
+              "p90": 0.2588
+            },
+            "knee pale light": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.3017,
+              "meanBlueMinusRed": 0.1384,
+              "meanSaturation": 0.3909,
+              "p10": 0.2196,
+              "p50": 0.2941,
+              "p90": 0.4471
+            },
+            "knee dark turn": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.2147,
+              "meanBlueMinusRed": 0.1434,
+              "meanSaturation": 0.4583,
+              "p10": 0.2039,
+              "p50": 0.2157,
+              "p90": 0.2235
+            }
+          },
+          "editRegions": [
+            [
+              0.005,
+              0.36,
+              0.99,
+              0.347
+            ],
+            [
+              0.28,
+              0.586,
+              0.658,
+              0.387
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 360,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 120294,
+              "meanChannelDelta": 0.0633,
+              "changedShare": 0.371
+            },
+            "outside": {
+              "pixels": 110106,
+              "meanChannelDelta": 0.0167,
+              "changedShare": 0.0388
+            }
+          }
+        },
+        {
+          "candidate": "throne-paint-swatches-split-knee.png",
+          "condition": "focused paint adjustment after blind review",
+          "attachment": "throne-print-ivory-stack.png",
+          "sha256": "b42ce3732f55d2656bead6592d35bff17b7f76bdb7688c1da25b30a31b6c36fc",
+          "inputSha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 940,
+              "height": 1673
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 3.0289,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "edgeBands": [],
+          "patches": {
+            "left red body": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.2289,
+              "meanBlueMinusRed": -0.4997,
+              "meanSaturation": 0.874,
+              "p10": 0.1137,
+              "p50": 0.1882,
+              "p90": 0.5137
+            },
+            "knee pale light": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.2729,
+              "meanBlueMinusRed": 0.1142,
+              "meanSaturation": 0.44,
+              "p10": 0.1412,
+              "p50": 0.251,
+              "p90": 0.4118
+            },
+            "knee dark turn": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.242,
+              "meanBlueMinusRed": 0.152,
+              "meanSaturation": 0.4442,
+              "p10": 0.2353,
+              "p50": 0.2431,
+              "p90": 0.2471
+            }
+          },
+          "editRegions": [
+            [
+              0.356,
+              0.571,
+              0.447,
+              0.399
+            ]
+          ],
+          "differences": null
+        }
+      ]
+    },
+    "leap": {
+      "reference": "ref-21",
+      "sourceSha256": "b71ac3d8f7e27d970f4eec1a9a2c67356bfa3f2b062f652eec8ec812a98d96a2",
+      "anchor": "leap-diffuse-blue-elbow-flash.png",
+      "targetSha256": "6deec2110c5d5e6fc1addcb7a5a72c8bc33f25b80e30c8d7bb65551cd74fe24b",
+      "reviewRegions": [
+        {
+          "label": "Cobalt fold light and shadow",
+          "reference": [
+            0.144,
+            0.58,
+            0.825,
+            0.415
+          ],
+          "candidate": [
+            0.103,
+            0.616,
+            0.88,
+            0.382
+          ]
+        },
+        {
+          "label": "Red welt and lower contour",
+          "reference": [
+            0.112,
+            0.723,
+            0.774,
+            0.277
+          ],
+          "candidate": [
+            0.101,
+            0.715,
+            0.889,
+            0.285
+          ]
+        },
+        {
+          "label": "Glove light and crossing stripe",
+          "reference": [
+            0.159,
+            0.298,
+            0.841,
+            0.275
+          ],
+          "candidate": [
+            0.118,
+            0.285,
+            0.882,
+            0.306
+          ]
+        },
+        {
+          "label": "Head, masthead and rear sleeve",
+          "reference": [
+            0.01,
+            0.008,
+            0.986,
+            0.453
+          ],
+          "candidate": [
+            0.009,
+            0.006,
+            0.986,
+            0.463
+          ]
+        }
+      ],
+      "probes": {
+        "main cobalt midtone": [
+          0.354,
+          0.719,
+          0.238,
+          0.149
+        ],
+        "lower navy turn": [
+          0.362,
+          0.842,
+          0.237,
+          0.12
+        ],
+        "pale side reflections": [
+          0.672,
+          0.72,
+          0.199,
+          0.139
+        ]
+      },
+      "sourceRegions": {
+        "main cobalt midtone": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.1844,
+          "meanBlueMinusRed": 0.2565,
+          "meanSaturation": 0.7205,
+          "p10": 0.1529,
+          "p50": 0.1686,
+          "p90": 0.251
+        },
+        "lower navy turn": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.1714,
+          "meanBlueMinusRed": 0.2355,
+          "meanSaturation": 0.689,
+          "p10": 0.1333,
+          "p50": 0.1608,
+          "p90": 0.2275
+        },
+        "pale side reflections": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.2017,
+          "meanBlueMinusRed": 0.2764,
+          "meanSaturation": 0.7441,
+          "p10": 0.1451,
+          "p50": 0.1725,
+          "p90": 0.2824
+        }
+      },
+      "targetRegions": {
+        "main cobalt midtone": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.2487,
+          "meanBlueMinusRed": 0.4436,
+          "meanSaturation": 0.8039,
+          "p10": 0.1608,
+          "p50": 0.251,
+          "p90": 0.3373
+        },
+        "lower navy turn": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.1776,
+          "meanBlueMinusRed": 0.3971,
+          "meanSaturation": 0.862,
+          "p10": 0.1255,
+          "p50": 0.1725,
+          "p90": 0.2392
+        },
+        "pale side reflections": {
+          "nearWhiteShare": 0.0276,
+          "meanLuma": 0.2279,
+          "meanBlueMinusRed": 0.1939,
+          "meanSaturation": 0.7249,
+          "p10": 0.1255,
+          "p50": 0.1804,
+          "p90": 0.3608
+        }
+      },
+      "boards": {
+        "detail": {
+          "recipe": "boards/leap-paint-swatches-detail-board.json",
+          "attachment": "leap-paint-swatches-detail-board.png",
+          "sha256": "0667fa480662d47ef16723112673b8df921fccaa6051c65d89de98262d7c59a7"
+        },
+        "solid": {
+          "recipe": "boards/leap-paint-swatches-solid-board.json",
+          "attachment": "leap-paint-swatches-solid-board.png",
+          "sha256": "1c2c3df74eae9941259ffcce0ee436aa1f65fe83d11b77923117d0ea71071fff"
+        }
+      },
+      "guides": {},
+      "frames": [
+        {
+          "candidate": "leap-paint-swatches-detail.png",
+          "condition": "detail",
+          "attachment": "leap-diffuse-blue-elbow-flash.png",
+          "sha256": "8c017c3cd9ed7d2575f1c20e36d0a89798156759c66d1d74ae38ecdfd03175be",
+          "inputSha256": "6deec2110c5d5e6fc1addcb7a5a72c8bc33f25b80e30c8d7bb65551cd74fe24b",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "main cobalt midtone": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.2725,
+              "meanBlueMinusRed": 0.3444,
+              "meanSaturation": 0.6988,
+              "p10": 0.1176,
+              "p50": 0.2902,
+              "p90": 0.3961
+            },
+            "lower navy turn": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.2011,
+              "meanBlueMinusRed": 0.3272,
+              "meanSaturation": 0.7714,
+              "p10": 0.102,
+              "p50": 0.1922,
+              "p90": 0.3059
+            },
+            "pale side reflections": {
+              "nearWhiteShare": 0.0286,
+              "meanLuma": 0.1907,
+              "meanBlueMinusRed": 0.1484,
+              "meanSaturation": 0.7266,
+              "p10": 0.0902,
+              "p50": 0.1412,
+              "p90": 0.2941
+            }
+          },
+          "editRegions": [
+            [
+              0.008,
+              0.585,
+              0.985,
+              0.415
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 97356,
+              "meanChannelDelta": 0.0454,
+              "changedShare": 0.3116
+            },
+            "outside": {
+              "pixels": 139444,
+              "meanChannelDelta": 0.0136,
+              "changedShare": 0.0395
+            }
+          }
+        },
+        {
+          "candidate": "leap-paint-swatches-solid.png",
+          "condition": "solid",
+          "attachment": "leap-diffuse-blue-elbow-flash.png",
+          "sha256": "980df07b8019811d1d5370cde2b502861b068acbab23dbe7bd18416972d5a237",
+          "inputSha256": "6deec2110c5d5e6fc1addcb7a5a72c8bc33f25b80e30c8d7bb65551cd74fe24b",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "main cobalt midtone": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.2688,
+              "meanBlueMinusRed": 0.3088,
+              "meanSaturation": 0.6822,
+              "p10": 0.1098,
+              "p50": 0.2941,
+              "p90": 0.3922
+            },
+            "lower navy turn": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.1814,
+              "meanBlueMinusRed": 0.2787,
+              "meanSaturation": 0.7695,
+              "p10": 0.0824,
+              "p50": 0.1529,
+              "p90": 0.3216
+            },
+            "pale side reflections": {
+              "nearWhiteShare": 0.0293,
+              "meanLuma": 0.206,
+              "meanBlueMinusRed": 0.1574,
+              "meanSaturation": 0.7198,
+              "p10": 0.0941,
+              "p50": 0.1686,
+              "p90": 0.3059
+            }
+          },
+          "editRegions": [
+            [
+              0.008,
+              0.585,
+              0.985,
+              0.415
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 97356,
+              "meanChannelDelta": 0.0471,
+              "changedShare": 0.3553
+            },
+            "outside": {
+              "pixels": 139444,
+              "meanChannelDelta": 0.0181,
+              "changedShare": 0.0595
+            }
+          }
+        },
+        {
+          "candidate": "leap-paint-swatches-broken-skirt-plane.png",
+          "condition": "focused paint adjustment after blind review",
+          "attachment": "leap-diffuse-blue-elbow-flash.png",
+          "sha256": "ef259fd6a6dad2ca67989aadcbaaa570c86b57bf29de31da1b5ae06fbaa8d5a8",
+          "inputSha256": "6deec2110c5d5e6fc1addcb7a5a72c8bc33f25b80e30c8d7bb65551cd74fe24b",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 940,
+              "height": 1674
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -3.0567,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 940,
+              "height": 1674
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -2.9979,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "edgeBands": [],
+          "patches": {
+            "main cobalt midtone": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.169,
+              "meanBlueMinusRed": 0.2794,
+              "meanSaturation": 0.7934,
+              "p10": 0.0941,
+              "p50": 0.1686,
+              "p90": 0.251
+            },
+            "lower navy turn": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.1469,
+              "meanBlueMinusRed": 0.299,
+              "meanSaturation": 0.8268,
+              "p10": 0.1098,
+              "p50": 0.1373,
+              "p90": 0.2039
+            },
+            "pale side reflections": {
+              "nearWhiteShare": 0.0223,
+              "meanLuma": 0.1996,
+              "meanBlueMinusRed": 0.1678,
+              "meanSaturation": 0.7516,
+              "p10": 0.1059,
+              "p50": 0.1451,
+              "p90": 0.3294
+            }
+          },
+          "editRegions": [
+            [
+              0.23,
+              0.641,
+              0.551,
+              0.352
+            ]
+          ],
+          "differences": null
+        }
+      ]
+    }
+  }
+}

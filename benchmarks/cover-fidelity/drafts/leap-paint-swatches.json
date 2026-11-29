@@ -1,0 +1,45 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Refine selected painted cloth on the exact existing original Leap manga cover.",
+  "focal": "Short material-specific reflected color and coherent quiet cloth planes.",
+  "decisions": {
+    "moment": "Keep the exact current adult figure and action.",
+    "values": "Use a few readable shade, midtone and light groups per material.",
+    "light": "Use short warm or cool reflection turns at real creases.",
+    "space": "Keep all original framing landmarks and printed positions.",
+    "color": "Follow the sampled range for the named material while holding the rest of the palette.",
+    "material": "Work in broad painted planes with restrained tapered ink and short soft falloff.",
+    "finish": "Return the entire original tall printed page."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/leap-diffuse-blue-elbow-flash.png",
+      "use": "Use this exact full adult figure and the original printed artwork, pose, leg contours, and all type."
+    },
+    {
+      "id": "paint",
+      "role": "finish",
+      "file": "../reference-inputs/leap-paint-swatches-detail-board.png",
+      "use": "Use the eight isolated samples only for the shadows, midtones and light colors of the named fabrics. Render convincing adult anatomy and painted volume from Image 1 and written fold instructions. The labels are for paint identification only."
+    }
+  ],
+  "change": [
+    "Repaint only the skirt below the gold belt of the same original adult action cover. The eight swatches show opaque cobalt, muted slate, deeper navy, small cool side lights and red welt colors in two rows. Replace the one large circular lower blue glow with three defined irregular muted blue-gray paint groups following existing fold lines. Put the largest light on a real broad fold turning toward the viewer and place a smaller patch where a lower fold crests. Keep deep navy and blue visible between the groups, with one crisp fold-side start and short softer returns.",
+    "Retain the existing skirt silhouette, scallops, both legs and all foreground action. The red welt follows its original edges with one muted scarlet face and an oxblood side. In the two deep seams keep dark ink shaded rather than black throughout. Recover the cloth volume with grouped values and a few short side reflections. Keep the upper costume, glove and reflected elbow flash untouched."
+  ],
+  "preserve": [
+    "Keep the exact original adult face and pose, hair and gold hardware, near gloves, elbow stripe, lower boot and red welt silhouettes, credit stack, badge, masthead, publisher mark and unbordered 106:183 cover crop."
+  ],
+  "exclude": [
+    "new writing",
+    "a flat color diagram in the cover",
+    "an inset border",
+    "repeated thin electric highlights"
+  ]
+}

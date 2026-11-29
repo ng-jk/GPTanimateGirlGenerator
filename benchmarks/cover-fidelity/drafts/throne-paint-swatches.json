@@ -1,0 +1,45 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Refine selected painted cloth on the exact existing original Throne manga cover.",
+  "focal": "Short material-specific reflected color and coherent quiet cloth planes.",
+  "decisions": {
+    "moment": "Keep the exact current adult figure and action.",
+    "values": "Use a few readable shade, midtone and light groups per material.",
+    "light": "Use short warm or cool reflection turns at real creases.",
+    "space": "Keep all original framing landmarks and printed positions.",
+    "color": "Follow the sampled range for the named material while holding the rest of the palette.",
+    "material": "Work in broad painted planes with restrained tapered ink and short soft falloff.",
+    "finish": "Return the entire original tall printed page."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/throne-print-ivory-stack.png",
+      "use": "Use this exact full adult figure and the original printed artwork, pose, leg contours, and all type."
+    },
+    {
+      "id": "paint",
+      "role": "finish",
+      "file": "../reference-inputs/throne-paint-swatches-detail-board.png",
+      "use": "Use the eight isolated samples only for the shadows, midtones and light colors of the named fabrics. Render convincing adult anatomy and painted volume from Image 1 and written fold instructions. The labels are for paint identification only."
+    }
+  ],
+  "change": [
+    "Repaint only the red cape and the upper face of the near raised knee. The top four tiles show the cape light, red midtone, turned red and tucked shadow. Make the cape read as broad separate carmine midtones beneath each shoulder, small pale muted red lights pinched against existing creases, and a deep wine-red shadow under a few folds. Keep red visible across the large areas. Break up the long fluorescent edging into small irregular reflections and preserve the original cloth weight and seams.",
+    "On the raised near knee use the lower four tiles as crest, lilac turn, blue-gray midtone and shadow. For the existing knee, use one smaller muted lilac crest, one short softer spill at the joint turn and an uninterrupted dark navy plane below. Split any broad highlight into two uneven close patches whose edges follow the real rounded knee. Keep both gloves unchanged and retain the original knee silhouette and anatomical volume."
+  ],
+  "preserve": [
+    "Keep the original adult face and hair, pose, seated silhouette, silver and gold chair, knees and cuffs, all gold hardware, editorial lettering, imprint and issue badge. Return fully framed at tall 106:183, without losing any existing edge contact."
+  ],
+  "exclude": [
+    "new writing",
+    "a flat color diagram in the cover",
+    "an inset border",
+    "repeated thin electric highlights"
+  ]
+}
