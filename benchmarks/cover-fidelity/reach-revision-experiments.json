@@ -1,0 +1,95 @@
+{
+  "tool": "Codex built-in GPT Image",
+  "method": "Apply one evidence-backed decision correction to each of two existing skirt renders through the shared Prompt Craft compiler. Compare direct follow-up refinements to crown shape and small fold edges. The archive image is used in review only.",
+  "trials": [
+    {
+      "name": "reach-cobalt-lifted-troughs",
+      "base": "reach-print-bleed-proof",
+      "reference": "ref-13",
+      "attachments": [
+        "reach-print-bleed-proof.png"
+      ],
+      "editRegions": [
+        [
+          0.021,
+          0.797,
+          0.861,
+          0.203
+        ]
+      ],
+      "prompt": "Retouch only the cobalt cloth on this original manga cover. Preserve the same adult character, page, pose and red-trimmed clothing design.\n\nUse a 940 × 1673 design canvas (width × height).\n\nFocal read: The outstretched hand and orange-haired face keep the strongest visual weight.\n\nMoment and subject: The same adult cartographer reaches directly to the foreground. Only the skirt fabric below the cyan sash receives new paint.\n\nValue structure: Keep two short dark crease anchors under the thumb and beside the red turn. Raise the darkest black-looking pockets to rich chromatic navy. Round only the broad cobalt ridge below the thumb and keep the skirt mid-dark. Existing red binding follows the same folds.\n\nLight and falloff: One round sky-cobalt rise below the wrist, a broken muted periwinkle reflection near the red hem, and a short cyan edge only beside the sash.\n\nFraming and depth: The repeated skirt planes flow across the lower fifth of the cover. Keep their direction, edges, crop, seams and overlap under the red-trimmed panel.\n\nColor roles: Rich navy cobalt, subdued ultramarine middle tone and a few cool slate and periwinkle lights. Keep existing scarlet and cyan accents.\n\nSurface behavior: Cloth reflections terminate along curves. Firm short transitions mark real folds. Large blue paint planes remain opaque and avoid metallic glints.\n\nDrawing and finish: Simplify angular facets into broad softly turning surfaces and keep a few thinner indigo crease accents.\n\nImage inputs in attachment order:\nImage 1 (target): The generated original manga cover to retouch. The existing exact proportions, pose, crop, editorials and paper govern the result.\n\nChange only these elements:\n- Soften the angular light facets on the navy skirt below the sash into two curved luminous cobalt surfaces.\n- Retain medium cobalt values through the lower left and do not darken the hem.\n\nPreserve these elements:\n- The foreground hand, character's face and hair, gold bracelet, and exact silhouette.\n- Typography, gold buttons, red trim, sash, chain, paper and original full portrait framing.",
+      "draft": "drafts/reach-soft-cobalt-edit.json",
+      "correction": "corrections/reach-cobalt-lifted-troughs.json"
+    },
+    {
+      "name": "reach-cobalt-two-crease-anchors",
+      "base": "reach-cobalt-curved-planes",
+      "reference": "ref-13",
+      "attachments": [
+        "reach-cobalt-curved-planes.png"
+      ],
+      "editRegions": [
+        [
+          0.222,
+          0.781,
+          0.663,
+          0.205
+        ]
+      ],
+      "prompt": "Retouch only the cobalt cloth on this original manga cover. Preserve the same adult character, page, pose and red-trimmed clothing design.\n\nUse a 940 × 1673 design canvas (width × height).\n\nFocal read: The outstretched hand and orange-haired face keep the strongest visual weight.\n\nMoment and subject: The same adult cartographer reaches directly to the foreground. Only the skirt fabric below the cyan sash receives new paint.\n\nValue structure: Keep a mid-dark cobalt skirt with two broad quieter blue pools. The folds remain moderately bright with no large near-black mass.\n\nLight and falloff: One round sky-cobalt rise below the wrist, a broken muted periwinkle reflection near the red hem, and a short cyan edge only beside the sash.\n\nFraming and depth: The repeated skirt planes flow across the lower fifth of the cover. Keep their direction, edges, crop, seams and overlap under the red-trimmed panel.\n\nColor roles: Rich navy cobalt, subdued ultramarine middle tone and a few cool slate and periwinkle lights. Keep existing scarlet and cyan accents.\n\nSurface behavior: Inside the same rounded blue planes, add one short tapered navy crease beginning directly under the sash and one beside the lower turn in red piping. Each is anchored to a real seam and turns into soft cobalt within its surrounding opaque midtone. Preserve the two main broad light pools and original silhouette exactly.\n\nDrawing and finish: Simplify angular facets into broad softly turning surfaces and keep a few thinner indigo crease accents.\n\nImage inputs in attachment order:\nImage 1 (target): The generated original manga cover to retouch. The existing exact proportions, pose, crop, editorials and paper govern the result.\n\nChange only these elements:\n- Soften the angular light facets on the navy skirt below the sash into two curved luminous cobalt surfaces.\n- Retain medium cobalt values through the lower left and do not darken the hem.\n\nPreserve these elements:\n- The foreground hand, character's face and hair, gold bracelet, and exact silhouette.\n- Typography, gold buttons, red trim, sash, chain, paper and original full portrait framing.",
+      "draft": "drafts/reach-curved-cobalt-target.json",
+      "correction": "corrections/reach-cobalt-two-crease-anchors.json"
+    },
+    {
+      "name": "reach-curved-coarse-hair-masses",
+      "base": "reach-cobalt-curved-planes",
+      "reference": "ref-13",
+      "attachments": [
+        "reach-cobalt-curved-planes.png"
+      ],
+      "editRegions": [
+        [
+          0.054,
+          0.106,
+          0.632,
+          0.343
+        ]
+      ],
+      "prompt": "Retouch only the original adult character’s red hair above and around the face on this finished manga jacket. Keep her face, gaze, opening of the mouth, forehead position, head angle and overall head size. Combine the fine cheek tendrils and individual white strokes into two or three grouped tapered coral locks. Each lock uses an opaque coral midtone and a clean warm maroon contact line along its overlap, separated by thin white openings where the hair sweeps away from the face. Keep the established ponytail and volume, with one pale blush-to-lilac broken crown band following several large locks; the broad midtone continues between glints. Use a slightly cooler salmon-coral than the current hot red. Preserve the cyan ribbon, figure and arms, large black masthead, publisher and all trim, chains, softer cobalt skirt and entire page. Return the complete existing tall manga cover."
+    },
+    {
+      "name": "reach-curved-satin-seam",
+      "base": "reach-cobalt-curved-planes",
+      "reference": "ref-13",
+      "attachments": [
+        "reach-cobalt-curved-planes.png"
+      ],
+      "editRegions": [
+        [
+          0.217,
+          0.792,
+          0.656,
+          0.181
+        ]
+      ],
+      "prompt": "On this finished original manga cover make one subtle sewing detail inside the existing soft cobalt skirt. Maintain its exact steel chains, hand, curly warm hair, illustration, original peaked red trim, and broad satin bands. Near the turn of the lower red trim, add one short triangular blue shadow and a narrow seam accent immediately below the raised red edge, to show the trim is on top of the next layer. The seam tapers outward and ends well before the lower edge, and the broad navy remains blue, with an irregular short periwinkle edge on the adjacent face. Keep the fold under the thumb softly lit. Retain the entire existing composition and page dimensions exactly. Return the whole page."
+    },
+    {
+      "name": "reach-curved-broken-cool-pink",
+      "base": "reach-curved-coarse-hair-masses",
+      "reference": "ref-13",
+      "attachments": [
+        "reach-curved-coarse-hair-masses.png"
+      ],
+      "editRegions": [
+        [
+          0.23,
+          0.176,
+          0.435,
+          0.124
+        ]
+      ],
+      "prompt": "Retouch only the already-present highlight in the red-haired adult character's crown on this finished original manga cover. Add a narrow, interrupted pale cool-pink and lilac-white band just left of the hair part. Let the band fan over only three existing broad fringe locks. Each of its small light shapes stops at the existing contour of its own lock, and midtone salmon-coral continues in the gaps. Make the highest light a short smooth reflection, keeping the rest of the pink-coral tone below the face in visual emphasis. Preserve the existing width and shape of every lock, all fringe and hair outline geometry, both eyebrows and eyes, character's pose, head, hands, face, title, original broad navy modeling, chains, impressions, credits, issue badge and whole page. Return the complete original full-size cover."
+    }
+  ]
+}

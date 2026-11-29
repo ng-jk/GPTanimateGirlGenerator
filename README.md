@@ -12,7 +12,7 @@ Copy the [gpt-image-prompt-craft folder](skills/gpt-image-prompt-craft) into you
 
 ### Browser workspace
 
-Run `npm start` and open [Prompt Craft](http://127.0.0.1:4077/craft). Edit the seven visual decisions, open or save a draft JSON, and compile to a ChatGPT prompt, Codex imagegen payload, or Image API manifest. Each is compiled in your browser with the same validation as the CLI. Use the JSON editor to set attachment roles, layout, exact text and edit instructions. You can omit an optional attachment to compare prompt variants. Browser exports keep the attachment paths you entered. Compilation needs no API key and sends no generation request.
+Run `npm start` and open [Prompt Craft](http://127.0.0.1:4077/craft). Edit the seven visual decisions, open or save a draft JSON, and compile to a ChatGPT prompt, Codex imagegen payload, or Image API manifest. Each is compiled in your browser with the same validation as the CLI. Use the JSON editor to set attachment roles, layout, exact text and edit instructions. You can omit an optional attachment to compare prompt variants. After reviewing a render, use **Revise from a visual review** to replace one decision and retain the observation and before-and-after wording in the downloaded draft. Browser exports keep the attachment paths you entered. Compilation needs no API key and sends no generation request.
 
 ### Command line
 

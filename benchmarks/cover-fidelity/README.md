@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **85.0/100** for style, with a range of **83–87/100**. The selected illustration scores range from 90 to 94 and manga-cover type from 92 to 95. The Acrobat Cadet with a closed red-trimmed front panel and credits printed over the fabric entered the shortlist after beating its predecessor in three direct comparisons. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **85.3/100** for style, with a range of **83–87/100**. The selected illustration scores range from 90 to 94 and manga-cover type from 92 to 95. Reaching Cartographer now uses the grouped-hair repaint with soft cobalt folds after it beat its predecessor in all three shared comparisons. Its first review meeting both quality minimums is recorded in the shortlist. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -327,6 +327,14 @@ All ten edits held their input dimensions. The tapered braid changed 0.23% of sa
 The compiled cobalt edit broadened the angular skirt facets into softer blue planes. It won two matched reviews at 86 and 85 for style, with illustration at 89 and 90. A third reviewer scored it 85 for style and 90 for illustration and preferred the existing cover at 88, citing the clearer creases beneath the thumb and red piping. The ten-cover selection is unchanged. The browser Prompt Craft workspace loads the same draft and produces the exact prompt used for the cobalt edit. [Cobalt draft](drafts/reach-soft-cobalt-edit.json) · [Exact prompts](reach-cobalt-experiments.json)
 
 The smaller crown repaint led its first comparison at 85 for style and 89 for illustration. It reduced white glare while keeping some individual pale edge marks. The combined crown and imprint edit improved the print contrast in one review, but altered the cuff into a continuous bright pink rim and scored 80 and 78 for style. Its protected area changed by 3.87% of sampled pixels. The five edits all held their input dimensions. The ledger contains 277 generated studies and 348 blind rechecks. [Edit measurements](reach-cobalt-measurements.json) · [Trial ledger](trials.json)
+
+## Reaching Cartographer review revisions
+
+Two follow-ups applied a single evidence-backed correction through Prompt Craft. Lifting the original dark troughs in the value decision scored 83 for style. The original led that group at 87 because its skirt kept more fold structure. Adding two explicit crease anchors to the material decision of the softer skirt scored 85. That comparison favored the prior curved-plane version at 89 for its broader modeling and coherent creases. The browser workspace produced the same amended prompt as the CLI and preserved the before-and-after decision and observation in its draft history. [Value correction](corrections/reach-cobalt-lifted-troughs.json) · [Material correction](corrections/reach-cobalt-two-crease-anchors.json) · [Exact prompts](reach-revision-experiments.json)
+
+The grouped hair repaint kept the softer navy folds and cleared some individual strands from around the eyes. It scored 87, 86 and 85 for style in three comparisons, ahead of the outgoing cover at 81, 84 and 81. Its illustration ratings were 89, 92 and 91. The first eligible review recorded 86 for style and 92 for both illustration and cover type. The later narrow cool-pink reflection scored 83 and 84 for style. It fragmented the pale crown band more than the broader edit.
+
+The grouped-hair repaint changed 1.84% of sampled pixels outside its planned region. The value correction was a fraction of a percent wider in aspect ratio. The other four outputs held their input dimensions. The ledger contains 282 generated studies and 361 blind rechecks. [Edit measurements](reach-revision-measurements.json) · [Trial ledger](trials.json)
 
 ## Run the benchmark
 

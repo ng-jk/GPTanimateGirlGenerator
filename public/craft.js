@@ -1,4 +1,4 @@
-import { compile, slots } from '/craft-core.mjs';
+import { applyCorrection, compile, slots } from '/craft-core.mjs';
 
 const $ = (id) => document.getElementById(id);
 const form = $('draft-form');
@@ -20,6 +20,7 @@ for (const [key, description] of labels) {
   input.rows = 2;
   row.append(label, input);
   $('decisions').append(row);
+  $('correction-slot').append(new Option(description, key));
 }
 
 function announce(message, error = false) {
@@ -47,7 +48,7 @@ function clearOutput() {
   $('warnings').hidden = true;
 }
 
-function useDraft(value) {
+function useDraft(value, retainOmission = false) {
   if (!value || typeof value !== 'object' || Array.isArray(value)) throw new Error('Draft JSON must be an object.');
   draft = value;
   jsonEdited = false;
@@ -58,6 +59,7 @@ function useDraft(value) {
   $('height').value = value.canvas?.height ?? '';
   for (const [key] of labels) $('decision-' + key).value = value.decisions?.[key] ?? '';
   $('draft-json').value = jsonFormat(draft);
+  const omission = retainOmission ? $('omit').value : '';
   const choices = [new Option('Keep all references', '')];
   for (const reference of Array.isArray(draft.references) ? draft.references : []) {
     if (typeof reference?.id === 'string' && reference.role !== 'target') {
@@ -65,8 +67,51 @@ function useDraft(value) {
     }
   }
   $('omit').replaceChildren(...choices);
+  $('omit').value = choices.some(({ value }) => value === omission) ? omission : '';
   $('omit-field').hidden = choices.length < 2;
+  showHistory(draft.history);
+  $('correction-status').hidden = true;
   clearOutput();
+}
+
+function showHistory(history) {
+  const entries = Array.isArray(history) ? history.filter((entry) => Object.hasOwn(slots, entry?.slot)) : [];
+  $('history-panel').hidden = entries.length === 0;
+  $('history-title').textContent = 'Revision history (' + entries.length + ')';
+  $('correction-history').replaceChildren(...entries.map(({ slot, evidence, before, after }) => {
+    const row = item(slots[slot]);
+    for (const [label, value] of [['Observation', evidence], ['Before', before], ['After', after]]) {
+      const paragraph = document.createElement('p');
+      const heading = document.createElement('strong');
+      heading.textContent = label + ' ';
+      paragraph.append(heading, String(value ?? ''));
+      row.append(paragraph);
+    }
+    return row;
+  }));
+}
+
+function correctDraft() {
+  const status = $('correction-status');
+  status.hidden = false;
+  try {
+    if (jsonEdited) throw new Error('Apply the edited draft JSON before revising a decision.');
+    const correction = {
+      slot: $('correction-slot').value,
+      evidence: $('correction-evidence').value.trim(),
+      replacement: $('correction-replacement').value.trim(),
+    };
+    const updated = applyCorrection(currentDraft(), correction);
+    compile(updated);
+    useDraft(updated, true);
+    compileDraft();
+    status.hidden = false;
+    status.textContent = 'Revised ' + slots[correction.slot].toLowerCase() + '. The previous decision is in revision history.';
+    status.removeAttribute('data-error');
+  } catch (error) {
+    status.textContent = error.message;
+    status.setAttribute('data-error', '');
+  }
 }
 
 function download(name, value, type) {
@@ -150,6 +195,7 @@ $('draft-json').addEventListener('input', () => {
   announce('Apply the edited draft JSON to update the form.');
 });
 $('load-example').addEventListener('click', loadExample);
+$('apply-correction').addEventListener('click', correctDraft);
 $('load-draft').addEventListener('click', () => $('draft-file').click());
 $('draft-file').addEventListener('change', async () => {
   const file = $('draft-file').files[0];

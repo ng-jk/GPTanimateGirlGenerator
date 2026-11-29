@@ -42,6 +42,21 @@
           <legend>Seven visual decisions</legend>
           <div id="decisions"></div>
         </fieldset>
+        <details class="craft-advanced">
+          <summary>Revise from a visual review</summary>
+          <p class="hint">Record a visible difference and replace the decision that controls it.</p>
+          <div class="field"><label for="correction-slot">Decision to revise</label><select id="correction-slot"></select></div>
+          <div class="field"><label for="correction-evidence">What changed in the image</label><textarea id="correction-evidence" rows="2"></textarea></div>
+          <div class="field"><label for="correction-replacement">Replacement instruction</label><textarea id="correction-replacement" rows="3"></textarea></div>
+          <div class="actions">
+            <button class="button secondary" type="button" id="apply-correction">Apply correction</button>
+          </div>
+          <p id="correction-status" class="hint craft-status" role="status" aria-live="polite" hidden></p>
+          <details class="craft-history" id="history-panel" hidden>
+            <summary id="history-title">Revision history</summary>
+            <ol id="correction-history"></ol>
+          </details>
+        </details>
         <details id="advanced" class="craft-advanced">
           <summary>References, layout and draft JSON</summary>
           <p class="hint">Use JSON to add ordered image inputs, exact lettering, and edit instructions.</p>
