@@ -1,0 +1,50 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Unify the two adult portraits in the original Duet manga cover with selective navy-teal hair paint.",
+  "focal": "Unify the two adult portraits in the original Duet manga cover with selective navy-teal hair paint.",
+  "decisions": {
+    "moment": "Hold adult figures and poses.",
+    "values": "Use broad opaque hair paint and sparse high-value accents.",
+    "light": "Break the light where neighboring locks turn and overlap.",
+    "space": "Keep silhouettes and paper gaps exactly as drawn.",
+    "color": "Retain the dark or warm base hues and indicated cool turns.",
+    "material": "Group local hair planes with a small number of clear contour turns.",
+    "finish": "Keep original titles, credits and exact full-bleed cover."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/duet-close-study-direct.png",
+      "use": "Keep the first image as the complete artwork and the exact edit target."
+    },
+    {
+      "id": "matched",
+      "role": "finish",
+      "file": "../reference-inputs/duet-hair-order-matched.png",
+      "use": "Use this two-portrait crop for the smoky dark blue palette and overall balance of dark hair, white paper, and pale edge accents. Keep all silhouettes and features from the original generated cover."
+    },
+    {
+      "id": "analogue",
+      "role": "finish",
+      "file": "../reference-inputs/duet-hair-order-analogue.png",
+      "use": "Use this separate teal hair study only for scale and interruption of directional shine, with large low-gloss colored planes and a few short highlights. Keep hair shapes, all anatomy, attire and type from the first image."
+    }
+  ],
+  "change": [
+    "Keep the exact poses, silhouettes, hairstyles, ornaments and features of both adults, including the spaces between their profiles. Edit only paint within the existing dark hair of the bowing figure and reclining figure. Group the fine lavender-purple highlights into three or four larger lock-shaped planes of dark teal-blue and navy per head. Keep subdued blue-gray at the edge toward paper. Let a few short interrupted pale blue and lilac accents follow existing large lock directions and turn sharply only where those locks cross.",
+    "Leave the deep navy bulk of each hairstyle readable. Give each head only two short dark ink separations where overlapping locks require them. Preserve the identity and placement of both existing gold pins or ornaments, every strand outline against the white, and all visible print. Leave the faces, hand, jackets, chair and book fixed."
+  ],
+  "preserve": [
+    "Preserve both original adult characters, gestures and expression, all clothes, chair reflections, book, editorial print and exact tall 106:183 trim. Return the complete cover."
+  ],
+  "exclude": [
+    "added letters",
+    "borders",
+    "long repeated hair streaks"
+  ]
+}

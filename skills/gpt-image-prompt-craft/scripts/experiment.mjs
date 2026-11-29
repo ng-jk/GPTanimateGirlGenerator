@@ -30,13 +30,28 @@ function compileVariant(draft, variant, settings, resolveFile) {
   }
 
   const references = draft.references ?? [];
+  const refsById = new Map(references.map((ref) => [ref.id, ref]));
   for (const id of Object.keys(files)) {
-    if (!references.some((ref) => ref.id === id)) throw new Error(name + ' uses unknown reference ID: ' + id);
+    if (!refsById.has(id)) throw new Error(name + ' uses unknown reference ID: ' + id);
     if (without.includes(id)) throw new Error(name + ' cannot omit and replace the same reference: ' + id);
+  }
+  let ordered = references;
+  if (Object.hasOwn(variant, 'order')) {
+    for (const id of without) {
+      if (!refsById.has(id)) throw new Error('Unknown reference ID: ' + id);
+      if (refsById.get(id).role === 'target') throw new Error('The edit target is required in every prompt variant.');
+    }
+    const retained = references.filter(({ id }) => !without.includes(id));
+    const { order } = variant;
+    if (!Array.isArray(order) || order.length !== retained.length || new Set(order).size !== order.length ||
+        !order.every((id) => refsById.has(id) && !without.includes(id))) {
+      throw new Error(name + ' order must list each retained reference ID exactly once.');
+    }
+    ordered = [...order.map((id) => refsById.get(id)), ...without.map((id) => refsById.get(id))];
   }
   const variantDraft = {
     ...draft,
-    references: references.map((ref) => ({ ...ref, file: resolveFile(Object.hasOwn(files, ref.id) ? files[ref.id] : ref.file) })),
+    references: ordered.map((ref) => ({ ...ref, file: resolveFile(Object.hasOwn(files, ref.id) ? files[ref.id] : ref.file) })),
     ...(hasChange ? { change: variant.change } : {}),
   };
   return { product: compile(variantDraft, { ...settings, withoutReference: without }), change: variantDraft.change ?? [] };
@@ -45,11 +60,17 @@ function compileVariant(draft, variant, settings, resolveFile) {
 function referenceChanges(baseline, variant) {
   const baseFiles = new Map(baseline.map(({ id, file }) => [id, file]));
   const variantFiles = new Map(variant.map(({ id, file }) => [id, file]));
-  return {
+  const changes = {
     added: variant.filter(({ id }) => !baseFiles.has(id)).map(({ id }) => id),
     removed: baseline.filter(({ id }) => !variantFiles.has(id)).map(({ id }) => id),
     replaced: variant.filter(({ id, file }) => baseFiles.has(id) && baseFiles.get(id) !== file).map(({ id }) => id),
   };
+  const previousOrder = baseline.filter(({ id }) => variantFiles.has(id)).map(({ id }) => id);
+  const nextOrder = variant.filter(({ id }) => baseFiles.has(id)).map(({ id }) => id);
+  if (previousOrder.some((id, index) => id !== nextOrder[index])) {
+    changes.order = { before: baseline.map(({ id }) => id), after: variant.map(({ id }) => id) };
+  }
+  return changes;
 }
 
 export function compileExperiment(draft, matrix, settings = {}, resolveFile = (file) => file) {
@@ -59,7 +80,7 @@ export function compileExperiment(draft, matrix, settings = {}, resolveFile = (f
   }
   const ids = new Set();
   for (const variant of matrix.variants) {
-    checkFields(variant, ['id', 'without', 'files', 'change'], 'Experiment variant');
+    checkFields(variant, ['id', 'without', 'files', 'change', 'order'], 'Experiment variant');
     if (typeof variant.id !== 'string' || !/^[a-z][a-z0-9-]*$/i.test(variant.id) || ids.has(variant.id)) {
       throw new Error('Variant IDs must be distinct and start with a letter, followed by letters, numbers or hyphens.');
     }

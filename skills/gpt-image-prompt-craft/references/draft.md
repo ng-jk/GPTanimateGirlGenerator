@@ -81,6 +81,8 @@ The output gives each variant its normal `compile` payload, the resolved attachm
 
 For an edit draft, a variant may provide a non-empty `change` list to replace the draft's edit instructions. Omit `files` and `without` to hold the inputs fixed while testing wording. The report adds `changes.instructions` with `before` and `after` lists when the instructions differ from the named baseline. The brief, preservation directions and other draft fields carry through. [Edit wording matrix](../examples/edit-wording-experiment.json)
 
+Use `order` to list all retained reference IDs in the sequence you want to test. An edit still requires the target first. The compiler renumbers attachments and their prompt instructions together. It adds `changes.order` when references present in both versions move relative to each other. Each reference keeps its existing role and usage text. Use reference roles or visual descriptions in your own prose so that its meaning stays the same after reordering.
+
 ## Compact prompts for local edits
 
 Use `--compact-edit` with an edit draft when the current image already has the pose, composition and typography you want. The short prompt leads with the width-to-height ratio and includes the brief, `change`, `preserve`, ordered references, and any layout, palette and exclusions. Use a full compile to include the focal read and all seven decisions. Carry any visual direction essential to the compact prompt into `change` or `preserve`. For a prepared insert, describe its position and name the details it should supply in the reference's `use` field.

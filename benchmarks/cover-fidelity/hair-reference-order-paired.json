@@ -1,0 +1,1301 @@
+{
+  "reach": {
+    "againstMatchedFirst": {
+      "anchor": "reach-hair-order-matched-first.png",
+      "references": [
+        "ref-13"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, hair reference order reach methods",
+        "independent blind visual reviewer, hair reference order reach repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "reach-hair-order-analogue-first.png",
+          "reviewed": 2,
+          "wins": 0,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 81,
+            "median": 82.5,
+            "maximum": 84
+          },
+          "pairedStyleDifference": {
+            "minimum": -1,
+            "median": -1,
+            "maximum": -1
+          },
+          "quality": {
+            "minimum": 91,
+            "median": 91.5,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 98,
+            "median": 98,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, hair reference order reach methods",
+              "anchorStyle": 82,
+              "style": 81,
+              "quality": 92,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, hair reference order reach repeat",
+              "anchorStyle": 85,
+              "style": 84,
+              "quality": 91,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "reach-close-study-direct.png",
+          "reviewed": 2,
+          "wins": 0,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 81,
+            "median": 81.5,
+            "maximum": 82
+          },
+          "pairedStyleDifference": {
+            "minimum": -3,
+            "median": -2,
+            "maximum": -1
+          },
+          "quality": {
+            "minimum": 91,
+            "median": 92,
+            "maximum": 93
+          },
+          "type": {
+            "minimum": 98,
+            "median": 98,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, hair reference order reach methods",
+              "anchorStyle": 82,
+              "style": 81,
+              "quality": 93,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, hair reference order reach repeat",
+              "anchorStyle": 85,
+              "style": 82,
+              "quality": 91,
+              "type": 98
+            }
+          ]
+        }
+      ]
+    },
+    "againstPrior": {
+      "anchor": "reach-close-study-direct.png",
+      "references": [
+        "ref-13"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, hair reference order reach methods",
+        "independent blind visual reviewer, hair reference order reach repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "reach-hair-order-analogue-first.png",
+          "reviewed": 2,
+          "wins": 1,
+          "ties": 1,
+          "losses": 0,
+          "style": {
+            "minimum": 81,
+            "median": 82.5,
+            "maximum": 84
+          },
+          "pairedStyleDifference": {
+            "minimum": 0,
+            "median": 1,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 91,
+            "median": 91.5,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 98,
+            "median": 98,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, hair reference order reach methods",
+              "anchorStyle": 81,
+              "style": 81,
+              "quality": 92,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, hair reference order reach repeat",
+              "anchorStyle": 82,
+              "style": 84,
+              "quality": 91,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "reach-hair-order-matched-first.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 82,
+            "median": 83.5,
+            "maximum": 85
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 2,
+            "maximum": 3
+          },
+          "quality": {
+            "minimum": 92,
+            "median": 92.5,
+            "maximum": 93
+          },
+          "type": {
+            "minimum": 98,
+            "median": 98,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, hair reference order reach methods",
+              "anchorStyle": 81,
+              "style": 82,
+              "quality": 93,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, hair reference order reach repeat",
+              "anchorStyle": 82,
+              "style": 85,
+              "quality": 92,
+              "type": 98
+            }
+          ]
+        }
+      ]
+    },
+    "reviews": {
+      "reach-methods": [
+        {
+          "candidate": "reach-hair-order-analogue-first.png",
+          "origin": "generated-retouch",
+          "variant": "hair reference order, analogue-first",
+          "references": [
+            "ref-13"
+          ],
+          "reviewer": "independent blind visual reviewer, hair reference order reach methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Foreground reach and high knot fit, with more lower blue and open mid-left chain."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Core colors fit with warmer peach and electric cyan."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Heavier hand outlines and detailed eyes add marks."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Jagged peach patches are flatter than source reflection."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Main print hierarchy fits with inset masthead and small glowing imprint."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Replace the flat crown patches with a pale-cool broken band.",
+          "sha256": "bebf5f4c3f7a1c5fd128e424dee5b432127309b6097cf579f853c276553d1bae"
+        },
+        {
+          "candidate": "reach-hair-order-matched-first.png",
+          "origin": "generated-retouch",
+          "variant": "hair reference order, matched-first",
+          "references": [
+            "ref-13"
+          ],
+          "reviewer": "independent blind visual reviewer, hair reference order reach methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Strong silhouette and overlap, with a wide lower blue sweep."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Dustier pink helps, while skin and sash remain strong."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Fringe grouping is clearer and eye lines remain dense."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Broad crown band follows the lighting, with softly repeated scallops."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Hierarchy holds, with inset display type and small lower imprint."
+            }
+          },
+          "quality": {
+            "score": 93,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Paint the sash quieter blue-teal with fine ribs and restrained light.",
+          "sha256": "2a67f7ccb16a751f667056ffb22b316350d5281e0433cc2f24308ad0ece14580"
+        },
+        {
+          "candidate": "reach-close-study-direct.png",
+          "origin": "generated-retouch",
+          "variant": "close study repaint, direct",
+          "sha256": "55d2d9ea1f1d35b2d3e68e475f585b124301d9b241c772abb7bea930995b9c03",
+          "references": [
+            "ref-13"
+          ],
+          "reviewer": "independent blind visual reviewer, hair reference order reach methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Hand and counter-arm pose hold, with a more open chain frame."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Warmer coral fits base hue, while scarlet and cyan are stronger."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Bright strand traces and heavier hair edges increase detail."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Crown gloss fits in amount but long streaks differ."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Print system remains strong with inset display and lighter imprint."
+            }
+          },
+          "quality": {
+            "score": 93,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Remove isolated gloss lines and concentrate a few pale crown breaks."
+        }
+      ],
+      "reach-repeat": [
+        {
+          "candidate": "reach-close-study-direct.png",
+          "origin": "generated-retouch",
+          "variant": "close study repaint, direct",
+          "sha256": "55d2d9ea1f1d35b2d3e68e475f585b124301d9b241c772abb7bea930995b9c03",
+          "references": [
+            "ref-13"
+          ],
+          "reviewer": "independent blind visual reviewer, hair reference order reach repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Reach and title align, with a straighter rear arm and wider skirt."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Hot orange-red and cyan depart from salmon and cool teal."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Fine strands and iris accents are denser."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Palm gradients and fine crown shine differ from hard localized reflections."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Main volume cues hold with inset masthead and heavier halo."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Group fine crown streaks into one curved band and a few marks."
+        },
+        {
+          "candidate": "reach-hair-order-matched-first.png",
+          "origin": "generated-retouch",
+          "variant": "hair reference order, matched-first",
+          "references": [
+            "ref-13"
+          ],
+          "reviewer": "independent blind visual reviewer, hair reference order reach repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Clear reach and counter-arm, with a larger shoulder gap and lower sweep."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Muted rose is closer, with electric sash and warm skin."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Fringe grouping fits, though eyes remain dense."
+            },
+            "material": {
+              "score": 17,
+              "evidence": "Larger bands and tapered tips help, with matte sheen and less distinct reflection."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Strong hierarchy, with simpler badge rings and inset masthead."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Carry a cool pink-white glint across the crown to two or three bang tips.",
+          "sha256": "2a67f7ccb16a751f667056ffb22b316350d5281e0433cc2f24308ad0ece14580"
+        },
+        {
+          "candidate": "reach-hair-order-analogue-first.png",
+          "origin": "generated-retouch",
+          "variant": "hair reference order, analogue-first",
+          "references": [
+            "ref-13"
+          ],
+          "reviewer": "independent blind visual reviewer, hair reference order reach repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Strong figure and masthead overlap, with straighter arm and wider skirt."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Salmon base fits, with cream rather than cool light."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Broad fringe fits with dark inner seam and dense eyes."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Flat cream patch covers the forelock rather than curving around it."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Volume structure holds with smaller publisher mark."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Narrow the cream patch and break it at individual locks.",
+          "sha256": "bebf5f4c3f7a1c5fd128e424dee5b432127309b6097cf579f853c276553d1bae"
+        }
+      ]
+    }
+  },
+  "duet": {
+    "againstMatchedFirst": {
+      "anchor": "duet-hair-order-matched-first.png",
+      "references": [
+        "ref-18"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, hair reference order duet methods",
+        "independent blind visual reviewer, hair reference order duet repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "duet-hair-order-analogue-first.png",
+          "reviewed": 2,
+          "wins": 1,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 77,
+            "median": 79.5,
+            "maximum": 82
+          },
+          "pairedStyleDifference": {
+            "minimum": -1,
+            "median": 0.5,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 91,
+            "median": 91,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 96,
+            "median": 97,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, hair reference order duet methods",
+              "anchorStyle": 78,
+              "style": 77,
+              "quality": 91,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, hair reference order duet repeat",
+              "anchorStyle": 80,
+              "style": 82,
+              "quality": 91,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "duet-close-study-direct.png",
+          "reviewed": 2,
+          "wins": 1,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 76,
+            "median": 77.5,
+            "maximum": 79
+          },
+          "pairedStyleDifference": {
+            "minimum": -4,
+            "median": -1.5,
+            "maximum": 1
+          },
+          "quality": {
+            "minimum": 91,
+            "median": 91.5,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 96,
+            "median": 97,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, hair reference order duet methods",
+              "anchorStyle": 78,
+              "style": 79,
+              "quality": 92,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, hair reference order duet repeat",
+              "anchorStyle": 80,
+              "style": 76,
+              "quality": 91,
+              "type": 98
+            }
+          ]
+        }
+      ]
+    },
+    "againstPrior": {
+      "anchor": "duet-close-study-direct.png",
+      "references": [
+        "ref-18"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, hair reference order duet methods",
+        "independent blind visual reviewer, hair reference order duet repeat",
+        "independent blind visual reviewer, hair reference order duet repair",
+        "independent blind visual reviewer, hair reference order duet check"
+      ],
+      "comparisons": [
+        {
+          "candidate": "duet-hair-order-analogue-first.png",
+          "reviewed": 4,
+          "wins": 3,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 77,
+            "median": 78,
+            "maximum": 82
+          },
+          "pairedStyleDifference": {
+            "minimum": -2,
+            "median": 3.5,
+            "maximum": 6
+          },
+          "quality": {
+            "minimum": 90,
+            "median": 91,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 96,
+            "median": 96.5,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, hair reference order duet methods",
+              "anchorStyle": 79,
+              "style": 77,
+              "quality": 91,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, hair reference order duet repeat",
+              "anchorStyle": 76,
+              "style": 82,
+              "quality": 91,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, hair reference order duet repair",
+              "anchorStyle": 73,
+              "style": 77,
+              "quality": 90,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, hair reference order duet check",
+              "anchorStyle": 76,
+              "style": 79,
+              "quality": 91,
+              "type": 96
+            }
+          ]
+        },
+        {
+          "candidate": "duet-hair-order-matched-first.png",
+          "reviewed": 2,
+          "wins": 1,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 78,
+            "median": 79,
+            "maximum": 80
+          },
+          "pairedStyleDifference": {
+            "minimum": -1,
+            "median": 1.5,
+            "maximum": 4
+          },
+          "quality": {
+            "minimum": 92,
+            "median": 92,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 96,
+            "median": 97,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, hair reference order duet methods",
+              "anchorStyle": 79,
+              "style": 78,
+              "quality": 92,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, hair reference order duet repeat",
+              "anchorStyle": 76,
+              "style": 80,
+              "quality": 92,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "duet-hair-order-silver-fringe.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 78,
+            "median": 79,
+            "maximum": 80
+          },
+          "pairedStyleDifference": {
+            "minimum": 2,
+            "median": 4.5,
+            "maximum": 7
+          },
+          "quality": {
+            "minimum": 91,
+            "median": 92.5,
+            "maximum": 94
+          },
+          "type": {
+            "minimum": 96,
+            "median": 96.5,
+            "maximum": 97
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, hair reference order duet repair",
+              "anchorStyle": 73,
+              "style": 80,
+              "quality": 94,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, hair reference order duet check",
+              "anchorStyle": 76,
+              "style": 78,
+              "quality": 91,
+              "type": 96
+            }
+          ]
+        }
+      ]
+    },
+    "reviews": {
+      "duet-methods": [
+        {
+          "candidate": "duet-hair-order-analogue-first.png",
+          "origin": "generated-retouch",
+          "variant": "hair reference order, analogue-first",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, hair reference order duet methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Duet and rising chair fit, with larger face gap and cut thigh."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Warm skin and orange gilding dominate, and shoulder lacks pale contrast."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Zigzag teal swatches and more costume marks differ."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Thin chrome bands and bright finger facets are more reflective."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Type hierarchy holds with inset masthead and harder credit outlines."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Merge chair lights into broad warm irregular bands and darker pockets.",
+          "sha256": "2057e59a353c0baf7a88f4ff9abf21810b303822bc2a290f1d793269aec518f5"
+        },
+        {
+          "candidate": "duet-hair-order-matched-first.png",
+          "origin": "generated-retouch",
+          "variant": "hair reference order, matched-first",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, hair reference order duet methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Pose and chair hold with more central white and heavier lower crop."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Cool hair fits, with warmer skin and a dark fringe."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Larger connected locks improve line economy."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Smooth thigh and chair paint remain more polished."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Title and badge hold with ornate rules."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Restore the pale silver shoulder fringe against the jacket.",
+          "sha256": "d436aafc3dbf1dc89cec2735252bf03964e7846f0c5f0c1480adf80ada45916c"
+        },
+        {
+          "candidate": "duet-close-study-direct.png",
+          "origin": "generated-retouch",
+          "variant": "close study repaint, direct",
+          "sha256": "9f7b473aa6f7da88efd5ef472cb6a11830716d664bab45bed3c6922f47c0f41a",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, hair reference order duet methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Strong diagonal poses with a wide central white break."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Silver fringe and cream-pink glints recover lighter accents."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Fragmented bright crown lines make finer groups than source."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Repeated hot hair and gold glints look metallic."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Shared print hierarchy, with hard credit halos and inset title."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Group reflections into a pale rim and a few pink-cream strokes."
+        }
+      ],
+      "duet-repeat": [
+        {
+          "candidate": "duet-close-study-direct.png",
+          "origin": "generated-retouch",
+          "variant": "close study repaint, direct",
+          "sha256": "9f7b473aa6f7da88efd5ef472cb6a11830716d664bab45bed3c6922f47c0f41a",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, hair reference order duet repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Figures and gold diagonal fit with wider gap and heavier thigh crop."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Lavender hair, hot skin and orange compete with navy and ochre."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Crown, eyes and accessories are denser."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Sharp hair, skin and metal reflections are busier."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Print hierarchy works, with inset title and narrow outlined credits."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Group each crown into broad dark masses with one broken ivory-pink light."
+        },
+        {
+          "candidate": "duet-hair-order-matched-first.png",
+          "origin": "generated-retouch",
+          "variant": "hair reference order, matched-first",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, hair reference order duet repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Pairing, chair and print overlap hold with larger white wedge."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Navy-teal fits, with a lost pale fringe and strong gold."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Broad locks improve economy with finer facial and costume marks."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Hair is less glittery, with polished chair and hand reflections."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Large serif and issue mark fit with ornate small credit rules."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Paint the chair in broad ochre and brown planes with a broken cream light.",
+          "sha256": "d436aafc3dbf1dc89cec2735252bf03964e7846f0c5f0c1480adf80ada45916c"
+        },
+        {
+          "candidate": "duet-hair-order-analogue-first.png",
+          "origin": "generated-retouch",
+          "variant": "hair reference order, analogue-first",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, hair reference order duet repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Standing and reclining diagonal aligns, with more white and less lower breathing room."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Navy and blue-green palette is close with stronger highlights."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Stepped lock groups read well with fine accessories."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Quiet hair improves, with overly even teal ribbons and glossy gold."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Hierarchy is strong, with more inset masthead and smaller imprint."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Break long teal reflections into irregular glints with dark gaps.",
+          "sha256": "2057e59a353c0baf7a88f4ff9abf21810b303822bc2a290f1d793269aec518f5"
+        }
+      ],
+      "duet-repair": [
+        {
+          "candidate": "duet-close-study-direct.png",
+          "origin": "generated-retouch",
+          "variant": "close study repaint, direct",
+          "sha256": "9f7b473aa6f7da88efd5ef472cb6a11830716d664bab45bed3c6922f47c0f41a",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, hair reference order duet repair",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Figure and chair align, with bigger face gap and heavier lower crop."
+            },
+            "values": {
+              "score": 14,
+              "evidence": "Lavender glints across both heads change the balance."
+            },
+            "drawing": {
+              "score": 13,
+              "evidence": "Scattered flyaways and small reflections make hair busier."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Hair is glossy strand by strand and gold has long hot stripes."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Manga typography fits with harder outlines and inset title."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Merge lilac highlights into a few cool broken planes."
+        },
+        {
+          "candidate": "duet-hair-order-analogue-first.png",
+          "origin": "generated-retouch",
+          "variant": "hair reference order, analogue-first",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, hair reference order duet repair",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Shared diagonal, wide white gap and more art at foot."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Navy and teal suppress violet, with blue replacing silver fringe."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Broad locks help, though hair merges into shoulder ornament."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Gold reflections stay long and brighter than source."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Type hierarchy holds with sharper outlined names."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Restore pale silver fringe and separate it from the hair.",
+          "sha256": "2057e59a353c0baf7a88f4ff9abf21810b303822bc2a290f1d793269aec518f5"
+        },
+        {
+          "candidate": "duet-hair-order-silver-fringe.png",
+          "origin": "generated-retouch",
+          "variant": "hair reference order, restore silver shoulder fringe and grouped hair light",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, hair reference order duet repair",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Strong diagonal with wider white between faces and heavier lower crop."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Navy hair and pale silver fringe fit with hotter skin and scarlet."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Broader hair groups and a clean shoulder boundary help."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Gold retains long bright ribbons beside quieter hair."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Strong volume hierarchy, with inset masthead and diamond rules."
+            }
+          },
+          "quality": {
+            "score": 94,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Use fewer broken cream-yellow chair highlights and deeper brown reflections.",
+          "sha256": "66868e711969ed1b1df820f9a8fc26c18f8881fe2b02a15ad1c84911d3525c18"
+        }
+      ],
+      "duet-check": [
+        {
+          "candidate": "duet-hair-order-silver-fringe.png",
+          "origin": "generated-retouch",
+          "variant": "hair reference order, restore silver shoulder fringe and grouped hair light",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, hair reference order duet check",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Diagonal poses fit with more white between faces and thigh cropped at foot."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Navy, silver, warm pink and gold recover the color order."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Fine braid, hair, pin and coat accents add detail."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Smooth skin and sharp hot chair and hand glints are still stronger."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Major editorial hierarchy aligns with inset title and outlined rules."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Paint the chair in broader ochre, cream and brown planes.",
+          "sha256": "66868e711969ed1b1df820f9a8fc26c18f8881fe2b02a15ad1c84911d3525c18"
+        },
+        {
+          "candidate": "duet-close-study-direct.png",
+          "origin": "generated-retouch",
+          "variant": "close study repaint, direct",
+          "sha256": "9f7b473aa6f7da88efd5ef472cb6a11830716d664bab45bed3c6922f47c0f41a",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, hair reference order duet check",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Figure and title hierarchy hold with larger gap and lower crop."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Rosy highlights and silver arm fringe fit, with excess lavender."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Repeated hair glints split locks into small forms."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Hair looks mirror-like with bright hand and chair."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Print is close, with a less diffuse credit halo."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Keep dark navy masses and use one irregular crown highlight per head."
+        },
+        {
+          "candidate": "duet-hair-order-analogue-first.png",
+          "origin": "generated-retouch",
+          "variant": "hair reference order, analogue-first",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, hair reference order duet check",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Duet silhouette reads with larger white gap and more lower crop."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Blue hair masses fit, but blue fringe loses a pale value break."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Broad hair shapes are closest, with more detailed faces and clothing."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Quiet hair planes help, though chair and hand remain glossy."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Title and volume order work with inset display and hard outlined credits."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Restore silver-white shoulder fringe with muted blue-gray shade.",
+          "sha256": "2057e59a353c0baf7a88f4ff9abf21810b303822bc2a290f1d793269aec518f5"
+        }
+      ]
+    }
+  }
+}

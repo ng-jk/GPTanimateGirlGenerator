@@ -104,6 +104,37 @@ test('an edit wording experiment keeps attachments and reports the exact instruc
   assert.deepEqual(draft, original);
 });
 
+test('reference order experiments renumber attachments and preserve the required edit target', async (t) => {
+  const draft = await load(example('local-cover-edit'));
+  draft.references.push({ id: 'paint', role: 'finish', file: 'paint.png', use: 'Use its short irregular highlights.' });
+  const original = structuredClone(draft);
+  const before = ['target', 'sleeve-detail', 'paint'];
+  const after = ['target', 'paint', 'sleeve-detail'];
+  const matrix = { baseline: 'original', variants: [
+    { id: 'original' }, { id: 'swapped', order: after },
+    { id: 'omit', without: ['sleeve-detail'], order: ['target', 'paint'] },
+  ] };
+  const folder = await directory(t);
+  const draftFile = join(folder, 'draft.json');
+  const matrixFile = join(folder, 'matrix.json');
+  await Promise.all([writeFile(draftFile, JSON.stringify(draft)), writeFile(matrixFile, JSON.stringify(matrix))]);
+  const result = cli('experiment', draftFile, matrixFile, '--target', 'codex', '--compact-edit');
+  assert.equal(result.status, 0, result.stderr);
+  const [baseline, swapped, omit] = JSON.parse(result.stdout).variants;
+  const [target, sleeve, paint] = baseline.payload.referenced_image_paths;
+  assert.deepEqual(swapped.payload.referenced_image_paths, [target, paint, sleeve]);
+  assert.deepEqual(swapped.references.map(({ id, index }) => [id, index]), after.map((id, i) => [id, i + 1]));
+  assert.match(swapped.payload.prompt, /Image 2 \(finish\): Use its short irregular highlights\./);
+  assert.match(swapped.payload.prompt, /Image 3 \(insert\):/);
+  assert.deepEqual(swapped.changes, { added: [], removed: [], replaced: [], order: { before, after } });
+  assert.deepEqual(omit.changes, { added: [], removed: ['sleeve-detail'], replaced: [] });
+  const order = (ids) => ({ ...matrix, variants: [{ id: 'original' }, { id: 'ordered', order: ids }] });
+  assert.throws(() => compileExperiment(draft, order(['target', 'paint'])), /each retained reference ID/);
+  assert.throws(() => compileExperiment(draft, order(['target', 'paint', 'paint'])), /each retained reference ID/);
+  assert.throws(() => compileExperiment(draft, order(['paint', 'target', 'sleeve-detail'])), /must be image 1/);
+  assert.deepEqual(draft, original);
+});
+
 test('a layout compiles to exact lettering, front-to-back guidance and an ordered edit request', async () => {
   const draft = await load(example('manga-cover'));
   assert.deepEqual(lint(draft), []);

@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.6/100** for style, with a range of **79–85/100**. Illustration scores range from 90 to 94 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.5/100** for style, with a range of **78–85/100**. Illustration scores range from 90 to 94 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -838,6 +838,16 @@ On Rings, bringing the far glove into the existing blue-white treatment scored 8
 Steel Warden's blade-only repaint scored 79 and 82 for style and 90 and 91 for finish. It beat the selected cover by three style points in both shared reviews. Adding the adjoining lower plate split the style comparison with the blade-only repaint at 80 to 79 and 81 to 82, and received 89 for finish in one review. The rear opening and front cutting edge remain distinct. The lower armor still shows more sheen and panel lines than the source. The blade-only version changed 3.86% of sampled pixels outside the larger shared edit area, compared with 6.54% for the two-surface version. All four full covers held the reference ratio within 0.07%. [Blind comparisons](material-continuity-paired.json) · [Frame and drift measurements](material-continuity-measurements.json)
 
 Rings and Steel Warden enter at their lower style reviews, 82 and 79. The outgoing Steel Warden had an archived 84 from an earlier reviewer, so the recorded ten-cover average moves from 82.1 to 81.6. Zero selected covers reach 100. The ledger contains 694 complete covers and 1,197 blind rechecks. [Ten-cover selection](reviews.json) · [Full ledger](trials.json)
+
+## Reordering hair reference crops on Reach and Duet
+
+The experiment compiler kept each generated edit target first and reversed the other two images. One crop showed the matching cover and the other showed similar hair paint on another source cover. The usage text followed its crop, with only its number and position changing. The prompts kept the same edits and preservation instructions. Each order had one render per cover. [Compiled prompts and crop recipes](hair-reference-order-experiments.json) · [Attachment order matrices](../../skills/gpt-image-prompt-craft/references/draft.md#compile-a-reference-experiment)
+
+Reach's matched-first edit produced more coherent fringe groups and scored 82 and 85 for style, one point ahead of the analogue-first edit in both comparisons. The outgoing cover scored 81 and 82. Reviewers still saw brighter sash color, warmer skin and more even highlights than in the source. The matched-first edit changed 0.66% of sampled pixels outside the planned window. [Blind comparisons](hair-reference-order-paired.json) · [Frame and drift measurements](hair-reference-order-measurements.json)
+
+Duet's orders split at 78 to 77 and 80 to 82. Both repainted the pale shoulder fringe blue. The follow-up restored the silver fringe and kept the grouped navy hair. Its style scores were 80 and 78, compared with 73 and 76 for the outgoing cover in the same reviews. Its finish scores were 94 and 91. The chair remains more glossy and the gap between the faces is wider than in the source. All five renders stayed within 0.07% of the source aspect ratio. [Blind comparisons](hair-reference-order-paired.json) · [Frame and drift measurements](hair-reference-order-measurements.json)
+
+Reach and Duet enter at their lower blind style scores of 82 and 78. The outgoing archives used 81 and 80 from earlier groups, so the recorded average moves from 81.6 to 81.5. Zero covers reach 100. The ledger contains 699 complete covers and 1,210 blind rechecks. [Ten-cover selection](reviews.json) · [Full ledger](trials.json)
 
 ## Run the benchmark
 
