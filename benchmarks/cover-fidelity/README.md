@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **84.5/100** for style, with a range of **82–87/100**. The selected illustration scores range from 90 to 94 and manga-cover type from 92 to 95. The compact Stargazer with clearer white space, a chain, and a softer pink effect entered the shortlist. It ranked above its predecessor in all three shared reviews. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **85.0/100** for style, with a range of **83–87/100**. The selected illustration scores range from 90 to 94 and manga-cover type from 92 to 95. The Acrobat Cadet with a closed red-trimmed front panel and credits printed over the fabric entered the shortlist after beating its predecessor in three direct comparisons. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -301,6 +301,16 @@ The narrow iris recolor reached 86 for style in two reviews and preserved the ta
 The compact pink effect softened the previous concentric rim and retained the chain and close-up face. It scored 84, 87 and 86 for style in its three comparisons, ahead of the selected compact cover at 78, 83 and 81. Illustration scored 91, 92 and 90. Cover type scored 93, 94 and 91. The shortlist uses the first review. The edit changed 2.49% of sampled pixels outside the planned region and widened the frame by 0.07%. [Edit measurements](stargazer-face-measurements.json)
 
 Blind review now accepts a separate crop position per candidate. In the tall-versus-compact comparison it shows the same facial features without requiring their relative position on the page to match. Six new studies bring the ledger to 254 generated images and 306 rechecks. [Blind review crop recipe](regions/stargazer-shortlist-check.json) · [Review command](../../skills/gpt-image-prompt-craft/references/review.md) · [Trial ledger](trials.json)
+
+## Acrobat apron, fold paint and printed credits
+
+The prose skirt redraw closed the front hem and scored 79 for style and 88 for illustration. Adding a rendered placement guide scored 83 and 90 in the same review. Its red seams turned inward near the hem, with a smaller front panel and clearer raised rear boot. The guide-based edit changed 2.42% of sampled pixels outside the intended region. Each condition was sampled once. [Placement guide](drafts/leap-closed-apron-guide.json) · [Exact generation prompts](leap-apron-experiments.json)
+
+The independent repaint of the original fan shape led two comparisons at 85 and 82 for style, with illustration scores of 88 and 89. The added tapered crease scored 79 in the second comparison. On the guided skirt, the first fold correction added cloth weight but formed a continuous crescent like a second flap. It scored 82 against 79 for the unchanged guided skirt in the finish group.
+
+Moving the Japanese credit block from white to the navy skirt added centered roles, rules, larger names and a restrained pale halo. The print edit scored 87 for style in its first review, with illustration at 91 and cover type at 93. It scored 84–86 in three shared reviews against the outgoing cover's 73–76. The two reviewers who compared the broader glove shadows with the overprint disagreed on which version matched the reference most closely. Both saw remaining differences around the curled finger shapes. The overprint uses its first review in the shortlist.
+
+All eight studies kept the input dimensions. The overprint changed 2.41% of sampled pixels outside its intended region. The ledger contains 262 generated studies and 319 blind rechecks. [Edit measurements](leap-apron-measurements.json) · [Trial ledger](trials.json)
 
 ## Run the benchmark
 

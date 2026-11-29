@@ -1,0 +1,522 @@
+{
+  "mode": "generate",
+  "canvas": {
+    "width": 953,
+    "height": 1651
+  },
+  "brief": "Draw the lower silhouette and closed front-apron seams of an original Flare cover as a sparse placement guide.",
+  "focal": "One deep indigo angular apron amid rounded cobalt skirt folds.",
+  "decisions": {
+    "moment": "An airborne adult twists above two brief boot overlaps.",
+    "values": "Deep blue, two soft medium-blue glints and quiet white paper.",
+    "light": "Rounded glints stay inside darker opaque cloth folds.",
+    "space": "The skirt fills the bottom crop and reaches the sides, with the left boot pointing up and the right one clipped down.",
+    "color": "Indigo and cobalt, small leather-blue gaps and crimson binding.",
+    "material": "The guide shows flat masks for dark panels, boots and red piping.",
+    "finish": "Preserve live folds and painted edges in the finished image."
+  },
+  "layout": [
+    {
+      "id": "rear-boot",
+      "kind": "object",
+      "box": [
+        0,
+        0.586,
+        0.168,
+        0.138
+      ],
+      "z": 0,
+      "description": "rear boot.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#6483AE",
+        "points": [
+          [
+            0,
+            0.485507
+          ],
+          [
+            0.184524,
+            0.347826
+          ],
+          [
+            0.345238,
+            0
+          ],
+          [
+            0.5,
+            0.021739
+          ],
+          [
+            0.625,
+            0.413043
+          ],
+          [
+            1,
+            0.666667
+          ],
+          [
+            0.922619,
+            1
+          ],
+          [
+            0.434524,
+            0.746377
+          ],
+          [
+            0.095238,
+            0.905797
+          ],
+          [
+            0,
+            0.84058
+          ]
+        ]
+      }
+    },
+    {
+      "id": "front-boot",
+      "kind": "object",
+      "box": [
+        0.789,
+        0.84,
+        0.211,
+        0.16
+      ],
+      "z": 1,
+      "description": "front boot.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#416890",
+        "points": [
+          [
+            0,
+            0.13125
+          ],
+          [
+            0.492891,
+            0
+          ],
+          [
+            0.720379,
+            0.35625
+          ],
+          [
+            1,
+            0.7375
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.758294,
+            1
+          ],
+          [
+            0.459716,
+            0.59375
+          ],
+          [
+            0.293839,
+            0.50625
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rounded-overskirt",
+      "kind": "object",
+      "box": [
+        0,
+        0.559,
+        1,
+        0.433
+      ],
+      "z": 2,
+      "description": "rounded overskirt.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#222E65",
+        "points": [
+          [
+            0,
+            0.637413
+          ],
+          [
+            0.04,
+            0.468822
+          ],
+          [
+            0.119,
+            0.270208
+          ],
+          [
+            0.257,
+            0.096998
+          ],
+          [
+            0.373,
+            0.011547
+          ],
+          [
+            0.592,
+            0
+          ],
+          [
+            0.7,
+            0.013857
+          ],
+          [
+            0.842,
+            0.106236
+          ],
+          [
+            0.99,
+            0.258661
+          ],
+          [
+            1,
+            0.309469
+          ],
+          [
+            1,
+            0.748268
+          ],
+          [
+            0.857,
+            0.889145
+          ],
+          [
+            0.732,
+            0.963048
+          ],
+          [
+            0.37,
+            1
+          ],
+          [
+            0.169,
+            0.919169
+          ],
+          [
+            0.035,
+            0.792148
+          ],
+          [
+            0,
+            0.729792
+          ]
+        ]
+      }
+    },
+    {
+      "id": "right-flap-turn",
+      "kind": "object",
+      "box": [
+        0.612,
+        0.584,
+        0.388,
+        0.393
+      ],
+      "z": 3,
+      "description": "right flap turn.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#30437B",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.546392,
+            0.063613
+          ],
+          [
+            0.938144,
+            0.305344
+          ],
+          [
+            1,
+            0.455471
+          ],
+          [
+            1,
+            0.763359
+          ],
+          [
+            0.634021,
+            0.938931
+          ],
+          [
+            0.262887,
+            1
+          ],
+          [
+            0.337629,
+            0.666667
+          ],
+          [
+            0.262887,
+            0.363868
+          ]
+        ]
+      }
+    },
+    {
+      "id": "left-flap-turn",
+      "kind": "object",
+      "box": [
+        0.002,
+        0.586,
+        0.358,
+        0.375
+      ],
+      "z": 4,
+      "description": "left flap turn.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#273A77",
+        "points": [
+          [
+            0.98324,
+            0
+          ],
+          [
+            1,
+            0.128
+          ],
+          [
+            0.748603,
+            0.410667
+          ],
+          [
+            0.497207,
+            0.688
+          ],
+          [
+            0.765363,
+            1
+          ],
+          [
+            0.304469,
+            0.96
+          ],
+          [
+            0.108939,
+            0.813333
+          ],
+          [
+            0,
+            0.669333
+          ],
+          [
+            0.083799,
+            0.456
+          ],
+          [
+            0.346369,
+            0.253333
+          ],
+          [
+            0.695531,
+            0.090667
+          ]
+        ]
+      }
+    },
+    {
+      "id": "closed-red-binding",
+      "kind": "object",
+      "box": [
+        0.228,
+        0.585,
+        0.485,
+        0.41
+      ],
+      "z": 5,
+      "description": "closed red binding.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#AC3442",
+        "points": [
+          [
+            0.37732,
+            0
+          ],
+          [
+            0.795876,
+            0.046341
+          ],
+          [
+            0.917526,
+            0.307317
+          ],
+          [
+            1,
+            0.682927
+          ],
+          [
+            0.925773,
+            0.902439
+          ],
+          [
+            0.28866,
+            1
+          ],
+          [
+            0,
+            0.680488
+          ],
+          [
+            0.202062,
+            0.37561
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dark-front-flap",
+      "kind": "object",
+      "box": [
+        0.252,
+        0.6,
+        0.44,
+        0.378
+      ],
+      "z": 6,
+      "description": "dark front flap.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#1F2D5B",
+        "points": [
+          [
+            0.390909,
+            0
+          ],
+          [
+            0.786364,
+            0.037037
+          ],
+          [
+            0.913636,
+            0.309524
+          ],
+          [
+            1,
+            0.664021
+          ],
+          [
+            0.918182,
+            0.910053
+          ],
+          [
+            0.270455,
+            1
+          ],
+          [
+            0,
+            0.695767
+          ],
+          [
+            0.209091,
+            0.380952
+          ]
+        ]
+      }
+    },
+    {
+      "id": "quiet-front-blue-pool",
+      "kind": "object",
+      "box": [
+        0.36,
+        0.645,
+        0.15,
+        0.202
+      ],
+      "z": 7,
+      "description": "quiet front blue pool.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#334E86",
+        "points": [
+          [
+            0.246667,
+            0.168317
+          ],
+          [
+            0.686667,
+            0
+          ],
+          [
+            1,
+            0.148515
+          ],
+          [
+            0.986667,
+            0.39604
+          ],
+          [
+            0.58,
+            0.777228
+          ],
+          [
+            0.24,
+            1
+          ],
+          [
+            0,
+            0.861386
+          ],
+          [
+            0.166667,
+            0.529703
+          ]
+        ]
+      }
+    },
+    {
+      "id": "quiet-outer-blue-pool",
+      "kind": "object",
+      "box": [
+        0.791,
+        0.681,
+        0.153,
+        0.124
+      ],
+      "z": 8,
+      "description": "quiet outer blue pool.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#3B5894",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.398693,
+            0.080645
+          ],
+          [
+            1,
+            0.572581
+          ],
+          [
+            0.895425,
+            1
+          ],
+          [
+            0.490196,
+            0.758065
+          ],
+          [
+            0.045752,
+            0.403226
+          ]
+        ]
+      }
+    }
+  ]
+}
