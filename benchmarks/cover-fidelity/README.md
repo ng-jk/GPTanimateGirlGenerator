@@ -446,6 +446,12 @@ The lowercase local edit led all four three-way blind comparisons. Its scores we
 
 The short uppercase edits stayed within 0.13% of the reference aspect ratio. Their protected-region checks found 9.07% to 18.59% of sampled pixels changed above the color threshold outside the planned regions. The four compiled lowercase versions returned the same 938 × 1677 dimensions, 3.44% narrower in proportion than the references. Aligned drift measurements were skipped for those four. The full ledger contains 420 renders and 549 blind rechecks. [Framing and drift measurements](source-retouch-measurements.json)
 
+## Holding narrow trim and retaining shared letters
+
+Each supplied page received two short prompts with identical trim, portrait, color and secondary lettering directions. One reset the entire lowercase masthead. The other used a different title that retained four existing letter shapes. All eight results measured within 0.13% of the source proportions. The earlier compiled lowercase versions were 3.44% narrower. Each condition used one render. [Exact prompts](source-trim-experiments.json) · [Trim and paint measurements](source-trim-measurements.json)
+
+The shared-letter edits ranked first in all four new three-way blind comparisons. They scored 89, 93, 90 and 91 for style, with illustration at 93–96 and format recognition at 98–99. Prior individual scores on the older covers reached 95. The improvement here is based on the same-reviewer comparisons. Protected-region color changes ranged from 7.85% to 24.52% above the threshold. Reviewers still saw cooler waist fabric, smoother knee highlights, brighter sleeve and blade accents, and heavier local ink. The ledger contains 428 renders and 561 blind rechecks. [Blind comparisons](source-trim-paired.json) · [Selected tighter-trim studies](source-trim-reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
