@@ -1,0 +1,962 @@
+{
+  "reach": {
+    "againstDirect": {
+      "anchor": "reach-close-study-direct.png",
+      "references": [
+        "ref-13"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, close study repaint reach methods",
+        "independent blind visual reviewer, close study repaint reach repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "reach-close-study-prepared.png",
+          "reviewed": 2,
+          "wins": 1,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 80,
+            "median": 82.5,
+            "maximum": 85
+          },
+          "pairedStyleDifference": {
+            "minimum": -1,
+            "median": 0,
+            "maximum": 1
+          },
+          "quality": {
+            "minimum": 90,
+            "median": 90.5,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97.5,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, close study repaint reach methods",
+              "anchorStyle": 81,
+              "style": 80,
+              "quality": 90,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, close study repaint reach repeat",
+              "anchorStyle": 84,
+              "style": 85,
+              "quality": 91,
+              "type": 97
+            }
+          ]
+        },
+        {
+          "candidate": "reach-crown-planes-steel-drape.png",
+          "reviewed": 2,
+          "wins": 0,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 80,
+            "median": 80,
+            "maximum": 80
+          },
+          "pairedStyleDifference": {
+            "minimum": -4,
+            "median": -2.5,
+            "maximum": -1
+          },
+          "quality": {
+            "minimum": 87,
+            "median": 88,
+            "maximum": 89
+          },
+          "type": {
+            "minimum": 96,
+            "median": 97,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, close study repaint reach methods",
+              "anchorStyle": 81,
+              "style": 80,
+              "quality": 87,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, close study repaint reach repeat",
+              "anchorStyle": 84,
+              "style": 80,
+              "quality": 89,
+              "type": 96
+            }
+          ]
+        }
+      ]
+    },
+    "againstPrior": {
+      "anchor": "reach-crown-planes-steel-drape.png",
+      "references": [
+        "ref-13"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, close study repaint reach methods",
+        "independent blind visual reviewer, close study repaint reach repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "reach-close-study-prepared.png",
+          "reviewed": 2,
+          "wins": 1,
+          "ties": 1,
+          "losses": 0,
+          "style": {
+            "minimum": 80,
+            "median": 82.5,
+            "maximum": 85
+          },
+          "pairedStyleDifference": {
+            "minimum": 0,
+            "median": 2.5,
+            "maximum": 5
+          },
+          "quality": {
+            "minimum": 90,
+            "median": 90.5,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97.5,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, close study repaint reach methods",
+              "anchorStyle": 80,
+              "style": 80,
+              "quality": 90,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, close study repaint reach repeat",
+              "anchorStyle": 80,
+              "style": 85,
+              "quality": 91,
+              "type": 97
+            }
+          ]
+        },
+        {
+          "candidate": "reach-close-study-direct.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 81,
+            "median": 82.5,
+            "maximum": 84
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 2.5,
+            "maximum": 4
+          },
+          "quality": {
+            "minimum": 90,
+            "median": 90.5,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97.5,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, close study repaint reach methods",
+              "anchorStyle": 80,
+              "style": 81,
+              "quality": 91,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, close study repaint reach repeat",
+              "anchorStyle": 80,
+              "style": 84,
+              "quality": 90,
+              "type": 97
+            }
+          ]
+        }
+      ]
+    },
+    "reviews": {
+      "reach-methods": [
+        {
+          "candidate": "reach-close-study-prepared.png",
+          "origin": "generated-retouch",
+          "variant": "close study repaint, prepared",
+          "references": [
+            "ref-13"
+          ],
+          "reviewer": "independent blind visual reviewer, close study repaint reach methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Reach and open gaps align, with a wider skirt crowding the lower chain."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Coral, peach and cyan are more saturated."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Readable foreshortening with tubular fingers and uniform outline."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Smooth palm and skirt planes sit beside hard gold reflections."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Clear volume order with contained masthead and broad foot halo."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Group the palm into distinct planes and use fine creases at the hinges.",
+          "sha256": "e2ffccaeebdccb8d8b7b51391e9501d4e43708e8f0860f8531040cefbaa57072"
+        },
+        {
+          "candidate": "reach-crown-planes-steel-drape.png",
+          "origin": "generated-retouch",
+          "variant": "crown paint planes, subdued chain arc and drape beside horizontal arm",
+          "sha256": "a6b92e72c5b6f177a28d2773fa7bae623a130ef2141c1b3cbe038005d57d942b",
+          "references": [
+            "ref-13"
+          ],
+          "reviewer": "independent blind visual reviewer, close study repaint reach methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Ponytail loops crowd the title and a large thumb adds lower weight."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Same saturated palette with pinker palm accents."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Strong closed rear grip, with an elongated thumb and more near-hand marks."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Closer sharp skin light, with busy small accents and gloss."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Editorial hierarchy holds, with more curls crossing letters."
+            }
+          },
+          "quality": {
+            "score": 87,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Group the ponytail into a few broad tapered locks."
+        },
+        {
+          "candidate": "reach-close-study-direct.png",
+          "origin": "generated-retouch",
+          "variant": "close study repaint, direct",
+          "references": [
+            "ref-13"
+          ],
+          "reviewer": "independent blind visual reviewer, close study repaint reach methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Broad hair mass and reach read clearly, with less open space around the lower chain."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Coral and cyan are hotter, with clearer near-hand shadow shapes."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Hand shadow separates curled finger, with rounded pads and busy eye marks."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Skin and skirt blends are smooth, and steel has stronger reflected blues."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Volume layout fits with inset masthead and a diffuse imprint fade."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Break the crown highlight into a broad pink plane with selected sharp edges.",
+          "sha256": "55d2d9ea1f1d35b2d3e68e475f585b124301d9b241c772abb7bea930995b9c03"
+        }
+      ],
+      "reach-repeat": [
+        {
+          "candidate": "reach-crown-planes-steel-drape.png",
+          "origin": "generated-retouch",
+          "variant": "crown paint planes, subdued chain arc and drape beside horizontal arm",
+          "sha256": "a6b92e72c5b6f177a28d2773fa7bae623a130ef2141c1b3cbe038005d57d942b",
+          "references": [
+            "ref-13"
+          ],
+          "reviewer": "independent blind visual reviewer, close study repaint reach repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Reach and opposing arm fit, with title crowded by hair and a tight rear fist."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Hot coral hair, cyan and peach lose cool reflected values."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Extra hand creases and eye marks shift line economy."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Patchy hand glints and reflective multiband chain differ."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Strong print hierarchy with inset title, heavier ring and foot halo."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Consolidate flyaways into broad tapered locks."
+        },
+        {
+          "candidate": "reach-close-study-prepared.png",
+          "origin": "generated-retouch",
+          "variant": "close study repaint, prepared",
+          "references": [
+            "ref-13"
+          ],
+          "reviewer": "independent blind visual reviewer, close study repaint reach repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Pointed locks and open rear digit fit, with a shorter lower chain and broader hand."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Warm peach and high-chroma coral and cyan remain."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Finger roots and palm structure are clearer with fewer lines."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Continuous soft palm plane lacks compact light shapes."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Title, credits and ring read clearly with the same contained bleed."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Add two compact defined ivory patches near the cuff and at the finger roots.",
+          "sha256": "e2ffccaeebdccb8d8b7b51391e9501d4e43708e8f0860f8531040cefbaa57072"
+        },
+        {
+          "candidate": "reach-close-study-direct.png",
+          "origin": "generated-retouch",
+          "variant": "close study repaint, direct",
+          "references": [
+            "ref-13"
+          ],
+          "reviewer": "independent blind visual reviewer, close study repaint reach repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Pointed locks and open rear gesture fit, with broader foreground hand and short lower chain."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Saturated coral, cyan and peach remain."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Finger roots and thumb base are rounder and less articulated."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Metal is brighter and cloth folds more evenly blended."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Masthead, badge, credit and imprint hierarchy land with more right margin."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Add a few tapered crease accents at the forefinger web and thumb base.",
+          "sha256": "55d2d9ea1f1d35b2d3e68e475f585b124301d9b241c772abb7bea930995b9c03"
+        }
+      ]
+    }
+  },
+  "duet": {
+    "againstDirect": {
+      "anchor": "duet-close-study-direct.png",
+      "references": [
+        "ref-18"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, close study repaint duet methods",
+        "independent blind visual reviewer, close study repaint duet repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "duet-close-study-prepared.png",
+          "reviewed": 2,
+          "wins": 0,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 77,
+            "median": 77.5,
+            "maximum": 78
+          },
+          "pairedStyleDifference": {
+            "minimum": -3,
+            "median": -2.5,
+            "maximum": -2
+          },
+          "quality": {
+            "minimum": 89,
+            "median": 90.5,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97.5,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, close study repaint duet methods",
+              "anchorStyle": 80,
+              "style": 77,
+              "quality": 89,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, close study repaint duet repeat",
+              "anchorStyle": 80,
+              "style": 78,
+              "quality": 92,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "duet-print-accents-gold-keyline.png",
+          "reviewed": 2,
+          "wins": 0,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 76,
+            "median": 76,
+            "maximum": 76
+          },
+          "pairedStyleDifference": {
+            "minimum": -4,
+            "median": -4,
+            "maximum": -4
+          },
+          "quality": {
+            "minimum": 87,
+            "median": 88.5,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97.5,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, close study repaint duet methods",
+              "anchorStyle": 80,
+              "style": 76,
+              "quality": 87,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, close study repaint duet repeat",
+              "anchorStyle": 80,
+              "style": 76,
+              "quality": 90,
+              "type": 98
+            }
+          ]
+        }
+      ]
+    },
+    "againstPrior": {
+      "anchor": "duet-print-accents-gold-keyline.png",
+      "references": [
+        "ref-18"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, close study repaint duet methods",
+        "independent blind visual reviewer, close study repaint duet repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "duet-close-study-prepared.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 77,
+            "median": 77.5,
+            "maximum": 78
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 1.5,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 89,
+            "median": 90.5,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97.5,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, close study repaint duet methods",
+              "anchorStyle": 76,
+              "style": 77,
+              "quality": 89,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, close study repaint duet repeat",
+              "anchorStyle": 76,
+              "style": 78,
+              "quality": 92,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "duet-close-study-direct.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 80,
+            "median": 80,
+            "maximum": 80
+          },
+          "pairedStyleDifference": {
+            "minimum": 4,
+            "median": 4,
+            "maximum": 4
+          },
+          "quality": {
+            "minimum": 90,
+            "median": 91.5,
+            "maximum": 93
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97.5,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, close study repaint duet methods",
+              "anchorStyle": 76,
+              "style": 80,
+              "quality": 90,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, close study repaint duet repeat",
+              "anchorStyle": 76,
+              "style": 80,
+              "quality": 93,
+              "type": 98
+            }
+          ]
+        }
+      ]
+    },
+    "reviews": {
+      "duet-methods": [
+        {
+          "candidate": "duet-close-study-prepared.png",
+          "origin": "generated-retouch",
+          "variant": "close study repaint, prepared",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, close study repaint duet methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Leaning and reclining silhouettes align, with a larger thigh through the foot and wider face gap."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Orange gold and hot pink-white flares pull attention below the hand."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Thin outlines and fine hair and embroidery differ from broad source forms."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Long strong armrest flares and smooth pink shading feel glossy."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "The hierarchy holds with a more inset masthead and hard credit outlines."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Replace thin flares with irregular cream reflections and defined brown finger shadows.",
+          "sha256": "abaa918ff364841358faa1b7977f6e4538ce56444715523c29959600e390eeaf"
+        },
+        {
+          "candidate": "duet-close-study-direct.png",
+          "origin": "generated-retouch",
+          "variant": "close study repaint, direct",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, close study repaint duet methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Strong leaning and reclining pose with broader foreground leg and head gap."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Closest yellow-brown range with some higher pink speculars."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Fine costume and hair marks and elongated fingers remain."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Curved grouped gold highlights approach the source, with stronger sheen."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Clear volume design, with inset serif and harder ivory credits."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Break the long edge streak into asymmetrical shapes and sharpen finger shadows.",
+          "sha256": "9f7b473aa6f7da88efd5ef472cb6a11830716d664bab45bed3c6922f47c0f41a"
+        },
+        {
+          "candidate": "duet-print-accents-gold-keyline.png",
+          "origin": "generated-retouch",
+          "variant": "print accents, reviewer-directed local edit",
+          "sha256": "e01eeba13a1693f138f3563d3d8c273a0dbd9907a65d4329058bef71d7936dfe",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, close study repaint duet methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Diagonal and white field hold, with a large leg at the bottom."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Orange field and warm pink skin are brighter."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Finer strands, folds and long fingers differ from the source."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Even gold and a sharp continuous cream ribbon miss reflected shapes."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "The publication cues are solid with stronger outlined credit letters."
+            }
+          },
+          "quality": {
+            "score": 87,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Work purple-brown reflection shapes and finger cast shadows into the broad bands."
+        }
+      ],
+      "duet-repeat": [
+        {
+          "candidate": "duet-print-accents-gold-keyline.png",
+          "origin": "generated-retouch",
+          "variant": "print accents, reviewer-directed local edit",
+          "sha256": "e01eeba13a1693f138f3563d3d8c273a0dbd9907a65d4329058bef71d7936dfe",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, close study repaint duet repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Bowed and reclining figures with wider white gap and oversized thigh."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "The gold near the hand stays in honey and ochre with warmer skin."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Fine strands, knuckle marks and slender fingers add detail."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Long regular cream and dark bands read as smooth chrome."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "The hierarchy works with inset lettering and outlined credits."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Break the broad reflection into uneven pale highlights and dark finger shadows."
+        },
+        {
+          "candidate": "duet-close-study-direct.png",
+          "origin": "generated-retouch",
+          "variant": "close study repaint, direct",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, close study repaint duet repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Chair and figure diagonal hold with more open paper between faces."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Brown-violet darks and narrow pink reflections get closest, with brighter peach skin."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Fine hair, faces and knuckles remain denser."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Sharper gold separation helps, with parallel continuous reflections."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Manga cues are clear with a smaller masthead footprint and hard outlines."
+            }
+          },
+          "quality": {
+            "score": 93,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Interrupt parallel reflected lines with unequal painted patches.",
+          "sha256": "9f7b473aa6f7da88efd5ef472cb6a11830716d664bab45bed3c6922f47c0f41a"
+        },
+        {
+          "candidate": "duet-close-study-prepared.png",
+          "origin": "generated-retouch",
+          "variant": "close study repaint, prepared",
+          "references": [
+            "ref-18"
+          ],
+          "reviewer": "independent blind visual reviewer, close study repaint duet repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Diagonal and white field hold, with lower thigh cut and wider head gap."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Lemon and pink make the armrest too bright."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Fine hair and splayed fingers differ from heavier grouped source contours."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Diffuse yellow and thin bright cuts read as a luminous finish."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Masthead and credit order work with a harder credit halo."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Narrow the yellow hotspot and define its borders with plum and brown.",
+          "sha256": "abaa918ff364841358faa1b7977f6e4538ce56444715523c29959600e390eeaf"
+        }
+      ]
+    }
+  }
+}

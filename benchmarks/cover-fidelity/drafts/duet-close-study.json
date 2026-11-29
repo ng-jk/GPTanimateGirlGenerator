@@ -1,0 +1,50 @@
+{
+  "mode": "edit",
+  "brief": "Paint the original Duet armrest as bright gold with broken pale-pink light and deep reflected plum.",
+  "focal": "Paint the original Duet armrest as bright gold with broken pale-pink light and deep reflected plum.",
+  "decisions": {
+    "moment": "Preserve the original action and composition.",
+    "space": "Apply the correction to the named surface within its existing silhouette.",
+    "material": "Use selectively sharp colored boundaries with short paint transitions.",
+    "finish": "Preserve exact borders, typography and other artwork.",
+    "values": "Use brilliant gold with a substantial plum-brown return and very short pale reflection patches.",
+    "light": "Narrow pink-white light changes strength along the curve.",
+    "color": "Rich amber, warm pale white, pink and purple-brown reflections."
+  },
+  "change": [
+    "Keep the actual curved foreground chair arm and hand outlines. Repaint only the polished gold immediately beneath the hanging fingertips and on the outward turn of the same armrest. Keep a mostly gold amber midtone around a deep plum-brown elongated return beneath the finger overlaps. Give each visible finger a compact connected cast shadow as a thin extension into that return. Let the lower direction be along the curve.",
+    "Interrupt the broad existing cream stripe with short unequal pink-white needles of reflected light. Keep one larger pale gold highlight as the armrest turns below the wrist and a much narrower pair of pale reflections placed along the curved face. A short flush of lavender-brown deepens the opposite edge and lets the main gold face stay brilliant. Preserve the original exact credit ink, dark rule ends and lettering placement over the armrest."
+  ],
+  "exclude": [
+    "new marks outside the named paint surface",
+    "added lettering",
+    "a border"
+  ],
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/duet-print-accents-gold-keyline.png",
+      "use": "Use the first image as the complete original printed cover to edit and preserve."
+    },
+    {
+      "id": "finish",
+      "role": "finish",
+      "file": "../reference-inputs/duet-close-study-finish-crop.png",
+      "use": "Use Image 2 only for the gold reflected value range, pink-white highlight breakup and dark finger shadows. Keep all forms, fingers, hand pose, exact original letters and silhouettes from Image 1."
+    },
+    {
+      "id": "study",
+      "role": "finish",
+      "file": "../reference-inputs/duet-close-study-painted-detail.png",
+      "use": "The last image is a trial painting of the same cropped armrest from Image 1. Borrow only its optical idea where a long brown-violet turn interrupts gold and a few narrow pale spots reappear. Keep Image 1’s original hand and exact print."
+    }
+  ],
+  "preserve": [
+    "Keep both original adult characters, exact pose, expressions, hands, book and outfit, all original print, exact 106:183 full-bleed paper, and every object outside the armrest paint. Return the complete original manga cover."
+  ]
+}

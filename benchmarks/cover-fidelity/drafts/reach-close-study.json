@@ -1,0 +1,50 @@
+{
+  "mode": "edit",
+  "brief": "Paint the original Reach hand with compact pools of reflected cool light.",
+  "focal": "Paint the original Reach hand with compact pools of reflected cool light.",
+  "decisions": {
+    "moment": "Preserve the original action and composition.",
+    "space": "Apply the correction to the named surface within its existing silhouette.",
+    "material": "Use selectively sharp colored boundaries with short paint transitions.",
+    "finish": "Preserve exact borders, typography and other artwork.",
+    "values": "Use one muted rose shadow and very few pale light pools.",
+    "light": "Keep each reflection localized around an actual bend or metal contact.",
+    "color": "Use muted mauve and pale ivory-pink with a cool violet edge."
+  },
+  "change": [
+    "Repaint just the visible forward hand. Keep its curled fingertips, thumb, gold cuff contacts and outer contours. On the large even mulberry palm plane, add one small pale pink-ivory island immediately below the inner cuff edge and one smaller broken pale peach light where the two leading curled fingers separate. Limit each island to a small fraction of the palm. Set its contact side firmly and give it a short soft transition into muted rose.",
+    "Keep the existing strong palm shape. Place a thin broken cool lilac reflection at the bottom contour close to the articulated thumb joint and one short dark rose planar border across the thumb joint. The line ends before the silhouette. Keep the original nails and the adult character exactly as drawn. Preserve the gold and surrounding colors and every other surface."
+  ],
+  "exclude": [
+    "new marks outside the named paint surface",
+    "added lettering",
+    "a border"
+  ],
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/reach-paired-shape-map-palm-planes.png",
+      "use": "Use the first image as the complete original printed cover to edit and preserve."
+    },
+    {
+      "id": "finish",
+      "role": "finish",
+      "file": "../reference-inputs/reach-close-study-finish-crop.png",
+      "use": "Use the second image only for the compact light placement, abrupt-to-soft paint transitions, and narrow violet under-reflection on the palm. The first image determines the hand, lines, anatomy, cuff, course of the chain and all letters."
+    },
+    {
+      "id": "study",
+      "role": "finish",
+      "file": "../reference-inputs/reach-close-study-painted-detail.png",
+      "use": "The last image is a trial painting of the same cropped palm from Image 1, offered only to mark which few light patches to integrate. Use those local marks only. Preserve the original whole-hand anatomy and every other surface from Image 1."
+    }
+  ],
+  "preserve": [
+    "Keep all original artwork and all printed text outside the named palm area. Preserve the exact tall 106:183 full-bleed artwork and return the complete original manga cover."
+  ]
+}

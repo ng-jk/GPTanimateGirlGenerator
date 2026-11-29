@@ -1,0 +1,44 @@
+{
+  "mode": "edit",
+  "brief": "Paint the original Reach hand with compact pools of reflected cool light.",
+  "focal": "Paint the original Reach hand with compact pools of reflected cool light.",
+  "decisions": {
+    "moment": "Preserve the original action and composition.",
+    "space": "Apply the correction to the named surface within its existing silhouette.",
+    "material": "Use selectively sharp colored boundaries with short paint transitions.",
+    "finish": "Preserve exact borders, typography and other artwork.",
+    "values": "Use one muted rose shadow and very few pale light pools.",
+    "light": "Keep each reflection localized around an actual bend or metal contact.",
+    "color": "Use muted mauve and pale ivory-pink with a cool violet edge."
+  },
+  "change": [
+    "Repaint just the visible forward hand. Keep its curled fingertips, thumb, gold cuff contacts and outer contours. On the large even mulberry palm plane, add one small pale pink-ivory island immediately below the inner cuff edge and one smaller broken pale peach light where the two leading curled fingers separate. Limit each island to a small fraction of the palm. Set its contact side firmly and give it a short soft transition into muted rose.",
+    "Keep the existing strong palm shape. Place a thin broken cool lilac reflection at the bottom contour close to the articulated thumb joint and one short dark rose planar border across the thumb joint. The line ends before the silhouette. Keep the original nails and the adult character exactly as drawn. Preserve the gold and surrounding colors and every other surface."
+  ],
+  "exclude": [
+    "new marks outside the named paint surface",
+    "added lettering",
+    "a border"
+  ],
+  "canvas": {
+    "width": 481,
+    "height": 732
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/reach-close-study-target-crop.png",
+      "use": "Use the first image as the target crop. Preserve its exact framing, anatomy, silhouette and visible print and surroundings."
+    },
+    {
+      "id": "finish",
+      "role": "finish",
+      "file": "../reference-inputs/reach-close-study-finish-crop.png",
+      "use": "Use the second image only for the compact light placement, abrupt-to-soft paint transitions, and narrow violet under-reflection on the palm. The first image determines the hand, lines, anatomy, cuff, course of the chain and all letters."
+    }
+  ],
+  "preserve": [
+    "Return only the complete original first crop, including its original surrounding paint and print, with the named surface repainted. Fill the frame at the target crop’s ratio."
+  ]
+}

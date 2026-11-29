@@ -1,0 +1,144 @@
+{
+  "origin": "generated-retouch",
+  "method": "Generate a close-up repaint of the actual edit target with GPT Image, then compare full-cover edits with and without this locally painted study. The full target and source finish crop are identical across each pair. The studies are preparation assets.",
+  "lanes": {
+    "reach": {
+      "reference": "ref-13",
+      "anchor": "reach-crown-planes-steel-drape.png",
+      "target": "reach-paired-shape-map-palm-planes.png",
+      "draft": "drafts/reach-close-study.json",
+      "matrix": "drafts/reach-close-study-matrix.json",
+      "reviewRegions": "regions/reach-close-study.json",
+      "editRegions": [
+        [
+          0,
+          0.477,
+          0.504,
+          0.444
+        ]
+      ],
+      "preparation": {
+        "draft": "drafts/reach-close-study-prep.json",
+        "targetCrop": "reach-close-study-target-crop.png",
+        "referenceCrop": "reach-close-study-finish-crop.png",
+        "targetBox": [
+          0,
+          0.477,
+          0.504,
+          0.444
+        ],
+        "sourceBox": [
+          0,
+          0.46,
+          0.478,
+          0.402
+        ],
+        "studyFile": "reach-close-study-painted-detail.png",
+        "prompt": "Return the entire image at 481 parts wide by 732 parts tall.\n\nPaint the original Reach hand with compact pools of reflected cool light.\n\nChange only these elements:\n- Repaint just the visible forward hand. Keep its curled fingertips, thumb, gold cuff contacts and outer contours. On the large even mulberry palm plane, add one small pale pink-ivory island immediately below the inner cuff edge and one smaller broken pale peach light where the two leading curled fingers separate. Limit each island to a small fraction of the palm. Set its contact side firmly and give it a short soft transition into muted rose.\n- Keep the existing strong palm shape. Place a thin broken cool lilac reflection at the bottom contour close to the articulated thumb joint and one short dark rose planar border across the thumb joint. The line ends before the silhouette. Keep the original nails and the adult character exactly as drawn. Preserve the gold and surrounding colors and every other surface.\n\nPreserve these elements:\n- Return only the complete original first crop, including its original surrounding paint and print, with the named surface repainted. Fill the frame at the target crop’s ratio.\n\nImage inputs in attachment order:\nImage 1 (target): Use the first image as the target crop. Preserve its exact framing, anatomy, silhouette and visible print and surroundings.\nImage 2 (finish): Use the second image only for the compact light placement, abrupt-to-soft paint transitions, and narrow violet under-reflection on the palm. The first image determines the hand, lines, anatomy, cuff, course of the chain and all letters.\n\nKeep the image free of new marks outside the named paint surface, added lettering, a border."
+      },
+      "matrixBaseline": "direct",
+      "conditions": [
+        {
+          "candidate": "reach-close-study-direct.png",
+          "condition": "direct",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": []
+          },
+          "attachments": [
+            "reach-paired-shape-map-palm-planes.png",
+            "reach-close-study-finish-crop.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nPaint the original Reach hand with compact pools of reflected cool light.\n\nChange only these elements:\n- Repaint just the visible forward hand. Keep its curled fingertips, thumb, gold cuff contacts and outer contours. On the large even mulberry palm plane, add one small pale pink-ivory island immediately below the inner cuff edge and one smaller broken pale peach light where the two leading curled fingers separate. Limit each island to a small fraction of the palm. Set its contact side firmly and give it a short soft transition into muted rose.\n- Keep the existing strong palm shape. Place a thin broken cool lilac reflection at the bottom contour close to the articulated thumb joint and one short dark rose planar border across the thumb joint. The line ends before the silhouette. Keep the original nails and the adult character exactly as drawn. Preserve the gold and surrounding colors and every other surface.\n\nPreserve these elements:\n- Keep all original artwork and all printed text outside the named palm area. Preserve the exact tall 106:183 full-bleed artwork and return the complete original manga cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use the first image as the complete original printed cover to edit and preserve.\nImage 2 (finish): Use the second image only for the compact light placement, abrupt-to-soft paint transitions, and narrow violet under-reflection on the palm. The first image determines the hand, lines, anatomy, cuff, course of the chain and all letters.\n\nKeep the image free of new marks outside the named paint surface, added lettering, a border."
+        },
+        {
+          "candidate": "reach-close-study-prepared.png",
+          "condition": "prepared",
+          "changes": {
+            "added": [
+              "study"
+            ],
+            "removed": [],
+            "replaced": []
+          },
+          "attachments": [
+            "reach-paired-shape-map-palm-planes.png",
+            "reach-close-study-finish-crop.png",
+            "reach-close-study-painted-detail.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nPaint the original Reach hand with compact pools of reflected cool light.\n\nChange only these elements:\n- Repaint just the visible forward hand. Keep its curled fingertips, thumb, gold cuff contacts and outer contours. On the large even mulberry palm plane, add one small pale pink-ivory island immediately below the inner cuff edge and one smaller broken pale peach light where the two leading curled fingers separate. Limit each island to a small fraction of the palm. Set its contact side firmly and give it a short soft transition into muted rose.\n- Keep the existing strong palm shape. Place a thin broken cool lilac reflection at the bottom contour close to the articulated thumb joint and one short dark rose planar border across the thumb joint. The line ends before the silhouette. Keep the original nails and the adult character exactly as drawn. Preserve the gold and surrounding colors and every other surface.\n\nPreserve these elements:\n- Keep all original artwork and all printed text outside the named palm area. Preserve the exact tall 106:183 full-bleed artwork and return the complete original manga cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use the first image as the complete original printed cover to edit and preserve.\nImage 2 (finish): Use the second image only for the compact light placement, abrupt-to-soft paint transitions, and narrow violet under-reflection on the palm. The first image determines the hand, lines, anatomy, cuff, course of the chain and all letters.\nImage 3 (finish): The last image is a trial painting of the same cropped palm from Image 1, offered only to mark which few light patches to integrate. Use those local marks only. Preserve the original whole-hand anatomy and every other surface from Image 1.\n\nKeep the image free of new marks outside the named paint surface, added lettering, a border."
+        }
+      ]
+    },
+    "duet": {
+      "reference": "ref-18",
+      "anchor": "duet-print-accents-gold-keyline.png",
+      "target": "duet-print-accents-gold-keyline.png",
+      "draft": "drafts/duet-close-study.json",
+      "matrix": "drafts/duet-close-study-matrix.json",
+      "reviewRegions": "regions/duet-close-study.json",
+      "editRegions": [
+        [
+          0.542,
+          0.569,
+          0.458,
+          0.431
+        ]
+      ],
+      "preparation": {
+        "draft": "drafts/duet-close-study-prep.json",
+        "targetCrop": "duet-close-study-target-crop.png",
+        "referenceCrop": "duet-close-study-finish-crop.png",
+        "targetBox": [
+          0.542,
+          0.569,
+          0.458,
+          0.431
+        ],
+        "sourceBox": [
+          0.502,
+          0.513,
+          0.498,
+          0.487
+        ],
+        "studyFile": "duet-close-study-painted-detail.png",
+        "prompt": "Return the entire image at 437 parts wide by 711 parts tall.\n\nPaint the original Duet armrest as bright gold with broken pale-pink light and deep reflected plum.\n\nChange only these elements:\n- Keep the actual curved foreground chair arm and hand outlines. Repaint only the polished gold immediately beneath the hanging fingertips and on the outward turn of the same armrest. Keep a mostly gold amber midtone around a deep plum-brown elongated return beneath the finger overlaps. Give each visible finger a compact connected cast shadow as a thin extension into that return. Let the lower direction be along the curve.\n- Interrupt the broad existing cream stripe with short unequal pink-white needles of reflected light. Keep one larger pale gold highlight as the armrest turns below the wrist and a much narrower pair of pale reflections placed along the curved face. A short flush of lavender-brown deepens the opposite edge and lets the main gold face stay brilliant. Preserve the original exact credit ink, dark rule ends and lettering placement over the armrest.\n\nPreserve these elements:\n- Return only the complete original first crop, including its original surrounding paint and print, with the named surface repainted. Fill the frame at the target crop’s ratio.\n\nImage inputs in attachment order:\nImage 1 (target): Use the first image as the target crop. Preserve its exact framing, anatomy, silhouette and visible print and surroundings.\nImage 2 (finish): Use Image 2 only for the gold reflected value range, pink-white highlight breakup and dark finger shadows. Keep all forms, fingers, hand pose, exact original letters and silhouettes from Image 1.\n\nKeep the image free of new marks outside the named paint surface, added lettering, a border."
+      },
+      "matrixBaseline": "direct",
+      "conditions": [
+        {
+          "candidate": "duet-close-study-direct.png",
+          "condition": "direct",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": []
+          },
+          "attachments": [
+            "duet-print-accents-gold-keyline.png",
+            "duet-close-study-finish-crop.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nPaint the original Duet armrest as bright gold with broken pale-pink light and deep reflected plum.\n\nChange only these elements:\n- Keep the actual curved foreground chair arm and hand outlines. Repaint only the polished gold immediately beneath the hanging fingertips and on the outward turn of the same armrest. Keep a mostly gold amber midtone around a deep plum-brown elongated return beneath the finger overlaps. Give each visible finger a compact connected cast shadow as a thin extension into that return. Let the lower direction be along the curve.\n- Interrupt the broad existing cream stripe with short unequal pink-white needles of reflected light. Keep one larger pale gold highlight as the armrest turns below the wrist and a much narrower pair of pale reflections placed along the curved face. A short flush of lavender-brown deepens the opposite edge and lets the main gold face stay brilliant. Preserve the original exact credit ink, dark rule ends and lettering placement over the armrest.\n\nPreserve these elements:\n- Keep both original adult characters, exact pose, expressions, hands, book and outfit, all original print, exact 106:183 full-bleed paper, and every object outside the armrest paint. Return the complete original manga cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use the first image as the complete original printed cover to edit and preserve.\nImage 2 (finish): Use Image 2 only for the gold reflected value range, pink-white highlight breakup and dark finger shadows. Keep all forms, fingers, hand pose, exact original letters and silhouettes from Image 1.\n\nKeep the image free of new marks outside the named paint surface, added lettering, a border."
+        },
+        {
+          "candidate": "duet-close-study-prepared.png",
+          "condition": "prepared",
+          "changes": {
+            "added": [
+              "study"
+            ],
+            "removed": [],
+            "replaced": []
+          },
+          "attachments": [
+            "duet-print-accents-gold-keyline.png",
+            "duet-close-study-finish-crop.png",
+            "duet-close-study-painted-detail.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nPaint the original Duet armrest as bright gold with broken pale-pink light and deep reflected plum.\n\nChange only these elements:\n- Keep the actual curved foreground chair arm and hand outlines. Repaint only the polished gold immediately beneath the hanging fingertips and on the outward turn of the same armrest. Keep a mostly gold amber midtone around a deep plum-brown elongated return beneath the finger overlaps. Give each visible finger a compact connected cast shadow as a thin extension into that return. Let the lower direction be along the curve.\n- Interrupt the broad existing cream stripe with short unequal pink-white needles of reflected light. Keep one larger pale gold highlight as the armrest turns below the wrist and a much narrower pair of pale reflections placed along the curved face. A short flush of lavender-brown deepens the opposite edge and lets the main gold face stay brilliant. Preserve the original exact credit ink, dark rule ends and lettering placement over the armrest.\n\nPreserve these elements:\n- Keep both original adult characters, exact pose, expressions, hands, book and outfit, all original print, exact 106:183 full-bleed paper, and every object outside the armrest paint. Return the complete original manga cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use the first image as the complete original printed cover to edit and preserve.\nImage 2 (finish): Use Image 2 only for the gold reflected value range, pink-white highlight breakup and dark finger shadows. Keep all forms, fingers, hand pose, exact original letters and silhouettes from Image 1.\nImage 3 (finish): The last image is a trial painting of the same cropped armrest from Image 1. Borrow only its optical idea where a long brown-violet turn interrupts gold and a few narrow pale spots reappear. Keep Image 1’s original hand and exact print.\n\nKeep the image free of new marks outside the named paint surface, added lettering, a border."
+        }
+      ]
+    }
+  }
+}

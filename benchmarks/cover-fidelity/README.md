@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.0/100** for style, with a range of **75–85/100**. Illustration scores range from 90 to 94 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **82.0/100** for style, with a range of **79–85/100**. Illustration scores range from 90 to 94 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -788,6 +788,16 @@ Reach's mapped edit beat the text edit at 80 to 78 and 80 to 79. Reviewers found
 Duet's mapped edit beat the text edit at 81 to 80 and 79 to 78. It kept more of the surrounding cover stable. In the sampled pixels outside the intended edit window, 2.05% changed above threshold with the map and 7.34% changed with text alone. Reviewers still saw a rounded opening at the knee, and one gave the mapped edit 89 for finish. The brass repaint from the text edit scored 75 for style in both groups. The flatter gold bands clashed with the existing glossy chair back. The older dark-folio version led one archive comparison at 77 to 76, with the credits still in the white margin. [Frame and edit measurements](paired-shape-maps-measurements.json) · [Blind comparisons](paired-shape-maps-paired.json)
 
 All six renders held the reference aspect ratio within 0.07%. The shortlist remains at 81.0 for style, with zero covers at 100. The ledger contains 670 covers and 1,143 blind rechecks. [Ten-cover selection](reviews.json) · [Full ledger](trials.json)
+
+## Repainting close-up light on Reach and Duet
+
+GPT Image first repainted a crop of Reach's foreground hand and a crop of Duet's armrest. The final full-cover requests both used the generated cover as the target and the same source finish crop as the second attachment. The version with a painted study added that study as image three and one line describing its role. Each condition had one finished cover. [Crop boxes, drafts and exact prompts](close-study-repaints-experiments.json)
+
+Reach's direct cover scored 81 and 84 for style, against 80 in both reviews for the outgoing cover. The study-assisted version scored 80 and 85. Both versions cleared 90 for illustration in both reviews. The direct version won both comparisons against the outgoing cover. Reviewers still noted rounded finger pads, smooth palm and skirt paint, and a shorter lower chain. [Blind comparisons](close-study-repaints-paired.json)
+
+Duet's direct cover scored 80 in both comparisons against 76 for the outgoing cover. It earned illustration scores of 90 and 93. The study-assisted version scored 77 and 78 for style, with a brighter hotspot and thinner pink glints. The direct edit kept the closest yellow-to-brown range, with long regular reflections still visible. Outside the planned paint windows, the direct renders changed 1.09% and 1.71% of sampled pixels on Reach and Duet, respectively. The study-assisted edits changed 1.41% and 2.63%. All four finished covers held the reference ratio within 0.07%. [Blind comparisons](close-study-repaints-paired.json) · [Frame and drift measurements](close-study-repaints-measurements.json)
+
+The direct Reach and Duet edits enter the shortlist at 81 and 80. The ten-cover average rises from 81.0 to 82.0. Zero covers meet 100/100 for style. The ledger contains 674 finished covers and 1,151 blind rechecks. [Ten-cover selection](reviews.json) · [Full ledger](trials.json)
 
 ## Run the benchmark
 
