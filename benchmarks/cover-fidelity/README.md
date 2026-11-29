@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **84.6/100** for style, with a range of **81–87/100**. Illustration scores range from 90 to 92 and manga-cover type from 92 to 96. Steel Warden uses the larger creator credits and darker blade spine. It won all three direct comparisons against the outgoing cover. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **83.2/100** for style, with a range of **74–87/100**. Illustration scores range from 90 to 93 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -411,6 +411,14 @@ The source pages for Profile Runner and Tide measured 1060 × 1830. Ten GPT Imag
 Both short-prompt conditions returned ratios within 0.11% of the source on both covers. All three compiled Profile Runner retouches came back 3.44% narrower than the design. The compiled Tide retouch with the full-size guide and its text-only control came within 0.07%. The standard-guide version came back 3.44% narrower. Six of the ten renders met the 2% diagnostic tolerance. The frame checks also verified both full-size guide files at exactly 1060 × 1830. [Frame reports](reference-trim-measurements.json) · [Prompt Craft trim checks](../../skills/gpt-image-prompt-craft/references/placement.md#check-the-paper-shape)
 
 The selected Profile Runner reframe measured 954 × 1648, 0.06% narrower in aspect than the reference. It won 81 to 76, 77 to 76, and 74 to 70 over the previous cover. The shortlist uses the middle review at 77 for style, 92 for illustration and 96 for cover type. Reviewers still found a shallower masthead, an inset book and isolated cyan reflections. Tide's format-assisted retouch scored 74 and 78 in two comparisons. The second score came with 89 for illustration. The Tide selection stays in place. The ledger contains 378 full-cover studies and 490 blind rechecks. [Blind comparisons](reference-trim-paired.json)
+
+## Profile Runner edge crop and Steel Warden blade planes
+
+Profile Runner's separate book and masthead edits each widened the existing aspect ratio by 7.38%. The combined edits using text alone, an authored placement guide, and a cropped reference book had the same wider aspect. The source-crop version won 74 to 69 and 78 to 76 in two blind comparisons. The dark share in the tested title window rose from 39.2% to 52.0%. The reference measured 49.1% there. The book crosses the right trim, and near-white pixels in the sampled edge strip fell from 74.4% to 7.1%. The reference had 26.5% near-white in that strip. The follow-up reframe came within 0.17% of the incoming tall ratio, while raising the glove and book and scoring 73 in the same comparison as the outgoing cover's 76. The shortlist uses the source-crop version with its lower qualifying score of 74. [Profile Runner draft](drafts/profile-book-and-masthead.json) · [Canvas and edge measurements](editorial-bleed-and-steel-measurements.json)
+
+Steel Warden's longer dark spine held the exact 954 × 1648 canvas and changed 1.05% of sampled pixels above the color-change threshold outside its planned area. It won 84 to 81, 83 to 81, and 79 to 76 for style. Its illustration scores were 89, 91 and 90. The shortlist uses the lower qualifying matched review. The first prompt misstated the existing resolution as 940 × 1624. A matched repeat with the correct dimensions also maintained the actual canvas. It added regular dots on the bevel and scored 81 for style and 88 for illustration. Both paint guides measured 954 × 1648. The two combined Steel Warden renders widened the page and made the lower shapes look more like fabric. A blade-only follow-up kept the page but moved its point inside the right edge and scored 74. [Steel Warden draft](drafts/blade-cobalt-and-spine.json) · [Exact prompts and inputs](editorial-bleed-and-steel-experiments.json)
+
+One Profile Runner reviewer clarified the two auxiliary ratings using technical illustration execution and printed manga-volume recognition after initially rating their similarity to the source's treatment. The same five style ratings stand. The ledger contains 390 full-cover studies and 502 blind rechecks. [Blind comparisons](editorial-bleed-and-steel-paired.json)
 
 ## Run the benchmark
 

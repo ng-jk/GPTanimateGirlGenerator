@@ -1,0 +1,149 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Deepen the black masthead and restore right-edge book bleed on the original FLARE issue 4 jacket.",
+  "focal": "The original upturned face, streaming hair and long pale stripe remain the visual focus, with more print pressure at the top and right edge.",
+  "decisions": {
+    "moment": "The existing adult archive courier looks over her shoulder while holding her small clasped dispatch book. Retain her pose and both gloved gestures as she turns.",
+    "values": "Preserve the bright white ground and petrol blue cloth. Increase black ink coverage at the left trim and in small gaps under the hair around the enlarged wordmark. Maintain the original hierarchy of hair, skin and fabric.",
+    "light": "Keep the existing light on the broad blonde hair and pale stripe, original teal marks and discreet brass light. Leave the existing shadows on the gloved hand except where it connects to the moved book.",
+    "space": "Keep the exact 954 by 1648 full-bleed trim. Grow the same upright serif masthead downward into the outer edge of the flowing hair and clip the first serif through the left trim. Reposition the right hand and book together a short distance to the right at their existing size, with the book cut through the right edge below the cuff. Keep the right sleeve and cuff in the same place. Allow only the slight hand angle and connection needed to move the book. Preserve the narrow tall figure and air between coat and sleeve.",
+    "color": "Keep the existing black, white and red title, teal and navy uniform, warm blonde hair, emerald volume disk, cooler gloves and original claret book.",
+    "material": "Carry through the finished ink and paint on the figure, and keep the title pure black with sharp high-contrast serifs. Preserve the original right glove and book's thin gilded corners and narrow burgundy leather panel.",
+    "finish": "Render the complete existing cover with the upper-left title and lower-right book crossing the real edge. Preserve the exact black and red Japanese series header, left 4 badge and credit stack, and the full low-right publisher wordmark."
+  },
+  "references": [
+    {
+      "id": "existing",
+      "role": "target",
+      "file": "../reference-inputs/profile-reference-trim-format.png",
+      "use": "Original generated cover. Match its full portrait canvas, figure, five print elements, lettering and drawing. Edit only the existing masthead and the book assembly."
+    },
+    {
+      "id": "bleed-guide",
+      "role": "layout",
+      "file": "../placements/profile-book-and-masthead.png",
+      "use": "Local diagram of the book-edge and glove coordinates. The cropped flat burgundy block indicates where the book's fore-edge leaves the real right trim. The shape strokes are placement marks. Keep the original object's scale and detail."
+    },
+    {
+      "id": "book-edge-source",
+      "role": "layout",
+      "file": "../reference-inputs/profile-source-book-edge.png",
+      "use": "The reference crop shows the real page edge crossing a book below a gloved grip. Follow only the relationship between the grip, book and trim. The first image supplies exact object design, lettering, scale and paint."
+    }
+  ],
+  "layout": [
+    {
+      "id": "masthead",
+      "kind": "text",
+      "box": [
+        0,
+        0,
+        0.975,
+        0.25
+      ],
+      "z": -3,
+      "description": "Oversized upright serif behind the blonde hair; its black first stroke clips through the left edge.",
+      "text": "flare"
+    },
+    {
+      "id": "series",
+      "kind": "text",
+      "box": [
+        0.308,
+        0.005,
+        0.675,
+        0.057
+      ],
+      "z": 7,
+      "description": "Exact original Japanese title across the upper edge, with final word red.",
+      "text": "城門奇譚のフレア"
+    },
+    {
+      "id": "volume",
+      "kind": "text",
+      "box": [
+        0.025,
+        0.375,
+        0.167,
+        0.09
+      ],
+      "z": 7,
+      "description": "The same volume numeral and emerald roundel.",
+      "text": "4"
+    },
+    {
+      "id": "bookside-glove",
+      "kind": "object",
+      "box": [
+        0.727,
+        0.774,
+        0.177,
+        0.136
+      ],
+      "z": 1,
+      "description": "Gloved grasp follows the shifted book and connects to the original cuff.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#b4c0d4",
+        "points": [
+          [0.04, 0],
+          [0.43, 0.13],
+          [0.66, 0.33],
+          [0.78, 0.54],
+          [1, 0.76],
+          [0.85, 1],
+          [0.52, 0.88],
+          [0.2, 0.66],
+          [0, 0.4]
+        ]
+      }
+    },
+    {
+      "id": "dispatch-book",
+      "kind": "object",
+      "box": [
+        0.814,
+        0.781,
+        0.186,
+        0.149
+      ],
+      "z": 2,
+      "description": "Visible shape of the burgundy dispatch book and its actual crop at the right trim.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#70394a",
+        "points": [
+          [0, 0.09],
+          [0.29, 0],
+          [1, 0.19],
+          [1, 1],
+          [0.16, 0.86]
+        ]
+      }
+    },
+    {
+      "id": "publisher",
+      "kind": "text",
+      "box": [
+        0.624,
+        0.953,
+        0.362,
+        0.038
+      ],
+      "z": 7,
+      "description": "Original tracked publisher mark at lower right.",
+      "text": "GATEWARD COMICS"
+    }
+  ],
+  "change": [
+    "Extend the original black wordmark into the top hair sweep, with a deliberate left-edge crop.",
+    "Shift the existing book and attached grasp rightward at their current scale to restore right-edge bleed."
+  ],
+  "preserve": [
+    "Exact original tall trim, original face and hair strands, clothing outlines and paint, both cuffs, near glove, lower body, all other print marks and all wording."
+  ]
+}
