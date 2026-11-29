@@ -1,0 +1,640 @@
+{
+  "method": "Check archived render hashes and the native trim against the source. Compare aligned changes outside local edit windows when the input and output ratios match within 2%. The Tide renders request full-page reframing.",
+  "lanes": {
+    "rings": {
+      "reference": "ref-17",
+      "sourceSha256": "e67fbdd649b3ca829b14580a34972cb00696481eacf078932e6ed2423ba4bb6b",
+      "anchor": "rings-type-ground-local-print.png",
+      "controls": {
+        "rings-type-ground-local-print.png": {
+          "sha256": "9fd9b0174f7b489f559abcc9485e2fc9d2ca7f0ceae5829813d6c856ba4d3479",
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          }
+        },
+        "rings-tall-chain-anchor.png": {
+          "sha256": "95e47b3b3ecb46623baaed2eb2fdd62419202bb5d579b7940b352d18a9cc7187",
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 940,
+              "height": 1673
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -2.9988,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          }
+        },
+        "rings-tall-coral-seal.png": {
+          "sha256": "819d1689de9415bafd247ae14549806652e325f3ea04c6f52a9bafebbe3ea13a",
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 940,
+              "height": 1673
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -2.9988,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          }
+        }
+      },
+      "reviewRegions": [
+        {
+          "label": "Emblem and black title",
+          "reference": [
+            0.431,
+            0,
+            0.569,
+            0.29
+          ],
+          "candidate": [
+            0.34,
+            0,
+            0.66,
+            0.293
+          ]
+        },
+        {
+          "label": "Face and blue hair",
+          "reference": [
+            0.228,
+            0.218,
+            0.772,
+            0.38
+          ],
+          "candidate": [
+            0.215,
+            0.21,
+            0.785,
+            0.39
+          ]
+        },
+        {
+          "label": "Right trim and raised hand",
+          "reference": [
+            0.52,
+            0.089,
+            0.48,
+            0.399
+          ],
+          "candidate": [
+            0.48,
+            0.094,
+            0.52,
+            0.411
+          ]
+        },
+        {
+          "label": "Lower credit and chain contact",
+          "reference": [
+            0.527,
+            0.685,
+            0.473,
+            0.315
+          ],
+          "candidate": [
+            0.504,
+            0.673,
+            0.496,
+            0.327
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "candidate": "rings-archive-cell-text.png",
+          "condition": "cell edit with text",
+          "attachment": "rings-type-ground-local-print.png",
+          "sha256": "4e6207d8de874bbb7f9ce45e2032a713af5ca3d10ae385b925a9f13c9e8fc00d",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "editRegion": [
+            0.453,
+            0.026,
+            0.322,
+            0.247
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 19080,
+              "meanChannelDelta": 0.0575,
+              "changedShare": 0.2749
+            },
+            "outside": {
+              "pixels": 217720,
+              "meanChannelDelta": 0.0091,
+              "changedShare": 0.0138
+            }
+          }
+        },
+        {
+          "candidate": "rings-archive-cell-crop.png",
+          "condition": "cell edit with prepared crop",
+          "attachment": "rings-type-ground-local-print.png",
+          "sha256": "f984270a1e231beda8b3275bcae31c0e78cb919fe4294fafedd9c9b459c6f589",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "editRegion": [
+            0.453,
+            0.026,
+            0.322,
+            0.247
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 19080,
+              "meanChannelDelta": 0.0554,
+              "changedShare": 0.2575
+            },
+            "outside": {
+              "pixels": 217720,
+              "meanChannelDelta": 0.0102,
+              "changedShare": 0.0183
+            }
+          }
+        }
+      ],
+      "attachmentCrop": {
+        "generatedSource": "rings-unlettered-art.png",
+        "region": [
+          0.404,
+          0.006,
+          0.58,
+          0.284
+        ],
+        "candidate": "rings-unlettered-art-region.png",
+        "sha256": "d7eedc00b9934bc1b6473d8cc2554dde106c18b4da4c6a48b4c3f54e56b8f62c"
+      }
+    },
+    "blade": {
+      "reference": "ref-19",
+      "sourceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+      "anchor": "blade-narrow-finish-donor.png",
+      "controls": {
+        "blade-narrow-finish-donor.png": {
+          "sha256": "25e4821a9c7feae62cc3a225c3a991f301e3f2c5ca326a3c766f7be9778235d6",
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          }
+        },
+        "blade-motion-through-title.png": {
+          "sha256": "e09002917e5f335653b7e18b4808a8d3c16ccef992b0a990a9ae5047698b879d",
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          }
+        },
+        "blade-print-and-graphite-spine.png": {
+          "sha256": "333d6979b4daf47d7b90516a1cf67b58d647a940d2cdc5c44547c982a3d6fe34",
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          }
+        }
+      },
+      "reviewRegions": [
+        {
+          "label": "Masthead over hair",
+          "reference": [
+            0,
+            0,
+            1,
+            0.315
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.315
+          ]
+        },
+        {
+          "label": "Face and near guard",
+          "reference": [
+            0,
+            0.105,
+            1,
+            0.45
+          ],
+          "candidate": [
+            0,
+            0.105,
+            1,
+            0.45
+          ]
+        },
+        {
+          "label": "Blue plates, hilt and left credit",
+          "reference": [
+            0,
+            0.448,
+            0.73,
+            0.445
+          ],
+          "candidate": [
+            0,
+            0.448,
+            0.73,
+            0.445
+          ]
+        },
+        {
+          "label": "Foreground steel and bottom corners",
+          "reference": [
+            0.23,
+            0.514,
+            0.77,
+            0.486
+          ],
+          "candidate": [
+            0.23,
+            0.514,
+            0.77,
+            0.486
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "candidate": "blade-archive-gold-return.png",
+          "condition": "gold plate return",
+          "attachment": "blade-narrow-finish-donor.png",
+          "sha256": "d051638f67e60924316b58dd59ef624bb98068c034dc67a814053bc618eec086",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "editRegion": [
+            0.393,
+            0.585,
+            0.547,
+            0.373
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 48720,
+              "meanChannelDelta": 0.0441,
+              "changedShare": 0.1182
+            },
+            "outside": {
+              "pixels": 188080,
+              "meanChannelDelta": 0.0142,
+              "changedShare": 0.02
+            }
+          }
+        }
+      ]
+    },
+    "tide": {
+      "reference": "ref-07",
+      "sourceSha256": "706f03025ae670fe2115c15a531dac8953ef2c8b2fb3a50080c15e9ddfa677f5",
+      "anchor": "tide-formed-surface-knee-spark.png",
+      "controls": {
+        "tide-formed-surface-knee-spark.png": {
+          "sha256": "cd24c164422960185c053e054d92d6de8b0010a9595d9809e4403c016f1e74b7",
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 956,
+              "height": 1645
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 0.3315,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          }
+        },
+        "tide-rose-imprint-prose.png": {
+          "sha256": "0f514643eece221a0df39e4b62830a1a6c7d31eaca9ed3e8843059425e469196",
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 981,
+              "height": 1603
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 5.6527,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          }
+        },
+        "tide-soft-roll.png": {
+          "sha256": "9eaf5548047802701c8b51fd57808154b90b4a3d857004b7d1415074f80c6c18",
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 940,
+              "height": 1673
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -2.9988,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          }
+        }
+      },
+      "reviewRegions": [
+        {
+          "label": "Outer knee and blue planes",
+          "reference": [
+            0.483,
+            0.755,
+            0.517,
+            0.245
+          ],
+          "candidate": [
+            0.365,
+            0.76,
+            0.635,
+            0.24
+          ]
+        },
+        {
+          "label": "Near glove and thigh contact",
+          "reference": [
+            0.03,
+            0.608,
+            0.69,
+            0.362
+          ],
+          "candidate": [
+            0,
+            0.627,
+            0.73,
+            0.366
+          ]
+        },
+        {
+          "label": "Face and oversized masthead",
+          "reference": [
+            0.231,
+            0.018,
+            0.769,
+            0.373
+          ],
+          "candidate": [
+            0.2,
+            0.018,
+            0.8,
+            0.38
+          ]
+        },
+        {
+          "label": "Blue torso and red seam",
+          "reference": [
+            0.197,
+            0.323,
+            0.758,
+            0.442
+          ],
+          "candidate": [
+            0.212,
+            0.334,
+            0.772,
+            0.472
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "candidate": "tide-archive-tall-only.png",
+          "condition": "archival reframe",
+          "attachment": "tide-rose-imprint-prose.png",
+          "sha256": "20fd439af526862a79d5e87303d511657b6ca1271c56571b41cffbf1932e1b62",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 981,
+              "height": 1603
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -5.4077,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "edgeBands": [],
+          "editRegion": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "differences": null
+        },
+        {
+          "candidate": "tide-archive-tall-knee.png",
+          "condition": "archival reframe and knee paint",
+          "attachment": "tide-rose-imprint-prose.png",
+          "sha256": "2092a7540186ca6208d71bb43737aec0d223290d06b8b52dccc6916db9f24a94",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 981,
+              "height": 1603
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -5.4077,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "edgeBands": [],
+          "editRegion": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "differences": null
+        }
+      ]
+    }
+  }
+}

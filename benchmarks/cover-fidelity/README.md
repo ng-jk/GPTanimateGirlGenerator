@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **83.3/100** for style, with a range of **76–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **82.8/100** for style, with a range of **74–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -575,6 +575,14 @@ Both proofs came from the same draft and measured 1060 × 1830. About 90% of the
 The transparent proofs scored 69 against 71 for Steel Warden and 63 against 65 for Rings. The text-only versions scored 77 and 71 in those comparisons. The transparent and white proof edits changed 83.41% and 82.56% of sampled pixels outside the print windows for Steel Warden, and 56.28% and 59.65% for Rings. The one-sample comparisons show that a clear proof still led to repainting on both covers. [Blind comparisons](lettering-proof-ground-paired.json) · [Guide export](../../skills/gpt-image-prompt-craft/references/placement.md#placement-proofs-for-cover-type)
 
 A text-only edit directly on each shortlist cover changed 1.41% and 2.05% outside the local badge and credit windows. Steel Warden tied its starting cover at 75. Rings won 80 to 76 and 76 to 72 in direct comparisons. Reviewers preferred the partial badge crop, ruled credits and more open imprint. The emblem still lacks separate pale cells and the chain curves away from the print. Rings enters the selection at the lower of its two style reviews. The ten-cover average is 83.3, with zero at 100. The ledger contains 544 cover renders and 726 blind rechecks. [Blind comparisons](lettering-proof-ground-paired.json) · [Selected reviews](reviews.json)
+
+## Rechecking the archive and applying three targeted corrections
+
+Nine blind groups covered Rings, Steel Warden, and Tide, with the current cover in every group. Reviewers compared each current cover with two earlier high-scoring renders from its lane, then scored five new repairs. The archive check favored the current Rings and Steel Warden covers. An older Tide scored 81 to 79 and had a width-to-height ratio 5.65% above the source. [Exact prompts and archive candidates](archival-rechecks-experiments.json) · [Paired comparisons](archival-rechecks-paired.json)
+
+Both Rings paint edits made the enclosed pale cells more legible. The prepared crop version scored 77 to 72 and 80 to 76 in its direct comparisons. In the repeat, the prepared crop and text-only versions received manga-cover scores of 89 and 88, below the required 90. The Steel Warden ochre return restored a broad gold face beside the cyan inset and won 83 to 80 and 79 to 76. It changed 2.00% of sampled pixels outside its edit window. Reviewers still saw a larger continuous gold wedge and fewer angular plate joins than in the reference. [Paired comparisons](archival-rechecks-paired.json) · [Edit measurements and hashes](archival-rechecks-measurements.json)
+
+Both Tide reframes and all three other trial renders came within 0.07% of the reference ratio. The Tide reframe with the broader knee reflection scored 74 to 71 and 80 to 77 against the prior cover. Reviewers preferred the new cool surface and identified a visible paper channel between knee and sleeve where the source overlaps those shapes. The selected update records the lower style score from the two reviews, 74. Steel Warden likewise enters at its lower score, 79. These replacements won direct comparisons and bring the archival average from 83.3 to 82.8. None meets the 100/100 style threshold. The ledger contains 549 cover renders and 748 blind rechecks. [Updated ten-cover selection](reviews.json) · [Trial ledger](trials.json)
 
 ## Run the benchmark
 
