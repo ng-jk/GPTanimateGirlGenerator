@@ -1,0 +1,1045 @@
+{
+  "method": "Measure aspect ratio, local light and color, and drift from the actual edit target.",
+  "example": {
+    "recipe": "boards/action-fold-change-example.json",
+    "attachment": "action-fold-change-example.png",
+    "before": "action-contact-wording-contacts.png",
+    "after": "action-fold-pass-serial.png",
+    "region": [
+      0.23,
+      0.696,
+      0.566,
+      0.239
+    ],
+    "pairedReviews": "fold-pass-order-paired.json",
+    "boardSha256": "ef68306a20b1beb788dfba4b1d33a9303a8303b4b668e66d111ca0aa67df3ac0",
+    "inputHashes": {
+      "action-contact-wording-contacts.png": "617ba9326ca75b2a0797f4544c85be6172a187e64c94c6a7cab021ba970edcf5",
+      "action-fold-pass-serial.png": "7e73321a789925c9b969ea171876bfbe54d120f48bdfcd6faa22c8a9a6a72642"
+    }
+  },
+  "lanes": {
+    "tide": {
+      "reference": "ref-07",
+      "sourceSha256": "706f03025ae670fe2115c15a531dac8953ef2c8b2fb3a50080c15e9ddfa677f5",
+      "anchor": "tide-shape-junction-folded-binding.png",
+      "anchorSha256": "c158b0217f12823a8351ce0c7b8c3312bb3f8b3de5acbfb467dd5310071389f8",
+      "reviewRegions": [
+        {
+          "label": "Blue knee and red contact",
+          "reference": [
+            0.55,
+            0.754,
+            0.45,
+            0.246
+          ],
+          "candidate": [
+            0.29,
+            0.762,
+            0.71,
+            0.238
+          ]
+        },
+        {
+          "label": "Foreground leg and chain opening",
+          "reference": [
+            0.001,
+            0.578,
+            0.999,
+            0.421
+          ],
+          "candidate": [
+            0.003,
+            0.552,
+            0.997,
+            0.448
+          ]
+        },
+        {
+          "label": "Upper cloth and glove",
+          "reference": [
+            0,
+            0.251,
+            1,
+            0.438
+          ],
+          "candidate": [
+            0,
+            0.274,
+            1,
+            0.424
+          ]
+        },
+        {
+          "label": "Face and masthead",
+          "reference": [
+            0,
+            0,
+            1,
+            0.411
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.432
+          ]
+        }
+      ],
+      "sourceRegions": {
+        "Blue knee and red contact": {
+          "nearWhiteShare": 0.0974,
+          "meanLuma": 0.4615,
+          "meanBlueMinusRed": 0.2601,
+          "meanSaturation": 0.527,
+          "p10": 0.1294,
+          "p50": 0.4235,
+          "p90": 0.9529
+        },
+        "Foreground leg and chain opening": {
+          "nearWhiteShare": 0.1447,
+          "meanLuma": 0.5148,
+          "meanBlueMinusRed": 0.1227,
+          "meanSaturation": 0.4412,
+          "p10": 0.1333,
+          "p50": 0.4627,
+          "p90": 0.9961
+        },
+        "Upper cloth and glove": {
+          "nearWhiteShare": 0.2912,
+          "meanLuma": 0.5967,
+          "meanBlueMinusRed": 0.0943,
+          "meanSaturation": 0.3591,
+          "p10": 0.1412,
+          "p50": 0.5529,
+          "p90": 0.9961
+        },
+        "Face and masthead": {
+          "nearWhiteShare": 0.3982,
+          "meanLuma": 0.6739,
+          "meanBlueMinusRed": -0.051,
+          "meanSaturation": 0.2858,
+          "p10": 0.0118,
+          "p50": 0.8667,
+          "p90": 0.9961
+        }
+      },
+      "targetRegions": {
+        "Blue knee and red contact": {
+          "nearWhiteShare": 0.1629,
+          "meanLuma": 0.3916,
+          "meanBlueMinusRed": 0.3814,
+          "meanSaturation": 0.6676,
+          "p10": 0.1294,
+          "p50": 0.2353,
+          "p90": 0.9922
+        },
+        "Foreground leg and chain opening": {
+          "nearWhiteShare": 0.2003,
+          "meanLuma": 0.4683,
+          "meanBlueMinusRed": 0.253,
+          "meanSaturation": 0.5687,
+          "p10": 0.1216,
+          "p50": 0.2941,
+          "p90": 0.9922
+        },
+        "Upper cloth and glove": {
+          "nearWhiteShare": 0.3482,
+          "meanLuma": 0.5873,
+          "meanBlueMinusRed": 0.1435,
+          "meanSaturation": 0.44,
+          "p10": 0.1216,
+          "p50": 0.5647,
+          "p90": 0.9961
+        },
+        "Face and masthead": {
+          "nearWhiteShare": 0.4453,
+          "meanLuma": 0.6775,
+          "meanBlueMinusRed": -0.0575,
+          "meanSaturation": 0.2639,
+          "p10": 0.0039,
+          "p50": 0.8824,
+          "p90": 0.9961
+        }
+      },
+      "crop": {
+        "attachment": "tide-fold-example-source.png",
+        "sourceBox": [
+          0.537,
+          0.738,
+          0.463,
+          0.262
+        ],
+        "sha256": "afa73cb02bb6f1ee155060299a4863e85839b3de984ababef940234f8e5f272c"
+      },
+      "frames": [
+        {
+          "candidate": "tide-fold-example-crop.png",
+          "condition": "crop",
+          "attachments": [
+            "tide-shape-junction-folded-binding.png",
+            "tide-fold-example-source.png"
+          ],
+          "sha256": "dc3243cad09ff69c57e84ab8bf3a23ca867e60cecdf3ee2656850fc2e77db708",
+          "inputSha256": "c158b0217f12823a8351ce0c7b8c3312bb3f8b3de5acbfb467dd5310071389f8",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "Blue knee and red contact": {
+              "nearWhiteShare": 0.1634,
+              "meanLuma": 0.38,
+              "meanBlueMinusRed": 0.384,
+              "meanSaturation": 0.681,
+              "p10": 0.1216,
+              "p50": 0.2353,
+              "p90": 0.9922
+            },
+            "Foreground leg and chain opening": {
+              "nearWhiteShare": 0.2,
+              "meanLuma": 0.4638,
+              "meanBlueMinusRed": 0.2498,
+              "meanSaturation": 0.5753,
+              "p10": 0.1137,
+              "p50": 0.2902,
+              "p90": 0.9922
+            },
+            "Upper cloth and glove": {
+              "nearWhiteShare": 0.3482,
+              "meanLuma": 0.5903,
+              "meanBlueMinusRed": 0.1404,
+              "meanSaturation": 0.4396,
+              "p10": 0.1255,
+              "p50": 0.5686,
+              "p90": 0.9961
+            },
+            "Face and masthead": {
+              "nearWhiteShare": 0.4472,
+              "meanLuma": 0.6786,
+              "meanBlueMinusRed": -0.0603,
+              "meanSaturation": 0.2599,
+              "p10": 0.0039,
+              "p50": 0.8824,
+              "p90": 0.9961
+            }
+          },
+          "editRegions": [
+            [
+              0.315,
+              0.746,
+              0.685,
+              0.254
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 41402,
+              "meanChannelDelta": 0.0306,
+              "changedShare": 0.1304
+            },
+            "outside": {
+              "pixels": 195398,
+              "meanChannelDelta": 0.0134,
+              "changedShare": 0.0296
+            }
+          }
+        },
+        {
+          "candidate": "tide-fold-example-example.png",
+          "condition": "example",
+          "attachments": [
+            "tide-shape-junction-folded-binding.png",
+            "tide-fold-example-source.png",
+            "action-fold-change-example.png"
+          ],
+          "sha256": "5f6361f46f1e22ba878285cbcd4a65ff4e365cf83828dab4172a733405927a5a",
+          "inputSha256": "c158b0217f12823a8351ce0c7b8c3312bb3f8b3de5acbfb467dd5310071389f8",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "Blue knee and red contact": {
+              "nearWhiteShare": 0.1634,
+              "meanLuma": 0.38,
+              "meanBlueMinusRed": 0.3783,
+              "meanSaturation": 0.684,
+              "p10": 0.1294,
+              "p50": 0.2314,
+              "p90": 0.9922
+            },
+            "Foreground leg and chain opening": {
+              "nearWhiteShare": 0.2008,
+              "meanLuma": 0.4643,
+              "meanBlueMinusRed": 0.252,
+              "meanSaturation": 0.58,
+              "p10": 0.1216,
+              "p50": 0.2784,
+              "p90": 0.9922
+            },
+            "Upper cloth and glove": {
+              "nearWhiteShare": 0.3493,
+              "meanLuma": 0.5879,
+              "meanBlueMinusRed": 0.1459,
+              "meanSaturation": 0.4489,
+              "p10": 0.1255,
+              "p50": 0.5647,
+              "p90": 0.9961
+            },
+            "Face and masthead": {
+              "nearWhiteShare": 0.4482,
+              "meanLuma": 0.6791,
+              "meanBlueMinusRed": -0.0569,
+              "meanSaturation": 0.2618,
+              "p10": 0.0039,
+              "p50": 0.8863,
+              "p90": 0.9961
+            }
+          },
+          "editRegions": [
+            [
+              0.315,
+              0.746,
+              0.685,
+              0.254
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 41402,
+              "meanChannelDelta": 0.0308,
+              "changedShare": 0.1239
+            },
+            "outside": {
+              "pixels": 195398,
+              "meanChannelDelta": 0.0143,
+              "changedShare": 0.0356
+            }
+          }
+        },
+        {
+          "candidate": "tide-fold-example-sleeve-midtone.png",
+          "condition": "reviewer-directed local reflection",
+          "attachments": [
+            "tide-shape-junction-folded-binding.png"
+          ],
+          "sha256": "0730aac6f68d9e8a18687d6ae122838baa3d7753db08556e7807663d305eae1a",
+          "inputSha256": "c158b0217f12823a8351ce0c7b8c3312bb3f8b3de5acbfb467dd5310071389f8",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "Blue knee and red contact": {
+              "nearWhiteShare": 0.1623,
+              "meanLuma": 0.3846,
+              "meanBlueMinusRed": 0.3817,
+              "meanSaturation": 0.6756,
+              "p10": 0.1216,
+              "p50": 0.2275,
+              "p90": 0.9922
+            },
+            "Foreground leg and chain opening": {
+              "nearWhiteShare": 0.1998,
+              "meanLuma": 0.4641,
+              "meanBlueMinusRed": 0.2528,
+              "meanSaturation": 0.5742,
+              "p10": 0.1137,
+              "p50": 0.2941,
+              "p90": 0.9922
+            },
+            "Upper cloth and glove": {
+              "nearWhiteShare": 0.3484,
+              "meanLuma": 0.5873,
+              "meanBlueMinusRed": 0.1445,
+              "meanSaturation": 0.4428,
+              "p10": 0.1255,
+              "p50": 0.5608,
+              "p90": 0.9961
+            },
+            "Face and masthead": {
+              "nearWhiteShare": 0.4482,
+              "meanLuma": 0.6792,
+              "meanBlueMinusRed": -0.0583,
+              "meanSaturation": 0.2579,
+              "p10": 0.0039,
+              "p50": 0.8824,
+              "p90": 0.9961
+            }
+          },
+          "editRegions": [
+            [
+              0.703,
+              0.475,
+              0.297,
+              0.362
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 25520,
+              "meanChannelDelta": 0.0255,
+              "changedShare": 0.1074
+            },
+            "outside": {
+              "pixels": 211280,
+              "meanChannelDelta": 0.0105,
+              "changedShare": 0.0144
+            }
+          }
+        }
+      ]
+    },
+    "throne": {
+      "reference": "ref-14",
+      "sourceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+      "anchor": "throne-print-ivory-stack.png",
+      "anchorSha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+      "reviewRegions": [
+        {
+          "label": "Raised knee reflection",
+          "reference": [
+            0.233,
+            0.598,
+            0.529,
+            0.402
+          ],
+          "candidate": [
+            0.304,
+            0.573,
+            0.617,
+            0.427
+          ]
+        },
+        {
+          "label": "Lower supporting knee",
+          "reference": [
+            0.279,
+            0.793,
+            0.369,
+            0.207
+          ],
+          "candidate": [
+            0.235,
+            0.826,
+            0.396,
+            0.174
+          ]
+        },
+        {
+          "label": "Gloves, cuffs and chair",
+          "reference": [
+            0,
+            0.53,
+            1,
+            0.374
+          ],
+          "candidate": [
+            0,
+            0.55,
+            1,
+            0.372
+          ]
+        },
+        {
+          "label": "Face and print hierarchy",
+          "reference": [
+            0,
+            0,
+            1,
+            0.451
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.471
+          ]
+        }
+      ],
+      "sourceRegions": {
+        "Raised knee reflection": {
+          "nearWhiteShare": 0.0108,
+          "meanLuma": 0.2759,
+          "meanBlueMinusRed": 0.0498,
+          "meanSaturation": 0.3515,
+          "p10": 0.1412,
+          "p50": 0.2196,
+          "p90": 0.5686
+        },
+        "Lower supporting knee": {
+          "nearWhiteShare": 0.0003,
+          "meanLuma": 0.2087,
+          "meanBlueMinusRed": 0.0513,
+          "meanSaturation": 0.3784,
+          "p10": 0.1294,
+          "p50": 0.1922,
+          "p90": 0.2941
+        },
+        "Gloves, cuffs and chair": {
+          "nearWhiteShare": 0.0398,
+          "meanLuma": 0.3565,
+          "meanBlueMinusRed": 0.0168,
+          "meanSaturation": 0.3862,
+          "p10": 0.1569,
+          "p50": 0.2588,
+          "p90": 0.7922
+        },
+        "Face and print hierarchy": {
+          "nearWhiteShare": 0.1605,
+          "meanLuma": 0.4898,
+          "meanBlueMinusRed": -0.0928,
+          "meanSaturation": 0.4277,
+          "p10": 0.0039,
+          "p50": 0.4745,
+          "p90": 0.9804
+        }
+      },
+      "targetRegions": {
+        "Raised knee reflection": {
+          "nearWhiteShare": 0.0167,
+          "meanLuma": 0.3186,
+          "meanBlueMinusRed": 0.1157,
+          "meanSaturation": 0.4462,
+          "p10": 0.1255,
+          "p50": 0.2824,
+          "p90": 0.5922
+        },
+        "Lower supporting knee": {
+          "nearWhiteShare": 0.0194,
+          "meanLuma": 0.2425,
+          "meanBlueMinusRed": 0.1381,
+          "meanSaturation": 0.4347,
+          "p10": 0.1216,
+          "p50": 0.2392,
+          "p90": 0.3098
+        },
+        "Gloves, cuffs and chair": {
+          "nearWhiteShare": 0.0299,
+          "meanLuma": 0.3692,
+          "meanBlueMinusRed": 0.0599,
+          "meanSaturation": 0.4653,
+          "p10": 0.1137,
+          "p50": 0.298,
+          "p90": 0.7137
+        },
+        "Face and print hierarchy": {
+          "nearWhiteShare": 0.1533,
+          "meanLuma": 0.4435,
+          "meanBlueMinusRed": -0.0984,
+          "meanSaturation": 0.3864,
+          "p10": 0.0118,
+          "p50": 0.3098,
+          "p90": 0.9922
+        }
+      },
+      "crop": {
+        "attachment": "throne-fold-example-source.png",
+        "sourceBox": [
+          0.02,
+          0.393,
+          0.698,
+          0.486
+        ],
+        "sha256": "a6c38e37cccb362628901acb2de9c9422d7155c1dc4fede979c0de638f166ccd"
+      },
+      "frames": [
+        {
+          "candidate": "throne-fold-example-crop.png",
+          "condition": "crop",
+          "attachments": [
+            "throne-print-ivory-stack.png",
+            "throne-fold-example-source.png"
+          ],
+          "sha256": "5184b108074515928db2059ccd497d4700c81d03d5bf9a141d5d162c3f067394",
+          "inputSha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 940,
+              "height": 1673
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -2.9988,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "inputFrame": {
+            "design": {
+              "width": 940,
+              "height": 1673
+            },
+            "actual": {
+              "width": 940,
+              "height": 1673
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "Raised knee reflection": {
+              "nearWhiteShare": 0.0183,
+              "meanLuma": 0.2384,
+              "meanBlueMinusRed": 0.072,
+              "meanSaturation": 0.458,
+              "p10": 0.1059,
+              "p50": 0.1765,
+              "p90": 0.5373
+            },
+            "Lower supporting knee": {
+              "nearWhiteShare": 0.0192,
+              "meanLuma": 0.1579,
+              "meanBlueMinusRed": 0.0894,
+              "meanSaturation": 0.4325,
+              "p10": 0.0824,
+              "p50": 0.1451,
+              "p90": 0.1882
+            },
+            "Gloves, cuffs and chair": {
+              "nearWhiteShare": 0.0329,
+              "meanLuma": 0.325,
+              "meanBlueMinusRed": 0.0289,
+              "meanSaturation": 0.4758,
+              "p10": 0.1059,
+              "p50": 0.1922,
+              "p90": 0.7333
+            },
+            "Face and print hierarchy": {
+              "nearWhiteShare": 0.1549,
+              "meanLuma": 0.4446,
+              "meanBlueMinusRed": -0.1036,
+              "meanSaturation": 0.4075,
+              "p10": 0.0078,
+              "p50": 0.3098,
+              "p90": 0.9922
+            }
+          },
+          "editRegions": [
+            [
+              0.216,
+              0.564,
+              0.732,
+              0.436
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 360,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 74200,
+              "meanChannelDelta": 0.0839,
+              "changedShare": 0.5337
+            },
+            "outside": {
+              "pixels": 156200,
+              "meanChannelDelta": 0.0153,
+              "changedShare": 0.0252
+            }
+          }
+        },
+        {
+          "candidate": "throne-fold-example-example.png",
+          "condition": "example",
+          "attachments": [
+            "throne-print-ivory-stack.png",
+            "throne-fold-example-source.png",
+            "action-fold-change-example.png"
+          ],
+          "sha256": "59855af054f6b0c891e24ab2c42bbab37eac93d5be4ff3ae23d5165ff2b8fc1f",
+          "inputSha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 941,
+              "height": 1672
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -2.8375,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "inputFrame": {
+            "design": {
+              "width": 940,
+              "height": 1673
+            },
+            "actual": {
+              "width": 941,
+              "height": 1672
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 0.1663,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "Raised knee reflection": {
+              "nearWhiteShare": 0.0175,
+              "meanLuma": 0.2137,
+              "meanBlueMinusRed": 0.0843,
+              "meanSaturation": 0.5283,
+              "p10": 0.098,
+              "p50": 0.1412,
+              "p90": 0.5333
+            },
+            "Lower supporting knee": {
+              "nearWhiteShare": 0.0189,
+              "meanLuma": 0.1378,
+              "meanBlueMinusRed": 0.099,
+              "meanSaturation": 0.5202,
+              "p10": 0.0784,
+              "p50": 0.1255,
+              "p90": 0.1451
+            },
+            "Gloves, cuffs and chair": {
+              "nearWhiteShare": 0.0346,
+              "meanLuma": 0.3119,
+              "meanBlueMinusRed": 0.0419,
+              "meanSaturation": 0.5285,
+              "p10": 0.098,
+              "p50": 0.1529,
+              "p90": 0.7412
+            },
+            "Face and print hierarchy": {
+              "nearWhiteShare": 0.1542,
+              "meanLuma": 0.4528,
+              "meanBlueMinusRed": -0.1076,
+              "meanSaturation": 0.4361,
+              "p10": 0.0078,
+              "p50": 0.3333,
+              "p90": 0.9882
+            }
+          },
+          "editRegions": [
+            [
+              0.216,
+              0.564,
+              0.732,
+              0.436
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 360,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 74200,
+              "meanChannelDelta": 0.1052,
+              "changedShare": 0.5685
+            },
+            "outside": {
+              "pixels": 156200,
+              "meanChannelDelta": 0.0253,
+              "changedShare": 0.0818
+            }
+          }
+        },
+        {
+          "candidate": "throne-fold-example-rear-knee-light.png",
+          "condition": "reviewer-directed local reflection",
+          "attachments": [
+            "throne-print-ivory-stack.png"
+          ],
+          "sha256": "459b24ef6f09b5cbf1a3c70434bad87f470cc209558aa7ed4073369a3501889c",
+          "inputSha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 940,
+              "height": 1673
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -2.9988,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "inputFrame": {
+            "design": {
+              "width": 940,
+              "height": 1673
+            },
+            "actual": {
+              "width": 940,
+              "height": 1673
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "Raised knee reflection": {
+              "nearWhiteShare": 0.0172,
+              "meanLuma": 0.3137,
+              "meanBlueMinusRed": 0.1133,
+              "meanSaturation": 0.4568,
+              "p10": 0.1294,
+              "p50": 0.2784,
+              "p90": 0.6039
+            },
+            "Lower supporting knee": {
+              "nearWhiteShare": 0.0194,
+              "meanLuma": 0.2147,
+              "meanBlueMinusRed": 0.1278,
+              "meanSaturation": 0.4518,
+              "p10": 0.1216,
+              "p50": 0.1961,
+              "p90": 0.2863
+            },
+            "Gloves, cuffs and chair": {
+              "nearWhiteShare": 0.0326,
+              "meanLuma": 0.3708,
+              "meanBlueMinusRed": 0.0532,
+              "meanSaturation": 0.4702,
+              "p10": 0.1098,
+              "p50": 0.2941,
+              "p90": 0.7294
+            },
+            "Face and print hierarchy": {
+              "nearWhiteShare": 0.1547,
+              "meanLuma": 0.447,
+              "meanBlueMinusRed": -0.1018,
+              "meanSaturation": 0.4074,
+              "p10": 0.0078,
+              "p50": 0.3176,
+              "p90": 0.9922
+            }
+          },
+          "editRegions": [
+            [
+              0.233,
+              0.772,
+              0.412,
+              0.228
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 360,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 21900,
+              "meanChannelDelta": 0.0264,
+              "changedShare": 0.1071
+            },
+            "outside": {
+              "pixels": 208500,
+              "meanChannelDelta": 0.0118,
+              "changedShare": 0.0051
+            }
+          }
+        },
+        {
+          "candidate": "throne-fold-example-reframe.png",
+          "condition": "framing and front-knee finish repair",
+          "attachments": [
+            "throne-fold-example-rear-knee-light.png",
+            "throne-paint-swatches-split-knee.png"
+          ],
+          "sha256": "6eb3def93c3bc8ffd8b477c88a86edcc45a0778696b771026eeadd65fb69ccd7",
+          "inputSha256": "459b24ef6f09b5cbf1a3c70434bad87f470cc209558aa7ed4073369a3501889c",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 940,
+              "height": 1673
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 2.9665,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "edgeBands": [],
+          "patches": {
+            "Raised knee reflection": {
+              "nearWhiteShare": 0.0196,
+              "meanLuma": 0.2718,
+              "meanBlueMinusRed": 0.0859,
+              "meanSaturation": 0.487,
+              "p10": 0.1216,
+              "p50": 0.2196,
+              "p90": 0.5804
+            },
+            "Lower supporting knee": {
+              "nearWhiteShare": 0.0146,
+              "meanLuma": 0.2141,
+              "meanBlueMinusRed": 0.1304,
+              "meanSaturation": 0.4558,
+              "p10": 0.1216,
+              "p50": 0.2118,
+              "p90": 0.2314
+            },
+            "Gloves, cuffs and chair": {
+              "nearWhiteShare": 0.0338,
+              "meanLuma": 0.3422,
+              "meanBlueMinusRed": 0.0207,
+              "meanSaturation": 0.5055,
+              "p10": 0.1098,
+              "p50": 0.2235,
+              "p90": 0.749
+            },
+            "Face and print hierarchy": {
+              "nearWhiteShare": 0.1602,
+              "meanLuma": 0.4547,
+              "meanBlueMinusRed": -0.1001,
+              "meanSaturation": 0.42,
+              "p10": 0.0078,
+              "p50": 0.3412,
+              "p90": 0.9922
+            }
+          },
+          "editRegions": [
+            [
+              0,
+              0,
+              0.04,
+              1
+            ],
+            [
+              0.96,
+              0,
+              0.04,
+              1
+            ],
+            [
+              0.333,
+              0.575,
+              0.431,
+              0.224
+            ]
+          ],
+          "differences": null
+        }
+      ]
+    }
+  }
+}

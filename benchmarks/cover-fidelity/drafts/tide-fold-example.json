@@ -1,0 +1,50 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Paint the bend directly below the folded red welt on Tide’s original cover.",
+  "focal": "Paint the bend directly below the folded red welt on Tide’s original cover.",
+  "decisions": {
+    "moment": "Keep the existing original adult pose and expression.",
+    "values": "Keep the dark underlying fabric visible between small reflections.",
+    "light": "Place localized reflected color only at existing physical bends.",
+    "space": "Keep the shape and location of the existing fold.",
+    "color": "Hold the cover palette and the indicated local blue or lilac.",
+    "material": "Combine crisp contact and short local softening.",
+    "finish": "Preserve all original lettering and the complete printed cover."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/tide-shape-junction-folded-binding.png",
+      "use": "Edit this complete original generated cover and keep it as the artwork."
+    },
+    {
+      "id": "finish",
+      "role": "finish",
+      "file": "../reference-inputs/tide-fold-example-source.png",
+      "use": "Use the crop only for the scale of blue light and shaded blue turns below the short red binding. Keep the exact anatomy and paper from the first image."
+    },
+    {
+      "id": "example",
+      "role": "finish",
+      "file": "../reference-inputs/action-fold-change-example.png",
+      "use": "The two panels show a fold before and after repainting. On the right, several flat regions become a broader curved dark plane with localized reflected color and a short directional change. Use only that paint change. Keep the target cover’s different cloth color, contours, and underlying form."
+    }
+  ],
+  "change": [
+    "Retouch only the blue foreground stocking directly below the short visible red fold. Keep the shape and direction of the existing bent leg, the exact red band and its small clasp. Where the red turn meets blue, deepen a short midnight-cobalt crease and tip the inner edge diagonally down and left. Let the dark shape narrow quickly into the surrounding deep cobalt, with a single crisp contact against the dark underside of the red welt.",
+    "Along the upper-right curve of the knee, replace the even bright reflection with one compact irregular powder-cyan paint shape near the shoulder of the fold and one narrower muted slate-blue return nearer the right edge. Leave a broad blue intermediate plane between them and let the outer edge of each reflection soften briefly into blue. Keep the old limb contour and all other painting, lettering and red trim."
+  ],
+  "preserve": [
+    "Preserve the exact original adult pose, shape of the two arms and hands, face, uniform and all parts outside the named knee paint, every original letter and the 106:183 full-bleed crop. Return the complete magazine cover."
+  ],
+  "exclude": [
+    "borders",
+    "extra lettering",
+    "new patterns or repeated bright bands"
+  ]
+}

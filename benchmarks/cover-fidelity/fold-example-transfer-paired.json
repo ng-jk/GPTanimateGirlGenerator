@@ -1,0 +1,1979 @@
+{
+  "tide": {
+    "againstCrop": {
+      "anchor": "tide-fold-example-crop.png",
+      "references": [
+        "ref-07"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, fold example transfer tide methods",
+        "independent blind visual reviewer, fold example transfer tide repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "tide-shape-junction-folded-binding.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 82,
+            "median": 82,
+            "maximum": 82
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 2,
+            "maximum": 3
+          },
+          "quality": {
+            "minimum": 93,
+            "median": 93,
+            "maximum": 93
+          },
+          "type": {
+            "minimum": 96,
+            "median": 96.5,
+            "maximum": 97
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer tide methods",
+              "anchorStyle": 79,
+              "style": 82,
+              "quality": 93,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer tide repeat",
+              "anchorStyle": 81,
+              "style": 82,
+              "quality": 93,
+              "type": 97
+            }
+          ]
+        },
+        {
+          "candidate": "tide-fold-example-example.png",
+          "reviewed": 2,
+          "wins": 1,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 80,
+            "median": 80.5,
+            "maximum": 81
+          },
+          "pairedStyleDifference": {
+            "minimum": -1,
+            "median": 0.5,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 91,
+            "median": 91.5,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 96,
+            "median": 96.5,
+            "maximum": 97
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer tide methods",
+              "anchorStyle": 79,
+              "style": 81,
+              "quality": 92,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer tide repeat",
+              "anchorStyle": 81,
+              "style": 80,
+              "quality": 91,
+              "type": 97
+            }
+          ]
+        }
+      ]
+    },
+    "againstPrior": {
+      "anchor": "tide-shape-junction-folded-binding.png",
+      "references": [
+        "ref-07"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, fold example transfer tide methods",
+        "independent blind visual reviewer, fold example transfer tide repeat",
+        "independent blind visual reviewer, fold example transfer tide repair",
+        "independent blind visual reviewer, fold example transfer tide check"
+      ],
+      "comparisons": [
+        {
+          "candidate": "tide-fold-example-crop.png",
+          "reviewed": 4,
+          "wins": 0,
+          "ties": 0,
+          "losses": 4,
+          "style": {
+            "minimum": 79,
+            "median": 81,
+            "maximum": 81
+          },
+          "pairedStyleDifference": {
+            "minimum": -3,
+            "median": -2,
+            "maximum": -1
+          },
+          "quality": {
+            "minimum": 91,
+            "median": 91.5,
+            "maximum": 94
+          },
+          "type": {
+            "minimum": 96,
+            "median": 97,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer tide methods",
+              "anchorStyle": 82,
+              "style": 79,
+              "quality": 91,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer tide repeat",
+              "anchorStyle": 82,
+              "style": 81,
+              "quality": 92,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer tide repair",
+              "anchorStyle": 83,
+              "style": 81,
+              "quality": 91,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer tide check",
+              "anchorStyle": 83,
+              "style": 81,
+              "quality": 94,
+              "type": 97
+            }
+          ]
+        },
+        {
+          "candidate": "tide-fold-example-example.png",
+          "reviewed": 2,
+          "wins": 0,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 80,
+            "median": 80.5,
+            "maximum": 81
+          },
+          "pairedStyleDifference": {
+            "minimum": -2,
+            "median": -1.5,
+            "maximum": -1
+          },
+          "quality": {
+            "minimum": 91,
+            "median": 91.5,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 96,
+            "median": 96.5,
+            "maximum": 97
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer tide methods",
+              "anchorStyle": 82,
+              "style": 81,
+              "quality": 92,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer tide repeat",
+              "anchorStyle": 82,
+              "style": 80,
+              "quality": 91,
+              "type": 97
+            }
+          ]
+        },
+        {
+          "candidate": "tide-fold-example-sleeve-midtone.png",
+          "reviewed": 2,
+          "wins": 0,
+          "ties": 2,
+          "losses": 0,
+          "style": {
+            "minimum": 83,
+            "median": 83,
+            "maximum": 83
+          },
+          "pairedStyleDifference": {
+            "minimum": 0,
+            "median": 0,
+            "maximum": 0
+          },
+          "quality": {
+            "minimum": 92,
+            "median": 93.5,
+            "maximum": 95
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97.5,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer tide repair",
+              "anchorStyle": 83,
+              "style": 83,
+              "quality": 92,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer tide check",
+              "anchorStyle": 83,
+              "style": 83,
+              "quality": 95,
+              "type": 97
+            }
+          ]
+        }
+      ]
+    },
+    "reviews": {
+      "tide-methods": [
+        {
+          "candidate": "tide-fold-example-crop.png",
+          "origin": "generated-retouch",
+          "variant": "fold example transfer, crop",
+          "references": [
+            "ref-07"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer tide methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Diagonal and title fit, with wider white near the lowered arm."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Small cyan spot sits over deeply saturated blue."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Harder dark edges through glove and hair."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Glossy single highlight reads like a spot on a smooth thigh."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Strong volume hierarchy with heavier display type."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Broaden the cyan into a feathered periwinkle reflection.",
+          "sha256": "dc3243cad09ff69c57e84ab8bf3a23ca867e60cecdf3ee2656850fc2e77db708"
+        },
+        {
+          "candidate": "tide-shape-junction-folded-binding.png",
+          "origin": "generated-retouch",
+          "variant": "shape junction, folded binding",
+          "sha256": "c158b0217f12823a8351ce0c7b8c3312bb3f8b3de5acbfb467dd5310071389f8",
+          "references": [
+            "ref-07"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer tide methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Tilt and paper break hold with simpler chain contours."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Broader blue light approaches source despite brighter gold and darker blue."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Pointed locks and fine glove creases are busier."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Near-hem light and dark seam describe volume, with regular cloth texture."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Strong editorial arrangement with tighter credits."
+            }
+          },
+          "quality": {
+            "score": 93,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Reduce weave repeat and spread soft blue light around the thigh."
+        },
+        {
+          "candidate": "tide-fold-example-example.png",
+          "origin": "generated-retouch",
+          "variant": "fold example transfer, example",
+          "references": [
+            "ref-07"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer tide methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Title overlap and sleeve gesture fit with a bigger white wedge."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Diffuse blue connects better, with strong cobalt and scarlet."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Cleaner hard ink stays less variable than Source."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Broken cyan pools and close upper fabric values flatten some forms."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Title, badge and credits align with a wider wordmark."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Combine cyan into one tilted reflection at low contrast.",
+          "sha256": "5f6361f46f1e22ba878285cbcd4a65ff4e365cf83828dab4172a733405927a5a"
+        }
+      ],
+      "tide-repeat": [
+        {
+          "candidate": "tide-fold-example-example.png",
+          "origin": "generated-retouch",
+          "variant": "fold example transfer, example",
+          "references": [
+            "ref-07"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer tide repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Tilt and overlap fit with wide dark leg and smaller skin break."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Concentrated cyan hit differs from broadly lit source cloth."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Bold lash and glove accents are harder than the source."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Localized thigh gloss is more polished than the source."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Title and volume cues fit with inset imprint."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Widen the cyan spot into a softer band that follows the knee.",
+          "sha256": "5f6361f46f1e22ba878285cbcd4a65ff4e365cf83828dab4172a733405927a5a"
+        },
+        {
+          "candidate": "tide-fold-example-crop.png",
+          "origin": "generated-retouch",
+          "variant": "fold example transfer, crop",
+          "references": [
+            "ref-07"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer tide repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Arm gesture and masthead fit with fewer visible lower chain loops."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "The cool glint diffuses more, with darker ultramarine unchanged."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Hard glove, hair and seam drawing differs."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Even fabric gradients and bright metal remain."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Strong print organization, with warmer badge and compact credit stack."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Spread the bright forearm rim into a lighter middle blue.",
+          "sha256": "dc3243cad09ff69c57e84ab8bf3a23ca867e60cecdf3ee2656850fc2e77db708"
+        },
+        {
+          "candidate": "tide-shape-junction-folded-binding.png",
+          "origin": "generated-retouch",
+          "variant": "shape junction, folded binding",
+          "sha256": "c158b0217f12823a8351ce0c7b8c3312bb3f8b3de5acbfb467dd5310071389f8",
+          "references": [
+            "ref-07"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer tide repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Upper rhythm fits with longer dark blue band below."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Broader reflected blue approaches the source values."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Sharper lashes, silhouette and chain marks remain."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Wider thigh light follows the curve more naturally."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Main editorial hierarchy fits with smaller imprint."
+            }
+          },
+          "quality": {
+            "score": 93,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Break the lower sheen with an asymmetric blue fold shadow."
+        }
+      ],
+      "tide-repair": [
+        {
+          "candidate": "tide-fold-example-crop.png",
+          "origin": "generated-retouch",
+          "variant": "fold example transfer, crop",
+          "references": [
+            "ref-07"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer tide repair",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Title, arm and tilt fit, with a smaller skin opening."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Dark cobalt and a displaced cyan point are too saturated."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Black finger and chain outlines are heavier."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Isolated glint looks polished rather than brushed."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Strong title hierarchy with heavier inset badge."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Spread the cyan point into a wide broken cool midtone.",
+          "sha256": "dc3243cad09ff69c57e84ab8bf3a23ca867e60cecdf3ee2656850fc2e77db708"
+        },
+        {
+          "candidate": "tide-fold-example-sleeve-midtone.png",
+          "origin": "generated-retouch",
+          "variant": "fold example transfer, reviewer-directed local reflection",
+          "references": [
+            "ref-07"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer tide repair",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Tilt and arm match, with a wider blue lower band."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Near leg is brighter, while the sleeve seems too dark against paper."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Harder black sleeve and glove boundaries persist."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Diffused knee modeling works, with an even supporting sleeve."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Publication structure aligns with neater credit rules."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Add a broad blue-to-cyan plane against a broken forearm rim.",
+          "sha256": "0730aac6f68d9e8a18687d6ae122838baa3d7753db08556e7807663d305eae1a"
+        },
+        {
+          "candidate": "tide-shape-junction-folded-binding.png",
+          "origin": "generated-retouch",
+          "variant": "shape junction, folded binding",
+          "sha256": "c158b0217f12823a8351ce0c7b8c3312bb3f8b3de5acbfb467dd5310071389f8",
+          "references": [
+            "ref-07"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer tide repair",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Strong title overlap, with a flatter thigh and fewer right-side links."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Broader cyan and better sleeve separation help, with deep dark blue."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Black chain, glove and fold marks remain sharp."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Good form with a luminous rim and repeating cloth texture."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Bleeding serif and credit location fit, with smaller inset badge."
+            }
+          },
+          "quality": {
+            "score": 93,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Soften the outer sleeve rim into a graded cool light."
+        }
+      ],
+      "tide-check": [
+        {
+          "candidate": "tide-fold-example-crop.png",
+          "origin": "generated-retouch",
+          "variant": "fold example transfer, crop",
+          "references": [
+            "ref-07"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer tide check",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Masthead and figure overlap fit, with a nearly horizontal blue foreground."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Small cyan spot punctuates a darker leg."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Heavier lashes and glove marks depart from softer source ink."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Concentrated foreground sheen looks unusually slick."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Volume typography fits, with high smaller red badge."
+            }
+          },
+          "quality": {
+            "score": 94,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Spread the light into a seam-following soft band.",
+          "sha256": "dc3243cad09ff69c57e84ab8bf3a23ca867e60cecdf3ee2656850fc2e77db708"
+        },
+        {
+          "candidate": "tide-shape-junction-folded-binding.png",
+          "origin": "generated-retouch",
+          "variant": "shape junction, folded binding",
+          "sha256": "c158b0217f12823a8351ce0c7b8c3312bb3f8b3de5acbfb467dd5310071389f8",
+          "references": [
+            "ref-07"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer tide check",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Diagonal and head align, with less flesh at the bottom."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Broad blue and cyan sleeve light connect the values."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Glove contours and lashes stay harder."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Knee sheen follows its form, with geometric brass instead of braids."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Strong print hierarchy, with brighter inset badge."
+            }
+          },
+          "quality": {
+            "score": 95,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Paint finer braid grooves and warm amber shadow into the epaulette."
+        },
+        {
+          "candidate": "tide-fold-example-sleeve-midtone.png",
+          "origin": "generated-retouch",
+          "variant": "fold example transfer, reviewer-directed local reflection",
+          "references": [
+            "ref-07"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer tide check",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Pose holds, with blue foreground weighing more than the peach shape."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Far sleeve is smoother, with less pale cyan edge separation."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Firm glove marks and lash wedges persist."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Gentler sleeve modeling is too continuous through the forearm."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Print hierarchy holds with more inset badge and smaller imprint."
+            }
+          },
+          "quality": {
+            "score": 95,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Restore a soft cyan sleeve edge while keeping the midtone.",
+          "sha256": "0730aac6f68d9e8a18687d6ae122838baa3d7753db08556e7807663d305eae1a"
+        }
+      ]
+    }
+  },
+  "throne": {
+    "againstCrop": {
+      "anchor": "throne-fold-example-crop.png",
+      "references": [
+        "ref-14"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, fold example transfer throne methods",
+        "independent blind visual reviewer, fold example transfer throne repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "throne-fold-example-example.png",
+          "reviewed": 2,
+          "wins": 0,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 78,
+            "median": 80,
+            "maximum": 82
+          },
+          "pairedStyleDifference": {
+            "minimum": -3,
+            "median": -2.5,
+            "maximum": -2
+          },
+          "quality": {
+            "minimum": 86,
+            "median": 88,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 95,
+            "median": 96,
+            "maximum": 97
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer throne methods",
+              "anchorStyle": 84,
+              "style": 82,
+              "quality": 90,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer throne repeat",
+              "anchorStyle": 81,
+              "style": 78,
+              "quality": 86,
+              "type": 95
+            }
+          ]
+        },
+        {
+          "candidate": "throne-print-ivory-stack.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 82,
+            "median": 84,
+            "maximum": 86
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 1.5,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 89,
+            "median": 89.5,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 95,
+            "median": 96,
+            "maximum": 97
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer throne methods",
+              "anchorStyle": 84,
+              "style": 86,
+              "quality": 90,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer throne repeat",
+              "anchorStyle": 81,
+              "style": 82,
+              "quality": 89,
+              "type": 95
+            }
+          ]
+        }
+      ]
+    },
+    "againstPrior": {
+      "anchor": "throne-print-ivory-stack.png",
+      "references": [
+        "ref-14"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, fold example transfer throne methods",
+        "independent blind visual reviewer, fold example transfer throne repeat",
+        "independent blind visual reviewer, fold example transfer throne repair",
+        "independent blind visual reviewer, fold example transfer throne check",
+        "independent blind visual reviewer, fold example transfer throne frame",
+        "independent blind visual reviewer, fold example transfer throne frame repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "throne-fold-example-example.png",
+          "reviewed": 2,
+          "wins": 0,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 78,
+            "median": 80,
+            "maximum": 82
+          },
+          "pairedStyleDifference": {
+            "minimum": -4,
+            "median": -4,
+            "maximum": -4
+          },
+          "quality": {
+            "minimum": 86,
+            "median": 88,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 95,
+            "median": 96,
+            "maximum": 97
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer throne methods",
+              "anchorStyle": 86,
+              "style": 82,
+              "quality": 90,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer throne repeat",
+              "anchorStyle": 82,
+              "style": 78,
+              "quality": 86,
+              "type": 95
+            }
+          ]
+        },
+        {
+          "candidate": "throne-fold-example-crop.png",
+          "reviewed": 4,
+          "wins": 0,
+          "ties": 0,
+          "losses": 4,
+          "style": {
+            "minimum": 81,
+            "median": 81.5,
+            "maximum": 84
+          },
+          "pairedStyleDifference": {
+            "minimum": -3,
+            "median": -2,
+            "maximum": -1
+          },
+          "quality": {
+            "minimum": 90,
+            "median": 90.5,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 95,
+            "median": 97,
+            "maximum": 97
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer throne methods",
+              "anchorStyle": 86,
+              "style": 84,
+              "quality": 92,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer throne repeat",
+              "anchorStyle": 82,
+              "style": 81,
+              "quality": 91,
+              "type": 95
+            },
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer throne repair",
+              "anchorStyle": 84,
+              "style": 82,
+              "quality": 90,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer throne check",
+              "anchorStyle": 84,
+              "style": 81,
+              "quality": 90,
+              "type": 97
+            }
+          ]
+        },
+        {
+          "candidate": "throne-fold-example-rear-knee-light.png",
+          "reviewed": 4,
+          "wins": 4,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 81,
+            "median": 85,
+            "maximum": 86
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 1,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 88,
+            "median": 90,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97,
+            "maximum": 97
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer throne repair",
+              "anchorStyle": 84,
+              "style": 86,
+              "quality": 89,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer throne check",
+              "anchorStyle": 84,
+              "style": 85,
+              "quality": 92,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer throne frame",
+              "anchorStyle": 84,
+              "style": 85,
+              "quality": 91,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer throne frame repeat",
+              "anchorStyle": 80,
+              "style": 81,
+              "quality": 88,
+              "type": 97
+            }
+          ]
+        },
+        {
+          "candidate": "throne-fold-example-reframe.png",
+          "reviewed": 2,
+          "wins": 0,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 78,
+            "median": 80,
+            "maximum": 82
+          },
+          "pairedStyleDifference": {
+            "minimum": -2,
+            "median": -2,
+            "maximum": -2
+          },
+          "quality": {
+            "minimum": 83,
+            "median": 85,
+            "maximum": 87
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97,
+            "maximum": 97
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer throne frame",
+              "anchorStyle": 84,
+              "style": 82,
+              "quality": 87,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, fold example transfer throne frame repeat",
+              "anchorStyle": 80,
+              "style": 78,
+              "quality": 83,
+              "type": 97
+            }
+          ]
+        }
+      ]
+    },
+    "reviews": {
+      "throne-methods": [
+        {
+          "candidate": "throne-fold-example-example.png",
+          "origin": "generated-retouch",
+          "variant": "fold example transfer, example",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer throne methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Centered pose and crossed thighs fit with outward gloves."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Hotter red and near-black lower fabric change values."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Dense lashes and glove creases surround spare leg contours."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Airbrushed cloth and sharp metal differ."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Volume hierarchy holds with a shallower masthead and white footer."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Add a lavender knee facet and simplify the neighboring dark plane.",
+          "sha256": "59855af054f6b0c891e24ab2c42bbab37eac93d5be4ff3ae23d5165ff2b8fc1f"
+        },
+        {
+          "candidate": "throne-fold-example-crop.png",
+          "origin": "generated-retouch",
+          "variant": "fold example transfer, crop",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer throne methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Throne pose holds with a narrower leg overlap."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Cool midtone is closer, with stronger red and warm skin."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Finer face marks and glove seams remain."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Knees separate more, but rear highlight is diffuse and close to rim."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Strong volume typography with separated imprint."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Move a compact lilac patch onto the rear knee and define its edge.",
+          "sha256": "5184b108074515928db2059ccd497d4700c81d03d5bf9a141d5d162c3f067394"
+        },
+        {
+          "candidate": "throne-print-ivory-stack.png",
+          "origin": "generated-retouch",
+          "variant": "follow-up retouch",
+          "sha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer throne methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Strong front silhouette, with outward hanging gloves."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Slate and lavender recover some source values, spread too far."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Upper detail is finer and leg outlines are sparse."
+            },
+            "material": {
+              "score": 17,
+              "evidence": "Angular near-knee paint is closest, with a long glint down each leg."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Masthead and badge align, with more isolated footer."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Compress the broad lavender plane into a smaller irregular knee cap."
+        }
+      ],
+      "throne-repeat": [
+        {
+          "candidate": "throne-fold-example-example.png",
+          "origin": "generated-retouch",
+          "variant": "fold example transfer, example",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer throne repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Centered chair with longer legs and low gloves."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Dark navy dominates the lower foreground."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Fine hair and glove seams are busier."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Leg paint stays mostly smooth and uninterrupted."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Strong display and credits with inset white footer."
+            }
+          },
+          "quality": {
+            "score": 86,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Rebuild both knee highlights as separate lavender-slate facets.",
+          "sha256": "59855af054f6b0c891e24ab2c42bbab37eac93d5be4ff3ae23d5165ff2b8fc1f"
+        },
+        {
+          "candidate": "throne-print-ivory-stack.png",
+          "origin": "generated-retouch",
+          "variant": "follow-up retouch",
+          "sha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer throne repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Centered head and cape align with fuller legs."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Tiered lavender and slate are closer."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Extra shadow marks and contours make it busier."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Crisp main highlight helps, but rear light becomes a long wedge."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Volume hierarchy holds with an isolated white imprint."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Shorten the rear blue wedge into a lilac reflection surrounded by charcoal."
+        },
+        {
+          "candidate": "throne-fold-example-crop.png",
+          "origin": "generated-retouch",
+          "variant": "fold example transfer, crop",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer throne repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Frontal stance fits with lower gloves and body overlap."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Soft upper lavender and dark lower knee reduce source value breaks."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Fewer cape marks improve the read."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Knee paint is coherent but lacks irregular shapes."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Strong editorial order, with higher badge and white footer."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Sharpen the upper knee reflection as a rounded stepped edge.",
+          "sha256": "5184b108074515928db2059ccd497d4700c81d03d5bf9a141d5d162c3f067394"
+        }
+      ],
+      "throne-repair": [
+        {
+          "candidate": "throne-fold-example-crop.png",
+          "origin": "generated-retouch",
+          "variant": "fold example transfer, crop",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer throne repair",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Frontal stance and crossed leg fit, with near-vertical gloves."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Near-black navy has a smaller light distribution."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Glove and hair marks are denser."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Small smooth highlights lose layered gloss."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Strong volume hierarchy with lined credits and white footer."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Add compact stepped lavender highlights over charcoal midtone.",
+          "sha256": "5184b108074515928db2059ccd497d4700c81d03d5bf9a141d5d162c3f067394"
+        },
+        {
+          "candidate": "throne-print-ivory-stack.png",
+          "origin": "generated-retouch",
+          "variant": "follow-up retouch",
+          "sha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer throne repair",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Gloves frame a large diagonal leg shape rather than crossing inward."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Lavender helps; back shin reflection looks bluer."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Fine facial and hair marks remain."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Rear highlight is a stripe and the front is too faceted."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "White footer and higher title remain distinct."
+            }
+          },
+          "quality": {
+            "score": 87,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Shorten the rear light to an irregular violet knee patch."
+        },
+        {
+          "candidate": "throne-fold-example-rear-knee-light.png",
+          "origin": "generated-retouch",
+          "variant": "fold example transfer, reviewer-directed local reflection",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer throne repair",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Throne, shoulders and overlap align with much lower fingers."
+            },
+            "values": {
+              "score": 18,
+              "evidence": "Violet separates both knees, with a broader slate-blue front leg."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Sharp hair and glove details differ from selective source marks."
+            },
+            "material": {
+              "score": 17,
+              "evidence": "Rear spot is localized, but the near lavender patch remains broad and flat."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Strong bold serif and red circle, with ruled credits."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Shrink and round the front lilac patch and retain a thin outer reflection.",
+          "sha256": "459b24ef6f09b5cbf1a3c70434bad87f470cc209558aa7ed4073369a3501889c"
+        }
+      ],
+      "throne-check": [
+        {
+          "candidate": "throne-fold-example-crop.png",
+          "origin": "generated-retouch",
+          "variant": "fold example transfer, crop",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer throne check",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Centered throne and red shape fit with more vertical hands."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Ink-navy leg lowers the range of values."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Hair and glove contours have more lines."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Mostly smooth matte leg with a small light."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Strong volume type, with an isolated footer."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Add separate broken lavender lights on the two knees.",
+          "sha256": "5184b108074515928db2059ccd497d4700c81d03d5bf9a141d5d162c3f067394"
+        },
+        {
+          "candidate": "throne-print-ivory-stack.png",
+          "origin": "generated-retouch",
+          "variant": "follow-up retouch",
+          "sha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer throne check",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Shared frontal triangle with far knee more diagonal."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Lavender separates, with too much blue in the leg."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Glove and cape marks remain busier."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Long far-knee reflection feels like a flat ribbon."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Publication hierarchy aligns with a longer credit block."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Shorten the stripe to a compact irregular oval and a quiet lower echo."
+        },
+        {
+          "candidate": "throne-fold-example-rear-knee-light.png",
+          "origin": "generated-retouch",
+          "variant": "fold example transfer, reviewer-directed local reflection",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer throne check",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Knee-led composition fits with lower, more spread fingers."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Useful violet against dark blue, with cooler midtones."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Extra strands and glove seams remain."
+            },
+            "material": {
+              "score": 17,
+              "evidence": "Separated far-knee patches fit, with softer near-knee edge."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Volume typography fits, with white footer and cleaner rules."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Tighten the main knee into a stepped patch and leave the separated glints.",
+          "sha256": "459b24ef6f09b5cbf1a3c70434bad87f470cc209558aa7ed4073369a3501889c"
+        }
+      ],
+      "throne-frame": [
+        {
+          "candidate": "throne-fold-example-rear-knee-light.png",
+          "origin": "generated-retouch",
+          "variant": "fold example transfer, reviewer-directed local reflection",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer throne frame",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Frontal triangle holds, with vertical gloves and wide thigh."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Hot scarlet and warm skin, dark blue foreground."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "More strands, glove seams and cape folds."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Broad sheen replaces compact irregular knee patches."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Title and credits fit, with a white-tab imprint."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Create a compact irregular knee light and short fold arc.",
+          "sha256": "459b24ef6f09b5cbf1a3c70434bad87f470cc209558aa7ed4073369a3501889c"
+        },
+        {
+          "candidate": "throne-fold-example-reframe.png",
+          "origin": "generated-retouch",
+          "variant": "fold example transfer, framing and front-knee finish repair",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer throne frame",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Throne shape holds with a bulkier thigh and low gloves."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Cool flat value dominates the leg."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Dense sleeve and glove ink contrasts with sparse leg contours."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Hard scalloped cap over a uniform broad plane reduces depth."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Strong volume cues with isolated white footer."
+            }
+          },
+          "quality": {
+            "score": 87,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Replace the hard cap with partly feathered local reflections.",
+          "sha256": "6eb3def93c3bc8ffd8b477c88a86edcc45a0778696b771026eeadd65fb69ccd7"
+        },
+        {
+          "candidate": "throne-print-ivory-stack.png",
+          "origin": "generated-retouch",
+          "variant": "follow-up retouch",
+          "sha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer throne frame",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Frontal construction holds with a more central knee and outward hands."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Long violet streak moves foreground visual weight."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Fine hair, glove and cape detail remains."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Broad satin front light and a long rear sheen replace compact patches."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Serif and badge fit with white-backed footer."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Shorten the rear streak into a compact uneven reflection."
+        }
+      ],
+      "throne-frame-repeat": [
+        {
+          "candidate": "throne-fold-example-rear-knee-light.png",
+          "origin": "generated-retouch",
+          "variant": "fold example transfer, reviewer-directed local reflection",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer throne frame repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Throne and crossed legs align with hands outside the lap."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Peach and scarlet are warmer than reference."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Dense strands and glove ink with fewer leg creases."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Upper knee shows a broad sheen over smooth blue."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Volume hierarchy holds with higher badge and white footer."
+            }
+          },
+          "quality": {
+            "score": 88,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Break both highlights into compact lavender planes with one crease.",
+          "sha256": "459b24ef6f09b5cbf1a3c70434bad87f470cc209558aa7ed4073369a3501889c"
+        },
+        {
+          "candidate": "throne-fold-example-reframe.png",
+          "origin": "generated-retouch",
+          "variant": "fold example transfer, framing and front-knee finish repair",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer throne frame repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Framing height holds with open space around low gloves."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Front leg collapses to dark blue below a thin violet cap."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Fine cape and glove contours contrast with spare leg drawing."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Hard scalloped knee cap flattens the foreground leg."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Strong print hierarchy with greater badge-to-imprint distance."
+            }
+          },
+          "quality": {
+            "score": 83,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Paint a broader angular lavender-to-navy transition.",
+          "sha256": "6eb3def93c3bc8ffd8b477c88a86edcc45a0778696b771026eeadd65fb69ccd7"
+        },
+        {
+          "candidate": "throne-print-ivory-stack.png",
+          "origin": "generated-retouch",
+          "variant": "follow-up retouch",
+          "sha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, fold example transfer throne frame repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Chair symmetry holds with hands farther outside and a continuous foreground leg."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Cool violet light shades dark base."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Fine glove and hair ink, with little structure on rear knee."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "The long rear light flattens the modeled knee."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Confident title and credits with more inset badge and small footer."
+            }
+          },
+          "quality": {
+            "score": 86,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Shorten rear light into a concentrated patch and add a short crease."
+        }
+      ]
+    }
+  }
+}

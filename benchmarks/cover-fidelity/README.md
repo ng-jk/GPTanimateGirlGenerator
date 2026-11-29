@@ -849,6 +849,16 @@ Duet's orders split at 78 to 77 and 80 to 82. Both repainted the pale shoulder f
 
 Reach and Duet enter at their lower blind style scores of 82 and 78. The outgoing archives used 81 and 80 from earlier groups, so the recorded average moves from 81.6 to 81.5. Zero covers reach 100. The ledger contains 699 complete covers and 1,210 blind rechecks. [Ten-cover selection](reviews.json) · [Full ledger](trials.json)
 
+## Transferring a before-and-after fold example
+
+The example board placed matching crops from the two Action covers side by side. The right tile showed the completed skirt edit, with broader curved cloth planes and localized teal and lilac light. Tide and Throne each received one render with their own source detail and one that added the same Action pair. The matched requests shared the same target and change instructions. [Exact prompts and board recipe](fold-example-transfer-experiments.json)
+
+Tide's before-and-after condition split with the crop alone at 81 to 79 and 80 to 81. The selected cover led both conditions in both comparisons. A local sleeve edit on the selected cover softened its blue rim and tied it at 83 in both later reviews. Reviewers still wanted clearer light separation around the sleeve. All three Tide covers came within 0.07% of the reference aspect ratio. [Blind comparisons](fold-example-transfer-paired.json) · [Frame and color measurements](fold-example-transfer-measurements.json)
+
+Throne's crop alone led the example at 84 to 82 and 81 to 78. A separate rear-knee edit led the existing cover in four matched reviews, with style scores of 86, 85, 85 and 81. It was about 3% narrower than the reference and received 89 and 88 for finish in two reviews. Reframing with a prior wider render brought the aspect ratio to within 0.13% of the source. Its sharper knee cap scored 82 and 78 for style and 87 and 83 for finish. [Blind comparisons](fold-example-transfer-paired.json) · [Frame and color measurements](fold-example-transfer-measurements.json)
+
+The ten-cover selection stays at 81.5 on average, with zero at 100. The ledger contains 706 full-cover renders and 1,233 blind rechecks. [Ten-cover selection](reviews.json) · [Full ledger](trials.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

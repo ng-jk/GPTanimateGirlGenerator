@@ -1,0 +1,44 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Keep this same original Throne cover and return it at the second image’s slightly wider 106:183 page shape.",
+  "focal": "Keep this same original Throne cover and return it at the second image’s slightly wider 106:183 page shape.",
+  "decisions": {
+    "moment": "Keep the existing original adult pose and expression.",
+    "values": "Keep the dark underlying fabric visible between small reflections.",
+    "light": "Place localized reflected color only at existing physical bends.",
+    "space": "Keep the shape and location of the existing fold.",
+    "color": "Hold the cover palette and the indicated local blue or lilac.",
+    "material": "Combine crisp contact and short local softening.",
+    "finish": "Preserve all original lettering and the complete printed cover."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/throne-fold-example-rear-knee-light.png",
+      "use": "Edit this complete original generated cover and keep it as the artwork."
+    },
+    {
+      "id": "frame",
+      "role": "layout",
+      "file": "../reference-inputs/throne-paint-swatches-split-knee.png",
+      "use": "Only use this second original generated cover to see the slightly wider full-bleed frame and exact 477:824 page ratio. Every garment, hand, knee, letter and painted area must follow the first image."
+    }
+  ],
+  "change": [
+    "Widen the existing first cover slightly to the second image’s 477:824 width-to-height ratio. Add only a tiny continuation of original background and chair at the far left and right edges to fill the slightly wider paper. Do not add a border or stretches of white margin. Keep the same vertical crop and height of the original printing.",
+    "Keep the two separated lilac-gray lights on the small lower supporting knee exactly as they are. On the large high near knee only, shorten the existing broad pale lavender reflection into one tighter curved stepped cap with a subdued blue-violet edge. Leave the body of the raised leg dark and keep its exact silhouette and seam. Do not extend the bright reflection down the leg."
+  ],
+  "preserve": [
+    "Keep the original adult face, entire portrait, cape, furniture, hands and pose, lower knee reflections, all title and credit placement and exact print, and all other original painting. Return the complete tall full-bleed cover."
+  ],
+  "exclude": [
+    "borders",
+    "extra lettering",
+    "new patterns or repeated bright bands"
+  ]
+}
