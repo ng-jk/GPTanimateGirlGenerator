@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **82.0/100** for style, with a range of **79–85/100**. Illustration scores range from 90 to 94 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **82.1/100** for style, with a range of **80–85/100**. Illustration scores range from 90 to 94 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -798,6 +798,16 @@ Reach's direct cover scored 81 and 84 for style, against 80 in both reviews for 
 Duet's direct cover scored 80 in both comparisons against 76 for the outgoing cover. It earned illustration scores of 90 and 93. The study-assisted version scored 77 and 78 for style, with a brighter hotspot and thinner pink glints. The direct edit kept the closest yellow-to-brown range, with long regular reflections still visible. Outside the planned paint windows, the direct renders changed 1.09% and 1.71% of sampled pixels on Reach and Duet, respectively. The study-assisted edits changed 1.41% and 2.63%. All four finished covers held the reference ratio within 0.07%. [Blind comparisons](close-study-repaints-paired.json) · [Frame and drift measurements](close-study-repaints-measurements.json)
 
 The direct Reach and Duet edits enter the shortlist at 81 and 80. The ten-cover average rises from 81.0 to 82.0. Zero covers meet 100/100 for style. The ledger contains 674 finished covers and 1,151 blind rechecks. [Ten-cover selection](reviews.json) · [Full ledger](trials.json)
+
+## Comparing edit wording on Profile Runner and Action
+
+The experiment matrix now accepts replacement edit instructions. Each pair used the same target, source crop, brief and preservation directions. One version described the visible changes in general terms. The other specified where the changes should meet neighboring shapes. The compiled manifests confirmed that only the requested-edit lines changed. Each version had one render. [Exact prompts and crop recipes](contact-wording-experiments.json) · [Edit wording matrix format](../../skills/gpt-image-prompt-craft/references/draft.md#compile-a-reference-experiment)
+
+Profile Runner's shorter wording produced a narrower hip and a segmented blue-gray stripe, with style scores of 80 and 83. Those results led the explicit-contact version's 78 and 77 and the outgoing cover's 74 and 77. The broader edit changed 12.56% of sampled pixels outside the planned windows, compared with 1.69% for the explicit version. Reviewers still found smoother shading on the hip and glove and more spread in the hair than in the source. [Blind comparisons](contact-wording-paired.json) · [Frame and drift measurements](contact-wording-measurements.json)
+
+The explicit Action version kept the back forearm cropped at the left trim and closed the chain loop below the badge. It scored 81 and 80, against 79 and 78 for both the simpler edit and the outgoing cover. The simpler edit rendered an extra visible palm near the credits. The selected Action still has a wider lower skirt and brighter metal highlights. All four covers held the reference ratio within 0.07%. [Blind comparisons](contact-wording-paired.json) · [Frame and drift measurements](contact-wording-measurements.json)
+
+Both revisions enter at 80 for style and clear 90 for technical finish and cover type in both blind reviews. The shortlist average rises to 82.1 and zero covers reach 100. The ledger contains 678 completed covers and 1,159 blind rechecks. [Ten-cover selection](reviews.json) · [Full ledger](trials.json)
 
 ## Run the benchmark
 

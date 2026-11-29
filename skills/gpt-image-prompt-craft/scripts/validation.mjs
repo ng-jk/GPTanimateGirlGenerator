@@ -73,6 +73,37 @@ test('experiment validation rejects ambiguous treatments and preserves the sourc
   assert.deepEqual(draft, original);
 });
 
+test('an edit wording experiment keeps attachments and reports the exact instructions relative to its baseline', async (t) => {
+  const draft = await load(example('local-cover-edit'));
+  const original = structuredClone(draft);
+  const change = ['Place one short cyan reflection where the lower sleeve folds.'];
+  const matrix = { baseline: 'narrow', variants: [
+    { id: 'draft' }, { id: 'narrow', change }, { id: 'same', change: [...change] },
+  ] };
+  const folder = await directory(t);
+  const draftFile = join(folder, 'draft.json');
+  const matrixFile = join(folder, 'matrix.json');
+  await Promise.all([writeFile(draftFile, JSON.stringify(draft)), writeFile(matrixFile, JSON.stringify(matrix))]);
+  const native = cli('experiment', draftFile, matrixFile, '--compact-edit', '--target', 'codex');
+  assert.equal(native.status, 0, native.stderr);
+  const [baseDraft, narrow, same] = JSON.parse(native.stdout).variants;
+  assert.deepEqual(baseDraft.payload.referenced_image_paths, narrow.payload.referenced_image_paths);
+  assert.deepEqual(baseDraft.changes, {
+    added: [], removed: [], replaced: [], instructions: { before: change, after: draft.change },
+  });
+  assert.deepEqual(narrow.changes, { added: [], removed: [], replaced: [] });
+  assert.deepEqual(same.changes, narrow.changes);
+  assert.equal(narrow.payload.prompt, baseDraft.payload.prompt.replace(
+    draft.change.map((line) => '- ' + line).join('\n'),
+    '- ' + change[0],
+  ));
+  assert.notEqual(narrow.payload.prompt, baseDraft.payload.prompt);
+  assert.throws(() => compileExperiment(draft, { ...matrix, variants: [{ id: 'draft' }, { id: 'narrow', change: [] }] }), /non-empty list/);
+  const generation = await load(example('manga-cover'));
+  assert.throws(() => compileExperiment(generation, matrix), /only replace change instructions in an edit draft/);
+  assert.deepEqual(draft, original);
+});
+
 test('a layout compiles to exact lettering, front-to-back guidance and an ordered edit request', async () => {
   const draft = await load(example('manga-cover'));
   assert.deepEqual(lint(draft), []);

@@ -21,6 +21,13 @@ function compileVariant(draft, variant, settings, resolveFile) {
       (!isObject(variant.files) || !Object.values(files).every(hasText))) {
     throw new Error(name + ' files must map reference IDs to non-empty file paths.');
   }
+  const hasChange = Object.hasOwn(variant, 'change');
+  if (hasChange && draft.mode !== 'edit') {
+    throw new Error(name + ' can only replace change instructions in an edit draft.');
+  }
+  if (hasChange && (!Array.isArray(variant.change) || !variant.change.length || !variant.change.every(hasText))) {
+    throw new Error(name + ' change must be a non-empty list of edit instructions.');
+  }
 
   const references = draft.references ?? [];
   for (const id of Object.keys(files)) {
@@ -30,8 +37,9 @@ function compileVariant(draft, variant, settings, resolveFile) {
   const variantDraft = {
     ...draft,
     references: references.map((ref) => ({ ...ref, file: resolveFile(Object.hasOwn(files, ref.id) ? files[ref.id] : ref.file) })),
+    ...(hasChange ? { change: variant.change } : {}),
   };
-  return compile(variantDraft, { ...settings, withoutReference: without });
+  return { product: compile(variantDraft, { ...settings, withoutReference: without }), change: variantDraft.change ?? [] };
 }
 
 function referenceChanges(baseline, variant) {
@@ -51,7 +59,7 @@ export function compileExperiment(draft, matrix, settings = {}, resolveFile = (f
   }
   const ids = new Set();
   for (const variant of matrix.variants) {
-    checkFields(variant, ['id', 'without', 'files'], 'Experiment variant');
+    checkFields(variant, ['id', 'without', 'files', 'change'], 'Experiment variant');
     if (typeof variant.id !== 'string' || !/^[a-z][a-z0-9-]*$/i.test(variant.id) || ids.has(variant.id)) {
       throw new Error('Variant IDs must be distinct and start with a letter, followed by letters, numbers or hyphens.');
     }
@@ -62,11 +70,17 @@ export function compileExperiment(draft, matrix, settings = {}, resolveFile = (f
   compile(draft, settings);
   const variants = matrix.variants.map((variant) => ({
     id: variant.id,
-    product: compileVariant(draft, variant, settings, resolveFile),
+    ...compileVariant(draft, variant, settings, resolveFile),
   }));
-  const baseline = variants.find(({ id }) => id === matrix.baseline).product.references;
+  const baseline = variants.find(({ id }) => id === matrix.baseline);
   return {
     baseline: matrix.baseline,
-    variants: variants.map(({ id, product }) => ({ id, changes: referenceChanges(baseline, product.references), product })),
+    variants: variants.map(({ id, product, change }) => {
+      const changes = referenceChanges(baseline.product.references, product.references);
+      if (change.length !== baseline.change.length || change.some((line, index) => line !== baseline.change[index])) {
+        changes.instructions = { before: [...baseline.change], after: [...change] };
+      }
+      return { id, changes, product };
+    }),
   };
 }

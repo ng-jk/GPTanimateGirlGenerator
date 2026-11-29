@@ -79,6 +79,8 @@ node scripts/craft.mjs experiment examples/local-cover-edit.json examples/refere
 
 The output gives each variant its normal `compile` payload, the resolved attachment order, and the reference IDs added, removed, or assigned a different file path relative to the baseline. Set the image paths in the example before rendering. A file replacement preserves the prompt exactly when the included IDs stay the same. An omission also removes its reference instruction and renumbers the remaining attachments. Render each condition separately and compare the images in blind review using the same source and one shared comparison cover. [Blind review](review.md)
 
+For an edit draft, a variant may provide a non-empty `change` list to replace the draft's edit instructions. Omit `files` and `without` to hold the inputs fixed while testing wording. The report adds `changes.instructions` with `before` and `after` lists when the instructions differ from the named baseline. The brief, preservation directions and other draft fields carry through. [Edit wording matrix](../examples/edit-wording-experiment.json)
+
 ## Compact prompts for local edits
 
 Use `--compact-edit` with an edit draft when the current image already has the pose, composition and typography you want. The short prompt leads with the width-to-height ratio and includes the brief, `change`, `preserve`, ordered references, and any layout, palette and exclusions. Use a full compile to include the focal read and all seven decisions. Carry any visual direction essential to the compact prompt into `change` or `preserve`. For a prepared insert, describe its position and name the details it should supply in the reference's `use` field.

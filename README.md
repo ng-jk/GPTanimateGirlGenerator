@@ -27,7 +27,7 @@ node scripts/craft.mjs layout examples/two-panel.json --out layout.png
 node scripts/craft.mjs --help
 ```
 
-Use `experiment` to compile matched variants from one draft and an attachment matrix. It records which references the variant adds, omits or replaces and packages the ordered inputs for each request. [Reference experiment workflow](skills/gpt-image-prompt-craft/references/draft.md#compile-a-reference-experiment)
+Use `experiment` to compile matched variants from one draft. An edit matrix can test different instructions while holding the same image inputs. The output records the instruction changes and any references added, omitted or replaced. [Experiment workflow](skills/gpt-image-prompt-craft/references/draft.md#compile-a-reference-experiment)
 
 Use a board with `sampleGrid: 1` to turn each selected source crop into a solid color swatch. This gives a color-only comparison against the same board with full texture and edges. [Reference boards](skills/gpt-image-prompt-craft/references/boards.md)
 

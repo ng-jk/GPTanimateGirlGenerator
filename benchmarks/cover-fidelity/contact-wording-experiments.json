@@ -1,0 +1,142 @@
+{
+  "method": "Use one edit draft and the same ordered target and reference crop to compare a compact surface description with wording that specifies visible contact points. Only the change instructions vary in the compiled prompts.",
+  "origin": "generated-retouch",
+  "lanes": {
+    "profile": {
+      "reference": "ref-15",
+      "anchor": "profile-archive-informed-proof.png",
+      "draft": "drafts/profile-contact-wording.json",
+      "matrix": "drafts/profile-contact-wording-matrix.json",
+      "reviewRegions": "regions/profile-contact-wording.json",
+      "editRegions": [
+        [
+          0.218,
+          0.265,
+          0.507,
+          0.672
+        ]
+      ],
+      "crop": {
+        "attachment": "profile-contact-wording-source-detail.png",
+        "sourceBox": [
+          0.263,
+          0.257,
+          0.466,
+          0.723
+        ]
+      },
+      "matrixBaseline": "flow",
+      "conditions": [
+        {
+          "candidate": "profile-contact-wording-flow.png",
+          "condition": "flow",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": []
+          },
+          "attachments": [
+            "profile-archive-informed-proof.png",
+            "profile-contact-wording-source-detail.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRestore the quieter painted front sleeve and hip contour on the original Profile Runner cover.\n\nChange only these elements:\n- Refine the close teal sleeve and the hip immediately behind it. Move the outside sleeve slightly inward so the front arm falls closer to the vertical figure, narrowing the outward bow. Retain the shoulder and glove and narrow the wide white-blue stripe a little toward the cuff.\n- Replace the strong continuous blue hip glow and straight tiny cyan streaks with shorter, darker blue teal paint where the fabric turns. Give the white-blue sleeve stripe a cooler midtone and two shorter irregular reflected lights that turn with two existing bends in the sleeve.\n\nPreserve these elements:\n- Keep the adult face, hair, cap, rear arm, book, rear hand and its crop, both gloves, bright lining, all print and exact tall 106:183 full-bleed trim. Return the entire cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use the complete first image as the original cover to revise.\nImage 2 (finish): Use the crop only for the close sleeve trajectory and the close blue-white fabric and hip paint. Use the full Image 1 for the adult character, exact layout, book and lettering.\n\nKeep the image free of an outer border, added lettering, stray highlights outside the edits."
+        },
+        {
+          "candidate": "profile-contact-wording-contacts.png",
+          "condition": "contacts",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": [],
+            "instructions": {
+              "before": [
+                "Refine the close teal sleeve and the hip immediately behind it. Move the outside sleeve slightly inward so the front arm falls closer to the vertical figure, narrowing the outward bow. Retain the shoulder and glove and narrow the wide white-blue stripe a little toward the cuff.",
+                "Replace the strong continuous blue hip glow and straight tiny cyan streaks with shorter, darker blue teal paint where the fabric turns. Give the white-blue sleeve stripe a cooler midtone and two shorter irregular reflected lights that turn with two existing bends in the sleeve."
+              ],
+              "after": [
+                "Preserve the shoulder cap and the pale glove on the close side. Between the original cap and red wrist band, bring the outer elbow a little rightward, toward the hip, so the outer silhouette flows in one nearly vertical curve between the originals. Keep the cuff and glove at their existing points. Reduce the bright stripe within the middle third of this curve while keeping it connected to the cap and cuff.",
+                "At the downward strip above the red cuff, lay one short irregular cool white facet across the existing elbow fold and a dull slate blue reflection along its adjacent lower turn. On the hip behind the wrist, darken the bright round pool into muted teal and leave just one small slate-blue plane at the fold beside the top of the thigh. Preserve the dark teal contact between the arm and torso."
+              ]
+            }
+          },
+          "attachments": [
+            "profile-archive-informed-proof.png",
+            "profile-contact-wording-source-detail.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRestore the quieter painted front sleeve and hip contour on the original Profile Runner cover.\n\nChange only these elements:\n- Preserve the shoulder cap and the pale glove on the close side. Between the original cap and red wrist band, bring the outer elbow a little rightward, toward the hip, so the outer silhouette flows in one nearly vertical curve between the originals. Keep the cuff and glove at their existing points. Reduce the bright stripe within the middle third of this curve while keeping it connected to the cap and cuff.\n- At the downward strip above the red cuff, lay one short irregular cool white facet across the existing elbow fold and a dull slate blue reflection along its adjacent lower turn. On the hip behind the wrist, darken the bright round pool into muted teal and leave just one small slate-blue plane at the fold beside the top of the thigh. Preserve the dark teal contact between the arm and torso.\n\nPreserve these elements:\n- Keep the adult face, hair, cap, rear arm, book, rear hand and its crop, both gloves, bright lining, all print and exact tall 106:183 full-bleed trim. Return the entire cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use the complete first image as the original cover to revise.\nImage 2 (finish): Use the crop only for the close sleeve trajectory and the close blue-white fabric and hip paint. Use the full Image 1 for the adult character, exact layout, book and lettering.\n\nKeep the image free of an outer border, added lettering, stray highlights outside the edits."
+        }
+      ]
+    },
+    "action": {
+      "reference": "ref-08",
+      "anchor": "action-print-accents-badge-clearance.png",
+      "draft": "drafts/action-contact-wording.json",
+      "matrix": "drafts/action-contact-wording-matrix.json",
+      "reviewRegions": "regions/action-contact-wording.json",
+      "editRegions": [
+        [
+          0,
+          0.41,
+          0.384,
+          0.201
+        ],
+        [
+          0.739,
+          0.2,
+          0.261,
+          0.355
+        ]
+      ],
+      "crop": {
+        "attachment": "action-contact-wording-source-detail.png",
+        "sourceBox": [
+          0.001,
+          0.293,
+          0.68,
+          0.443
+        ]
+      },
+      "matrixBaseline": "flow",
+      "conditions": [
+        {
+          "candidate": "action-contact-wording-flow.png",
+          "condition": "flow",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": []
+          },
+          "attachments": [
+            "action-print-accents-badge-clearance.png",
+            "action-contact-wording-source-detail.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nClarify the rear arm silhouette and interwoven steel links on Action’s original cover.\n\nChange only these elements:\n- Bring the already implied far arm into view behind the navy vest so it extends diagonally down toward the lower left. Keep its upper shoulder partly hidden by the same near foreground arm and the cloth. Keep a clear open paper gap between the two arms and avoid a doubled or unconnected hand.\n- Complete the damaged-looking chain link near the volume badge as a compact closed silver oval. Preserve the white gap around the badge and let a neighboring oval pass naturally behind the pointed navy fabric. Keep the chains subdued steel with varied short pale reflections.\n\nPreserve these elements:\n- Keep the original adult face and expression, hair shape, far shoulder, near arm and its hand, chest, stance, costume, skirt and boot. Keep the complete printed manga title, badge, credits, imprint and exact 106:183 full-bleed paper. Return the complete cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use the complete first image as the original cover to revise.\nImage 2 (finish): Use the crop only for where the far arm emerges from behind the vest and its paper opening. Keep the Image 1 figure and all of its lettering, expression and pose.\n\nKeep the image free of an outer border, added lettering, stray highlights outside the edits."
+        },
+        {
+          "candidate": "action-contact-wording-contacts.png",
+          "condition": "contacts",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": [],
+            "instructions": {
+              "before": [
+                "Bring the already implied far arm into view behind the navy vest so it extends diagonally down toward the lower left. Keep its upper shoulder partly hidden by the same near foreground arm and the cloth. Keep a clear open paper gap between the two arms and avoid a doubled or unconnected hand.",
+                "Complete the damaged-looking chain link near the volume badge as a compact closed silver oval. Preserve the white gap around the badge and let a neighboring oval pass naturally behind the pointed navy fabric. Keep the chains subdued steel with varied short pale reflections."
+              ],
+              "after": [
+                "Keep the exact raised near arm crossing the left trim. Add the existing far arm only where it emerges from behind the pointed navy vest, under the near forearm. From about one quarter of the page width and halfway down, let one narrow visible wedge of pale pink arm slope down to the left trim. Attach it behind the navy cloth. It is cropped by the paper edge. Keep a clean wedge of white directly under the near arm so both directions read. Leave the original near hand and far shoulder fixed.",
+                "Where the right chain turns down under the red volume disc, complete the pointed end into one locking steel oval with a readable dark interior. Leave the existing white gap above the link, including the space touching the volume disc. Let the next oval disappear under the existing navy vest edge. Use one short pale gray highlight and a subdued cool teal shadow on the selected link."
+              ]
+            }
+          },
+          "attachments": [
+            "action-print-accents-badge-clearance.png",
+            "action-contact-wording-source-detail.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nClarify the rear arm silhouette and interwoven steel links on Action’s original cover.\n\nChange only these elements:\n- Keep the exact raised near arm crossing the left trim. Add the existing far arm only where it emerges from behind the pointed navy vest, under the near forearm. From about one quarter of the page width and halfway down, let one narrow visible wedge of pale pink arm slope down to the left trim. Attach it behind the navy cloth. It is cropped by the paper edge. Keep a clean wedge of white directly under the near arm so both directions read. Leave the original near hand and far shoulder fixed.\n- Where the right chain turns down under the red volume disc, complete the pointed end into one locking steel oval with a readable dark interior. Leave the existing white gap above the link, including the space touching the volume disc. Let the next oval disappear under the existing navy vest edge. Use one short pale gray highlight and a subdued cool teal shadow on the selected link.\n\nPreserve these elements:\n- Keep the original adult face and expression, hair shape, far shoulder, near arm and its hand, chest, stance, costume, skirt and boot. Keep the complete printed manga title, badge, credits, imprint and exact 106:183 full-bleed paper. Return the complete cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use the complete first image as the original cover to revise.\nImage 2 (finish): Use the crop only for where the far arm emerges from behind the vest and its paper opening. Keep the Image 1 figure and all of its lettering, expression and pose.\n\nKeep the image free of an outer border, added lettering, stray highlights outside the edits."
+        }
+      ]
+    }
+  }
+}

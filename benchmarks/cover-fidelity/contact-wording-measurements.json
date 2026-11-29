@@ -1,0 +1,737 @@
+{
+  "method": "Measure aspect ratio and changes to the edit target with the same regions and attachment order in both wording variants.",
+  "lanes": {
+    "profile": {
+      "reference": "ref-15",
+      "sourceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+      "anchor": "profile-archive-informed-proof.png",
+      "anchorSha256": "3f37700355c7cb33970b16d57a255fca03bc72d7bc9200b48829493782178464",
+      "reviewRegions": [
+        {
+          "label": "Front sleeve and bent hip",
+          "reference": [
+            0.236,
+            0.255,
+            0.516,
+            0.727
+          ],
+          "candidate": [
+            0.204,
+            0.253,
+            0.545,
+            0.734
+          ]
+        },
+        {
+          "label": "Dark hip light near cuff",
+          "reference": [
+            0.346,
+            0.647,
+            0.385,
+            0.351
+          ],
+          "candidate": [
+            0.294,
+            0.626,
+            0.454,
+            0.374
+          ]
+        },
+        {
+          "label": "Face, cap and masthead",
+          "reference": [
+            0.429,
+            0,
+            0.57,
+            0.392
+          ],
+          "candidate": [
+            0.425,
+            0,
+            0.575,
+            0.41
+          ]
+        },
+        {
+          "label": "Far hand, book and imprint",
+          "reference": [
+            0.652,
+            0.659,
+            0.348,
+            0.341
+          ],
+          "candidate": [
+            0.663,
+            0.667,
+            0.337,
+            0.333
+          ]
+        }
+      ],
+      "sourceRegions": {
+        "Front sleeve and bent hip": {
+          "nearWhiteShare": 0.1759,
+          "meanLuma": 0.454,
+          "meanBlueMinusRed": 0.1285,
+          "meanSaturation": 0.4886,
+          "p10": 0.1373,
+          "p50": 0.3059,
+          "p90": 1
+        },
+        "Dark hip light near cuff": {
+          "nearWhiteShare": 0.2074,
+          "meanLuma": 0.4061,
+          "meanBlueMinusRed": 0.1644,
+          "meanSaturation": 0.5614,
+          "p10": 0.1373,
+          "p50": 0.2078,
+          "p90": 1
+        },
+        "Face, cap and masthead": {
+          "nearWhiteShare": 0.235,
+          "meanLuma": 0.5746,
+          "meanBlueMinusRed": -0.0038,
+          "meanSaturation": 0.264,
+          "p10": 0.0902,
+          "p50": 0.6314,
+          "p90": 1
+        },
+        "Far hand, book and imprint": {
+          "nearWhiteShare": 0.5849,
+          "meanLuma": 0.7817,
+          "meanBlueMinusRed": 0.0296,
+          "meanSaturation": 0.1217,
+          "p10": 0.3765,
+          "p50": 0.9961,
+          "p90": 1
+        }
+      },
+      "targetRegions": {
+        "Front sleeve and bent hip": {
+          "nearWhiteShare": 0.2055,
+          "meanLuma": 0.5011,
+          "meanBlueMinusRed": 0.1666,
+          "meanSaturation": 0.553,
+          "p10": 0.1686,
+          "p50": 0.3216,
+          "p90": 0.9961
+        },
+        "Dark hip light near cuff": {
+          "nearWhiteShare": 0.2249,
+          "meanLuma": 0.4269,
+          "meanBlueMinusRed": 0.2401,
+          "meanSaturation": 0.6862,
+          "p10": 0.1647,
+          "p50": 0.2275,
+          "p90": 0.9961
+        },
+        "Face, cap and masthead": {
+          "nearWhiteShare": 0.2543,
+          "meanLuma": 0.5781,
+          "meanBlueMinusRed": 0.0202,
+          "meanSaturation": 0.315,
+          "p10": 0.0196,
+          "p50": 0.6196,
+          "p90": 0.9961
+        },
+        "Far hand, book and imprint": {
+          "nearWhiteShare": 0.6304,
+          "meanLuma": 0.7658,
+          "meanBlueMinusRed": 0.003,
+          "meanSaturation": 0.1492,
+          "p10": 0.2471,
+          "p50": 0.9922,
+          "p90": 0.9961
+        }
+      },
+      "crop": {
+        "attachment": "profile-contact-wording-source-detail.png",
+        "sourceBox": [
+          0.263,
+          0.257,
+          0.466,
+          0.723
+        ],
+        "sha256": "620dc38f5c778d2644973e12c9ca73df7ecec21443f3344ba3fe65e3ea997318"
+      },
+      "frames": [
+        {
+          "candidate": "profile-contact-wording-flow.png",
+          "condition": "flow",
+          "attachments": [
+            "profile-archive-informed-proof.png",
+            "profile-contact-wording-source-detail.png"
+          ],
+          "sha256": "cb210cbc7532071852becc4e81b0269195f53bbc6c111f9a48e27c68f26c60cb",
+          "inputSha256": "3f37700355c7cb33970b16d57a255fca03bc72d7bc9200b48829493782178464",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "Front sleeve and bent hip": {
+              "nearWhiteShare": 0.2324,
+              "meanLuma": 0.4888,
+              "meanBlueMinusRed": 0.1176,
+              "meanSaturation": 0.4903,
+              "p10": 0.1373,
+              "p50": 0.2863,
+              "p90": 0.9961
+            },
+            "Dark hip light near cuff": {
+              "nearWhiteShare": 0.3008,
+              "meanLuma": 0.4547,
+              "meanBlueMinusRed": 0.1572,
+              "meanSaturation": 0.5529,
+              "p10": 0.1333,
+              "p50": 0.2078,
+              "p90": 0.9961
+            },
+            "Face, cap and masthead": {
+              "nearWhiteShare": 0.2544,
+              "meanLuma": 0.5673,
+              "meanBlueMinusRed": 0.005,
+              "meanSaturation": 0.2699,
+              "p10": 0.0157,
+              "p50": 0.6039,
+              "p90": 0.9961
+            },
+            "Far hand, book and imprint": {
+              "nearWhiteShare": 0.6406,
+              "meanLuma": 0.7721,
+              "meanBlueMinusRed": -0.003,
+              "meanSaturation": 0.14,
+              "p10": 0.2588,
+              "p50": 0.9922,
+              "p90": 0.9961
+            }
+          },
+          "editRegions": [
+            [
+              0.218,
+              0.265,
+              0.507,
+              0.672
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 81459,
+              "meanChannelDelta": 0.102,
+              "changedShare": 0.3006
+            },
+            "outside": {
+              "pixels": 155341,
+              "meanChannelDelta": 0.0374,
+              "changedShare": 0.1256
+            }
+          }
+        },
+        {
+          "candidate": "profile-contact-wording-contacts.png",
+          "condition": "contacts",
+          "attachments": [
+            "profile-archive-informed-proof.png",
+            "profile-contact-wording-source-detail.png"
+          ],
+          "sha256": "3f17be4121233909cb6699f4a0db59a6c0d890fece37b270ae6c17a9035f65d9",
+          "inputSha256": "3f37700355c7cb33970b16d57a255fca03bc72d7bc9200b48829493782178464",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "Front sleeve and bent hip": {
+              "nearWhiteShare": 0.1967,
+              "meanLuma": 0.4585,
+              "meanBlueMinusRed": 0.1297,
+              "meanSaturation": 0.5506,
+              "p10": 0.149,
+              "p50": 0.2392,
+              "p90": 0.9922
+            },
+            "Dark hip light near cuff": {
+              "nearWhiteShare": 0.2231,
+              "meanLuma": 0.3963,
+              "meanBlueMinusRed": 0.1882,
+              "meanSaturation": 0.6498,
+              "p10": 0.149,
+              "p50": 0.2,
+              "p90": 0.9961
+            },
+            "Face, cap and masthead": {
+              "nearWhiteShare": 0.251,
+              "meanLuma": 0.567,
+              "meanBlueMinusRed": 0.0118,
+              "meanSaturation": 0.3202,
+              "p10": 0.0196,
+              "p50": 0.6,
+              "p90": 0.9961
+            },
+            "Far hand, book and imprint": {
+              "nearWhiteShare": 0.6288,
+              "meanLuma": 0.761,
+              "meanBlueMinusRed": -0.0006,
+              "meanSaturation": 0.1521,
+              "p10": 0.2314,
+              "p50": 0.9922,
+              "p90": 0.9961
+            }
+          },
+          "editRegions": [
+            [
+              0.218,
+              0.265,
+              0.507,
+              0.672
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 81459,
+              "meanChannelDelta": 0.0767,
+              "changedShare": 0.2479
+            },
+            "outside": {
+              "pixels": 155341,
+              "meanChannelDelta": 0.0118,
+              "changedShare": 0.0169
+            }
+          }
+        }
+      ]
+    },
+    "action": {
+      "reference": "ref-08",
+      "sourceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+      "anchor": "action-print-accents-badge-clearance.png",
+      "anchorSha256": "56f171d6bf971ef2a96ec510b0be444c4b8cb112560b0066e161ebe601a4fbf9",
+      "reviewRegions": [
+        {
+          "label": "Near arm and far arm paper opening",
+          "reference": [
+            0,
+            0.306,
+            0.642,
+            0.347
+          ],
+          "candidate": [
+            0,
+            0.315,
+            0.655,
+            0.368
+          ]
+        },
+        {
+          "label": "Volume badge and chain turn",
+          "reference": [
+            0.692,
+            0.168,
+            0.308,
+            0.369
+          ],
+          "candidate": [
+            0.678,
+            0.145,
+            0.322,
+            0.396
+          ]
+        },
+        {
+          "label": "Lower cloth and links",
+          "reference": [
+            0,
+            0.557,
+            1,
+            0.443
+          ],
+          "candidate": [
+            0,
+            0.562,
+            1,
+            0.438
+          ]
+        },
+        {
+          "label": "Face and masthead",
+          "reference": [
+            0,
+            0,
+            1,
+            0.421
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.431
+          ]
+        }
+      ],
+      "sourceRegions": {
+        "Near arm and far arm paper opening": {
+          "nearWhiteShare": 0.2646,
+          "meanLuma": 0.6161,
+          "meanBlueMinusRed": 0.0477,
+          "meanSaturation": 0.3476,
+          "p10": 0.1686,
+          "p50": 0.5843,
+          "p90": 0.9961
+        },
+        "Volume badge and chain turn": {
+          "nearWhiteShare": 0.4053,
+          "meanLuma": 0.6629,
+          "meanBlueMinusRed": -0.0307,
+          "meanSaturation": 0.3302,
+          "p10": 0.1451,
+          "p50": 0.7725,
+          "p90": 0.9961
+        },
+        "Lower cloth and links": {
+          "nearWhiteShare": 0.2705,
+          "meanLuma": 0.6127,
+          "meanBlueMinusRed": 0.0706,
+          "meanSaturation": 0.3345,
+          "p10": 0.1882,
+          "p50": 0.5765,
+          "p90": 0.9961
+        },
+        "Face and masthead": {
+          "nearWhiteShare": 0.3304,
+          "meanLuma": 0.5929,
+          "meanBlueMinusRed": -0.034,
+          "meanSaturation": 0.3336,
+          "p10": 0.0039,
+          "p50": 0.6118,
+          "p90": 0.9961
+        }
+      },
+      "targetRegions": {
+        "Near arm and far arm paper opening": {
+          "nearWhiteShare": 0.3695,
+          "meanLuma": 0.6358,
+          "meanBlueMinusRed": 0.0287,
+          "meanSaturation": 0.3459,
+          "p10": 0.1686,
+          "p50": 0.6824,
+          "p90": 0.9961
+        },
+        "Volume badge and chain turn": {
+          "nearWhiteShare": 0.407,
+          "meanLuma": 0.6081,
+          "meanBlueMinusRed": 0.0042,
+          "meanSaturation": 0.3876,
+          "p10": 0.1608,
+          "p50": 0.5569,
+          "p90": 0.9961
+        },
+        "Lower cloth and links": {
+          "nearWhiteShare": 0.2812,
+          "meanLuma": 0.5269,
+          "meanBlueMinusRed": 0.082,
+          "meanSaturation": 0.4238,
+          "p10": 0.1216,
+          "p50": 0.3922,
+          "p90": 0.9961
+        },
+        "Face and masthead": {
+          "nearWhiteShare": 0.3492,
+          "meanLuma": 0.5766,
+          "meanBlueMinusRed": -0.028,
+          "meanSaturation": 0.2774,
+          "p10": 0.0824,
+          "p50": 0.5882,
+          "p90": 0.9961
+        }
+      },
+      "crop": {
+        "attachment": "action-contact-wording-source-detail.png",
+        "sourceBox": [
+          0.001,
+          0.293,
+          0.68,
+          0.443
+        ],
+        "sha256": "ca15955fe158751bc770d1164a804b92e4e4f54299f93289cb1c49704b0b68ff"
+      },
+      "frames": [
+        {
+          "candidate": "action-contact-wording-flow.png",
+          "condition": "flow",
+          "attachments": [
+            "action-print-accents-badge-clearance.png",
+            "action-contact-wording-source-detail.png"
+          ],
+          "sha256": "0db5d424dea57dcf5c9652f44cdf16976b7474c8c290d7de639d676ba3d5bfab",
+          "inputSha256": "56f171d6bf971ef2a96ec510b0be444c4b8cb112560b0066e161ebe601a4fbf9",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "Near arm and far arm paper opening": {
+              "nearWhiteShare": 0.3444,
+              "meanLuma": 0.6445,
+              "meanBlueMinusRed": 0.0048,
+              "meanSaturation": 0.3438,
+              "p10": 0.1686,
+              "p50": 0.698,
+              "p90": 0.9961
+            },
+            "Volume badge and chain turn": {
+              "nearWhiteShare": 0.4065,
+              "meanLuma": 0.6001,
+              "meanBlueMinusRed": -0.0042,
+              "meanSaturation": 0.3889,
+              "p10": 0.1569,
+              "p50": 0.5294,
+              "p90": 0.9961
+            },
+            "Lower cloth and links": {
+              "nearWhiteShare": 0.2842,
+              "meanLuma": 0.5317,
+              "meanBlueMinusRed": 0.0826,
+              "meanSaturation": 0.4284,
+              "p10": 0.1216,
+              "p50": 0.4118,
+              "p90": 0.9961
+            },
+            "Face and masthead": {
+              "nearWhiteShare": 0.3491,
+              "meanLuma": 0.5754,
+              "meanBlueMinusRed": -0.0293,
+              "meanSaturation": 0.2795,
+              "p10": 0.0863,
+              "p50": 0.5882,
+              "p90": 0.9961
+            }
+          },
+          "editRegions": [
+            [
+              0,
+              0.41,
+              0.384,
+              0.201
+            ],
+            [
+              0.739,
+              0.2,
+              0.261,
+              0.355
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 40706,
+              "meanChannelDelta": 0.0901,
+              "changedShare": 0.2616
+            },
+            "outside": {
+              "pixels": 196094,
+              "meanChannelDelta": 0.0269,
+              "changedShare": 0.0643
+            }
+          }
+        },
+        {
+          "candidate": "action-contact-wording-contacts.png",
+          "condition": "contacts",
+          "attachments": [
+            "action-print-accents-badge-clearance.png",
+            "action-contact-wording-source-detail.png"
+          ],
+          "sha256": "617ba9326ca75b2a0797f4544c85be6172a187e64c94c6a7cab021ba970edcf5",
+          "inputSha256": "56f171d6bf971ef2a96ec510b0be444c4b8cb112560b0066e161ebe601a4fbf9",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "Near arm and far arm paper opening": {
+              "nearWhiteShare": 0.3268,
+              "meanLuma": 0.6208,
+              "meanBlueMinusRed": 0.0205,
+              "meanSaturation": 0.3638,
+              "p10": 0.1608,
+              "p50": 0.6353,
+              "p90": 0.9961
+            },
+            "Volume badge and chain turn": {
+              "nearWhiteShare": 0.4441,
+              "meanLuma": 0.6237,
+              "meanBlueMinusRed": -0.0006,
+              "meanSaturation": 0.3826,
+              "p10": 0.1608,
+              "p50": 0.6157,
+              "p90": 0.9961
+            },
+            "Lower cloth and links": {
+              "nearWhiteShare": 0.2732,
+              "meanLuma": 0.5249,
+              "meanBlueMinusRed": 0.0821,
+              "meanSaturation": 0.4282,
+              "p10": 0.1216,
+              "p50": 0.3882,
+              "p90": 0.9961
+            },
+            "Face and masthead": {
+              "nearWhiteShare": 0.3522,
+              "meanLuma": 0.5804,
+              "meanBlueMinusRed": -0.0272,
+              "meanSaturation": 0.2759,
+              "p10": 0.0863,
+              "p50": 0.5922,
+              "p90": 0.9961
+            }
+          },
+          "editRegions": [
+            [
+              0,
+              0.41,
+              0.384,
+              0.201
+            ],
+            [
+              0.739,
+              0.2,
+              0.261,
+              0.355
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 40706,
+              "meanChannelDelta": 0.0648,
+              "changedShare": 0.1916
+            },
+            "outside": {
+              "pixels": 196094,
+              "meanChannelDelta": 0.0171,
+              "changedShare": 0.0406
+            }
+          }
+        }
+      ]
+    }
+  }
+}
