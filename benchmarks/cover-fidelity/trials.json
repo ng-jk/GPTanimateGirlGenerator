@@ -32908,6 +32908,144 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "On the front knee, break the soft lavender highlight into two irregular shapes and paint a muted olive-gray transition beneath the upper edge."
+    },
+    {
+      "candidate": "duet-jacket-value-study-color.png",
+      "sha256": "c5439642123c4000288b2beadd14036bd6bd0fbb9b07aa608a276ff45393f34c",
+      "origin": "generated-retouch",
+      "variant": "jacket value study, color",
+      "references": [
+        "ref-18"
+      ],
+      "reviewer": "independent blind visual reviewer, duet jacket a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The diagonal pair and foreground knee echo the source, with a larger white gap between the faces."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The silver sleeve stripe and red cape hem echo the source, while the chair runs brighter orange."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The long sleeve has a clear outline, while the faces and braids have finer internal lines."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The cape uses broad purple shading, while the chair carries narrow streaks of white glare."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The oversized serif title and left volume seal match the hierarchy, though the title sits inside the trim."
+        }
+      },
+      "quality": {
+        "score": 93,
+        "evidence": "Blind visual assessment of illustration finish in the full cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Repaint the chair reflections as fewer, broader patches of cream, ochre, and brown."
+    },
+    {
+      "candidate": "duet-jacket-value-study-grayscale.png",
+      "sha256": "1ff8e659c38aa762cfe1d108b53411bce85390c48751347c0d62d9c9effbbfdb",
+      "origin": "generated-retouch",
+      "variant": "jacket value study, grayscale",
+      "references": [
+        "ref-18"
+      ],
+      "reviewer": "independent blind visual reviewer, duet jacket a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The upper figure crosses the masthead and the chair anchors the lower right, with more open space between the figures."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The silver sleeve stripe retains the source's bright value accent, while bronze replaces red along the cape hem."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The angular elbow fold echoes the source, while the small facial contours and hair strands are denser."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "The sleeve has broad, matte shadow planes, while the chair and fittings retain sharp specular highlights."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The top Japanese line and lower-right credits follow the source hierarchy, though the imprint is smaller."
+        }
+      },
+      "quality": {
+        "score": 94,
+        "evidence": "Blind visual assessment of illustration finish in the full cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Render the bronze cape hem in deep red with a single muted highlight."
+    },
+    {
+      "candidate": "duet-jacket-value-study-words.png",
+      "sha256": "a3867a959d394609604e1e124d2154238e38f7d7fcf9c1d9bc5fe43babaeaa94",
+      "origin": "generated-retouch",
+      "variant": "jacket value study, words",
+      "references": [
+        "ref-18"
+      ],
+      "reviewer": "independent blind visual reviewer, duet jacket b",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The two heads and curved armrest anchor the same diagonal. The lower-right corner stays mostly white where the source carries the chair to the trim."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Charcoal and red anchor the uniforms, with a lighter lavender shoulder and softer grey sleeve panel than the source."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The sleeve’s light panel widens and bends with folds. The source defines its silver stripe with straighter, more continuous edges."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "Visible cloth grain extends across the shoulder and sleeve, while the source’s smooth cloth uses larger blocks of light and shadow."
+        },
+        "typography": {
+          "score": 16,
+          "evidence": "The large black serif, Japanese subtitle, and blue badge match the source’s hierarchy. The imprint is visibly smaller relative to the cover."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the full cover."
+      },
+      "type": {
+        "score": 95,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Remove the grain from the sleeve and give the silver panel continuous, sharply defined edges through the elbow."
     }
   ],
   "crossChecks": [
@@ -48892,6 +49030,72 @@
         "type": 98
       },
       "note": "Add a compact pale-violet highlight at the kneecap with a firmer edge and muted gray facets through the adjacent shadow."
+    },
+    {
+      "candidate": "duet-hair-order-silver-fringe.png",
+      "reference": "ref-18",
+      "group": "duet-jacket-a",
+      "scores": {
+        "style": 72,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Repaint the upper sleeve in matte charcoal with one broad silver stripe and a small group of elbow folds."
+    },
+    {
+      "candidate": "duet-hair-order-silver-fringe.png",
+      "reference": "ref-18",
+      "group": "duet-jacket-b",
+      "scores": {
+        "style": 75,
+        "quality": 92,
+        "type": 95
+      },
+      "note": "Repaint the standing figure’s sleeve as a charcoal form with a continuous silver stripe, keeping the fold shadows broad and angular."
+    },
+    {
+      "candidate": "duet-jacket-value-study-grayscale.png",
+      "reference": "ref-18",
+      "group": "duet-jacket-b",
+      "scores": {
+        "style": 82,
+        "quality": 94,
+        "type": 95
+      },
+      "note": "Repaint the chair’s gold reflections as broad yellow and brown ribbons, with fewer isolated white glints."
+    },
+    {
+      "candidate": "duet-jacket-value-study-words.png",
+      "reference": "ref-18",
+      "group": "duet-jacket-c",
+      "scores": {
+        "style": 79,
+        "quality": 89,
+        "type": 96
+      },
+      "note": "Repaint the standing sleeve in three broad charcoal and lavender tones and restore the continuous pale stripe across the elbow."
+    },
+    {
+      "candidate": "duet-jacket-value-study-color.png",
+      "reference": "ref-18",
+      "group": "duet-jacket-c",
+      "scores": {
+        "style": 84,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Simplify the chair and fittings into longer gold highlight bands with broader brown-violet shadows."
+    },
+    {
+      "candidate": "duet-hair-order-silver-fringe.png",
+      "reference": "ref-18",
+      "group": "duet-jacket-c",
+      "scores": {
+        "style": 76,
+        "quality": 90,
+        "type": 96
+      },
+      "note": "Keep the coat silhouette and rose embroidery, then mute the cyan and merge the sleeve streaks into a few broad charcoal and lavender folds."
     }
   ]
 }

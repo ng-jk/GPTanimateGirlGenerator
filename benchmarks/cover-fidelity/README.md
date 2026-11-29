@@ -873,6 +873,12 @@ Two edits kept the same Throne target and requested its existing ratio. One aske
 
 A follow-up asked for a broad cap and two subdued midtones, using the source's ratio in the prompt. It returned within 0.29% of the source's ratio and scored 77 and 82 for style, compared with 80 and 82 for the target. Illustration finish was 91 and 93. The normalized shin patch moved from a mean luminance of 0.303 on the target to 0.221, closer to the source's 0.240. Reviewers still saw an overly soft transition from the lilac cap into the shadow. The style average remains 81.3 across the shortlist. The ledger holds 715 complete renders and 1,252 blind rechecks. [Paint and trim measurements](throne-front-knee-reflection-measurements.json) · [Trial ledger](trials.json)
 
+## Using color and grayscale crops to repaint Duet's jacket
+
+Three Duet edits used the same jacket direction and full-cover target. The color and grayscale boards used the same two source crops, so their prompts and positions stayed fixed. The words-only edit omitted the board and its usage line. All three restored a pale plane through the sleeve. Reviewers saw a clearer, smoother silver stripe in the two board-assisted versions and grain across the words-only shoulder. [Exact prompts and board recipes](duet-jacket-value-study-experiments.json)
+
+The color edit scored 78 and 84 for style against 72 and 76 for the outgoing cover. The grayscale edit scored 78 and 82 against 72 and 75. The two edits tied at 78 when reviewed together. The words-only edit scored 78 and 79 and had one illustration score of 89. All three renders stayed within 0.11% of the source ratio. The color and grayscale edits each met the illustration and manga-type minimums in both reviews. The color edit enters at the lower style score of 78 because it changed 1.72% of sampled pixels outside the planned edit window, compared with 3.47% for grayscale. The chair still has more and narrower glints than the source. The shortlist average stays at 81.3, with zero of ten at 100 for style. The ledger contains 718 complete renders and 1,258 blind rechecks. [Blind comparisons](duet-jacket-value-study-paired.json) · [Frame and drift measurements](duet-jacket-value-study-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

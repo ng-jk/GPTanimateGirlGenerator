@@ -1,0 +1,20 @@
+{
+  "baseline": "color",
+  "variants": [
+    {
+      "id": "color"
+    },
+    {
+      "id": "grayscale",
+      "files": {
+        "value-study": "../reference-inputs/duet-jacket-value-study-grayscale.png"
+      }
+    },
+    {
+      "id": "words",
+      "without": [
+        "value-study"
+      ]
+    }
+  ]
+}
