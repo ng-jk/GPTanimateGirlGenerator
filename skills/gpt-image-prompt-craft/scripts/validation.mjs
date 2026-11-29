@@ -174,6 +174,47 @@ test('edit masks keep the target dimensions and mark exact edit boxes in the API
   assert.match(cli('compile', draftPath, '--target', 'api', '--mask', invalid).stderr, /fully transparent pixels/);
 });
 
+test('polygon guides and alpha masks preserve the requested shape at target resolution', async (t) => {
+  const folder = await directory(t);
+  const target = join(folder, 'base.png');
+  const polygon = join(folder, 'sleeve.json');
+  const mask = join(folder, 'mask.png');
+  const guide = join(folder, 'guide.png');
+  const draftPath = join(folder, 'draft.json');
+  await sharp({ create: { width: 64, height: 96, channels: 3, background: '#193045' } }).png().toFile(target);
+  const points = [[.1, .15], [.9, .2], [.4, .8]];
+  await writeFile(polygon, JSON.stringify(points));
+  const draft = await load(example('manga-cover'));
+  draft.mode = 'edit';
+  draft.change = ['Repaint the sleeve reflection.'];
+  draft.preserve = ['Keep the face and title.'];
+  draft.references[0] = { ...draft.references[0], role: 'target', file: 'base.png' };
+  await writeFile(draftPath, JSON.stringify(draft));
+
+  const forApi = cli('mask', target, '--edit-polygon', polygon, '--out', mask);
+  const forCodex = cli('mask', target, '--edit-polygon', polygon, '--guide', '--out', guide);
+  assert.equal(forApi.status, 0, forApi.stderr);
+  assert.equal(forCodex.status, 0, forCodex.stderr);
+  assert.deepEqual(JSON.parse(forApi.stdout).polygons, [points]);
+  assert.equal(JSON.parse(forCodex.stdout).guide, true);
+  const alphaMask = await sharp(mask).raw().toBuffer({ resolveWithObject: true });
+  const opaqueMap = await sharp(guide).raw().toBuffer({ resolveWithObject: true });
+  assert.deepEqual([alphaMask.info.width, alphaMask.info.height, alphaMask.info.channels], [64, 96, 4]);
+  assert.deepEqual([opaqueMap.info.width, opaqueMap.info.height, opaqueMap.info.channels], [64, 96, 3]);
+  const readPixel = ({ data, info }, x, y, channel) => data[(y * info.width + x) * info.channels + channel];
+  assert.equal(readPixel(alphaMask, 28, 40, 3), 0);
+  assert.equal(readPixel(alphaMask, 46, 65, 3), 255);
+  assert.equal(readPixel(opaqueMap, 28, 40, 0), 255);
+  assert.equal(readPixel(opaqueMap, 46, 65, 0), 0);
+  const compiled = cli('compile', draftPath, '--target', 'api', '--mask', mask);
+  assert.equal(compiled.status, 0, compiled.stderr);
+  assert.deepEqual(JSON.parse(compiled.stdout).files.at(-1), { field: 'mask', file: mask });
+  assert.match(cli('compile', draftPath, '--target', 'api', '--mask', guide).stderr, /alpha channel/);
+  assert.match(cli('mask', target, '--edit-polygon', polygon, '--out', polygon).stderr, /different path/);
+  await writeFile(polygon, JSON.stringify([[.1, .1], [.5, .5], [.9, .9]]));
+  assert.match(cli('mask', target, '--edit-polygon', polygon, '--out', mask).stderr, /nonzero interior/);
+});
+
 test('a correction updates one decision and leaves the prior draft intact', async () => {
   const draft = await load(example('manga-cover'));
   const correction = await load(example('correction'));

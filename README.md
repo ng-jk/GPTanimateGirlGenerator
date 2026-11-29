@@ -32,7 +32,7 @@ For new artwork, start with a generation draft or use [separate ink and color pa
 
 The strict benchmark uses five visual axes and both thumbnail and detail views. It requires **100/100 style**, at least **90/100 illustration quality**, and at least **90/100 cover type**. The area and edge measurements support diagnosis. The final rating comes from independent visual review. Use `craft paired` to compare candidates across independent reviews that share the same starting cover. [Review protocol](skills/gpt-image-prompt-craft/references/review.md) · [Cover benchmark](benchmarks/cover-fidelity)
 
-For local edits through the Image API, the CLI can create a PNG mask and compile a validated multipart manifest. [Masked edit usage](skills/gpt-image-prompt-craft/references/draft.md#guide-a-local-api-edit-with-a-mask)
+For local edits through the Image API, the CLI can create rectangle and polygon PNG masks and compile a validated multipart manifest. It can also export the same region as an opaque diagram to inspect beside the target. [Masked edit usage](skills/gpt-image-prompt-craft/references/draft.md#guide-a-local-api-edit-with-a-mask)
 
 For exact trim studies, export `plate --full-size` and run `frame DRAFT RENDER` on the result to compare its aspect ratio with the draft. Use `--check-bleed` to flag suspected white or black edge strips on a full-bleed cover. [Placement and trim checks](skills/gpt-image-prompt-craft/references/placement.md#check-the-paper-shape)
 

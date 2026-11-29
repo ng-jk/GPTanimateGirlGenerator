@@ -18,7 +18,7 @@ const usage = `GPT Image Prompt Craft
   craft verify CANDIDATE REFERENCE... [--region left,top,width,height] [--ref-region left,top,width,height] [--sheet FILE.png] [--out FILE.json]
   craft regions CANDIDATE REFERENCE REGIONS.json [--sheet FILE.png] [--out FILE.json]
   craft blind REFERENCE CANDIDATE CANDIDATE... --out NEW_DIRECTORY [--regions REGIONS.json]
-  craft mask TARGET --edit-region left,top,width,height [--edit-region ...] --out FILE.png
+  craft mask TARGET [--edit-region left,top,width,height]... [--edit-polygon FILE.json]... [--guide] --out FILE.png
   craft drift BEFORE AFTER --edit-region left,top,width,height [--edit-region ...] [--out FILE.json]
   craft edges BEFORE AFTER [--region left,top,width,height] [--out FILE.json]
   craft apply DRAFT CORRECTION --out NEW-DRAFT.json
@@ -44,6 +44,8 @@ const options = {
   region: { type: 'string' },
   'ref-region': { type: 'string', multiple: true },
   'edit-region': { type: 'string', multiple: true },
+  'edit-polygon': { type: 'string', multiple: true },
+  guide: { type: 'boolean' },
   regions: { type: 'string' },
   sheet: { type: 'string' },
   grid: { type: 'string' },
@@ -63,7 +65,7 @@ const spec = {
   verify: { paths: 2, variadic: true, options: ['region', 'ref-region', 'out', 'sheet'] },
   regions: { paths: 3, options: ['out', 'sheet'] },
   blind: { paths: 3, variadic: true, options: ['out', 'regions'], out: true },
-  mask: { paths: 1, options: ['edit-region', 'out'], out: true },
+  mask: { paths: 1, options: ['edit-region', 'edit-polygon', 'guide', 'out'], out: true },
   drift: { paths: 2, options: ['out', 'edit-region'] },
   edges: { paths: 2, options: ['out', 'region'] },
   apply: { paths: 2, options: ['out'], out: true },
@@ -221,9 +223,14 @@ async function main() {
     }
     case 'mask': {
       const { createEditMask } = await import('./vision.mjs');
-      const regions = values['edit-region']?.map(regionOf);
-      if (regions?.includes(undefined)) throw new Error('Give a normalized box for every edit region.');
-      return emit(await createEditMask(first, regions, values.out));
+      const regions = (values['edit-region'] ?? []).map(regionOf);
+      if (regions.includes(undefined)) throw new Error('Give a normalized box for every edit region.');
+      const polygonFiles = values['edit-polygon'] ?? [];
+      if (polygonFiles.some((path) => resolve(path) === resolve(values.out))) {
+        throw new Error('Use a different path for the mask and polygon recipe.');
+      }
+      const polygons = await Promise.all(polygonFiles.map(load));
+      return emit(await createEditMask(first, regions, values.out, { polygons, guide: values.guide }));
     }
     case 'drift':
     case 'edges': {

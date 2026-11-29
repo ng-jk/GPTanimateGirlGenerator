@@ -26,12 +26,21 @@ For API edits starting from an existing raster with uneven dimensions, use `comp
 
 ## Guide a local API edit with a mask
 
-Use `mask` to mark one or more rectangles on the first input image. The command writes a PNG with transparent edit regions and opaque surroundings, at the target's oriented pixel dimensions. `compile --target api --mask` checks the PNG and includes it under the `mask` multipart field. The target image stays first and optional references follow it.
+Use `mask` to mark edit areas on the first input image. The command writes a PNG with transparent edit areas and opaque surroundings, at the target's oriented pixel dimensions. `compile --target api --mask` checks the PNG and includes it under the `mask` multipart field. The target image stays first and optional references follow it.
 
 ```shell
 node scripts/craft.mjs mask artwork.png --edit-region 0.2,0.3,0.4,0.14 --out sleeve-mask.png
 node scripts/craft.mjs compile edit-draft.json --target api --mask sleeve-mask.png --out sleeve-request.json
 ```
+
+For an irregular edit area, save an array of normalized `[x,y]` points in a JSON file. Start at the top left of the image with `[0,0]` and use `[1,1]` for the opposite corner. The points `[[0.34,0.54],[0.5,0.56],[0.49,0.62],[0.37,0.61]]` describe a four-sided paint patch. Repeat `--edit-polygon` or `--edit-region` to combine shapes.
+
+```shell
+node scripts/craft.mjs mask artwork.png --edit-polygon highlight.json --out highlight-mask.png
+node scripts/craft.mjs mask artwork.png --edit-polygon highlight.json --guide --out highlight-guide.png
+```
+
+The optional `--guide` output is opaque, with white over the requested edit area and black elsewhere. Inspect it beside the target. You can also attach it as a visual aid in Codex or ChatGPT and describe its limited role. Use the transparent output for the API `mask` argument. Compare both trim and protected art after generation.
 
 Use the manifest in your Image API client and send each listed file as multipart data. GPT Image uses the mask as editing guidance. Compare the result with the target to verify preserved artwork. If you also fit the output canvas, the mask dimensions still follow the input image. [OpenAI Image API edit reference](https://developers.openai.com/api/reference/resources/images/methods/edit)
 

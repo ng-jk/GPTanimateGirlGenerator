@@ -460,6 +460,14 @@ The cropped blade reference moved mean saturation in the sampled bevel from 0.24
 
 The new `frame --check-bleed` option detected all three strips identified in review. The throne crop added a 54-pixel white strip, the full throne reference added a 43-pixel black strip, and the blade text-only edit added a 39-pixel black strip. The other three edits and both original targets had no detected strip. This check also runs when the overall aspect ratio matches. [Bleed check](../../skills/gpt-image-prompt-craft/references/placement.md#check-the-paper-shape)
 
+## Marked pigment regions
+
+The throne and blade covers each received three short GPT Image paint edits. The first used text, the second added a same-size opaque diagram, and the third added a detail crop after the diagram. The white polygons marked the knee reflection and blade highlight. The original cover stayed first in every request. Each condition had one render. [Exact prompts and polygon recipes](paint-zone-experiments.json)
+
+All six results came back at 988 × 1591, 7.34% wider than the starting covers. New style scores ranged from 80 to 83, against 88 or 89 for the starting covers in the same blind comparisons. The added sample brought the blade's sampled saturation from 0.242 to 0.201, still above the reference's 0.170. The blade text-only render had a 57-pixel black strip at the right edge. The shortlist stayed in place. The ledger contains 440 renders and 573 blind rechecks. [Paired reviews](paint-zone-paired.json) · [Trim and paint measurements](paint-zone-measurements.json)
+
+The CLI regenerated both diagrams byte for byte and converted the same recipes to transparent polygon masks at 954 × 1649. The two API manifests use those masks on the first image and request the closest supported output size, 960 × 1648. Those requests compiled and passed local checks. The native render trials used the opaque diagrams as references. Live API mask performance remains untested. [Polygon mask usage](../../skills/gpt-image-prompt-craft/references/draft.md#guide-a-local-api-edit-with-a-mask)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

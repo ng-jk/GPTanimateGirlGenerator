@@ -85,8 +85,8 @@ export async function detectEdgeBands(file) {
   return bands;
 }
 
-export async function createEditMask(target, regions, output) {
-  if (!regions?.length) throw new Error('Give at least one edit region for the mask.');
+export async function createEditMask(target, regions = [], output, { polygons = [], guide = false } = {}) {
+  if (!regions.length && !polygons.length) throw new Error('Give at least one edit region or polygon for the mask.');
   const targetPath = await realpath(target);
   const outputPath = await realpath(output).catch((error) => {
     if (error.code === 'ENOENT') return resolve(output);
@@ -94,19 +94,38 @@ export async function createEditMask(target, regions, output) {
   });
   if (targetPath === outputPath) throw new Error('Use a different path for the mask and the target image.');
   const { width, height } = await orientedSize(target);
-  const alpha = Buffer.alloc(width * height, 255);
-  for (const region of regions) {
-    const box = pixelBox(region, width, height);
-    for (let row = box.top; row < box.top + box.height; row++) {
-      const offset = row * width + box.left;
-      alpha.fill(0, offset, offset + box.width);
+  const rectangles = regions.map((region) => {
+    const { left, top, width: boxWidth, height: boxHeight } = pixelBox(region, width, height);
+    return '<rect x="' + left + '" y="' + top + '" width="' + boxWidth + '" height="' + boxHeight + '" fill="#fff"/>';
+  });
+  const shapes = polygons.map((polygon) => {
+    if (!Array.isArray(polygon) || polygon.length < 3 || !polygon.every((point) =>
+      Array.isArray(point) && point.length === 2 && point.every((n) => Number.isFinite(n) && n >= 0 && n <= 1))) {
+      throw new Error('An edit polygon needs at least three normalized [x,y] points.');
     }
+    const doubledArea = polygon.reduce((sum, [x, y], index) => {
+      const [nextX, nextY] = polygon[(index + 1) % polygon.length];
+      return sum + x * nextY - y * nextX;
+    }, 0);
+    if (Math.abs(doubledArea) <= Number.EPSILON) throw new Error('An edit polygon needs a nonzero interior.');
+    const points = polygon.map(([x, y]) => (x * width).toFixed(2) + ',' + (y * height).toFixed(2)).join(' ');
+    return '<polygon fill="#fff" points="' + points + '"/>';
+  });
+  const vector = '<svg xmlns="http://www.w3.org/2000/svg" width="' + width + '" height="' + height + '">' +
+    '<rect width="100%" height="100%" fill="#000"/>' + rectangles.join('') + shapes.join('') + '</svg>';
+  const coverage = sharp(Buffer.from(vector), { limitInputPixels }).removeAlpha();
+  let png;
+  if (guide) {
+    png = await coverage.png().toBuffer();
+  } else {
+    const alpha = await coverage.extractChannel(0).threshold(128).negate().raw().toBuffer();
+    if (!alpha.includes(0)) throw new Error('The marked area must cover at least one pixel on the target.');
+    png = await sharp({ create: { width, height, channels: 3, background: '#000000' } })
+      .joinChannel(alpha, { raw: { width, height, channels: 1 } }).png().toBuffer();
+    if (png.length >= 4_000_000) throw new Error('The edit mask must be smaller than 4 MB.');
   }
-  const png = await sharp({ create: { width, height, channels: 3, background: '#000000' } })
-    .joinChannel(alpha, { raw: { width, height, channels: 1 } }).png().toBuffer();
-  if (png.length >= 4_000_000) throw new Error('The edit mask must be smaller than 4 MB.');
   await writeFile(output, png);
-  return { width, height, regions };
+  return { width, height, regions, ...(polygons.length ? { polygons } : {}), ...(guide ? { guide: true } : {}) };
 }
 
 export async function checkEditMask(target, file) {
