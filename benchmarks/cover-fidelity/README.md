@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **84.7/100** for style, with a range of **81–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **84.5/100** for style, with a range of **79–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -612,7 +612,15 @@ In the matched crown crop, strongly saturated pixels fell from 27.75% on the sta
 
 The pale-band follow-up changed 0.69% of sampled pixels outside its planned window. The separated-legs version opened the white gap and short hem, but both thighs slanted down in parallel. Reviewer scores for its style ranged from 74 to 87. Restoring the lower pose also requires the raised knee crossing the hem. [Blind comparisons](rings-paint-masses-paired.json) · [Edit measurements](rings-paint-masses-measurements.json)
 
-The sampled-palette edit beat the previous shortlist cover 83 to 71 and 83 to 78, and the hair-only finalist 83 to 77 and 80 to 78. It split four direct comparisons against the pale-band follow-up. The palette edit enters the shortlist with a lower-middle style score of 81 and an illustration score of 93. The ten-cover average rose from 84.1 to 84.7, with zero at 100/100. The ledger now contains 568 renders and 810 blind rechecks. [Ten-cover selection](reviews.json) · [Blind comparisons](rings-paint-masses-paired.json)
+The sampled-palette edit beat the previous shortlist cover 83 to 71 and 83 to 78, and the hair-only finalist 83 to 77 and 80 to 78. It split four direct comparisons against the pale-band follow-up. It entered the shortlist at a lower-middle style score of 81 and an illustration score of 93. The ten-cover average rose from 84.1 to 84.7, with zero at 100/100. The ledger then contained 568 renders and 810 blind rechecks. [Blind comparisons](rings-paint-masses-paired.json)
+
+## Restoring two returning boot silhouettes
+
+One compact Rings draft compiled as text alone, with a transparent hip-to-knee-to-heel path guide, and with a transparent filled-shape guide. All three restored two separately traceable leg routes, with the two boots returning at different heights. The text edit scored 80 against 76 for paths and 79 against 76 for filled shapes in matched reviews. A third reviewer tied the text and filled edit at 76 and scored the path edit 74. Text was the only condition with illustration scores of at least 90 in every review. [Draft and exact prompts](returning-leg-pose-experiments.json) · [Blind comparisons](returning-leg-pose-paired.json)
+
+The filled guide covered more of the intended right heel window. Near-white share in that window was 13.88%, compared with 17.29% on the source and 44.30% on the text edit. Both pale paint and white paper contribute to this measurement. The text-only cover's review found clearer bends overall. The follow-up that lowered the rear boot left the toe and heel harder to distinguish in the crop. [Frame and local measurements](returning-leg-pose-measurements.json)
+
+The crown-light follow-up kept the new pose and changed 0.88% of sampled pixels outside the hair window. It beat the outgoing cover 79 to 71 and 88 to 81, and its immediate input 79 to 78 and 80 to 77. It still has continuous crown bands, dark hem openings and a chain that clears the lower credits. Its four style reviews were 79, 88, 79 and 80. Selecting the lower-middle score of 79 lowers the ten-cover average from 84.7 to 84.5 despite both direct wins. Zero covers meet the 100/100 style target. The ledger contains 573 renders and 826 blind rechecks. [Ten-cover selection](reviews.json) · [Blind comparisons](returning-leg-pose-paired.json)
 
 ## Run the benchmark
 

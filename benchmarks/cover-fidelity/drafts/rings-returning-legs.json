@@ -1,0 +1,53 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Retouch the exact full-bleed printed manga cover below the existing belt to show the adult heroine twisting in the air. Keep the full page and original dark muted finish.",
+  "focal": "The same face framed by pale gloves, with a compact broken diagonal below the waist.",
+  "decisions": {
+    "moment": "Two bent legs with shins kicked back at unequal heights sharpen the twist.",
+    "values": "Two broken charcoal silhouettes separated by narrow white channels.",
+    "light": "Small muted mauve reflection at the turns and restrained pale boot heel edges.",
+    "space": "Behind the hem, one bent leg returns at the far left. The nearer leg crosses the lower center and its heel returns below the right sleeve.",
+    "color": "Existing blue-charcoal navy, muted plum, gapped paper white and a little dusty red binding.",
+    "material": "Broad satin plane breaks at the knees and ankles, with a few precise closed contact edges.",
+    "finish": "Quiet printed paint, clearly identified silhouette, clean original credits and narrow tall trim."
+  },
+  "references": [
+    {
+      "id": "target",
+      "file": "../reference-inputs/rings-quiet-paint-board.png",
+      "role": "target",
+      "use": "Use this cover for the exact upper figure and print. Keep its colors and finish, and retouch only the lower pose."
+    },
+    {
+      "id": "paths",
+      "file": "../reference-inputs/rings-returning-legs-paths.png",
+      "role": "layout",
+      "use": "The two open paths show hip-to-knee-to-heel routes only. The cooler path has the short rear leg, whose shin rises at the left edge. The mauve path has the nearer bent leg crossing the bottom with its heel rising to the right. Color and stroke width only distinguish the paths."
+    },
+    {
+      "id": "planes",
+      "file": "../reference-inputs/rings-returning-legs-planes.png",
+      "role": "layout",
+      "use": "Use only the plate's local shapes and overlaps at the intended size. Dark blue is the far leg with its returning shin at left, dark plum is the lower near leg, indigo and red give the short coat hem, and the pale small face is the nearer heel on its returning shin. Paint everything using Image 1. The clear areas are empty guidance."
+    }
+  ],
+  "change": [
+    "From the existing waist down, replace the long unbroken skirt with a short fitted navy coat hem made of small angular overlaps and falling diagonally down to the left from the waist. Keep one thin dusty red edge along its lower turn.",
+    "Make exactly two bent legs visible behind the hem. The farther leg starts just left of center at the hip, points diagonally down-left to the knee near the lower left with the knee a little in from the left trim and a little above the bottom, and then its folded shin kicks back up at the far left all the way to mid-torso height. The rear heel and toe partly crop through the left edge.",
+    "The nearer leg starts beneath the right side of the hem and passes down-left through the bottom at about one third page width. Its shin returns upward to the right outside the central thigh outline, with a small pale boot-heel face just below the existing right sleeve. Shape a small crescent of plain white paper between that returned calf and the hip, and a narrow tapered paper gap between the two dark knees through the bottom. Keep the hip-to-knee-to-ankle bends plausible and at different angles.",
+    "Use blue-charcoal fitted legwear with restrained mauve plane changes and a small red seam at the tops. Keep subtle opaque pale heel edges and believable dark overlap seams. Reroute only the short part of the existing lower chain actually hidden by the moving legs so its existing links emerge behind the figure in the white pockets."
+  ],
+  "preserve": [
+    "The exact original adult heroine above the belt, dark gray-blue and muted rose palette, compact blue hair, face, both gloves, far sleeve crossing the right edge and the pink emblem.",
+    "Every title, badge, credit and imprint in its exact present position, the full-bleed black and white hierarchy, the original 106:183 paper layout, and all art outside the lower pose."
+  ],
+  "exclude": [
+    "parallel standing or kneeling thighs",
+    "a continuous floor-length skirt",
+    "an inset border"
+  ]
+}

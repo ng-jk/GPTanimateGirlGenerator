@@ -1,0 +1,457 @@
+{
+  "method": "Compare trim and actual input drift. Report near-white share around each planned trim contact, lower paper gap or light patch. Pale boot paint and paper can both contribute.",
+  "lanes": {
+    "rings": {
+      "reference": "ref-17",
+      "sourceSha256": "e67fbdd649b3ca829b14580a34972cb00696481eacf078932e6ed2423ba4bb6b",
+      "anchor": "rings-quiet-paint-board.png",
+      "targetSha256": "d9e905d734ee685ed06d71ea433edae08e250a1c5af012abb682564de3991f19",
+      "priorSha256": "d9e905d734ee685ed06d71ea433edae08e250a1c5af012abb682564de3991f19",
+      "reviewRegions": [
+        {
+          "label": "Far left boot and raised shin",
+          "reference": [
+            0,
+            0.531,
+            0.229,
+            0.395
+          ],
+          "candidate": [
+            0,
+            0.53,
+            0.239,
+            0.4
+          ]
+        },
+        {
+          "label": "Coat hem and two bent legs",
+          "reference": [
+            0,
+            0.692,
+            0.852,
+            0.308
+          ],
+          "candidate": [
+            0,
+            0.692,
+            0.852,
+            0.308
+          ]
+        },
+        {
+          "label": "Returning heel and lower-right chain",
+          "reference": [
+            0.542,
+            0.662,
+            0.458,
+            0.338
+          ],
+          "candidate": [
+            0.542,
+            0.662,
+            0.458,
+            0.338
+          ]
+        },
+        {
+          "label": "Crown, glove and printed title",
+          "reference": [
+            0.18,
+            0.009,
+            0.82,
+            0.514
+          ],
+          "candidate": [
+            0.14,
+            0.009,
+            0.86,
+            0.514
+          ]
+        }
+      ],
+      "probes": {
+        "left trim where boot turns": [
+          0,
+          0.544,
+          0.08,
+          0.153
+        ],
+        "paper between both lower bends": [
+          0.14,
+          0.908,
+          0.11,
+          0.091
+        ],
+        "pale right heel": [
+          0.72,
+          0.689,
+          0.126,
+          0.075
+        ],
+        "pale crown paint": [
+          0.391,
+          0.248,
+          0.287,
+          0.122
+        ]
+      },
+      "sourceEdgeWhite": {
+        "left trim where boot turns": 0.1998,
+        "paper between both lower bends": 0.3919,
+        "pale right heel": 0.1729,
+        "pale crown paint": 0.0285
+      },
+      "targetEdgeWhite": {
+        "left trim where boot turns": 0.9978,
+        "paper between both lower bends": 0,
+        "pale right heel": 0.9605,
+        "pale crown paint": 0.1194
+      },
+      "guides": {
+        "paths": {
+          "recipe": "drafts/rings-returning-legs-paths.json",
+          "sha256": "1e49f773875b69425b3248323970540f43a92565bae02887ef6ee4294f562997",
+          "size": {
+            "width": 954,
+            "height": 1648
+          }
+        },
+        "planes": {
+          "recipe": "drafts/rings-returning-legs-planes.json",
+          "sha256": "a094c73a496ae7692ba9fb82b69139bde58007f3427cdef52cfb8d7c84f81c37",
+          "size": {
+            "width": 954,
+            "height": 1648
+          }
+        }
+      },
+      "frames": [
+        {
+          "candidate": "rings-returning-pose-text.png",
+          "condition": "text",
+          "attachment": "rings-quiet-paint-board.png",
+          "sha256": "df02f27255a0ab1e0b45f819436edafb9d19bd3f605eac4874b20049378f1de3",
+          "inputSha256": "d9e905d734ee685ed06d71ea433edae08e250a1c5af012abb682564de3991f19",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "edgeWhite": {
+            "left trim where boot turns": 0.1846,
+            "paper between both lower bends": 0.2563,
+            "pale right heel": 0.443,
+            "pale crown paint": 0.12
+          },
+          "editRegion": [
+            0,
+            0.531,
+            0.91,
+            0.469
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 101437,
+              "meanChannelDelta": 0.2292,
+              "changedShare": 0.4633
+            },
+            "outside": {
+              "pixels": 135363,
+              "meanChannelDelta": 0.019,
+              "changedShare": 0.0352
+            }
+          }
+        },
+        {
+          "candidate": "rings-returning-pose-paths.png",
+          "condition": "paths",
+          "attachment": "rings-quiet-paint-board.png",
+          "sha256": "4cc2d0b0fe570ee1c70b44b27839b4f8a139471e3cd30f9225782832fe55cc16",
+          "inputSha256": "d9e905d734ee685ed06d71ea433edae08e250a1c5af012abb682564de3991f19",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "edgeWhite": {
+            "left trim where boot turns": 0.4467,
+            "paper between both lower bends": 0.5727,
+            "pale right heel": 0.3447,
+            "pale crown paint": 0.1197
+          },
+          "editRegion": [
+            0,
+            0.531,
+            0.91,
+            0.469
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 101437,
+              "meanChannelDelta": 0.2015,
+              "changedShare": 0.4045
+            },
+            "outside": {
+              "pixels": 135363,
+              "meanChannelDelta": 0.0123,
+              "changedShare": 0.0203
+            }
+          }
+        },
+        {
+          "candidate": "rings-returning-pose-planes.png",
+          "condition": "planes",
+          "attachment": "rings-quiet-paint-board.png",
+          "sha256": "ce83393c8a204438eeb0825ed369bbff8ea8f1ef1ae98cb76a55faa4dbe9f562",
+          "inputSha256": "d9e905d734ee685ed06d71ea433edae08e250a1c5af012abb682564de3991f19",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "edgeWhite": {
+            "left trim where boot turns": 0.1409,
+            "paper between both lower bends": 0.2242,
+            "pale right heel": 0.1388,
+            "pale crown paint": 0.1174
+          },
+          "editRegion": [
+            0,
+            0.531,
+            0.91,
+            0.469
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 101437,
+              "meanChannelDelta": 0.2063,
+              "changedShare": 0.4174
+            },
+            "outside": {
+              "pixels": 135363,
+              "meanChannelDelta": 0.0143,
+              "changedShare": 0.0323
+            }
+          }
+        },
+        {
+          "candidate": "rings-returning-pose-lower-left.png",
+          "condition": "lower left boot and open hem",
+          "attachment": "rings-returning-pose-text.png",
+          "sha256": "b84dc53eb6df51d9dfb6c83842d8783f9b3da5392d01fcbad2645b97de54fcb4",
+          "inputSha256": "df02f27255a0ab1e0b45f819436edafb9d19bd3f605eac4874b20049378f1de3",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "edgeWhite": {
+            "left trim where boot turns": 0.2191,
+            "paper between both lower bends": 0.2578,
+            "pale right heel": 0.4418,
+            "pale crown paint": 0.1208
+          },
+          "editRegion": [
+            0,
+            0.441,
+            0.39,
+            0.542
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 50460,
+              "meanChannelDelta": 0.0677,
+              "changedShare": 0.1436
+            },
+            "outside": {
+              "pixels": 186340,
+              "meanChannelDelta": 0.0099,
+              "changedShare": 0.0164
+            }
+          }
+        },
+        {
+          "candidate": "rings-returning-pose-crown-planes.png",
+          "condition": "opaque crown paint planes",
+          "attachment": "rings-returning-pose-text.png",
+          "sha256": "bea488a2d0a1bb9d0fd17955a56fb37ba412c7148b80f2e3e3fde72da9b2ecba",
+          "inputSha256": "df02f27255a0ab1e0b45f819436edafb9d19bd3f605eac4874b20049378f1de3",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "edgeWhite": {
+            "left trim where boot turns": 0.1856,
+            "paper between both lower bends": 0.2549,
+            "pale right heel": 0.4416,
+            "pale crown paint": 0.2107
+          },
+          "editRegion": [
+            0.242,
+            0.241,
+            0.519,
+            0.203
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 25283,
+              "meanChannelDelta": 0.0604,
+              "changedShare": 0.3286
+            },
+            "outside": {
+              "pixels": 211517,
+              "meanChannelDelta": 0.0086,
+              "changedShare": 0.0088
+            }
+          }
+        }
+      ]
+    }
+  }
+}

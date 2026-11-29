@@ -25,6 +25,12 @@ Use a few separate polygons for the wrist, palm, leading fingers and any curled 
 
 Compile the control with `--without-reference` and compare both outputs. A guide helped the two-direction glove by showing which tips protrude and which knuckles overlap. Prose gave a more natural oblique palm and unequal finger bends in other tests. Check the returned aspect ratio first. If it changed materially, assess the cover framing visually before trying a pixel comparison.
 
+## Two bent limbs at the page edge
+
+Describe each complete route from hip to knee to heel in `change`. Give each knee a distinct height and direction. State which parts cross the trim, where the returning shin reappears, and where a narrow strip of background separates the forms. When retouching a printed cover, add the face, upper pose, type, and existing overlaps to `preserve`.
+
+Use two open paths to show the routes through the joints. Use filled shapes when the model needs the width of a boot or the overlap order of a hem and thigh. Keep the complete pose instructions in the text-only control. In a matched airborne-cover test, all three approaches restored both legs. The text-only version had the most consistent illustration finish, while the filled guide placed a pale returning heel closer to its intended location. Check whether each bend can be traced at thumbnail size, then inspect the heel, knee crease and hem contact at full size.
+
 ## Placement proofs for cover type
 
 Use a proof when oversized type needs to crop or interleave with a subject, or when credits must move onto a painted surface. Put the text in two or three distinct regions and show just the nearby art shape that controls occlusion. Use `z` to place type behind hair or in front of cloth. Give the exact wording, desired font weight and where the foreground interrupts the letters in the edit draft. The proof font is a placeholder.
