@@ -1,0 +1,44 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Transfer blue and amber hard-surface paint onto the existing narrow FLARE issue 10 cover while preserving the original sword diagonal.",
+  "focal": "A pale sword bevel and dark spine above clearly separated blue, pale and warm plate faces.",
+  "decisions": {
+    "moment": "The same adult swordswoman leans forward. Keep her controlled expression, pose and both blade silhouettes where they are.",
+    "values": "Separate individual lower faces into slate, medium blue-violet and pale ice-blue, with deep accents at the existing joins. Keep the pale right face, white gaps, sword bevel and dark band.",
+    "light": "Give each large face a short cool reflection and one narrow edge light. Use an amber turn beside the central overlap. Preserve the original steel paint.",
+    "space": "Keep the existing 954 by 1648 tall print trim, width 106 parts by height 183 parts. Repaint inside the lower armor panels. Keep their outlines, red and cyan marks, white gaps, exact sword planes and entire upper figure.",
+    "color": "Indigo, blue-gray and middle periwinkle, ice-blue and pale white on the outer-right panel, and one dull amber facing. Preserve original pink, red and steel beyond the edit.",
+    "material": "Show rigid pieces with a few tapered ink starts at existing contacts. Give each an opaque face, narrow bevel, and localized paint transitions.",
+    "finish": "Return the complete edge-to-edge jacket. Keep masthead layered under the head, exact Japanese heading and credits, volume 10 and publisher imprint. Maintain the original sword's dark-to-pale separation."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/blade-spine-long-dark.png",
+      "use": "The narrow original drawing supplies the exact paper, figure, lettering and all geometry."
+    },
+    {
+      "id": "detail-paint",
+      "role": "finish",
+      "file": "../reference-inputs/blade-finish-reference-detail.png",
+      "use": "Top left shows deeper blue armor families, top right shows the pale outer plate, and lower left shows a small warm facing with blue. The grayscale crop shows short contact ink. Follow paint and seams. The first image supplies exact pose, shape, blades, lettering and position."
+    },
+    {
+      "id": "mixed-paint",
+      "role": "finish",
+      "file": "../reference-inputs/blade-finish-reference-mixed.png",
+      "use": "Top left shows deeper blue armor families, top right shows the pale outer plate, and lower left shows a small warm facing with blue. The grayscale crop shows short contact ink. Follow paint and seams. The first image supplies exact pose, shape, blades, lettering and position."
+    }
+  ],
+  "change": [
+    "Repaint existing armor faces into separated blue and pale value groups with a small warm facing."
+  ],
+  "preserve": [
+    "Tall trim, both blades and their paint, upper figure, all plate contours and original marks, lettering and white space."
+  ]
+}

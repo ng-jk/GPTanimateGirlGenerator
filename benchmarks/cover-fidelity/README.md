@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **83.6/100** for style, with a range of **77–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **83.5/100** for style, with a range of **78–87/100**. Illustration scores range from 90 to 93 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -427,6 +427,16 @@ The two matched reference boards for each cover share four source rectangles and
 Profile Runner's full-detail board edit beat the previous cover 81 to 74 and 80 to 75. Reviewers preferred the muted hair and broader teal sleeve light. The paper ratio widened by another 3.54%, and the book hardware still reads more polished than the reference. The mixed-board version scored 78 in the first comparison and held the previous ratio within 0.07%. The hair-only repaint won twice at 79. The full-detail edit reached 80 against its 79 when both appeared together.
 
 Steel Warden's full-detail board edit won 83 to 79 and 77 to 73. Its lower blue shapes read more clearly as plates, with too-even steel grain and a wider crop. The ratio widened by 7.38%. The mixed board tied the previous cover at 79 and scored 78 in the second comparison, one point above the full-detail board there. Both covers entered the shortlist with the lower of their two qualifying full-detail reviews. The ledger contains 400 full-cover studies and 516 blind rechecks. [Paired results](material-scale-boards-paired.json) · [Color, frame and drift measurements](material-scale-boards-measurements.json)
+
+## Paint transfer on narrow covers
+
+Each lane tested six GPT Image edits. Five used the earlier narrow cover as the first image. The sixth reframed the wider cover directly. The same tool built a full-detail finish board and one that samples color in the first three tiles. Both boards have identical decoded pixels in the grayscale ink tile. The detailed and sampled versions used identical compiled instructions. Each condition had one render. [Profile Runner draft](drafts/profile-finish-transfer.json) · [Steel Warden draft](drafts/blade-finish-transfer.json) · [Exact prompts and input order](narrow-finish-transfer-experiments.json)
+
+Nine of twelve renders returned the 954 × 1648 canvas exactly. All four short edits from narrow targets and both wide-to-tall reframes held that ratio. The compiled Profile Runner edit with the target alone widened by 7.38%. The two Steel Warden board-assisted edits widened by 7.27% and 7.38%. In aligned narrow-target edits, the sampled area outside the planned changes registered from 1.79% to 7.52% changed pixels. [Frame, color and drift measurements](narrow-finish-transfer-measurements.json)
+
+Profile Runner's direct reframe preserved the right-edge book crop and restored the lower glove and tall trim. It won 78 to 76 and 79 to 77. A narrower paint transfer with the wide cover attached changed the sleeve tones but kept a white seam between the masthead and hair and left the book fully in frame. The selected reframe still has continuous sleeve sheen and more uniform hair lines. [Blind comparisons](narrow-finish-transfer-paired.json)
+
+Steel Warden's short paint transfer with the wider cover attached won 78 to 76, 74 to 73, and 80 to 76. It also led the sampled-board edit by one point in their shared review and matched the desired trim. Its rear hand still falls outside the page and its steel reflections are too uniform. The target-only compiled edit won its two style comparisons and scored 89 for illustration in one. The two selected replacements use the lower middle qualifying review for each. The ledger now contains 412 full-cover studies and 537 blind rechecks. [Blind comparisons](narrow-finish-transfer-paired.json)
 
 ## Run the benchmark
 
