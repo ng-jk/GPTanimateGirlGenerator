@@ -1,0 +1,159 @@
+{
+  "method": "Produce a portrait-only retouch from a generated target crop and the original-cover mark board for each lane. Compile three full-cover retouches from one common draft per lane: target alone, target with the reference mark board, and target with the prepared portrait insert. The shared full-cover prompt changes only in the optional attachment sentence. One render per condition.",
+  "origin": "generated-retouch",
+  "lanes": {
+    "profile": {
+      "reference": "ref-15",
+      "anchor": "profile-fresh-paint-board.png",
+      "priorShortlist": "profile-wide-finish-reframe.png",
+      "draft": "drafts/profile-portrait-marks.json",
+      "board": "boards/profile-portrait-mark-studies.json",
+      "crop": [
+        0.565,
+        0.064,
+        0.413,
+        0.222
+      ],
+      "preparation": {
+        "candidate": "profile-portrait-isolated.png",
+        "attachments": [
+          "profile-fresh-paint-board-region.png",
+          "profile-portrait-mark-studies.png"
+        ],
+        "prompt": "Retouch only facial marks and nearby painted hair contours in Image 1, the close crop of existing adult original artwork. Simplify the existing silver-blue cartographer's portrait with spare graphic manga ink and quiet face paint. Make the green-gray eye group read through a tapered dark upper lid with two or three deliberate lashes and one clear iris reflection, using the existing eye shape and glance. Keep the brow quiet. Use a single short rose mark at the nose and a compact lip mark with the same slight opening. Flatten the diffuse nose bridge and cheek shading into a pale contiguous ivory-pink area and one light broken pink transition below the eye. Replace tiny hair filaments at the cheek with the existing two or three silver-blue lock masses drawn with clear tapered contours. Keep the individual features and adult identity intact. Image 2 is a detail board for graphic ink economy, groups of locks and the pale face wash. Follow only Image 1 for the portrait, face geometry, scale, gaze, existing hairstyle, palette, expression, crop and letterforms. Preserve every outer-edge contact and any cape, uniform, background, typography, hat and jewelry. Return the complete close crop with the existing crop proportions and highly legible printed manga paint."
+      },
+      "conditions": [
+        {
+          "candidate": "profile-portrait-direct.png",
+          "condition": "direct",
+          "withoutReferences": [
+            "marks",
+            "detail"
+          ],
+          "attachments": [
+            "profile-fresh-paint-board.png"
+          ],
+          "prompt": "Retouch only the face ink and nearby hair boundaries in the existing full printed adult cartographer cover. Return the entire 954 by 1648 full-bleed jacket.\n\nUse a 954 × 1648 design canvas (width × height).\n\nFocal read: Keep the existing portrait gaze and page typography contacts.\n\nMoment and subject: Keep the existing original adult cartographer's over-shoulder glance, slight lip opening and tilted face.\n\nValue structure: Group the cheek and nose in a broad luminous ivory-pink field. Preserve a small blush transition and detached light where needed, without building up airbrushed volume.\n\nLight and falloff: Use a small eye reflection and restrained nose blush, with existing light direction. Keep an existing light plane on each major lock of hair.\n\nFraming and depth: The edit is in the portrait from 56.5% to 97.8% of width and 6.4% to 28.6% of height. Match the existing face proportions and title overlap point for point. Keep every full cover edge and all existing negative space.\n\nColor roles: Keep the existing silver-blue, green-gray and pale pink. Preserve all cover colors outside the small portrait.\n\nSurface behavior: Keep subtle tonal transitions inside the skin fields and soft variation inside larger hair locks. Use a dark tapered lid and crisp lip crest. Preserve current eyelashes, gaze, mouth shape and hair outline and group rather than multiply the small lines.\n\nDrawing and finish: Use a few bends of fine black ink on each eyelid and an economical lip mark, with quieter thin linework at ear and side locks. Blend local changes cleanly into existing contours.\n\nImage inputs in attachment order:\nImage 1 (target): The original generated cover is the sole page authority for exact character, crop, letterforms, pose, composition, geometry, paint outside the face and hair, and 954 by 1648 full cover output.\n\nChange only these elements:\n- Reduce the lashes to a few clean tapered visible marks on a dark lid. Keep the visible eye opening, reflection and glance.\n- Use a compact rose nose mark and a clean dark line at the small existing lip opening.\n- Unify skin into a large pale plane and one soft blush transition. Consolidate a few adjacent fine hair filaments into existing lock groups with tapered internal boundaries.\n\nPreserve these elements:\n- Exact composition, pose, page size, bleed, facial geometry, title and every lettering position.\n- Same original adult identity, eyebrow placement, iris direction, mouth shape, scalp and hair silhouette, jewelry and garment.\n- All cape, uniform, glove, prop, hand, badge and background artwork outside the head.\n\nKeep the image free of a crop border, new lettering, an overly flat poster treatment, beauty retouching glare, exaggerated eyelashes, changes outside the head."
+        },
+        {
+          "candidate": "profile-portrait-board.png",
+          "condition": "board",
+          "withoutReferences": [
+            "detail"
+          ],
+          "attachments": [
+            "profile-fresh-paint-board.png",
+            "profile-portrait-mark-studies.png"
+          ],
+          "prompt": "Retouch only the face ink and nearby hair boundaries in the existing full printed adult cartographer cover. Return the entire 954 by 1648 full-bleed jacket.\n\nUse a 954 × 1648 design canvas (width × height).\n\nFocal read: Keep the existing portrait gaze and page typography contacts.\n\nMoment and subject: Keep the existing original adult cartographer's over-shoulder glance, slight lip opening and tilted face.\n\nValue structure: Group the cheek and nose in a broad luminous ivory-pink field. Preserve a small blush transition and detached light where needed, without building up airbrushed volume.\n\nLight and falloff: Use a small eye reflection and restrained nose blush, with existing light direction. Keep an existing light plane on each major lock of hair.\n\nFraming and depth: The edit is in the portrait from 56.5% to 97.8% of width and 6.4% to 28.6% of height. Match the existing face proportions and title overlap point for point. Keep every full cover edge and all existing negative space.\n\nColor roles: Keep the existing silver-blue, green-gray and pale pink. Preserve all cover colors outside the small portrait.\n\nSurface behavior: Keep subtle tonal transitions inside the skin fields and soft variation inside larger hair locks. Use a dark tapered lid and crisp lip crest. Preserve current eyelashes, gaze, mouth shape and hair outline and group rather than multiply the small lines.\n\nDrawing and finish: Use a few bends of fine black ink on each eyelid and an economical lip mark, with quieter thin linework at ear and side locks. Blend local changes cleanly into existing contours.\n\nImage inputs in attachment order:\nImage 1 (target): The original generated cover is the sole page authority for exact character, crop, letterforms, pose, composition, geometry, paint outside the face and hair, and 954 by 1648 full cover output.\nImage 2 (finish): Read the grayscale samples for upper eyelid, mouth and cheek-lock marks in row order, and the sampled color tile for a quiet pale wash. Limit the reference to mark weight and grouping. Keep the shapes, identity, colors and expression from Image 1.\n\nChange only these elements:\n- Reduce the lashes to a few clean tapered visible marks on a dark lid. Keep the visible eye opening, reflection and glance.\n- Use a compact rose nose mark and a clean dark line at the small existing lip opening.\n- Unify skin into a large pale plane and one soft blush transition. Consolidate a few adjacent fine hair filaments into existing lock groups with tapered internal boundaries.\n\nPreserve these elements:\n- Exact composition, pose, page size, bleed, facial geometry, title and every lettering position.\n- Same original adult identity, eyebrow placement, iris direction, mouth shape, scalp and hair silhouette, jewelry and garment.\n- All cape, uniform, glove, prop, hand, badge and background artwork outside the head.\n\nKeep the image free of a crop border, new lettering, an overly flat poster treatment, beauty retouching glare, exaggerated eyelashes, changes outside the head."
+        },
+        {
+          "candidate": "profile-portrait-insert.png",
+          "condition": "insert",
+          "withoutReferences": [
+            "marks"
+          ],
+          "attachments": [
+            "profile-fresh-paint-board.png",
+            "profile-portrait-isolated.png"
+          ],
+          "prompt": "Retouch only the face ink and nearby hair boundaries in the existing full printed adult cartographer cover. Return the entire 954 by 1648 full-bleed jacket.\n\nUse a 954 × 1648 design canvas (width × height).\n\nFocal read: Keep the existing portrait gaze and page typography contacts.\n\nMoment and subject: Keep the existing original adult cartographer's over-shoulder glance, slight lip opening and tilted face.\n\nValue structure: Group the cheek and nose in a broad luminous ivory-pink field. Preserve a small blush transition and detached light where needed, without building up airbrushed volume.\n\nLight and falloff: Use a small eye reflection and restrained nose blush, with existing light direction. Keep an existing light plane on each major lock of hair.\n\nFraming and depth: The edit is in the portrait from 56.5% to 97.8% of width and 6.4% to 28.6% of height. Match the existing face proportions and title overlap point for point. Keep every full cover edge and all existing negative space.\n\nColor roles: Keep the existing silver-blue, green-gray and pale pink. Preserve all cover colors outside the small portrait.\n\nSurface behavior: Keep subtle tonal transitions inside the skin fields and soft variation inside larger hair locks. Use a dark tapered lid and crisp lip crest. Preserve current eyelashes, gaze, mouth shape and hair outline and group rather than multiply the small lines.\n\nDrawing and finish: Use a few bends of fine black ink on each eyelid and an economical lip mark, with quieter thin linework at ear and side locks. Blend local changes cleanly into existing contours.\n\nImage inputs in attachment order:\nImage 1 (target): The original generated cover is the sole page authority for exact character, crop, letterforms, pose, composition, geometry, paint outside the face and hair, and 954 by 1648 full cover output.\nImage 2 (insert): The prepared portrait crop corresponds to from 56.5% to 97.8% of width and 6.4% to 28.6% of height. Transfer the graphic eyelid and lip marks, flatter pale face paint and grouped internal hair contours from this inset. Use existing outer geometry, letter edges, jewelry and internal soft value transitions from Image 1.\n\nChange only these elements:\n- Reduce the lashes to a few clean tapered visible marks on a dark lid. Keep the visible eye opening, reflection and glance.\n- Use a compact rose nose mark and a clean dark line at the small existing lip opening.\n- Unify skin into a large pale plane and one soft blush transition. Consolidate a few adjacent fine hair filaments into existing lock groups with tapered internal boundaries.\n\nPreserve these elements:\n- Exact composition, pose, page size, bleed, facial geometry, title and every lettering position.\n- Same original adult identity, eyebrow placement, iris direction, mouth shape, scalp and hair silhouette, jewelry and garment.\n- All cape, uniform, glove, prop, hand, badge and background artwork outside the head.\n\nKeep the image free of a crop border, new lettering, an overly flat poster treatment, beauty retouching glare, exaggerated eyelashes, changes outside the head."
+        },
+        {
+          "candidate": "profile-portrait-short.png",
+          "condition": "short text only",
+          "attachments": [
+            "profile-fresh-paint-board.png"
+          ],
+          "prompt": "Edit this exact full-bleed printed manga cover. Keep the same tall width 106 parts by height 183 parts, all four trim edges and the same crop contacts. Change only the portrait's paint and internal contours. Simplify the existing silver-blue cartographer's portrait with spare graphic manga ink and quiet face paint. Make the green-gray eye group read through a tapered dark upper lid with two or three deliberate lashes and one clear iris reflection, using the existing eye shape and glance. Keep the brow quiet. Use a single short rose mark at the nose and a compact lip mark with the existing slight opening. Flatten the diffuse nose bridge and cheek shading into a pale contiguous ivory-pink area and one light broken pink transition below the eye. Replace tiny hair filaments at the cheek with the existing two or three silver-blue lock masses drawn with clear tapered contours. Keep the individual features and adult identity intact. Keep the current face shape, eye and mouth position, hair outline, pose, composition, letter placement, palette and all remaining paint. Return the entire single tall page at the same proportions and crop, with no surround."
+        },
+        {
+          "candidate": "profile-portrait-short-insert.png",
+          "condition": "short with insert",
+          "attachments": [
+            "profile-fresh-paint-board.png",
+            "profile-portrait-isolated.png"
+          ],
+          "prompt": "Edit this exact full-bleed printed manga cover. Keep the same tall width 106 parts by height 183 parts, all four trim edges and the same crop contacts. Change only the portrait's paint and internal contours. Simplify the existing silver-blue cartographer's portrait with spare graphic manga ink and quiet face paint. Make the green-gray eye group read through a tapered dark upper lid with two or three deliberate lashes and one clear iris reflection, using the existing eye shape and glance. Keep the brow quiet. Use a single short rose mark at the nose and a compact lip mark with the existing slight opening. Flatten the diffuse nose bridge and cheek shading into a pale contiguous ivory-pink area and one light broken pink transition below the eye. Replace tiny hair filaments at the cheek with the existing two or three silver-blue lock masses drawn with clear tapered contours. Keep the individual features and adult identity intact. Keep the current face shape, eye and mouth position, hair outline, pose, composition, letter placement, palette and all remaining paint. Return the entire single tall page at the same proportions and crop, with no surround. The second image is a close crop of this same generated face with simpler marks. Use its eyelid, mouth and internal hair grouping in the existing face only. Use the full cover for current position and framing, and maintain light gradual shading inside the pale face planes."
+        }
+      ]
+    },
+    "throne": {
+      "reference": "ref-14",
+      "anchor": "throne-knee-frame-text.png",
+      "priorShortlist": "throne-print-ivory-stack.png",
+      "draft": "drafts/throne-portrait-marks.json",
+      "board": "boards/throne-portrait-mark-studies.json",
+      "crop": [
+        0.303,
+        0.104,
+        0.414,
+        0.237
+      ],
+      "preparation": {
+        "candidate": "throne-portrait-isolated.png",
+        "attachments": [
+          "throne-knee-frame-text-region.png",
+          "throne-portrait-mark-studies.png"
+        ],
+        "prompt": "Retouch only facial marks and nearby painted hair contours in Image 1, the close crop of existing adult original artwork. Simplify the existing aubergine-haired regent's portrait with spare graphic manga ink and quiet face paint. Keep the confident lifted gaze and the existing width and openness of both eyes. Give each upper eyelid one clear tapered ink silhouette, then two or three visible lash marks and a small iris light. Reduce the nose to one compact pale coral mark. Restate the existing slightly parted mouth with one crisp dark middle shape, a narrow pale edge and a short under-lip ink accent. Keep the cheeks in two broad ivory-pink planes with one soft blush transition. Group small side filaments into the existing broad dark locks with a few sharp tapered boundaries. Keep the exact existing adult identity, part line and red ornament. Image 2 is a detail board for graphic ink economy, groups of locks and the pale face wash. Follow only Image 1 for the portrait, face geometry, scale, gaze, existing hairstyle, palette, expression, crop and letterforms. Preserve every outer-edge contact and any cape, uniform, background, typography, hat and jewelry. Return the complete close crop with the existing crop proportions and highly legible printed manga paint."
+      },
+      "conditions": [
+        {
+          "candidate": "throne-portrait-direct.png",
+          "condition": "direct",
+          "withoutReferences": [
+            "marks",
+            "detail"
+          ],
+          "attachments": [
+            "throne-knee-frame-text.png"
+          ],
+          "prompt": "Retouch only the face ink and nearby hair boundaries in the existing full printed adult regent cover. Return the entire 954 by 1648 full-bleed jacket.\n\nUse a 954 × 1648 design canvas (width × height).\n\nFocal read: Keep the existing portrait gaze and page typography contacts.\n\nMoment and subject: Keep the existing original adult regent's lifted stare, slightly open lips and steady upward chin.\n\nValue structure: Group the cheek and nose in a broad luminous ivory-pink field. Preserve a small blush transition and detached light where needed, without building up airbrushed volume.\n\nLight and falloff: Use a small eye reflection and restrained nose blush, with existing light direction. Keep an existing light plane on each major lock of hair.\n\nFraming and depth: The edit is in the portrait from 30.3% to 71.7% of width and 10.4% to 34.1% of height. Match the existing face proportions and title overlap point for point. Keep every full cover edge and all existing negative space.\n\nColor roles: Keep the existing aubergine, green-gray, coral and pale pink, and preserve all colors outside the small portrait.\n\nSurface behavior: Keep subtle tonal transitions inside the skin fields and soft variation inside larger hair locks. Use a dark tapered lid and crisp lip crest. Preserve current eyelashes, gaze, mouth shape and hair outline and group rather than multiply the small lines.\n\nDrawing and finish: Use a few bends of fine black ink on each eyelid and an economical lip mark, with quieter thin linework at ear and side locks. Blend local changes cleanly into existing contours.\n\nImage inputs in attachment order:\nImage 1 (target): The original generated cover is the sole page authority for exact character, crop, letterforms, pose, composition, geometry, paint outside the face and hair, and 954 by 1648 full cover output.\n\nChange only these elements:\n- Set each eye with one tapered upper lid and a few clear lashes. Keep existing spacing, tilt, irises and stare.\n- Use a compact rose nose mark and a clean dark line at the small existing lip opening.\n- Unify skin into a large pale plane and one soft blush transition. Consolidate a few adjacent fine hair filaments into existing lock groups with tapered internal boundaries.\n\nPreserve these elements:\n- Exact composition, pose, page size, bleed, facial geometry, title and every lettering position.\n- Same original adult identity, eyebrow placement, iris direction, mouth shape, scalp and hair silhouette, jewelry and garment.\n- All cape, uniform, glove, prop, hand, badge and background artwork outside the head.\n\nKeep the image free of a crop border, new lettering, an overly flat poster treatment, beauty retouching glare, exaggerated eyelashes, changes outside the head."
+        },
+        {
+          "candidate": "throne-portrait-board.png",
+          "condition": "board",
+          "withoutReferences": [
+            "detail"
+          ],
+          "attachments": [
+            "throne-knee-frame-text.png",
+            "throne-portrait-mark-studies.png"
+          ],
+          "prompt": "Retouch only the face ink and nearby hair boundaries in the existing full printed adult regent cover. Return the entire 954 by 1648 full-bleed jacket.\n\nUse a 954 × 1648 design canvas (width × height).\n\nFocal read: Keep the existing portrait gaze and page typography contacts.\n\nMoment and subject: Keep the existing original adult regent's lifted stare, slightly open lips and steady upward chin.\n\nValue structure: Group the cheek and nose in a broad luminous ivory-pink field. Preserve a small blush transition and detached light where needed, without building up airbrushed volume.\n\nLight and falloff: Use a small eye reflection and restrained nose blush, with existing light direction. Keep an existing light plane on each major lock of hair.\n\nFraming and depth: The edit is in the portrait from 30.3% to 71.7% of width and 10.4% to 34.1% of height. Match the existing face proportions and title overlap point for point. Keep every full cover edge and all existing negative space.\n\nColor roles: Keep the existing aubergine, green-gray, coral and pale pink, and preserve all colors outside the small portrait.\n\nSurface behavior: Keep subtle tonal transitions inside the skin fields and soft variation inside larger hair locks. Use a dark tapered lid and crisp lip crest. Preserve current eyelashes, gaze, mouth shape and hair outline and group rather than multiply the small lines.\n\nDrawing and finish: Use a few bends of fine black ink on each eyelid and an economical lip mark, with quieter thin linework at ear and side locks. Blend local changes cleanly into existing contours.\n\nImage inputs in attachment order:\nImage 1 (target): The original generated cover is the sole page authority for exact character, crop, letterforms, pose, composition, geometry, paint outside the face and hair, and 954 by 1648 full cover output.\nImage 2 (finish): Read the grayscale samples for upper eyelid, mouth and cheek-lock marks in row order, and the sampled color tile for a quiet pale wash. Limit the reference to mark weight and grouping. Keep the shapes, identity, colors and expression from Image 1.\n\nChange only these elements:\n- Set each eye with one tapered upper lid and a few clear lashes. Keep existing spacing, tilt, irises and stare.\n- Use a compact rose nose mark and a clean dark line at the small existing lip opening.\n- Unify skin into a large pale plane and one soft blush transition. Consolidate a few adjacent fine hair filaments into existing lock groups with tapered internal boundaries.\n\nPreserve these elements:\n- Exact composition, pose, page size, bleed, facial geometry, title and every lettering position.\n- Same original adult identity, eyebrow placement, iris direction, mouth shape, scalp and hair silhouette, jewelry and garment.\n- All cape, uniform, glove, prop, hand, badge and background artwork outside the head.\n\nKeep the image free of a crop border, new lettering, an overly flat poster treatment, beauty retouching glare, exaggerated eyelashes, changes outside the head."
+        },
+        {
+          "candidate": "throne-portrait-insert.png",
+          "condition": "insert",
+          "withoutReferences": [
+            "marks"
+          ],
+          "attachments": [
+            "throne-knee-frame-text.png",
+            "throne-portrait-isolated.png"
+          ],
+          "prompt": "Retouch only the face ink and nearby hair boundaries in the existing full printed adult regent cover. Return the entire 954 by 1648 full-bleed jacket.\n\nUse a 954 × 1648 design canvas (width × height).\n\nFocal read: Keep the existing portrait gaze and page typography contacts.\n\nMoment and subject: Keep the existing original adult regent's lifted stare, slightly open lips and steady upward chin.\n\nValue structure: Group the cheek and nose in a broad luminous ivory-pink field. Preserve a small blush transition and detached light where needed, without building up airbrushed volume.\n\nLight and falloff: Use a small eye reflection and restrained nose blush, with existing light direction. Keep an existing light plane on each major lock of hair.\n\nFraming and depth: The edit is in the portrait from 30.3% to 71.7% of width and 10.4% to 34.1% of height. Match the existing face proportions and title overlap point for point. Keep every full cover edge and all existing negative space.\n\nColor roles: Keep the existing aubergine, green-gray, coral and pale pink, and preserve all colors outside the small portrait.\n\nSurface behavior: Keep subtle tonal transitions inside the skin fields and soft variation inside larger hair locks. Use a dark tapered lid and crisp lip crest. Preserve current eyelashes, gaze, mouth shape and hair outline and group rather than multiply the small lines.\n\nDrawing and finish: Use a few bends of fine black ink on each eyelid and an economical lip mark, with quieter thin linework at ear and side locks. Blend local changes cleanly into existing contours.\n\nImage inputs in attachment order:\nImage 1 (target): The original generated cover is the sole page authority for exact character, crop, letterforms, pose, composition, geometry, paint outside the face and hair, and 954 by 1648 full cover output.\nImage 2 (insert): The prepared portrait crop corresponds to from 30.3% to 71.7% of width and 10.4% to 34.1% of height. Transfer the graphic eyelid and lip marks, flatter pale face paint and grouped internal hair contours from this inset. Use existing outer geometry, letter edges, jewelry and internal soft value transitions from Image 1.\n\nChange only these elements:\n- Set each eye with one tapered upper lid and a few clear lashes. Keep existing spacing, tilt, irises and stare.\n- Use a compact rose nose mark and a clean dark line at the small existing lip opening.\n- Unify skin into a large pale plane and one soft blush transition. Consolidate a few adjacent fine hair filaments into existing lock groups with tapered internal boundaries.\n\nPreserve these elements:\n- Exact composition, pose, page size, bleed, facial geometry, title and every lettering position.\n- Same original adult identity, eyebrow placement, iris direction, mouth shape, scalp and hair silhouette, jewelry and garment.\n- All cape, uniform, glove, prop, hand, badge and background artwork outside the head.\n\nKeep the image free of a crop border, new lettering, an overly flat poster treatment, beauty retouching glare, exaggerated eyelashes, changes outside the head."
+        },
+        {
+          "candidate": "throne-portrait-short.png",
+          "condition": "short text only",
+          "attachments": [
+            "throne-knee-frame-text.png"
+          ],
+          "prompt": "Edit this exact full-bleed printed manga cover. Keep the same tall width 106 parts by height 183 parts, all four trim edges and the same crop contacts. Change only the portrait's paint and internal contours. Simplify the existing aubergine-haired regent's portrait with spare graphic manga ink and quiet face paint. Keep the confident lifted gaze and the existing width and openness of both eyes. Give each upper eyelid one clear tapered ink silhouette, then two or three visible lash marks and a small iris light. Reduce the nose to one compact pale coral mark. Restate the existing slightly parted mouth with one crisp dark middle shape, a narrow pale edge and a short under-lip ink accent. Keep the cheeks in two broad ivory-pink planes with one soft blush transition. Group small side filaments into the existing broad dark locks with a few sharp tapered boundaries. Keep the exact existing adult identity, part line and red ornament. Keep the current face shape, eye and mouth position, hair outline, pose, composition, letter placement, palette and all remaining paint. Return the entire single tall page at the same proportions and crop, with no surround."
+        },
+        {
+          "candidate": "throne-portrait-short-insert.png",
+          "condition": "short with insert",
+          "attachments": [
+            "throne-knee-frame-text.png",
+            "throne-portrait-isolated.png"
+          ],
+          "prompt": "Edit this exact full-bleed printed manga cover. Keep the same tall width 106 parts by height 183 parts, all four trim edges and the same crop contacts. Change only the portrait's paint and internal contours. Simplify the existing aubergine-haired regent's portrait with spare graphic manga ink and quiet face paint. Keep the confident lifted gaze and the existing width and openness of both eyes. Give each upper eyelid one clear tapered ink silhouette, then two or three visible lash marks and a small iris light. Reduce the nose to one compact pale coral mark. Restate the existing slightly parted mouth with one crisp dark middle shape, a narrow pale edge and a short under-lip ink accent. Keep the cheeks in two broad ivory-pink planes with one soft blush transition. Group small side filaments into the existing broad dark locks with a few sharp tapered boundaries. Keep the exact existing adult identity, part line and red ornament. Keep the current face shape, eye and mouth position, hair outline, pose, composition, letter placement, palette and all remaining paint. Return the entire single tall page at the same proportions and crop, with no surround. The second image is a close crop of this same generated face with simpler marks. Use its eyelid, mouth and internal hair grouping in the existing face only. Use the full cover for current position and framing, and maintain light gradual shading inside the pale face planes."
+        }
+      ]
+    }
+  },
+  "followupMethod": "Re-run each generated target with a shorter hand-written prompt, with and without the prepared crop. Both short conditions request a 106:183 trim. Short and compiled prompts have different wordings, so this comparison does not isolate length from emphasis or how dimensions are stated."
+}

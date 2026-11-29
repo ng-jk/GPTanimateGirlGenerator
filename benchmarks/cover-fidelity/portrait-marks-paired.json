@@ -1,0 +1,1520 @@
+{
+  "profile": {
+    "againstCompiledText": {
+      "anchor": "profile-portrait-direct.png",
+      "references": [
+        "ref-15"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, portrait profile matched"
+      ],
+      "comparisons": [
+        {
+          "candidate": "profile-portrait-insert.png",
+          "reviewed": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 77,
+            "median": 77,
+            "maximum": 77
+          },
+          "pairedStyleDifference": {
+            "minimum": 6,
+            "median": 6,
+            "maximum": 6
+          },
+          "quality": {
+            "minimum": 95,
+            "median": 95,
+            "maximum": 95
+          },
+          "type": {
+            "minimum": 95,
+            "median": 95,
+            "maximum": 95
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, portrait profile matched",
+              "anchorStyle": 71,
+              "style": 77,
+              "quality": 95,
+              "type": 95
+            }
+          ]
+        },
+        {
+          "candidate": "profile-portrait-board.png",
+          "reviewed": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 70,
+            "median": 70,
+            "maximum": 70
+          },
+          "pairedStyleDifference": {
+            "minimum": -1,
+            "median": -1,
+            "maximum": -1
+          },
+          "quality": {
+            "minimum": 96,
+            "median": 96,
+            "maximum": 96
+          },
+          "type": {
+            "minimum": 94,
+            "median": 94,
+            "maximum": 94
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, portrait profile matched",
+              "anchorStyle": 71,
+              "style": 70,
+              "quality": 96,
+              "type": 94
+            }
+          ]
+        }
+      ]
+    },
+    "againstShortText": {
+      "anchor": "profile-portrait-short.png",
+      "references": [
+        "ref-15"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, portrait profile short match"
+      ],
+      "comparisons": [
+        {
+          "candidate": "profile-fresh-paint-board.png",
+          "reviewed": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 78,
+            "median": 78,
+            "maximum": 78
+          },
+          "pairedStyleDifference": {
+            "minimum": 3,
+            "median": 3,
+            "maximum": 3
+          },
+          "quality": {
+            "minimum": 93,
+            "median": 93,
+            "maximum": 93
+          },
+          "type": {
+            "minimum": 95,
+            "median": 95,
+            "maximum": 95
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, portrait profile short match",
+              "anchorStyle": 75,
+              "style": 78,
+              "quality": 93,
+              "type": 95
+            }
+          ]
+        },
+        {
+          "candidate": "profile-portrait-short-insert.png",
+          "reviewed": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 85,
+            "median": 85,
+            "maximum": 85
+          },
+          "pairedStyleDifference": {
+            "minimum": 10,
+            "median": 10,
+            "maximum": 10
+          },
+          "quality": {
+            "minimum": 95,
+            "median": 95,
+            "maximum": 95
+          },
+          "type": {
+            "minimum": 98,
+            "median": 98,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, portrait profile short match",
+              "anchorStyle": 75,
+              "style": 85,
+              "quality": 95,
+              "type": 98
+            }
+          ]
+        }
+      ]
+    },
+    "againstEditTarget": {
+      "anchor": "profile-fresh-paint-board.png",
+      "references": [
+        "ref-15"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, portrait profile short match",
+        "independent blind visual reviewer, portrait profile candidate check"
+      ],
+      "comparisons": [
+        {
+          "candidate": "profile-portrait-short-insert.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 82,
+            "median": 83.5,
+            "maximum": 85
+          },
+          "pairedStyleDifference": {
+            "minimum": 7,
+            "median": 7,
+            "maximum": 7
+          },
+          "quality": {
+            "minimum": 92,
+            "median": 93.5,
+            "maximum": 95
+          },
+          "type": {
+            "minimum": 98,
+            "median": 98,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, portrait profile short match",
+              "anchorStyle": 78,
+              "style": 85,
+              "quality": 95,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, portrait profile candidate check",
+              "anchorStyle": 75,
+              "style": 82,
+              "quality": 92,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "profile-portrait-short.png",
+          "reviewed": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 75,
+            "median": 75,
+            "maximum": 75
+          },
+          "pairedStyleDifference": {
+            "minimum": -3,
+            "median": -3,
+            "maximum": -3
+          },
+          "quality": {
+            "minimum": 83,
+            "median": 83,
+            "maximum": 83
+          },
+          "type": {
+            "minimum": 96,
+            "median": 96,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, portrait profile short match",
+              "anchorStyle": 78,
+              "style": 75,
+              "quality": 83,
+              "type": 96
+            }
+          ]
+        },
+        {
+          "candidate": "profile-wide-finish-reframe.png",
+          "reviewed": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 76,
+            "median": 76,
+            "maximum": 76
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 1,
+            "maximum": 1
+          },
+          "quality": {
+            "minimum": 94,
+            "median": 94,
+            "maximum": 94
+          },
+          "type": {
+            "minimum": 94,
+            "median": 94,
+            "maximum": 94
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, portrait profile candidate check",
+              "anchorStyle": 75,
+              "style": 76,
+              "quality": 94,
+              "type": 94
+            }
+          ]
+        }
+      ]
+    },
+    "againstPrior": {
+      "anchor": "profile-wide-finish-reframe.png",
+      "references": [
+        "ref-15"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, portrait profile candidate check",
+        "independent blind visual reviewer, portrait profile candidate repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "profile-portrait-short-insert.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 82,
+            "median": 84,
+            "maximum": 86
+          },
+          "pairedStyleDifference": {
+            "minimum": 6,
+            "median": 8,
+            "maximum": 10
+          },
+          "quality": {
+            "minimum": 92,
+            "median": 92.5,
+            "maximum": 93
+          },
+          "type": {
+            "minimum": 98,
+            "median": 98,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, portrait profile candidate check",
+              "anchorStyle": 76,
+              "style": 82,
+              "quality": 92,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, portrait profile candidate repeat",
+              "anchorStyle": 76,
+              "style": 86,
+              "quality": 93,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "profile-fresh-paint-board.png",
+          "reviewed": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 75,
+            "median": 75,
+            "maximum": 75
+          },
+          "pairedStyleDifference": {
+            "minimum": -1,
+            "median": -1,
+            "maximum": -1
+          },
+          "quality": {
+            "minimum": 91,
+            "median": 91,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 95,
+            "median": 95,
+            "maximum": 95
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, portrait profile candidate check",
+              "anchorStyle": 76,
+              "style": 75,
+              "quality": 91,
+              "type": 95
+            }
+          ]
+        },
+        {
+          "candidate": "profile-portrait-insert.png",
+          "reviewed": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 82,
+            "median": 82,
+            "maximum": 82
+          },
+          "pairedStyleDifference": {
+            "minimum": 6,
+            "median": 6,
+            "maximum": 6
+          },
+          "quality": {
+            "minimum": 94,
+            "median": 94,
+            "maximum": 94
+          },
+          "type": {
+            "minimum": 98,
+            "median": 98,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, portrait profile candidate repeat",
+              "anchorStyle": 76,
+              "style": 82,
+              "quality": 94,
+              "type": 98
+            }
+          ]
+        }
+      ]
+    },
+    "reviews": {
+      "profile-matched": [
+        {
+          "candidate": "profile-portrait-insert.png",
+          "origin": "generated-retouch",
+          "variant": "portrait marks, insert",
+          "references": [
+            "ref-15"
+          ],
+          "reviewer": "independent blind visual reviewer, portrait profile matched",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "The relatively tight right crop, compact figure and edge-reaching footer rule come closest."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "More distinct pale face planes, with a long pink band below the jaw."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "The upper lid and broken mouth marks read clearly but the dark wing and lip shading are stronger."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Grouped crown highlights are still narrow and repeated; cyan sheen and book grain remain."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Oversized black and red title and publisher rule match the hierarchy, with looser source contacts."
+            }
+          },
+          "quality": {
+            "score": 95,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Replace the long jaw band with localized collar and hair contact shadows over a near-white cheek.",
+          "sha256": "54c1c2e63aa61e0feba8c625359473010055820d213021b62ea2f2fb1ee27f42"
+        },
+        {
+          "candidate": "profile-portrait-board.png",
+          "origin": "generated-retouch",
+          "variant": "portrait marks, board",
+          "references": [
+            "ref-15"
+          ],
+          "reviewer": "independent blind visual reviewer, portrait profile matched",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "The wide page exposes white gaps among the hair, terminal letter and inboard book."
+            },
+            "values": {
+              "score": 13,
+              "evidence": "Soft gray under-eye and modeled cheeks depart from the pale compact value shapes."
+            },
+            "drawing": {
+              "score": 13,
+              "evidence": "Softer modeled nose and lip boundaries and sculpted jaw differ from economic ink."
+            },
+            "material": {
+              "score": 12,
+              "evidence": "Hair separates into fine shiny ribbons and fabric and book have continuous shading and grain."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "The primary title and badge are strong, with inset footer and looser red title crop."
+            }
+          },
+          "quality": {
+            "score": 96,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Use one broken nose stroke and one tapered mouth seam over a single pale plane.",
+          "sha256": "1da2c5d36f0c67c317149435fcf11186bd54ffc64cbd390bb73cec2206c45e96"
+        },
+        {
+          "candidate": "profile-portrait-direct.png",
+          "origin": "generated-retouch",
+          "variant": "portrait marks, direct",
+          "references": [
+            "ref-15"
+          ],
+          "reviewer": "independent blind visual reviewer, portrait profile matched",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "The book and figure sit inside the wider right margin, and title contacts are looser."
+            },
+            "values": {
+              "score": 13,
+              "evidence": "Warmer blush and softly modeled nose and jaw lose some of the broad flat pale values."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "The short crisp upper eyelid and thinner mouth seam are clearer than the more modeled cover."
+            },
+            "material": {
+              "score": 12,
+              "evidence": "Fine repeated hair streaks, smooth gloves and detailed gilt differ from broad material planes."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Black serif, red title and badge retain hierarchy, with inset dash and credits."
+            }
+          },
+          "quality": {
+            "score": 96,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Group crown shine into two or three broad locks and remove the repeated fine streaks.",
+          "sha256": "7960e0cf19dd22b1c1f8b79b00869490a6156b845e0e87c7cab5cb047f477837"
+        }
+      ],
+      "profile-short-match": [
+        {
+          "candidate": "profile-fresh-paint-board.png",
+          "origin": "generated-retouch",
+          "variant": "repaint with material board",
+          "sha256": "ee7525223a64d83db5ba6b4ea9ba0b5e7af24ea40d2c147acf43f3da347027a3",
+          "references": [
+            "ref-15"
+          ],
+          "reviewer": "independent blind visual reviewer, portrait profile short match",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "The title figure overlap and page anchors hold; the hair, stripe and inset book differ."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "The cheek, jaw, lips and ear use deep continuous modeling instead of pale fields and small pink marks."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "A softer face perimeter and many hair filaments weaken selective ink and locks."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Satin uniform and gloves plus fine book detail are more continuous and modeled."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Oversized edge-cut black serif and two-color headline hold, with more inset credits and imprint."
+            }
+          },
+          "quality": {
+            "score": 93,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Paint a pale cheek field with small rose contact shadows at the lid, ear and hair."
+        },
+        {
+          "candidate": "profile-portrait-short-insert.png",
+          "origin": "generated-retouch",
+          "variant": "portrait marks, short with insert",
+          "references": [
+            "ref-15"
+          ],
+          "reviewer": "independent blind visual reviewer, portrait profile short match",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Page anchors are close, with larger glove, more diagonal pose and the book inboard."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Quieter broad locks and cheek, but warmer peach and a hard long jaw shadow remain."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Selective visible face ink and grouped hair are closest, with a heavier lash and sharper nose."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Diffuse hip sheen, rounded cuffs and a more decorated book remain too polished."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Centered credits, round badge and imprint fit the hierarchy with looser type contacts."
+            }
+          },
+          "quality": {
+            "score": 95,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Lighten the cheek to paper cream, reduce the jaw shadow, and taper the upper lash into finer marks.",
+          "sha256": "260946dd4bb92aa0886ee28cc77d2c982d96d0985ca4fa1f36c9fe47285a3302"
+        },
+        {
+          "candidate": "profile-portrait-short.png",
+          "origin": "generated-retouch",
+          "variant": "portrait marks, short text only",
+          "references": [
+            "ref-15"
+          ],
+          "reviewer": "independent blind visual reviewer, portrait profile short match",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "The broad manga arrangement holds with wider hip and book clear of trim."
+            },
+            "values": {
+              "score": 13,
+              "evidence": "Broad flat pink, teal and lavender fields reduce the range of local shifts."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Large clear locks and facial marks read, but black outlines and fold strokes become heavy."
+            },
+            "material": {
+              "score": 11,
+              "evidence": "Modeled gold book against flat glove and cloth feels mixed."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "The same title and print roles stay clear, with more inboard elements."
+            }
+          },
+          "quality": {
+            "score": 83,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Use shaped midtones and broken highlights to carry folds now drawn as long dark strokes.",
+          "sha256": "d6ff1185f47dd81e2c776153e5dd76a0958e815dac7b59d2579f174aeea043f2"
+        }
+      ],
+      "profile-candidate-check": [
+        {
+          "candidate": "profile-portrait-short-insert.png",
+          "origin": "generated-retouch",
+          "variant": "portrait marks, short with insert",
+          "references": [
+            "ref-15"
+          ],
+          "reviewer": "independent blind visual reviewer, portrait profile candidate check",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Close page anchors, with large glove and a larger, higher inboard book."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Grouped light and shadow are close; peach face and broad cyan cloth are too strong."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Crisp contours, but pinched eyes, square jaw, and bold nose or lip marks differ."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Broad hair ribbons fit, while the fabric reads as smooth satin."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Oversized serif, roundel and centered credits match, with plain credit rules."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Lift the cheek and forehead to near paper white and keep pink only around the eye, hair and ear.",
+          "sha256": "260946dd4bb92aa0886ee28cc77d2c982d96d0985ca4fa1f36c9fe47285a3302"
+        },
+        {
+          "candidate": "profile-fresh-paint-board.png",
+          "origin": "generated-retouch",
+          "variant": "repaint with material board",
+          "sha256": "ee7525223a64d83db5ba6b4ea9ba0b5e7af24ea40d2c147acf43f3da347027a3",
+          "references": [
+            "ref-15"
+          ],
+          "reviewer": "independent blind visual reviewer, portrait profile candidate check",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "The same cover placement holds, with more looped hair and fully inset book."
+            },
+            "values": {
+              "score": 14,
+              "evidence": "Deep modeled nose, lip, jaw and throat reduce the pale field."
+            },
+            "drawing": {
+              "score": 13,
+              "evidence": "Narrow hair filaments and dimensional face modeling depart from broader marks."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Glossy fabric and richly textured leather are more polished."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "The masthead and flat circle hierarchy fit, and dividers are simpler."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Consolidate hair filaments into a single uneven highlight band per major lock."
+        },
+        {
+          "candidate": "profile-wide-finish-reframe.png",
+          "origin": "generated-retouch",
+          "variant": "short reframe of the wide finish control",
+          "sha256": "e6380b26bb00c5f0beaf63595ce99572682f780f35125fed0d7d9673882e2853",
+          "references": [
+            "ref-15"
+          ],
+          "reviewer": "independent blind visual reviewer, portrait profile candidate check",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Shoulder crossing and cropped book help, though left hair, cuff and badge shift."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Pale face is close, with coral shadows and saturated cuff."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "The forehead curl and thin nose are closer, but thick lash groups remain."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Parallel glossy bands, saturated cuff and bright gilt are shinier than the source."
+            },
+            "typography": {
+              "score": 15,
+              "evidence": "Left-flush credits, metallic seal, strong wordmark and missing accent dash change print treatment."
+            }
+          },
+          "quality": {
+            "score": 94,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Center each author credit pair and restore short pointed divider rules."
+        }
+      ],
+      "profile-candidate-repeat": [
+        {
+          "candidate": "profile-wide-finish-reframe.png",
+          "origin": "generated-retouch",
+          "variant": "short reframe of the wide finish control",
+          "sha256": "e6380b26bb00c5f0beaf63595ce99572682f780f35125fed0d7d9673882e2853",
+          "references": [
+            "ref-15"
+          ],
+          "reviewer": "independent blind visual reviewer, portrait profile candidate repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "The left hair fill presses into the edge and the masthead mass reads wider."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Warm red along lid and curl and more saturated cuffs and book depart from the source."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Open iris and falling lock help, with strong lash and a pointed jaw."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Parallel glossy filaments and slick suit break material grouping."
+            },
+            "typography": {
+              "score": 16,
+              "evidence": "Wide serif, left-aligned credits, simpler badge and no imprint mark shift the hierarchy."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Make each windblown group one broad lock with a muted midtone and irregular cream highlight."
+        },
+        {
+          "candidate": "profile-portrait-short-insert.png",
+          "origin": "generated-retouch",
+          "variant": "portrait marks, short with insert",
+          "references": [
+            "ref-15"
+          ],
+          "reviewer": "independent blind visual reviewer, portrait profile candidate repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Tight masthead overlap, badge and lower imprint are close; lower head and inset book remain."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Pale cheek and broader lavender ribbons are closer, with a wide shadow under the jaw."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Hard flat chin, narrow lash and longer lip slit differ from the source."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Cyan seam and hip accents as well as glove finish stay slicker than the broken fold highlights."
+            },
+            "typography": {
+              "score": 19,
+              "evidence": "The print system and red imprint mark match closely."
+            }
+          },
+          "quality": {
+            "score": 93,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Round and shorten the jaw and reduce the under-chin band to a localized soft pink shadow.",
+          "sha256": "260946dd4bb92aa0886ee28cc77d2c982d96d0985ca4fa1f36c9fe47285a3302"
+        },
+        {
+          "candidate": "profile-portrait-insert.png",
+          "origin": "generated-retouch",
+          "variant": "portrait marks, insert",
+          "references": [
+            "ref-15"
+          ],
+          "reviewer": "independent blind visual reviewer, portrait profile candidate repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "The wider composition has a larger lower silhouette and fully visible book."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Hard jaw band, cheek glint and shinier cyan seams and hip shift focal balance."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Heavily lined narrow eye, modeled lips and crossing strands increase complexity."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Fragmented hair glints and fine fabric sheen read as a more polished material."
+            },
+            "typography": {
+              "score": 19,
+              "evidence": "Typography is very close, with a longer red imprint mark."
+            }
+          },
+          "quality": {
+            "score": 94,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Paint fewer broad locks with one broken highlight per lock and fewer fine crossing strands.",
+          "sha256": "54c1c2e63aa61e0feba8c625359473010055820d213021b62ea2f2fb1ee27f42"
+        }
+      ]
+    }
+  },
+  "throne": {
+    "againstCompiledText": {
+      "anchor": "throne-portrait-direct.png",
+      "references": [
+        "ref-14"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, portrait throne matched"
+      ],
+      "comparisons": [
+        {
+          "candidate": "throne-portrait-insert.png",
+          "reviewed": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 81,
+            "median": 81,
+            "maximum": 81
+          },
+          "pairedStyleDifference": {
+            "minimum": 10,
+            "median": 10,
+            "maximum": 10
+          },
+          "quality": {
+            "minimum": 96,
+            "median": 96,
+            "maximum": 96
+          },
+          "type": {
+            "minimum": 98,
+            "median": 98,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, portrait throne matched",
+              "anchorStyle": 71,
+              "style": 81,
+              "quality": 96,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "throne-portrait-board.png",
+          "reviewed": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 72,
+            "median": 72,
+            "maximum": 72
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 1,
+            "maximum": 1
+          },
+          "quality": {
+            "minimum": 95,
+            "median": 95,
+            "maximum": 95
+          },
+          "type": {
+            "minimum": 95,
+            "median": 95,
+            "maximum": 95
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, portrait throne matched",
+              "anchorStyle": 71,
+              "style": 72,
+              "quality": 95,
+              "type": 95
+            }
+          ]
+        }
+      ]
+    },
+    "againstShortText": {
+      "anchor": "throne-portrait-short.png",
+      "references": [
+        "ref-14"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, portrait throne short match"
+      ],
+      "comparisons": [
+        {
+          "candidate": "throne-portrait-short-insert.png",
+          "reviewed": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 81,
+            "median": 81,
+            "maximum": 81
+          },
+          "pairedStyleDifference": {
+            "minimum": 9,
+            "median": 9,
+            "maximum": 9
+          },
+          "quality": {
+            "minimum": 93,
+            "median": 93,
+            "maximum": 93
+          },
+          "type": {
+            "minimum": 98,
+            "median": 98,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, portrait throne short match",
+              "anchorStyle": 72,
+              "style": 81,
+              "quality": 93,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "throne-knee-frame-text.png",
+          "reviewed": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 83,
+            "median": 83,
+            "maximum": 83
+          },
+          "pairedStyleDifference": {
+            "minimum": 11,
+            "median": 11,
+            "maximum": 11
+          },
+          "quality": {
+            "minimum": 96,
+            "median": 96,
+            "maximum": 96
+          },
+          "type": {
+            "minimum": 98,
+            "median": 98,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, portrait throne short match",
+              "anchorStyle": 72,
+              "style": 83,
+              "quality": 96,
+              "type": 98
+            }
+          ]
+        }
+      ]
+    },
+    "againstEditTarget": {
+      "anchor": "throne-knee-frame-text.png",
+      "references": [
+        "ref-14"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, portrait throne short match"
+      ],
+      "comparisons": [
+        {
+          "candidate": "throne-portrait-short-insert.png",
+          "reviewed": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 81,
+            "median": 81,
+            "maximum": 81
+          },
+          "pairedStyleDifference": {
+            "minimum": -2,
+            "median": -2,
+            "maximum": -2
+          },
+          "quality": {
+            "minimum": 93,
+            "median": 93,
+            "maximum": 93
+          },
+          "type": {
+            "minimum": 98,
+            "median": 98,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, portrait throne short match",
+              "anchorStyle": 83,
+              "style": 81,
+              "quality": 93,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "throne-portrait-short.png",
+          "reviewed": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 72,
+            "median": 72,
+            "maximum": 72
+          },
+          "pairedStyleDifference": {
+            "minimum": -11,
+            "median": -11,
+            "maximum": -11
+          },
+          "quality": {
+            "minimum": 89,
+            "median": 89,
+            "maximum": 89
+          },
+          "type": {
+            "minimum": 98,
+            "median": 98,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, portrait throne short match",
+              "anchorStyle": 83,
+              "style": 72,
+              "quality": 89,
+              "type": 98
+            }
+          ]
+        }
+      ]
+    },
+    "againstPrior": null,
+    "reviews": {
+      "throne-matched": [
+        {
+          "candidate": "throne-portrait-direct.png",
+          "origin": "generated-retouch",
+          "variant": "portrait marks, direct",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, portrait throne matched",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "A wider frame and full-height right strip interrupt the cape and title contact."
+            },
+            "values": {
+              "score": 14,
+              "evidence": "A modelled bridge point and darker nostrils compete with the quiet near-white face."
+            },
+            "drawing": {
+              "score": 13,
+              "evidence": "Individual modeled cheeks, lips and ears, and finer lash marks differ."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Multiple reflective hair ribbons and soft cape sweeps differ from the compact planes."
+            },
+            "typography": {
+              "score": 16,
+              "evidence": "The title and credit positions are clear but terminal letter meets a heavy strip."
+            }
+          },
+          "quality": {
+            "score": 94,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 93,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Remove the full-height right strip at the artwork boundary.",
+          "sha256": "0e215954c697bb71c08f52f9ed87c5e73d13e98d1382e7d827082f0320e784d1"
+        },
+        {
+          "candidate": "throne-portrait-insert.png",
+          "origin": "generated-retouch",
+          "variant": "portrait marks, insert",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, portrait throne matched",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "The widest page still keeps a continuous full-bleed cape, with extra space around the body."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Sparse face accents and a clean neck division match more closely, with a larger rosy facial field."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Eyelid and lip economy is strongest, and crown shine groups into fewer shapes."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Flowing shoulder hair and deep burgundy folds stay more softly blended than the reference."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Large serif and print hierarchy persist, with a narrow right color column and inset credits."
+            }
+          },
+          "quality": {
+            "score": 96,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Break the central cape reflection into two short, hard-edged red planes with a brighter red midtone between them.",
+          "sha256": "a2a90829d46e06d573a9d59f37cad27e4f5cb0a7531759e478ea7c477ce735d1"
+        },
+        {
+          "candidate": "throne-portrait-board.png",
+          "origin": "generated-retouch",
+          "variant": "portrait marks, board",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, portrait throne matched",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "The wider page and pale full-height right strip interrupt the cape and outer letter."
+            },
+            "values": {
+              "score": 14,
+              "evidence": "Soft pink nose and cheek wash, with lip glint and faint nostrils, diffuse the source's contrast."
+            },
+            "drawing": {
+              "score": 13,
+              "evidence": "Feathered lash details and a more softly modeled face differ."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Burgundy hair ribbons and scarlet gradients depart from shorter marks and flatter red."
+            },
+            "typography": {
+              "score": 16,
+              "evidence": "The main print roles are intact, with a more inboard upper and right credit treatment."
+            }
+          },
+          "quality": {
+            "score": 95,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Replace the pink bridge gradient with pale face wash, a small hard pink tip and two tiny nostril marks.",
+          "sha256": "efb3c74bd322a47584a0be281cab8516f815445569052b55076751ea048051c3"
+        }
+      ],
+      "throne-short-match": [
+        {
+          "candidate": "throne-portrait-short-insert.png",
+          "origin": "generated-retouch",
+          "variant": "portrait marks, short with insert",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, portrait throne short match",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Seated silhouette, cropped knee and red shoulder frame hold, with lower crown and vertical gloves."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Broad warm cheek wash and one jaw-neck value lose cool intermediate edge planes."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Spare upper lash and mouth and grouped locks come closest."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Continuous satin ribbons and graphic dark uniform planes differ from shorter folds."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "The source's title crops harder and meets the crown higher; visual roles are preserved."
+            }
+          },
+          "quality": {
+            "score": 93,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Add a short segmented cool violet reflection across the grouped crown locks.",
+          "sha256": "71b9e5cf7a76584985f41bf21fefdd71232df2ca66f89817e2c42bf2fd6cc5da"
+        },
+        {
+          "candidate": "throne-knee-frame-text.png",
+          "origin": "generated-retouch",
+          "variant": "material planes, knee and trim with text only",
+          "sha256": "b7313de745faf427c577921512e532fa1e9139225a645d8a4ac43c83de8df0bc",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, portrait throne short match",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Centered portrait and throne anchors are close, with squarer gaze and lower crown overlap."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Pale face and luminous knee and cape achieve the best light grouping."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Many lashes and softly modeled nose and cheeks remain more rendered."
+            },
+            "material": {
+              "score": 17,
+              "evidence": "Round gradients and reflective hair streaks differ from firmer fold shapes, but palette is close."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Main title and print roles hold with more right margin and softer footer."
+            }
+          },
+          "quality": {
+            "score": 96,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Consolidate nose and cheek shading into two or three faint pink shapes with a single lash contour."
+        },
+        {
+          "candidate": "throne-portrait-short.png",
+          "origin": "generated-retouch",
+          "variant": "portrait marks, short text only",
+          "references": [
+            "ref-14"
+          ],
+          "reviewer": "independent blind visual reviewer, portrait throne short match",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "The arrangement holds, though the crown is low and fingers hang straight down."
+            },
+            "values": {
+              "score": 13,
+              "evidence": "Flat cheeks, abrupt knees and nearly solid hair stripes reduce the subtle range."
+            },
+            "drawing": {
+              "score": 13,
+              "evidence": "Heavy jaw wedge and dot nose push beyond the reference's thin facial contours."
+            },
+            "material": {
+              "score": 12,
+              "evidence": "Hard value steps detach the polished hardware from the simplified cloth."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Giant serif, badge, right credits and publisher are legible with looser trim."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Replace the black jaw wedge with a tapered contour and narrow muted rose plane.",
+          "sha256": "53726a37cab205ee24d3c4945ec8ffebfda6485b560fa8086ae2993a03af252a"
+        }
+      ]
+    }
+  }
+}

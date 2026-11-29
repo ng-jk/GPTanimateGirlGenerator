@@ -1,0 +1,56 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Retouch only the face ink and nearby hair boundaries in the existing full printed adult regent cover. Return the entire 954 by 1648 full-bleed jacket.",
+  "focal": "Keep the existing portrait gaze and page typography contacts.",
+  "decisions": {
+    "moment": "Keep the existing original adult regent's lifted stare, slightly open lips and steady upward chin.",
+    "values": "Group the cheek and nose in a broad luminous ivory-pink field. Preserve a small blush transition and detached light where needed, without building up airbrushed volume.",
+    "light": "Use a small eye reflection and restrained nose blush, with existing light direction. Keep an existing light plane on each major lock of hair.",
+    "space": "The edit is in the portrait from 30.3% to 71.7% of width and 10.4% to 34.1% of height. Match the existing face proportions and title overlap point for point. Keep every full cover edge and all existing negative space.",
+    "color": "Keep the existing aubergine, green-gray, coral and pale pink, and preserve all colors outside the small portrait.",
+    "material": "Keep subtle tonal transitions inside the skin fields and soft variation inside larger hair locks. Use a dark tapered lid and crisp lip crest. Preserve current eyelashes, gaze, mouth shape and hair outline and group rather than multiply the small lines.",
+    "finish": "Use a few bends of fine black ink on each eyelid and an economical lip mark, with quieter thin linework at ear and side locks. Blend local changes cleanly into existing contours."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/throne-knee-frame-text.png",
+      "use": "The original generated cover is the sole page authority for exact character, crop, letterforms, pose, composition, geometry, paint outside the face and hair, and 954 by 1648 full cover output."
+    },
+    {
+      "id": "marks",
+      "role": "finish",
+      "file": "../reference-inputs/throne-portrait-mark-studies.png",
+      "use": "Read the grayscale samples for upper eyelid, mouth and cheek-lock marks in row order, and the sampled color tile for a quiet pale wash. Limit the reference to mark weight and grouping. Keep the shapes, identity, colors and expression from Image 1."
+    },
+    {
+      "id": "detail",
+      "role": "insert",
+      "file": "../reference-inputs/throne-portrait-isolated.png",
+      "use": "The prepared portrait crop corresponds to from 30.3% to 71.7% of width and 10.4% to 34.1% of height. Transfer the graphic eyelid and lip marks, flatter pale face paint and grouped internal hair contours from this inset. Use existing outer geometry, letter edges, jewelry and internal soft value transitions from Image 1."
+    }
+  ],
+  "change": [
+    "Set each eye with one tapered upper lid and a few clear lashes. Keep existing spacing, tilt, irises and stare.",
+    "Use a compact rose nose mark and a clean dark line at the small existing lip opening.",
+    "Unify skin into a large pale plane and one soft blush transition. Consolidate a few adjacent fine hair filaments into existing lock groups with tapered internal boundaries."
+  ],
+  "preserve": [
+    "Exact composition, pose, page size, bleed, facial geometry, title and every lettering position.",
+    "Same original adult identity, eyebrow placement, iris direction, mouth shape, scalp and hair silhouette, jewelry and garment.",
+    "All cape, uniform, glove, prop, hand, badge and background artwork outside the head."
+  ],
+  "exclude": [
+    "a crop border",
+    "new lettering",
+    "an overly flat poster treatment",
+    "beauty retouching glare",
+    "exaggerated eyelashes",
+    "changes outside the head"
+  ]
+}

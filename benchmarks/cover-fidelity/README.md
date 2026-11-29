@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **83.5/100** for style, with a range of **78–87/100**. Illustration scores range from 90 to 93 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **84.2/100** for style, with a range of **78–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -533,6 +533,14 @@ The grayscale board led the matched one-board comparison on both covers, scoring
 The throne with both boards scored 83 against the unpainted target's 82, and 89 against the prior shortlist cover's 77 in another review. Reviewers saw clearer red cape bands and shadow pockets. All four throne repaints came back with a width-to-height ratio 3.44% below the source. The two follow-ups both restored the ratio to within 0.07%, one from text alone and one with an earlier generated cover for framing. Both won against the prior shortlist cover in one review and lost in the repeat. Their smaller knee light still tended to hug the rim, and reviewers found that the cape lost broad red midtones to dark burgundy channels and bright continuous reflections. [Blind reviews](figure-material-planes-paired.json) · [Exact frame and knee prompts](figure-material-planes-experiments.json)
 
 The ten-cover selection stays at 83.5 on average, with zero passing the strict style gate. This round brought the ledger to 506 renders and 674 blind rechecks. [New artwork selection](reviews.json) · [Trial ledger](trials.json)
+
+## Simplifying portrait ink before the full-cover edit
+
+Profile Runner and Throne first used a generated portrait crop and a four-tile reference board to simplify eyelid, nose and lip marks, pale skin planes and hair groups. The standalone edits held their crop aspect ratios within 1.3%. The next pass compiled one full-cover draft per subject in three conditions using the target alone, the target with the mark board, and the target with the prepared portrait. The prepared portrait led both matched comparisons, 77 to 71 for the profile and 81 to 71 for the throne against each text-only control. All six compiled outputs widened the aspect ratio by 7.38% relative to their targets. [Profile draft](drafts/profile-portrait-marks.json) · [Throne draft](drafts/throne-portrait-marks.json) · [Exact prompts and crop recipes](portrait-marks-experiments.json)
+
+Both shorter prompts for each cover held the input at 954 × 1648. With the prepared crop in the second attachment, the profile changed 13.29% of sampled pixels outside the portrait rectangle, compared with 23.76% for its text-only edit. The corresponding throne figures were 6.72% and 20.54%. Changes in prompt wording and how trim was specified accompanied the shorter prompts. The throne insert improved its drawing score by one point against its edit target but fell to 81 from 83 overall. [Frame and edit measurements](portrait-marks-measurements.json) · [Blind comparisons](portrait-marks-paired.json)
+
+The short profile edit with the prepared crop scored 82, 85 and 86 for style, with illustration at 92–95 and cover type at 98. It beat the previous selection 82 to 76 and 86 to 76 in two direct comparisons. Reviewers preferred its more selective ink and larger hair groups, and still saw a long hard jaw shadow, glossy uniform highlights and a book that misses the edge. The shortlist uses the median style review of 85. Its ten covers average 84.2 for style and zero pass the 100/100 gate. The ledger contains 516 full-cover renders and 682 blind rechecks. [Updated ten-cover selection](reviews.json)
 
 ## Run the benchmark
 
