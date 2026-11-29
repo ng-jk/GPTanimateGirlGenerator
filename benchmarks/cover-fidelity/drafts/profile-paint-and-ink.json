@@ -1,0 +1,45 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 989,
+    "height": 1591
+  },
+  "brief": "Improve the painted material and interior ink in the blonde hair and two navy sleeves on the original FLARE issue 4 cover.",
+  "focal": "Ash-blonde ribboning and broad muted teal reflections support the original swept silhouette rather than competing with the face.",
+  "decisions": {
+    "moment": "The original adult archive courier still turns her head over her shoulder and holds the burgundy book cropped at the right. Keep her face, pose, both gloved hands and prop exactly.",
+    "values": "Join the isolated cyan marks with a more continuous cool blue-green midtone through the far elbow and forearm. Leave deep petrol shadows at the bends. Drop the strength of the broad white hair sheen into short grouped ivory notes.",
+    "light": "Use a few clean, irregular breaks in the soft teal reflection. Repaint the near sleeve turns next to the intact stripe with restrained blue. Use a short gray-ivory reflection on each large swept hair lock, separated by a broad taupe shadow plane.",
+    "space": "Use the complete existing 989 by 1591 original cover. Repaint only color and interior detail inside the two sleeves and blonde hair. Maintain the precise figure position, coat edges, cuff, hair silhouette, masthead overlap, exact cropped book and existing white openings.",
+    "color": "Muted ash beige and warm ivory hair, soft taupe shadow, deep petroleum blue cloth and subdued cool teal. Preserve original rose facing, red cuff, pale stripe, blue cap, claret book and type.",
+    "material": "Draw a few fine tapered darker strand marks through grouped hair shadows and short ink starts into the deepest existing cloth folds. Make the painted light soft where the fabric turns and clean at its shorter starts. Retain crisp garment anatomy and all underlying illustration.",
+    "finish": "Keep the original complete edge-to-edge manga cover and every word. Preserve the black wordmark, exact black-red Japanese heading, round issue 4 seal, the entire left credit stack and the low right imprint."
+  },
+  "references": [
+    {
+      "id": "existing",
+      "role": "target",
+      "file": "../reference-inputs/profile-book-and-masthead-book.png",
+      "use": "Original generated artwork supplying the exact design, pose, trim, layer contours and all published words."
+    },
+    {
+      "id": "detail-board",
+      "role": "finish",
+      "file": "../reference-inputs/profile-paint-and-ink-detail.png",
+      "use": "Upper left shows ash-blonde shape and muted ivory lights. Upper right shows a distributed blue-green reflection across the far sleeve. Lower left shows blue and white stripe turns. The lower-right grayscale crop shows small tapered fold and glove lines. Use it only for interior material and ink treatment. Keep the first image's figure, pose, outline and text."
+    },
+    {
+      "id": "mixed-board",
+      "role": "finish",
+      "file": "../reference-inputs/profile-paint-and-ink-mixed.png",
+      "use": "Upper left shows ash-blonde shape and muted ivory lights. Upper right shows a distributed blue-green reflection across the far sleeve. Lower left shows blue and white stripe turns. The lower-right grayscale crop shows small tapered fold and glove lines. Use it only for interior material and ink treatment. Keep the first image's figure, pose, outline and text."
+    }
+  ],
+  "change": [
+    "Group the large hair lights and shift the color to muted ash beige.",
+    "Paint fewer broader blue-green sleeve planes and fine short interior ink starts."
+  ],
+  "preserve": [
+    "Keep all artwork beyond the hair and sleeves, including the precise trim, letter positions and right-edge book crop."
+  ]
+}

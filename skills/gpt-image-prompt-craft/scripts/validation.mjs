@@ -348,6 +348,7 @@ test('a sampled reference board smooths fine lines while retaining broad color d
   const spec = join(folder, 'board.json');
   const full = join(folder, 'full.png');
   const sampled = join(folder, 'sampled.png');
+  const mixed = join(folder, 'mixed.png');
   const pixels = Buffer.alloc(128 * 128 * 3);
   for (let y = 0; y < 128; y++) {
     for (let x = 0; x < 128; x++) {
@@ -373,6 +374,23 @@ test('a sampled reference board smooths fine lines while retaining broad color d
   assert.ok(croppedSampled.channels[0].stdev < croppedFull.channels[0].stdev / 4);
   assert.ok(croppedSampled.channels[0].mean - croppedSampled.channels[2].mean > 90);
   assert.ok(croppedLower.channels[2].mean - croppedLower.channels[0].mean > 90);
+
+  await writeFile(spec, JSON.stringify({
+    ...recipe,
+    sampleGrid: 8,
+    tiles: [{ ...recipe.tiles[0], sampleGrid: false }, { ...recipe.tiles[1], sampleGrid: 12 }],
+  }));
+  const mixedRun = cli('board', spec, '--out', mixed);
+  assert.equal(mixedRun.status, 0, mixedRun.stderr);
+  const detailedTile = await readStats(mixed, upper);
+  const sampledTile = await readStats(mixed, { ...upper, left: upper.left + 474 });
+  assert.equal(detailedTile.channels[0].stdev, croppedFull.channels[0].stdev);
+  assert.ok(sampledTile.channels[0].stdev < croppedFull.channels[0].stdev / 4);
+  await writeFile(spec, JSON.stringify({ ...recipe, tiles: [{ ...recipe.tiles[0], sampleGrid: 3 }, recipe.tiles[1]] }));
+  const invalidTile = cli('board', spec, '--out', mixed);
+  assert.equal(invalidTile.status, 1);
+  assert.match(invalidTile.stderr, /Tile 1 sampleGrid must be false or an integer between 4 and 32/);
+
   await writeFile(spec, JSON.stringify({ ...recipe, sampleGrid: 0 }));
   const invalid = cli('board', spec, '--out', sampled);
   assert.equal(invalid.status, 1);

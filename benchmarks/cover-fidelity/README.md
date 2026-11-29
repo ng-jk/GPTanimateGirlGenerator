@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **83.2/100** for style, with a range of **74–87/100**. Illustration scores range from 90 to 93 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **83.6/100** for style, with a range of **77–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -419,6 +419,14 @@ Profile Runner's separate book and masthead edits each widened the existing aspe
 Steel Warden's longer dark spine held the exact 954 × 1648 canvas and changed 1.05% of sampled pixels above the color-change threshold outside its planned area. It won 84 to 81, 83 to 81, and 79 to 76 for style. Its illustration scores were 89, 91 and 90. The shortlist uses the lower qualifying matched review. The first prompt misstated the existing resolution as 940 × 1624. A matched repeat with the correct dimensions also maintained the actual canvas. It added regular dots on the bevel and scored 81 for style and 88 for illustration. Both paint guides measured 954 × 1648. The two combined Steel Warden renders widened the page and made the lower shapes look more like fabric. A blade-only follow-up kept the page but moved its point inside the right edge and scored 74. [Steel Warden draft](drafts/blade-cobalt-and-spine.json) · [Exact prompts and inputs](editorial-bleed-and-steel-experiments.json)
 
 One Profile Runner reviewer clarified the two auxiliary ratings using technical illustration execution and printed manga-volume recognition after initially rating their similarity to the source's treatment. The same five style ratings stand. The ledger contains 390 full-cover studies and 502 blind rechecks. [Blind comparisons](editorial-bleed-and-steel-paired.json)
+
+## Paint masses and sharp ink crops
+
+The two matched reference boards for each cover share four source rectangles and the same order. The full-detail board preserves all four crops. The mixed board samples the hair or armor colors and keeps the grayscale ink tile at full detail. The three sampled tiles use 8-, 12- and 8-point grids. The unchanged ink tile has identical decoded pixels in both versions. Each lane also tested a compiled prompt with the target alone and two short edits. Each condition used one GPT Image render. [Profile Runner draft](drafts/profile-paint-and-ink.json) · [Steel Warden draft](drafts/blade-paint-and-ink.json) · [Board recipes and exact prompts](material-scale-boards-experiments.json)
+
+Profile Runner's full-detail board edit beat the previous cover 81 to 74 and 80 to 75. Reviewers preferred the muted hair and broader teal sleeve light. The paper ratio widened by another 3.54%, and the book hardware still reads more polished than the reference. The mixed-board version scored 78 in the first comparison and held the previous ratio within 0.07%. The hair-only repaint won twice at 79. The full-detail edit reached 80 against its 79 when both appeared together.
+
+Steel Warden's full-detail board edit won 83 to 79 and 77 to 73. Its lower blue shapes read more clearly as plates, with too-even steel grain and a wider crop. The ratio widened by 7.38%. The mixed board tied the previous cover at 79 and scored 78 in the second comparison, one point above the full-detail board there. Both covers entered the shortlist with the lower of their two qualifying full-detail reviews. The ledger contains 400 full-cover studies and 516 blind rechecks. [Paired results](material-scale-boards-paired.json) · [Color, frame and drift measurements](material-scale-boards-measurements.json)
 
 ## Run the benchmark
 

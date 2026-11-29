@@ -611,6 +611,10 @@ export async function layoutPreview(draft, file, overlay) {
   await sharp(underlay).composite([{ input: svg }]).png().toFile(file);
 }
 
+function validSampleGrid(size) {
+  return Number.isInteger(size) && size >= 4 && size <= 32;
+}
+
 export async function referenceBoard(spec, directory, output) {
   const { tiles, columns = 2, labels = true, sampleGrid } = spec ?? {};
   if (!Array.isArray(tiles) || tiles.length < 2 || tiles.length > 8) {
@@ -619,7 +623,7 @@ export async function referenceBoard(spec, directory, output) {
   if (!Number.isInteger(columns) || columns < 1 || columns > Math.min(4, tiles.length) || typeof labels !== 'boolean') {
     throw new Error('Use 1–4 columns and a Boolean labels value.');
   }
-  if (sampleGrid !== undefined && (!Number.isInteger(sampleGrid) || sampleGrid < 4 || sampleGrid > 32)) {
+  if (sampleGrid !== undefined && !validSampleGrid(sampleGrid)) {
     throw new Error('Use a sampleGrid between 4 and 32 for broad color and light shapes.');
   }
   const destination = resolve(output);
@@ -630,6 +634,9 @@ export async function referenceBoard(spec, directory, output) {
     }
     if (tile.monochrome !== undefined && typeof tile.monochrome !== 'boolean') {
       throw new Error('Tile ' + (i + 1) + ' monochrome must be a Boolean.');
+    }
+    if (tile.sampleGrid !== undefined && tile.sampleGrid !== false && !validSampleGrid(tile.sampleGrid)) {
+      throw new Error('Tile ' + (i + 1) + ' sampleGrid must be false or an integer between 4 and 32.');
     }
     if (resolve(directory, tile.file) === destination) throw new Error('The board must use a new file path.');
   }
@@ -655,8 +662,9 @@ export async function referenceBoard(spec, directory, output) {
       .resize(cellWidth, cellHeight, { fit: 'contain', background: '#ffffff' });
     if (tile.monochrome) view.greyscale();
     let input = await view.png().toBuffer();
-    if (sampleGrid !== undefined) {
-      const samples = await sharp(input).resize(sampleGrid, sampleGrid, { fit: 'fill' }).png().toBuffer();
+    const grid = tile.sampleGrid ?? sampleGrid;
+    if (grid) {
+      const samples = await sharp(input).resize(grid, grid, { fit: 'fill' }).png().toBuffer();
       input = await sharp(samples).resize(cellWidth, cellHeight, { fit: 'fill', kernel: 'cubic' }).png().toBuffer();
     }
     layers.push({ input, left, top });
