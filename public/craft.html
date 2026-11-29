@@ -23,7 +23,12 @@
       <div class="craft-examples">
         <label for="example">Example draft</label>
         <div class="actions">
-          <select id="example"><option value="story">Watercolor story page</option><option value="cover">Manga cover color pass</option><option value="cobalt">Cobalt skirt retouch</option></select>
+          <select id="example">
+            <option value="story">Watercolor story page</option>
+            <option value="cover">Manga cover color pass</option>
+            <option value="cobalt">Cobalt skirt retouch</option>
+            <option value="profile">Profile Runner satin study</option>
+          </select>
           <button class="button secondary" id="load-example" type="button">Load</button>
         </div>
       </div>
@@ -42,6 +47,29 @@
           <legend>Seven visual decisions</legend>
           <div id="decisions"></div>
         </fieldset>
+        <details id="reference-panel" class="craft-advanced">
+          <summary id="reference-title">Image attachments</summary>
+          <p class="hint">List files in the order you’ll attach them. In edit mode, put the artwork you’re editing first and give it the Target role.</p>
+          <p id="reference-json-warning" class="hint" hidden>Apply the edited draft JSON to edit its attachments.</p>
+          <div id="reference-list"></div>
+          <div class="actions"><button id="add-reference" class="button secondary" type="button">Add attachment</button></div>
+        </details>
+        <template id="reference-template">
+          <fieldset class="craft-reference">
+            <legend></legend>
+            <div class="field"><label>File path<input data-reference="file" spellcheck="false"></label></div>
+            <div class="craft-reference-fields">
+              <div class="field"><label>Role<select data-reference="role"></select></label></div>
+              <div class="field"><label>Reference ID<input data-reference="id" spellcheck="false"></label></div>
+            </div>
+            <div class="field"><label>What to take from this image<textarea data-reference="use" rows="2"></textarea></label></div>
+            <div class="actions">
+              <button class="button secondary" type="button" data-action="up">Move up</button>
+              <button class="button secondary" type="button" data-action="down">Move down</button>
+              <button class="button secondary" type="button" data-action="remove">Remove</button>
+            </div>
+          </fieldset>
+        </template>
         <details class="craft-advanced">
           <summary>Revise from a visual review</summary>
           <p class="hint">Record a visible difference and replace the decision that controls it.</p>
@@ -58,8 +86,8 @@
           </details>
         </details>
         <details id="advanced" class="craft-advanced">
-          <summary>References, layout and draft JSON</summary>
-          <p class="hint">Use JSON to add ordered image inputs, exact lettering, and edit instructions.</p>
+          <summary>Layout and draft JSON</summary>
+          <p class="hint">Use JSON to specify layout, exact lettering, and edit instructions.</p>
           <div class="field"><label for="draft-json">Draft JSON</label><textarea id="draft-json" rows="12" spellcheck="false"></textarea></div>
           <div class="actions">
             <button class="button secondary" type="button" id="apply-draft">Apply JSON</button>

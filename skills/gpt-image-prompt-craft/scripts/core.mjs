@@ -8,7 +8,7 @@ export const slots = {
   finish: 'Drawing and finish',
 };
 
-const referenceRoles = new Set(['style', 'layout', 'subject', 'finish', 'target', 'insert']);
+export const referenceRoles = Object.freeze(['style', 'layout', 'subject', 'finish', 'target', 'insert']);
 const layerKinds = new Set(['subject', 'object', 'text', 'panel', 'background']);
 const hasText = (value) => typeof value === 'string' && value.trim().length > 0;
 const isList = (value) => Array.isArray(value);
@@ -68,7 +68,7 @@ export function lint(draft) {
     if (!idPattern.test(ref?.id || '') || refIds.has(ref.id)) error('references', prefix + '.id', 'Use a distinct lowercase identifier.');
     else refIds.add(ref.id);
     if (!hasText(ref?.file)) error('references', prefix + '.file', 'Give the file path used at attachment time.');
-    if (!referenceRoles.has(ref?.role)) error('references', prefix + '.role', 'Choose style, layout, subject, finish, target or insert.');
+    if (!referenceRoles.includes(ref?.role)) error('references', prefix + '.role', 'Choose style, layout, subject, finish, target or insert.');
     if (!hasText(ref?.use)) error('references', prefix + '.use', 'Describe which visible properties the image contributes.');
   }
 

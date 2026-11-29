@@ -1,7 +1,8 @@
-import { applyCorrection, compile, slots } from '/craft-core.mjs';
+import { applyCorrection, compile, referenceRoles, slots } from '/craft-core.mjs';
 
 const $ = (id) => document.getElementById(id);
 const form = $('draft-form');
+const referenceList = $('reference-list');
 const jsonFormat = (value) => JSON.stringify(value, null, 2) + '\n';
 const labels = Object.entries(slots);
 let draft = { mode: 'generate', canvas: { width: 1024, height: 1536 }, decisions: {} };
@@ -59,9 +60,20 @@ function useDraft(value, retainOmission = false) {
   $('height').value = value.canvas?.height ?? '';
   for (const [key] of labels) $('decision-' + key).value = value.decisions?.[key] ?? '';
   $('draft-json').value = jsonFormat(draft);
-  const omission = retainOmission ? $('omit').value : '';
+  renderReferences();
+  refreshOmissions(retainOmission ? $('omit').value : '');
+  showHistory(draft.history);
+  $('correction-status').hidden = true;
+  clearOutput();
+}
+
+function attachments() {
+  return Array.isArray(draft.references) ? draft.references : [];
+}
+
+function refreshOmissions(omission = $('omit').value) {
   const choices = [new Option('Keep all references', '')];
-  for (const reference of Array.isArray(draft.references) ? draft.references : []) {
+  for (const reference of attachments()) {
     if (typeof reference?.id === 'string' && reference.role !== 'target') {
       choices.push(new Option('Omit ' + reference.id, reference.id));
     }
@@ -69,9 +81,42 @@ function useDraft(value, retainOmission = false) {
   $('omit').replaceChildren(...choices);
   $('omit').value = choices.some(({ value }) => value === omission) ? omission : '';
   $('omit-field').hidden = choices.length < 2;
-  showHistory(draft.history);
-  $('correction-status').hidden = true;
+}
+
+function renderReferences() {
+  const references = attachments();
+  $('reference-title').textContent = references.length ? 'Image attachments (' + references.length + ')' : 'Image attachments';
+  referenceList.replaceChildren(...references.map((reference, index) => {
+    const row = $('reference-template').content.firstElementChild.cloneNode(true);
+    row.dataset.index = index;
+    row.querySelector('legend').textContent = 'Image ' + (index + 1);
+    const select = row.querySelector('select');
+    const option = (role) => new Option(role[0].toUpperCase() + role.slice(1), role);
+    select.append(new Option('Select a role', ''), ...referenceRoles.map(option));
+    for (const field of row.querySelectorAll('[data-reference]')) {
+      const value = reference?.[field.dataset.reference];
+      if (typeof value === 'string') field.value = value;
+    }
+    if (!referenceRoles.includes(reference?.role)) select.value = '';
+    row.querySelector('[data-action="up"]').disabled = index === 0;
+    row.querySelector('[data-action="down"]').disabled = index === references.length - 1;
+    return row;
+  }));
+  setReferenceEditingState();
+}
+
+function setReferenceEditingState() {
+  $('reference-json-warning').hidden = !jsonEdited;
+  for (const row of referenceList.children) row.disabled = jsonEdited;
+  $('add-reference').disabled = jsonEdited;
+}
+
+function changeReferences(references) {
+  draft = { ...draft, references };
+  refreshOmissions();
+  $('draft-json').value = jsonFormat(currentDraft());
   clearOutput();
+  announce('Attachments changed. Compile again to update the output.');
 }
 
 function showHistory(history) {
@@ -186,11 +231,47 @@ form.addEventListener('input', (event) => {
   clearOutput();
   announce('Draft changed. Compile again to update the output.');
 });
+referenceList.addEventListener('input', ({ target }) => {
+  const field = target.dataset.reference;
+  if (!field || jsonEdited) return;
+  const index = Number(target.closest('fieldset').dataset.index);
+  const references = [...attachments()];
+  const previous = references[index];
+  references[index] = previous && typeof previous === 'object' && !Array.isArray(previous) ? { ...previous } : {};
+  references[index][field] = target.value;
+  changeReferences(references);
+});
+referenceList.addEventListener('click', ({ target }) => {
+  const action = target.dataset.action;
+  if (!action || jsonEdited) return;
+  const index = Number(target.closest('fieldset').dataset.index);
+  const references = [...attachments()];
+  const [reference] = references.splice(index, 1);
+  if (action !== 'remove') references.splice(index + (action === 'up' ? -1 : 1), 0, reference);
+  changeReferences(references);
+  renderReferences();
+  const nextIndex = action === 'remove' ? Math.min(index, references.length - 1) : index + (action === 'up' ? -1 : 1);
+  const nextRow = referenceList.children[nextIndex];
+  const sameButton = nextRow?.querySelector('[data-action="' + action + '"]:enabled');
+  (sameButton ?? nextRow?.querySelector('[data-reference]') ?? $('add-reference')).focus();
+});
+$('add-reference').addEventListener('click', () => {
+  if (jsonEdited) return;
+  const references = attachments();
+  const ids = new Set(references.map((entry) => entry?.id));
+  let number = 1;
+  while (ids.has('image-' + number)) number++;
+  const role = references.length === 0 && $('mode').value === 'edit' ? 'target' : 'style';
+  changeReferences([...references, { id: 'image-' + number, file: '', role, use: '' }]);
+  renderReferences();
+  referenceList.lastElementChild.querySelector('[data-reference="file"]').focus();
+});
 $('advanced').addEventListener('toggle', () => {
   if ($('advanced').open && !jsonEdited) $('draft-json').value = jsonFormat(currentDraft());
 });
 $('draft-json').addEventListener('input', () => {
   jsonEdited = true;
+  setReferenceEditingState();
   clearOutput();
   announce('Apply the edited draft JSON to update the form.');
 });

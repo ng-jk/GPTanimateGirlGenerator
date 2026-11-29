@@ -14,6 +14,11 @@
 .craft-advanced + .craft-advanced { margin-top: 14px; }
 .craft-advanced summary { cursor: pointer; font-weight: 670; }
 .craft-advanced .hint { margin: 9px 0; }
+.craft-reference { min-width: 0; margin: 0 0 12px; padding: 10px 12px 12px; border: 1px solid var(--rule); }
+.craft-reference legend { padding: 0 4px; font: 700 17px/1.2 var(--serif); }
+.craft-reference input, .craft-reference select, .craft-reference textarea { display: block; width: 100%; margin-top: 4px; font-weight: 400; }
+.craft-reference-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.craft-reference-fields .field { min-width: 0; }
 .craft-history { margin-top: 10px; }
 .craft-history ol { padding-left: 22px; }
 .craft-history li { margin-bottom: 10px; overflow-wrap: anywhere; font-size: 14px; }

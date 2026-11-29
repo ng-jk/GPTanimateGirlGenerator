@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **85.3/100** for style, with a range of **83–87/100**. The selected illustration scores range from 90 to 94 and manga-cover type from 92 to 95. Reaching Cartographer now uses the grouped-hair repaint with soft cobalt folds after it beat its predecessor in all three shared comparisons. Its first review meeting both quality minimums is recorded in the shortlist. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **85.0/100** for style, with a range of **81–87/100**. Illustration scores range from 90 to 94 and manga-cover type from 92 to 95. Profile Runner uses the satin repaint chosen in both direct comparisons. Its median style score was 81 across three blind reviews. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -335,6 +335,14 @@ Two follow-ups applied a single evidence-backed correction through Prompt Craft.
 The grouped hair repaint kept the softer navy folds and cleared some individual strands from around the eyes. It scored 87, 86 and 85 for style in three comparisons, ahead of the outgoing cover at 81, 84 and 81. Its illustration ratings were 89, 92 and 91. The first eligible review recorded 86 for style and 92 for both illustration and cover type. The later narrow cool-pink reflection scored 83 and 84 for style. It fragmented the pale crown band more than the broader edit.
 
 The grouped-hair repaint changed 1.84% of sampled pixels outside its planned region. The value correction was a fraction of a percent wider in aspect ratio. The other four outputs held their input dimensions. The ledger contains 282 generated studies and 361 blind rechecks. [Edit measurements](reach-revision-measurements.json) · [Trial ledger](trials.json)
+
+## Profile Runner shoulder overlap and satin sleeve
+
+Separate edits to the shoulder hair and back inset scored 77 and 81. In a shared comparison of both changes, the prose edit scored 78 and the edit with a full style reference scored 84. The second had a folded hair lock over the shoulder and retained the pink inset into the waist. Reviewers still saw dark slate cloth, directional grain, and an elevated badge. [Exact prompts and attachments](profile-shoulder-inset-experiments.json)
+
+A second pass used the same compiled draft with an optional local satin reference. The target-only edit scored 81, compared with 78 with the finish crop and 74 for the starting image in that review. The target-only edit also won both comparisons against the outgoing shortlist entry, 85 to 74 and 81 to 69. The shortlist uses its first review, which matches its median style score, with illustration at 92 and cover type at 95. Reviewers still saw an uninterrupted upper-sleeve sheen and long reflections on the shoulder hair. Each render condition was sampled once. [Shared browser and CLI draft](drafts/profile-broken-teal-planes.json) · [Trial ledger](trials.json)
+
+All six edits kept the input dimensions. The target-only satin edit changed 1.17% of sampled pixels outside its planned region. The edit with the finish crop changed 0.92%. The ledger contains 288 generated studies and 372 blind rechecks. [Edit measurements](profile-shoulder-inset-measurements.json)
 
 ## Run the benchmark
 

@@ -1,0 +1,132 @@
+{
+  "tool": "Codex built-in GPT Image generation",
+  "method": "Compare a shoulder-hair revision, a coat-back revision, and their combination, with and without a full style reference. The target is the original generated Profile Runner cover. Prompts preserve the character and editorial identity. The comparison reference stays local. Then use a shared compiled near-sleeve draft with and without a local finish crop from reference 15.",
+  "finishCrop": {
+    "file": "ref-15-near-sleeve.png",
+    "source": "ref-15",
+    "normalizedBox": [0.252, 0.337, 0.274, 0.412],
+    "rounding": "Multiply left and width by source width and top and height by source height. Round each value down.",
+    "sha256": "2e71b3b7c05c6274aff3d849373ef3493b812fa7a6b2296e26bfbdec56af368b"
+  },
+  "trials": [
+    {
+      "name": "profile-shoulder-loop-prose",
+      "base": "profile-contour-shape-prose",
+      "reference": "ref-15",
+      "attachments": [
+        "profile-contour-shape-prose.png"
+      ],
+      "editRegions": [
+        [
+          0.005,
+          0.163,
+          0.977,
+          0.265
+        ]
+      ],
+      "prompt": "Retouch image 1, the original Gateward Comics volume 4 portrait, on the entire existing portrait canvas with white paper. Keep its face identity, cap insignia and color, coat and book design identity, pose where unmentioned, custom Japanese letterforms, flare title, volume 4 disk, credit blocks, and Gateward Comics footer. Do not replace lettering or import existing character identity. Match hand-drawn manga dust-jacket ink and opaque satin paint. Use black-blue pencil joins, restrained bone and steel-blue highlights, and a compact readable silhouette. Export one full portrait with all four edges and lettering visible.\nRedraw the hair volume from the nape shoulder junction: paint one substantial, broad butter-blond wave that folds in a compact teardrop over the far shoulder, with its lowest point slightly below the near shoulder's top. Let a secondary shadowed loop fall immediately down along the far side of the spine. The off-shoulder fan exiting left should become fuller near the body, then pinch into three distinct folded tips with dark taupe pockets and line weight at overlaps. Maintain open white gaps between two tips and keep the volume badge clear. Build a dark underside, taupe middle, and thin oatmeal edge at each major fold, using hand-painted line-ended highlights. Keep the face, near sleeve, and torso unchanged."
+    },
+    {
+      "name": "profile-peach-inset-prose",
+      "base": "profile-contour-shape-prose",
+      "reference": "ref-15",
+      "attachments": [
+        "profile-contour-shape-prose.png"
+      ],
+      "editRegions": [
+        [
+          0.267,
+          0.227,
+          0.666,
+          0.482
+        ]
+      ],
+      "prompt": "Retouch image 1, the original Gateward Comics volume 4 portrait, on the entire existing portrait canvas with white paper. Keep its face identity, cap insignia and color, coat and book design identity, pose where unmentioned, custom Japanese letterforms, flare title, volume 4 disk, credit blocks, and Gateward Comics footer. Do not replace lettering or import existing character identity. Match hand-drawn manga dust-jacket ink and opaque satin paint. Use black-blue pencil joins, restrained bone and steel-blue highlights, and a compact readable silhouette. Export one full portrait with all four edges and lettering visible.\nReshape the back's negative space and panel without moving the face or skirt hem. Raise the near shoulder seam under the hair and change the back waist into a deeper clean inward S turn. Carve a single elongated soft blush inset into the coat back directly between the sleeves: it starts beneath the far shoulder, slopes down toward the pinched waist, and ends in a pointed seam above the hip. The near arm passes visibly in front of its left edge. Keep a slate-blue reflected plane along the top of the near arm split by terminated charcoal fold edges, then a slimmer silver-white vertical trim only at the seam. Deepen coat shadows from teal to ink-blue around the panel. Preserve the original left lining, cuff, near glove, and garnet book."
+    },
+    {
+      "name": "profile-hair-and-inset-prose",
+      "base": "profile-contour-shape-prose",
+      "reference": "ref-15",
+      "attachments": [
+        "profile-contour-shape-prose.png"
+      ],
+      "editRegions": [
+        [
+          0.005,
+          0.163,
+          0.977,
+          0.265
+        ],
+        [
+          0.267,
+          0.227,
+          0.666,
+          0.482
+        ]
+      ],
+      "prompt": "Retouch image 1, the original Gateward Comics volume 4 portrait, on the entire existing portrait canvas with white paper. Keep its face identity, cap insignia and color, coat and book design identity, pose where unmentioned, custom Japanese letterforms, flare title, volume 4 disk, credit blocks, and Gateward Comics footer. Do not replace lettering or import existing character identity. Match hand-drawn manga dust-jacket ink and opaque satin paint. Use black-blue pencil joins, restrained bone and steel-blue highlights, and a compact readable silhouette. Export one full portrait with all four edges and lettering visible.\nStart by fixing the shoulder to waist silhouette, then repaint hair so the garment seams stay readable.\nReshape the back's negative space and panel without moving the face or skirt hem. Raise the near shoulder seam under the hair and change the back waist into a deeper clean inward S turn. Carve a single elongated soft blush inset into the coat back directly between the sleeves: it starts beneath the far shoulder, slopes down toward the pinched waist, and ends in a pointed seam above the hip. The near arm passes visibly in front of its left edge. Keep a slate-blue reflected plane along the top of the near arm split by terminated charcoal fold edges, then a slimmer silver-white vertical trim only at the seam. Deepen coat shadows from teal to ink-blue around the panel. Preserve the original left lining, cuff, near glove, and garnet book.\nRedraw the hair volume from the nape shoulder junction: paint one substantial, broad butter-blond wave that folds in a compact teardrop over the far shoulder, with its lowest point slightly below the near shoulder's top. Let a secondary shadowed loop fall immediately down along the far side of the spine. The off-shoulder fan exiting left should become fuller near the body, then pinch into three distinct folded tips with dark taupe pockets and line weight at overlaps. Maintain open white gaps between two tips and keep the volume badge clear. Build a dark underside, taupe middle, and thin oatmeal edge at each major fold, using hand-painted line-ended highlights. Keep the face, and keep the revised sleeve and torso seams readable."
+    },
+    {
+      "name": "profile-hair-and-inset-style",
+      "base": "profile-contour-shape-prose",
+      "reference": "ref-15",
+      "attachments": [
+        "profile-contour-shape-prose.png",
+        "ref-15.png"
+      ],
+      "editRegions": [
+        [
+          0.005,
+          0.163,
+          0.977,
+          0.265
+        ],
+        [
+          0.267,
+          0.227,
+          0.666,
+          0.482
+        ]
+      ],
+      "prompt": "Retouch image 1, the original Gateward Comics volume 4 portrait, on the entire existing portrait canvas with white paper. Keep its face identity, cap insignia and color, coat and book design identity, pose where unmentioned, custom Japanese letterforms, flare title, volume 4 disk, credit blocks, and Gateward Comics footer. Do not replace lettering or import existing character identity. Match hand-drawn manga dust-jacket ink and opaque satin paint. Use black-blue pencil joins, restrained bone and steel-blue highlights, and a compact readable silhouette. Export one full portrait with all four edges and lettering visible.\nUse image 2 only to judge contour density, where the hair overlaps the shoulder, the weight of large ink-blue shadow planes against an isolated peach plane, and the small hard highlights on the frosted sleeve. Preserve the scene, title, label, character, and typography of image 1.\nStart by fixing the shoulder to waist silhouette, then repaint hair so the garment seams stay readable.\nReshape the back's negative space and panel without moving the face or skirt hem. Raise the near shoulder seam under the hair and change the back waist into a deeper clean inward S turn. Carve a single elongated soft blush inset into the coat back directly between the sleeves: it starts beneath the far shoulder, slopes down toward the pinched waist, and ends in a pointed seam above the hip. The near arm passes visibly in front of its left edge. Keep a slate-blue reflected plane along the top of the near arm split by terminated charcoal fold edges, then a slimmer silver-white vertical trim only at the seam. Deepen coat shadows from teal to ink-blue around the panel. Preserve the original left lining, cuff, near glove, and garnet book.\nRedraw the hair volume from the nape shoulder junction: paint one substantial, broad butter-blond wave that folds in a compact teardrop over the far shoulder, with its lowest point slightly below the near shoulder's top. Let a secondary shadowed loop fall immediately down along the far side of the spine. The off-shoulder fan exiting left should become fuller near the body, then pinch into three distinct folded tips with dark taupe pockets and line weight at overlaps. Maintain open white gaps between two tips and keep the volume badge clear. Build a dark underside, taupe middle, and thin oatmeal edge at each major fold, using hand-painted line-ended highlights. Keep the face, and keep the revised sleeve and torso seams readable."
+    },
+    {
+      "name": "profile-teal-planes-target",
+      "base": "profile-hair-and-inset-style",
+      "reference": "ref-15",
+      "draft": "drafts/profile-broken-teal-planes.json",
+      "withoutReference": "satin",
+      "attachments": [
+        "profile-hair-and-inset-style.png"
+      ],
+      "editRegions": [
+        [
+          0.245,
+          0.268,
+          0.402,
+          0.537
+        ]
+      ],
+      "prompt": "Repaint only the blue fabric and reflective stripe on the nearer sleeve of this original Gateward Comics manga cover.\n\nUse a 940 × 1673 design canvas (width × height).\n\nFocal read: The upward-looking face and folded blonde hair remain the first read. The sleeve carries a few sharp reflections below them.\n\nMoment and subject: The same adult courier looks up with her book held at her side. The near arm, red cuff, and pale glove keep their original gesture.\n\nValue structure: Keep a continuous dark ink-blue ground on the sleeve. Group the upper-arm half-tone and two small reflected shapes so the arm reads clearly at thumbnail size.\n\nLight and falloff: Break the elbow reflection into a short angular teal patch on the outside of the blue fabric and a separate silvery white glint in the stripe. Let each stop abruptly at a fold.\n\nFraming and depth: Keep the sleeve boundary and seams in place from shoulder to red cuff. The sleeve still crosses in front of the blush-colored back inset.\n\nColor roles: Use deep muted navy for the shadow, low-chroma petrol blue for the ground, localized teal for reflected light and cool ivory with slate-blue shadows on the stripe.\n\nSurface behavior: Paint broad, opaque satin planes. Leave quiet continuous pigment between the short reflections. Keep brush grain out of the flat shadow and use highlights that describe individual creases.\n\nDrawing and finish: Carry charcoal-blue contour emphasis through the fold turns. Reserve the hardest interior blue edge for the near elbow and soften the edge of the upper-arm half-tone.\n\nImage inputs in attachment order:\nImage 1 (target): This is the complete original cover. Preserve the character, framing and all the artwork outside the near sleeve.\n\nChange only these elements:\n- Replace busy shading on the near sleeve with smooth petrol-blue planes and crisp irregular teal elbow reflections.\n- Repaint the separate stripe glint pale cool ivory and retain its width and edges.\n\nPreserve these elements:\n- Existing sleeve outline and seam placement, pink inset, shoulder hair overlap, skin, cuffs, gloves, book, coat silhouette and background.\n- Full portrait canvas and all existing headline, masthead, volume badge, credits and imprint positions and lettering."
+    },
+    {
+      "name": "profile-teal-planes-finish",
+      "base": "profile-hair-and-inset-style",
+      "reference": "ref-15",
+      "draft": "drafts/profile-broken-teal-planes.json",
+      "attachments": [
+        "profile-hair-and-inset-style.png",
+        "ref-15-near-sleeve.png"
+      ],
+      "editRegions": [
+        [
+          0.245,
+          0.268,
+          0.402,
+          0.537
+        ]
+      ],
+      "prompt": "Repaint only the blue fabric and reflective stripe on the nearer sleeve of this original Gateward Comics manga cover.\n\nUse a 940 × 1673 design canvas (width × height).\n\nFocal read: The upward-looking face and folded blonde hair remain the first read. The sleeve carries a few sharp reflections below them.\n\nMoment and subject: The same adult courier looks up with her book held at her side. The near arm, red cuff, and pale glove keep their original gesture.\n\nValue structure: Keep a continuous dark ink-blue ground on the sleeve. Group the upper-arm half-tone and two small reflected shapes so the arm reads clearly at thumbnail size.\n\nLight and falloff: Break the elbow reflection into a short angular teal patch on the outside of the blue fabric and a separate silvery white glint in the stripe. Let each stop abruptly at a fold.\n\nFraming and depth: Keep the sleeve boundary and seams in place from shoulder to red cuff. The sleeve still crosses in front of the blush-colored back inset.\n\nColor roles: Use deep muted navy for the shadow, low-chroma petrol blue for the ground, localized teal for reflected light and cool ivory with slate-blue shadows on the stripe.\n\nSurface behavior: Paint broad, opaque satin planes. Leave quiet continuous pigment between the short reflections. Keep brush grain out of the flat shadow and use highlights that describe individual creases.\n\nDrawing and finish: Carry charcoal-blue contour emphasis through the fold turns. Reserve the hardest interior blue edge for the near elbow and soften the edge of the upper-arm half-tone.\n\nImage inputs in attachment order:\nImage 1 (target): This is the complete original cover. Preserve the character, framing and all the artwork outside the near sleeve.\nImage 2 (finish): Read the size and abrupt ends of the teal highlight planes and the distinct hard glints on the pale stripe. Keep the geometry and identity of image 1.\n\nChange only these elements:\n- Replace busy shading on the near sleeve with smooth petrol-blue planes and crisp irregular teal elbow reflections.\n- Repaint the separate stripe glint pale cool ivory and retain its width and edges.\n\nPreserve these elements:\n- Existing sleeve outline and seam placement, pink inset, shoulder hair overlap, skin, cuffs, gloves, book, coat silhouette and background.\n- Full portrait canvas and all existing headline, masthead, volume badge, credits and imprint positions and lettering."
+    }
+  ]
+}
