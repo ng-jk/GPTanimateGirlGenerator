@@ -1,0 +1,38 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 953,
+    "height": 1651
+  },
+  "brief": "Refine only the lower blue skirt planes in the original Acrobat Cadet manga cover.",
+  "focal": "Preserve the original character and cover hierarchy, with restrained opaque fabric planes in the repaired area.",
+  "decisions": {
+    "moment": "The same original adult acrobat holds the raised-arm pose and splayed glove in the same position. Preserve the face, shoulders, motion, small role lines and exact creator names.",
+    "values": "Keep the large navy skirt silhouette. Add separate cobalt and subdued violet turning planes inside the existing red shape.",
+    "light": "Set one short slate-blue reflection on the left skirt fold and one brief cool-violet midtone in the lower apron. Give each a firm start at a crease and soft falloff in the rounded fabric.",
+    "space": "Return all four edges of the full original 953 by 1651 cover. Repaint the front and left skirt folds inside x 5.6% to 64.0% and y 54.8% to 99.4%, with the exact existing red apron outline. Keep all surrounding geometry and every typography placement.",
+    "color": "Use dark cobalt and petrol blue with restrained violet half-tones, pale icy periwinkle for the sleeve stripe, and muted cyan light. Retain the gold, red piping, original bright face and paper, and keep each blue subordinate to the figure and typography.",
+    "material": "Use opaque satin with three broad folded value fields and a few short tapered contour starts. Blend the new paint naturally into the existing garment. Keep the established outlines and seams.",
+    "finish": "Keep all original drawn marks beyond the treated cloth and preserve exact text and readable lettering. One complete tall printed page is the output."
+  },
+  "references": [
+    {
+      "id": "original",
+      "role": "target",
+      "file": "../reference-inputs/leap-apron-credits-overprint.png",
+      "use": "Complete original generated cover and sole authority for crop, layout, all ink contours and all editorial marks."
+    },
+    {
+      "id": "detail",
+      "role": "insert",
+      "file": "../reference-inputs/leap-local-fabric-repaint.png",
+      "use": "Prepared paint for the large front and left cobalt skirt folds inside and just outside the red apron piping at x 5.6% to 64.0% and y 54.8% to 99.4%. Match the new reflections inside the original boundaries; the crop edges are only positioning guides."
+    }
+  ],
+  "change": [
+    "Refine the cloth paint inside the named front and left skirt folds without changing geometry."
+  ],
+  "preserve": [
+    "Exact original full portrait framing, hair, face, pose, hands, type, publisher imprint, volume badge, all seam positions, and the blue garment contours outside the area."
+  ]
+}

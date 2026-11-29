@@ -1,0 +1,38 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 940,
+    "height": 1672
+  },
+  "brief": "Repaint the near sleeve, lower coat and matching blue fabric on the original tall Profile Runner manga cover.",
+  "focal": "The existing face, folded blonde hair and rose inset stay dominant. The frosted sleeve stripe guides the long diagonal into the coat.",
+  "decisions": {
+    "moment": "Keep the same original adult courier, cap, upward gaze, steady book hand and turned shoulder. Preserve the complete original portrait and cover marks.",
+    "values": "Group the uniform into a connected mid-dark petrol base, deep navy at occlusions and two broad cool blue half-tones. Keep at least half of the primary sleeve in unbroken mid-dark blue. Give the palest stripe clearly visible blue-gray shadow shapes.",
+    "light": "Widen the calm upper-arm light plane and feather its lower border into cobalt at the elbow. Run a single cool-white broad highlight down the stripe and interrupt it at two existing bends with softer blue-shadow shapes. Use one short blue reflected patch on the hip fold.",
+    "space": "Keep the same tall 940 by 1672 crop and all four paper edges. Preserve the exact openings around the head and waist, rose inset, sleeve stripe widths, coat contour and existing tilt of each fold.",
+    "color": "Use petrol blue and dark cobalt for the cloth, cool ivory and slate periwinkle on the stripe, and retain rose panel, red cuff, pale glove, blonde hair and all print colors.",
+    "material": "Make the wool-satin coat read as broad opaque painted planes with a few irregular cool reflections, gradual transitions over rounded cloth and a few crisp ends at existing crease stops. Flatten the sharply triangular stripe highlights into broad folded matte-satin bands.",
+    "finish": "Preserve the existing linework and outline hierarchy. Replace specular noise only inside the blue fabric and the pale stripe. Keep pencil or ink boundaries, facial features and all letterforms in place."
+  },
+  "references": [
+    {
+      "id": "art",
+      "file": "../reference-inputs/profile-icy-sleeve-panel.png",
+      "role": "target",
+      "use": "Original generated cover. Keep its exact character, silhouette, composition, lettering and full page trim."
+    },
+    {
+      "id": "fabric",
+      "file": "../reference-inputs/profile-satin-sample.png",
+      "role": "finish",
+      "use": "Match broad cloth planes, the short dark contour turns that hold the stripe and the soft blue-white transition from the two larger satin folds. Preserve all image 1 geometry, identity, lettering and stripe position."
+    }
+  ],
+  "change": [
+    "Repaint the blue cloth and pale satin stripe with the designated large value planes and selective fold reflections."
+  ],
+  "preserve": [
+    "Face, hair volumes, glove and grasp, existing garment outlines and seam positions, crop, full width and height, all editorial marks and readable lettering."
+  ]
+}
