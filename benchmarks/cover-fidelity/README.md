@@ -474,6 +474,14 @@ Each of ten supplied covers served as the only GPT Image attachment. The prompt 
 
 All ten returned within 0.13% of the source aspect ratio. The frame check found no full-length neutral edge bands. In the aligned comparisons, 4.54% to 15.95% of sampled pixels outside the planned object boxes changed above the color threshold. The results are edited versions of the supplied illustrations and carry their original titles and imprint. The 100/100 gate accepts zero in this study. The separately drawn selection remains at 83.5 on average. The full ledger contains 450 renders and 587 blind rechecks. [Framing and drift](retained-lettering-measurements.json)
 
+## Reapplying prop corrections from the supplied cover
+
+Four matched pairs used an identical correction prompt per pair. One render started from the supplied cover and the other started from the previous prop edit. Both used a single attachment. All eight results returned 954 × 1649 without a detected full-length edge strip. Pixel changes outside the planned area depended on the starting image. For the book, the direct version changed 2.31% of sampled pixels outside the book area compared with the supplied cover. The revision changed 2.05% against its immediate target and 7.97% against the supplied cover. [Exact prompts](prop-refinement-experiments.json) · [Framing and drift](prop-refinement-measurements.json)
+
+The direct book edit won 95 to 90 and 94 to 89. It kept the original book's pale rails and subdued violet surface, with some remaining mottling. The direct blade edit won 98 to 95 and 95 to 93. Reviewers still saw broad gold highlights near the ear. A faint mark from the source capture remains at upper left on that edit. The two ribbon and two brass-collar refinements scored below their starting covers in their matched reviews. [Blind comparisons](prop-refinement-paired.json)
+
+The revised ten-cover source-edit selection uses the lower independent score for each of the two replacements. It averages 95.0 for style, with a range of 93–98. The variant that led the first blade comparison scored 98 there and 95 on recheck. No cover reached 100. The ledger now contains 458 renders and 595 blind rechecks. [Updated ten-cover selection](prop-refinement-reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

@@ -1,0 +1,94 @@
+{
+  "method": "Eight native GPT Image renders, one for each combination of four corrections and two starting images. Within each lane the prompt is byte-identical. The only intervention is using the supplied cover or the most recent edited version as input.",
+  "origin": "source-retouch",
+  "lanes": {
+    "leap": {
+      "reference": "ref-21",
+      "anchor": "leap-source-object.png",
+      "editRegion": [
+        0.14,
+        0.012,
+        0.402,
+        0.212
+      ],
+      "conditions": [
+        {
+          "candidate": "leap-prop-direct.png",
+          "attachment": "ref-21.png",
+          "prompt": "Retouch the attached complete tall printed cover. Keep its original edge-to-edge 106:183 paperback crop, all four outer edges, all existing print including the exact title and credits, and the visible composition, figure, values, texture and ink. Edit only the small area described below. Match the shape language and reflected light of the adjacent original paint. Preserve all other marks. Return the complete illustrated cover.\n\nOn the blue-teal fabric ribbon knot immediately above the head, paint two small curved pale teal bands following its current fold. They are visible nearer the middle of the wrap and integrated with the existing highlight. Taper each end into blue-gray at the dark outer seam, breaking the pale pigment gently where the fabric turns away. Keep all outlines, outer folds, overlap with the hair, and the original adjacent teal, pink and lavender reflections."
+        },
+        {
+          "candidate": "leap-prop-revise.png",
+          "attachment": "leap-source-object.png",
+          "prompt": "Retouch the attached complete tall printed cover. Keep its original edge-to-edge 106:183 paperback crop, all four outer edges, all existing print including the exact title and credits, and the visible composition, figure, values, texture and ink. Edit only the small area described below. Match the shape language and reflected light of the adjacent original paint. Preserve all other marks. Return the complete illustrated cover.\n\nOn the blue-teal fabric ribbon knot immediately above the head, paint two small curved pale teal bands following its current fold. They are visible nearer the middle of the wrap and integrated with the existing highlight. Taper each end into blue-gray at the dark outer seam, breaking the pale pigment gently where the fabric turns away. Keep all outlines, outer folds, overlap with the hair, and the original adjacent teal, pink and lavender reflections."
+        }
+      ]
+    },
+    "blade": {
+      "reference": "ref-19",
+      "anchor": "blade-source-object.png",
+      "editRegion": [
+        0.604,
+        0.313,
+        0.142,
+        0.096
+      ],
+      "conditions": [
+        {
+          "candidate": "blade-prop-direct.png",
+          "attachment": "ref-19.png",
+          "prompt": "Retouch the attached complete tall printed cover. Keep its original edge-to-edge 106:183 paperback crop, all four outer edges, all existing print including the exact title and credits, and the visible composition, figure, values, texture and ink. Edit only the small area described below. Match the shape language and reflected light of the adjacent original paint. Preserve all other marks. Return the complete illustrated cover.\n\nOnly change the small gold fitting immediately to the viewer's right of the face. Make it read as three overlapping gold segments with a shallow dark notch inside the upper segment, following the existing clasp silhouette. Give it two or three short irregular gold-white facets separated by muted ochre and warm shadow. Keep the existing subdued gold and ink scale, and retain the clasp's contact shadow against the uniform. Hold the paint of the surrounding shoulder and the cyan plate exactly."
+        },
+        {
+          "candidate": "blade-prop-revise.png",
+          "attachment": "blade-source-object.png",
+          "prompt": "Retouch the attached complete tall printed cover. Keep its original edge-to-edge 106:183 paperback crop, all four outer edges, all existing print including the exact title and credits, and the visible composition, figure, values, texture and ink. Edit only the small area described below. Match the shape language and reflected light of the adjacent original paint. Preserve all other marks. Return the complete illustrated cover.\n\nOnly change the small gold fitting immediately to the viewer's right of the face. Make it read as three overlapping gold segments with a shallow dark notch inside the upper segment, following the existing clasp silhouette. Give it two or three short irregular gold-white facets separated by muted ochre and warm shadow. Keep the existing subdued gold and ink scale, and retain the clasp's contact shadow against the uniform. Hold the paint of the surrounding shoulder and the cyan plate exactly."
+        }
+      ]
+    },
+    "epee": {
+      "reference": "ref-03",
+      "anchor": "epee-source-object.png",
+      "editRegion": [
+        0.305,
+        0.442,
+        0.305,
+        0.121
+      ],
+      "conditions": [
+        {
+          "candidate": "epee-prop-direct.png",
+          "attachment": "ref-03.png",
+          "prompt": "Retouch the attached complete tall printed cover. Keep its original edge-to-edge 106:183 paperback crop, all four outer edges, all existing print including the exact title and credits, and the visible composition, figure, values, texture and ink. Edit only the small area described below. Match the shape language and reflected light of the adjacent original paint. Preserve all other marks. Return the complete illustrated cover.\n\nOnly change the small brass collar ornament under the chin to two interlocking leaf shapes. Retain the compact original contour and its thin dark ink. Keep the leaf ridges small and quiet, using one short pale-ochre glint on each and a deeper soft brown-violet contact shadow below. Keep the original cyan piping and nearby purple fabric paint, smooth copper-to-brown transition and original ambient light."
+        },
+        {
+          "candidate": "epee-prop-revise.png",
+          "attachment": "epee-source-object.png",
+          "prompt": "Retouch the attached complete tall printed cover. Keep its original edge-to-edge 106:183 paperback crop, all four outer edges, all existing print including the exact title and credits, and the visible composition, figure, values, texture and ink. Edit only the small area described below. Match the shape language and reflected light of the adjacent original paint. Preserve all other marks. Return the complete illustrated cover.\n\nOnly change the small brass collar ornament under the chin to two interlocking leaf shapes. Retain the compact original contour and its thin dark ink. Keep the leaf ridges small and quiet, using one short pale-ochre glint on each and a deeper soft brown-violet contact shadow below. Keep the original cyan piping and nearby purple fabric paint, smooth copper-to-brown transition and original ambient light."
+        }
+      ]
+    },
+    "profile": {
+      "reference": "ref-15",
+      "anchor": "profile-source-object.png",
+      "editRegion": [
+        0.817,
+        0.803,
+        0.183,
+        0.145
+      ],
+      "conditions": [
+        {
+          "candidate": "profile-prop-direct.png",
+          "attachment": "ref-15.png",
+          "prompt": "Retouch the attached complete tall printed cover. Keep its original edge-to-edge 106:183 paperback crop, all four outer edges, all existing print including the exact title and credits, and the visible composition, figure, values, texture and ink. Edit only the small area described below. Match the shape language and reflected light of the adjacent original paint. Preserve all other marks. Return the complete illustrated cover.\n\nOnly change the center ornament on the visible panel of the dispatch book held at the right trim. Add a very small shallow compass rose in the existing low-contrast dull gilt. Keep both original horizontal tooling bands and their width from corner to corner, plus the narrow clasp, book corner and the weathered gray-purple leather value. Use a muted painted line with irregular small edges, no dense leather grain or raised rim. Keep fingers, thumb separation, book thickness and all original crop contacts."
+        },
+        {
+          "candidate": "profile-prop-revise.png",
+          "attachment": "profile-source-object.png",
+          "prompt": "Retouch the attached complete tall printed cover. Keep its original edge-to-edge 106:183 paperback crop, all four outer edges, all existing print including the exact title and credits, and the visible composition, figure, values, texture and ink. Edit only the small area described below. Match the shape language and reflected light of the adjacent original paint. Preserve all other marks. Return the complete illustrated cover.\n\nOnly change the center ornament on the visible panel of the dispatch book held at the right trim. Add a very small shallow compass rose in the existing low-contrast dull gilt. Keep both original horizontal tooling bands and their width from corner to corner, plus the narrow clasp, book corner and the weathered gray-purple leather value. Use a muted painted line with irregular small edges, no dense leather grain or raised rim. Keep fingers, thumb separation, book thickness and all original crop contacts."
+        }
+      ]
+    }
+  }
+}

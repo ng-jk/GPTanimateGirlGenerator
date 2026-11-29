@@ -12,6 +12,8 @@ If the character changes, name the individual paint shapes or features to adjust
 
 For a prop variation with the same print design, retain the existing lettering, crop, pose and surrounding artwork. Give the new prop a shape, scale and point of contact. Describe how the adjoining light and ink carry onto it. Keep the number and publisher mark if they belong on the requested version. Review the prop close up and compare the outer paint and all four edges before selecting the result.
 
+When a follow-up correction changes paint that was already close, try the same correction from the supplied cover and from the last edit. Compare each result with its own immediate target and with the supplied artwork. This reveals whether small changes are accumulating between passes. Include the previous version in each blind comparison.
+
 Run the draft and check the entire trim, then inspect the targeted details and one painted area outside the planned changes. On a full-bleed cover, `frame --check-bleed` can flag neutral strips introduced by an edit. `drift` compares aligned differences inside and outside the supplied rectangles. `edges` can show whether protected boundaries moved. Skip aligned measurements when the returned aspect ratio differs by more than 2%. For API editing, an optional mask can mark the permitted regions. [Mask usage](draft.md#guide-a-local-api-edit-with-a-mask)
 
 Record work generated from the supplied illustration as `source-retouch` in visual reviews. Give every version a fresh blind comparison against the reference. Check the lettering and image finish at the same time, because matching old paint closely can leave a mismatched face or new type that breaks the original overlap. [Review protocol](review.md)
