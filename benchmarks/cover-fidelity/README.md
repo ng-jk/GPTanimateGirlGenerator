@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **84.5/100** for style, with a range of **79–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **84.4/100** for style, with a range of **80–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -620,7 +620,15 @@ One compact Rings draft compiled as text alone, with a transparent hip-to-knee-t
 
 The filled guide covered more of the intended right heel window. Near-white share in that window was 13.88%, compared with 17.29% on the source and 44.30% on the text edit. Both pale paint and white paper contribute to this measurement. The text-only cover's review found clearer bends overall. The follow-up that lowered the rear boot left the toe and heel harder to distinguish in the crop. [Frame and local measurements](returning-leg-pose-measurements.json)
 
-The crown-light follow-up kept the new pose and changed 0.88% of sampled pixels outside the hair window. It beat the outgoing cover 79 to 71 and 88 to 81, and its immediate input 79 to 78 and 80 to 77. It still has continuous crown bands, dark hem openings and a chain that clears the lower credits. Its four style reviews were 79, 88, 79 and 80. Selecting the lower-middle score of 79 lowers the ten-cover average from 84.7 to 84.5 despite both direct wins. Zero covers meet the 100/100 style target. The ledger contains 573 renders and 826 blind rechecks. [Ten-cover selection](reviews.json) · [Blind comparisons](returning-leg-pose-paired.json)
+The crown-light follow-up kept the new pose and changed 0.88% of sampled pixels outside the hair window. It beat the outgoing cover 79 to 71 and 88 to 81, and its immediate input 79 to 78 and 80 to 77. It still has continuous crown bands, dark hem openings and a chain that clears the lower credits. Its four style reviews were 79, 88, 79 and 80. Selecting the lower-middle score of 79 lowered the ten-cover average from 84.7 to 84.5 despite both direct wins. At this stage the ledger contained 573 renders and 826 blind rechecks. [Blind comparisons](returning-leg-pose-paired.json)
+
+## Weaving a chain through the credits and restoring the pale lower field
+
+Rings' lower chain edits used the same request with and without a transparent route. Both drew the right-edge descent and the loop under the foreground leg. The two edits tied at 80 and at 83 in blind review. The guide put a visible fragment between the credit rows, but it appeared upright and detached. A follow-up to the text edit exposed a partial link on the diagonal between rows. It changed 0.54% of sampled pixels outside the planned window and beat the outgoing cover 81 to 77 in both reviews. Reviewers still saw an abrupt fragment near the second rule and smoother metal than in the source. [Prompts and path draft](chain-and-pastel-trim-experiments.json) · [Blind comparisons](chain-and-pastel-trim-paired.json)
+
+Both initial Leap edits and the follow-up returned narrow covers within 0.07% of the source aspect ratio. Adding the pale color field and partly visible underskirt beat the trim-only edit 72 to 65 and 80 to 72. Extending the shaded scallops led the pale-field version 83 to 81 and 80 to 78, and beat the outgoing wider cover 83 to 74 and 80 to 73. The lower colors still blend too evenly, and the skirt has stronger satin highlights than the source. [Trim and edit measurements](chain-and-pastel-trim-measurements.json) · [Blind comparisons](chain-and-pastel-trim-paired.json)
+
+Both follow-ups entered the selection at the lower of their two style reviews, 81 for Rings and 80 for Leap. The ten-cover average is 84.4, compared with 84.5 before these replacements. Zero covers meet the 100/100 style target. The ledger contains 579 renders and 844 blind rechecks. [Ten-cover selection](reviews.json)
 
 ## Run the benchmark
 

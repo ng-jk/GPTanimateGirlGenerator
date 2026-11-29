@@ -1,0 +1,151 @@
+{
+  "method": "Rings uses the same local chain-continuation prompt with and without a transparent path guide. Leap uses the same request for a narrower paper trim, with and without a local underskirt and lower color-field edit. Two focused follow-ups add one exposed link between the Rings credit groups and extend the Leap underskirt into irregular shaded folds.",
+  "origin": "generated-retouch",
+  "lanes": {
+    "rings": {
+      "reference": "ref-17",
+      "anchor": "rings-returning-pose-crown-planes.png",
+      "priorShortlist": "rings-returning-pose-crown-planes.png",
+      "reviewRegions": "phase67/rings-regions.json",
+      "editRegion": [
+        0.533,
+        0.593,
+        0.467,
+        0.407
+      ],
+      "probes": {
+        "white paper around lower credits": [
+          0.785,
+          0.779,
+          0.214,
+          0.208
+        ],
+        "bottom arc window": [
+          0.626,
+          0.924,
+          0.301,
+          0.055
+        ]
+      },
+      "guides": {
+        "guide": "drafts/rings-credit-chain-path.json"
+      },
+      "conditions": [
+        {
+          "candidate": "rings-credit-chain-text.png",
+          "condition": "text",
+          "attachments": [
+            "rings-returning-pose-crown-planes.png"
+          ],
+          "prompt": "Retouch this exact existing full-bleed tall 106:183 printed manga cover. In the lower-right corner only, continue the existing gray-green chain behind the raised right boot and over the white paper. Reappear at the right trim just below the long navy sleeve. Let the strand hang down along the right trim and bend into one loose low arc just under the credit block, running left behind the foreground stocking near the bottom. Use correct alternating interlocked elongated and foreshortened links, cool dark green-gray outer ink and short broken ivory-silver reflections. The original lower-right black credits remain the same size and position, crisply printed in front of the chain. A small local paper-colored knockout preserves their legibility where one or two links tuck behind the ends of the rules. Leave exact wording, imprint and all other art unchanged. Preserve both legs and heels, the large white field, cropped sleeve, face, hair, emblem, gloves, upper chain, and the original narrow trim. Return the entire cover.",
+          "editRegion": [
+            0.533,
+            0.593,
+            0.467,
+            0.407
+          ]
+        },
+        {
+          "candidate": "rings-credit-chain-guide.png",
+          "condition": "guide",
+          "attachments": [
+            "rings-returning-pose-crown-planes.png",
+            "rings-credit-chain-path.png"
+          ],
+          "prompt": "Retouch this exact existing full-bleed tall 106:183 printed manga cover. In the lower-right corner only, continue the existing gray-green chain behind the raised right boot and over the white paper. Reappear at the right trim just below the long navy sleeve. Let the strand hang down along the right trim and bend into one loose low arc just under the credit block, running left behind the foreground stocking near the bottom. Use correct alternating interlocked elongated and foreshortened links, cool dark green-gray outer ink and short broken ivory-silver reflections. The original lower-right black credits remain the same size and position, crisply printed in front of the chain. A small local paper-colored knockout preserves their legibility where one or two links tuck behind the ends of the rules. Leave exact wording, imprint and all other art unchanged. Preserve both legs and heels, the large white field, cropped sleeve, face, hair, emblem, gloves, upper chain, and the original narrow trim. Return the entire cover. Image 2 shows only the route of the new lower chain. The blue-gray path marks the chain center; the short gap at the right is where it passes behind the credits, and the left end should disappear behind the bent leg. Use it only for path location. Use Image 1 for every color, surface and existing element.",
+          "editRegion": [
+            0.533,
+            0.593,
+            0.467,
+            0.407
+          ]
+        },
+        {
+          "candidate": "rings-credit-chain-mid-link.png",
+          "condition": "aligned partial link between credits",
+          "attachments": [
+            "rings-credit-chain-text.png"
+          ],
+          "prompt": "Retouch this exact full-bleed tall 106:183 printed manga cover. Add only one short diagonal glimpsed piece of the same gray-green chain in the small white passage between the two original lower-right black credit groups, visibly aligned on a down-left diagonal from the end of the right-edge descent toward the start of the lower returning arc. It can be the exposed curved side of a single flattened link, with a thin dark blue-green lower ink edge and a short broken ivory-silver outer highlight. Let both ends of that link disappear behind the printed white separation where they meet the type. Keep a clean white gap at black strokes and preserve both thin rules, all exact Japanese credit writing and the publisher imprint. The partial link should be obviously part of the continuous arch when the page is viewed small. Hold the existing lower and upper chain layout, color and overlaps and all remaining print, figure, pose and paint exactly. Return the entire original tall narrow cover.",
+          "editRegion": [
+            0.812,
+            0.796,
+            0.183,
+            0.126
+          ]
+        }
+      ]
+    },
+    "leap": {
+      "reference": "ref-21",
+      "anchor": "leap-staging-plate-with-style.png",
+      "priorShortlist": "leap-staging-plate-with-style.png",
+      "reviewRegions": "phase67/leap-regions.json",
+      "editRegion": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "probes": {
+        "left lower field": [
+          0,
+          0.872,
+          0.16,
+          0.125
+        ],
+        "short left underskirt area": [
+          0.01,
+          0.664,
+          0.12,
+          0.189
+        ]
+      },
+      "guides": {},
+      "conditions": [
+        {
+          "candidate": "leap-underskirt-trim.png",
+          "condition": "trim",
+          "attachments": [
+            "leap-staging-plate-with-style.png"
+          ],
+          "prompt": "Return this exact original printed manga jacket in a narrower full-bleed tall portrait at width to height 106:183, approximately 954 by 1648. The provided jacket is wider than this. Keep its full height and unbordered paper, bring the side boundaries closer, and arrange the existing print and figure to fit inside the narrow frame without flattening the face or changing the pointed gesture. Preserve the exact large masthead, red Japanese accent, gold volume badge, credit and imprint wording, front pointing glove with both fingertips visible, raised arm crossing the top, blue skirt and red binding, tilted grin, boots and established color hierarchy. Use this same original adult acrobat and illustration. Keep no border or margin outside the full cover. Keep all material, paint and decorative areas, including the white lower paper, as they are.",
+          "editRegion": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": "leap-underskirt-pastel.png",
+          "condition": "paint",
+          "attachments": [
+            "leap-staging-plate-with-style.png"
+          ],
+          "prompt": "Return this exact original printed manga jacket in a narrower full-bleed tall portrait at width to height 106:183, approximately 954 by 1648. The provided jacket is wider than this. Keep its full height and unbordered paper, bring the side boundaries closer, and arrange the existing print and figure to fit inside the narrow frame without flattening the face or changing the pointed gesture. Preserve the exact large masthead, red Japanese accent, gold volume badge, credit and imprint wording, front pointing glove with both fingertips visible, raised arm crossing the top, blue skirt and red binding, tilted grin, boots and established color hierarchy. Use this same original adult acrobat and illustration. Keep no border or margin outside the full cover. Within that same narrow trim, add one thin pale, cool blue-gray scalloped underskirt edge behind the left billowing navy skirt lobe, mostly between the left lifted boot and the first red diagonal. Let three or four softly irregular scallops briefly show, using flat paint and a dark contact at the dark outer cloth. Keep the dominant navy folds unchanged. On the exposed paper at the very bottom only, softly print a muted periwinkle-to-pale rose color field that begins on the lower left, runs behind the skirt and ends in a low peach-pink patch under the hem. The big upper paper field stays white and the black original publisher imprint remains perfectly readable with its existing pale separation. Keep both legs, red edging, all credit text, upper illustration and pose.",
+          "editRegion": [
+            0,
+            0.58,
+            0.797,
+            0.42
+          ]
+        },
+        {
+          "candidate": "leap-underskirt-inked-scallops.png",
+          "condition": "contoured left underskirt folds",
+          "attachments": [
+            "leap-underskirt-pastel.png"
+          ],
+          "prompt": "Retouch this exact full-bleed tall 106:183 printed manga cover. Inside the narrow exposed blue-gray underskirt edge on the left only, extend the visible lining beneath the left billowing navy skirt lobe into three or four distinct unequal soft cloth scallops. Start at the current pale edge below the lifted left boot, then trace the outside of the lower-left navy fabric until the pale lining slips behind the first angled red seam in the lower left. Give two lobes greater depth than the others, with blue-gray folded undersides, short tapered inky seams and a few broad opaque powder-blue outer planes. Keep the fabric slack and visibly behind the existing dark blue outer folds. Preserve the current exposed pale blue and pink lower paper and imprint, the red seam shapes, covers' exact trim, pointing fingers, cheek, cloth lighting, outer silhouette except for the small lining reveal, credits and all other letter positions. Return the complete tall narrow printed cover.",
+          "editRegion": [
+            0,
+            0.588,
+            0.337,
+            0.383
+          ]
+        }
+      ]
+    }
+  }
+}
