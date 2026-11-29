@@ -648,7 +648,17 @@ The Leap guide directed both hair groups through the trim, while the text-only e
 
 The Rings guide restored the crown-to-masthead overlap and led the text edit 85 to 82 and 79 to 78. The orb follow-up made the pale inner cells more distinct and changed 1.29% of sampled pixels outside its planned edit box. It beat the guide version 82 to 79 and 83 to 81, and led the outgoing cover 82 to 75 and 83 to 79. The pale orb cells still have heavier dividers than the source, and hair highlights and cloth folds remain smoother. [Edit evidence](portrait-contact-edits-measurements.json) · [Blind comparisons](portrait-contact-edits-paired.json)
 
-Rings entered the shortlist at its lower follow-up style review of 82. The ten-cover style average rose from 84.8 to 84.9. Zero meet the 100/100 threshold. The ledger contains 591 renders and 880 blind rechecks. [Ten-cover selection](reviews.json)
+Rings entered the shortlist at its lower follow-up style review of 82. The ten-cover style average rose from 84.8 to 84.9. Zero met the 100/100 threshold. The ledger then contained 591 renders and 880 blind rechecks.
+
+## Separating the cyan inlay and testing a steeper cuff
+
+Steel Warden and Tide each used a compact lower-geometry edit with and without a transparent placement guide. Steel Warden moved an illuminated cyan inset onto the silver plate and repositioned the gold bracket. Tide changed the direction of the foreground leg and the shape of its cuff. All seven trial covers, including the follow-ups, measured within 0.07% of the source aspect ratio. [Prompts and placement drafts](lower-geometry-edits-experiments.json) · [Measurements](lower-geometry-edits-measurements.json)
+
+Both Steel Warden methods moved the inset onto silver. The text-only edit led the guide 84 to 82 and 81 to 80. The split-inset follow-up made two distinct forms, while both remained below the blade. A separate edit from the guide version tucked the upper facet behind the blade and kept the lower channel separate. It led the outgoing cover 82 to 76 and 85 to 79. Its illustration scores were 89 and 90, so it missed the illustration minimum in one review. The right gold reflection remained narrow and the plate brushwork stayed more uniform than source. [Blind comparisons](lower-geometry-edits-paired.json)
+
+Tide's guide gave the pale cuff more thickness around the stocking. It split comparisons with the outgoing cover, 83 to 80 and 85 to 86. Extending the red welt clarified the turn, but the raised leg still tilted uphill and hid more of the rear sleeve. Both reviews scored that follow-up 88 for illustration. A future geometry edit can use the outgoing cover's lower knee and visible rear forearm as fixed landmarks. [Blind comparisons](lower-geometry-edits-paired.json)
+
+The shortlist remains at 84.9 on average, with zero covers meeting the 100/100 style target. The ledger contains 598 renders and 903 blind rechecks. [Ten-cover selection](reviews.json)
 
 ## Run the benchmark
 

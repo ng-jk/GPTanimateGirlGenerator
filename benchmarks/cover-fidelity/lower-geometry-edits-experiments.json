@@ -1,0 +1,158 @@
+{
+  "method": "Compile one localized lower-geometry edit per cover with and without a full-size transparent guide. Tide changes the lower figure and cuff angle, while Steel Warden repositions an illuminated metal inset and gold bracket. Follow up from the text version for Steel Warden with a two-part inset and from Tide's guided version with a sharper cuff return. The additional Steel Warden edit starts from the guide-assisted version and tests a narrower split inlay touching the front blade.",
+  "origin": "generated-retouch",
+  "lanes": {
+    "blade": {
+      "reference": "ref-19",
+      "anchor": "blade-occlusion-crop-backing.png",
+      "priorShortlist": "blade-occlusion-crop-backing.png",
+      "reviewRegions": "phase70/blade-regions.json",
+      "editRegion": [
+        0.168,
+        0.608,
+        0.832,
+        0.392
+      ],
+      "probes": {
+        "inset on silver face": [
+          0.558,
+          0.754,
+          0.142,
+          0.121
+        ],
+        "warm face left of the inset": [
+          0.242,
+          0.691,
+          0.121,
+          0.119
+        ],
+        "far-right reflected edge": [
+          0.939,
+          0.815,
+          0.061,
+          0.077
+        ]
+      },
+      "guides": {
+        "guide": "drafts/blade-lower-geometry-guide.json"
+      },
+      "draft": "drafts/blade-lower-geometry-edit.json",
+      "conditions": [
+        {
+          "candidate": "blade-lower-geometry-text.png",
+          "condition": "text",
+          "attachments": [
+            "blade-occlusion-crop-backing.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRetouch the lower armor on this exact full-bleed manga cover. Bring two existing highlights into clearly separate layers while holding the entire composition and original adult heroine.\n\nChange only these elements:\n- Move the existing illuminated ice-blue inset and the small broken scarlet stroke that surrounds it off the cloth left of center and into the face of the large silver plate below the front blade. Center the small irregular inset around three fifths of page width and four fifths of page height. Its longest facet leans up-right while the inner dark blue rim has a sharp stepped turn, a narrow cool contact and one light cyan face. Keep the nearby original scarlet line as an offset broken zigzag, with clean silver around it.\n- Transfer the existing central gold bracket face slightly left and shorten it. Hold a distinct warm ochre-gold narrow bracket with a projecting lower heel and a dark seam against the blue backing. Let the front silver blade continue to overlap it from above. Where the blue backing reaches the right trim, paint only a small taper of reflected aged gold below the foremost plate and leave cobalt visible above and below.\n- Remove the old cyan mount and scarlet stroke on the cloth by restoring continuous navy fabric in its place. Continue the silver face plane across the rest of the armor. Use local opaque blue-white and aged-gold planes with selected dark ink on their contacts.\n\nPreserve these elements:\n- Keep the exact full-bleed 106:183 tall printed trim. Preserve the face, upper pose, gloves, color and paint outside the named edit, backdrop, wordmark, all original print, badge, credits, imprint and existing contacts above the waist. Return the complete cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete original generated cover for all current pose, art, finish and editorial elements.\n\nKeep the image free of a border, unrelated editorial changes."
+        },
+        {
+          "candidate": "blade-lower-geometry-guide.png",
+          "condition": "guide",
+          "attachments": [
+            "blade-occlusion-crop-backing.png",
+            "blade-lower-geometry-guide.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRetouch the lower armor on this exact full-bleed manga cover. Bring two existing highlights into clearly separate layers while holding the entire composition and original adult heroine.\n\nChange only these elements:\n- Move the existing illuminated ice-blue inset and the small broken scarlet stroke that surrounds it off the cloth left of center and into the face of the large silver plate below the front blade. Center the small irregular inset around three fifths of page width and four fifths of page height. Its longest facet leans up-right while the inner dark blue rim has a sharp stepped turn, a narrow cool contact and one light cyan face. Keep the nearby original scarlet line as an offset broken zigzag, with clean silver around it.\n- Transfer the existing central gold bracket face slightly left and shorten it. Hold a distinct warm ochre-gold narrow bracket with a projecting lower heel and a dark seam against the blue backing. Let the front silver blade continue to overlap it from above. Where the blue backing reaches the right trim, paint only a small taper of reflected aged gold below the foremost plate and leave cobalt visible above and below.\n- Remove the old cyan mount and scarlet stroke on the cloth by restoring continuous navy fabric in its place. Continue the silver face plane across the rest of the armor. Use local opaque blue-white and aged-gold planes with selected dark ink on their contacts.\n\nPreserve these elements:\n- Keep the exact full-bleed 106:183 tall printed trim. Preserve the face, upper pose, gloves, color and paint outside the named edit, backdrop, wordmark, all original print, badge, credits, imprint and existing contacts above the waist. Return the complete cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete original generated cover for all current pose, art, finish and editorial elements.\nImage 2 (layout): The shape guide marks four small lower surface areas in their intended positions: the left gold bracket face, the dark backing and ice-blue face of the plate inset, and a small gold reflection at the right trim. Use placement marks only. Use Image 1 for actual paint, all outline structure, character and typography. The surrounding clear field has no guide content.\n\nKeep the image free of a border, unrelated editorial changes."
+        },
+        {
+          "candidate": "blade-lower-geometry-split-inset.png",
+          "condition": "split inset and wider warm backing face",
+          "attachments": [
+            "blade-lower-geometry-text.png"
+          ],
+          "prompt": "Retouch the lower silver armor plate and the small right backing trim on this exact tall full-bleed 106:183 printed manga cover. Preserve the existing cyan and red feature on the silver plate, but separate its cyan into two unequal geometric light openings. Keep the upper opening as a smaller steep asymmetrical pale-cyan kite. Start a second narrow cool cyan-white channel a little below and left, angle it down with one stepped turn toward the plate's lower corner, and separate it visibly from the upper facet with a short cool silver bridge. Give both short dark blue inlaid rims and make the old red surround two restrained offset red strokes broken by silver. Keep metal paint continuous and crisp around the feature. In the small existing far-right warm trim only, widen the ochre reflection into one bounded warm face under the plate with a slim cool blue lower edge. Preserve the left gold bracket, front curved blade overlap, all other lower and upper art, exact lettering, badge, credits and full paper dimensions. Return the entire single printed cover.",
+          "editRegion": [
+            0.466,
+            0.655,
+            0.534,
+            0.307
+          ]
+        },
+        {
+          "candidate": "blade-lower-geometry-blade-contact.png",
+          "condition": "two inset facets on left bevel at blade contact",
+          "attachments": [
+            "blade-lower-geometry-guide.png"
+          ],
+          "prompt": "Retouch only the cyan inlay on the large lower silver plate in this exact tall 106:183 full-bleed printed manga cover. Shift the existing small cyan inlay left onto the slanted left silver bevel and toward the underside of the existing curved foreground blade. The highest cyan point disappears naturally behind the blade at its exact current edge, about three fifths across the page and two thirds down. Cut one narrow silver strip through the inlay below this contact to separate a short rhomboid above from a thin hooked cyan channel continuing down-left along the bevel. The lower channel has one clear hard step, a dark navy inset edge and one short powder-blue reflection inside it. Keep the two existing small offset red strokes, resolving them around the relocated inlay, and restore continuous silver where the old design sat. Match the crisp material already in the adjacent plate. Preserve the blade and silhouette exactly, both existing gold areas, all other surfaces, entire original art and editorial wording, relative placements and full page trim.",
+          "editRegion": [
+            0.417,
+            0.58,
+            0.337,
+            0.354
+          ]
+        }
+      ]
+    },
+    "tide": {
+      "reference": "ref-07",
+      "anchor": "tide-shape-junction-folded-binding.png",
+      "priorShortlist": "tide-shape-junction-folded-binding.png",
+      "reviewRegions": "phase70/tide-regions.json",
+      "editRegion": [
+        0,
+        0.635,
+        1,
+        0.365
+      ],
+      "probes": {
+        "upper turn of folded cuff": [
+          0.536,
+          0.77,
+          0.186,
+          0.126
+        ],
+        "near stocking across far sleeve": [
+          0.81,
+          0.843,
+          0.19,
+          0.053
+        ],
+        "angled thigh plane": [
+          0.254,
+          0.779,
+          0.155,
+          0.159
+        ]
+      },
+      "guides": {
+        "guide": "drafts/tide-lower-geometry-guide.json"
+      },
+      "draft": "drafts/tide-lower-geometry-edit.json",
+      "conditions": [
+        {
+          "candidate": "tide-lower-geometry-text.png",
+          "condition": "text",
+          "attachments": [
+            "tide-shape-junction-folded-binding.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRetouch the lower figure of this exact tall full-bleed printed manga cover. Keep the same adult uniformed character and all existing upper illustration while making the foreground leg sit on a steeper diagonal.\n\nChange only these elements:\n- Draw a clearer diagonal from the hip near the existing glove down-right to the front stocking, with one continuous softly modeled plane to the thigh. Rejoin the front leg at the hip, keeping its existing tilt and dress coverage.\n- Raise the current shallow stocking cuff toward the top-right and steepen the cuff band so it wraps the front knee. Its broad cool-blue top face passes from lower left to its upper-right folded turn around sixty percent of page width and eighty percent down. Keep that shape distinct from the dark stocking behind it. Give the existing red binding a clear turn over the exposed fold with the little warm gold fitting at the upper end.\n- Raise the outer contour of the returning stocking enough to cross the far sleeve on a descending diagonal and cut through the right trim at about eighty-seven percent down the page. Leave a narrow pale cyan-blue sleeve light behind it and a restrained dark contact where the knee passes in front. Retain the near cobalt cloth light and medium blue shadow values. Keep the exact print at lower left and the existing small chain where it remains visible.\n\nPreserve these elements:\n- Keep the exact full-bleed 106:183 tall printed trim. Preserve the face, upper pose, gloves, color and paint outside the named edit, backdrop, wordmark, all original print, badge, credits, imprint and existing contacts above the waist. Return the complete cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete original generated cover for all current pose, art, finish and editorial elements.\n\nKeep the image free of a border, unrelated editorial changes."
+        },
+        {
+          "candidate": "tide-lower-geometry-guide.png",
+          "condition": "guide",
+          "attachments": [
+            "tide-shape-junction-folded-binding.png",
+            "tide-lower-geometry-guide.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRetouch the lower figure of this exact tall full-bleed printed manga cover. Keep the same adult uniformed character and all existing upper illustration while making the foreground leg sit on a steeper diagonal.\n\nChange only these elements:\n- Draw a clearer diagonal from the hip near the existing glove down-right to the front stocking, with one continuous softly modeled plane to the thigh. Rejoin the front leg at the hip, keeping its existing tilt and dress coverage.\n- Raise the current shallow stocking cuff toward the top-right and steepen the cuff band so it wraps the front knee. Its broad cool-blue top face passes from lower left to its upper-right folded turn around sixty percent of page width and eighty percent down. Keep that shape distinct from the dark stocking behind it. Give the existing red binding a clear turn over the exposed fold with the little warm gold fitting at the upper end.\n- Raise the outer contour of the returning stocking enough to cross the far sleeve on a descending diagonal and cut through the right trim at about eighty-seven percent down the page. Leave a narrow pale cyan-blue sleeve light behind it and a restrained dark contact where the knee passes in front. Retain the near cobalt cloth light and medium blue shadow values. Keep the exact print at lower left and the existing small chain where it remains visible.\n\nPreserve these elements:\n- Keep the exact full-bleed 106:183 tall printed trim. Preserve the face, upper pose, gloves, color and paint outside the named edit, backdrop, wordmark, all original print, badge, credits, imprint and existing contacts above the waist. Return the complete cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete original generated cover for all current pose, art, finish and editorial elements.\nImage 2 (layout): The local shapes show only the steeper lower arrangement. Pink locates the existing upper leg, deep blue the near stocking, medium blue the folded cuff, and red the binding turn. Match placement, outer contacts and layering. Use Image 1 for all existing paint and objects, and treat clear areas as empty.\n\nKeep the image free of a border, unrelated editorial changes."
+        },
+        {
+          "candidate": "tide-lower-geometry-cuff-return.png",
+          "condition": "angular fold and dark red cuff return",
+          "attachments": [
+            "tide-lower-geometry-guide.png"
+          ],
+          "prompt": "Retouch only the existing broad blue cuff and its red piping on this exact tall full-bleed 106:183 printed manga cover. Keep the current diagonal foreground leg, cuff position, visible far sleeve and original adult heroine exactly. At the upper-right crest of the cuff immediately beside its existing little aged gold clasp, give the blue face one slight angular bend and an individually visible folded underside of slightly deeper cobalt. Carry the thin red binding around the fold into a short muted dark-red return around the outside, rejoining the lower seam naturally. Make the light-blue cuff face read as a separate firm cloth plane wrapping the dark leg. Let the underside's dark paint end softly within the same fabric. Keep the overall sweep, fit and red border widths, and give the far right sleeve the same existing narrow visible cool-blue wedge behind the forward leg. Preserve the rest of the lower pose, thigh, every ink contact, glove, facial features, color scheme, exact wording and all print positions. Return the complete tall cover exactly.",
+          "editRegion": [
+            0.389,
+            0.726,
+            0.521,
+            0.274
+          ]
+        }
+      ]
+    }
+  }
+}
