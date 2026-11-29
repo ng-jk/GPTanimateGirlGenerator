@@ -743,6 +743,14 @@ The full-detail result beat the sampled board by one point in both comparisons. 
 
 The four renders came within 0.07% of the source aspect ratio. The full-detail render changed 2.95% of sampled pixels outside the planned edit region, and the pale-plane follow-up changed 1.38% outside its own region. The incumbent stays selected. The benchmark contains 640 finished covers and 1,035 blind rechecks. The ten-cover style average remains 81.4, with zero at the 100/100 threshold. [Trim, color and drift](blade-warm-rear-plane-measurements.json) · [Ten-cover selection](reviews.json)
 
+## Separating the far glove and right-edge plate silhouettes
+
+Steel Warden used one edit draft for a text control and two transparent guide options. The first guide marked only the desired upper and lower paper openings. The second added cuff and plate geometry. The target and written instructions were identical across both guide requests. The openings-only guide led the more detailed guide 74 to 73 and 74 to 72, and led the text control 79 to 76 and 81 to 78 in separate matched reviews. It split its four comparisons against the incumbent and scored below 90 for finish in three reviews. The three initial renders restored the visible glove but let the paper openings merge into a large white lower-right field. [Draft, guide recipes and exact prompts](blade-open-silhouette-experiments.json)
+
+A separate rear plate pass from the opened version partly restored the blue backing, while its tested bottom-right strip remained completely near-white. A glove-only pass from the incumbent preserved the original lower crop but left the pale wash behind the glove. The final pass removed the wash from a small upper-right notch while keeping the low plate. Near-white share under the far glove increased from 12.50% in the incumbent to 80.81% in the final edit, against 100% in the source window. The final edit kept the source aspect ratio within 0.07%. [Crop, color and drift measurements](blade-open-silhouette-measurements.json)
+
+The final edit beat the incumbent 77 to 73 and 80 to 75. Reviewers preferred the white opening between the far glove and the rising blade. Its finish scores were 86 and 89. The broad lower plate and fragmented facial ink still need work. The incumbent remains selected. The benchmark contains 646 finished covers and 1,053 blind rechecks. The ten-cover style average remains 81.4, with zero covers passing the 100/100 gate. [Blind comparisons](blade-open-silhouette-paired.json) · [Ten-cover selection](reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

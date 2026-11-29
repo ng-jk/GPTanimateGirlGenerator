@@ -1,0 +1,46 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Restore the far hand and shorten the lower plate on the exact original Steel Warden manga cover.",
+  "focal": "Visible far glove above a clean white window and a bounded rear plate beneath the crossed blades.",
+  "decisions": {
+    "moment": "Keep the original adult soldier lunging forward along the crossed blades.",
+    "values": "Keep the white paper dominant between the far hand, blades and rear armor.",
+    "light": "Use short bright reflective planes and selective darker overlap lines.",
+    "space": "Retain the existing two blade routes and restore the white windows beside the far hand and plate.",
+    "color": "Keep pale silver, dark cobalt, amber gold and the original navy local colors.",
+    "material": "Use strong individual steel planes with a restrained reflected gold accent.",
+    "finish": "Return the entire tall printed jacket and preserve exact text."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/blade-occlusion-crop-backing.png",
+      "use": "Use this exact original printed adult character cover and preserve its face, foreground body, letters and both blade routes."
+    },
+    {
+      "id": "geometry",
+      "role": "layout",
+      "file": "../reference-inputs/blade-open-silhouette-openings.png",
+      "use": "Use the full-size transparent placement marks only to locate the two open paper areas and any indicated nearby metal and hand contours. Repaint inside the existing art from Image 1. Its actual blade silhouettes, depth, anatomy, print and paper are authoritative."
+    }
+  ],
+  "change": [
+    "Reveal the original far arm beyond the right shoulder. Bring the navy sleeve to a small ivory cuff near 90% page width, just below eye height. Draw a compact off-white glove extending to the right trim with a few tapered fingers partly cropped, attached naturally to that cuff. Remove pale armor and background paint directly below the hand so a quiet white paper wedge sits between far arm and the ascending silver blade, approximately 35% to 46% down the page. Keep the rising blade and its highlight exactly in place.",
+    "Reduce the lower-right stepped shield face and its blue backing so the same inner zigzag step remains visible but the lower silhouette tapers inward to a short pale point around 72% of page width and 92% down. Keep a small cobalt return under the blade and an existing low gold accent reaching the right trim above the open corner. Open a white paper strip against the far right from around 81% down, widening it at the bottom. Keep its edge diagonal rather than a rectangular cutout. Preserve the main gold mount and the cyan inset toward center-left.",
+    "Paint the remaining large shield face as one quiet near-white silver plane and a short blue-violet bevel. Keep simple decisive ink at the actual overlap and avoid repeated glints. Retain the original thin black leading edge of the sweeping foreground blade from hilt to right edge and its exact silhouette."
+  ],
+  "preserve": [
+    "Keep the original adult identity, hair, chest, near-reaching glove, hilt, exact two crossed sword paths, all existing red and black print, credits, number, imprint and original tall 106:183 framing. Return the complete cover."
+  ],
+  "exclude": [
+    "new lettering",
+    "an outer border",
+    "unattached armor or fingers",
+    "hard schematic blocks in the cover"
+  ]
+}

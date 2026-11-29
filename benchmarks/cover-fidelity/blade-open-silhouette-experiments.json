@@ -1,0 +1,157 @@
+{
+  "method": "Compile one Steel Warden geometry draft into a text control and two matched placement-plate conditions. Test a transparent plate marking only desired white openings and a second plate adding nearby hand, cuff, shield and blue backing shapes while preserving both openings. All three keep the same painted edit target and require the existing sword paths. Two additional edits test a short cropped backing from the better opened silhouette and a far-glove-only retouch from the incumbent. The final native edit isolates the original paper gap below the newly visible glove, keeping the dense lower trim.",
+  "origin": "generated-retouch",
+  "lanes": {
+    "blade": {
+      "reference": "ref-19",
+      "anchor": "blade-occlusion-crop-backing.png",
+      "priorShortlist": "blade-occlusion-crop-backing.png",
+      "reviewRegions": "phase78/blade-regions.json",
+      "draft": "drafts/blade-open-silhouette-edit.json",
+      "matrix": "drafts/blade-open-silhouette-matrix.json",
+      "guides": {
+        "openings": "drafts/blade-open-silhouette-openings.json",
+        "planes": "drafts/blade-open-silhouette-planes.json"
+      },
+      "editRegions": [
+        [
+          0.836,
+          0.278,
+          0.164,
+          0.21
+        ],
+        [
+          0.416,
+          0.524,
+          0.584,
+          0.476
+        ]
+      ],
+      "probes": {
+        "paper below the far glove": [
+          0.896,
+          0.351,
+          0.104,
+          0.101
+        ],
+        "small far glove at the right trim": [
+          0.947,
+          0.303,
+          0.053,
+          0.044
+        ],
+        "paper at the bottom right": [
+          0.93,
+          0.879,
+          0.07,
+          0.121
+        ],
+        "front blade anchor near its right exit": [
+          0.845,
+          0.695,
+          0.15,
+          0.065
+        ]
+      },
+      "matrixBaseline": "openings",
+      "conditions": [
+        {
+          "candidate": "blade-open-silhouette-text.png",
+          "condition": "text",
+          "changes": {
+            "added": [],
+            "removed": [
+              "geometry"
+            ],
+            "replaced": []
+          },
+          "attachments": [
+            "blade-occlusion-crop-backing.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRestore the far hand and shorten the lower plate on the exact original Steel Warden manga cover.\n\nChange only these elements:\n- Reveal the original far arm beyond the right shoulder. Bring the navy sleeve to a small ivory cuff near 90% page width, just below eye height. Draw a compact off-white glove extending to the right trim with a few tapered fingers partly cropped, attached naturally to that cuff. Remove pale armor and background paint directly below the hand so a quiet white paper wedge sits between far arm and the ascending silver blade, approximately 35% to 46% down the page. Keep the rising blade and its highlight exactly in place.\n- Reduce the lower-right stepped shield face and its blue backing so the same inner zigzag step remains visible but the lower silhouette tapers inward to a short pale point around 72% of page width and 92% down. Keep a small cobalt return under the blade and an existing low gold accent reaching the right trim above the open corner. Open a white paper strip against the far right from around 81% down, widening it at the bottom. Keep its edge diagonal rather than a rectangular cutout. Preserve the main gold mount and the cyan inset toward center-left.\n- Paint the remaining large shield face as one quiet near-white silver plane and a short blue-violet bevel. Keep simple decisive ink at the actual overlap and avoid repeated glints. Retain the original thin black leading edge of the sweeping foreground blade from hilt to right edge and its exact silhouette.\n\nPreserve these elements:\n- Keep the original adult identity, hair, chest, near-reaching glove, hilt, exact two crossed sword paths, all existing red and black print, credits, number, imprint and original tall 106:183 framing. Return the complete cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this exact original printed adult character cover and preserve its face, foreground body, letters and both blade routes.\n\nKeep the image free of new lettering, an outer border, unattached armor or fingers, hard schematic blocks in the cover."
+        },
+        {
+          "candidate": "blade-open-silhouette-openings.png",
+          "condition": "openings",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": []
+          },
+          "attachments": [
+            "blade-occlusion-crop-backing.png",
+            "blade-open-silhouette-openings.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRestore the far hand and shorten the lower plate on the exact original Steel Warden manga cover.\n\nChange only these elements:\n- Reveal the original far arm beyond the right shoulder. Bring the navy sleeve to a small ivory cuff near 90% page width, just below eye height. Draw a compact off-white glove extending to the right trim with a few tapered fingers partly cropped, attached naturally to that cuff. Remove pale armor and background paint directly below the hand so a quiet white paper wedge sits between far arm and the ascending silver blade, approximately 35% to 46% down the page. Keep the rising blade and its highlight exactly in place.\n- Reduce the lower-right stepped shield face and its blue backing so the same inner zigzag step remains visible but the lower silhouette tapers inward to a short pale point around 72% of page width and 92% down. Keep a small cobalt return under the blade and an existing low gold accent reaching the right trim above the open corner. Open a white paper strip against the far right from around 81% down, widening it at the bottom. Keep its edge diagonal rather than a rectangular cutout. Preserve the main gold mount and the cyan inset toward center-left.\n- Paint the remaining large shield face as one quiet near-white silver plane and a short blue-violet bevel. Keep simple decisive ink at the actual overlap and avoid repeated glints. Retain the original thin black leading edge of the sweeping foreground blade from hilt to right edge and its exact silhouette.\n\nPreserve these elements:\n- Keep the original adult identity, hair, chest, near-reaching glove, hilt, exact two crossed sword paths, all existing red and black print, credits, number, imprint and original tall 106:183 framing. Return the complete cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this exact original printed adult character cover and preserve its face, foreground body, letters and both blade routes.\nImage 2 (layout): Use the full-size transparent placement marks only to locate the two open paper areas and any indicated nearby metal and hand contours. Repaint inside the existing art from Image 1. Its actual blade silhouettes, depth, anatomy, print and paper are authoritative.\n\nKeep the image free of new lettering, an outer border, unattached armor or fingers, hard schematic blocks in the cover."
+        },
+        {
+          "candidate": "blade-open-silhouette-planes.png",
+          "condition": "planes",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": [
+              "geometry"
+            ]
+          },
+          "attachments": [
+            "blade-occlusion-crop-backing.png",
+            "blade-open-silhouette-planes.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRestore the far hand and shorten the lower plate on the exact original Steel Warden manga cover.\n\nChange only these elements:\n- Reveal the original far arm beyond the right shoulder. Bring the navy sleeve to a small ivory cuff near 90% page width, just below eye height. Draw a compact off-white glove extending to the right trim with a few tapered fingers partly cropped, attached naturally to that cuff. Remove pale armor and background paint directly below the hand so a quiet white paper wedge sits between far arm and the ascending silver blade, approximately 35% to 46% down the page. Keep the rising blade and its highlight exactly in place.\n- Reduce the lower-right stepped shield face and its blue backing so the same inner zigzag step remains visible but the lower silhouette tapers inward to a short pale point around 72% of page width and 92% down. Keep a small cobalt return under the blade and an existing low gold accent reaching the right trim above the open corner. Open a white paper strip against the far right from around 81% down, widening it at the bottom. Keep its edge diagonal rather than a rectangular cutout. Preserve the main gold mount and the cyan inset toward center-left.\n- Paint the remaining large shield face as one quiet near-white silver plane and a short blue-violet bevel. Keep simple decisive ink at the actual overlap and avoid repeated glints. Retain the original thin black leading edge of the sweeping foreground blade from hilt to right edge and its exact silhouette.\n\nPreserve these elements:\n- Keep the original adult identity, hair, chest, near-reaching glove, hilt, exact two crossed sword paths, all existing red and black print, credits, number, imprint and original tall 106:183 framing. Return the complete cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this exact original printed adult character cover and preserve its face, foreground body, letters and both blade routes.\nImage 2 (layout): Use the full-size transparent placement marks only to locate the two open paper areas and any indicated nearby metal and hand contours. Repaint inside the existing art from Image 1. Its actual blade silhouettes, depth, anatomy, print and paper are authoritative.\n\nKeep the image free of new lettering, an outer border, unattached armor or fingers, hard schematic blocks in the cover."
+        },
+        {
+          "candidate": "blade-open-silhouette-cropped-return.png",
+          "condition": "restore a small right-cropped backing while keeping the opened hand",
+          "draft": "drafts/blade-open-silhouette-cropped-return.json",
+          "attachments": [
+            "blade-open-silhouette-openings.png"
+          ],
+          "editRegions": [
+            [
+              0.606,
+              0.65,
+              0.394,
+              0.35
+            ]
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRestore only a narrow rear metal backing in the lower-right of this exact original Steel Warden cover.\n\nChange only these elements:\n- Behind the existing pale stepped shield and below the sweeping front blade, add back a single short blue-gray armor plane to restore the right-edge print silhouette. It originates under the existing gold return, runs diagonally down-right and crops firmly through the real right paper edge from 77% to 89% down the page. Keep it visually behind the existing pale plate, with one plain pale-blue face and a narrow cobalt shading lip. Carry a short warm gold fleck along the upper turn only, touching the existing gold return.\n- The new backing is only a narrow interrupted wedge, leaving some white immediately below it and a small lozenge of quiet paper near the right end of the lower pale plate. Keep the current white pocket under the far glove and above the ascending sword, both sword contours and metal throughout, and all heroine and other shapes. Do not rebuild an oversized oval shield.\n\nPreserve these elements:\n- Keep the exact existing tall 106:183 full-bleed full-page crop, the adult face, outlines outside the described change, blade paths, main armor shape, upper pose, all original print and all ink colors. Return the entire existing cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete original generated adult manga cover for all current drawing, art and typography outside the named local window.\n\nKeep the image free of new lettering, an outer border, unattached armor or fingers, hard schematic blocks in the cover."
+        },
+        {
+          "candidate": "blade-open-silhouette-glove-only.png",
+          "condition": "restore a far glove and a small white opening without changing the rear plate",
+          "draft": "drafts/blade-open-silhouette-glove-only.json",
+          "attachments": [
+            "blade-occlusion-crop-backing.png"
+          ],
+          "editRegions": [
+            [
+              0.827,
+              0.27,
+              0.173,
+              0.192
+            ]
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nReveal the small far cuff and glove on this exact original Steel Warden cover.\n\nChange only these elements:\n- Edit only the top-right margin immediately beside the existing far sleeve. Taper the last few centimeters of navy fabric into a small near-white armored cuff around 91% of page width and roughly eye level. Give it a small attached light gray glove, with two or three softly separated finger tips partly cropping at the right page edge. Make the arm read as a continuous tube to the cuff and keep the glove no more than 8% of the whole page width.\n- Clear only a small triangle of white paper between this compact cuff and the rising silver blade, tucked at the upper-right edge. Leave the current pale-blue structure visible along the interior side of this opening and continue it into the original lower metal. Preserve the existing lower-right plated silhouette through the edge, both swords, all paint below this small local window, and every printed word.\n\nPreserve these elements:\n- Keep the exact existing tall 106:183 full-bleed full-page crop, the adult face, outlines outside the described change, blade paths, main armor shape, upper pose, all original print and all ink colors. Return the entire existing cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete original generated adult manga cover for all current drawing, art and typography outside the named local window.\n\nKeep the image free of new lettering, an outer border, unattached armor or fingers, hard schematic blocks in the cover."
+        },
+        {
+          "candidate": "blade-open-silhouette-small-window.png",
+          "condition": "small bounded white notch below restored wrist",
+          "draft": "drafts/blade-open-silhouette-small-window.json",
+          "attachments": [
+            "blade-open-silhouette-glove-only.png"
+          ],
+          "editRegions": [
+            [
+              0.838,
+              0.343,
+              0.162,
+              0.126
+            ]
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRestore a small paper-white notch behind the complete far wrist on this exact original Steel Warden cover.\n\nChange only these elements:\n- Edit only the small shaded pale lavender region immediately below the existing far wrist at the right trim, above the ascending silver sword. Remove it to clean white paper at the right edge between about 36% and 45% of page height. Make it taper inward a little toward the existing pale-blue structural edge. Preserve a thin strip of that pale blue behind the torso along the left edge of this small gap.\n- Keep the exact far cuff, visible glove and finger outlines. The opening stops right at the original upper edge of the ascending blade. All blue and amber plate shapes below that blade, including the entire lower right crop, remain exactly as in the existing cover.\n\nPreserve these elements:\n- Keep the adult identity, title letters, credits, all other art and the full original unbordered 106:183 trim. Return the entire printed cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this exact original printed cover. Preserve both blade paths, the current far cuff and glove, and the layered lower-right steel through its existing right crop.\n\nKeep the image free of new lettering, an outer border, unattached armor or fingers, hard schematic blocks in the cover."
+        }
+      ]
+    }
+  }
+}

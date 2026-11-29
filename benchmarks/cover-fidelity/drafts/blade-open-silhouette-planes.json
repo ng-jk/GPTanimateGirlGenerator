@@ -1,0 +1,434 @@
+{
+  "mode": "generate",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Make a full-page schematic of the white gaps and relevant geometry on this original adult Steel Warden cover.",
+  "focal": "Modest paper windows between the original sword, far forearm and shaped metal plate.",
+  "decisions": {
+    "moment": "Keep the original adult soldier lunging forward along the crossed blades.",
+    "values": "Keep the white paper dominant between the far hand, blades and rear armor.",
+    "light": "Use short bright reflective planes and selective darker overlap lines.",
+    "space": "Retain the existing two blade routes and restore the white windows beside the far hand and plate.",
+    "color": "Keep pale silver, dark cobalt, amber gold and the original navy local colors.",
+    "material": "Use strong individual steel planes with a restrained reflected gold accent.",
+    "finish": "Return the entire tall printed jacket and preserve exact text."
+  },
+  "layout": [
+    {
+      "id": "pale-foreground-plate",
+      "kind": "object",
+      "box": [
+        0.45,
+        0.532,
+        0.527,
+        0.395
+      ],
+      "z": 1,
+      "description": "pale foreground plate",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#DCE8F0",
+        "points": [
+          [
+            0,
+            0.468354
+          ],
+          [
+            0.193548,
+            0.387342
+          ],
+          [
+            0.371917,
+            0.306329
+          ],
+          [
+            0.548387,
+            0.197468
+          ],
+          [
+            0.73055,
+            0.116456
+          ],
+          [
+            0.874763,
+            0
+          ],
+          [
+            0.971537,
+            0.068354
+          ],
+          [
+            1,
+            0.182278
+          ],
+          [
+            0.969639,
+            0.402532
+          ],
+          [
+            0.908918,
+            0.617722
+          ],
+          [
+            0.779886,
+            0.792405
+          ],
+          [
+            0.637571,
+            0.906329
+          ],
+          [
+            0.504744,
+            1
+          ],
+          [
+            0.394687,
+            0.896203
+          ],
+          [
+            0.280835,
+            0.774684
+          ],
+          [
+            0.191651,
+            0.637975
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tapered-cobalt-backing",
+      "kind": "object",
+      "box": [
+        0.555,
+        0.636,
+        0.445,
+        0.364
+      ],
+      "z": 0,
+      "description": "tapered cobalt backing",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#465F89",
+        "points": [
+          [
+            0,
+            0.332418
+          ],
+          [
+            0.21573,
+            0.271978
+          ],
+          [
+            0.462921,
+            0.228022
+          ],
+          [
+            0.662921,
+            0.14011
+          ],
+          [
+            0.829213,
+            0.057692
+          ],
+          [
+            0.939326,
+            0
+          ],
+          [
+            1,
+            0.008242
+          ],
+          [
+            1,
+            0.403846
+          ],
+          [
+            0.903371,
+            0.505495
+          ],
+          [
+            0.782022,
+            0.631868
+          ],
+          [
+            0.662921,
+            0.777473
+          ],
+          [
+            0.539326,
+            0.928571
+          ],
+          [
+            0.402247,
+            1
+          ],
+          [
+            0.267416,
+            0.821429
+          ],
+          [
+            0.224719,
+            0.686813
+          ],
+          [
+            0.130337,
+            0.596154
+          ]
+        ]
+      }
+    },
+    {
+      "id": "short-warm-reflection",
+      "kind": "object",
+      "box": [
+        0.902,
+        0.716,
+        0.098,
+        0.094
+      ],
+      "z": 3,
+      "description": "short warm reflection",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#C8995F",
+        "points": [
+          [
+            0.336735,
+            0.351064
+          ],
+          [
+            0.72449,
+            0.202128
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.457447
+          ],
+          [
+            0.77551,
+            0.648936
+          ],
+          [
+            0.5,
+            0.734043
+          ],
+          [
+            0.183673,
+            0.946809
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "far-cuff",
+      "kind": "object",
+      "box": [
+        0.891,
+        0.302,
+        0.049,
+        0.042
+      ],
+      "z": 10,
+      "description": "far cuff",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#B49A65",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.693878,
+            0
+          ],
+          [
+            1,
+            0.404762
+          ],
+          [
+            0.653061,
+            1
+          ],
+          [
+            0.142857,
+            0.880952
+          ]
+        ]
+      }
+    },
+    {
+      "id": "far-glove",
+      "kind": "object",
+      "box": [
+        0.926,
+        0.305,
+        0.074,
+        0.042
+      ],
+      "z": 11,
+      "description": "far glove",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#DCE1E6",
+        "points": [
+          [
+            0.013514,
+            0.071429
+          ],
+          [
+            0.27027,
+            0
+          ],
+          [
+            0.418919,
+            0.142857
+          ],
+          [
+            0.581081,
+            0
+          ],
+          [
+            0.756757,
+            0.119048
+          ],
+          [
+            0.797297,
+            0.285714
+          ],
+          [
+            1,
+            0.380952
+          ],
+          [
+            1,
+            0.690476
+          ],
+          [
+            0.72973,
+            0.666667
+          ],
+          [
+            0.567568,
+            1
+          ],
+          [
+            0.27027,
+            0.857143
+          ],
+          [
+            0,
+            0.738095
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paper-under-the-far-arm",
+      "kind": "object",
+      "box": [
+        0.875,
+        0.349,
+        0.125,
+        0.121
+      ],
+      "z": 8,
+      "description": "paper under the far arm",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#FFFFFF",
+        "points": [
+          [
+            0,
+            0.049587
+          ],
+          [
+            0.488,
+            0.016529
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.909091
+          ],
+          [
+            0.832,
+            1
+          ],
+          [
+            0.608,
+            0.892562
+          ],
+          [
+            0.472,
+            0.61157
+          ],
+          [
+            0.12,
+            0.404959
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paper-outside-the-low-plate",
+      "kind": "object",
+      "box": [
+        0.82,
+        0.804,
+        0.18,
+        0.196
+      ],
+      "z": 8,
+      "description": "paper outside the low plate",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#FFFFFF",
+        "points": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0.244444,
+            0.69898
+          ],
+          [
+            0.45,
+            0.545918
+          ],
+          [
+            0.644444,
+            0.362245
+          ],
+          [
+            0.872222,
+            0.188776
+          ]
+        ]
+      }
+    }
+  ]
+}

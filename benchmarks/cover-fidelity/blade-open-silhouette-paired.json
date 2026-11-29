@@ -1,0 +1,1587 @@
+{
+  "blade": {
+    "againstOpenings": {
+      "anchor": "blade-open-silhouette-openings.png",
+      "references": [
+        "ref-19"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, right-edge silhouette blade methods",
+        "independent blind visual reviewer, right-edge silhouette blade repeat",
+        "independent blind visual reviewer, right-edge silhouette blade text",
+        "independent blind visual reviewer, right-edge silhouette blade text repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "blade-open-silhouette-planes.png",
+          "reviewed": 2,
+          "wins": 0,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 72,
+            "median": 72.5,
+            "maximum": 73
+          },
+          "pairedStyleDifference": {
+            "minimum": -2,
+            "median": -1.5,
+            "maximum": -1
+          },
+          "quality": {
+            "minimum": 84,
+            "median": 84,
+            "maximum": 84
+          },
+          "type": {
+            "minimum": 95,
+            "median": 96,
+            "maximum": 97
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade methods",
+              "anchorStyle": 74,
+              "style": 73,
+              "quality": 84,
+              "type": 95
+            },
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade repeat",
+              "anchorStyle": 74,
+              "style": 72,
+              "quality": 84,
+              "type": 97
+            }
+          ]
+        },
+        {
+          "candidate": "blade-occlusion-crop-backing.png",
+          "reviewed": 4,
+          "wins": 2,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 75,
+            "median": 75,
+            "maximum": 75
+          },
+          "pairedStyleDifference": {
+            "minimum": -6,
+            "median": -1.5,
+            "maximum": 1
+          },
+          "quality": {
+            "minimum": 87,
+            "median": 87,
+            "maximum": 88
+          },
+          "type": {
+            "minimum": 96,
+            "median": 97,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade methods",
+              "anchorStyle": 74,
+              "style": 75,
+              "quality": 87,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade repeat",
+              "anchorStyle": 74,
+              "style": 75,
+              "quality": 87,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade text",
+              "anchorStyle": 79,
+              "style": 75,
+              "quality": 87,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade text repeat",
+              "anchorStyle": 81,
+              "style": 75,
+              "quality": 88,
+              "type": 97
+            }
+          ]
+        },
+        {
+          "candidate": "blade-open-silhouette-text.png",
+          "reviewed": 2,
+          "wins": 0,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 76,
+            "median": 77,
+            "maximum": 78
+          },
+          "pairedStyleDifference": {
+            "minimum": -3,
+            "median": -3,
+            "maximum": -3
+          },
+          "quality": {
+            "minimum": 86,
+            "median": 88,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 98,
+            "median": 98,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade text",
+              "anchorStyle": 79,
+              "style": 76,
+              "quality": 86,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade text repeat",
+              "anchorStyle": 81,
+              "style": 78,
+              "quality": 90,
+              "type": 98
+            }
+          ]
+        }
+      ]
+    },
+    "againstPrior": {
+      "anchor": "blade-occlusion-crop-backing.png",
+      "references": [
+        "ref-19"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, right-edge silhouette blade methods",
+        "independent blind visual reviewer, right-edge silhouette blade repeat",
+        "independent blind visual reviewer, right-edge silhouette blade text",
+        "independent blind visual reviewer, right-edge silhouette blade text repeat",
+        "independent blind visual reviewer, right-edge silhouette blade local",
+        "independent blind visual reviewer, right-edge silhouette blade local repeat",
+        "independent blind visual reviewer, right-edge silhouette blade window",
+        "independent blind visual reviewer, right-edge silhouette blade window repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "blade-open-silhouette-planes.png",
+          "reviewed": 2,
+          "wins": 0,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 72,
+            "median": 72.5,
+            "maximum": 73
+          },
+          "pairedStyleDifference": {
+            "minimum": -3,
+            "median": -2.5,
+            "maximum": -2
+          },
+          "quality": {
+            "minimum": 84,
+            "median": 84,
+            "maximum": 84
+          },
+          "type": {
+            "minimum": 95,
+            "median": 96,
+            "maximum": 97
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade methods",
+              "anchorStyle": 75,
+              "style": 73,
+              "quality": 84,
+              "type": 95
+            },
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade repeat",
+              "anchorStyle": 75,
+              "style": 72,
+              "quality": 84,
+              "type": 97
+            }
+          ]
+        },
+        {
+          "candidate": "blade-open-silhouette-openings.png",
+          "reviewed": 4,
+          "wins": 2,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 74,
+            "median": 76.5,
+            "maximum": 81
+          },
+          "pairedStyleDifference": {
+            "minimum": -1,
+            "median": 1.5,
+            "maximum": 6
+          },
+          "quality": {
+            "minimum": 85,
+            "median": 87.5,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 95,
+            "median": 97.5,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade methods",
+              "anchorStyle": 75,
+              "style": 74,
+              "quality": 86,
+              "type": 95
+            },
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade repeat",
+              "anchorStyle": 75,
+              "style": 74,
+              "quality": 85,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade text",
+              "anchorStyle": 75,
+              "style": 79,
+              "quality": 89,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade text repeat",
+              "anchorStyle": 75,
+              "style": 81,
+              "quality": 92,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "blade-open-silhouette-text.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 76,
+            "median": 77,
+            "maximum": 78
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 2,
+            "maximum": 3
+          },
+          "quality": {
+            "minimum": 86,
+            "median": 88,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 98,
+            "median": 98,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade text",
+              "anchorStyle": 75,
+              "style": 76,
+              "quality": 86,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade text repeat",
+              "anchorStyle": 75,
+              "style": 78,
+              "quality": 90,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "blade-open-silhouette-cropped-return.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 74,
+            "median": 75,
+            "maximum": 76
+          },
+          "pairedStyleDifference": {
+            "minimum": 5,
+            "median": 5,
+            "maximum": 5
+          },
+          "quality": {
+            "minimum": 88,
+            "median": 88,
+            "maximum": 88
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97,
+            "maximum": 97
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade local",
+              "anchorStyle": 71,
+              "style": 76,
+              "quality": 88,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade local repeat",
+              "anchorStyle": 69,
+              "style": 74,
+              "quality": 88,
+              "type": 97
+            }
+          ]
+        },
+        {
+          "candidate": "blade-open-silhouette-glove-only.png",
+          "reviewed": 4,
+          "wins": 4,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 71,
+            "median": 74,
+            "maximum": 77
+          },
+          "pairedStyleDifference": {
+            "minimum": 2,
+            "median": 2,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 85,
+            "median": 88.5,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 96,
+            "median": 96.5,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade local",
+              "anchorStyle": 71,
+              "style": 73,
+              "quality": 90,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade local repeat",
+              "anchorStyle": 69,
+              "style": 71,
+              "quality": 89,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade window",
+              "anchorStyle": 73,
+              "style": 75,
+              "quality": 85,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade window repeat",
+              "anchorStyle": 75,
+              "style": 77,
+              "quality": 88,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "blade-open-silhouette-small-window.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 77,
+            "median": 78.5,
+            "maximum": 80
+          },
+          "pairedStyleDifference": {
+            "minimum": 4,
+            "median": 4.5,
+            "maximum": 5
+          },
+          "quality": {
+            "minimum": 86,
+            "median": 87.5,
+            "maximum": 89
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97.5,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade window",
+              "anchorStyle": 73,
+              "style": 77,
+              "quality": 86,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, right-edge silhouette blade window repeat",
+              "anchorStyle": 75,
+              "style": 80,
+              "quality": 89,
+              "type": 98
+            }
+          ]
+        }
+      ]
+    },
+    "reviews": {
+      "blade-methods": [
+        {
+          "candidate": "blade-open-silhouette-planes.png",
+          "origin": "generated-retouch",
+          "variant": "right-edge silhouette, planes",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 14,
+              "evidence": "The blade sweep and glove read. A large white triangle replaces the lower right."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Pink, navy and gold hold with brighter magenta and cobalt."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Face and shoulders read with busier bangs and narrow eyes."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "The blade sheen is even and plate face matte compared with the source's broken planes."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Masthead, credits and badge fit, with a shallower title."
+            }
+          },
+          "quality": {
+            "score": 84,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Add a pale-blue backplate that crops at right while preserving the white wedge above the small blade.",
+          "sha256": "cfcba873d752b60b50c83bbb65ff01e35956ede0a16d561dfbf99a647ed7bbe6"
+        },
+        {
+          "candidate": "blade-occlusion-crop-backing.png",
+          "origin": "generated-retouch",
+          "variant": "occlusion contact, cropped backing plane",
+          "sha256": "7af6d54ec26ca45f65accf1e474d58ce1270fb589ebd4e54042315678ca3add4",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Layered armor fills the lower-right crop. The far sleeve exits before the glove."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Icy plane matches the lower scale with too much blue at midright."
+            },
+            "drawing": {
+              "score": 13,
+              "evidence": "The far arm is a heavy tube with busy folds."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Armor streaks repeat and sword sheen stays uniform."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Print hierarchy works, with less type and figure interweaving."
+            }
+          },
+          "quality": {
+            "score": 87,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Taper the sleeve into a visible glove and open paper directly below it."
+        },
+        {
+          "candidate": "blade-open-silhouette-openings.png",
+          "origin": "generated-retouch",
+          "variant": "right-edge silhouette, openings",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "Glove and gold return break the silhouette, while a long white corner underfills the crop."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Gold restores warmth with bright magenta and saturated cobalt."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "The cuff reads well. Long gray fingers look finer than source."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Bevel gives shape while large faces stay uniform."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Print aligns with a more isolated credit block."
+            }
+          },
+          "quality": {
+            "score": 86,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Extend the gold return into a cropped blue-backed layer with a narrow white slash below the sword.",
+          "sha256": "bef77a88fb799cf3d15d2967d2a522946aff924a39ed375af4b4c2f05b301d80"
+        }
+      ],
+      "blade-repeat": [
+        {
+          "candidate": "blade-open-silhouette-planes.png",
+          "origin": "generated-retouch",
+          "variant": "right-edge silhouette, planes",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 14,
+              "evidence": "Blade and title work. A broad void joins upper and lower right."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Pink and cobalt are brighter and navy is lighter."
+            },
+            "drawing": {
+              "score": 13,
+              "evidence": "Gaze reads with busier flyaways and facial facets."
+            },
+            "material": {
+              "score": 12,
+              "evidence": "Brushed gradient and flat plate lack broken highlights."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Serif and credit stack work with less prominent folio."
+            }
+          },
+          "quality": {
+            "score": 84,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Extend a pale blue plate through the right edge above the lower white gap.",
+          "sha256": "cfcba873d752b60b50c83bbb65ff01e35956ede0a16d561dfbf99a647ed7bbe6"
+        },
+        {
+          "candidate": "blade-open-silhouette-openings.png",
+          "origin": "generated-retouch",
+          "variant": "right-edge silhouette, openings",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "Far hand and small gold define the silhouette. White lower-right remains large."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "White separates shoulder but violet and red run strong."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Glove and cuff read with longer finer digits."
+            },
+            "material": {
+              "score": 12,
+              "evidence": "Blade and plate use an even gradient with thin rim."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Hierarchy works with longer rules and a smaller badge."
+            }
+          },
+          "quality": {
+            "score": 85,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Place a blue-gray panel behind the gold rim to divide the white openings.",
+          "sha256": "bef77a88fb799cf3d15d2967d2a522946aff924a39ed375af4b4c2f05b301d80"
+        },
+        {
+          "candidate": "blade-occlusion-crop-backing.png",
+          "origin": "generated-retouch",
+          "variant": "occlusion contact, cropped backing plane",
+          "sha256": "7af6d54ec26ca45f65accf1e474d58ce1270fb589ebd4e54042315678ca3add4",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Dense metal fills the edge. Glove disappears and background closes the upper opening."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Pale cyan contrasts well with more continuous blue."
+            },
+            "drawing": {
+              "score": 13,
+              "evidence": "Forearm is cropped before the cuff becomes visible."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Bevels give shape with repetitive large glints."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Title, head and credits overlap with a smaller disk."
+            }
+          },
+          "quality": {
+            "score": 87,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Open a clean wedge beneath the far cuff and show a compact glove within the crop."
+        }
+      ],
+      "blade-text": [
+        {
+          "candidate": "blade-occlusion-crop-backing.png",
+          "origin": "generated-retouch",
+          "variant": "occlusion contact, cropped backing plane",
+          "sha256": "7af6d54ec26ca45f65accf1e474d58ce1270fb589ebd4e54042315678ca3add4",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade text",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 14,
+              "evidence": "Strong crossed blades with enlarged head, cropped hand and blue over the right pocket."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Color families fit with higher magenta and blue-white saturation."
+            },
+            "drawing": {
+              "score": 13,
+              "evidence": "Hair and eye lines double and near hand reads pink."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Metal glints repeat and blade gradient runs evenly."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Title and credits read with the serif shallower and credits lower."
+            }
+          },
+          "quality": {
+            "score": 87,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Open a paper notch under the far sleeve, preserving a narrow cyan edge near the torso."
+        },
+        {
+          "candidate": "blade-open-silhouette-text.png",
+          "origin": "generated-retouch",
+          "variant": "right-edge silhouette, text",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade text",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "Far glove and white return, though lower right becomes a much bigger void."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Cool white reduces blue weight in the lower page."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Far fingers are cut off and hair edges kink more."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "The large plate reads flat where the source separates shadow facets."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Hierarchy holds with different masthead depth and credit scale."
+            }
+          },
+          "quality": {
+            "score": 86,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Add a recessed blue metal plane behind the shield toward the bottom crop.",
+          "sha256": "c6a1256f981a6759fe34973c7e4b041da3b6fa0e966937d421cc10480e9d037b"
+        },
+        {
+          "candidate": "blade-open-silhouette-openings.png",
+          "origin": "generated-retouch",
+          "variant": "right-edge silhouette, openings",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade text",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Articulated glove and longer plate lead in silhouette. The plate still ends inside white."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Accents land well with hotter pink and harder blue-white breaks."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Cuff, fingers and bevel read, with scratchier hair and eyes."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Facet adds depth. Blade retains an even blue edge."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Masthead and roundel read as a cover. Serif height differs."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Break lower-right blade reflections and taper its dark band near the edge.",
+          "sha256": "bef77a88fb799cf3d15d2967d2a522946aff924a39ed375af4b4c2f05b301d80"
+        }
+      ],
+      "blade-text-repeat": [
+        {
+          "candidate": "blade-occlusion-crop-backing.png",
+          "origin": "generated-retouch",
+          "variant": "occlusion contact, cropped backing plane",
+          "sha256": "7af6d54ec26ca45f65accf1e474d58ce1270fb589ebd4e54042315678ca3add4",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade text repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 14,
+              "evidence": "Main blade diagonals hold. Far glove disappears and blue closes white."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Pink, navy and gold are close with more blue fill."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Face and eyes read, with dense inner lines."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Lower plane and guard use louder uniform reflections."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Title and credits read with a heavier regular stack."
+            }
+          },
+          "quality": {
+            "score": 88,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Taper the rear sleeve to a visible glove with a white opening directly below."
+        },
+        {
+          "candidate": "blade-open-silhouette-text.png",
+          "origin": "generated-retouch",
+          "variant": "right-edge silhouette, text",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade text repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Glove and opening restore arm silhouette. Lower white runs too far."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "White separates cool blade and navy. Pink is fluorescent."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Arm reads with cropped hand and busier face lines."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Plate finish is even and the bevel is narrow."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Print reads with more evenly set credits and stronger footer."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Bring one recessed blue-gray plate through the bottom trim and leave a small white notch.",
+          "sha256": "c6a1256f981a6759fe34973c7e4b041da3b6fa0e966937d421cc10480e9d037b"
+        },
+        {
+          "candidate": "blade-open-silhouette-openings.png",
+          "origin": "generated-retouch",
+          "variant": "right-edge silhouette, openings",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade text repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Glove and longer stepped plate recover the silhouette. White gaps join."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "White, navy and gold hold with more saturated pink."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Glove and cuff connect well with scratchier face and hair."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Deep bevel adds thickness with striated steel."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Type, credits and seal read with less variety in scale."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Add a slim cyan facet behind the right torso without filling the glove opening.",
+          "sha256": "bef77a88fb799cf3d15d2967d2a522946aff924a39ed375af4b4c2f05b301d80"
+        }
+      ],
+      "blade-local": [
+        {
+          "candidate": "blade-occlusion-crop-backing.png",
+          "origin": "generated-retouch",
+          "variant": "occlusion contact, cropped backing plane",
+          "sha256": "7af6d54ec26ca45f65accf1e474d58ce1270fb589ebd4e54042315678ca3add4",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade local",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 13,
+              "evidence": "Crossed sword lines read; the sleeve exits before the glove and blue crowds the opening."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Navy, pink and gold match with stronger blue and lilac."
+            },
+            "drawing": {
+              "score": 13,
+              "evidence": "Hair, eyes and facial facets are busier."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Even sword sheen and streaked plate differ from source."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Print hierarchy works with a lower smaller badge."
+            }
+          },
+          "quality": {
+            "score": 88,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Draw the rear cuff and hand inside trim and leave a white gap underneath."
+        },
+        {
+          "candidate": "blade-open-silhouette-cropped-return.png",
+          "origin": "generated-retouch",
+          "variant": "right-edge silhouette, restore a small right-cropped backing while keeping the opened hand",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade local",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "Far arm reads in white, with too much white beneath the plate."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "White separates navy from the sword. Pink and violet stay brighter."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Cuff and fingers read with a more literal, splayed hand."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Calmer plate approaches source but sheen and sword remain uniform."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Title and credits read. The volume marker is lower."
+            }
+          },
+          "quality": {
+            "score": 88,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Run a pale-blue backplate into the right trim, leaving a small white notch under both swords.",
+          "sha256": "71b7314c2a099b19c4fc7513f8a019d48dfb133b8824962d548ddf32ac85e229"
+        },
+        {
+          "candidate": "blade-open-silhouette-glove-only.png",
+          "origin": "generated-retouch",
+          "variant": "right-edge silhouette, restore a far glove and a small white opening without changing the rear plate",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade local",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 14,
+              "evidence": "Glove and cropped lower plate restore the dense silhouette. Blue crowds the wrist gap."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Blue-gray glove fits with saturated hair and lilac background."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Far wrist and fingers complete the gesture. Hair detail is busy."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Metal and blade share cool sheen instead of distinct treatment."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Print and imprint work with a smaller lower badge."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Remove the diagonal wash just below the far wrist and above the ascending blade.",
+          "sha256": "92f357e4cf3f1af5a5f2bafdfae93b0d9e5aa06a660cfc71ac23890503347eb3"
+        }
+      ],
+      "blade-local-repeat": [
+        {
+          "candidate": "blade-occlusion-crop-backing.png",
+          "origin": "generated-retouch",
+          "variant": "occlusion contact, cropped backing plane",
+          "sha256": "7af6d54ec26ca45f65accf1e474d58ce1270fb589ebd4e54042315678ca3add4",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade local repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 13,
+              "evidence": "Strong blade and plate silhouette, with no far glove and blue across its gap."
+            },
+            "values": {
+              "score": 14,
+              "evidence": "Palette holds with stronger magenta and fragmented light."
+            },
+            "drawing": {
+              "score": 13,
+              "evidence": "Foreshortened arm reads but far sleeve crops out cuff."
+            },
+            "material": {
+              "score": 12,
+              "evidence": "Sword sheen is even and its dark edge continuous."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Hierarchy reads with a shallower serif and uniform credit rules."
+            }
+          },
+          "quality": {
+            "score": 88,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Shorten the rear sleeve to fit a visible glove and one small white break underneath."
+        },
+        {
+          "candidate": "blade-open-silhouette-glove-only.png",
+          "origin": "generated-retouch",
+          "variant": "right-edge silhouette, restore a far glove and a small white opening without changing the rear plate",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade local repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 14,
+              "evidence": "Far cuff and glove read. Lower crop holds and blue remains under forearm."
+            },
+            "values": {
+              "score": 14,
+              "evidence": "Navy, pink and gold fit while blue reduces separation."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Cuff ends the arm clearly. Tiny edge fingers and busy hair differ."
+            },
+            "material": {
+              "score": 12,
+              "evidence": "Blue blade and plate shine are uniform."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Title, credits and badge read with lower folio."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Clear a bounded white opening above the rising blade and leave a slim blue edge beside torso.",
+          "sha256": "92f357e4cf3f1af5a5f2bafdfae93b0d9e5aa06a660cfc71ac23890503347eb3"
+        },
+        {
+          "candidate": "blade-open-silhouette-cropped-return.png",
+          "origin": "generated-retouch",
+          "variant": "right-edge silhouette, restore a small right-cropped backing while keeping the opened hand",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade local repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "Arm and blades read, with lower-right blank space removing layered armor."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "White gives the sleeve definition. Hair is more saturated."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Arm and hand read with literal gray finger details."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Quiet plate fits the source's broad shapes but could have a single glint."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Title and print work with shallower masthead and heavier rules."
+            }
+          },
+          "quality": {
+            "score": 88,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Continue an underplate behind the pointed panel to the lower-right edge while preserving the opening between blades.",
+          "sha256": "71b7314c2a099b19c4fc7513f8a019d48dfb133b8824962d548ddf32ac85e229"
+        }
+      ],
+      "blade-window": [
+        {
+          "candidate": "blade-occlusion-crop-backing.png",
+          "origin": "generated-retouch",
+          "variant": "occlusion contact, cropped backing plane",
+          "sha256": "7af6d54ec26ca45f65accf1e474d58ce1270fb589ebd4e54042315678ca3add4",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade window",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 14,
+              "evidence": "Crossed blades carry the action. Cropped far sleeve and blue interrupt white."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Main palette fits with more electric lavender and blush."
+            },
+            "drawing": {
+              "score": 13,
+              "evidence": "Eye and hair marks and sleeve edge are busier."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Armor striations and even steel differ from broken reflections."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Strong print hierarchy with lower regular credits."
+            }
+          },
+          "quality": {
+            "score": 83,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Taper and shorten the rear cuff to show a small readable glove inside the crop."
+        },
+        {
+          "candidate": "blade-open-silhouette-glove-only.png",
+          "origin": "generated-retouch",
+          "variant": "right-edge silhouette, restore a far glove and a small white opening without changing the rear plate",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade window",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "Visible far cuff restores the silhouette. Blue fills the triangle above the rising blade."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Blue reduces separation between sleeve and blade."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Finger and cuff contours help. Face and fringe remain densely inked."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Broad metal bevel and brushing stay continuous."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Print reads with a smaller, lower badge."
+            }
+          },
+          "quality": {
+            "score": 85,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Clear the triangle bounded by sleeve, torso and ascending blade to white paper.",
+          "sha256": "92f357e4cf3f1af5a5f2bafdfae93b0d9e5aa06a660cfc71ac23890503347eb3"
+        },
+        {
+          "candidate": "blade-open-silhouette-small-window.png",
+          "origin": "generated-retouch",
+          "variant": "right-edge silhouette, small bounded white notch below restored wrist",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade window",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "White separates arm, torso and blade. Lower right stays dense and broad."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Paper has the strongest value separation with hotter pink and violet."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Glove is clear. Fringe and mouth are less even."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Continuous brushwork and bevel differ from hard local glints."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Print holds with smaller roundel and low credits."
+            }
+          },
+          "quality": {
+            "score": 86,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Place one narrow outlined inset in the lower silver mass with a cyan face and darker bevel.",
+          "sha256": "374cba1114913e75e99b5c06d2d4731564bf49292012e60f176967d07f23a1de"
+        }
+      ],
+      "blade-window-repeat": [
+        {
+          "candidate": "blade-occlusion-crop-backing.png",
+          "origin": "generated-retouch",
+          "variant": "occlusion contact, cropped backing plane",
+          "sha256": "7af6d54ec26ca45f65accf1e474d58ce1270fb589ebd4e54042315678ca3add4",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade window repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 14,
+              "evidence": "Crossed steel and face placement read. Far sleeve crops and lavender fills the gap."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Navy, red and gold align with brighter lilac and less white."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Eyes and guard read while fringe and fingers use fragmented lines."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Steel reads with broader more mottled armor and uniform highlights."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Print sequence reads with shallower masthead and inset footer."
+            }
+          },
+          "quality": {
+            "score": 86,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Taper the far sleeve into cuff and fingers before the trim."
+        },
+        {
+          "candidate": "blade-open-silhouette-small-window.png",
+          "origin": "generated-retouch",
+          "variant": "right-edge silhouette, small bounded white notch below restored wrist",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade window repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Visible hand and complete white wedge restore the opening, with more armor and blade mass."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "White separates the navy arm. Pink and lilac remain more saturated."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Far cuff and fingers read with heavier interrupted fringe and face strokes."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Blade spine reads. Coat is brushier and plate a smooth slab."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Print hierarchy holds with shallower serif and low credits."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Make the pale-blue backing a narrow vertical facet behind right torso while keeping the white opening.",
+          "sha256": "374cba1114913e75e99b5c06d2d4731564bf49292012e60f176967d07f23a1de"
+        },
+        {
+          "candidate": "blade-open-silhouette-glove-only.png",
+          "origin": "generated-retouch",
+          "variant": "right-edge silhouette, restore a far glove and a small white opening without changing the rear plate",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, right-edge silhouette blade window repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "Far hand reads. Diagonal wash fills the opening behind it."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Navy, gold and magenta work. Lavender under the sleeve weakens white-to-dark rhythm."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Legible cuff and glove with rougher facial and coat marks."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Icy plate streaks and diffuse cloth mottling change the material emphasis."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "All print roles hold, with low credit block and tighter footer."
+            }
+          },
+          "quality": {
+            "score": 88,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Remove the lavender between far sleeve and rising blade, retaining the slim cyan torso edge.",
+          "sha256": "92f357e4cf3f1af5a5f2bafdfae93b0d9e5aa06a660cfc71ac23890503347eb3"
+        }
+      ]
+    }
+  }
+}
