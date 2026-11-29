@@ -380,6 +380,14 @@ The second test repainted a crop from each original generated cover using the so
 
 The ten-cover selection remains unchanged. The complete ledger contains 338 full-cover studies and 442 blind rechecks. The two isolated crops are recorded as preparation assets. [Paired comparisons](cross-cover-satin-paired.json) · [Trial ledger](trials.json)
 
+## Acrobat Cadet figure staging
+
+Ten GPT Image renders tested figure scale, the crossing sleeve, and the right skirt silhouette. The short target-only edit held the 953 × 1651 crop and lost the two-finger gesture. The detailed edit widened the aspect ratio by 7.51% and lost the front hem. The third edit used a full-cover style attachment. It held the tall aspect ratio and enlarged the figure. Reviewers saw clipped fingers and a lacquer-like finish. [Exact prompts and inputs](leap-close-staging-experiments.json) · [Region measurements](leap-close-staging-measurements.json)
+
+The stronger route started a new drawing from a flat composition guide and a face crop of the existing original acrobat. Adding the full reference as a style attachment produced a stronger diagonal from the larger face through the crossing sleeve to the raised skirt fold. In the shared first review, the render with the style attachment scored 86 for style, the drawing without it scored 77, and the incoming cover scored 74. Both new drawings measured 988 × 1592. Replay the draft by generating its placement guide and saving the identity crop at the path specified in the draft. Compile the second version with `--without-reference source` to omit the style attachment. [Prompt Craft draft](drafts/leap-close-staging.json) · [Placement guide](placements/leap-close-staging.png)
+
+Three independent matched reviews preferred the new drawing 86 to 74, 83 to 73, and 81 to 74. The separate hair retouch comparison scored the drawing 82 and the two darker retouches 78 and 80. Reviewers still saw fine hair loops, long glossy marks, and white paper where the reference has pale blue and pink. The shortlist uses the new drawing's median matched review, which gave 83 for style, 93 for illustration, and 98 for manga-cover type. One additional comparison gave it 89 for illustration. The new drawing occupies the Acrobat Cadet slot based on its three matched wins. The ledger contains 348 full-cover studies and 452 blind rechecks. [Paired reviews](leap-close-staging-paired.json) · [Trial ledger](trials.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

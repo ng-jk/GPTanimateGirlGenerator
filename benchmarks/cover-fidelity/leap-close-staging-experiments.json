@@ -1,0 +1,134 @@
+{
+  "reference": "ref-21",
+  "comparisonAnchor": "leap-apron-credits-overprint.png",
+  "blindRegions": "regions/leap-close-staging.json",
+  "driver": "Codex built-in GPT Image tool. Each condition uses one generated sample.",
+  "preparation": {
+    "layout": {
+      "draft": "drafts/leap-close-staging.json",
+      "file": "placements/leap-close-staging.png",
+      "sha256": "d3bbb3f29b417eeb1b0a57d91ff3fac03d3d6276177b4cb8aab68d61b50b44d6"
+    },
+    "character": {
+      "file": "leap-face-identity.png",
+      "cropFrom": "leap-apron-credits-overprint.png",
+      "region": [
+        0.022,
+        0.105,
+        0.461,
+        0.224
+      ],
+      "pixels": {
+        "left": 20,
+        "top": 173,
+        "width": 441,
+        "height": 371
+      },
+      "sha256": "e9bd307fa831853a632a9eae62205d80c43d9eb4c6bb33ff598a50dab5f293e3"
+    }
+  },
+  "trials": [
+    {
+      "name": "leap-tighter-staging-short",
+      "condition": "brief staging edit",
+      "base": "leap-apron-credits-overprint",
+      "attachments": [
+        "leap-apron-credits-overprint.png"
+      ],
+      "prompt": "Retouch the supplied FLARE issue 5 cover on its existing extremely tall portrait canvas. Keep the lettering, page edges, outfit and original character. Enlarge her face and bodice about 20% in place. Raise the skirt waist from the lower middle to just above mid-page and bring her crossing forearm down to a shallow upward angle across the neckline, with its glove pointing right near the page edge. Keep the other arm shooting vertically out of frame and leave a thin white wedge beside her ribs. Repaint as a crisp inked manga cover with broad blue shadow planes, the same bold black title and readable existing credits. One finished full-bleed cover."
+    },
+    {
+      "name": "leap-tighter-staging-directed",
+      "condition": "detailed staging edit",
+      "base": "leap-apron-credits-overprint",
+      "attachments": [
+        "leap-apron-credits-overprint.png"
+      ],
+      "prompt": "Make an original finished Japanese manga volume cover by revising the FLARE volume 5 artwork supplied. Preserve the exact original 953:1651 tall page framing, flush white page edges, lowercase black flare masthead with its existing crop, Japanese miniheading, 5 badge, Japanese credits and GATEWARD COMICS imprint. Redraw the same adult blue-haired acrobat, clearing no white border. Make her feel closer to the cover camera, using the larger animation key-frame expression and the torso twisting more sharply into the arm crossing her chest. Increase the face and bodice about 20 percent with the center and tilt of the face roughly fixed, giving the expressive golden eyes and mouth room. Put the opening of the dark skirt at roughly 54 percent of page height. The crossing upper arm begins lower at the left shoulder and bends to bring the forearm over her upper chest at a gentle 10–15 degree upward angle to the right. End the shorter forearm in a compact glove at the far right, below the existing manga masthead. Use a tight silhouette on the outer edge of the raised arm, which still passes off the top. Reduce the white opening to the right of her ribs by pushing a rounded shoulder-to-waist silhouette closer toward the margin. Keep the navy and cobalt outfit and red piping, the flying navy skirt and her existing hairstyle. Delineate the glove with fine ink and a few large cool grey-blue shade planes. Bring the skirt up into the right edge as one weighty folded mass of dark navy with irregular cobalt breaks. Preserve small directional specular catches and line weight variation on the eyes, silhouette, and seam turns. One finished cover with exact legible lettering and no guides."
+    },
+    {
+      "name": "leap-tighter-staging-style-guide",
+      "condition": "staging edit with a full-cover style reference",
+      "base": "leap-apron-credits-overprint",
+      "attachments": [
+        "leap-apron-credits-overprint.png",
+        "ref-21.png"
+      ],
+      "prompt": "Edit the FIRST image into a tighter, more dynamic original FLARE issue 5 cover. Keep its very tall page, original character with paired looped blue hair, original outfit with red piping, original black flare masthead, its own exact issue-5 lettering and credits, white ground, badge and imprint. The SECOND cover is a visual guide to drawing and framing. Borrow the staging principle of an enlarged face and upper torso tucked close under the masthead, a short nearly horizontal crossing forearm below her chin, small crisp glove planes, a raised skirt waist near the center and an irregular, weighty skirt pressed toward the right edge. Keep the first character’s own pose, hair design, outfit, lettering and bound volume identity. Increase face and bodice scale in the first image while leaving the upright arm out the top. Put the glove at the right edge, its cool-steel shadows drawn as only a few sharply edged planes. Keep every annotation and word belonging to the first cover. Use confident tapered contour ink and distinct navy/cobalt fold planes in a readable full-bleed comic cover. One finished 953:1651 portrait cover, with the same page edges and no margins."
+    },
+    {
+      "name": "leap-staging-plate-no-style",
+      "condition": "new layout-first cover",
+      "base": null,
+      "attachments": [
+        "leap-close-staging.png",
+        "leap-face-identity.png"
+      ],
+      "prompt": "Paint a new cover for FLARE issue 5, an original Japanese fantasy series. A blue-haired adult acrobat cuts across a white printed page in a gleeful airborne turn. Follow the flat placement guide for the scale and overlaps of broad forms.\n\nUse a 953 × 1651 design canvas (width × height).\n\nFocal read: A tilted smiling face, raised right arm and pale crossing sleeve form one bold silhouette under a huge black serif masthead.\n\nMoment and subject: Catch her just after her high leap rotates into an arresting snap. Her straight arm passes out of the top, her other elbow crosses her chest and a cool grey glove opens toward the right edge. The left boot tip curls up from behind the skirt while the opposite boot trails down to the trim. The face turns toward the reader, teeth and tongue visible in a joyful open smile.\n\nValue structure: The top is white paper and dense black type. The body and skirt build one deep navy mass, interrupted by limited cobalt and slate planes. Clear face, glove and pale blue sleeve stripe carry the high values. Retain a slim shape of white paper beside her ribs on the right and more open paper under the badge on the left.\n\nLight and falloff: Set a pointed cool-blue light on the near bangs and crossed sleeve. Model each glove joint with one large ivory, grey-blue or pale ultramarine shape. Use short soft feathering inside the blue skirt planes while keeping their crease sides distinct. Give only the eyes and a few gold edges the highest pinpoint reflections.\n\nFraming and depth: Fit the scene to the tall 953:1651 page. Bring the tilted face and bodice close to the viewer. The face occupies around 39 percent of page width from far cheek to ear and reads large beside the masthead. The near glove occupies the right quarter. Its sleeve starts near the left shoulder and rises at a shallow angle across the chest. The waist arrives just beyond halfway down the page. A high rounded fold presses against the right edge. The left folds curve into a broad central panel. Keep the raised upper arm against the masthead and crop it at the top trim.\n\nColor roles: Black and bright white print ground. Marine and blue-black hair with cyan and lavender light. Deep indigo tailored costume, dull red piping, ochre brass fastenings, steel blue glove shadows, bright skin and amber eyes.\n\nSurface behavior: Use opaque tailored satin. Big navy and ultramarine shadow masses alternate with small shorter patches riding folds, and narrow seams turn into the darks. Draw the skin and glove with tapered irregular contours. Red piping follows the curved seams and forms a broken angular frame over the skirt. Keep hair highlights in a few grouped streaks with dark strands visible through them.\n\nDrawing and finish: Finished printed manga-cover illustration with deliberate contours and localized brush transitions. Compose a huge black lowercase serif flare across the top quarter, Japanese line at the upper right with the final word red, small antique gold issue badge on the left, narrow black credits with an ivory print edge on the right skirt and compact imprint tight to bottom left. Letter every specified string exactly. Render the stage as finished art without guide marks.\n\nImage inputs in attachment order:\nImage 1 (layout): Use as the staging scaffold for the new full-page composition. Flat marks show the scale, silhouette, direction and overlap of the face, arm, body, and skirt.\nImage 2 (subject): Hair and facial identity for the original Flare acrobat. Redraw the paired blue loops, gold eyes, bangs, strong cheek, and open smile according to the new enlarged staging.\n\nComposition from back to front. Positions are approximate shares of the full canvas from its upper-left corner.\nmasthead — left 0%, top 1.2%, width 100%, height 21.5%. Black high-contrast serif, full bleed, partly occluded by the acrobat. Render exactly \"flare\".\nback-boot — left 0%, top 55.1%, width 16.1%, height 20.9%. Raised left boot tip, separated from the dress by white paper.\ntrailing-boot — left 74.9%, top 78.2%, width 25.1%, height 21.8%. Trailing boot tapers down to the right and meets both trim edges.\nskirt — left 3.5%, top 47.3%, width 96.5%, height 50.1%. One weighty asymmetric skirt, higher on the right with a sweeping broad dark front.\napron-turn — left 27%, top 55.2%, width 47.4%, height 42.2%. Dark central skirt panel and angular red seam turn.\nraised-arm — left 43.8%, top 0%, width 20%, height 36.5%. Navy arm leaves the page at the top and passes in front of the masthead.\nbodice — left 23.9%, top 31.4%, width 46.4%, height 28%. Prominent twisted bodice tapers to the high waist and turns into the expanding skirt.\nhead — left 12.7%, top 14.3%, width 42.1%, height 22%. Large tilted drawing of the face with original looped bangs and exuberant expression.\nforeground-sleeve — left 19.3%, top 33.1%, width 53.4%, height 11.1%. Foreshortened blue sleeve crosses in front of the bodice at a shallow upward angle.\nsleeve-stripe — left 22.9%, top 35.2%, width 48.1%, height 4.8%. Single pale blue band marks the arm direction across the face of the sleeve.\nforward-glove — left 66.9%, top 30%, width 29.5%, height 11.2%. Compact angular glove near right trim, one leading fingertip and one distinct lower flare.\nseries — left 57%, top 1.4%, width 41.9%, height 6.5%. Small Japanese display title, with the last word in red. Render exactly \"城門奇譚のフレア\".\nvolume — left 3.2%, top 43.1%, width 15.1%, height 9.1%. White numeral in a round antique gold badge. Render exactly \"5\".\ncredits — left 66.9%, top 62.7%, width 30.4%, height 14%. Black four-line credits with a thin pale outer keyline. Render exactly \"原作\\n城門企画\\n漫画\\n御影ハル\".\nimprint — left 1.9%, top 96.5%, width 39.5%, height 3%. Tight black publisher imprint aligned to the bottom left. Render exactly \"GATEWARD COMICS\".\n\nKeep the image free of Extra hands or limbs, Added badges or publisher names, Decorative text outside the specified strings.",
+      "draft": "drafts/leap-close-staging.json",
+      "omit": [
+        "source"
+      ]
+    },
+    {
+      "name": "leap-staging-plate-with-style",
+      "condition": "new layout-first cover with a style reference",
+      "base": null,
+      "attachments": [
+        "leap-close-staging.png",
+        "leap-face-identity.png",
+        "ref-21.png"
+      ],
+      "prompt": "Paint a new cover for FLARE issue 5, an original Japanese fantasy series. A blue-haired adult acrobat cuts across a white printed page in a gleeful airborne turn. Follow the flat placement guide for the scale and overlaps of broad forms.\n\nUse a 953 × 1651 design canvas (width × height).\n\nFocal read: A tilted smiling face, raised right arm and pale crossing sleeve form one bold silhouette under a huge black serif masthead.\n\nMoment and subject: Catch her just after her high leap rotates into an arresting snap. Her straight arm passes out of the top, her other elbow crosses her chest and a cool grey glove opens toward the right edge. The left boot tip curls up from behind the skirt while the opposite boot trails down to the trim. The face turns toward the reader, teeth and tongue visible in a joyful open smile.\n\nValue structure: The top is white paper and dense black type. The body and skirt build one deep navy mass, interrupted by limited cobalt and slate planes. Clear face, glove and pale blue sleeve stripe carry the high values. Retain a slim shape of white paper beside her ribs on the right and more open paper under the badge on the left.\n\nLight and falloff: Set a pointed cool-blue light on the near bangs and crossed sleeve. Model each glove joint with one large ivory, grey-blue or pale ultramarine shape. Use short soft feathering inside the blue skirt planes while keeping their crease sides distinct. Give only the eyes and a few gold edges the highest pinpoint reflections.\n\nFraming and depth: Fit the scene to the tall 953:1651 page. Bring the tilted face and bodice close to the viewer. The face occupies around 39 percent of page width from far cheek to ear and reads large beside the masthead. The near glove occupies the right quarter. Its sleeve starts near the left shoulder and rises at a shallow angle across the chest. The waist arrives just beyond halfway down the page. A high rounded fold presses against the right edge. The left folds curve into a broad central panel. Keep the raised upper arm against the masthead and crop it at the top trim.\n\nColor roles: Black and bright white print ground. Marine and blue-black hair with cyan and lavender light. Deep indigo tailored costume, dull red piping, ochre brass fastenings, steel blue glove shadows, bright skin and amber eyes.\n\nSurface behavior: Use opaque tailored satin. Big navy and ultramarine shadow masses alternate with small shorter patches riding folds, and narrow seams turn into the darks. Draw the skin and glove with tapered irregular contours. Red piping follows the curved seams and forms a broken angular frame over the skirt. Keep hair highlights in a few grouped streaks with dark strands visible through them.\n\nDrawing and finish: Finished printed manga-cover illustration with deliberate contours and localized brush transitions. Compose a huge black lowercase serif flare across the top quarter, Japanese line at the upper right with the final word red, small antique gold issue badge on the left, narrow black credits with an ivory print edge on the right skirt and compact imprint tight to bottom left. Letter every specified string exactly. Render the stage as finished art without guide marks.\n\nImage inputs in attachment order:\nImage 1 (layout): Use as the staging scaffold for the new full-page composition. Flat marks show the scale, silhouette, direction and overlap of the face, arm, body, and skirt.\nImage 2 (subject): Hair and facial identity for the original Flare acrobat. Redraw the paired blue loops, gold eyes, bangs, strong cheek, and open smile according to the new enlarged staging.\nImage 3 (style): Ink edge weight, color transitions, cloth value grouping and print treatment. The FLARE heroine, costume details, words and volume identity come from the draft and the original character study.\n\nComposition from back to front. Positions are approximate shares of the full canvas from its upper-left corner.\nmasthead — left 0%, top 1.2%, width 100%, height 21.5%. Black high-contrast serif, full bleed, partly occluded by the acrobat. Render exactly \"flare\".\nback-boot — left 0%, top 55.1%, width 16.1%, height 20.9%. Raised left boot tip, separated from the dress by white paper.\ntrailing-boot — left 74.9%, top 78.2%, width 25.1%, height 21.8%. Trailing boot tapers down to the right and meets both trim edges.\nskirt — left 3.5%, top 47.3%, width 96.5%, height 50.1%. One weighty asymmetric skirt, higher on the right with a sweeping broad dark front.\napron-turn — left 27%, top 55.2%, width 47.4%, height 42.2%. Dark central skirt panel and angular red seam turn.\nraised-arm — left 43.8%, top 0%, width 20%, height 36.5%. Navy arm leaves the page at the top and passes in front of the masthead.\nbodice — left 23.9%, top 31.4%, width 46.4%, height 28%. Prominent twisted bodice tapers to the high waist and turns into the expanding skirt.\nhead — left 12.7%, top 14.3%, width 42.1%, height 22%. Large tilted drawing of the face with original looped bangs and exuberant expression.\nforeground-sleeve — left 19.3%, top 33.1%, width 53.4%, height 11.1%. Foreshortened blue sleeve crosses in front of the bodice at a shallow upward angle.\nsleeve-stripe — left 22.9%, top 35.2%, width 48.1%, height 4.8%. Single pale blue band marks the arm direction across the face of the sleeve.\nforward-glove — left 66.9%, top 30%, width 29.5%, height 11.2%. Compact angular glove near right trim, one leading fingertip and one distinct lower flare.\nseries — left 57%, top 1.4%, width 41.9%, height 6.5%. Small Japanese display title, with the last word in red. Render exactly \"城門奇譚のフレア\".\nvolume — left 3.2%, top 43.1%, width 15.1%, height 9.1%. White numeral in a round antique gold badge. Render exactly \"5\".\ncredits — left 66.9%, top 62.7%, width 30.4%, height 14%. Black four-line credits with a thin pale outer keyline. Render exactly \"原作\\n城門企画\\n漫画\\n御影ハル\".\nimprint — left 1.9%, top 96.5%, width 39.5%, height 3%. Tight black publisher imprint aligned to the bottom left. Render exactly \"GATEWARD COMICS\".\n\nKeep the image free of Extra hands or limbs, Added badges or publisher names, Decorative text outside the specified strings.",
+      "draft": "drafts/leap-close-staging.json",
+      "omit": []
+    },
+    {
+      "name": "leap-staging-compressed-glints",
+      "condition": "material retouch",
+      "base": "leap-tighter-staging-style-guide",
+      "attachments": [
+        "leap-tighter-staging-style-guide.png"
+      ],
+      "prompt": "Make a restrained print-illustration retouch of the first FLARE issue 5 image. Keep its 952:1652 tall page, original enlarged face, splayed right glove, linework, all words and the exact page crop. Keep the navy silhouette and red seams. On the sleeve and skirt, group the many sharp shiny blue strips into rounded opaque cobalt and indigo planes, with short, soft turns inside each fold. Keep the highlights on bangs and glove in a few short groups with crisp ink edges. Leave the figure and lettering where they are. Render the whole original page."
+    },
+    {
+      "name": "leap-staging-compressed-glints-style",
+      "condition": "material retouch with a style reference",
+      "base": "leap-tighter-staging-style-guide",
+      "attachments": [
+        "leap-tighter-staging-style-guide.png",
+        "ref-21.png"
+      ],
+      "prompt": "Make a restrained print-illustration retouch of the first FLARE issue 5 image. Keep its 952:1652 tall page, original enlarged face, splayed right glove, linework, all words and the exact page crop. Keep the navy silhouette and red seams. On the sleeve and skirt, group the many sharp shiny blue strips into rounded opaque cobalt and indigo planes, with short, soft turns inside each fold. Keep the highlights on bangs and glove in a few short groups with crisp ink edges. Leave the figure and lettering where they are. Render the whole original page. The second cover is a finish sample for cloth value grouping and cool-grey glove shadows. Keep the first image's own character, pose, palette and lettering."
+    },
+    {
+      "name": "leap-staging-raised-right-skirt",
+      "condition": "local upper-right skirt lift",
+      "base": "leap-apron-credits-overprint",
+      "attachments": [
+        "leap-apron-credits-overprint.png"
+      ],
+      "prompt": "Edit the supplied original FLARE issue 5 manga cover at its exact tall full-page crop. Preserve the face, hair, two-finger glove, raised arm, upper jacket, all lettering and the low red-trimmed hem. Change only the upper edge of the skirt and the fold under it on the reader's right. Swing that upper edge up from the belt behind the ribs toward the right margin, with the crest at half the page height. This creates a curved dark navy shoulder of cloth across the white opening. Keep a wedge of white above the crest. Shape it with a broad subdued blue middle plane and two short soft highlights. Keep the left skirt, boots and rest of the existing art in place. One full original cover at the same page edges."
+    },
+    {
+      "name": "leap-staging-plate-teal-locks",
+      "condition": "hair glint consolidation",
+      "base": "leap-staging-plate-with-style",
+      "attachments": [
+        "leap-staging-plate-with-style.png"
+      ],
+      "prompt": "Make a small print-illustration retouch to the supplied FLARE issue 5. Keep the exact existing 988 by 1592 portrait framing, the entire character silhouette and pose, the two looped blue side buns, all facial marks, the same outfit and fold drawing, and every letter. Edit only the colored highlights inside the looped hair and bangs. Group the many thin near-white and violet glints into two or three short, broad muted teal-blue brush shapes following the hair arcs, with darker petrol blue strands visible between them. Keep a few pin-sharp cold highlights at strand joints. The original hair contour and area of skin stay exact. Return the whole cover."
+    },
+    {
+      "name": "leap-staging-plate-teal-locks-style",
+      "condition": "hair glint consolidation with a style reference",
+      "base": "leap-staging-plate-with-style",
+      "attachments": [
+        "leap-staging-plate-with-style.png",
+        "ref-21.png"
+      ],
+      "prompt": "Make a small print-illustration retouch to the supplied FLARE issue 5. Keep the exact existing 988 by 1592 portrait framing, the entire character silhouette and pose, the two looped blue side buns, all facial marks, the same outfit and fold drawing, and every letter. Edit only the colored highlights inside the looped hair and bangs. Group the many thin near-white and violet glints into two or three short, broad muted teal-blue brush shapes following the hair arcs, with darker petrol blue strands visible between them. Keep a few pin-sharp cold highlights at strand joints. The original hair contour and area of skin stay exact. Return the whole cover. The second cover shows the scale and softness of the teal hair strokes. The first illustration's silhouette, looped hairstyle, character identity and all words stay in place."
+    }
+  ]
+}
