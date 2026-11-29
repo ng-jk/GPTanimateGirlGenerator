@@ -32770,6 +32770,144 @@
       },
       "nextCorrection": "Use compact irregular violet shapes and fewer sharp bright highlights.",
       "sha256": "23dcfee84ba99dded64a5e127479e54b160770a1db3264524bfd3a8e5e959046"
+    },
+    {
+      "candidate": "throne-front-knee-subtract-sheen.png",
+      "sha256": "bb492183bb4c5fc5f85785ceac4a70cfdda9e7ab1a33035f7f7c7811e6e36572",
+      "origin": "generated-retouch",
+      "variant": "front knee reflection, subtract-sheen",
+      "references": [
+        "ref-14"
+      ],
+      "reviewer": "independent blind visual reviewer, throne knee a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The centered throne pose and overlapping masthead carry over, with a smaller face and more exposed fingers."
+        },
+        "values": {
+          "score": 14,
+          "evidence": "The cape and throne preserve the red and blue contrast, while the stockings fall into an almost uniform deep navy."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The leg silhouette is clean, but the bent knee lacks the source’s curved interior contour and crease lines."
+        },
+        "material": {
+          "score": 12,
+          "evidence": "Compact purple highlights and smooth falloff make the black fabric read more matte than the source."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The stacked credits and volume disk land well. The masthead has more breathing room and the bottom imprint recedes."
+        }
+      },
+      "quality": {
+        "score": 87,
+        "evidence": "Blind visual assessment of illustration finish in the full cover."
+      },
+      "type": {
+        "score": 93,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Paint a broad, irregular lavender highlight across the forward knee and carry a muted reflected band down the outer shin."
+    },
+    {
+      "candidate": "throne-front-knee-paint-planes.png",
+      "sha256": "1ad534eb9b76c412f702cfd442569130dffc99ca8f25bf231f4449764e0ac34f",
+      "origin": "generated-retouch",
+      "variant": "front knee reflection, paint-planes",
+      "references": [
+        "ref-14"
+      ],
+      "reviewer": "independent blind visual reviewer, throne knee a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The frontal shoulders, crossed legs and side credits echo the source, with more open space around the head."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The brighter lilac knee catches the eye, but the long lower-leg shapes remain darker and cooler than the source."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The silhouette and glove seams are sharp. The rear knee is drawn with fewer interior curves and fold marks."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "The forward knee has a more visible specular patch, but the grain and smooth fade differ from the source’s distinct painted planes."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The volume disk and right credits anchor the masthead. The smaller lower imprint has less visual weight."
+        }
+      },
+      "quality": {
+        "score": 89,
+        "evidence": "Blind visual assessment of illustration finish in the full cover."
+      },
+      "type": {
+        "score": 93,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Replace the grainy knee fade with two irregular lavender planes and a subdued rim reflection that follows the outer contour."
+    },
+    {
+      "candidate": "throne-front-knee-midtone.png",
+      "sha256": "9ad5e97781daad332ebc83b5648a2218d86d076f9e0a9eb6b315b35bf396d91d",
+      "origin": "generated-retouch",
+      "variant": "front knee reflection, midtone",
+      "references": [
+        "ref-14"
+      ],
+      "reviewer": "independent blind visual reviewer, throne midtone a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The centered throne, flanking gloves, and crossed legs reproduce the silhouette. The hanging fingers and cape occupy more of the lower cover."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "Red, navy, and gold anchor the palette. The hose stays cooler and bluer than the source’s charcoal with muted olive-gray reflections."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "Fine eyelash, hair, and glove lines add detail where the source uses broader contours and fewer interior marks."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "The front knee has a broad, soft highlight. The source breaks its lavender reflection into distinct patches above a dark pocket."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The oversized serif title, round volume badge, and right-side credits follow the source hierarchy. The publisher mark sits on a plain white strip."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Blind visual assessment of illustration finish in the full cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "On the front knee, break the soft lavender highlight into two irregular shapes and paint a muted olive-gray transition beneath the upper edge."
     }
   ],
   "crossChecks": [
@@ -48677,6 +48815,83 @@
         "type": 97
       },
       "note": "Add one short selected rim accent and deeper cool shadow."
+    },
+    {
+      "candidate": "throne-fold-example-rear-knee-light-repeat-2.png",
+      "reference": "ref-14",
+      "group": "throne-knee-a",
+      "scores": {
+        "style": 81,
+        "quality": 88,
+        "type": 93
+      },
+      "note": "Break the broad slate-blue shin plane into a darker central lobe and a softer, staggered lavender reflection near the outer edge."
+    },
+    {
+      "candidate": "throne-front-knee-subtract-sheen.png",
+      "reference": "ref-14",
+      "group": "throne-knee-b",
+      "scores": {
+        "style": 73,
+        "quality": 89,
+        "type": 96
+      },
+      "note": "Break up the front leg with a charcoal-blue midtone, a short lilac rim reflection, and two angular folds near the knee."
+    },
+    {
+      "candidate": "throne-fold-example-rear-knee-light-repeat-2.png",
+      "reference": "ref-14",
+      "group": "throne-knee-b",
+      "scores": {
+        "style": 79,
+        "quality": 87,
+        "type": 96
+      },
+      "note": "Shorten the main lavender highlight to the crown of the knee and use compact charcoal and subdued violet planes immediately below it."
+    },
+    {
+      "candidate": "throne-front-knee-paint-planes.png",
+      "reference": "ref-14",
+      "group": "throne-knee-b",
+      "scores": {
+        "style": 75,
+        "quality": 90,
+        "type": 96
+      },
+      "note": "Repaint the tucked knee with a larger irregular violet-gray highlight and two short crease strokes that follow its bend."
+    },
+    {
+      "candidate": "throne-fold-example-rear-knee-light-repeat-2.png",
+      "reference": "ref-14",
+      "group": "throne-midtone-a",
+      "scores": {
+        "style": 80,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Repaint the rear knee with one larger irregular lavender reflection that fades into a charcoal midtone, then add the narrow violet rim along its outer contour."
+    },
+    {
+      "candidate": "throne-fold-example-rear-knee-light-repeat-2.png",
+      "reference": "ref-14",
+      "group": "throne-midtone-b",
+      "scores": {
+        "style": 82,
+        "quality": 93,
+        "type": 98
+      },
+      "note": "Darken the broad thigh midtone toward charcoal and break the knee highlight into smaller, irregular violet and gray planes."
+    },
+    {
+      "candidate": "throne-front-knee-midtone.png",
+      "reference": "ref-14",
+      "group": "throne-midtone-b",
+      "scores": {
+        "style": 82,
+        "quality": 93,
+        "type": 98
+      },
+      "note": "Add a compact pale-violet highlight at the kneecap with a firmer edge and muted gray facets through the adjacent shadow."
     }
   ]
 }

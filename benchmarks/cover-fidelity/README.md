@@ -867,6 +867,12 @@ Tide's repeats scored 82 and 82, and 80 and 83. The current cover scored 83 and 
 
 Throne's framing-only attempts scored 81 and 79 each. The first came back about 3.00% narrower than the source and the guide-assisted version about 3.06% narrower. The second repeat is about 2.84% narrower, compared with 3.00% for the outgoing cover. It enters the provisional shortlist because it improves the ratio and wins both matched style comparisons while meeting the finish and cover-type minimums. A provisional replacement can keep or reduce an existing trim difference above 2%. The strict style gate still requires 100/100. The archived mean moves from 81.5 to 81.3 because the older Throne score of 85 came from a different review group. The ledger holds 712 completed renders and 1,245 blind rechecks. [Ten-cover selection](reviews.json) · [Full ledger](trials.json)
 
+## Matching the front knee's reflected light
+
+Two edits kept the same Throne target and requested its existing ratio. One asked for dark fabric planes under a short lilac cap. The other asked to paint over the long sheen and keep an even smaller crest. Both returned more than 5.7% wider than the source and lost their two blind comparisons. The first scored 77 and 75 for style. The second scored 75 and 73. The shared target scored 81 and 79. Both reviewers saw too little tonal variation below the knee. [Exact prompts](throne-front-knee-reflection-experiments.json) · [Blind comparisons](throne-front-knee-reflection-paired.json)
+
+A follow-up asked for a broad cap and two subdued midtones, using the source's ratio in the prompt. It returned within 0.29% of the source's ratio and scored 77 and 82 for style, compared with 80 and 82 for the target. Illustration finish was 91 and 93. The normalized shin patch moved from a mean luminance of 0.303 on the target to 0.221, closer to the source's 0.240. Reviewers still saw an overly soft transition from the lilac cap into the shadow. The style average remains 81.3 across the shortlist. The ledger holds 715 complete renders and 1,252 blind rechecks. [Paint and trim measurements](throne-front-knee-reflection-measurements.json) · [Trial ledger](trials.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

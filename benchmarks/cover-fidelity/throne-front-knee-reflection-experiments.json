@@ -1,0 +1,35 @@
+{
+  "method": "Compare two local paint instructions with the same target and requested trim. Follow up with a broad cap and two midtones using the reference trim.",
+  "origin": "generated-retouch",
+  "reference": "ref-14",
+  "anchor": "throne-fold-example-rear-knee-light-repeat-2.png",
+  "draft": "drafts/throne-front-knee-reflection.json",
+  "matrix": "drafts/throne-front-knee-reflection-matrix.json",
+  "followUpDraft": "drafts/throne-front-knee-reflection-midtone.json",
+  "conditions": [
+    {
+      "candidate": "throne-front-knee-paint-planes.png",
+      "condition": "paint-planes",
+      "attachments": [
+        "throne-fold-example-rear-knee-light-repeat-2.png"
+      ],
+      "prompt": "Return the entire image at 941 parts wide by 1672 parts tall.\n\nRepaint the small reflected light on the large foreground knee of the supplied complete cover.\n\nChange only these elements:\n- Keep the existing contour of the large foreground knee. Repaint the stocking inside that contour as cool, dark charcoal with quiet blue-violet half-tones. At the upper bend, paint a compact pale lilac cap with an irregular stepped lower boundary. Beneath the step, allow a short smoky edge and then return quickly to the dark fabric. The existing rear knee and its two small lights stay intact.\n\nPreserve these elements:\n- Keep the exact existing pose, leg boundaries, cross-over seam, rear knee, gloves, chair, cape, face, hair and every printed letter. Maintain the existing full-bleed crop and preserve the entire original page.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this complete original generated cover and keep it as the artwork.\n\nKeep the image free of borders, new lettering, diagonal stripes below the knee."
+    },
+    {
+      "candidate": "throne-front-knee-subtract-sheen.png",
+      "condition": "subtract-sheen",
+      "attachments": [
+        "throne-fold-example-rear-knee-light-repeat-2.png"
+      ],
+      "prompt": "Return the entire image at 941 parts wide by 1672 parts tall.\n\nRepaint the small reflected light on the large foreground knee of the supplied complete cover.\n\nChange only these elements:\n- Paint over the long slate-blue sheen running down the large foreground leg with the same deep charcoal-blue already visible in its shadows. Keep a small lilac crest on the very top of the knee. Its lower edge should turn inward in two uneven blunt steps. Give just the last edge a short soft transition into charcoal. End the bright shape within the upper quarter of the visible knee-to-bottom length. Leave the rear knee and its two smaller lights as drawn.\n\nPreserve these elements:\n- Keep the exact existing pose, leg boundaries, cross-over seam, rear knee, gloves, chair, cape, face, hair and every printed letter. Maintain the existing full-bleed crop and preserve the entire original page.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this complete original generated cover and keep it as the artwork.\n\nKeep the image free of borders, new lettering, diagonal stripes below the knee."
+    },
+    {
+      "candidate": "throne-front-knee-midtone.png",
+      "condition": "midtone",
+      "attachments": [
+        "throne-fold-example-rear-knee-light-repeat-2.png"
+      ],
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRepaint the small reflected light on the large foreground knee of the supplied complete cover.\n\nChange only these elements:\n- Retain the broad pale gray-lilac reflection on the very top of the raised front knee. Give its lower edge two uneven rounded lobes with soft corners. Below the crest, keep the deep slate-gray fabric readable by painting one subtle reflected midtone along the outer lower-right contour, plus one shorter smoky gray-blue plane in the middle; leave dark fabric between them. Keep the rear knee and its smaller lights unchanged.\n\nPreserve these elements:\n- Keep the exact existing pose, leg boundaries, cross-over seam, rear knee, gloves, chair, cape, face, hair and every printed letter. Maintain the existing full-bleed crop and preserve the entire original page.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this complete original generated cover and keep it as the artwork.\n\nKeep the image free of borders, new lettering, long bright streaks across the center of the shin."
+    }
+  ]
+}
