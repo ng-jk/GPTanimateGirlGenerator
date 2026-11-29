@@ -34,6 +34,8 @@ The strict benchmark uses five visual axes and both thumbnail and detail views. 
 
 For local edits through the Image API, the CLI can create a PNG mask and compile a validated multipart manifest. [Masked edit usage](skills/gpt-image-prompt-craft/references/draft.md#guide-a-local-api-edit-with-a-mask)
 
+For exact trim studies, export `plate --full-size` and run `frame DRAFT RENDER` on the result to compare its aspect ratio with the draft. [Placement and trim checks](skills/gpt-image-prompt-craft/references/placement.md#check-the-paper-shape)
+
 ## Earlier browser app
 
 The previous Cover Studio browser app and ten illustrations are retained in this repository. Its gallery used an earlier rubric and threshold of 90. To run the app, copy `.env.example` to `.env`, set `OPENAI_API_KEY` for billable generation and review, and run `npm start`. The gallery works without a key. [Open Cover Studio](http://127.0.0.1:4077)

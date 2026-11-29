@@ -25,10 +25,24 @@ function pixelBox(box, width, height) {
   return { left, top, width: Math.max(1, right - left), height: Math.max(1, bottom - top) };
 }
 
-async function orientedSize(file) {
+async function orientedSize(file, purpose = 'edit target') {
   const { autoOrient, pages } = await sharp(file, { limitInputPixels }).metadata();
-  if ((pages ?? 1) !== 1) throw new Error('Use a single image for the edit target.');
+  if ((pages ?? 1) !== 1) throw new Error('Use a single image for the ' + purpose + '.');
   return autoOrient;
+}
+
+export async function compareCanvas(canvas, file, tolerancePercent) {
+  const actual = await orientedSize(file, 'frame check');
+  const plannedCross = canvas.width * actual.height;
+  const aspectChange = (actual.width * canvas.height - plannedCross) / plannedCross;
+  return {
+    design: { width: canvas.width, height: canvas.height },
+    actual,
+    exactPixels: canvas.width === actual.width && canvas.height === actual.height,
+    aspectChangePercent: round(aspectChange * 100),
+    tolerancePercent,
+    withinTolerance: Math.abs(aspectChange) <= tolerancePercent / 100,
+  };
 }
 
 export async function createEditMask(target, regions, output) {
@@ -550,8 +564,9 @@ function guideMark(layer, p) {
     '" height="' + p.height + '" fill="' + fill + '"/>';
 }
 
-export async function placementGuide(draft, file) {
-  const { width, height } = layoutDimensions(draft.canvas);
+export async function placementGuide(draft, file, { fullSize = false } = {}) {
+  const { width, height } = fullSize ? draft.canvas : layoutDimensions(draft.canvas);
+  if (width * height > limitInputPixels) throw new Error('The full-size placement guide exceeds 50 million pixels.');
   const ordered = (draft.layout ?? []).filter((layer) => layer.guide).sort((a, b) => a.z - b.z);
   if (!ordered.length) throw new Error('Add at least one region with a guide fill.');
   const marks = ordered.map((layer, index) => {

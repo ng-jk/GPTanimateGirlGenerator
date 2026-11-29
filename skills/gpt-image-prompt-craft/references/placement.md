@@ -40,3 +40,14 @@ node scripts/craft.mjs plate examples/placement-cover.json --out placement.png
 ```
 
 Use `layout` for labeled boundaries and `plate` for an uncluttered attachment. Guides originate in the draft's geometry.
+
+## Check the paper shape
+
+Add `--full-size` to `plate` to export a positioning attachment at the draft's exact pixel dimensions. The default plate has a long edge of at most 1400 pixels. Both commands draw the same authored shapes.
+
+```shell
+node scripts/craft.mjs plate examples/placement-cover.json --full-size --out paper.png
+node scripts/craft.mjs frame examples/placement-cover.json render.png --tolerance 2
+```
+
+`frame` reports the oriented render size, signed change in width-to-height ratio, and whether the ratio is within the requested percentage. The default tolerance is 2%. Use 0 for an exact ratio. Read `exactPixels` when the output must also match the design resolution. A ratio mismatch exits 2 so a local workflow can send the render back for another attempt. Review the page and subject proportions visually after checking the ratio.

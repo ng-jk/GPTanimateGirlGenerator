@@ -404,6 +404,14 @@ Profile Runner's crop-assisted repaint won 84 to 78 and 86 to 81 over the previo
 
 Tide's crop-assisted repaint won 81 to 75 and 85 to 82. Its broad blue knee reflection was closer, with an overly crisp dark crescent. The winning cover widened by 8.92%. The brief direct edit kept 940 × 1673 and changed 0.69% of sampled pixels above the threshold outside the planned region. It lost 81 to 84 in its first comparison. Both crop-assisted repaints entered the shortlist using the lower of their qualifying paired scores. The ledger contains 368 full-cover studies and 479 blind rechecks. [Blind comparisons](local-blue-finish-paired.json) · [Canvas and drift evidence](local-blue-finish-measurements.json)
 
+## Refitting the paper trim
+
+The source pages for Profile Runner and Tide measured 1060 × 1830. Ten GPT Image retouches used that shape as a target. On each cover, the short text prompt expressed the ratio as 106 parts wide by 183 parts tall. Its two variants used the original artwork alone or attached the source to guide the paper size. The other three versions used a compiled draft with no extra image, a standard placement guide, or a full-size placement guide. The two guide prompts were identical within each cover. Each condition used one render. [Exact prompts and attachments](reference-trim-experiments.json) · [Profile Runner draft](drafts/profile-reference-trim.json) · [Tide draft](drafts/tide-reference-trim.json)
+
+Both short-prompt conditions returned ratios within 0.11% of the source on both covers. All three compiled Profile Runner retouches came back 3.44% narrower than the design. The compiled Tide retouch with the full-size guide and its text-only control came within 0.07%. The standard-guide version came back 3.44% narrower. Six of the ten renders met the 2% diagnostic tolerance. The frame checks also verified both full-size guide files at exactly 1060 × 1830. [Frame reports](reference-trim-measurements.json) · [Prompt Craft trim checks](../../skills/gpt-image-prompt-craft/references/placement.md#check-the-paper-shape)
+
+The selected Profile Runner reframe measured 954 × 1648, 0.06% narrower in aspect than the reference. It won 81 to 76, 77 to 76, and 74 to 70 over the previous cover. The shortlist uses the middle review at 77 for style, 92 for illustration and 96 for cover type. Reviewers still found a shallower masthead, an inset book and isolated cyan reflections. Tide's format-assisted retouch scored 74 and 78 in two comparisons. The second score came with 89 for illustration. The Tide selection stays in place. The ledger contains 378 full-cover studies and 490 blind rechecks. [Blind comparisons](reference-trim-paired.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

@@ -592,6 +592,40 @@ test('placement guide follows authored silhouettes and z order', async (t) => {
   assert.ok(lint(draft).some(({ path }) => path === 'layout.2.guide.points'));
 });
 
+test('full-size placement and frame checks use the draft canvas and oriented image dimensions', async (t) => {
+  const folder = await directory(t);
+  const draft = await load(example('placement-cover'));
+  draft.canvas = { width: 1000, height: 1700 };
+  const input = join(folder, 'draft.json');
+  const preview = join(folder, 'preview.png');
+  const plate = join(folder, 'full.png');
+  const rotated = join(folder, 'rotated.jpg');
+  await writeFile(input, JSON.stringify(draft));
+  const small = cli('plate', input, '--out', preview);
+  const full = cli('plate', input, '--out', plate, '--full-size');
+  assert.equal(small.status, 0, small.stderr);
+  assert.equal(full.status, 0, full.stderr);
+  assert.equal((await sharp(preview).metadata()).height, 1400);
+  const exact = cli('frame', input, plate, '--tolerance', '0');
+  assert.equal(exact.status, 0, exact.stderr);
+  assert.deepEqual(JSON.parse(exact.stdout), {
+    design: draft.canvas, actual: draft.canvas, exactPixels: true,
+    aspectChangePercent: 0, tolerancePercent: 0, withinTolerance: true,
+  });
+
+  await sharp({ create: { width: 1700, height: 1020, channels: 3, background: '#ffffff' } })
+    .jpeg().withMetadata({ orientation: 6 }).toFile(rotated);
+  const borderline = cli('frame', input, rotated);
+  assert.equal(borderline.status, 0, borderline.stderr);
+  assert.deepEqual(JSON.parse(borderline.stdout).actual, { width: 1020, height: 1700 });
+  const narrower = cli('frame', input, rotated, '--tolerance', '1.5');
+  assert.equal(narrower.status, 2, narrower.stderr);
+  assert.equal(JSON.parse(narrower.stdout).aspectChangePercent, 2);
+  assert.equal(JSON.parse(narrower.stdout).exactPixels, false);
+  assert.equal(cli('frame', input, plate, '--tolerance', '-1').status, 1);
+  assert.equal(cli('frame', input, plate, '--out', plate).status, 1);
+});
+
 test('lettering guides expand around the alignment anchor and clip at the region', async (t) => {
   const folder = await directory(t);
   const path = join(folder, 'cover.json');
