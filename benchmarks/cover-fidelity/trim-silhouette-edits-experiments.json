@@ -1,0 +1,146 @@
+{
+  "method": "Compare the same localized GPT Image edit with text alone and with a full-size transparent geometry plate. Keep the original generated cover as the artwork input. Profile Runner moves a hand-held book through the right trim. Action brings the hand inside the left trim and crops the fingers while keeping the same shoulder anchor. Blind reviewers compare each result with the printed reference and incumbent. One follow-up from each plate-assisted result addresses broader dark coat and skirt silhouettes while maintaining the new edge contact.",
+  "origin": "generated-retouch",
+  "lanes": {
+    "profile": {
+      "reference": "ref-15",
+      "anchor": "profile-local-finish-rounded-eye.png",
+      "priorShortlist": "profile-local-finish-rounded-eye.png",
+      "reviewRegions": "phase73/profile-regions.json",
+      "editRegion": [
+        0.695,
+        0.73,
+        0.305,
+        0.224
+      ],
+      "probes": {
+        "book at right trim": [
+          0.978,
+          0.818,
+          0.022,
+          0.121
+        ],
+        "paper above right book": [
+          0.976,
+          0.746,
+          0.024,
+          0.061
+        ],
+        "unchanged narrow cuff and glove": [
+          0.695,
+          0.736,
+          0.114,
+          0.098
+        ]
+      },
+      "guides": {
+        "guide": "drafts/profile-fore-edge-plate.json"
+      },
+      "draft": "drafts/profile-fore-edge-edit.json",
+      "conditions": [
+        {
+          "candidate": "profile-fore-edge-text.png",
+          "condition": "text",
+          "attachments": [
+            "profile-local-finish-rounded-eye.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nMove the dispatch book through the printed right edge of the exact original adult Profile Runner manga cover.\n\nChange only these elements:\n- Keep the far sleeve and its red cuff fixed. Angle the existing white glove naturally down and to the right from that cuff, with the palm at the same depth and a small thumb visibly touching the leather. Keep the same size of hand and book.\n- Translate the existing claret book about five percent of the page to the right and two percent down. Show the sloping pale page block with its corners and gilded leather detail, and make the actual right edge of the page cut through the right part of the leather face and page block. From about 81% to 95% down the sheet there is a real right-edge contact, with the small print imprint remaining legible below it. Fill the old shape with original white paper. Match the original ink and restrained highlights on the glove, gilding and page block.\n\nPreserve these elements:\n- Keep the original 106:183 framing, face, windblown hair, figure outline and pose, near glove, sleeves, masthead, numeral, all lettering and publisher imprint. Return the complete cover from Image 1.\n\nImage inputs in attachment order:\nImage 1 (target): Use this exact complete generated manga cover for all original characters, drawing and printed typography.\n\nKeep the image free of a border or inset, schematic marks in the final art, changed or illegible printed wording."
+        },
+        {
+          "candidate": "profile-fore-edge-guide.png",
+          "condition": "guide",
+          "attachments": [
+            "profile-local-finish-rounded-eye.png",
+            "profile-fore-edge-plate.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nMove the dispatch book through the printed right edge of the exact original adult Profile Runner manga cover.\n\nChange only these elements:\n- Keep the far sleeve and its red cuff fixed. Angle the existing white glove naturally down and to the right from that cuff, with the palm at the same depth and a small thumb visibly touching the leather. Keep the same size of hand and book.\n- Translate the existing claret book about five percent of the page to the right and two percent down. Show the sloping pale page block with its corners and gilded leather detail, and make the actual right edge of the page cut through the right part of the leather face and page block. From about 81% to 95% down the sheet there is a real right-edge contact, with the small print imprint remaining legible below it. Fill the old shape with original white paper. Match the original ink and restrained highlights on the glove, gilding and page block.\n\nPreserve these elements:\n- Keep the original 106:183 framing, face, windblown hair, figure outline and pose, near glove, sleeves, masthead, numeral, all lettering and publisher imprint. Return the complete cover from Image 1.\n\nImage inputs in attachment order:\nImage 1 (target): Use this exact complete generated manga cover for all original characters, drawing and printed typography.\nImage 2 (layout): Use this transparent diagram only for the same right cuff, the attached turning wrist and where the pale page block and burgundy book face run into the physical right trim. Render the original book and hand from Image 1. The second image establishes location and crop.\n\nKeep the image free of a border or inset, schematic marks in the final art, changed or illegible printed wording."
+        },
+        {
+          "candidate": "profile-fore-edge-coat.png",
+          "condition": "Narrower petrol silhouette and angular satin blue folds after the book edge edit.",
+          "attachments": [
+            "profile-fore-edge-guide.png"
+          ],
+          "editRegion": [
+            0.18,
+            0.238,
+            0.665,
+            0.762
+          ],
+          "draft": "drafts/profile-fore-edge-coat.json",
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nNarrower petrol silhouette and angular satin blue folds after the book edge edit.\n\nChange only these elements:\n- Keep this exact original adult character. Draw the petrol uniform as a slimmer, nearly upright dark tapered silhouette. Keep the cuff and shoulder anchor where they are, but move the widest part of the coat at the right hip about 4% of the page width inward to the left, feathering that contour change to nothing above the waist and at bottom trim. This must open a little more white paper between dark coat and right glove. Maintain a natural body shape and same long pale stripe and pink inset.\n- Use dark blue-teal as the dominant large coat value. Replace the round cyan highlight on the hip and smooth glossy far forearm with several sparse opaque angular blue and desaturated teal fold planes. Use a softer short turn between planes and a thin broken cold top edge on the far sleeve at the elbow. Let the lower sleeve move from dark navy above to a lightly muted cyan near the red cuff. Keep the original silhouette and anatomy of both hands.\n\nPreserve these elements:\n- Hold the original 106:183 full-bleed printed framing, every letter, the adult face, cap, silver hair, and all pose anchors. Keep the existing book, white grip and right crop exactly as supplied, including the book face and page block meeting the right trim.\n\nImage inputs in attachment order:\nImage 1 (target): Retouch this same full printed cover. Preserve the character, prior crop contact and all unmentioned marks.\n\nKeep the image free of a border or inset, schematic marks in the final art, changed or illegible printed wording."
+        }
+      ]
+    },
+    "action": {
+      "reference": "ref-08",
+      "anchor": "action-contour-cool-crown.png",
+      "priorShortlist": "action-contour-cool-crown.png",
+      "reviewRegions": "phase73/action-regions.json",
+      "editRegion": [
+        0,
+        0.311,
+        0.507,
+        0.175
+      ],
+      "probes": {
+        "left crop at reaching fingers": [
+          0,
+          0.361,
+          0.026,
+          0.062
+        ],
+        "paper gap below wrist": [
+          0.156,
+          0.429,
+          0.108,
+          0.024
+        ],
+        "thumb isolated against paper": [
+          0.027,
+          0.318,
+          0.064,
+          0.054
+        ]
+      },
+      "guides": {
+        "guide": "drafts/action-trim-gesture-plate.json"
+      },
+      "draft": "drafts/action-trim-gesture-edit.json",
+      "conditions": [
+        {
+          "candidate": "action-trim-gesture-text.png",
+          "condition": "text",
+          "attachments": [
+            "action-contour-cool-crown.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRestore a visible open reaching hand and its fingertip crop on the exact original adult Action manga cover.\n\nChange only these elements:\n- Fix the existing near shoulder and armhole. Shorten the forearm in projection so the slim wrist is visible at 20% of page width from the left trim and about 41% down. Draw a small open palm reaching diagonally up-left from that wrist, with the thumb angled up-left and its tip inside the page. The four fingers extend mainly left with relaxed separate roots and only their outer tips cropped by the left paper edge. Show the slight turn from arm underside into palm. Keep the arm at its original thickness near the shoulder.\n- Leave a thin white gap below the wrist and above the nearby chain link or credit contact. Paint the arm as one broad warm pale light, a restrained muted rose turning plane and a small short underside contour. Preserve the quiet white paper and readable steel chain behind the gesture.\n\nPreserve these elements:\n- Preserve existing face, eye, hair, gold knots, outfit, chain routing, figure silhouette outside the arm, volume badge and exact masthead, credits and publisher mark. Fit the full art to the tall 106:183 print trim without cutting off any existing wording. Return the entire cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this exact complete generated manga cover for all original characters, drawing and printed typography.\n\nKeep the image free of a border or inset, schematic marks in the final art, changed or illegible printed wording."
+        },
+        {
+          "candidate": "action-trim-gesture-guide.png",
+          "condition": "guide",
+          "attachments": [
+            "action-contour-cool-crown.png",
+            "action-trim-gesture-plate.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRestore a visible open reaching hand and its fingertip crop on the exact original adult Action manga cover.\n\nChange only these elements:\n- Fix the existing near shoulder and armhole. Shorten the forearm in projection so the slim wrist is visible at 20% of page width from the left trim and about 41% down. Draw a small open palm reaching diagonally up-left from that wrist, with the thumb angled up-left and its tip inside the page. The four fingers extend mainly left with relaxed separate roots and only their outer tips cropped by the left paper edge. Show the slight turn from arm underside into palm. Keep the arm at its original thickness near the shoulder.\n- Leave a thin white gap below the wrist and above the nearby chain link or credit contact. Paint the arm as one broad warm pale light, a restrained muted rose turning plane and a small short underside contour. Preserve the quiet white paper and readable steel chain behind the gesture.\n\nPreserve these elements:\n- Preserve existing face, eye, hair, gold knots, outfit, chain routing, figure silhouette outside the arm, volume badge and exact masthead, credits and publisher mark. Fit the full art to the tall 106:183 print trim without cutting off any existing wording. Return the entire cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this exact complete generated manga cover for all original characters, drawing and printed typography.\nImage 2 (layout): This transparent diagram marks approximate shoulder-to-wrist taper and the contacts across the left print edge. Keep the anatomy, illustration, colors and everything outside the reaching arm from Image 1 and paint anatomically connected transitions inside the arm.\n\nKeep the image free of a border or inset, schematic marks in the final art, changed or illegible printed wording."
+        },
+        {
+          "candidate": "action-trim-gesture-skirt.png",
+          "condition": "Shorter lower-right skirt and air pocket after restoring the reaching gesture.",
+          "attachments": [
+            "action-trim-gesture-guide.png"
+          ],
+          "editRegion": [
+            0.07,
+            0.592,
+            0.93,
+            0.408
+          ],
+          "draft": "drafts/action-trim-gesture-skirt.json",
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nShorter lower-right skirt and air pocket after restoring the reaching gesture.\n\nChange only these elements:\n- Rework only the skirt taper and the visible bent near leg below the existing red belt. Keep the skirt opening toward the lower left in one or two angular windswept navy and slate teal cloth layers. Shorten the lower right red-bound edge so that it returns inward above the bottom trim. Reveal a clear tapered warm pale thigh shape at the lower right touching the real bottom and right paper edges. Make the width of this visible leg around one fifth of the page, with opaque warm pale light and small restrained pink undershadow. Carry the existing bent left boot and its cuff cleanly into the lower left; keep that leg unique and meaningful, with an open sliver of white paper between the boot and hem.\n- Keep large deep navy fold masses and a few firm desaturated cyan-teal reflective shapes where cloth changes plane. Keep enough of the existing silver links at the bottom for the chain gesture, with the same clear publisher imprint above them.\n\nPreserve these elements:\n- Hold the full 106:183 cover trim, left-reaching hand, exact waist and belt, face, festive court uniform, hairstyle, upper chain routing, exact print masthead, left credits, issue medallion and all wording. Return the entire original full-bleed cover.\n\nImage inputs in attachment order:\nImage 1 (target): Retouch this same full printed cover. Preserve the character, prior crop contact and all unmentioned marks.\n\nKeep the image free of a border or inset, schematic marks in the final art, changed or illegible printed wording."
+        }
+      ]
+    }
+  }
+}

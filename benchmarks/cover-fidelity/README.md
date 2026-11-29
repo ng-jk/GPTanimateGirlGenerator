@@ -24,7 +24,22 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **83.7/100** for style, with a range of **80–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **82.5/100** for style, with a range of **76–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+
+## Edge contacts and silhouette
+
+Six new GPT Image trials tested right-edge book bleed for Profile Runner and two silhouette changes for Action. Both initial cover edits compared the same compact prompt with and without a full-size transparent placement plate. The plate marked the local contour and its contact with the paper edge. The existing generated cover supplied the art and type.
+
+| Cover and selected change | Previous cover in paired reviews | Revision in the same reviews | Selected style /100 |
+| --- | --- | --- | ---: |
+| Profile Runner, book crosses the right trim with a connected glove | 75, 77, 78, 77 | 77, 79, 80, 78 | 78 |
+| Action, open hand at left and a thigh wedge below the raised hem | 74, 71 | 78, 76 | 76 |
+
+The Profile Runner plate revision won all four comparisons with the previous cover. Its book crossed the trim, and its cuff and grasp held the arm together. The broader coat repaint kept the crop but used large triangular folds across the hip. Both reviewers gave it 87 for finish, below the required 90. Test the sleeve crease treatment on its own, leaving the hip volume intact.
+
+For Action, reviewers preferred the plate-assisted hand to the text-only hand in both blind groups. The transparent plate also restored the source aspect ratio to within 0.1%, while the text-only edit stayed about 3% narrower and received 89 for finish in one review. Both reviewers preferred the subsequent raised-hem edit to the hand-only plate result. The revealed thigh and bent boot improve the silhouette, with stiff navy folds and a subdued badge still reducing similarity.
+
+The earlier shortlist averaged 83.7 on its recorded reviews. Both new selections won every direct comparison with the files they replaced. This set of reviewers also scored those previous files lower. The shortlist uses the lower middle style score for new selections. [Compiled prompts and attachments](trim-silhouette-edits-experiments.json) · [Crop and drift measurements](trim-silhouette-edits-measurements.json) · [Independent comparisons](trim-silhouette-edits-paired.json)
 
 ## Close-up reference board experiments
 
