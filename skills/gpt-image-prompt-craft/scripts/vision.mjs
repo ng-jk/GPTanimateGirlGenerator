@@ -183,7 +183,7 @@ function compareMeasurements(candidate, references) {
   };
 }
 
-function matchedRegions(spec) {
+function matchedRegions(spec, candidateCount) {
   const { regions } = spec ?? {};
   if (!Array.isArray(regions) || regions.length < 1 || regions.length > 4) {
     throw new Error('A region comparison needs 1–4 matching detail pairs.');
@@ -191,8 +191,15 @@ function matchedRegions(spec) {
   const labels = new Set();
   for (const region of regions) {
     const label = typeof region?.label === 'string' ? region.label.trim() : '';
-    if (!label || label.length > 40 || labels.has(label) || !validBox(region.candidate) || !validBox(region.reference)) {
+    if (!label || label.length > 40 || labels.has(label) || !validBox(region.reference)) {
       throw new Error('Each pair needs a unique label of at most 40 characters and two normalized boxes.');
+    }
+    if (region.candidates === undefined) {
+      if (!validBox(region.candidate)) throw new Error('Each pair needs a normalized candidate box.');
+    } else if (candidateCount === undefined || region.candidate !== undefined ||
+      !Array.isArray(region.candidates) || region.candidates.length !== candidateCount ||
+      !region.candidates.every(validBox)) {
+      throw new Error('For blind review, use candidates instead of candidate and supply one normalized box per input candidate.');
     }
     labels.add(label);
   }
@@ -226,12 +233,13 @@ export async function blindReviewPack(reference, candidates, output, detailSpec)
   if (candidates.length < 2 || candidates.length > 3) {
     throw new Error('A blind review pack needs two or three candidates.');
   }
-  const regions = detailSpec === undefined ? [] : matchedRegions(detailSpec);
+  const regions = detailSpec === undefined ? [] : matchedRegions(detailSpec, candidates.length);
   const inputs = await Promise.all([reference, ...candidates].map((file) => realpath(file)));
   if (new Set(inputs).size !== inputs.length) {
     throw new Error('Choose a different image file for each review input.');
   }
   const [source, ...shuffled] = inputs;
+  const candidateOrder = new Map(shuffled.map((original, index) => [original, index]));
   for (let index = shuffled.length - 1; index > 0; index--) {
     const swap = randomInt(index + 1);
     [shuffled[index], shuffled[swap]] = [shuffled[swap], shuffled[index]];
@@ -259,7 +267,10 @@ export async function blindReviewPack(reference, candidates, output, detailSpec)
   const details = [];
   for (const [index, pair] of regions.entries()) {
     const file = 'Detail-' + (index + 1) + '.png';
-    await view(file, (column) => column === 0 ? pair.reference : pair.candidate);
+    await view(file, (column) => {
+      if (column === 0) return pair.reference;
+      return pair.candidates?.[candidateOrder.get(entries[column].original)] ?? pair.candidate;
+    });
     details.push({ file, label: pair.label.trim() });
   }
   await writeFile(join(review, 'views.json'), JSON.stringify({ overview: 'Overview.png', details }, null, 2) + '\n');

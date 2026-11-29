@@ -10,7 +10,19 @@ node scripts/craft.mjs blind reference.png baseline.png variant.png --out review
 
 Use a new directory and two or three candidate images. The command randomly assigns candidate letters and prepares an overview and full-size labeled PNGs with the source metadata removed. Give the reviewer only the `review` folder and the rubric below. Keep `private-key.json` and the generated prompts with the person recording the experiment. Open the key after the reviewer returns all scores and corrections. When using an agent, start it without the earlier creative discussion or results.
 
-The optional `--regions` file uses the same format as `regions`. Its candidate boxes are shared across variants. Supply them when the same painted forms remain in those locations. When a pose or crop has moved, use the labeled full-size files to compare the corresponding details directly.
+The optional `--regions` file accepts the same `reference` and `candidate` boxes as `regions`. A single `candidate` box applies to every variant. For `blind`, when framing or pose changes, replace that field with a `candidates` array containing one normalized box for each candidate in command-line order. The boxes follow the images when the letters are randomized. The reviewer sees only the resulting crops and neutral letters.
+
+```json
+{
+  "regions": [
+    {
+      "label": "Eye and cheek drawing",
+      "reference": [0.40, 0.33, 0.28, 0.14],
+      "candidates": [[0.38, 0.35, 0.27, 0.15], [0.46, 0.29, 0.25, 0.14]]
+    }
+  ]
+}
+```
 
 ## Compare twice
 

@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **84.3/100** for style, with a range of **82–87/100**. The selected illustration scores range from 90 to 94 and manga-cover type from 92 to 95. The cooler courier crown and the profile's prose contour edit entered the shortlist after winning two direct reviews each. The earlier courier still holds the highest recorded score among covers previously selected, at 89 in its original review. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **84.5/100** for style, with a range of **82–87/100**. The selected illustration scores range from 90 to 94 and manga-cover type from 92 to 95. The compact Stargazer with clearer white space, a chain, and a softer pink effect entered the shortlist. It ranked above its predecessor in all three shared reviews. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -293,6 +293,14 @@ The icy crown reached 91 for style in its first review and 82 in its recheck, wi
 The compact chain edit led its first group at 89 style, 92 illustration and 94 cover type. Its later illustration scores were 86, 89 and 88. The taller coral-seal version met both illustration and cover-type minimums in three reviews, while its two comparisons with the selected cover split on style. The older compact cover stays selected. Reviewers agreed that the new tall silhouettes reproduce the pose and chain rhythm more closely and identified a consistent need to recover the softer open-eyed face and avoid crowding around the badge.
 
 All eight edits held their input dimensions. The coral seal changed 0.66% of sampled pixels outside its planned region, and the inset badge changed 1.52%. The ledger contains 248 generated studies and 294 blind rechecks. [Exact prompts](airborne-crop-experiments.json) · [Edit measurements](airborne-crop-measurements.json) · [Trial ledger](trials.json)
+
+## Stargazer face and glow
+
+The narrow iris recolor reached 86 for style in two reviews and preserved the tall airborne pose. The initial full face edit scored 79 in prose and 82 with a face crop from an existing generated cover. The crop restored rounder eyes and a quiet smile, with illustration at 88. Recoloring the crown into broad icy bands scored 84 compared with 86 for the warmer eye version. The narrower follow-up on eyelids varied from 78 to 87 for style. Both reviewers still observed narrower eyes than the source. [Exact prompts and face crop recipe](stargazer-face-experiments.json)
+
+The compact pink effect softened the previous concentric rim and retained the chain and close-up face. It scored 84, 87 and 86 for style in its three comparisons, ahead of the selected compact cover at 78, 83 and 81. Illustration scored 91, 92 and 90. Cover type scored 93, 94 and 91. The shortlist uses the first review. The edit changed 2.49% of sampled pixels outside the planned region and widened the frame by 0.07%. [Edit measurements](stargazer-face-measurements.json)
+
+Blind review now accepts a separate crop position per candidate. In the tall-versus-compact comparison it shows the same facial features without requiring their relative position on the page to match. Six new studies bring the ledger to 254 generated images and 306 rechecks. [Blind review crop recipe](regions/stargazer-shortlist-check.json) · [Review command](../../skills/gpt-image-prompt-craft/references/review.md) · [Trial ledger](trials.json)
 
 ## Run the benchmark
 

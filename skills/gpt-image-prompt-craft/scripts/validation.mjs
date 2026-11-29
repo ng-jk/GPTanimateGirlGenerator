@@ -359,6 +359,56 @@ test('blind review packs preserve opaque pixels, strip metadata and keep input f
   assert.equal(cli('blind', reference, reference, candidates[0], '--out', join(folder, 'duplicate')).status, 1);
 });
 
+test('blind review keeps distinct crop positions with their images after shuffling', async (t) => {
+  const folder = await directory(t);
+  const reference = join(folder, 'reference.png');
+  const inputs = ['lower-left.png', 'upper-right.png', 'center.png'].map((name) => join(folder, name));
+  const swatches = [
+    { left: 0, top: 24, color: '#aa141e' },
+    { left: 24, top: 0, color: '#14501e' },
+    { left: 12, top: 12, color: '#1428c8' },
+  ];
+  const canvas = (width, height, background) => ({ create: { width, height, channels: 3, background } });
+  await sharp(canvas(48, 48, '#121212')).png().toFile(reference);
+  for (const [index, { left, top, color }] of swatches.entries()) {
+    const mark = await sharp(canvas(24, 24, color)).png().toBuffer();
+    await sharp(canvas(48, 48, '#ffffff')).composite([{ input: mark, left, top }]).png().toFile(inputs[index]);
+  }
+  const regions = join(folder, 'regions.json');
+  const spec = {
+    regions: [{
+      label: 'Paint swatch',
+      reference: [0, 0, .5, .5],
+      candidates: swatches.map(({ left, top }) => [left / 48, top / 48, .5, .5]),
+    }],
+  };
+  await writeFile(regions, JSON.stringify(spec));
+  const result = cli('blind', reference, ...inputs, '--out', join(folder, 'blind-pack'), '--regions', regions);
+  assert.equal(result.status, 0, result.stderr);
+  const { review, key } = JSON.parse(result.stdout);
+  const { images } = await load(key);
+  const inputPaths = await Promise.all(inputs.map((file) => realpath(file)));
+  const { data, info } = await sharp(join(review, 'Detail-1.png')).removeAlpha().raw().toBuffer({ resolveWithObject: true });
+  for (const [column, { original }] of images.entries()) {
+    const inputIndex = inputPaths.indexOf(original);
+    const color = inputIndex === -1 ? '#121212' : swatches[inputIndex].color;
+    const center = 14 + column * 474 + 230;
+    const pixel = (234 * info.width + center) * info.channels;
+    assert.deepEqual(data.subarray(pixel, pixel + 3), Buffer.from(color.slice(1), 'hex'));
+  }
+  assert.deepEqual(await load(join(review, 'views.json')), {
+    overview: 'Overview.png', details: [{ file: 'Detail-1.png', label: 'Paint swatch' }],
+  });
+  const single = cli('regions', inputs[0], reference, regions);
+  assert.equal(single.status, 1);
+  assert.match(single.stderr, /For blind review/);
+  spec.regions[0].candidates.pop();
+  await writeFile(regions, JSON.stringify(spec));
+  const missing = cli('blind', reference, ...inputs, '--out', join(folder, 'missing'), '--regions', regions);
+  assert.equal(missing.status, 1);
+  assert.match(missing.stderr, /one normalized box per input candidate/);
+});
+
 test('edit drift reports changed pixels separately inside and outside the intended regions', async (t) => {
   const folder = await directory(t);
   const before = join(folder, 'before.png');

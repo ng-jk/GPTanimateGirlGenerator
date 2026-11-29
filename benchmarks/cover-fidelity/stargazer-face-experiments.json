@@ -1,0 +1,122 @@
+{
+  "tool": "Codex built-in GPT Image",
+  "method": "Compare a narrow iris repaint and two matched face redraws on the same generated tall illustration. The face sample is a crop from an existing generated compact cover. Recheck one crown recolor and a localized glow edit across both surviving compositions. Use the archive crop only in evaluation.",
+  "samples": [
+    {
+      "file": "rings-pink-glass-priority-region.png",
+      "base": "rings-pink-glass-priority.png",
+      "region": [
+        0.345,
+        0.365,
+        0.335,
+        0.165
+      ],
+      "sha256": "f20aa2db679ee630ac61225d14b71b9bab7f64d187519bda990c2778b4c2e316"
+    }
+  ],
+  "trials": [
+    {
+      "name": "rings-coral-soft-face-prose",
+      "base": "rings-tall-coral-seal",
+      "reference": "ref-17",
+      "attachments": [
+        "rings-tall-coral-seal.png"
+      ],
+      "editRegions": [
+        [
+          0.401,
+          0.291,
+          0.323,
+          0.162
+        ]
+      ],
+      "prompt": "Change only the face drawing on Image 1, an original tall manga jacket. The blue-haired adult keeps the same backward tilt, turn, large bangs, facial outline, ear, chin, front-facing direction of gaze, and same exact position. Refine the two eyes as slightly more open rounded almonds, with the far eye naturally narrower due to the turn. Use a tapered dark upper lash and a thin broken lower contour. Iris remains rich garnet above with a small warm salmon-amber crescent below, plus two small white spots set cleanly against the dark. Use one very simple rounded pale peach cheek with a muted clean pink wedge below the bangs and short plum contact shading below the jaw. The expression is a small calm closed smile. Preserve the size of the head and existing perspective, cropped raised glove, short blue curls, shoulder plate, hair ornaments, higher raised palm, pink effect, diagonal legs, chains, coral volume number, and all lettering. Keep the control cover’s original page and full canvas."
+    },
+    {
+      "name": "rings-coral-soft-face-sample",
+      "base": "rings-tall-coral-seal",
+      "reference": "ref-17",
+      "attachments": [
+        "rings-tall-coral-seal.png",
+        "rings-pink-glass-priority-region.png"
+      ],
+      "editRegions": [
+        [
+          0.401,
+          0.291,
+          0.323,
+          0.162
+        ]
+      ],
+      "prompt": "Change only the face drawing on Image 1, an original tall manga jacket. The blue-haired adult keeps the same backward tilt, turn, large bangs, facial outline, ear, chin, front-facing direction of gaze, and same exact position. Refine the two eyes as slightly more open rounded almonds, with the far eye naturally narrower due to the turn. Use a tapered dark upper lash and a thin broken lower contour. Iris remains rich garnet above with a small warm salmon-amber crescent below, plus two small white spots set cleanly against the dark. Use one very simple rounded pale peach cheek with a muted clean pink wedge below the bangs and short plum contact shading below the jaw. The expression is a small calm closed smile. Preserve the size of the head and existing perspective, cropped raised glove, short blue curls, shoulder plate, hair ornaments, higher raised palm, pink effect, diagonal legs, chains, coral volume number, and all lettering. Keep the control cover’s original page and full canvas. Image 2 is a close-up drawing sample from an alternate generated cover. Use it only for the rounded eye construction, intensity of the warm iris, and gentle cheek plane. Image 1 sets the exact angle, tilt, size, centering, identity and expression of the face. Transfer drawing treatment into Image 1 at its existing angle; keep the original positioning and contents of the full-page composition."
+    },
+    {
+      "name": "rings-coral-eye-color-only",
+      "base": "rings-tall-coral-seal",
+      "reference": "ref-17",
+      "attachments": [
+        "rings-tall-coral-seal.png"
+      ],
+      "editRegions": [
+        [
+          0.451,
+          0.305,
+          0.252,
+          0.075
+        ]
+      ],
+      "prompt": "On Image 1, an original manga cover, repaint only the irises within their existing lines. The current adult blue-haired figure keeps the original face structure, exact eye dimensions, gaze, lashes, tilted head, cheek, mouth, nose, ear, all hair, silhouette and position. Use muted warm wine-red in the upper iris and a small amber-salmon crescent in the lower iris. Keep existing small bright spots and dark pupils in exactly the same locations. Preserve the page, all text, clothes, props, hands, badge, chains, and all other illustration pixels as closely as possible. Return the full existing tall cover."
+    },
+    {
+      "name": "rings-coral-broad-icy-bands",
+      "base": "rings-coral-eye-color-only",
+      "reference": "ref-17",
+      "attachments": [
+        "rings-coral-eye-color-only.png"
+      ],
+      "editRegions": [
+        [
+          0.245,
+          0.188,
+          0.517,
+          0.219
+        ]
+      ],
+      "prompt": "Only retouch the painted reflections within the adult character's existing blue hair crown on Image 1, an original manga cover. Keep the exact hairstyle, fringe and eye overlaps, existing navy and cobalt underlying shape, original red-to-coral eyes, head angle, face, expression, ear and keep the two hair ornaments. Combine the brightest narrow highlight strands into two or three broad, broken pale ice-blue and off-white bands that inherit the direction and curvature of the existing larger locks. One band arcs around the crown; the second skips across the fringe in shorter patches. Use white at only the focal edge, cool pale cyan transitions, slate blue at some tips, and a quiet pink bounce nearest the floating light only. Leave dark roots and selected fine contour separations readable. Reflections should be broad painted light shapes with a few scalloped boundaries. Keep the raised gloves, armor, chain, placement, badge, masthead and all text unchanged. Return the entire existing cover at the same size."
+    },
+    {
+      "name": "rings-compact-cell-glow",
+      "base": "rings-compact-chain-sweep",
+      "reference": "ref-17",
+      "attachments": [
+        "rings-compact-chain-sweep.png"
+      ],
+      "editRegions": [
+        [
+          0.386,
+          0.039,
+          0.445,
+          0.191
+        ]
+      ],
+      "prompt": "Replace only the pink floating effect above the hair on Image 1, an original manga cover. Keep the compact shape in the same center and area. It is a freely floating translucent pink cluster with a tall roughly circular outline, one short asymmetrical taper toward the lower-right, one separate teardrop and clear space beneath it before the crown. Draw a single gently irregular rose contour. Inside, put one near-white softly edged pale pocket left of center, and two separate smaller pink-white openings; a few darker rose curves divide them. The gentle light disperses in a tight white-to-rose halo just beyond the irregular border. Keep that halo narrow enough for the adjacent black serif, hair and palm to remain crisp and clearly separated. Preserve the exact face, compact smile, blue crown, cover layout, volume seal, raised arms, diagonal steel chain, every letter, and page framing. Return the full existing cover."
+    },
+    {
+      "name": "rings-coral-rounded-eyelids",
+      "base": "rings-coral-eye-color-only",
+      "reference": "ref-17",
+      "attachments": [
+        "rings-coral-eye-color-only.png"
+      ],
+      "editRegions": [
+        [
+          0.458,
+          0.298,
+          0.245,
+          0.087
+        ]
+      ],
+      "prompt": "On this already finished manga cover, change only the ink contours of the adult figure’s two eyes. Keep the original tilted head, face outline, position of both irises, warm iris colors and reflection marks, direction of gaze, teeth and smile, eyebrows, all hair, and exactly the same view and proportions. Pull back the longest outer lash tips into short pointed ink ends so that the present narrow eye contours feel a little more round and open, with a short upward curve along the visible near lower lid and a small brighter wedge of eye white. Use a draping upper eyelid with an open central arch, a finely tapered corner, and an intermittent thin lower line. Maintain the foreshortening, so the more distant eye remains smaller. Let the existing face, outfit, white paper, pink motif, chains, badge, gloves and letterforms remain as they are. Return the full original tall cover at the same dimensions."
+    }
+  ]
+}
