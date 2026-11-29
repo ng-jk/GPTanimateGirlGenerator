@@ -1,0 +1,44 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Repaint the original lower navy skirt around Action’s red waist and bent back boot.",
+  "focal": "Repaint the original lower navy skirt around Action’s red waist and bent back boot.",
+  "decisions": {
+    "moment": "Hold the existing original adult character and pose.",
+    "values": "Keep the painted planes and background separable.",
+    "light": "Use localized muted reflected light at existing bends.",
+    "space": "Use the existing cover geometry and target only the named folds.",
+    "color": "Keep the prior limited palette with locally adjusted folding color.",
+    "material": "Use broad and opaque paint at contact with restrained transition.",
+    "finish": "Keep the complete original printed cover and exact crop."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/action-contact-wording-contacts.png",
+      "use": "Use this image as the complete original generated cover. Preserve all unnamed shapes and print."
+    },
+    {
+      "id": "detail",
+      "role": "finish",
+      "file": "../reference-inputs/action-fold-pass-finish-reference.png",
+      "use": "Use the crop for the curve of the blue cloth, the depth of the teal and navy planes, and the localized lavender light. Use the original cover for garment design, adult figure, editorial marks and exact composition."
+    }
+  ],
+  "change": [
+    "Reorganize only the lower original blue skirt while holding both adult legs and their pose, the red waistband, red edge and button. The long cobalt tip that reaches toward the left chain should retract about one eighth of the page width and turn into a curved blunt corner above the back boot. Pull the lower pointed tip inward slightly. Keep a small natural strip of white between the skirt and that same boot. Let one broad outer panel curl down and in toward the red edge, with a dark crease direction through it and a shorter blue-teal inner panel where it flips toward the boot. Keep the constructed skirt modestly flared around the same exact pose.",
+    "On the revised lower skirt, retain one deep indigo body tone. Give the broad outer turn a softly bounded teal-to-slate-blue light path, strongest just below the waist where the layer bends, with a shorter broken dusky mauve-lavender reflection on the returning hem. Keep the same original red facing and use a narrow dark wine contact above it. Paint opaque blue masses with a few thin navy seam accents and short gentle blending along just the rounded lights. Maintain clear value jumps at overlaps and keep the fine chain and boot unchanged."
+  ],
+  "preserve": [
+    "Keep the two original adult arms, their trimmed silhouettes, face, hair and torso, the badge and closed chain loop, exact all print, both legs and existing boot. Preserve the original full-bleed tall 106:183 trim. Return the complete cover."
+  ],
+  "exclude": [
+    "borders",
+    "added lettering",
+    "new bright parallel streaks"
+  ]
+}

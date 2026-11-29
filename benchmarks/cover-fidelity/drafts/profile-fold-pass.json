@@ -1,0 +1,44 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Refine the visible near glove and the navy hip fold beneath it on Profile Runner’s original cover.",
+  "focal": "Refine the visible near glove and the navy hip fold beneath it on Profile Runner’s original cover.",
+  "decisions": {
+    "moment": "Hold the existing original adult character and pose.",
+    "values": "Keep the painted planes and background separable.",
+    "light": "Use localized muted reflected light at existing bends.",
+    "space": "Use the existing cover geometry and target only the named folds.",
+    "color": "Keep the prior limited palette with locally adjusted folding color.",
+    "material": "Use broad and opaque paint at contact with restrained transition.",
+    "finish": "Keep the complete original printed cover and exact crop."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/profile-contact-wording-flow.png",
+      "use": "Use this image as the complete original generated cover. Preserve all unnamed shapes and print."
+    },
+    {
+      "id": "detail",
+      "role": "finish",
+      "file": "../reference-inputs/profile-fold-pass-finish-reference.png",
+      "use": "Use the detail for the angular sleeve and glove transitions and how the hip turns from slate blue into navy. The first image provides all identity, anatomy, contour and type."
+    }
+  ],
+  "change": [
+    "Refine only the near white glove and the cloth fold directly behind it, between the existing red wrist band and the lower hand crop. Keep the wrist band, palm pose, forefinger direction, every fingertip and their gaps. Consolidate the tight repeated folds at the wrist into one short angled compression fold with a single tapered dark edge. Directly to the right of the wrist band, put one bent overlap on the hip fabric that hooks down above the hand and then softens into the existing long seam. The outlines of the hand, hip and surrounding costume stay fixed.",
+    "Group the glove into a single quiet ivory front plane and a narrower muted lavender-gray side plane, divided by the existing cuff crease. Give the thumb base and the bends of the visible fingers one small ivory light each, with only short ink at the natural junction. Paint the hip fold beside the red cuff as one small uneven slate-blue facet over the navy body and one darker blue turn lower down. Keep the narrow localized blue reflected edge at the cuff. Hold the original surrounding body shadows and use firmer edges at folds with a short softer transition on the rounded planes."
+  ],
+  "preserve": [
+    "Keep the original adult face, cap, expression, hair, upper sleeve, both hand poses, book, lining, lettering, badge and exact 106:183 full-bleed trim. Return the complete original printed cover."
+  ],
+  "exclude": [
+    "borders",
+    "added lettering",
+    "new bright parallel streaks"
+  ]
+}

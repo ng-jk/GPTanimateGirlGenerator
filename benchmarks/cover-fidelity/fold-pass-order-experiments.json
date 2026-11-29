@@ -1,0 +1,158 @@
+{
+  "method": "Compare one edit that asks for geometry and paint against a geometry-only edit followed by a finish pass. Each lane has the same target, style crop, preservation directions and two instruction paragraphs across the paths.",
+  "origin": "generated-retouch",
+  "lanes": {
+    "action": {
+      "reference": "ref-08",
+      "anchor": "action-contact-wording-contacts.png",
+      "draft": "drafts/action-fold-pass.json",
+      "matrix": "drafts/action-fold-pass-matrix.json",
+      "finish": "drafts/action-fold-pass-finish.json",
+      "reviewRegions": "regions/action-fold-pass.json",
+      "editRegions": [
+        [
+          0.043,
+          0.638,
+          0.957,
+          0.344
+        ]
+      ],
+      "crop": {
+        "attachment": "action-fold-pass-finish-reference.png",
+        "sourceBox": [
+          0.22,
+          0.688,
+          0.78,
+          0.312
+        ]
+      },
+      "intermediate": "action-fold-pass-geometry.png",
+      "matrixBaseline": "combined",
+      "conditions": [
+        {
+          "candidate": "action-fold-pass-combined.png",
+          "condition": "combined",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": []
+          },
+          "attachments": [
+            "action-contact-wording-contacts.png",
+            "action-fold-pass-finish-reference.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRepaint the original lower navy skirt around Action’s red waist and bent back boot.\n\nChange only these elements:\n- Reorganize only the lower original blue skirt while holding both adult legs and their pose, the red waistband, red edge and button. The long cobalt tip that reaches toward the left chain should retract about one eighth of the page width and turn into a curved blunt corner above the back boot. Pull the lower pointed tip inward slightly. Keep a small natural strip of white between the skirt and that same boot. Let one broad outer panel curl down and in toward the red edge, with a dark crease direction through it and a shorter blue-teal inner panel where it flips toward the boot. Keep the constructed skirt modestly flared around the same exact pose.\n- On the revised lower skirt, retain one deep indigo body tone. Give the broad outer turn a softly bounded teal-to-slate-blue light path, strongest just below the waist where the layer bends, with a shorter broken dusky mauve-lavender reflection on the returning hem. Keep the same original red facing and use a narrow dark wine contact above it. Paint opaque blue masses with a few thin navy seam accents and short gentle blending along just the rounded lights. Maintain clear value jumps at overlaps and keep the fine chain and boot unchanged.\n\nPreserve these elements:\n- Keep the two original adult arms, their trimmed silhouettes, face, hair and torso, the badge and closed chain loop, exact all print, both legs and existing boot. Preserve the original full-bleed tall 106:183 trim. Return the complete cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this image as the complete original generated cover. Preserve all unnamed shapes and print.\nImage 2 (finish): Use the crop for the curve of the blue cloth, the depth of the teal and navy planes, and the localized lavender light. Use the original cover for garment design, adult figure, editorial marks and exact composition.\n\nKeep the image free of borders, added lettering, new bright parallel streaks."
+        },
+        {
+          "candidate": "action-fold-pass-geometry.png",
+          "condition": "geometry",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": [],
+            "instructions": {
+              "before": [
+                "Reorganize only the lower original blue skirt while holding both adult legs and their pose, the red waistband, red edge and button. The long cobalt tip that reaches toward the left chain should retract about one eighth of the page width and turn into a curved blunt corner above the back boot. Pull the lower pointed tip inward slightly. Keep a small natural strip of white between the skirt and that same boot. Let one broad outer panel curl down and in toward the red edge, with a dark crease direction through it and a shorter blue-teal inner panel where it flips toward the boot. Keep the constructed skirt modestly flared around the same exact pose.",
+                "On the revised lower skirt, retain one deep indigo body tone. Give the broad outer turn a softly bounded teal-to-slate-blue light path, strongest just below the waist where the layer bends, with a shorter broken dusky mauve-lavender reflection on the returning hem. Keep the same original red facing and use a narrow dark wine contact above it. Paint opaque blue masses with a few thin navy seam accents and short gentle blending along just the rounded lights. Maintain clear value jumps at overlaps and keep the fine chain and boot unchanged."
+              ],
+              "after": [
+                "Reorganize only the lower original blue skirt while holding both adult legs and their pose, the red waistband, red edge and button. The long cobalt tip that reaches toward the left chain should retract about one eighth of the page width and turn into a curved blunt corner above the back boot. Pull the lower pointed tip inward slightly. Keep a small natural strip of white between the skirt and that same boot. Let one broad outer panel curl down and in toward the red edge, with a dark crease direction through it and a shorter blue-teal inner panel where it flips toward the boot. Keep the constructed skirt modestly flared around the same exact pose."
+              ]
+            }
+          },
+          "attachments": [
+            "action-contact-wording-contacts.png",
+            "action-fold-pass-finish-reference.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRepaint the original lower navy skirt around Action’s red waist and bent back boot.\n\nChange only these elements:\n- Reorganize only the lower original blue skirt while holding both adult legs and their pose, the red waistband, red edge and button. The long cobalt tip that reaches toward the left chain should retract about one eighth of the page width and turn into a curved blunt corner above the back boot. Pull the lower pointed tip inward slightly. Keep a small natural strip of white between the skirt and that same boot. Let one broad outer panel curl down and in toward the red edge, with a dark crease direction through it and a shorter blue-teal inner panel where it flips toward the boot. Keep the constructed skirt modestly flared around the same exact pose.\n\nPreserve these elements:\n- Keep the two original adult arms, their trimmed silhouettes, face, hair and torso, the badge and closed chain loop, exact all print, both legs and existing boot. Preserve the original full-bleed tall 106:183 trim. Return the complete cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this image as the complete original generated cover. Preserve all unnamed shapes and print.\nImage 2 (finish): Use the crop for the curve of the blue cloth, the depth of the teal and navy planes, and the localized lavender light. Use the original cover for garment design, adult figure, editorial marks and exact composition.\n\nKeep the image free of borders, added lettering, new bright parallel streaks."
+        },
+        {
+          "candidate": "action-fold-pass-serial.png",
+          "condition": "serial",
+          "draft": "drafts/action-fold-pass-finish.json",
+          "attachments": [
+            "action-fold-pass-geometry.png",
+            "action-fold-pass-finish-reference.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRepaint the original lower navy skirt around Action’s red waist and bent back boot.\n\nChange only these elements:\n- On the revised lower skirt, retain one deep indigo body tone. Give the broad outer turn a softly bounded teal-to-slate-blue light path, strongest just below the waist where the layer bends, with a shorter broken dusky mauve-lavender reflection on the returning hem. Keep the same original red facing and use a narrow dark wine contact above it. Paint opaque blue masses with a few thin navy seam accents and short gentle blending along just the rounded lights. Maintain clear value jumps at overlaps and keep the fine chain and boot unchanged.\n\nPreserve these elements:\n- Keep the two original adult arms, their trimmed silhouettes, face, hair and torso, the badge and closed chain loop, exact all print, both legs and existing boot. Preserve the original full-bleed tall 106:183 trim. Return the complete cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this image as the complete original generated cover. Preserve all unnamed shapes and print.\nImage 2 (finish): Use the crop for the curve of the blue cloth, the depth of the teal and navy planes, and the localized lavender light. Use the original cover for garment design, adult figure, editorial marks and exact composition.\n\nKeep the image free of borders, added lettering, new bright parallel streaks."
+        }
+      ]
+    },
+    "profile": {
+      "reference": "ref-15",
+      "anchor": "profile-contact-wording-flow.png",
+      "draft": "drafts/profile-fold-pass.json",
+      "matrix": "drafts/profile-fold-pass-matrix.json",
+      "finish": "drafts/profile-fold-pass-finish.json",
+      "reviewRegions": "regions/profile-fold-pass.json",
+      "editRegions": [
+        [
+          0.147,
+          0.62,
+          0.544,
+          0.38
+        ]
+      ],
+      "crop": {
+        "attachment": "profile-fold-pass-finish-reference.png",
+        "sourceBox": [
+          0.26,
+          0.609,
+          0.51,
+          0.391
+        ]
+      },
+      "intermediate": "profile-fold-pass-geometry.png",
+      "matrixBaseline": "combined",
+      "conditions": [
+        {
+          "candidate": "profile-fold-pass-combined.png",
+          "condition": "combined",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": []
+          },
+          "attachments": [
+            "profile-contact-wording-flow.png",
+            "profile-fold-pass-finish-reference.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRefine the visible near glove and the navy hip fold beneath it on Profile Runner’s original cover.\n\nChange only these elements:\n- Refine only the near white glove and the cloth fold directly behind it, between the existing red wrist band and the lower hand crop. Keep the wrist band, palm pose, forefinger direction, every fingertip and their gaps. Consolidate the tight repeated folds at the wrist into one short angled compression fold with a single tapered dark edge. Directly to the right of the wrist band, put one bent overlap on the hip fabric that hooks down above the hand and then softens into the existing long seam. The outlines of the hand, hip and surrounding costume stay fixed.\n- Group the glove into a single quiet ivory front plane and a narrower muted lavender-gray side plane, divided by the existing cuff crease. Give the thumb base and the bends of the visible fingers one small ivory light each, with only short ink at the natural junction. Paint the hip fold beside the red cuff as one small uneven slate-blue facet over the navy body and one darker blue turn lower down. Keep the narrow localized blue reflected edge at the cuff. Hold the original surrounding body shadows and use firmer edges at folds with a short softer transition on the rounded planes.\n\nPreserve these elements:\n- Keep the original adult face, cap, expression, hair, upper sleeve, both hand poses, book, lining, lettering, badge and exact 106:183 full-bleed trim. Return the complete original printed cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this image as the complete original generated cover. Preserve all unnamed shapes and print.\nImage 2 (finish): Use the detail for the angular sleeve and glove transitions and how the hip turns from slate blue into navy. The first image provides all identity, anatomy, contour and type.\n\nKeep the image free of borders, added lettering, new bright parallel streaks."
+        },
+        {
+          "candidate": "profile-fold-pass-geometry.png",
+          "condition": "geometry",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": [],
+            "instructions": {
+              "before": [
+                "Refine only the near white glove and the cloth fold directly behind it, between the existing red wrist band and the lower hand crop. Keep the wrist band, palm pose, forefinger direction, every fingertip and their gaps. Consolidate the tight repeated folds at the wrist into one short angled compression fold with a single tapered dark edge. Directly to the right of the wrist band, put one bent overlap on the hip fabric that hooks down above the hand and then softens into the existing long seam. The outlines of the hand, hip and surrounding costume stay fixed.",
+                "Group the glove into a single quiet ivory front plane and a narrower muted lavender-gray side plane, divided by the existing cuff crease. Give the thumb base and the bends of the visible fingers one small ivory light each, with only short ink at the natural junction. Paint the hip fold beside the red cuff as one small uneven slate-blue facet over the navy body and one darker blue turn lower down. Keep the narrow localized blue reflected edge at the cuff. Hold the original surrounding body shadows and use firmer edges at folds with a short softer transition on the rounded planes."
+              ],
+              "after": [
+                "Refine only the near white glove and the cloth fold directly behind it, between the existing red wrist band and the lower hand crop. Keep the wrist band, palm pose, forefinger direction, every fingertip and their gaps. Consolidate the tight repeated folds at the wrist into one short angled compression fold with a single tapered dark edge. Directly to the right of the wrist band, put one bent overlap on the hip fabric that hooks down above the hand and then softens into the existing long seam. The outlines of the hand, hip and surrounding costume stay fixed."
+              ]
+            }
+          },
+          "attachments": [
+            "profile-contact-wording-flow.png",
+            "profile-fold-pass-finish-reference.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRefine the visible near glove and the navy hip fold beneath it on Profile Runner’s original cover.\n\nChange only these elements:\n- Refine only the near white glove and the cloth fold directly behind it, between the existing red wrist band and the lower hand crop. Keep the wrist band, palm pose, forefinger direction, every fingertip and their gaps. Consolidate the tight repeated folds at the wrist into one short angled compression fold with a single tapered dark edge. Directly to the right of the wrist band, put one bent overlap on the hip fabric that hooks down above the hand and then softens into the existing long seam. The outlines of the hand, hip and surrounding costume stay fixed.\n\nPreserve these elements:\n- Keep the original adult face, cap, expression, hair, upper sleeve, both hand poses, book, lining, lettering, badge and exact 106:183 full-bleed trim. Return the complete original printed cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this image as the complete original generated cover. Preserve all unnamed shapes and print.\nImage 2 (finish): Use the detail for the angular sleeve and glove transitions and how the hip turns from slate blue into navy. The first image provides all identity, anatomy, contour and type.\n\nKeep the image free of borders, added lettering, new bright parallel streaks."
+        },
+        {
+          "candidate": "profile-fold-pass-serial.png",
+          "condition": "serial",
+          "draft": "drafts/profile-fold-pass-finish.json",
+          "attachments": [
+            "profile-fold-pass-geometry.png",
+            "profile-fold-pass-finish-reference.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRefine the visible near glove and the navy hip fold beneath it on Profile Runner’s original cover.\n\nChange only these elements:\n- Group the glove into a single quiet ivory front plane and a narrower muted lavender-gray side plane, divided by the existing cuff crease. Give the thumb base and the bends of the visible fingers one small ivory light each, with only short ink at the natural junction. Paint the hip fold beside the red cuff as one small uneven slate-blue facet over the navy body and one darker blue turn lower down. Keep the narrow localized blue reflected edge at the cuff. Hold the original surrounding body shadows and use firmer edges at folds with a short softer transition on the rounded planes.\n\nPreserve these elements:\n- Keep the original adult face, cap, expression, hair, upper sleeve, both hand poses, book, lining, lettering, badge and exact 106:183 full-bleed trim. Return the complete original printed cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this image as the complete original generated cover. Preserve all unnamed shapes and print.\nImage 2 (finish): Use the detail for the angular sleeve and glove transitions and how the hip turns from slate blue into navy. The first image provides all identity, anatomy, contour and type.\n\nKeep the image free of borders, added lettering, new bright parallel streaks."
+        }
+      ]
+    }
+  }
+}

@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **82.1/100** for style, with a range of **80–85/100**. Illustration scores range from 90 to 94 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **82.1/100** for style, with a range of **79–85/100**. Illustration scores range from 90 to 94 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -808,6 +808,16 @@ Profile Runner's shorter wording produced a narrower hip and a segmented blue-gr
 The explicit Action version kept the back forearm cropped at the left trim and closed the chain loop below the badge. It scored 81 and 80, against 79 and 78 for both the simpler edit and the outgoing cover. The simpler edit rendered an extra visible palm near the credits. The selected Action still has a wider lower skirt and brighter metal highlights. All four covers held the reference ratio within 0.07%. [Blind comparisons](contact-wording-paired.json) · [Frame and drift measurements](contact-wording-measurements.json)
 
 Both revisions enter at 80 for style and clear 90 for technical finish and cover type in both blind reviews. The shortlist average rises to 82.1 and zero covers reach 100. The ledger contains 678 completed covers and 1,159 blind rechecks. [Ten-cover selection](reviews.json) · [Full ledger](trials.json)
+
+## Editing fold geometry and paint together or in sequence
+
+The combined request included two instructions about the same fabric, one for fold geometry and one for paint. The staged version rendered the geometry instruction first and used that cover as the target for the paint instruction. Both paths kept the same finish crop, brief, and preservation directions. The geometry-only covers also received blind reviews. [Exact prompts and input order](fold-pass-order-experiments.json)
+
+Action's combined edit led the two-pass edit at 84 to 82 and 81 to 79. It also lost one direct comparison against the outgoing cover at 79 to 82. The two-pass edit beat the outgoing cover in both of its comparisons at 82 to 79 and 79 to 77, with finish scores of 90 and 92. Reviewers still found the rolled skirt darker and smoother than the source. The selected two-pass cover changed 7.73% of sampled pixels outside the planned window relative to the initial cover. The combined edit changed 2.09%. [Blind comparisons](fold-pass-order-paired.json) · [Frame and drift measurements](fold-pass-order-measurements.json)
+
+Profile Runner's combined and two-pass versions split their direct comparison at 81 to 83 and 82 to 81. The combined version led the outgoing cover in all three shared reviews, with 81, 81 and 82 for style. It gave the cuff a more economical crease and the hip a smaller blue reflection, while the glove lighting and fabric remained smoother than the reference. Its changes outside the window measured 4.23%, compared with 5.82% cumulative change in the two-pass version. All six renders stayed within 0.07% of the source aspect ratio. [Blind comparisons](fold-pass-order-paired.json) · [Frame and drift measurements](fold-pass-order-measurements.json)
+
+Action enters the selection at style 79 on its lower blind score. Profile Runner enters at 81. The two changes offset each other in the archive and the ten-cover average stays at 82.1. Zero covers meet the 100/100 threshold. The ledger contains 684 completed covers and 1,171 blind rechecks. [Ten-cover selection](reviews.json) · [Full ledger](trials.json)
 
 ## Run the benchmark
 
