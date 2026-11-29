@@ -22,9 +22,12 @@ Run these from the skill folder.
 npm ci
 node scripts/craft.mjs lint examples/two-panel.json
 node scripts/craft.mjs compile examples/two-panel.json --target chatgpt
+node scripts/craft.mjs experiment examples/local-cover-edit.json examples/reference-experiment.json --target codex --compact-edit
 node scripts/craft.mjs layout examples/two-panel.json --out layout.png
 node scripts/craft.mjs --help
 ```
+
+Use `experiment` to compile matched variants from one draft and an attachment matrix. It records which references the variant adds, omits or replaces and packages the ordered inputs for each request. [Reference experiment workflow](skills/gpt-image-prompt-craft/references/draft.md#compile-a-reference-experiment)
 
 For new artwork, start with a generation draft or use separate ink and color passes. For a local edit, set your target and optional detail attachment in the local edit draft. Compile with `--compact-edit` to lead with the trim ratio, requested changes, and preserved artwork. Use `probe` and `crop` to inspect a reference, `board` for close-up paint or broad color samples, and `plate` for a flat guide to subject shapes and overlaps. Use `verify` for the whole page, `regions` for matching close-ups, and `drift` to locate changes outside a planned edit. Use `blind` to assemble randomized comparisons, `review` to record the assessment, and `apply` to revise one decision. The compiler supports ChatGPT text, a Codex imagegen payload, and an Image API request manifest. [Local cover edit draft](skills/gpt-image-prompt-craft/examples/local-cover-edit.json) · [Draft contract](skills/gpt-image-prompt-craft/references/draft.md) · [Ink and color passes](skills/gpt-image-prompt-craft/references/ink-and-color.md) · [Visual review](skills/gpt-image-prompt-craft/references/review.md) · [OpenAI Image API guide](https://developers.openai.com/api/docs/guides/image-generation)
 

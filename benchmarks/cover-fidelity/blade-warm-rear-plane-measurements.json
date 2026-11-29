@@ -1,0 +1,464 @@
+{
+  "method": "Report trim, sampled drift and color in regions embracing the gold, cobalt and pale rear plate faces.",
+  "lanes": {
+    "blade": {
+      "reference": "ref-19",
+      "sourceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+      "anchor": "blade-occlusion-crop-backing.png",
+      "targetSha256": "7af6d54ec26ca45f65accf1e474d58ce1270fb589ebd4e54042315678ca3add4",
+      "reviewRegions": [
+        {
+          "label": "Gold contact and rear plate",
+          "reference": [
+            0.33,
+            0.542,
+            0.67,
+            0.393
+          ],
+          "candidate": [
+            0.285,
+            0.483,
+            0.715,
+            0.495
+          ]
+        },
+        {
+          "label": "Cobalt and pale metal junctions",
+          "reference": [
+            0.287,
+            0.63,
+            0.553,
+            0.339
+          ],
+          "candidate": [
+            0.277,
+            0.611,
+            0.626,
+            0.389
+          ]
+        },
+        {
+          "label": "Crossing blades and credit stack",
+          "reference": [
+            0,
+            0.331,
+            1,
+            0.392
+          ],
+          "candidate": [
+            0,
+            0.314,
+            1,
+            0.43
+          ]
+        },
+        {
+          "label": "Face and upper figure",
+          "reference": [
+            0.014,
+            0.041,
+            0.986,
+            0.432
+          ],
+          "candidate": [
+            0.014,
+            0.037,
+            0.986,
+            0.418
+          ]
+        }
+      ],
+      "probes": {
+        "warm rear facet": [
+          0.555,
+          0.674,
+          0.171,
+          0.086
+        ],
+        "cobalt contact": [
+          0.49,
+          0.781,
+          0.177,
+          0.084
+        ],
+        "outer silver plane": [
+          0.761,
+          0.779,
+          0.211,
+          0.14
+        ]
+      },
+      "sourceRegions": {
+        "warm rear facet": {
+          "nearWhiteShare": 0.3955,
+          "meanLuma": 0.792,
+          "meanBlueMinusRed": 0.0724,
+          "meanSaturation": 0.194
+        },
+        "cobalt contact": {
+          "nearWhiteShare": 0.1647,
+          "meanLuma": 0.6582,
+          "meanBlueMinusRed": 0.1905,
+          "meanSaturation": 0.3436
+        },
+        "outer silver plane": {
+          "nearWhiteShare": 0.0695,
+          "meanLuma": 0.7038,
+          "meanBlueMinusRed": 0.0312,
+          "meanSaturation": 0.2683
+        }
+      },
+      "targetRegions": {
+        "warm rear facet": {
+          "nearWhiteShare": 0.2127,
+          "meanLuma": 0.8502,
+          "meanBlueMinusRed": 0.1296,
+          "meanSaturation": 0.1782
+        },
+        "cobalt contact": {
+          "nearWhiteShare": 0.0665,
+          "meanLuma": 0.847,
+          "meanBlueMinusRed": 0.1901,
+          "meanSaturation": 0.2002
+        },
+        "outer silver plane": {
+          "nearWhiteShare": 0.0027,
+          "meanLuma": 0.7424,
+          "meanBlueMinusRed": 0.2751,
+          "meanSaturation": 0.3041
+        }
+      },
+      "boards": {
+        "detail": {
+          "recipe": "boards/blade-warm-rear-plane-detail.json",
+          "attachment": "blade-warm-rear-plane-detail.png",
+          "sha256": "f2197d3aa07c20440898357f356f98b855bf34c8786c24c26879648ee2609cd4"
+        },
+        "sampled": {
+          "recipe": "boards/blade-warm-rear-plane-sampled.json",
+          "attachment": "blade-warm-rear-plane-sampled.png",
+          "sha256": "147f11e49429d880fa420ad3a6a2dad850ea622e44a5d31243d4bd2d9dc21d02"
+        }
+      },
+      "frames": [
+        {
+          "candidate": "blade-warm-rear-plane-text.png",
+          "condition": "text",
+          "attachment": "blade-occlusion-crop-backing.png",
+          "sha256": "c4a856fa78f8a3143983ee213ded68b14aecfbe02a1d5c4e6a14de16e7943d80",
+          "inputSha256": "7af6d54ec26ca45f65accf1e474d58ce1270fb589ebd4e54042315678ca3add4",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "warm rear facet": {
+              "nearWhiteShare": 0.0929,
+              "meanLuma": 0.7612,
+              "meanBlueMinusRed": 0.155,
+              "meanSaturation": 0.2273
+            },
+            "cobalt contact": {
+              "nearWhiteShare": 0.0415,
+              "meanLuma": 0.8058,
+              "meanBlueMinusRed": 0.2055,
+              "meanSaturation": 0.2222
+            },
+            "outer silver plane": {
+              "nearWhiteShare": 0.0027,
+              "meanLuma": 0.7484,
+              "meanBlueMinusRed": 0.2572,
+              "meanSaturation": 0.2851
+            }
+          },
+          "editRegion": [
+            0.342,
+            0.521,
+            0.658,
+            0.452
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 70760,
+              "meanChannelDelta": 0.0359,
+              "changedShare": 0.1295
+            },
+            "outside": {
+              "pixels": 166040,
+              "meanChannelDelta": 0.0142,
+              "changedShare": 0.0243
+            }
+          }
+        },
+        {
+          "candidate": "blade-warm-rear-plane-detail.png",
+          "condition": "detail",
+          "attachment": "blade-occlusion-crop-backing.png",
+          "sha256": "abe0ba9216b338f676103aae0c591a5a147bc0c921b011cf69ad6e29f221422b",
+          "inputSha256": "7af6d54ec26ca45f65accf1e474d58ce1270fb589ebd4e54042315678ca3add4",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "warm rear facet": {
+              "nearWhiteShare": 0.1458,
+              "meanLuma": 0.8069,
+              "meanBlueMinusRed": 0.1202,
+              "meanSaturation": 0.1848
+            },
+            "cobalt contact": {
+              "nearWhiteShare": 0.0626,
+              "meanLuma": 0.8297,
+              "meanBlueMinusRed": 0.1925,
+              "meanSaturation": 0.2074
+            },
+            "outer silver plane": {
+              "nearWhiteShare": 0.0009,
+              "meanLuma": 0.7424,
+              "meanBlueMinusRed": 0.2618,
+              "meanSaturation": 0.2901
+            }
+          },
+          "editRegion": [
+            0.342,
+            0.521,
+            0.658,
+            0.452
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 70760,
+              "meanChannelDelta": 0.0271,
+              "changedShare": 0.0852
+            },
+            "outside": {
+              "pixels": 166040,
+              "meanChannelDelta": 0.0153,
+              "changedShare": 0.0295
+            }
+          }
+        },
+        {
+          "candidate": "blade-warm-rear-plane-sampled.png",
+          "condition": "sampled",
+          "attachment": "blade-occlusion-crop-backing.png",
+          "sha256": "22ba395aef13bc9e1a8da2e120dcd4fde0cd63cbcb5a3af941aa8130d95c6706",
+          "inputSha256": "7af6d54ec26ca45f65accf1e474d58ce1270fb589ebd4e54042315678ca3add4",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "warm rear facet": {
+              "nearWhiteShare": 0.0707,
+              "meanLuma": 0.7788,
+              "meanBlueMinusRed": 0.154,
+              "meanSaturation": 0.2168
+            },
+            "cobalt contact": {
+              "nearWhiteShare": 0.0088,
+              "meanLuma": 0.8221,
+              "meanBlueMinusRed": 0.2039,
+              "meanSaturation": 0.2154
+            },
+            "outer silver plane": {
+              "nearWhiteShare": 0.0003,
+              "meanLuma": 0.7392,
+              "meanBlueMinusRed": 0.2658,
+              "meanSaturation": 0.2959
+            }
+          },
+          "editRegion": [
+            0.342,
+            0.521,
+            0.658,
+            0.452
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 70760,
+              "meanChannelDelta": 0.0329,
+              "changedShare": 0.1019
+            },
+            "outside": {
+              "pixels": 166040,
+              "meanChannelDelta": 0.0152,
+              "changedShare": 0.0253
+            }
+          }
+        },
+        {
+          "candidate": "blade-warm-rear-plane-pale-facet.png",
+          "condition": "pale rear plate with a bounded bevel",
+          "attachment": "blade-warm-rear-plane-detail-render.png",
+          "inputCandidate": "blade-warm-rear-plane-detail.png",
+          "sha256": "23c8a7820f7534a350624fa0b89f74066fdf54071fa9d43188e070ebff79b1e3",
+          "inputSha256": "abe0ba9216b338f676103aae0c591a5a147bc0c921b011cf69ad6e29f221422b",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "warm rear facet": {
+              "nearWhiteShare": 0.0854,
+              "meanLuma": 0.8496,
+              "meanBlueMinusRed": 0.0824,
+              "meanSaturation": 0.1351
+            },
+            "cobalt contact": {
+              "nearWhiteShare": 0.0017,
+              "meanLuma": 0.8642,
+              "meanBlueMinusRed": 0.1167,
+              "meanSaturation": 0.1254
+            },
+            "outer silver plane": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.7764,
+              "meanBlueMinusRed": 0.1955,
+              "meanSaturation": 0.2158
+            }
+          },
+          "editRegion": [
+            0.391,
+            0.568,
+            0.609,
+            0.423
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 61472,
+              "meanChannelDelta": 0.0522,
+              "changedShare": 0.2897
+            },
+            "outside": {
+              "pixels": 175328,
+              "meanChannelDelta": 0.0131,
+              "changedShare": 0.0138
+            }
+          }
+        }
+      ]
+    }
+  }
+}

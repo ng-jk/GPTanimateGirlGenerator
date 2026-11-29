@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import test from 'node:test';
 import sharp from 'sharp';
 import { apiSize, applyCorrection, compile, lint } from './core.mjs';
+import { compileExperiment } from './experiment.mjs';
 import { axes, compareBlindReviews, evaluate, evaluateBatch } from './review.mjs';
 import { compare, compareSheet, crop, inspect, layoutPreview } from './vision.mjs';
 
@@ -20,6 +21,57 @@ async function directory(t) {
   return folder;
 }
 const cli = (...args) => spawnSync(process.execPath, [main, ...args], { encoding: 'utf8' });
+
+test('an experiment from one edit draft compiles comparable native and API payloads', async (t) => {
+  const draft = await load(example('local-cover-edit'));
+  const matrix = await load(example('reference-experiment'));
+  const folder = await directory(t);
+  const draftFile = join(folder, 'draft.json');
+  const matrixFile = join(folder, 'matrix.json');
+  await Promise.all([writeFile(draftFile, JSON.stringify(draft)), writeFile(matrixFile, JSON.stringify(matrix))]);
+
+  const native = cli('experiment', draftFile, matrixFile, '--target', 'codex', '--compact-edit');
+  assert.equal(native.status, 0, native.stderr);
+  const { baseline, variants } = JSON.parse(native.stdout);
+  assert.equal(baseline, 'prepared');
+  const [control, prepared, alternate] = variants;
+  const compileAlone = cli('compile', draftFile, '--target', 'codex', '--compact-edit');
+  assert.deepEqual(prepared.payload, JSON.parse(compileAlone.stdout));
+  assert.deepEqual(control.changes, { added: [], removed: ['sleeve-detail'], replaced: [] });
+  assert.deepEqual(alternate.changes, { added: [], removed: [], replaced: ['sleeve-detail'] });
+  assert.equal(alternate.payload.prompt, prepared.payload.prompt);
+  assert.equal(alternate.payload.referenced_image_paths[1], join(folder, 'alternate-sleeve.png'));
+  assert.equal(control.payload.prompt, prepared.payload.prompt.replace(/\nImage 2 \(insert\):[^\n]+/, ''));
+  assert.deepEqual(control.references.map(({ id, index }) => [id, index]), [['target', 1]]);
+
+  const api = cli('experiment', draftFile, matrixFile, '--target', 'api', '--quality', 'medium', '--fit-canvas');
+  assert.equal(api.status, 0, api.stderr);
+  const apiVariants = JSON.parse(api.stdout).variants;
+  assert.ok(apiVariants.every(({ payload }) => payload.fields.quality === 'medium' && payload.fields.size !== 'auto'));
+  assert.deepEqual(apiVariants[2].payload.files, alternate.payload.referenced_image_paths.map((file) => ({ field: 'image[]', file })));
+  const overwrites = cli('experiment', draftFile, matrixFile, '--out', matrixFile);
+  assert.equal(overwrites.status, 1);
+  assert.match(overwrites.stderr, /separate path/);
+  assert.deepEqual(await load(matrixFile), matrix);
+});
+
+test('experiment validation rejects ambiguous treatments and preserves the source draft', async () => {
+  const draft = await load(example('local-cover-edit'));
+  const original = structuredClone(draft);
+  const matrix = (variant) => ({ baseline: 'baseline', variants: [{ id: 'baseline' }, variant] });
+  assert.throws(() => compileExperiment(draft, matrix({ id: 'test', without: ['target'] })), /edit target is required/);
+  assert.throws(() => compileExperiment(draft, matrix({ id: 'test', files: { typo: 'other.png' } })), /unknown reference ID/);
+  assert.throws(() => compileExperiment(draft, matrix({ id: 'test', without: ['sleeve-detail'], files: { 'sleeve-detail': 'other.png' } })), /omit and replace/);
+  assert.throws(() => compileExperiment(draft, matrix({ id: 'baseline' })), /distinct/);
+  assert.throws(() => compileExperiment(draft, { ...matrix({ id: 'test' }), baseline: 'missing' }), /baseline ID/);
+  const compareTargets = { baseline: 'unedited', variants: [
+    { id: 'unedited', without: ['sleeve-detail'] },
+    { id: 'reframed', files: { target: 'reframed.png' } },
+  ] };
+  const result = compileExperiment(draft, compareTargets);
+  assert.deepEqual(result.variants[1].changes, { added: ['sleeve-detail'], removed: [], replaced: ['target'] });
+  assert.deepEqual(draft, original);
+});
 
 test('a layout compiles to exact lettering, front-to-back guidance and an ordered edit request', async () => {
   const draft = await load(example('manga-cover'));

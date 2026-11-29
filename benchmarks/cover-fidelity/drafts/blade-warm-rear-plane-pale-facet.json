@@ -1,0 +1,39 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Simplify the painted rear plate behind the foreground sword on this exact Steel Warden cover.",
+  "focal": "One pale painted metal plane bounded by the original blue stepped seam.",
+  "decisions": {
+    "moment": "Keep the same adult soldier and both blades crossing the foreground.",
+    "values": "Keep the sword whites leading. Use a quieter steel midtone close to the revised contact.",
+    "light": "Place a small warm reflection next to real gold and deep blue where the layers overlap.",
+    "space": "Keep separated stepped rear and foreground metal planes inside the tall full trim.",
+    "color": "Use warm restrained ochre and deep muted cobalt in locally adjacent regions.",
+    "material": "Use opaque color masses that turn softly away from a crisp contact edge.",
+    "finish": "Keep clean printed marks, original figure, and the exact full page."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/blade-warm-rear-plane-detail-render.png",
+      "use": "Use this full original adult-character cover for the exact print, plate shape and all existing painted art."
+    }
+  ],
+  "change": [
+    "Within the one large silver-blue rear plate at the lower right, merge its bright strokes into a single broad near-white pale steel reflection, bounded by the existing zigzag bevel. Start that broad reflection crisply at one turned seam edge, then carry a softer gray-blue into a quiet middle light. The surface reads as a solid pale plane.",
+    "Keep the existing gold return and its restrained warm reflection, and limit the cobalt bevel shadow to a thin, interrupted contact along the real step under the crossing blade. Leave a little blue-violet at the lower turn. Keep all exact steel shapes, the blade edge and its blue highlight, crest, near and far arms, and the exact print and framing."
+  ],
+  "preserve": [
+    "Keep the exact original 106:183 full-bleed paper, lettering, badge, adult face, hair, clothing, gloves, gold bracket, inset, both blades, and every contour outside the indicated plate paint. Return the entire tall cover."
+  ],
+  "exclude": [
+    "a border or margin",
+    "a new prop",
+    "large continuous polished streaks",
+    "changed print"
+  ]
+}

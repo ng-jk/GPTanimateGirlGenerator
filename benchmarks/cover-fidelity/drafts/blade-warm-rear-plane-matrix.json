@@ -1,0 +1,20 @@
+{
+  "baseline": "detail",
+  "variants": [
+    {
+      "id": "text",
+      "without": [
+        "surface"
+      ]
+    },
+    {
+      "id": "detail"
+    },
+    {
+      "id": "sampled",
+      "files": {
+        "surface": "../reference-inputs/blade-warm-rear-plane-sampled.png"
+      }
+    }
+  ]
+}

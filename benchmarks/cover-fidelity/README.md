@@ -735,6 +735,14 @@ On Reaching Cartographer, adding the full-size plate brought the page within 0.0
 
 The new Reaching Cartographer enters at the lower style score of 75. The earlier archive score of 86 came from a different group of reviewers. The change brings the recorded ten-cover average to 81.4, with zero covers at the 100/100 target. The ledger contains 636 finished renders and 1,021 blind rechecks. [Ten-cover selection](reviews.json)
 
+## Comparing reference crop detail on the rear metal plate
+
+The Steel Warden trial used one compact edit draft and a matrix compiled with the toolkit's `experiment` command. The text-only control omitted the finish board. Two other requests shared identical prompt text and exchanged only that file. One used four full-detail crops and the other used the same crops on a ten-by-ten sample grid. The edit target and colors requested were common to all three. A fourth render from the full-detail result consolidated the white reflection at the stepped bevel. [Draft, matrix and compiled prompts](blade-warm-rear-plane-experiments.json)
+
+The full-detail result beat the sampled board by one point in both comparisons. It tied the text-only render at 79 and beat it 77 to 76 in the repeat. It also led the outgoing cover in all six comparisons, with smaller areas of light and a clearer gold-to-steel contact. One reviewer scored its finish at 89. The pale-plane follow-up split its two comparisons against the detail result and received finish scores of 85 and 88. The latest draft can focus on the plate's stepped side plane when the larger white reflection is already in balance. [Blind comparisons](blade-warm-rear-plane-paired.json)
+
+The four renders came within 0.07% of the source aspect ratio. The full-detail render changed 2.95% of sampled pixels outside the planned edit region, and the pale-plane follow-up changed 1.38% outside its own region. The incumbent stays selected. The benchmark contains 640 finished covers and 1,035 blind rechecks. The ten-cover style average remains 81.4, with zero at the 100/100 threshold. [Trim, color and drift](blade-warm-rear-plane-measurements.json) · [Ten-cover selection](reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

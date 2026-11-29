@@ -3,12 +3,14 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { parseArgs } from 'node:util';
 import { dirname, resolve } from 'node:path';
 import { applyCorrection, compile, lint, validBox } from './core.mjs';
+import { compileExperiment } from './experiment.mjs';
 import { compareBlindReviews, evaluate, evaluateBatch } from './review.mjs';
 
 const usage = `GPT Image Prompt Craft
 
   craft lint DRAFT
   craft compile DRAFT [--target chatgpt|codex|api] [--compact-edit] [--without-reference ID]... [--out FILE] [--model ID] [--quality high] [--fit-canvas] [--mask FILE.png]
+  craft experiment DRAFT MATRIX.json [--target chatgpt|codex|api] [--compact-edit] [--model ID] [--quality high] [--fit-canvas] [--out FILE.json]
   craft layout DRAFT --out FILE.png [--overlay REFERENCE]
   craft plate DRAFT --out FILE.png [--full-size] [--transparent]
   craft board BOARD.json --out FILE.png
@@ -58,6 +60,7 @@ const options = {
 const spec = {
   lint: { paths: 1, options: [] },
   compile: { paths: 1, options: ['target', 'out', 'model', 'quality', 'compact-edit', 'without-reference', 'fit-canvas', 'mask'] },
+  experiment: { paths: 2, options: ['target', 'out', 'model', 'quality', 'compact-edit', 'fit-canvas'] },
   layout: { paths: 1, options: ['out', 'overlay'], out: true },
   plate: { paths: 1, options: ['out', 'full-size', 'transparent'], out: true },
   board: { paths: 1, options: ['out'], out: true },
@@ -95,6 +98,28 @@ function regionOf(value) {
   return numbers;
 }
 
+function compileSettings(values) {
+  const target = values.target ?? 'chatgpt';
+  if (!['chatgpt', 'codex', 'api'].includes(target)) throw new Error('Target must be chatgpt, codex or api.');
+  if (values['fit-canvas'] && target !== 'api') throw new Error('Canvas fitting requires --target api.');
+  return { target, settings: {
+    model: values.model,
+    quality: values.quality,
+    fitCanvas: values['fit-canvas'],
+    compactEdit: values['compact-edit'],
+  } };
+}
+
+function formatCompilation(product, target, attachmentPaths, mask) {
+  if (target === 'chatgpt') return product.prompt;
+  if (target === 'codex') {
+    return { prompt: product.prompt, ...(attachmentPaths.length ? { referenced_image_paths: attachmentPaths } : {}) };
+  }
+  const files = product.request.files.map((file, i) => ({ ...file, file: attachmentPaths[i] }));
+  if (mask) files.push({ field: 'mask', file: mask });
+  return { ...product.request, files };
+}
+
 async function main() {
   const { values, positionals } = parseArgs({ options, allowPositionals: true });
   const [command, ...paths] = positionals;
@@ -113,35 +138,41 @@ async function main() {
       return emit({ valid, issues });
     }
     case 'compile': {
-      const target = values.target ?? 'chatgpt';
-      if (!['chatgpt', 'codex', 'api'].includes(target)) throw new Error('Target must be chatgpt, codex or api.');
-      if (values['fit-canvas'] && target !== 'api') throw new Error('Canvas fitting requires --target api.');
+      const { target, settings } = compileSettings(values);
       const draft = await load(first);
       if (values.mask !== undefined && (target !== 'api' || draft.mode !== 'edit')) {
         throw new Error('An edit mask requires an edit draft and --target api.');
       }
       const product = compile(draft, {
-        model: values.model,
-        quality: values.quality,
+        ...settings,
         withoutReference: values['without-reference'],
-        fitCanvas: values['fit-canvas'],
-        compactEdit: values['compact-edit'],
       });
       const base = dirname(resolve(first));
       const attachmentPaths = product.references.map(({ file }) => resolve(base, file));
-      const files = product.request.files.map((file, i) => ({ ...file, file: attachmentPaths[i] }));
       if (values.mask !== undefined) {
         if (values.out && [resolve(values.mask), ...attachmentPaths].includes(resolve(values.out))) {
           throw new Error('Use a different path for the compiled manifest and its image files.');
         }
         const { checkEditMask } = await import('./vision.mjs');
         await checkEditMask(attachmentPaths[0], values.mask);
-        files.push({ field: 'mask', file: resolve(values.mask) });
       }
-      const result = target === 'chatgpt' ? product.prompt : target === 'api'
-        ? { ...product.request, files }
-        : { prompt: product.prompt, ...(attachmentPaths.length ? { referenced_image_paths: attachmentPaths } : {}) };
-      return emit(result, values.out);
+      return emit(formatCompilation(product, target, attachmentPaths, values.mask && resolve(values.mask)), values.out);
+    }
+    case 'experiment': {
+      const { target, settings } = compileSettings(values);
+      const [draft, matrix] = await Promise.all([load(first), load(second)]);
+      const resolveReference = (file) => resolve(dirname(resolve(first)), file);
+      const experiment = compileExperiment(draft, matrix, settings, resolveReference);
+      const inputPaths = [resolve(first), resolve(second), ...(draft.references ?? []).map(({ file }) => resolveReference(file))];
+      const variants = experiment.variants.map(({ product, ...variant }) => {
+        const files = product.references.map(({ file }) => file);
+        inputPaths.push(...files);
+        return { ...variant, references: product.references, payload: formatCompilation(product, target, files) };
+      });
+      if (values.out && inputPaths.includes(resolve(values.out))) {
+        throw new Error('Use a separate path for the experiment manifest and its inputs.');
+      }
+      return emit({ target, baseline: experiment.baseline, variants }, values.out);
     }
     case 'apply': {
       const draft = applyCorrection(await load(first), await load(second));
