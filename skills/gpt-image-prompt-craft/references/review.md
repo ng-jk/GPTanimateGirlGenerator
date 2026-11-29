@@ -44,6 +44,16 @@ Rate each axis from 0 to 20. Use 20 only when no distinguishing style difference
 
 Quality covers visible technical execution. Type covers whether it is the requested medium and deliverable. Record both out of 100 with visual justification. They cannot rescue the style score. The strict gate requires 100 style, 90 quality, and 90 type. In the JSON use `method: "independent-visual"`, a named reviewer, candidate ID, a reference ID list, `scales: {thumbnail:true, detail:true}`, the five `axes` entries with `score` and `evidence`, and separate `quality` and `type` entries in the same format. A failed style score also needs `nextCorrection`.
 
+## Compare independent scores against the same cover
+
+When reviewers use different parts of the scoring range, include the current candidate in each pack. After unblinding, save its candidate ID under `anchor` in a JSON object. Set `groups` to an array of review arrays, one per fresh reviewer. Each review uses the format above. All reviews within a group have the same reviewer name, and each group uses the same reference list and includes the anchor.
+
+```shell
+node scripts/craft.mjs paired blind-groups.json --out comparison.json
+```
+
+For each contender, the report counts style wins, ties and losses among packs that included it. It also summarizes its absolute scores and the style difference against the anchor from the same reviewer. Use those differences to decide which revision to retest. Keep the actual review records for acceptance. The strict `gate` still uses an individual eligible review per selected image.
+
 ## Track the origin of a render
 
 When a batch requires new art, use `"originPolicy": "new-artwork"` in the gate file. Have the independent reviewer classify the result as `new-render`, `generated-retouch`, or `source-retouch` in each review's `origin` field. A retouch of a generated illustration can count. A result that holds the source artwork's contours, folds, lighting shapes and incidental detail with small swaps belongs in the source-retouch group. Its numerical rating remains useful evidence about edit fidelity. The batch gate reports scope eligibility separately from score.

@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 import test from 'node:test';
 import sharp from 'sharp';
 import { apiSize, applyCorrection, compile, lint } from './core.mjs';
-import { axes, evaluate, evaluateBatch } from './review.mjs';
+import { axes, compareBlindReviews, evaluate, evaluateBatch } from './review.mjs';
 import { compare, compareSheet, crop, inspect, layoutPreview } from './vision.mjs';
 
 const example = (name) => new URL('../examples/' + name + '.json', import.meta.url);
@@ -172,6 +172,49 @@ test('the strict benchmark never rounds 99 up or accepts missing view evidence',
   assert.equal(JSON.parse(result.stdout).score.style, 99);
   review.scales.detail = false;
   assert.throws(() => evaluate(review), /detail views/);
+});
+
+test('paired style comparisons preserve reviewer-specific differences and enforce matched records', async (t) => {
+  const review = (reviewer, candidate, drawing) => ({
+    candidate,
+    reviewer,
+    references: ['same cover'],
+    method: 'independent-visual',
+    scales: { thumbnail: true, detail: true },
+    axes: Object.fromEntries(Object.keys(axes).map((axis) => [axis, {
+      score: axis === 'drawing' ? drawing : 20,
+      evidence: 'Compared the graphic treatment at both scales.',
+    }])),
+    quality: { score: 93, evidence: 'Coherent illustration throughout.' },
+    type: { score: 95, evidence: 'Readable cover hierarchy.' },
+    nextCorrection: 'Shorten the upper-sleeve reflection.',
+  });
+  const record = { anchor: 'incumbent', groups: [
+    [review('A', 'incumbent', 16), review('A', 'variant', 18), review('A', 'other', 16)],
+    [review('B', 'variant', 19), review('B', 'incumbent', 20)],
+  ] };
+  const result = compareBlindReviews(record);
+  const [variant, other] = result.comparisons;
+  assert.deepEqual([variant.reviewed, variant.wins, variant.ties, variant.losses], [2, 1, 0, 1]);
+  assert.deepEqual(variant.style, { minimum: 98, median: 98.5, maximum: 99 });
+  assert.deepEqual(variant.pairedStyleDifference, { minimum: -1, median: .5, maximum: 2 });
+  assert.deepEqual(other.pairedStyleDifference, { minimum: 0, median: 0, maximum: 0 });
+  assert.equal(other.ties, 1);
+  assert.ok(!('passed' in result));
+  assert.throws(() => compareBlindReviews({ ...record, groups: [record.groups[0], record.groups[0]] }), /distinct reviewer/);
+  assert.throws(() => compareBlindReviews({ ...record, groups: [record.groups[0].slice(1)] }), /named anchor/);
+  const [anchor, candidate] = record.groups[0];
+  assert.throws(() => compareBlindReviews({ ...record, groups: [[anchor, anchor]] }), /at most once/);
+  assert.throws(() => compareBlindReviews({ ...record, groups: [[anchor, { ...candidate, references: ['another cover'] }]] }), /same reference list/);
+
+  const folder = await directory(t);
+  const file = join(folder, 'paired.json');
+  await writeFile(file, JSON.stringify(record));
+  const run = cli('paired', file);
+  assert.equal(run.status, 0, run.stderr);
+  assert.deepEqual(JSON.parse(run.stdout), result);
+  assert.match(cli('paired', file, '--out', file).stderr, /different path/);
+  assert.deepEqual(await load(file), record);
 });
 
 test('image evidence detects value shifts, provides crops and renders overlays', async (t) => {

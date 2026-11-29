@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **85.0/100** for style, with a range of **81–87/100**. Illustration scores range from 90 to 94 and manga-cover type from 92 to 95. Profile Runner uses the satin repaint chosen in both direct comparisons. Its median style score was 81 across three blind reviews. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **85.0/100** for style, with a range of **81–87/100**. Illustration scores range from 90 to 94 and manga-cover type from 92 to 96. Profile Runner uses the lowered badge and faceted ice-white sleeve edit. Its median style score was 81 across three blind reviews. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -344,12 +344,18 @@ A second pass used the same compiled draft with an optional local satin referenc
 
 All six edits kept the input dimensions. The target-only satin edit changed 1.17% of sampled pixels outside its planned region. The edit with the finish crop changed 0.92%. The ledger contains 288 generated studies and 372 blind rechecks. [Edit measurements](profile-shoulder-inset-measurements.json)
 
+## Profile Runner badge placement and shoulder facets
+
+Lowering the creator stack won three direct comparisons against the incoming cover by three, four and three style points. The green badge center moved from 38.9% to 43.6% of page height. The reference badge is at 43.8%. The separate masthead edit brought black ink to the top trim, but the wider gaps between letters earned 79 for style against 81 for its control. The compiled credit edit scored 78 with the target alone and 76 with a placement proof. The proof widened the canvas aspect ratio by 8.92% and placed the disk lower than requested. Each condition used one render. [Exact prompts](profile-glints-and-print-experiments.json) · [Credit proof](drafts/profile-lower-credit-proof.json) · [Measurements](profile-glints-and-print-measurements.json)
+
+The ice-white sleeve repaint won both direct comparisons against the incoming cover, 81 to 72 and 80 to 74. It also led its comparison against the lowered badge version at 85 to 79. Its median review earned 81 for style, 90 for illustration and 96 for cover type. The revised silver band follows the sleeve bends. Reviewers still saw some foil-like ridges, finer facial lines and broad gold hair highlights. The edit changed 0.71% of sampled pixels outside its planned area. The ledger contains 296 generated studies and 385 blind rechecks. [Paired comparison report](profile-glints-and-print-paired.json) · [Trial ledger](trials.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
 2. Adapt the [study drafts](drafts) or the [general cover example](../../skills/gpt-image-prompt-craft/examples/manga-cover.json). Compile and render with GPT Image.
 3. Use `board` to assemble source crops, `plate` to make a placement attachment, and `verify` or `regions` to locate differences. Use `blind` to prepare an anonymous comparison for an independent reviewer. [Review protocol](../../skills/gpt-image-prompt-craft/references/review.md)
-4. Record each review and make one targeted correction. Supply a batch with `requested: 10`, `originPolicy: "new-artwork"` and one review per selected image to check the set against the acceptance gate.
+4. Record each review and make one targeted correction. Include the current cover in repeated blind packs and use `paired` to compare each variant and its control under the same reviewer. Supply a batch with `requested: 10`, `originPolicy: "new-artwork"` and one review per selected image to check the set against the acceptance gate.
 
 From the repository root:
 

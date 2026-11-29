@@ -3,7 +3,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { parseArgs } from 'node:util';
 import { dirname, resolve } from 'node:path';
 import { applyCorrection, compile, lint, validBox } from './core.mjs';
-import { evaluate, evaluateBatch } from './review.mjs';
+import { compareBlindReviews, evaluate, evaluateBatch } from './review.mjs';
 
 const usage = `GPT Image Prompt Craft
 
@@ -21,6 +21,7 @@ const usage = `GPT Image Prompt Craft
   craft edges BEFORE AFTER [--region left,top,width,height] [--out FILE.json]
   craft apply DRAFT CORRECTION --out NEW-DRAFT.json
   craft review REVIEW.json [--out FILE.json]
+  craft paired GROUPS.json [--out FILE.json]
   craft gate BATCH.json [--out FILE.json]
 
 Run with node scripts/craft.mjs from the skill folder. Lint errors and review results below threshold exit 2.
@@ -59,6 +60,7 @@ const spec = {
   edges: { paths: 2, options: ['out', 'region'] },
   apply: { paths: 2, options: ['out'], out: true },
   review: { paths: 1, options: ['out'] },
+  paired: { paths: 1, options: ['out'] },
   gate: { paths: 1, options: ['out'] },
 };
 
@@ -125,6 +127,10 @@ async function main() {
       const result = (command === 'gate' ? evaluateBatch : evaluate)(await load(first));
       if (!result.passed) process.exitCode = 2;
       return emit(result, values.out);
+    }
+    case 'paired': {
+      if (values.out && resolve(first) === resolve(values.out)) throw new Error('Use a different path for the paired review report.');
+      return emit(compareBlindReviews(await load(first)), values.out);
     }
     case 'layout': {
       const draft = await load(first);

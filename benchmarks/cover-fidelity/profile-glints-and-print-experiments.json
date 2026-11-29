@@ -1,0 +1,171 @@
+{
+  "tool": "Codex built-in GPT Image generation",
+  "method": "Use the same generated Profile Runner base for local glints and editorial corrections. Compile a second matched edit to check the contribution of an optional authored placement proof for the badge and credits. Each condition uses a single render. Use the relocated badge version to test two follow-up shoulder-panel edits.",
+  "guides": [
+    {
+      "file": "profile-lower-credit-proof.png",
+      "recipe": "drafts/profile-lower-credit-proof.json",
+      "sha256": "b1eb813518361ae62560a72e1983731a625f8219fc08ff875f19f1a97b751877"
+    }
+  ],
+  "trials": [
+    {
+      "name": "profile-broken-shoulder-glints",
+      "base": "profile-teal-planes-target",
+      "reference": "ref-15",
+      "attachments": [
+        "profile-teal-planes-target.png"
+      ],
+      "editRegions": [
+        [
+          0.334,
+          0.193,
+          0.59,
+          0.244
+        ],
+        [
+          0.349,
+          0.321,
+          0.288,
+          0.25
+        ]
+      ],
+      "prompt": "Edit image 1 on the same full rectangular canvas. It is an original Japanese-style Gateward Comics cover of an adult courier. Use the existing character, composition, palette, perspective and original letterforms. Keep the original face identity, gold cap pin, uniform design, pink inset, red cuff, pale gloves, burgundy book and white paper. Preserve every element outside the requested areas. Keep the portrait aspect, all four paper edges and editorial legibility.\n\nRetouch only two specific surfaces: the blonde lock draped over the high shoulder and the navy upper arm directly below it. In that shoulder lock replace the long unbroken gold reflection with one large soft taupe half-tone and three short irregular cool ivory reflection planes at separate group ridges. Separate those ridges with tapered cocoa contour turns. Keep the lock's outer silhouette, volume and twist. On the blue upper arm below, keep at least sixty percent uninterrupted dark petrol-blue. Add two successive narrow, staggered teal-blue facets, each bending around a real crease and terminating with a small dark cut. Keep the existing hard silver elbow glint and the separate stripe width. Reduce hair striations and surface gloss rather than adding grain. Return a restrained print finish."
+    },
+    {
+      "name": "profile-lower-badge-credit",
+      "base": "profile-teal-planes-target",
+      "reference": "ref-15",
+      "attachments": [
+        "profile-teal-planes-target.png"
+      ],
+      "editRegions": [
+        [
+          0,
+          0.32,
+          0.27,
+          0.335
+        ]
+      ],
+      "prompt": "Edit image 1 on the same full rectangular canvas. It is an original Japanese-style Gateward Comics cover of an adult courier. Use the existing character, composition, palette, perspective and original letterforms. Keep the original face identity, gold cap pin, uniform design, pink inset, red cuff, pale gloves, burgundy book and white paper. Preserve every element outside the requested areas. Keep the portrait aspect, all four paper edges and editorial legibility.\n\nModify only the printed elements on white paper. Keep the lettering content and the circular emerald badge with numeral 4. Move the unchanged badge down by about four percent of the total cover height, with its center at 12% of page width and 43% of page height. Keep the compact original Japanese creator credit stack directly below it. Constrain the entire stack to x=0–25% and y=49.5–63.5% on bare white paper, with visible thin rules beneath the two small role lines. Preserve the original masthead, original near-sleeve contour and publisher wordmark. Keep the circled numeral away from hair, and keep the black names clear of the near sleeve."
+    },
+    {
+      "name": "profile-top-trim-ascender",
+      "base": "profile-teal-planes-target",
+      "reference": "ref-15",
+      "attachments": [
+        "profile-teal-planes-target.png"
+      ],
+      "editRegions": [
+        [
+          0,
+          0,
+          1,
+          0.242
+        ]
+      ],
+      "prompt": "Edit image 1 on the same full rectangular canvas. It is an original Japanese-style Gateward Comics cover of an adult courier. Use the existing character, composition, palette, perspective and original letterforms. Keep the original face identity, gold cap pin, uniform design, pink inset, red cuff, pale gloves, burgundy book and white paper. Preserve every element outside the requested areas. Keep the portrait aspect, all four paper edges and editorial legibility.\n\nAdjust only the black Latin flare masthead at the top. Increase its vertical extent so the highest ascender and its thick stroke run off the physical top edge, without any white band between that black upright and the paper trim. Preserve the black caption with its red final phrase in the same paper pocket above the main lower-case letters and to the right of the cropped ascender. Keep f and l individually readable at the left. Bring the depth of the black letters down to approximately 23% of the page behind hair and hat. Preserve existing occlusion order, subjects, all other words and print elements. Keep the exact original word flare."
+    },
+    {
+      "name": "profile-lower-stack-and-glints",
+      "base": "profile-teal-planes-target",
+      "reference": "ref-15",
+      "attachments": [
+        "profile-teal-planes-target.png"
+      ],
+      "editRegions": [
+        [
+          0.334,
+          0.193,
+          0.59,
+          0.244
+        ],
+        [
+          0.349,
+          0.321,
+          0.288,
+          0.25
+        ],
+        [
+          0,
+          0.32,
+          0.27,
+          0.335
+        ]
+      ],
+      "prompt": "Edit image 1 on the same full rectangular canvas. It is an original Japanese-style Gateward Comics cover of an adult courier. Use the existing character, composition, palette, perspective and original letterforms. Keep the original face identity, gold cap pin, uniform design, pink inset, red cuff, pale gloves, burgundy book and white paper. Preserve every element outside the requested areas. Keep the portrait aspect, all four paper edges and editorial legibility.\n\nRetouch only two specific surfaces: the blonde lock draped over the high shoulder and the navy upper arm directly below it. In that shoulder lock replace the long unbroken gold reflection with one large soft taupe half-tone and three short irregular cool ivory reflection planes at separate group ridges. Separate those ridges with tapered cocoa contour turns. Keep the lock's outer silhouette, volume and twist. On the blue upper arm below, keep at least sixty percent uninterrupted dark petrol-blue. Add two successive narrow, staggered teal-blue facets, each bending around a real crease and terminating with a small dark cut. Keep the existing hard silver elbow glint and the separate stripe width. Reduce hair striations and surface gloss rather than adding grain. Return a restrained print finish.\n\nModify only the printed elements on white paper. Keep the lettering content and the circular emerald badge with numeral 4. Move the unchanged badge down by about four percent of the total cover height, with its center at 12% of page width and 43% of page height. Keep the compact original Japanese creator credit stack directly below it. Constrain the entire stack to x=0–25% and y=49.5–63.5% on bare white paper, with visible thin rules beneath the two small role lines. Preserve the original masthead, original near-sleeve contour and publisher wordmark. Keep the circled numeral away from hair, and keep the black names clear of the near sleeve."
+    },
+    {
+      "name": "profile-print-shift-target",
+      "base": "profile-teal-planes-target",
+      "reference": "ref-15",
+      "draft": "drafts/profile-shift-credit-stack.json",
+      "withoutReference": "layout-proof",
+      "attachments": [
+        "profile-teal-planes-target.png"
+      ],
+      "editRegions": [
+        [
+          0,
+          0.32,
+          0.27,
+          0.34
+        ]
+      ],
+      "prompt": "Reposition the original left-hand volume disk and creator credits on the original Gateward Comics cover.\n\nUse a 940 × 1673 design canvas (width × height).\n\nFocal read: The face stays primary and the badge and stacked credits fill the bare paper beside the near sleeve.\n\nMoment and subject: Preserve the cover's adult courier in exactly the existing posture, expression and location.\n\nValue structure: Print subdued black on white, with a pale numeral and a narrow pale ring around the emerald disk.\n\nLight and falloff: Preserve all existing light and paint on the figure. The reprinted text uses opaque even ink.\n\nFraming and depth: Erase the old disk and credits on the left. Move the original numeral 4 disk to center x 12 percent and y 43.3 percent. Place both credit tiers from y 49.5 through 63.5 percent within the left quarter. Ensure no part touches the blonde hair or near sleeve.\n\nColor roles: Keep the original green, pale ring and white numeral. Use black for both roles, hairline rules and names.\n\nSurface behavior: Cleanly remove previous glyphs to white and reprint laser-sharp ink, with barely visible paper texture.\n\nDrawing and finish: Keep the small role labels 原作 and 漫画 centered over a thin rule and their bolder names 城門企画 and 御影ハル. Preserve the top title and bottom imprint.\n\nImage inputs in attachment order:\nImage 1 (target): The complete original artwork, including all original lettering. Reprint only the left badge and creator credits in the stated area.\n\nChange only these elements:\n- Lower the left emerald 4 disk and its two creator tiers into the specified positions on the same paper.\n- Remove all traces of the old badge and creator credits. Re-use their exact wording and the two thin rules.\n\nPreserve these elements:\n- Existing framing, masthead, title accents, lower imprint, full illustration and figure silhouette.\n- Ink style and lettering weight of the original issue number and the original creator names."
+    },
+    {
+      "name": "profile-print-shift-proof",
+      "base": "profile-teal-planes-target",
+      "reference": "ref-15",
+      "draft": "drafts/profile-shift-credit-stack.json",
+      "attachments": [
+        "profile-teal-planes-target.png",
+        "profile-lower-credit-proof.png"
+      ],
+      "editRegions": [
+        [
+          0,
+          0.32,
+          0.27,
+          0.34
+        ]
+      ],
+      "prompt": "Reposition the original left-hand volume disk and creator credits on the original Gateward Comics cover.\n\nUse a 940 × 1673 design canvas (width × height).\n\nFocal read: The face stays primary and the badge and stacked credits fill the bare paper beside the near sleeve.\n\nMoment and subject: Preserve the cover's adult courier in exactly the existing posture, expression and location.\n\nValue structure: Print subdued black on white, with a pale numeral and a narrow pale ring around the emerald disk.\n\nLight and falloff: Preserve all existing light and paint on the figure. The reprinted text uses opaque even ink.\n\nFraming and depth: Erase the old disk and credits on the left. Move the original numeral 4 disk to center x 12 percent and y 43.3 percent. Place both credit tiers from y 49.5 through 63.5 percent within the left quarter. Ensure no part touches the blonde hair or near sleeve.\n\nColor roles: Keep the original green, pale ring and white numeral. Use black for both roles, hairline rules and names.\n\nSurface behavior: Cleanly remove previous glyphs to white and reprint laser-sharp ink, with barely visible paper texture.\n\nDrawing and finish: Keep the small role labels 原作 and 漫画 centered over a thin rule and their bolder names 城門企画 and 御影ハル. Preserve the top title and bottom imprint.\n\nImage inputs in attachment order:\nImage 1 (target): The complete original artwork, including all original lettering. Reprint only the left badge and creator credits in the stated area.\nImage 2 (layout): Use the position and size of the disk, two labels, rules and names along the left edge. The white in this schematic marks no changes to image 1. Keep the original cover's lettering style and all artwork.\n\nChange only these elements:\n- Lower the left emerald 4 disk and its two creator tiers into the specified positions on the same paper.\n- Remove all traces of the old badge and creator credits. Re-use their exact wording and the two thin rules.\n\nPreserve these elements:\n- Existing framing, masthead, title accents, lower imprint, full illustration and figure silhouette.\n- Ink style and lettering weight of the original issue number and the original creator names."
+    },
+    {
+      "name": "profile-icy-sleeve-panel",
+      "base": "profile-lower-badge-credit",
+      "reference": "ref-15",
+      "attachments": [
+        "profile-lower-badge-credit.png"
+      ],
+      "editRegions": [
+        [
+          0.33,
+          0.271,
+          0.309,
+          0.325
+        ]
+      ],
+      "prompt": "Retouch only the white stripe and immediately adjacent fabric of the near sleeve in image 1. Keep the photographed page rectangle and existing original Japanese-style manga illustration. Preserve the current typography and all Japanese and Roman lettering, emerald number disk, pose, identity, cap, hair, exact outer coat outline, pink back inset, cuff, gloves, ledger, and white paper. Do not repaint other parts. Return one portrait cover.\n\nConvert the narrow stripe at the upper edge of the shoulder into a visible ice-white folded satin panel for the top quarter of its run, with a pale warm grey half tone on the turning surface and two hard slate-periwinkle trapezoidal shadow flats at the two upper-arm bends. The light then tapers into the existing thin stripe as it reaches the elbow. Do not widen below the elbow. Preserve the existing elbow reflection, and preserve the dark petrol base adjacent to the panel. Let one thin ink edge articulate each bend and let the shapes join the existing shading."
+    },
+    {
+      "name": "profile-faceted-sleeve-panel",
+      "base": "profile-lower-badge-credit",
+      "reference": "ref-15",
+      "attachments": [
+        "profile-lower-badge-credit.png"
+      ],
+      "editRegions": [
+        [
+          0.33,
+          0.271,
+          0.309,
+          0.325
+        ]
+      ],
+      "prompt": "Retouch only the white stripe and immediately adjacent fabric of the near sleeve in image 1. Keep the photographed page rectangle and existing original Japanese-style manga illustration. Preserve the current typography and all Japanese and Roman lettering, emerald number disk, pose, identity, cap, hair, exact outer coat outline, pink back inset, cuff, gloves, ledger, and white paper. Do not repaint other parts. Return one portrait cover.\n\nPaint the stripe as two broader connected light planes at the top of the shoulder, then slot two dark cool-blue triangular fold shadows into the inside edge to describe the turning arm. Begin the brightest plane where the stripe emerges beneath the curling hair, taper the width toward the elbow, retain the existing lower stripe and cuff width. Paint one broad soft petrol-blue upper arm reflection just adjacent to the stripe and break it at one angled seam. Unify the painted shapes with narrow ink accents and keep the glints crisp."
+    }
+  ]
+}

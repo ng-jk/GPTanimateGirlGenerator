@@ -30,7 +30,7 @@ For new artwork, start with a generation draft or use [separate ink and color pa
 
 ## Manga cover benchmark
 
-The strict benchmark uses five visual axes and both thumbnail and detail views. It requires **100/100 style**, at least **90/100 illustration quality**, and at least **90/100 cover type**. The area and edge measurements support diagnosis. The final rating comes from independent visual review. See the [cover benchmark](benchmarks/cover-fidelity) for current status and actual scores.
+The strict benchmark uses five visual axes and both thumbnail and detail views. It requires **100/100 style**, at least **90/100 illustration quality**, and at least **90/100 cover type**. The area and edge measurements support diagnosis. The final rating comes from independent visual review. Use `craft paired` to compare candidates across independent reviews that share the same starting cover. [Review protocol](skills/gpt-image-prompt-craft/references/review.md) · [Cover benchmark](benchmarks/cover-fidelity)
 
 ## Earlier browser app
 

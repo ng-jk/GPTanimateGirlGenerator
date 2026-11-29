@@ -1,0 +1,911 @@
+{
+  "finding": "All positions are fractions of page width and height. The badge centroid samples green pixels in x 0–25% and y 31–51%. The first ink row reports the earliest dark print covering more than 2% of the scanned left 32% span. Check positions against the actual art. Measurements describe placement and edit drift.",
+  "print": {
+    "reference": {
+      "greenBadgeCenter": [
+        0.1237,
+        0.4383
+      ],
+      "firstDarkRowInTopLeft": 0
+    },
+    "baseline": {
+      "greenBadgeCenter": [
+        0.1081,
+        0.3886
+      ],
+      "firstDarkRowInTopLeft": 0.0054
+    }
+  },
+  "trials": [
+    {
+      "candidate": "profile-broken-shoulder-glints.png",
+      "base": "profile-teal-planes-target.png",
+      "reference": "ref-15",
+      "recipe": "regions/profile-shoulder-and-print.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0.334,
+          0.193,
+          0.59,
+          0.244
+        ],
+        [
+          0.349,
+          0.321,
+          0.288,
+          0.25
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 42471,
+          "meanChannelDelta": 0.0447,
+          "changedShare": 0.1925
+        },
+        "protected": {
+          "pixels": 187929,
+          "meanChannelDelta": 0.0105,
+          "changedShare": 0.0073
+        }
+      },
+      "print": {
+        "greenBadgeCenter": [
+          0.1082,
+          0.3886
+        ],
+        "firstDarkRowInTopLeft": 0.0054
+      },
+      "regions": [
+        {
+          "label": "Shoulder lock and upper sleeve glints",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4543,
+              "source": 0.4767,
+              "delta": -0.0224
+            },
+            "meanSaturation": {
+              "render": 0.4218,
+              "source": 0.4103,
+              "delta": 0.0115
+            },
+            "strongEdgeShare": {
+              "render": 0.0364,
+              "source": 0.0471,
+              "delta": -0.0107
+            }
+          }
+        },
+        {
+          "label": "Volume disk, rules and creator credits",
+          "measures": {
+            "meanLuma": {
+              "render": 0.8682,
+              "source": 0.808,
+              "delta": 0.0602
+            },
+            "meanSaturation": {
+              "render": 0.0723,
+              "source": 0.0999,
+              "delta": -0.0276
+            },
+            "strongEdgeShare": {
+              "render": 0.063,
+              "source": 0.0732,
+              "delta": -0.0102
+            }
+          }
+        },
+        {
+          "label": "Masthead ascender and title pocket",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5415,
+              "source": 0.5513,
+              "delta": -0.0098
+            },
+            "meanSaturation": {
+              "render": 0.1399,
+              "source": 0.0568,
+              "delta": 0.0831
+            },
+            "strongEdgeShare": {
+              "render": 0.0772,
+              "source": 0.0835,
+              "delta": -0.0063
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "profile-lower-badge-credit.png",
+      "base": "profile-teal-planes-target.png",
+      "reference": "ref-15",
+      "recipe": "regions/profile-shoulder-and-print.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0,
+          0.32,
+          0.27,
+          0.335
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 21168,
+          "meanChannelDelta": 0.2019,
+          "changedShare": 0.3664
+        },
+        "protected": {
+          "pixels": 209232,
+          "meanChannelDelta": 0.0102,
+          "changedShare": 0.0035
+        }
+      },
+      "print": {
+        "greenBadgeCenter": [
+          0.1114,
+          0.4363
+        ],
+        "firstDarkRowInTopLeft": 0.0054
+      },
+      "regions": [
+        {
+          "label": "Shoulder lock and upper sleeve glints",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4735,
+              "source": 0.4767,
+              "delta": -0.0032
+            },
+            "meanSaturation": {
+              "render": 0.4102,
+              "source": 0.4103,
+              "delta": -0.0001
+            },
+            "strongEdgeShare": {
+              "render": 0.0435,
+              "source": 0.0471,
+              "delta": -0.0036
+            }
+          }
+        },
+        {
+          "label": "Volume disk, rules and creator credits",
+          "measures": {
+            "meanLuma": {
+              "render": 0.8725,
+              "source": 0.808,
+              "delta": 0.0645
+            },
+            "meanSaturation": {
+              "render": 0.0834,
+              "source": 0.0999,
+              "delta": -0.0165
+            },
+            "strongEdgeShare": {
+              "render": 0.0616,
+              "source": 0.0732,
+              "delta": -0.0116
+            }
+          }
+        },
+        {
+          "label": "Masthead ascender and title pocket",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5456,
+              "source": 0.5513,
+              "delta": -0.0057
+            },
+            "meanSaturation": {
+              "render": 0.1265,
+              "source": 0.0568,
+              "delta": 0.0697
+            },
+            "strongEdgeShare": {
+              "render": 0.0777,
+              "source": 0.0835,
+              "delta": -0.0058
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "profile-top-trim-ascender.png",
+      "base": "profile-teal-planes-target.png",
+      "reference": "ref-15",
+      "recipe": "regions/profile-shoulder-and-print.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0,
+          0,
+          1,
+          0.242
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 55800,
+          "meanChannelDelta": 0.1617,
+          "changedShare": 0.194
+        },
+        "protected": {
+          "pixels": 174600,
+          "meanChannelDelta": 0.0095,
+          "changedShare": 0.0033
+        }
+      },
+      "print": {
+        "greenBadgeCenter": [
+          0.1082,
+          0.3886
+        ],
+        "firstDarkRowInTopLeft": 0
+      },
+      "regions": [
+        {
+          "label": "Shoulder lock and upper sleeve glints",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4712,
+              "source": 0.4767,
+              "delta": -0.0055
+            },
+            "meanSaturation": {
+              "render": 0.4173,
+              "source": 0.4103,
+              "delta": 0.007
+            },
+            "strongEdgeShare": {
+              "render": 0.0436,
+              "source": 0.0471,
+              "delta": -0.0035
+            }
+          }
+        },
+        {
+          "label": "Volume disk, rules and creator credits",
+          "measures": {
+            "meanLuma": {
+              "render": 0.8695,
+              "source": 0.808,
+              "delta": 0.0615
+            },
+            "meanSaturation": {
+              "render": 0.0743,
+              "source": 0.0999,
+              "delta": -0.0256
+            },
+            "strongEdgeShare": {
+              "render": 0.0628,
+              "source": 0.0732,
+              "delta": -0.0104
+            }
+          }
+        },
+        {
+          "label": "Masthead ascender and title pocket",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6247,
+              "source": 0.5513,
+              "delta": 0.0734
+            },
+            "meanSaturation": {
+              "render": 0.1379,
+              "source": 0.0568,
+              "delta": 0.0811
+            },
+            "strongEdgeShare": {
+              "render": 0.0741,
+              "source": 0.0835,
+              "delta": -0.0094
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "profile-lower-stack-and-glints.png",
+      "base": "profile-teal-planes-target.png",
+      "reference": "ref-15",
+      "recipe": "regions/profile-shoulder-and-print.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0.334,
+          0.193,
+          0.59,
+          0.244
+        ],
+        [
+          0.349,
+          0.321,
+          0.288,
+          0.25
+        ],
+        [
+          0,
+          0.32,
+          0.27,
+          0.335
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 63639,
+          "meanChannelDelta": 0.1057,
+          "changedShare": 0.2587
+        },
+        "protected": {
+          "pixels": 166761,
+          "meanChannelDelta": 0.009,
+          "changedShare": 0.0069
+        }
+      },
+      "print": {
+        "greenBadgeCenter": [
+          0.113,
+          0.4505
+        ],
+        "firstDarkRowInTopLeft": 0.0054
+      },
+      "regions": [
+        {
+          "label": "Shoulder lock and upper sleeve glints",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4479,
+              "source": 0.4767,
+              "delta": -0.0288
+            },
+            "meanSaturation": {
+              "render": 0.4268,
+              "source": 0.4103,
+              "delta": 0.0165
+            },
+            "strongEdgeShare": {
+              "render": 0.0366,
+              "source": 0.0471,
+              "delta": -0.0105
+            }
+          }
+        },
+        {
+          "label": "Volume disk, rules and creator credits",
+          "measures": {
+            "meanLuma": {
+              "render": 0.8631,
+              "source": 0.808,
+              "delta": 0.0551
+            },
+            "meanSaturation": {
+              "render": 0.0903,
+              "source": 0.0999,
+              "delta": -0.0096
+            },
+            "strongEdgeShare": {
+              "render": 0.0633,
+              "source": 0.0732,
+              "delta": -0.0099
+            }
+          }
+        },
+        {
+          "label": "Masthead ascender and title pocket",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5385,
+              "source": 0.5513,
+              "delta": -0.0128
+            },
+            "meanSaturation": {
+              "render": 0.1409,
+              "source": 0.0568,
+              "delta": 0.0841
+            },
+            "strongEdgeShare": {
+              "render": 0.0763,
+              "source": 0.0835,
+              "delta": -0.0072
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "profile-print-shift-target.png",
+      "base": "profile-teal-planes-target.png",
+      "reference": "ref-15",
+      "recipe": "regions/profile-shoulder-and-print.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0,
+          0.32,
+          0.27,
+          0.34
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 21462,
+          "meanChannelDelta": 0.2172,
+          "changedShare": 0.3808
+        },
+        "protected": {
+          "pixels": 208938,
+          "meanChannelDelta": 0.0106,
+          "changedShare": 0.0042
+        }
+      },
+      "print": {
+        "greenBadgeCenter": [
+          0.1256,
+          0.4404
+        ],
+        "firstDarkRowInTopLeft": 0.0054
+      },
+      "regions": [
+        {
+          "label": "Shoulder lock and upper sleeve glints",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4739,
+              "source": 0.4767,
+              "delta": -0.0028
+            },
+            "meanSaturation": {
+              "render": 0.4128,
+              "source": 0.4103,
+              "delta": 0.0025
+            },
+            "strongEdgeShare": {
+              "render": 0.0415,
+              "source": 0.0471,
+              "delta": -0.0056
+            }
+          }
+        },
+        {
+          "label": "Volume disk, rules and creator credits",
+          "measures": {
+            "meanLuma": {
+              "render": 0.8691,
+              "source": 0.808,
+              "delta": 0.0611
+            },
+            "meanSaturation": {
+              "render": 0.0838,
+              "source": 0.0999,
+              "delta": -0.0161
+            },
+            "strongEdgeShare": {
+              "render": 0.0622,
+              "source": 0.0732,
+              "delta": -0.011
+            }
+          }
+        },
+        {
+          "label": "Masthead ascender and title pocket",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5442,
+              "source": 0.5513,
+              "delta": -0.0071
+            },
+            "meanSaturation": {
+              "render": 0.1331,
+              "source": 0.0568,
+              "delta": 0.0763
+            },
+            "strongEdgeShare": {
+              "render": 0.0761,
+              "source": 0.0835,
+              "delta": -0.0074
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "profile-print-shift-proof.png",
+      "base": "profile-teal-planes-target.png",
+      "reference": "ref-15",
+      "recipe": "regions/profile-shoulder-and-print.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          981,
+          1603
+        ],
+        "aspectChangePercent": 8.92
+      },
+      "intendedEdits": [
+        [
+          0,
+          0.32,
+          0.27,
+          0.34
+        ]
+      ],
+      "drift": null,
+      "print": {
+        "greenBadgeCenter": [
+          0.1377,
+          0.4586
+        ],
+        "firstDarkRowInTopLeft": 0.005
+      },
+      "regions": [
+        {
+          "label": "Shoulder lock and upper sleeve glints",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4903,
+              "source": 0.4767,
+              "delta": 0.0136
+            },
+            "meanSaturation": {
+              "render": 0.424,
+              "source": 0.4103,
+              "delta": 0.0137
+            },
+            "strongEdgeShare": {
+              "render": 0.0441,
+              "source": 0.0471,
+              "delta": -0.003
+            }
+          }
+        },
+        {
+          "label": "Volume disk, rules and creator credits",
+          "measures": {
+            "meanLuma": {
+              "render": 0.8854,
+              "source": 0.808,
+              "delta": 0.0774
+            },
+            "meanSaturation": {
+              "render": 0.0663,
+              "source": 0.0999,
+              "delta": -0.0336
+            },
+            "strongEdgeShare": {
+              "render": 0.0473,
+              "source": 0.0732,
+              "delta": -0.0259
+            }
+          }
+        },
+        {
+          "label": "Masthead ascender and title pocket",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5375,
+              "source": 0.5513,
+              "delta": -0.0138
+            },
+            "meanSaturation": {
+              "render": 0.1521,
+              "source": 0.0568,
+              "delta": 0.0953
+            },
+            "strongEdgeShare": {
+              "render": 0.081,
+              "source": 0.0835,
+              "delta": -0.0025
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "profile-icy-sleeve-panel.png",
+      "base": "profile-lower-badge-credit.png",
+      "reference": "ref-15",
+      "recipe": "regions/profile-shoulder-and-print.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1672
+        ],
+        "aspectChangePercent": 0.06
+      },
+      "intendedEdits": [
+        [
+          0.33,
+          0.271,
+          0.309,
+          0.325
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 23617,
+          "meanChannelDelta": 0.0466,
+          "changedShare": 0.1288
+        },
+        "protected": {
+          "pixels": 206783,
+          "meanChannelDelta": 0.0091,
+          "changedShare": 0.0071
+        }
+      },
+      "print": {
+        "greenBadgeCenter": [
+          0.1114,
+          0.4362
+        ],
+        "firstDarkRowInTopLeft": 0.0054
+      },
+      "regions": [
+        {
+          "label": "Shoulder lock and upper sleeve glints",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4892,
+              "source": 0.4767,
+              "delta": 0.0125
+            },
+            "meanSaturation": {
+              "render": 0.3974,
+              "source": 0.4103,
+              "delta": -0.0129
+            },
+            "strongEdgeShare": {
+              "render": 0.0404,
+              "source": 0.0471,
+              "delta": -0.0067
+            }
+          }
+        },
+        {
+          "label": "Volume disk, rules and creator credits",
+          "measures": {
+            "meanLuma": {
+              "render": 0.8748,
+              "source": 0.808,
+              "delta": 0.0668
+            },
+            "meanSaturation": {
+              "render": 0.0835,
+              "source": 0.0999,
+              "delta": -0.0164
+            },
+            "strongEdgeShare": {
+              "render": 0.0592,
+              "source": 0.0732,
+              "delta": -0.014
+            }
+          }
+        },
+        {
+          "label": "Masthead ascender and title pocket",
+          "measures": {
+            "meanLuma": {
+              "render": 0.548,
+              "source": 0.5513,
+              "delta": -0.0033
+            },
+            "meanSaturation": {
+              "render": 0.1246,
+              "source": 0.0568,
+              "delta": 0.0678
+            },
+            "strongEdgeShare": {
+              "render": 0.075,
+              "source": 0.0835,
+              "delta": -0.0085
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "profile-faceted-sleeve-panel.png",
+      "base": "profile-lower-badge-credit.png",
+      "reference": "ref-15",
+      "recipe": "regions/profile-shoulder-and-print.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0.33,
+          0.271,
+          0.309,
+          0.325
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 23617,
+          "meanChannelDelta": 0.0674,
+          "changedShare": 0.2306
+        },
+        "protected": {
+          "pixels": 206783,
+          "meanChannelDelta": 0.0088,
+          "changedShare": 0.0058
+        }
+      },
+      "print": {
+        "greenBadgeCenter": [
+          0.1116,
+          0.4363
+        ],
+        "firstDarkRowInTopLeft": 0.0054
+      },
+      "regions": [
+        {
+          "label": "Shoulder lock and upper sleeve glints",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4894,
+              "source": 0.4767,
+              "delta": 0.0127
+            },
+            "meanSaturation": {
+              "render": 0.4058,
+              "source": 0.4103,
+              "delta": -0.0045
+            },
+            "strongEdgeShare": {
+              "render": 0.0461,
+              "source": 0.0471,
+              "delta": -0.001
+            }
+          }
+        },
+        {
+          "label": "Volume disk, rules and creator credits",
+          "measures": {
+            "meanLuma": {
+              "render": 0.874,
+              "source": 0.808,
+              "delta": 0.066
+            },
+            "meanSaturation": {
+              "render": 0.0831,
+              "source": 0.0999,
+              "delta": -0.0168
+            },
+            "strongEdgeShare": {
+              "render": 0.0613,
+              "source": 0.0732,
+              "delta": -0.0119
+            }
+          }
+        },
+        {
+          "label": "Masthead ascender and title pocket",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5485,
+              "source": 0.5513,
+              "delta": -0.0028
+            },
+            "meanSaturation": {
+              "render": 0.1185,
+              "source": 0.0568,
+              "delta": 0.0617
+            },
+            "strongEdgeShare": {
+              "render": 0.0761,
+              "source": 0.0835,
+              "delta": -0.0074
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -69,3 +69,64 @@ export function evaluateBatch(batch) {
   const accepted = results.filter((result) => restricted ? result.accepted : result.passed).length;
   return { requested: batch.requested, reviewed: results.length, accepted, passed: accepted === batch.requested, results };
 }
+
+function distribution(values) {
+  const ordered = [...values].sort((a, b) => a - b);
+  const middle = Math.floor(ordered.length / 2);
+  const median = ordered.length % 2 ? ordered[middle] : (ordered[middle - 1] + ordered[middle]) / 2;
+  return { minimum: ordered[0], median, maximum: ordered.at(-1) };
+}
+
+export function compareBlindReviews(record) {
+  const { anchor, groups } = record ?? {};
+  if (!text(anchor) || !Array.isArray(groups) || !groups.length) {
+    throw new Error('Name an anchor candidate and provide at least one matched review group.');
+  }
+
+  const reviewers = new Set();
+  const candidates = new Map();
+  let references;
+  for (const group of groups) {
+    if (!Array.isArray(group) || group.length < 2) throw new Error('Each group needs the anchor and at least one contender.');
+    const reviews = group.map(evaluate);
+    const reviewer = reviews[0].reviewer;
+    if (reviewers.has(reviewer) || reviews.some((review) => review.reviewer !== reviewer)) {
+      throw new Error('Use one distinct reviewer per group.');
+    }
+    if (new Set(reviews.map((review) => review.candidate)).size !== reviews.length) {
+      throw new Error('Use each candidate at most once per group.');
+    }
+    const baseline = reviews.find((review) => review.candidate === anchor);
+    if (!baseline) throw new Error('Every group must include the named anchor.');
+
+    references ??= baseline.references;
+    if (reviews.some((review) => review.references.length !== references.length ||
+        review.references.some((reference, index) => reference !== references[index]))) {
+      throw new Error('Use the same reference list in the same order for every review.');
+    }
+    reviewers.add(reviewer);
+
+    for (const review of reviews) {
+      if (review === baseline) continue;
+      if (!candidates.has(review.candidate)) candidates.set(review.candidate, []);
+      candidates.get(review.candidate).push({ reviewer, anchorStyle: baseline.score.style, ...review.score });
+    }
+  }
+
+  const comparisons = Array.from(candidates, ([candidate, evidence]) => {
+    const deltas = evidence.map(({ style, anchorStyle }) => style - anchorStyle);
+    return {
+      candidate,
+      reviewed: evidence.length,
+      wins: deltas.filter((delta) => delta > 0).length,
+      ties: deltas.filter((delta) => delta === 0).length,
+      losses: deltas.filter((delta) => delta < 0).length,
+      style: distribution(evidence.map(({ style }) => style)),
+      pairedStyleDifference: distribution(deltas),
+      quality: distribution(evidence.map(({ quality }) => quality)),
+      type: distribution(evidence.map(({ type }) => type)),
+      evidence,
+    };
+  });
+  return { anchor, references, reviewers: [...reviewers], comparisons };
+}

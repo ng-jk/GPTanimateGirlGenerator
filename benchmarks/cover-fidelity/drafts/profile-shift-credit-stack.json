@@ -1,0 +1,40 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 940,
+    "height": 1673
+  },
+  "brief": "Reposition the original left-hand volume disk and creator credits on the original Gateward Comics cover.",
+  "focal": "The face stays primary and the badge and stacked credits fill the bare paper beside the near sleeve.",
+  "decisions": {
+    "moment": "Preserve the cover's adult courier in exactly the existing posture, expression and location.",
+    "values": "Print subdued black on white, with a pale numeral and a narrow pale ring around the emerald disk.",
+    "light": "Preserve all existing light and paint on the figure. The reprinted text uses opaque even ink.",
+    "space": "Erase the old disk and credits on the left. Move the original numeral 4 disk to center x 12 percent and y 43.3 percent. Place both credit tiers from y 49.5 through 63.5 percent within the left quarter. Ensure no part touches the blonde hair or near sleeve.",
+    "color": "Keep the original green, pale ring and white numeral. Use black for both roles, hairline rules and names.",
+    "material": "Cleanly remove previous glyphs to white and reprint laser-sharp ink, with barely visible paper texture.",
+    "finish": "Keep the small role labels 原作 and 漫画 centered over a thin rule and their bolder names 城門企画 and 御影ハル. Preserve the top title and bottom imprint."
+  },
+  "references": [
+    {
+      "id": "art",
+      "file": "../reference-inputs/profile-teal-planes-target.png",
+      "role": "target",
+      "use": "The complete original artwork, including all original lettering. Reprint only the left badge and creator credits in the stated area."
+    },
+    {
+      "id": "layout-proof",
+      "file": "../reference-inputs/profile-lower-credit-proof.png",
+      "role": "layout",
+      "use": "Use the position and size of the disk, two labels, rules and names along the left edge. The white in this schematic marks no changes to image 1. Keep the original cover's lettering style and all artwork."
+    }
+  ],
+  "change": [
+    "Lower the left emerald 4 disk and its two creator tiers into the specified positions on the same paper.",
+    "Remove all traces of the old badge and creator credits. Re-use their exact wording and the two thin rules."
+  ],
+  "preserve": [
+    "Existing framing, masthead, title accents, lower imprint, full illustration and figure silhouette.",
+    "Ink style and lettering weight of the original issue number and the original creator names."
+  ]
+}
