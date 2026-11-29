@@ -482,6 +482,14 @@ The direct book edit won 95 to 90 and 94 to 89. It kept the original book's pale
 
 The revised ten-cover source-edit selection uses the lower independent score for each of the two replacements. It averages 95.0 for style, with a range of 93–98. The variant that led the first blade comparison scored 98 there and 95 on recheck. No cover reached 100. The ledger now contains 458 renders and 595 blind rechecks. [Updated ten-cover selection](prop-refinement-reviews.json)
 
+## Matching the neighboring paint on four props
+
+Each original cover received two GPT Image edits with the same small design change. The longer prompt added instructions to carry local line weight, reflected light and edge transitions into the changed shape. All eight renders held 954 × 1649, within 0.13% of their source proportions, with no detected full-length edge strips. In the aligned image checks, 3.47% to 7.85% of sampled pixels outside the named edit areas changed above the color threshold. [Exact prompts](prop-paint-continuity-experiments.json) · [Trim and aligned difference measurements](prop-paint-continuity-measurements.json)
+
+All eight variants beat their respective previous covers in both blind comparisons. The refreshed set uses the shorter clasp prompt, which scored 96 twice, and the longer prompts for the cord knot, glow and blossom. Those scored 96–97, 97 twice and 97 twice, respectively. Reviewers verified the new lobe, extra cord loop, enclosed crescent and folded petal, and cited remaining differences in highlight brightness, contour weight and local sheen. Each condition had one render. [Blind comparisons](prop-paint-continuity-paired.json)
+
+The ten source-edited covers average 96.2 for style, with a range of 94–98, after using the lower observed score for each replacement. Finished illustration scores range from 95 to 99 and printed-volume recognition from 98 to 100. The 100/100 style gate accepts zero. The ledger contains 466 renders and 611 blind rechecks. [Updated ten-cover selection](prop-paint-continuity-reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
