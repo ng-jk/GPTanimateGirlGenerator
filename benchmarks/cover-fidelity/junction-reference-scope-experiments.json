@@ -1,0 +1,156 @@
+{
+  "method": "Across two structural edits, hold wording and the original generated cover fixed. Replace only the second image, using either a local source crop or its complete source cover with identical instructions that limit its contribution to the named junction. Follow up on one material surface recommended in the initial reviews for each cover.",
+  "origin": "generated-retouch",
+  "lanes": {
+    "rings": {
+      "reference": "ref-17",
+      "anchor": "rings-portrait-contact-opaque-orb.png",
+      "draft": "drafts/rings-junction-scope.json",
+      "matrix": "drafts/rings-junction-scope-matrix.json",
+      "reviewRegions": "regions/rings-junction-scope.json",
+      "editRegions": [
+        [
+          0.014,
+          0.638,
+          0.77,
+          0.362
+        ]
+      ],
+      "crop": {
+        "attachment": "rings-junction-scope-local-reference.png",
+        "sourceBox": [
+          0,
+          0.652,
+          0.727,
+          0.348
+        ]
+      },
+      "whole": "ref-17.png",
+      "matrixBaseline": "local",
+      "conditions": [
+        {
+          "candidate": "rings-junction-scope-local.png",
+          "condition": "local",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": []
+          },
+          "attachments": [
+            "rings-portrait-contact-opaque-orb.png",
+            "rings-junction-scope-local-reference.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nDistinguish Rings’ two returning legs at the short hem without changing the original gesture.\n\nChange only these elements:\n- Keep the current original adult pose, with the two bent legs returning upward on opposite sides of the body. Redraw the crowded lower overlaps just below the red uniform hem so that each thigh reads as a separate painted volume. Bring the near knee a little inward, hold the farther leg along the left edge, and open only a small tapered white break where both forms approach one another below the hem. Keep both existing boots and exactly their direction and their points of attachment. Do not create an additional leg or glove.\n- Give each stocking a short dark red ornamental cuff at its top edge, echoing the original jacket piping. Keep the thighs covered in the existing indigo material. Add one small muted ochre clasp on each red edge, partly turned with the fold, over a dark contact. Make the cuffs and clasps different in foreshortening. Paint the broad forward thigh as charcoal navy with one firm angular violet-gray transition and a brief cool blue reflected edge. Keep the lower original chain course and the exposed paper beside the lettering.\n\nPreserve these elements:\n- Keep the complete printed adult-character cover. Preserve the exact face, bright orb, blue hair, both gloves and arms, expression, cape and torso, original badge, credits and outline of the page. Keep the exact 106:183 full-bleed cover and return the entire page.\n\nImage inputs in attachment order:\nImage 1 (target): Edit the complete original generated cover.\nImage 2 (finish): Use this reference only to see where the bottom hem and the two legs separate and where opaque plum and gray-blue cloth planes turn. Preserve the generated character, outfit identity, pose, all lettering, props and trim from Image 1.\n\nKeep the image free of additional letters, borders, unrequested redesigns."
+        },
+        {
+          "candidate": "rings-junction-scope-whole.png",
+          "condition": "whole",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": [
+              "junction"
+            ]
+          },
+          "attachments": [
+            "rings-portrait-contact-opaque-orb.png",
+            "ref-17.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nDistinguish Rings’ two returning legs at the short hem without changing the original gesture.\n\nChange only these elements:\n- Keep the current original adult pose, with the two bent legs returning upward on opposite sides of the body. Redraw the crowded lower overlaps just below the red uniform hem so that each thigh reads as a separate painted volume. Bring the near knee a little inward, hold the farther leg along the left edge, and open only a small tapered white break where both forms approach one another below the hem. Keep both existing boots and exactly their direction and their points of attachment. Do not create an additional leg or glove.\n- Give each stocking a short dark red ornamental cuff at its top edge, echoing the original jacket piping. Keep the thighs covered in the existing indigo material. Add one small muted ochre clasp on each red edge, partly turned with the fold, over a dark contact. Make the cuffs and clasps different in foreshortening. Paint the broad forward thigh as charcoal navy with one firm angular violet-gray transition and a brief cool blue reflected edge. Keep the lower original chain course and the exposed paper beside the lettering.\n\nPreserve these elements:\n- Keep the complete printed adult-character cover. Preserve the exact face, bright orb, blue hair, both gloves and arms, expression, cape and torso, original badge, credits and outline of the page. Keep the exact 106:183 full-bleed cover and return the entire page.\n\nImage inputs in attachment order:\nImage 1 (target): Edit the complete original generated cover.\nImage 2 (finish): Use this reference only to see where the bottom hem and the two legs separate and where opaque plum and gray-blue cloth planes turn. Preserve the generated character, outfit identity, pose, all lettering, props and trim from Image 1.\n\nKeep the image free of additional letters, borders, unrequested redesigns."
+        },
+        {
+          "candidate": "rings-junction-scope-glove-planes.png",
+          "condition": "reviewer-directed material repair",
+          "draft": "drafts/rings-junction-scope-glove-planes.json",
+          "attachments": [
+            "rings-junction-scope-local.png"
+          ],
+          "editRegions": [
+            [
+              0.132,
+              0.046,
+              0.3,
+              0.3
+            ]
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nGive Rings’ raised upper-left glove simpler broad blue-white painted planes.\n\nChange only these elements:\n- Repaint only the white front palm and fingers of the single raised glove at the upper left. Leave the exact original finger count, lengths, bent joints, silhouette, gesture and opening between fingers unchanged. Merge the separate lavender creases and fine shading into one broad pale ivory palm and one muted sky-blue plane that turns along the side under the little finger. Keep one small flat lavender contact at the thumb base and two short tapered marks where the fingers turn.\n- Let the blue plane narrow and connect naturally to the existing white wrist taper. Use a short soft transition on the rounded palm away from those creases. Keep the bright red cuff, original orb and masthead overlap, and the precise black ink and paper showing between fingers.\n\nPreserve these elements:\n- Preserve the complete exact full-bleed 106:183 printed cover and everything outside the selected paint surface. Return the entire original cover.\n\nImage inputs in attachment order:\nImage 1 (target): Edit the complete original generated cover.\n\nKeep the image free of borders, extra lettering, regular dark linework across every joint, glossy purple finger bands, new accessories."
+        }
+      ]
+    },
+    "blade": {
+      "reference": "ref-19",
+      "anchor": "blade-occlusion-crop-backing.png",
+      "draft": "drafts/blade-junction-scope.json",
+      "matrix": "drafts/blade-junction-scope-matrix.json",
+      "reviewRegions": "regions/blade-junction-scope.json",
+      "editRegions": [
+        [
+          0.541,
+          0.388,
+          0.459,
+          0.571
+        ]
+      ],
+      "crop": {
+        "attachment": "blade-junction-scope-local-reference.png",
+        "sourceBox": [
+          0.375,
+          0.343,
+          0.625,
+          0.585
+        ]
+      },
+      "whole": "ref-19.png",
+      "matrixBaseline": "local",
+      "conditions": [
+        {
+          "candidate": "blade-junction-scope-local.png",
+          "condition": "local",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": []
+          },
+          "attachments": [
+            "blade-occlusion-crop-backing.png",
+            "blade-junction-scope-local-reference.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nClarify the two blade diagonals and the backing plane on the original Steel Warden cover.\n\nChange only these elements:\n- Make the rear straight sword read as a separate rising diagonal from just behind the existing crossing toward the right trim. Keep it straight and narrow, a pale ivory silver plane with a narrow blue shadow facet. Preserve exactly the forward curved blade and its crisp dark core, which occludes the straight sword. Establish a short white triangular opening next to the straight rear blade, only in the middle-right space above the existing right armor plate. Stop the opening before the outer edge; the armor stays connected down to the lower-right trim.\n- Give the armor behind the two blades a distinct outer-facing blue-gray plane and a short stepped pale edge facing the opening. Keep the existing plate construction. Below the crossing and still just behind the pale foreground plate, add a restrained warm ochre band visible at the right trim, with one cool cobalt contact below it. It is a small bounded reflection on the backing plane. Preserve the existing gold bracket closer to center and every edge of the foreground sword. The pale rear sword, opening, silver armor and gold reflection read as four separate values.\n\nPreserve these elements:\n- Keep the exact original adult figure, face, hair, both arms, grip, curved blade, center gold brackets, cyan inset and all current letters and editorial marks. Keep the entire full-bleed 106:183 original cover without a border.\n\nImage inputs in attachment order:\nImage 1 (target): Edit the complete original generated cover.\nImage 2 (finish): Use this reference only to understand the crossing order, white opening, blue armor value groups and warm reflection at the right trim. First image determines the original character, sword shapes outside the rear edge, all type and all other layout.\n\nKeep the image free of additional letters, borders, unrequested redesigns."
+        },
+        {
+          "candidate": "blade-junction-scope-whole.png",
+          "condition": "whole",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": [
+              "junction"
+            ]
+          },
+          "attachments": [
+            "blade-occlusion-crop-backing.png",
+            "ref-19.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nClarify the two blade diagonals and the backing plane on the original Steel Warden cover.\n\nChange only these elements:\n- Make the rear straight sword read as a separate rising diagonal from just behind the existing crossing toward the right trim. Keep it straight and narrow, a pale ivory silver plane with a narrow blue shadow facet. Preserve exactly the forward curved blade and its crisp dark core, which occludes the straight sword. Establish a short white triangular opening next to the straight rear blade, only in the middle-right space above the existing right armor plate. Stop the opening before the outer edge; the armor stays connected down to the lower-right trim.\n- Give the armor behind the two blades a distinct outer-facing blue-gray plane and a short stepped pale edge facing the opening. Keep the existing plate construction. Below the crossing and still just behind the pale foreground plate, add a restrained warm ochre band visible at the right trim, with one cool cobalt contact below it. It is a small bounded reflection on the backing plane. Preserve the existing gold bracket closer to center and every edge of the foreground sword. The pale rear sword, opening, silver armor and gold reflection read as four separate values.\n\nPreserve these elements:\n- Keep the exact original adult figure, face, hair, both arms, grip, curved blade, center gold brackets, cyan inset and all current letters and editorial marks. Keep the entire full-bleed 106:183 original cover without a border.\n\nImage inputs in attachment order:\nImage 1 (target): Edit the complete original generated cover.\nImage 2 (finish): Use this reference only to understand the crossing order, white opening, blue armor value groups and warm reflection at the right trim. First image determines the original character, sword shapes outside the rear edge, all type and all other layout.\n\nKeep the image free of additional letters, borders, unrequested redesigns."
+        },
+        {
+          "candidate": "blade-junction-scope-steel-glints.png",
+          "condition": "reviewer-directed material repair",
+          "draft": "drafts/blade-junction-scope-steel-glints.json",
+          "attachments": [
+            "blade-junction-scope-whole.png"
+          ],
+          "editRegions": [
+            [
+              0.083,
+              0.333,
+              0.914,
+              0.421
+            ]
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nPaint controlled broken white reflection patches on Steel Warden’s existing curved foreground blade.\n\nChange only these elements:\n- Keep exactly the sweeping curved foreground blade and its separate rear straight sword and opening. On the existing pale cutting face of the curved blade only, retain a broad white steel plane and a thin dark core. Interrupt the long uniform pale halo with two unequal cool blue-gray paint returns. One sits beside the crossing where the blade passes in front, and one is shorter as the curved steel approaches the right trim.\n- Let the pale reflection reappear as two narrow irregular white glints attached to the actual curved bevel, with a darker blue corner on the side closest to the steel ridge. Use a firm edge near the bevel and a short softened turn into pale steel. Leave no brush streak outside the blade. Keep both blade outlines, the exact rear blade shape and all adjacent armor paint, gold, paper and print unchanged.\n\nPreserve these elements:\n- Preserve the complete exact full-bleed 106:183 printed cover and everything outside the selected paint surface. Return the entire original cover.\n\nImage inputs in attachment order:\nImage 1 (target): Edit the complete original generated cover.\n\nKeep the image free of borders, extra lettering, repeated white lines, new blade marks or text, polished blue gradient from end to end."
+        }
+      ]
+    }
+  }
+}

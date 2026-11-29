@@ -819,6 +819,16 @@ Profile Runner's combined and two-pass versions split their direct comparison at
 
 Action enters the selection at style 79 on its lower blind score. Profile Runner enters at 81. The two changes offset each other in the archive and the ten-cover average stays at 82.1. Zero covers meet the 100/100 threshold. The ledger contains 684 completed covers and 1,171 blind rechecks. [Ten-cover selection](reviews.json) · [Full ledger](trials.json)
 
+## Comparing local and full-cover references for overlapping shapes
+
+Rings and Steel Warden each used the same edit prompt and starting cover with two alternatives for the second input. One was a crop of the target junction and the other was the complete source cover. The toolkit verified that the compiled prompt stayed identical when the attachment changed. Each condition used one render. [Exact prompts and crop recipes](junction-reference-scope-experiments.json)
+
+Rings' cropped reference led the full-cover reference at 83 to 81 and 81 to 80. It also led the selected cover in all four shared comparisons. The shorter angular bands and muted gold buckles improved leg separation. Its finish scores were 94, 89, 92 and 89. Simplifying the raised glove led the selected cover at 80 to 75 in both shared reviews. Reviewers saw stronger blue-white grouping and a mismatch with the other glove, with finish scores of 90 and 87. [Blind comparisons](junction-reference-scope-paired.json)
+
+Steel Warden's crop and full reference split at 81 to 82 and 80 to 79. The full reference produced a clearer rear blade in the first review and changed 7.50% of sampled pixels outside the edit window, compared with 5.13% for the crop. The foreground steel follow-up broke the continuous reflection, earning 79 and 82 for style and 90 and 91 for finish. The selected cover scored 81 and 83 in those groups, with a better white opening around the rear blade. All six covers stayed within 0.07% of the reference aspect ratio. [Blind comparisons](junction-reference-scope-paired.json) · [Frame and drift measurements](junction-reference-scope-measurements.json)
+
+The shortlist average remains 82.1, with zero covers at 100. The ledger contains 690 completed covers and 1,189 blind rechecks. [Ten-cover selection](reviews.json) · [Full ledger](trials.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

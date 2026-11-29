@@ -1,0 +1,927 @@
+{
+  "method": "Measure the full-cover aspect ratio, edit drift, and light and color distributions in the selected junctions.",
+  "lanes": {
+    "rings": {
+      "reference": "ref-17",
+      "sourceSha256": "e67fbdd649b3ca829b14580a34972cb00696481eacf078932e6ed2423ba4bb6b",
+      "anchor": "rings-portrait-contact-opaque-orb.png",
+      "anchorSha256": "6ae7993ac4255d35d43bea8dc94f32c0402d50ed86933b29b9d010390fe3f71b",
+      "reviewRegions": [
+        {
+          "label": "Uniform hem and separate leg overlaps",
+          "reference": [
+            0,
+            0.652,
+            0.727,
+            0.348
+          ],
+          "candidate": [
+            0.003,
+            0.638,
+            0.845,
+            0.362
+          ]
+        },
+        {
+          "label": "Boot routes and chain opening",
+          "reference": [
+            0,
+            0.66,
+            1,
+            0.34
+          ],
+          "candidate": [
+            0,
+            0.603,
+            1,
+            0.397
+          ]
+        },
+        {
+          "label": "Lower-right credits and imprint",
+          "reference": [
+            0.552,
+            0.683,
+            0.448,
+            0.317
+          ],
+          "candidate": [
+            0.556,
+            0.71,
+            0.444,
+            0.29
+          ]
+        },
+        {
+          "label": "Crown, orb and gloves",
+          "reference": [
+            0,
+            0,
+            1,
+            0.565
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.583
+          ]
+        }
+      ],
+      "sourceRegions": {
+        "Uniform hem and separate leg overlaps": {
+          "nearWhiteShare": 0.1318,
+          "meanLuma": 0.3776,
+          "meanBlueMinusRed": -0.0029,
+          "meanSaturation": 0.3132,
+          "p10": 0.1569,
+          "p50": 0.2471,
+          "p90": 0.9804
+        },
+        "Boot routes and chain opening": {
+          "nearWhiteShare": 0.235,
+          "meanLuma": 0.4782,
+          "meanBlueMinusRed": 0.0089,
+          "meanSaturation": 0.2503,
+          "p10": 0.1608,
+          "p50": 0.3137,
+          "p90": 1
+        },
+        "Lower-right credits and imprint": {
+          "nearWhiteShare": 0.4296,
+          "meanLuma": 0.6483,
+          "meanBlueMinusRed": 0.0467,
+          "meanSaturation": 0.1443,
+          "p10": 0.1569,
+          "p50": 0.7647,
+          "p90": 1
+        },
+        "Crown, orb and gloves": {
+          "nearWhiteShare": 0.2975,
+          "meanLuma": 0.6281,
+          "meanBlueMinusRed": 0.0368,
+          "meanSaturation": 0.2088,
+          "p10": 0.0745,
+          "p50": 0.7098,
+          "p90": 1
+        }
+      },
+      "targetRegions": {
+        "Uniform hem and separate leg overlaps": {
+          "nearWhiteShare": 0.3024,
+          "meanLuma": 0.4711,
+          "meanBlueMinusRed": 0.0328,
+          "meanSaturation": 0.2865,
+          "p10": 0.1412,
+          "p50": 0.2784,
+          "p90": 0.9961
+        },
+        "Boot routes and chain opening": {
+          "nearWhiteShare": 0.3395,
+          "meanLuma": 0.5075,
+          "meanBlueMinusRed": 0.0301,
+          "meanSaturation": 0.2642,
+          "p10": 0.1451,
+          "p50": 0.298,
+          "p90": 0.9961
+        },
+        "Lower-right credits and imprint": {
+          "nearWhiteShare": 0.6523,
+          "meanLuma": 0.7546,
+          "meanBlueMinusRed": 0.0222,
+          "meanSaturation": 0.0912,
+          "p10": 0.1961,
+          "p50": 0.9922,
+          "p90": 0.9961
+        },
+        "Crown, orb and gloves": {
+          "nearWhiteShare": 0.2881,
+          "meanLuma": 0.5761,
+          "meanBlueMinusRed": 0.0287,
+          "meanSaturation": 0.2718,
+          "p10": 0.0627,
+          "p50": 0.5922,
+          "p90": 0.9961
+        }
+      },
+      "crop": {
+        "attachment": "rings-junction-scope-local-reference.png",
+        "sourceBox": [
+          0,
+          0.652,
+          0.727,
+          0.348
+        ],
+        "sha256": "35620272d37a5718d093de97723a0020afb5ec191a5bbfdcaaf5e06f6e067a42"
+      },
+      "frames": [
+        {
+          "candidate": "rings-junction-scope-local.png",
+          "condition": "local",
+          "attachments": [
+            "rings-portrait-contact-opaque-orb.png",
+            "rings-junction-scope-local-reference.png"
+          ],
+          "sha256": "76bec709e9592d6db72e5a833af641a5385553791d509c6d5f2110cfe25c6bb3",
+          "inputSha256": "6ae7993ac4255d35d43bea8dc94f32c0402d50ed86933b29b9d010390fe3f71b",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "Uniform hem and separate leg overlaps": {
+              "nearWhiteShare": 0.299,
+              "meanLuma": 0.4644,
+              "meanBlueMinusRed": 0.0235,
+              "meanSaturation": 0.2944,
+              "p10": 0.1412,
+              "p50": 0.2667,
+              "p90": 0.9961
+            },
+            "Boot routes and chain opening": {
+              "nearWhiteShare": 0.3374,
+              "meanLuma": 0.5023,
+              "meanBlueMinusRed": 0.0223,
+              "meanSaturation": 0.2693,
+              "p10": 0.1412,
+              "p50": 0.2863,
+              "p90": 0.9961
+            },
+            "Lower-right credits and imprint": {
+              "nearWhiteShare": 0.6528,
+              "meanLuma": 0.7537,
+              "meanBlueMinusRed": 0.0198,
+              "meanSaturation": 0.0904,
+              "p10": 0.1961,
+              "p50": 0.9922,
+              "p90": 0.9961
+            },
+            "Crown, orb and gloves": {
+              "nearWhiteShare": 0.2886,
+              "meanLuma": 0.5768,
+              "meanBlueMinusRed": 0.0294,
+              "meanSaturation": 0.2708,
+              "p10": 0.0627,
+              "p50": 0.5922,
+              "p90": 0.9961
+            }
+          },
+          "editRegions": [
+            [
+              0.014,
+              0.638,
+              0.77,
+              0.362
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 66352,
+              "meanChannelDelta": 0.0469,
+              "changedShare": 0.1902
+            },
+            "outside": {
+              "pixels": 170448,
+              "meanChannelDelta": 0.012,
+              "changedShare": 0.0211
+            }
+          }
+        },
+        {
+          "candidate": "rings-junction-scope-whole.png",
+          "condition": "whole",
+          "attachments": [
+            "rings-portrait-contact-opaque-orb.png",
+            "ref-17.png"
+          ],
+          "sha256": "7c4a749c6734e34ee862b29edd0399c81dc4771c4273b9ca25f22562e5469a33",
+          "inputSha256": "6ae7993ac4255d35d43bea8dc94f32c0402d50ed86933b29b9d010390fe3f71b",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "Uniform hem and separate leg overlaps": {
+              "nearWhiteShare": 0.2928,
+              "meanLuma": 0.4566,
+              "meanBlueMinusRed": 0.033,
+              "meanSaturation": 0.3075,
+              "p10": 0.1333,
+              "p50": 0.2588,
+              "p90": 0.9961
+            },
+            "Boot routes and chain opening": {
+              "nearWhiteShare": 0.3317,
+              "meanLuma": 0.4964,
+              "meanBlueMinusRed": 0.0301,
+              "meanSaturation": 0.2802,
+              "p10": 0.1373,
+              "p50": 0.2784,
+              "p90": 0.9961
+            },
+            "Lower-right credits and imprint": {
+              "nearWhiteShare": 0.6552,
+              "meanLuma": 0.7545,
+              "meanBlueMinusRed": 0.0212,
+              "meanSaturation": 0.0911,
+              "p10": 0.1922,
+              "p50": 0.9922,
+              "p90": 0.9961
+            },
+            "Crown, orb and gloves": {
+              "nearWhiteShare": 0.289,
+              "meanLuma": 0.5778,
+              "meanBlueMinusRed": 0.029,
+              "meanSaturation": 0.2683,
+              "p10": 0.0667,
+              "p50": 0.5922,
+              "p90": 0.9961
+            }
+          },
+          "editRegions": [
+            [
+              0.014,
+              0.638,
+              0.77,
+              0.362
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 66352,
+              "meanChannelDelta": 0.0486,
+              "changedShare": 0.2015
+            },
+            "outside": {
+              "pixels": 170448,
+              "meanChannelDelta": 0.0127,
+              "changedShare": 0.0246
+            }
+          }
+        },
+        {
+          "candidate": "rings-junction-scope-glove-planes.png",
+          "condition": "reviewer-directed material repair",
+          "attachments": [
+            "rings-junction-scope-local.png"
+          ],
+          "sha256": "5f5110fdd84d0428e904ae76b1ab2d1ce1de476548110479b0a3ba9b587ffff4",
+          "inputSha256": "76bec709e9592d6db72e5a833af641a5385553791d509c6d5f2110cfe25c6bb3",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "Uniform hem and separate leg overlaps": {
+              "nearWhiteShare": 0.2989,
+              "meanLuma": 0.4649,
+              "meanBlueMinusRed": 0.0232,
+              "meanSaturation": 0.2969,
+              "p10": 0.1412,
+              "p50": 0.2667,
+              "p90": 0.9961
+            },
+            "Boot routes and chain opening": {
+              "nearWhiteShare": 0.3371,
+              "meanLuma": 0.5027,
+              "meanBlueMinusRed": 0.022,
+              "meanSaturation": 0.2714,
+              "p10": 0.1451,
+              "p50": 0.2902,
+              "p90": 0.9961
+            },
+            "Lower-right credits and imprint": {
+              "nearWhiteShare": 0.6534,
+              "meanLuma": 0.7541,
+              "meanBlueMinusRed": 0.0202,
+              "meanSaturation": 0.0906,
+              "p10": 0.1961,
+              "p50": 0.9922,
+              "p90": 0.9961
+            },
+            "Crown, orb and gloves": {
+              "nearWhiteShare": 0.285,
+              "meanLuma": 0.5804,
+              "meanBlueMinusRed": 0.0296,
+              "meanSaturation": 0.2705,
+              "p10": 0.0627,
+              "p50": 0.6078,
+              "p90": 0.9961
+            }
+          },
+          "editRegions": [
+            [
+              0.132,
+              0.046,
+              0.3,
+              0.3
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 21616,
+              "meanChannelDelta": 0.0365,
+              "changedShare": 0.2036
+            },
+            "outside": {
+              "pixels": 215184,
+              "meanChannelDelta": 0.008,
+              "changedShare": 0.0053
+            }
+          }
+        }
+      ]
+    },
+    "blade": {
+      "reference": "ref-19",
+      "sourceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+      "anchor": "blade-occlusion-crop-backing.png",
+      "anchorSha256": "7af6d54ec26ca45f65accf1e474d58ce1270fb589ebd4e54042315678ca3add4",
+      "reviewRegions": [
+        {
+          "label": "Rear diagonal and paper opening",
+          "reference": [
+            0.43,
+            0.352,
+            0.57,
+            0.398
+          ],
+          "candidate": [
+            0.489,
+            0.359,
+            0.511,
+            0.422
+          ]
+        },
+        {
+          "label": "Warm reflection and lower right armor",
+          "reference": [
+            0.606,
+            0.613,
+            0.394,
+            0.387
+          ],
+          "candidate": [
+            0.59,
+            0.609,
+            0.41,
+            0.391
+          ]
+        },
+        {
+          "label": "Foreground blade and on-art credits",
+          "reference": [
+            0.006,
+            0.321,
+            0.953,
+            0.454
+          ],
+          "candidate": [
+            0.004,
+            0.321,
+            0.986,
+            0.456
+          ]
+        },
+        {
+          "label": "Face and top hierarchy",
+          "reference": [
+            0.002,
+            0,
+            0.998,
+            0.43
+          ],
+          "candidate": [
+            0.002,
+            0,
+            0.998,
+            0.452
+          ]
+        }
+      ],
+      "sourceRegions": {
+        "Rear diagonal and paper opening": {
+          "nearWhiteShare": 0.2474,
+          "meanLuma": 0.6371,
+          "meanBlueMinusRed": 0.0619,
+          "meanSaturation": 0.2601,
+          "p10": 0.1686,
+          "p50": 0.7216,
+          "p90": 1
+        },
+        "Warm reflection and lower right armor": {
+          "nearWhiteShare": 0.32,
+          "meanLuma": 0.7256,
+          "meanBlueMinusRed": 0.0622,
+          "meanSaturation": 0.1981,
+          "p10": 0.3373,
+          "p50": 0.7529,
+          "p90": 1
+        },
+        "Foreground blade and on-art credits": {
+          "nearWhiteShare": 0.1741,
+          "meanLuma": 0.5937,
+          "meanBlueMinusRed": 0.0115,
+          "meanSaturation": 0.3208,
+          "p10": 0.1725,
+          "p50": 0.6078,
+          "p90": 1
+        },
+        "Face and top hierarchy": {
+          "nearWhiteShare": 0.1777,
+          "meanLuma": 0.5767,
+          "meanBlueMinusRed": -0.0453,
+          "meanSaturation": 0.2991,
+          "p10": 0.098,
+          "p50": 0.6431,
+          "p90": 1
+        }
+      },
+      "targetRegions": {
+        "Rear diagonal and paper opening": {
+          "nearWhiteShare": 0.1333,
+          "meanLuma": 0.6561,
+          "meanBlueMinusRed": 0.1559,
+          "meanSaturation": 0.3378,
+          "p10": 0.2353,
+          "p50": 0.7647,
+          "p90": 0.9725
+        },
+        "Warm reflection and lower right armor": {
+          "nearWhiteShare": 0.0641,
+          "meanLuma": 0.7666,
+          "meanBlueMinusRed": 0.231,
+          "meanSaturation": 0.2671,
+          "p10": 0.6471,
+          "p50": 0.7882,
+          "p90": 0.9216
+        },
+        "Foreground blade and on-art credits": {
+          "nearWhiteShare": 0.107,
+          "meanLuma": 0.6146,
+          "meanBlueMinusRed": 0.1121,
+          "meanSaturation": 0.3685,
+          "p10": 0.2078,
+          "p50": 0.698,
+          "p90": 0.9569
+        },
+        "Face and top hierarchy": {
+          "nearWhiteShare": 0.1028,
+          "meanLuma": 0.584,
+          "meanBlueMinusRed": -0.0145,
+          "meanSaturation": 0.346,
+          "p10": 0.1255,
+          "p50": 0.6588,
+          "p90": 0.9569
+        }
+      },
+      "crop": {
+        "attachment": "blade-junction-scope-local-reference.png",
+        "sourceBox": [
+          0.375,
+          0.343,
+          0.625,
+          0.585
+        ],
+        "sha256": "3e6aeb5d018e0c13ef124ff1e69e9b0fd738105ad684f3254ba16c635e7c2fe9"
+      },
+      "frames": [
+        {
+          "candidate": "blade-junction-scope-local.png",
+          "condition": "local",
+          "attachments": [
+            "blade-occlusion-crop-backing.png",
+            "blade-junction-scope-local-reference.png"
+          ],
+          "sha256": "db66a34efb84ceeb8dc37ff43b92d9290e642bee5e17a14cc748881b38796fb1",
+          "inputSha256": "7af6d54ec26ca45f65accf1e474d58ce1270fb589ebd4e54042315678ca3add4",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "Rear diagonal and paper opening": {
+              "nearWhiteShare": 0.0759,
+              "meanLuma": 0.6016,
+              "meanBlueMinusRed": 0.1646,
+              "meanSaturation": 0.3844,
+              "p10": 0.2078,
+              "p50": 0.651,
+              "p90": 0.9333
+            },
+            "Warm reflection and lower right armor": {
+              "nearWhiteShare": 0.0529,
+              "meanLuma": 0.7377,
+              "meanBlueMinusRed": 0.2315,
+              "meanSaturation": 0.2877,
+              "p10": 0.5529,
+              "p50": 0.7765,
+              "p90": 0.902
+            },
+            "Foreground blade and on-art credits": {
+              "nearWhiteShare": 0.0825,
+              "meanLuma": 0.589,
+              "meanBlueMinusRed": 0.1122,
+              "meanSaturation": 0.3926,
+              "p10": 0.1882,
+              "p50": 0.6353,
+              "p90": 0.9451
+            },
+            "Face and top hierarchy": {
+              "nearWhiteShare": 0.0989,
+              "meanLuma": 0.5776,
+              "meanBlueMinusRed": -0.0214,
+              "meanSaturation": 0.356,
+              "p10": 0.1294,
+              "p50": 0.651,
+              "p90": 0.949
+            }
+          },
+          "editRegions": [
+            [
+              0.541,
+              0.388,
+              0.459,
+              0.571
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 62220,
+              "meanChannelDelta": 0.0793,
+              "changedShare": 0.2809
+            },
+            "outside": {
+              "pixels": 174580,
+              "meanChannelDelta": 0.0196,
+              "changedShare": 0.0513
+            }
+          }
+        },
+        {
+          "candidate": "blade-junction-scope-whole.png",
+          "condition": "whole",
+          "attachments": [
+            "blade-occlusion-crop-backing.png",
+            "ref-19.png"
+          ],
+          "sha256": "1c9760744b525232931f22a6a6899e751ee1208ebd67821d2ee00e5f137093cb",
+          "inputSha256": "7af6d54ec26ca45f65accf1e474d58ce1270fb589ebd4e54042315678ca3add4",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "Rear diagonal and paper opening": {
+              "nearWhiteShare": 0.0775,
+              "meanLuma": 0.6044,
+              "meanBlueMinusRed": 0.1764,
+              "meanSaturation": 0.3885,
+              "p10": 0.2235,
+              "p50": 0.651,
+              "p90": 0.9294
+            },
+            "Warm reflection and lower right armor": {
+              "nearWhiteShare": 0.0512,
+              "meanLuma": 0.7349,
+              "meanBlueMinusRed": 0.2413,
+              "meanSaturation": 0.2955,
+              "p10": 0.5451,
+              "p50": 0.7686,
+              "p90": 0.898
+            },
+            "Foreground blade and on-art credits": {
+              "nearWhiteShare": 0.0806,
+              "meanLuma": 0.5887,
+              "meanBlueMinusRed": 0.1236,
+              "meanSaturation": 0.3996,
+              "p10": 0.1961,
+              "p50": 0.6314,
+              "p90": 0.9412
+            },
+            "Face and top hierarchy": {
+              "nearWhiteShare": 0.0998,
+              "meanLuma": 0.5789,
+              "meanBlueMinusRed": -0.0102,
+              "meanSaturation": 0.3598,
+              "p10": 0.1216,
+              "p50": 0.651,
+              "p90": 0.9529
+            }
+          },
+          "editRegions": [
+            [
+              0.541,
+              0.388,
+              0.459,
+              0.571
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 62220,
+              "meanChannelDelta": 0.0749,
+              "changedShare": 0.2765
+            },
+            "outside": {
+              "pixels": 174580,
+              "meanChannelDelta": 0.0235,
+              "changedShare": 0.075
+            }
+          }
+        },
+        {
+          "candidate": "blade-junction-scope-steel-glints.png",
+          "condition": "reviewer-directed material repair",
+          "attachments": [
+            "blade-junction-scope-whole.png"
+          ],
+          "sha256": "c6c0a7281ded8b26f87bddb4bf31c2f2f41ec69838a1b16966ba69e40e8d5807",
+          "inputSha256": "1c9760744b525232931f22a6a6899e751ee1208ebd67821d2ee00e5f137093cb",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "Rear diagonal and paper opening": {
+              "nearWhiteShare": 0.0772,
+              "meanLuma": 0.6165,
+              "meanBlueMinusRed": 0.1693,
+              "meanSaturation": 0.3732,
+              "p10": 0.2353,
+              "p50": 0.6588,
+              "p90": 0.9294
+            },
+            "Warm reflection and lower right armor": {
+              "nearWhiteShare": 0.0511,
+              "meanLuma": 0.7453,
+              "meanBlueMinusRed": 0.2259,
+              "meanSaturation": 0.278,
+              "p10": 0.5608,
+              "p50": 0.7843,
+              "p90": 0.9059
+            },
+            "Foreground blade and on-art credits": {
+              "nearWhiteShare": 0.0937,
+              "meanLuma": 0.6005,
+              "meanBlueMinusRed": 0.1168,
+              "meanSaturation": 0.3848,
+              "p10": 0.2078,
+              "p50": 0.6392,
+              "p90": 0.949
+            },
+            "Face and top hierarchy": {
+              "nearWhiteShare": 0.1049,
+              "meanLuma": 0.5891,
+              "meanBlueMinusRed": -0.0072,
+              "meanSaturation": 0.349,
+              "p10": 0.1412,
+              "p50": 0.6588,
+              "p90": 0.9569
+            }
+          },
+          "editRegions": [
+            [
+              0.083,
+              0.333,
+              0.914,
+              0.421
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 91530,
+              "meanChannelDelta": 0.0318,
+              "changedShare": 0.1172
+            },
+            "outside": {
+              "pixels": 145270,
+              "meanChannelDelta": 0.0145,
+              "changedShare": 0.0182
+            }
+          }
+        }
+      ]
+    }
+  }
+}
