@@ -468,6 +468,12 @@ All six results came back at 988 × 1591, 7.34% wider than the starting covers. 
 
 The CLI regenerated both diagrams byte for byte and converted the same recipes to transparent polygon masks at 954 × 1649. The two API manifests use those masks on the first image and request the closest supported output size, 960 × 1648. Those requests compiled and passed local checks. The native render trials used the opaque diagrams as references. Live API mask performance remains untested. [Polygon mask usage](../../skills/gpt-image-prompt-craft/references/draft.md#guide-a-local-api-edit-with-a-mask)
 
+## Ten one-object edits with the original lettering
+
+Each of ten supplied covers served as the only GPT Image attachment. The prompt retained the full page and print treatment and changed one visible object, such as a clasp, book decoration, wrist cuff, flower or ribbon. The new version led each of ten blind comparisons. Style scores ranged from 92 to 98 and averaged 95.0. Illustration scored 92–97 and printed-volume recognition 98–100. The best score was the ribbon study at 98. Its pale bands had slightly more abrupt ends and brighter edges than the adjoining wraps. [Exact prompts](retained-lettering-experiments.json) · [Blind comparisons](retained-lettering-paired.json) · [Ten edit reviews](retained-lettering-reviews.json)
+
+All ten returned within 0.13% of the source aspect ratio. The frame check found no full-length neutral edge bands. In the aligned comparisons, 4.54% to 15.95% of sampled pixels outside the planned object boxes changed above the color threshold. The results are edited versions of the supplied illustrations and carry their original titles and imprint. The 100/100 gate accepts zero in this study. The separately drawn selection remains at 83.5 on average. The full ledger contains 450 renders and 587 blind rechecks. [Framing and drift](retained-lettering-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

@@ -1,0 +1,1065 @@
+{
+  "method": "Aligned source-vs-edit color change is measured inside the requested object rectangle and elsewhere on the page.",
+  "lanes": {
+    "reach": {
+      "reference": "ref-08",
+      "sourceHash": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+      "candidate": "reach-source-object.png",
+      "sha256": "c14fc58d89c3685839f8bd86c0ce765d392c7e12b2ce93e9b4d3094c868f8ce2",
+      "originalSize": {
+        "width": 1060,
+        "height": 1830
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "fromSource": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "alignedChange": {
+        "sample": {
+          "width": 371,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 9594,
+          "meanChannelDelta": 0.0815,
+          "changedShare": 0.3442
+        },
+        "protected": {
+          "pixels": 227846,
+          "meanChannelDelta": 0.0206,
+          "changedShare": 0.0652
+        }
+      },
+      "reviewRegions": [
+        {
+          "label": "Edited object and adjacent paint",
+          "reference": [
+            0.405,
+            0.29,
+            0.33,
+            0.12
+          ],
+          "candidate": [
+            0.405,
+            0.29,
+            0.33,
+            0.12
+          ]
+        },
+        {
+          "label": "Near eye, face ink and cheek plane",
+          "reference": [
+            0.478,
+            0.137,
+            0.259,
+            0.163
+          ],
+          "candidate": [
+            0.478,
+            0.137,
+            0.259,
+            0.163
+          ]
+        },
+        {
+          "label": "Hair crown and grouped lock lighting",
+          "reference": [
+            0.103,
+            0.055,
+            0.491,
+            0.227
+          ],
+          "candidate": [
+            0.103,
+            0.055,
+            0.491,
+            0.227
+          ]
+        }
+      ]
+    },
+    "throne": {
+      "reference": "ref-14",
+      "sourceHash": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+      "candidate": "throne-source-object.png",
+      "sha256": "e40773cfd60d7ce297db71ebb312b2c426a8ab475e3e9692aa4f63fb858d354e",
+      "originalSize": {
+        "width": 1060,
+        "height": 1830
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "fromSource": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "alignedChange": {
+        "sample": {
+          "width": 371,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 7515,
+          "meanChannelDelta": 0.0963,
+          "changedShare": 0.3629
+        },
+        "protected": {
+          "pixels": 229925,
+          "meanChannelDelta": 0.0182,
+          "changedShare": 0.047
+        }
+      },
+      "reviewRegions": [
+        {
+          "label": "Edited object and adjacent paint",
+          "reference": [
+            0.525,
+            0.087,
+            0.119,
+            0.259
+          ],
+          "candidate": [
+            0.525,
+            0.087,
+            0.119,
+            0.259
+          ]
+        },
+        {
+          "label": "Masthead and head overlap",
+          "reference": [
+            0,
+            0,
+            1,
+            0.256
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.256
+          ]
+        },
+        {
+          "label": "Overprinted creator column",
+          "reference": [
+            0.741,
+            0.197,
+            0.259,
+            0.204
+          ],
+          "candidate": [
+            0.741,
+            0.197,
+            0.259,
+            0.204
+          ]
+        }
+      ]
+    },
+    "profile": {
+      "reference": "ref-15",
+      "sourceHash": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+      "candidate": "profile-source-object.png",
+      "sha256": "4ef2e5ec9361ee66286a27dec000a5b267c3c9b0c9ff4561fbe5e7ebd5cd822b",
+      "originalSize": {
+        "width": 1060,
+        "height": 1830
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "fromSource": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "alignedChange": {
+        "sample": {
+          "width": 371,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 6392,
+          "meanChannelDelta": 0.1227,
+          "changedShare": 0.729
+        },
+        "protected": {
+          "pixels": 231048,
+          "meanChannelDelta": 0.0174,
+          "changedShare": 0.0465
+        }
+      },
+      "reviewRegions": [
+        {
+          "label": "Edited object and adjacent paint",
+          "reference": [
+            0.817,
+            0.803,
+            0.183,
+            0.145
+          ],
+          "candidate": [
+            0.817,
+            0.803,
+            0.183,
+            0.145
+          ]
+        },
+        {
+          "label": "Hair, face and black title",
+          "reference": [
+            0,
+            0.034,
+            1,
+            0.413
+          ],
+          "candidate": [
+            0,
+            0.034,
+            1,
+            0.413
+          ]
+        },
+        {
+          "label": "Near stripe and navy sleeve",
+          "reference": [
+            0.242,
+            0.232,
+            0.47,
+            0.562
+          ],
+          "candidate": [
+            0.242,
+            0.232,
+            0.47,
+            0.562
+          ]
+        },
+        {
+          "label": "Far sleeve and book trim",
+          "reference": [
+            0.686,
+            0.403,
+            0.314,
+            0.569
+          ],
+          "candidate": [
+            0.686,
+            0.403,
+            0.314,
+            0.569
+          ]
+        }
+      ]
+    },
+    "blade": {
+      "reference": "ref-19",
+      "sourceHash": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+      "candidate": "blade-source-object.png",
+      "sha256": "6aa4cd1c181b2fae1e2cfcc9daf407d83d6186bc0898f8c6bbce47eed17baff2",
+      "originalSize": {
+        "width": 1060,
+        "height": 1830
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "fromSource": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "alignedChange": {
+        "sample": {
+          "width": 371,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 3286,
+          "meanChannelDelta": 0.0364,
+          "changedShare": 0.1071
+        },
+        "protected": {
+          "pixels": 234154,
+          "meanChannelDelta": 0.026,
+          "changedShare": 0.0912
+        }
+      },
+      "reviewRegions": [
+        {
+          "label": "Edited object and adjacent paint",
+          "reference": [
+            0.604,
+            0.313,
+            0.142,
+            0.096
+          ],
+          "candidate": [
+            0.604,
+            0.313,
+            0.142,
+            0.096
+          ]
+        },
+        {
+          "label": "Lower-left plate junctions",
+          "reference": [
+            0.012,
+            0.608,
+            0.68,
+            0.392
+          ],
+          "candidate": [
+            0.012,
+            0.608,
+            0.68,
+            0.392
+          ]
+        },
+        {
+          "label": "Sword arc and right plate",
+          "reference": [
+            0.285,
+            0.401,
+            0.715,
+            0.572
+          ],
+          "candidate": [
+            0.285,
+            0.401,
+            0.715,
+            0.572
+          ]
+        },
+        {
+          "label": "Protected face and masthead",
+          "reference": [
+            0,
+            0,
+            1,
+            0.369
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.369
+          ]
+        }
+      ]
+    },
+    "epee": {
+      "reference": "ref-03",
+      "sourceHash": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+      "candidate": "epee-source-object.png",
+      "sha256": "f6078a8398b35356439e0f45555c2c12768abaccb71caf68165976f0b6cc442a",
+      "originalSize": {
+        "width": 1060,
+        "height": 1830
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "fromSource": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "alignedChange": {
+        "sample": {
+          "width": 371,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 9006,
+          "meanChannelDelta": 0.0659,
+          "changedShare": 0.3126
+        },
+        "protected": {
+          "pixels": 228434,
+          "meanChannelDelta": 0.0419,
+          "changedShare": 0.1595
+        }
+      },
+      "reviewRegions": [
+        {
+          "label": "Edited object and adjacent paint",
+          "reference": [
+            0.305,
+            0.442,
+            0.305,
+            0.121
+          ],
+          "candidate": [
+            0.305,
+            0.442,
+            0.305,
+            0.121
+          ]
+        },
+        {
+          "label": "Upper type and main figure",
+          "reference": [
+            0,
+            0,
+            1,
+            0.48
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.48
+          ]
+        },
+        {
+          "label": "Lower surface and imprint",
+          "reference": [
+            0.016,
+            0.54,
+            0.984,
+            0.46
+          ],
+          "candidate": [
+            0.016,
+            0.54,
+            0.984,
+            0.46
+          ]
+        }
+      ]
+    },
+    "tide": {
+      "reference": "ref-07",
+      "sourceHash": "706f03025ae670fe2115c15a531dac8953ef2c8b2fb3a50080c15e9ddfa677f5",
+      "candidate": "tide-source-object.png",
+      "sha256": "e7a95a63e5ff59d4246618412a232b45bf69b9106597569a438991d87582a337",
+      "originalSize": {
+        "width": 1060,
+        "height": 1830
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "fromSource": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "alignedChange": {
+        "sample": {
+          "width": 371,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 7138,
+          "meanChannelDelta": 0.0547,
+          "changedShare": 0.2453
+        },
+        "protected": {
+          "pixels": 230302,
+          "meanChannelDelta": 0.0196,
+          "changedShare": 0.0605
+        }
+      },
+      "reviewRegions": [
+        {
+          "label": "Edited object and adjacent paint",
+          "reference": [
+            0.467,
+            0.664,
+            0.231,
+            0.128
+          ],
+          "candidate": [
+            0.467,
+            0.664,
+            0.231,
+            0.128
+          ]
+        },
+        {
+          "label": "Upper type and main figure",
+          "reference": [
+            0,
+            0,
+            1,
+            0.48
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.48
+          ]
+        },
+        {
+          "label": "Lower surface and imprint",
+          "reference": [
+            0.016,
+            0.54,
+            0.984,
+            0.46
+          ],
+          "candidate": [
+            0.016,
+            0.54,
+            0.984,
+            0.46
+          ]
+        }
+      ]
+    },
+    "cartographer": {
+      "reference": "ref-13",
+      "sourceHash": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+      "candidate": "cartographer-source-object.png",
+      "sha256": "c44fda0b36d4ea7e864327b820e2370ec3aa460d82a638f9a2fdb318e5a7f92b",
+      "originalSize": {
+        "width": 1060,
+        "height": 1830
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "fromSource": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "alignedChange": {
+        "sample": {
+          "width": 371,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 20536,
+          "meanChannelDelta": 0.0394,
+          "changedShare": 0.1926
+        },
+        "protected": {
+          "pixels": 216904,
+          "meanChannelDelta": 0.0326,
+          "changedShare": 0.124
+        }
+      },
+      "reviewRegions": [
+        {
+          "label": "Edited object and adjacent paint",
+          "reference": [
+            0,
+            0.548,
+            0.406,
+            0.21
+          ],
+          "candidate": [
+            0,
+            0.548,
+            0.406,
+            0.21
+          ]
+        },
+        {
+          "label": "Upper type and main figure",
+          "reference": [
+            0,
+            0,
+            1,
+            0.48
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.48
+          ]
+        },
+        {
+          "label": "Lower surface and imprint",
+          "reference": [
+            0.016,
+            0.54,
+            0.984,
+            0.46
+          ],
+          "candidate": [
+            0.016,
+            0.54,
+            0.984,
+            0.46
+          ]
+        }
+      ]
+    },
+    "rings": {
+      "reference": "ref-17",
+      "sourceHash": "e67fbdd649b3ca829b14580a34972cb00696481eacf078932e6ed2423ba4bb6b",
+      "candidate": "rings-source-object.png",
+      "sha256": "2814c59e5fff38ff07385c3b57b1094439618e3daa81c5c9cdeb595a21768944",
+      "originalSize": {
+        "width": 1060,
+        "height": 1830
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "fromSource": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "alignedChange": {
+        "sample": {
+          "width": 371,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 16899,
+          "meanChannelDelta": 0.0585,
+          "changedShare": 0.2953
+        },
+        "protected": {
+          "pixels": 220541,
+          "meanChannelDelta": 0.0167,
+          "changedShare": 0.0454
+        }
+      },
+      "reviewRegions": [
+        {
+          "label": "Edited object and adjacent paint",
+          "reference": [
+            0.528,
+            0.044,
+            0.344,
+            0.203
+          ],
+          "candidate": [
+            0.528,
+            0.044,
+            0.344,
+            0.203
+          ]
+        },
+        {
+          "label": "Upper type and main figure",
+          "reference": [
+            0,
+            0,
+            1,
+            0.48
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.48
+          ]
+        },
+        {
+          "label": "Lower surface and imprint",
+          "reference": [
+            0.016,
+            0.54,
+            0.984,
+            0.46
+          ],
+          "candidate": [
+            0.016,
+            0.54,
+            0.984,
+            0.46
+          ]
+        }
+      ]
+    },
+    "duet": {
+      "reference": "ref-18",
+      "sourceHash": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+      "candidate": "duet-source-object.png",
+      "sha256": "f02c8b6df7d65041c326f01c49010ac126060dec6593fb790740e0e4378b0487",
+      "originalSize": {
+        "width": 1060,
+        "height": 1830
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "fromSource": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "alignedChange": {
+        "sample": {
+          "width": 371,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 10605,
+          "meanChannelDelta": 0.0835,
+          "changedShare": 0.3074
+        },
+        "protected": {
+          "pixels": 226835,
+          "meanChannelDelta": 0.0219,
+          "changedShare": 0.0618
+        }
+      },
+      "reviewRegions": [
+        {
+          "label": "Edited object and adjacent paint",
+          "reference": [
+            0.196,
+            0.366,
+            0.279,
+            0.157
+          ],
+          "candidate": [
+            0.196,
+            0.366,
+            0.279,
+            0.157
+          ]
+        },
+        {
+          "label": "Upper type and main figure",
+          "reference": [
+            0,
+            0,
+            1,
+            0.48
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.48
+          ]
+        },
+        {
+          "label": "Lower surface and imprint",
+          "reference": [
+            0.016,
+            0.54,
+            0.984,
+            0.46
+          ],
+          "candidate": [
+            0.016,
+            0.54,
+            0.984,
+            0.46
+          ]
+        }
+      ]
+    },
+    "leap": {
+      "reference": "ref-21",
+      "sourceHash": "b71ac3d8f7e27d970f4eec1a9a2c67356bfa3f2b062f652eec8ec812a98d96a2",
+      "candidate": "leap-source-object.png",
+      "sha256": "68d201f5121ade048a697a6edadb53ffda0369dc15763e4d2df13baa32a611d2",
+      "originalSize": {
+        "width": 1060,
+        "height": 1830
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "fromSource": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "alignedChange": {
+        "sample": {
+          "width": 371,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 20687,
+          "meanChannelDelta": 0.0415,
+          "changedShare": 0.1497
+        },
+        "protected": {
+          "pixels": 216753,
+          "meanChannelDelta": 0.0166,
+          "changedShare": 0.0479
+        }
+      },
+      "reviewRegions": [
+        {
+          "label": "Edited object and adjacent paint",
+          "reference": [
+            0.14,
+            0.012,
+            0.402,
+            0.212
+          ],
+          "candidate": [
+            0.14,
+            0.012,
+            0.402,
+            0.212
+          ]
+        },
+        {
+          "label": "Upper type and main figure",
+          "reference": [
+            0,
+            0,
+            1,
+            0.48
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.48
+          ]
+        },
+        {
+          "label": "Lower surface and imprint",
+          "reference": [
+            0.016,
+            0.54,
+            0.984,
+            0.46
+          ],
+          "candidate": [
+            0.016,
+            0.54,
+            0.984,
+            0.46
+          ]
+        }
+      ]
+    }
+  }
+}
