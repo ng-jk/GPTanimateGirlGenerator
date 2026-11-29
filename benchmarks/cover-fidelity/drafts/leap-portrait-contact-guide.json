@@ -1,0 +1,148 @@
+{
+  "mode": "generate",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Export local placement shapes for the upper pose correction.",
+  "focal": "The depicted silhouette and masthead contact.",
+  "decisions": {
+    "moment": "Keep the cover action and paper scale while correcting the head silhouette.",
+    "values": "Use a clear light crown, dark large lock shapes and blue-white broken paint.",
+    "light": "A few directional opaque reflections follow large overlapping groups.",
+    "space": "Keep the gesture and let the revised head or hair interrupt the existing masthead in the named location.",
+    "color": "Keep the existing cover palette with the isolated cool and rose notes.",
+    "material": "Use broad grouped opaque paint and tapered ink edges.",
+    "finish": "Preserve the high-contrast print design and thin contact breaks."
+  },
+  "layout": [
+    {
+      "id": "upper-going-hair",
+      "kind": "object",
+      "box": [
+        0.12,
+        0,
+        0.259,
+        0.183
+      ],
+      "z": 0,
+      "description": "Flat guide for one local outer shape.",
+      "guide": {
+        "fill": "#267278",
+        "shape": "polygon",
+        "points": [
+          [
+            0.7644787644787645,
+            0.8852459016393444
+          ],
+          [
+            0.5984555984555986,
+            0.726775956284153
+          ],
+          [
+            0.4555984555984556,
+            0.546448087431694
+          ],
+          [
+            0.23166023166023164,
+            0.3224043715846994
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0.32818532818532814,
+            0
+          ],
+          [
+            0.5675675675675677,
+            0.18032786885245902
+          ],
+          [
+            0.7644787644787645,
+            0.41530054644808745
+          ],
+          [
+            0.9652509652509652,
+            0.6885245901639344
+          ],
+          [
+            1,
+            0.9125683060109291
+          ],
+          [
+            0.9034749034749034,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "left-returning-hair",
+      "kind": "object",
+      "box": [
+        0,
+        0.171,
+        0.16,
+        0.252
+      ],
+      "z": 1,
+      "description": "Flat guide for one local outer shape.",
+      "guide": {
+        "fill": "#347684",
+        "shape": "polygon",
+        "points": [
+          [
+            1,
+            0.03174603174603166
+          ],
+          [
+            0.96875,
+            0.2222222222222222
+          ],
+          [
+            0.81875,
+            0.40476190476190477
+          ],
+          [
+            0.69375,
+            0.5873015873015872
+          ],
+          [
+            0.34375,
+            0.9166666666666667
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0.7698412698412698
+          ],
+          [
+            0.15625,
+            0.626984126984127
+          ],
+          [
+            0.16874999999999998,
+            0.41269841269841273
+          ],
+          [
+            0.38125,
+            0.20238095238095233
+          ],
+          [
+            0.5812499999999999,
+            0.08730158730158727
+          ],
+          [
+            0.80625,
+            0
+          ]
+        ]
+      }
+    }
+  ]
+}

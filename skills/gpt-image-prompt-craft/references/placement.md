@@ -25,6 +25,12 @@ Use a few separate polygons for the wrist, palm, leading fingers and any curled 
 
 Compile the control with `--without-reference` and compare both outputs. A guide helped the two-direction glove by showing which tips protrude and which knuckles overlap. Prose gave a more natural oblique palm and unequal finger bends in other tests. Check the returned aspect ratio first. If it changed materially, assess the cover framing visually before trying a pixel comparison.
 
+## Portrait and hair overlap with display type
+
+For a close portrait, mark the new crown, face and visible neck with three flat shapes. Draw the neck behind the jaw. For wind-swept hair, mark just the two outer masses and extend each one where it crosses the trim. Use a transparent full-size plate so the rest of the cover stays available from the edit target.
+
+In `change`, name which shape appears in front of the type, where it crosses a letter edge, and how the jaw remains connected to the original collar. Keep the same directions in the text-only control. Check the overlap in the full cover as well as the head crop. In matched trials the guide improved the crown-to-title overlap and the direction of cropped tails. The tail redraw still needed a finish review because the new shapes could carry polished highlights.
+
 ## Two bent limbs at the page edge
 
 Describe each complete route from hip to knee to heel in `change`. Give each knee a distinct height and direction. State which parts cross the trim, where the returning shin reappears, and where a narrow strip of background separates the forms. When retouching a printed cover, add the face, upper pose, type, and existing overlaps to `preserve`.

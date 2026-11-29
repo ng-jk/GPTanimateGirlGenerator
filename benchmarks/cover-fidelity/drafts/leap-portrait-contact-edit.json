@@ -1,0 +1,45 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Repaint the hair and its edge contacts on this exact tall full-bleed printed cover of the same original adult acrobat, keeping the face, raised arm and wording locked.",
+  "focal": "The existing expressive face and the new hair-to-print overlap.",
+  "decisions": {
+    "moment": "Keep the cover action and paper scale while correcting the head silhouette.",
+    "values": "Use a clear light crown, dark large lock shapes and blue-white broken paint.",
+    "light": "A few directional opaque reflections follow large overlapping groups.",
+    "space": "Keep the gesture and let the revised head or hair interrupt the existing masthead in the named location.",
+    "color": "Keep the existing cover palette with the isolated cool and rose notes.",
+    "material": "Use broad grouped opaque paint and tapered ink edges.",
+    "finish": "Preserve the high-contrast print design and thin contact breaks."
+  },
+  "references": [
+    {
+      "id": "target",
+      "file": "../reference-inputs/leap-diffuse-blue-elbow-flash.png",
+      "role": "target",
+      "use": "Use this exact original complete generated cover for the identity, paint and composition."
+    },
+    {
+      "id": "shape",
+      "file": "../reference-inputs/leap-portrait-contact-guide.png",
+      "role": "layout",
+      "use": "The two filled teal shapes show only the outer sweep and edge contacts of the two loose hair groups. Use the positions and their two directions, and take the face, existing hair tie locations, color, exact typography and all paint from Image 1. The transparent field has no information."
+    }
+  ],
+  "change": [
+    "Keep the existing short locks and original part directly over her forehead, both hair tie locations, the large face and tilted laugh. Replace the many thin airy loops outside the head with two broad dark teal-blue wind-shaped hair clusters issuing from those ties. One rises up and left on a confident diagonal over the black masthead, with its broad ends clipped by the top trim left of the upright blue sleeve. The other sweeps down and outward past the left edge near the lower side of the head. Their center folds thin out to irregular tips.",
+    "Keep a few firm dark curves at the roots and two to three groups of long opaque ice-blue and muted rose paint on the upper outward faces, giving the hair a deep peacock-blue base. A thin springy strand at a few edges is enough. Use grouped flat planes with selected fine strokes.",
+    "Let the new hair pass in front of the black letters, preserve the original forelock and face boundary, and keep the far dark sleeve and Japanese header legible. Keep the background open between the two hair groups."
+  ],
+  "preserve": [
+    "Keep the exact full-bleed 106:183 tall printed trim, original masthead and all text, emblem and badge arrangement, gloves and entire arm gesture, lower figure and its pose, cloth finish, background, every non-hair prop and credit. Return the entire cover."
+  ],
+  "exclude": [
+    "a border",
+    "duplicate faces or hair groups",
+    "changed editorial text"
+  ]
+}

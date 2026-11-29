@@ -1,0 +1,600 @@
+{
+  "method": "Compare trim and actual input drift. Report near-white share in the prescribed top and side hair-contact windows and the orb interior. Pale hair highlights and paper can both contribute.",
+  "lanes": {
+    "leap": {
+      "reference": "ref-21",
+      "sourceSha256": "b71ac3d8f7e27d970f4eec1a9a2c67356bfa3f2b062f652eec8ec812a98d96a2",
+      "anchor": "leap-diffuse-blue-elbow-flash.png",
+      "targetSha256": "6deec2110c5d5e6fc1addcb7a5a72c8bc33f25b80e30c8d7bb65551cd74fe24b",
+      "priorSha256": "6deec2110c5d5e6fc1addcb7a5a72c8bc33f25b80e30c8d7bb65551cd74fe24b",
+      "reviewRegions": [
+        {
+          "label": "Upper point of swept hair",
+          "reference": [
+            0,
+            0,
+            0.576,
+            0.305
+          ],
+          "candidate": [
+            0,
+            0,
+            0.576,
+            0.305
+          ]
+        },
+        {
+          "label": "Left returning hair and face",
+          "reference": [
+            0,
+            0.118,
+            0.581,
+            0.335
+          ],
+          "candidate": [
+            0,
+            0.092,
+            0.581,
+            0.37
+          ]
+        },
+        {
+          "label": "Sleeve, glove and large title",
+          "reference": [
+            0.232,
+            0.016,
+            0.768,
+            0.49
+          ],
+          "candidate": [
+            0.228,
+            0.015,
+            0.772,
+            0.49
+          ]
+        },
+        {
+          "label": "Ink, fabric and lower trim",
+          "reference": [
+            0,
+            0.52,
+            1,
+            0.48
+          ],
+          "candidate": [
+            0,
+            0.52,
+            1,
+            0.48
+          ]
+        }
+      ],
+      "probes": {
+        "top-left outgoing hair field": [
+          0.03,
+          0.001,
+          0.269,
+          0.051
+        ],
+        "mid-left edge hair field": [
+          0,
+          0.24,
+          0.145,
+          0.17
+        ]
+      },
+      "sourceEdgeWhite": {
+        "top-left outgoing hair field": 0.4788,
+        "mid-left edge hair field": 0.4521
+      },
+      "targetEdgeWhite": {
+        "top-left outgoing hair field": 0.421,
+        "mid-left edge hair field": 0.4221
+      },
+      "guides": {
+        "guide": {
+          "recipe": "drafts/leap-portrait-contact-guide.json",
+          "sha256": "ee7032368d60d3f8920b478aa32b5c9d95ef18081b47c4d09334e47d188a3214",
+          "size": {
+            "width": 954,
+            "height": 1648
+          }
+        }
+      },
+      "frames": [
+        {
+          "candidate": "leap-portrait-contact-text.png",
+          "condition": "text",
+          "attachment": "leap-diffuse-blue-elbow-flash.png",
+          "sha256": "9dfdcb6201568d7135ad2384bb30cff355040d9fc0c65c486083780f3c92d006",
+          "inputSha256": "6deec2110c5d5e6fc1addcb7a5a72c8bc33f25b80e30c8d7bb65551cd74fe24b",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "edgeWhite": {
+            "top-left outgoing hair field": 0.3765,
+            "mid-left edge hair field": 0.1974
+          },
+          "editRegion": [
+            0,
+            0,
+            0.6,
+            0.414
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 58830,
+              "meanChannelDelta": 0.1569,
+              "changedShare": 0.4063
+            },
+            "outside": {
+              "pixels": 177970,
+              "meanChannelDelta": 0.013,
+              "changedShare": 0.0162
+            }
+          }
+        },
+        {
+          "candidate": "leap-portrait-contact-guide.png",
+          "condition": "guide",
+          "attachment": "leap-diffuse-blue-elbow-flash.png",
+          "sha256": "ee7032368d60d3f8920b478aa32b5c9d95ef18081b47c4d09334e47d188a3214",
+          "inputSha256": "6deec2110c5d5e6fc1addcb7a5a72c8bc33f25b80e30c8d7bb65551cd74fe24b",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "edgeWhite": {
+            "top-left outgoing hair field": 0.1972,
+            "mid-left edge hair field": 0.3123
+          },
+          "editRegion": [
+            0,
+            0,
+            0.6,
+            0.414
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 58830,
+              "meanChannelDelta": 0.1361,
+              "changedShare": 0.4019
+            },
+            "outside": {
+              "pixels": 177970,
+              "meanChannelDelta": 0.0139,
+              "changedShare": 0.0326
+            }
+          }
+        },
+        {
+          "candidate": "leap-portrait-contact-broken-sheen.png",
+          "condition": "broken teal and lilac hair paint",
+          "attachment": "leap-portrait-contact-guide.png",
+          "sha256": "a42e522eb34fda422f1a09d79af4cb74a9d4bbdf1a779e32be9efc9f8131cb6b",
+          "inputSha256": "ee7032368d60d3f8920b478aa32b5c9d95ef18081b47c4d09334e47d188a3214",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "edgeWhite": {
+            "top-left outgoing hair field": 0.1935,
+            "mid-left edge hair field": 0.3006
+          },
+          "editRegion": [
+            0,
+            0,
+            0.536,
+            0.384
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 48954,
+              "meanChannelDelta": 0.0775,
+              "changedShare": 0.376
+            },
+            "outside": {
+              "pixels": 187846,
+              "meanChannelDelta": 0.0101,
+              "changedShare": 0.0135
+            }
+          }
+        }
+      ]
+    },
+    "rings": {
+      "reference": "ref-17",
+      "sourceSha256": "e67fbdd649b3ca829b14580a34972cb00696481eacf078932e6ed2423ba4bb6b",
+      "anchor": "rings-credit-chain-mid-link.png",
+      "targetSha256": "57f453a864664bed1290dc8826946d7b51279782f0466df14758e3b0327e7b85",
+      "priorSha256": "57f453a864664bed1290dc8826946d7b51279782f0466df14758e3b0327e7b85",
+      "reviewRegions": [
+        {
+          "label": "Crown and lower edge of masthead",
+          "reference": [
+            0.234,
+            0.15,
+            0.655,
+            0.189
+          ],
+          "candidate": [
+            0.223,
+            0.15,
+            0.664,
+            0.197
+          ]
+        },
+        {
+          "label": "Portrait, hair and right glove",
+          "reference": [
+            0.275,
+            0.241,
+            0.725,
+            0.327
+          ],
+          "candidate": [
+            0.218,
+            0.234,
+            0.782,
+            0.356
+          ]
+        },
+        {
+          "label": "Eye, jaw and neck connection",
+          "reference": [
+            0.311,
+            0.335,
+            0.592,
+            0.273
+          ],
+          "candidate": [
+            0.275,
+            0.321,
+            0.63,
+            0.277
+          ]
+        },
+        {
+          "label": "Returning boots, chain and credits",
+          "reference": [
+            0,
+            0.544,
+            1,
+            0.456
+          ],
+          "candidate": [
+            0,
+            0.544,
+            1,
+            0.456
+          ]
+        }
+      ],
+      "probes": {
+        "crown to masthead contact": [
+          0.33,
+          0.196,
+          0.35,
+          0.065
+        ],
+        "right side lock field": [
+          0.732,
+          0.315,
+          0.167,
+          0.11
+        ],
+        "orb interior window": [
+          0.494,
+          0.096,
+          0.201,
+          0.115
+        ]
+      },
+      "sourceEdgeWhite": {
+        "crown to masthead contact": 0.1427,
+        "right side lock field": 0.0598,
+        "orb interior window": 0.1644
+      },
+      "targetEdgeWhite": {
+        "crown to masthead contact": 0.7053,
+        "right side lock field": 0.6246,
+        "orb interior window": 0.0745
+      },
+      "guides": {
+        "guide": {
+          "recipe": "drafts/rings-portrait-contact-guide.json",
+          "sha256": "a023929c66acec6aa348e8c41fdca8896eb2525e06718e8bd3b3e3fb45c02c89",
+          "size": {
+            "width": 954,
+            "height": 1648
+          }
+        }
+      },
+      "frames": [
+        {
+          "candidate": "rings-portrait-contact-text.png",
+          "condition": "text",
+          "attachment": "rings-credit-chain-mid-link.png",
+          "sha256": "dcf3bdaa668a92b65417860de11067bd570b5ba2cbfbc1eaf6dd8f03e1788f9c",
+          "inputSha256": "57f453a864664bed1290dc8826946d7b51279782f0466df14758e3b0327e7b85",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "edgeWhite": {
+            "crown to masthead contact": 0.1349,
+            "right side lock field": 0.2034,
+            "orb interior window": 0.0742
+          },
+          "editRegion": [
+            0.183,
+            0.178,
+            0.725,
+            0.421
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 72899,
+              "meanChannelDelta": 0.1386,
+              "changedShare": 0.4575
+            },
+            "outside": {
+              "pixels": 163901,
+              "meanChannelDelta": 0.0106,
+              "changedShare": 0.0168
+            }
+          }
+        },
+        {
+          "candidate": "rings-portrait-contact-guide.png",
+          "condition": "guide",
+          "attachment": "rings-credit-chain-mid-link.png",
+          "sha256": "a023929c66acec6aa348e8c41fdca8896eb2525e06718e8bd3b3e3fb45c02c89",
+          "inputSha256": "57f453a864664bed1290dc8826946d7b51279782f0466df14758e3b0327e7b85",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "edgeWhite": {
+            "crown to masthead contact": 0.0994,
+            "right side lock field": 0.1765,
+            "orb interior window": 0.0704
+          },
+          "editRegion": [
+            0.183,
+            0.178,
+            0.725,
+            0.421
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 72899,
+              "meanChannelDelta": 0.1463,
+              "changedShare": 0.467
+            },
+            "outside": {
+              "pixels": 163901,
+              "meanChannelDelta": 0.0129,
+              "changedShare": 0.0304
+            }
+          }
+        },
+        {
+          "candidate": "rings-portrait-contact-opaque-orb.png",
+          "condition": "opaque pale cells inside orb",
+          "attachment": "rings-portrait-contact-guide.png",
+          "sha256": "6ae7993ac4255d35d43bea8dc94f32c0402d50ed86933b29b9d010390fe3f71b",
+          "inputSha256": "a023929c66acec6aa348e8c41fdca8896eb2525e06718e8bd3b3e3fb45c02c89",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "edgeWhite": {
+            "crown to masthead contact": 0.1021,
+            "right side lock field": 0.1863,
+            "orb interior window": 0.1311
+          },
+          "editRegion": [
+            0.431,
+            0.065,
+            0.343,
+            0.181
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 14976,
+              "meanChannelDelta": 0.0309,
+              "changedShare": 0.1383
+            },
+            "outside": {
+              "pixels": 221824,
+              "meanChannelDelta": 0.0091,
+              "changedShare": 0.0129
+            }
+          }
+        }
+      ]
+    }
+  }
+}

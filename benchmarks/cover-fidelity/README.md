@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **84.8/100** for style, with a range of **81–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **84.9/100** for style, with a range of **82–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -638,7 +638,17 @@ Leap's board-assisted version brought in broader cobalt planes and clearer taper
 
 Tide's board-assisted version beat the text edit 81 to 76 in both comparisons. Both lowered the cobalt in the upper uniform enough to score below the outgoing cover. A local brighter knee reflection raised the 90th-percentile luma in that crop from 0.463 to 0.514, toward the source's 0.616. The chest and sleeves still read as too muted, and the follow-up also lost both comparisons with the outgoing cover. Tide remains unchanged in the selection. [Paint measurements](diffuse-blue-fabric-measurements.json) · [Blind comparisons](diffuse-blue-fabric-paired.json)
 
-Leap enters at the lower style review of 84. The ten-cover average rose from 84.4 to 84.8, with zero covers at 100/100. The ledger contains 585 renders and 862 blind rechecks. [Ten-cover selection](reviews.json)
+Leap entered at the lower style review of 84. The ten-cover average rose from 84.4 to 84.8, with zero covers at 100/100. The ledger then contained 585 renders and 862 blind rechecks.
+
+## Placing a larger portrait and hair that crosses the trim
+
+Two compact edit drafts tested the same instructions with and without a full-size transparent placement guide. The Leap guide marked two broad hair masses crossing the top and left edges. The Rings guide marked the larger crown, face and neck in front of the lower display type. All six covers, including the two local follow-ups, held the source aspect ratio within 0.07%. [Prompts and guide drafts](portrait-contact-edits-experiments.json) · [Trim and edit measurements](portrait-contact-edits-measurements.json)
+
+The Leap guide directed both hair groups through the trim, while the text-only edit turned the upper fan back inside the page. The guide led the text edit 83 to 79 and 81 to 77. The broken-paint follow-up split its two comparisons against the guide. The two variants received illustration scores of 89 and 87 in one recheck, so the selected Leap cover stays in place. [Blind comparisons](portrait-contact-edits-paired.json)
+
+The Rings guide restored the crown-to-masthead overlap and led the text edit 85 to 82 and 79 to 78. The orb follow-up made the pale inner cells more distinct and changed 1.29% of sampled pixels outside its planned edit box. It beat the guide version 82 to 79 and 83 to 81, and led the outgoing cover 82 to 75 and 83 to 79. The pale orb cells still have heavier dividers than the source, and hair highlights and cloth folds remain smoother. [Edit evidence](portrait-contact-edits-measurements.json) · [Blind comparisons](portrait-contact-edits-paired.json)
+
+Rings entered the shortlist at its lower follow-up style review of 82. The ten-cover style average rose from 84.8 to 84.9. Zero meet the 100/100 threshold. The ledger contains 591 renders and 880 blind rechecks. [Ten-cover selection](reviews.json)
 
 ## Run the benchmark
 
