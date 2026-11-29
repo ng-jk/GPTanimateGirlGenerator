@@ -1,0 +1,192 @@
+{
+  "tool": "Codex built-in GPT Image generation",
+  "method": "Redraw the major shapes of an existing Storm Scout cover in grayscale, with and without a drawing reference. Color the prepared linework with and without sampled paint cues and compare against the same redesign written as a one-pass color prompt. Use one sample per condition. The color compiler's ink target is switched to the other preparation for the alternate ink stage, without changing the written edit. Test a return to green hair and a blue and red facing on the strongest staged color drawing. Separately retouch the incumbent’s face and glove, then repeat those changes with grouped shoulder highlights.",
+  "boards": [
+    {
+      "file": "tide-petrol-and-cobalt.png",
+      "recipe": "boards/tide-petrol-and-cobalt.json",
+      "sha256": "5c89a0403b3dc283cbad9ba4a2bbf7c9880294fd5db6edc8fdc091e9eca7097d"
+    }
+  ],
+  "trials": [
+    {
+      "name": "tide-line-mass-edit",
+      "base": "tide-wider-publisher-imprint",
+      "reference": "ref-07",
+      "stage": "monochrome-preparation",
+      "attachments": [
+        "tide-wider-publisher-imprint.png"
+      ],
+      "prompt": "Redraw this original Storm Scout manga cover as a more hand-drawn production pass, on the same finished tall portrait canvas. Keep the original adult green-haired courier's identity and distinct hatless asymmetrical fringe, pose direction, visible full editorial words, Volume 3, warm-red issue disk, and GATEWARD COMICS publisher mark. Keep the original title flare with the original Japanese line. Let the arm, shoulder, fitted blue outfit, glove, and full-width foreground leg read as the same scene. Keep all four trim edges, portrait shape, white background and black title. Return one print-ready manga cover image.\n\nChange these visible drawing decisions in the existing original character. Make the leftward shoulder-to-elbow path a single clear, long upsloping upper contour hidden under the far tip of the shoulder gold, with an open white pocket below it. Use four larger tapered gold shoulder fringe groups with irregular tips and an opaque dark groove only where they join, rather than individually highlighted rope twists. Set the near glove as a pale one-piece shape: one continuous light back-of-hand plane and two short, tucked lavender finger crinkles. Draw the far lower arm partially hidden behind the broad cropped blue thigh on the right, leaving small white gaps connected to the chain behind it. Let the blue foreground leg cross out the right and lower trim as a broad diagonal with a squared cuff opening, a continuous scarlet outside facing, and a distinct pale-pink thigh plane, clearly separate from the sleeve.\n\nInk weight and planes: put very fine warm-graphite tapered outer lines on the cheek, chin, and curls. Near lower lashes use three short charcoal marks only. Keep fingers separate with shorter visible edges, warm ivory planes on skin, one broad lavender-cool group under the glove, one bright broad shoulder reflection, a single cobalt sleeve half-tone and a deep navy crease under the arm. Use relatively quiet, flat shadow masses and clear shape turns with selective painterly softened borders. Keep no hard isolated specular triangle on nose.\n\nRender the result strictly in grayscale for a production underdrawing. Use white paper, near black lettering, a clean restrained charcoal contour, a light gray metal and skin plane, a middle gray glove shadow and broad dark cool-gray cloth masses. Establish the highlight and shadow boundaries as actual visible gray shapes. No finished color yet. All the text remains readable with the same words."
+    },
+    {
+      "name": "tide-line-mass-style",
+      "base": "tide-wider-publisher-imprint",
+      "reference": "ref-07",
+      "stage": "monochrome-preparation",
+      "attachments": [
+        "tide-wider-publisher-imprint.png",
+        "ref-07.png"
+      ],
+      "prompt": "Redraw this original Storm Scout manga cover as a more hand-drawn production pass, on the same finished tall portrait canvas. Keep the original adult green-haired courier's identity and distinct hatless asymmetrical fringe, pose direction, visible full editorial words, Volume 3, warm-red issue disk, and GATEWARD COMICS publisher mark. Keep the original title flare with the original Japanese line. Let the arm, shoulder, fitted blue outfit, glove, and full-width foreground leg read as the same scene. Keep all four trim edges, portrait shape, white background and black title. Return one print-ready manga cover image.\n\nChange these visible drawing decisions in the existing original character. Make the leftward shoulder-to-elbow path a single clear, long upsloping upper contour hidden under the far tip of the shoulder gold, with an open white pocket below it. Use four larger tapered gold shoulder fringe groups with irregular tips and an opaque dark groove only where they join, rather than individually highlighted rope twists. Set the near glove as a pale one-piece shape: one continuous light back-of-hand plane and two short, tucked lavender finger crinkles. Draw the far lower arm partially hidden behind the broad cropped blue thigh on the right, leaving small white gaps connected to the chain behind it. Let the blue foreground leg cross out the right and lower trim as a broad diagonal with a squared cuff opening, a continuous scarlet outside facing, and a distinct pale-pink thigh plane, clearly separate from the sleeve.\n\nInk weight and planes: put very fine warm-graphite tapered outer lines on the cheek, chin, and curls. Near lower lashes use three short charcoal marks only. Keep fingers separate with shorter visible edges, warm ivory planes on skin, one broad lavender-cool group under the glove, one bright broad shoulder reflection, a single cobalt sleeve half-tone and a deep navy crease under the arm. Use relatively quiet, flat shadow masses and clear shape turns with selective painterly softened borders. Keep no hard isolated specular triangle on nose.\n\nRender the result strictly in grayscale for a production underdrawing. Use white paper, near black lettering, a clean restrained charcoal contour, a light gray metal and skin plane, a middle gray glove shadow and broad dark cool-gray cloth masses. Establish the highlight and shadow boundaries as actual visible gray shapes. No finished color yet. All the text remains readable with the same words.\n\nImage 2 is a drawing and shading reference only. Read its grouping of large shapes, short tapered contour accents and relaxed ink weight. Keep image 1's own original character, Japanese print, masthead, cover number, costume, and actual design."
+    },
+    {
+      "name": "tide-line-mass-one-pass",
+      "base": "tide-wider-publisher-imprint",
+      "reference": "ref-07",
+      "stage": "color-one-pass",
+      "attachments": [
+        "tide-wider-publisher-imprint.png"
+      ],
+      "prompt": "Redraw this original Storm Scout manga cover as a more hand-drawn production pass, on the same finished tall portrait canvas. Keep the original adult green-haired courier's identity and distinct hatless asymmetrical fringe, pose direction, visible full editorial words, Volume 3, warm-red issue disk, and GATEWARD COMICS publisher mark. Keep the original title flare with the original Japanese line. Let the arm, shoulder, fitted blue outfit, glove, and full-width foreground leg read as the same scene. Keep all four trim edges, portrait shape, white background and black title. Return one print-ready manga cover image.\n\nChange these visible drawing decisions in the existing original character. Make the leftward shoulder-to-elbow path a single clear, long upsloping upper contour hidden under the far tip of the shoulder gold, with an open white pocket below it. Use four larger tapered gold shoulder fringe groups with irregular tips and an opaque dark groove only where they join, rather than individually highlighted rope twists. Set the near glove as a pale one-piece shape: one continuous light back-of-hand plane and two short, tucked lavender finger crinkles. Draw the far lower arm partially hidden behind the broad cropped blue thigh on the right, leaving small white gaps connected to the chain behind it. Let the blue foreground leg cross out the right and lower trim as a broad diagonal with a squared cuff opening, a continuous scarlet outside facing, and a distinct pale-pink thigh plane, clearly separate from the sleeve.\n\nInk weight and planes: put very fine warm-graphite tapered outer lines on the cheek, chin, and curls. Near lower lashes use three short charcoal marks only. Keep fingers separate with shorter visible edges, warm ivory planes on skin, one broad lavender-cool group under the glove, one bright broad shoulder reflection, a single cobalt sleeve half-tone and a deep navy crease under the arm. Use relatively quiet, flat shadow masses and clear shape turns with selective painterly softened borders. Keep no hard isolated specular triangle on nose.\n\nRender the fully finished cover in rich royal and petrol blue with broad cool periwinkle light on the upper sleeve, cream glove with a quiet lavender shadow, soft ash-green hair with pale oatmeal top planes, a bright coral inner strip, softer warm peach thigh and saturated ochre fringe. Print as smooth anime manga dust-jacket ink with only sparse small sharp reflections."
+    },
+    {
+      "name": "tide-line-mass-color-plain",
+      "base": "tide-line-mass-edit",
+      "reference": "ref-07",
+      "stage": "color-from-grayscale-preparation",
+      "draft": "drafts/tide-line-mass-color.json",
+      "omit": [
+        "swatches"
+      ],
+      "attachments": [
+        "tide-line-mass-edit.png"
+      ],
+      "prompt": "Color the original grayscale Storm Scout manga cover as a polished print illustration. Preserve the full portrait plate.\n\nUse a 940 × 1673 design canvas (width × height).\n\nFocal read: The shaded eyes and soft pale green hair stay first. The bright upper sleeve and broad blue leg guide the lower figure.\n\nMoment and subject: Keep the same original adult courier, slight smile, arm and hand pose. Preserve all text and the entire drawn scene.\n\nValue structure: Keep the ink drawing's large light and dark boundaries. The broad blue sleeve and foreground leg should hold strong luminous cobalt midtones. Keep dark petrol seams and fold cores small.\n\nLight and falloff: Put a broad crisp pale periwinkle cap on the upper sleeve, then a short warm-cool turn into medium royal blue before darker folds. Catch one shorter band on the blue leg cuff. Give the glove a continuous cool ivory plane with a single lavender shade group.\n\nFraming and depth: Preserve image 1's exact 940 by 1673 portrait framing and all marks at the four trim edges, the lower diagonal and all white openings, intersections and crops.\n\nColor roles: Use emerald olive and light oatmeal for hair, warm pale peach skin, royal and cobalt cloth with petrol shadows, toasted gold shoulder fringe, worn copper belt, dark coral seam and soft scarlet half-tone. Keep black masthead, red Japanese accent and dusty rose volume disk with white 3.\n\nSurface behavior: Use opaque smooth paint with a few bright cool reflections, moderately hard clothing fold breaks, and short softer transitions on satin, glove and pale skin. Give the shoulder fringe broad warm gold groups over irregular brown grooves.\n\nDrawing and finish: Keep graphite facial accents, thin lines on the actual drawing and short ink turns. Restrain grain and preserve the standing print shapes, smaller white outlined imprint and red tail mark.\n\nImage inputs in attachment order:\nImage 1 (target): This original grayscale image governs proportions, all lettering, pose, shapes, page boundaries and value group boundaries. Apply the colors inside its drawing.\n\nChange only these elements:\n- Add selective cobalt, warm flesh, pale lavender and gold color and material to the existing gray planes.\n- Restore exactly one red Japanese title accent and the warm red disk with numeral 3, keeping their size and position.\n\nPreserve these elements:\n- All original contours, face, finger joints, original lettering, publisher mark, and the exact blue thigh and arm overlaps.\n- Four full page edges and the black masthead. The gray drawing controls placement and broad anatomy."
+    },
+    {
+      "name": "tide-line-mass-color-swatches",
+      "base": "tide-line-mass-edit",
+      "reference": "ref-07",
+      "stage": "color-from-grayscale-preparation",
+      "draft": "drafts/tide-line-mass-color.json",
+      "omit": [],
+      "attachments": [
+        "tide-line-mass-edit.png",
+        "tide-petrol-and-cobalt.png"
+      ],
+      "prompt": "Color the original grayscale Storm Scout manga cover as a polished print illustration. Preserve the full portrait plate.\n\nUse a 940 × 1673 design canvas (width × height).\n\nFocal read: The shaded eyes and soft pale green hair stay first. The bright upper sleeve and broad blue leg guide the lower figure.\n\nMoment and subject: Keep the same original adult courier, slight smile, arm and hand pose. Preserve all text and the entire drawn scene.\n\nValue structure: Keep the ink drawing's large light and dark boundaries. The broad blue sleeve and foreground leg should hold strong luminous cobalt midtones. Keep dark petrol seams and fold cores small.\n\nLight and falloff: Put a broad crisp pale periwinkle cap on the upper sleeve, then a short warm-cool turn into medium royal blue before darker folds. Catch one shorter band on the blue leg cuff. Give the glove a continuous cool ivory plane with a single lavender shade group.\n\nFraming and depth: Preserve image 1's exact 940 by 1673 portrait framing and all marks at the four trim edges, the lower diagonal and all white openings, intersections and crops.\n\nColor roles: Use emerald olive and light oatmeal for hair, warm pale peach skin, royal and cobalt cloth with petrol shadows, toasted gold shoulder fringe, worn copper belt, dark coral seam and soft scarlet half-tone. Keep black masthead, red Japanese accent and dusty rose volume disk with white 3.\n\nSurface behavior: Use opaque smooth paint with a few bright cool reflections, moderately hard clothing fold breaks, and short softer transitions on satin, glove and pale skin. Give the shoulder fringe broad warm gold groups over irregular brown grooves.\n\nDrawing and finish: Keep graphite facial accents, thin lines on the actual drawing and short ink turns. Restrain grain and preserve the standing print shapes, smaller white outlined imprint and red tail mark.\n\nImage inputs in attachment order:\nImage 1 (target): This original grayscale image governs proportions, all lettering, pose, shapes, page boundaries and value group boundaries. Apply the colors inside its drawing.\nImage 2 (finish): Use the sampled blocks for ratios and temperature of blue shadows, royal midtones and the brighter sky blue patches. The blocks contain no intended artwork edges or framing.\n\nChange only these elements:\n- Add selective cobalt, warm flesh, pale lavender and gold color and material to the existing gray planes.\n- Restore exactly one red Japanese title accent and the warm red disk with numeral 3, keeping their size and position.\n\nPreserve these elements:\n- All original contours, face, finger joints, original lettering, publisher mark, and the exact blue thigh and arm overlaps.\n- Four full page edges and the black masthead. The gray drawing controls placement and broad anatomy."
+    },
+    {
+      "name": "tide-line-mass-style-color",
+      "base": "tide-line-mass-style",
+      "reference": "ref-07",
+      "stage": "color-from-grayscale-preparation",
+      "draft": "drafts/tide-line-mass-color.json",
+      "omit": [],
+      "attachments": [
+        "tide-line-mass-style.png",
+        "tide-petrol-and-cobalt.png"
+      ],
+      "prompt": "Color the original grayscale Storm Scout manga cover as a polished print illustration. Preserve the full portrait plate.\n\nUse a 940 × 1673 design canvas (width × height).\n\nFocal read: The shaded eyes and soft pale green hair stay first. The bright upper sleeve and broad blue leg guide the lower figure.\n\nMoment and subject: Keep the same original adult courier, slight smile, arm and hand pose. Preserve all text and the entire drawn scene.\n\nValue structure: Keep the ink drawing's large light and dark boundaries. The broad blue sleeve and foreground leg should hold strong luminous cobalt midtones. Keep dark petrol seams and fold cores small.\n\nLight and falloff: Put a broad crisp pale periwinkle cap on the upper sleeve, then a short warm-cool turn into medium royal blue before darker folds. Catch one shorter band on the blue leg cuff. Give the glove a continuous cool ivory plane with a single lavender shade group.\n\nFraming and depth: Preserve image 1's exact 940 by 1673 portrait framing and all marks at the four trim edges, the lower diagonal and all white openings, intersections and crops.\n\nColor roles: Use emerald olive and light oatmeal for hair, warm pale peach skin, royal and cobalt cloth with petrol shadows, toasted gold shoulder fringe, worn copper belt, dark coral seam and soft scarlet half-tone. Keep black masthead, red Japanese accent and dusty rose volume disk with white 3.\n\nSurface behavior: Use opaque smooth paint with a few bright cool reflections, moderately hard clothing fold breaks, and short softer transitions on satin, glove and pale skin. Give the shoulder fringe broad warm gold groups over irregular brown grooves.\n\nDrawing and finish: Keep graphite facial accents, thin lines on the actual drawing and short ink turns. Restrain grain and preserve the standing print shapes, smaller white outlined imprint and red tail mark.\n\nImage inputs in attachment order:\nImage 1 (target): This original grayscale image governs proportions, all lettering, pose, shapes, page boundaries and value group boundaries. Apply the colors inside its drawing.\nImage 2 (finish): Use the sampled blocks for ratios and temperature of blue shadows, royal midtones and the brighter sky blue patches. The blocks contain no intended artwork edges or framing.\n\nChange only these elements:\n- Add selective cobalt, warm flesh, pale lavender and gold color and material to the existing gray planes.\n- Restore exactly one red Japanese title accent and the warm red disk with numeral 3, keeping their size and position.\n\nPreserve these elements:\n- All original contours, face, finger joints, original lettering, publisher mark, and the exact blue thigh and arm overlaps.\n- Four full page edges and the black masthead. The gray drawing controls placement and broad anatomy."
+    },
+    {
+      "name": "tide-line-mass-green-hair",
+      "base": "tide-line-mass-style-color",
+      "reference": "ref-07",
+      "stage": "local-color-refinement",
+      "attachments": [
+        "tide-line-mass-style-color.png"
+      ],
+      "editRegions": [
+        [
+          0.31,
+          0.076,
+          0.528,
+          0.27
+        ]
+      ],
+      "prompt": "Retouch image 1, an original adult Storm Scout manga cover. Keep the original perspective, gaze, face, face proportions, costume silhouette, chain, exact existing lettering, Volume 3, imprint placement, four page edges and 940 by 1673 long portrait. Preserve the full page and the original manga illustration outside the specified regions.\n\nRecolor only the current gray-olive hair and two irises. Keep exact hair strands and all skin or outline positions. Add a luminous natural yellow-green half-tone through the lower two-thirds of the hair plane, with restrained dark moss under the fringe and warm ivory at the top. At two small strand turns add a pale cool mint reflected accent. Preserve the current tapered shadows and smooth paint. Give each iris a small pale muted cyan highlight within the original iris edge. Keep the face, ink and cloth intact."
+    },
+    {
+      "name": "tide-line-mass-green-and-facing",
+      "base": "tide-line-mass-style-color",
+      "reference": "ref-07",
+      "stage": "local-color-refinement",
+      "attachments": [
+        "tide-line-mass-style-color.png"
+      ],
+      "editRegions": [
+        [
+          0.31,
+          0.076,
+          0.528,
+          0.27
+        ],
+        [
+          0.231,
+          0.322,
+          0.383,
+          0.142
+        ],
+        [
+          0.219,
+          0.785,
+          0.771,
+          0.21
+        ]
+      ],
+      "prompt": "Retouch image 1, an original adult Storm Scout manga cover. Keep the original perspective, gaze, face, face proportions, costume silhouette, chain, exact existing lettering, Volume 3, imprint placement, four page edges and 940 by 1673 long portrait. Preserve the full page and the original manga illustration outside the specified regions.\n\nRecolor only the current gray-olive hair and two irises. Keep exact hair strands and all skin or outline positions. Add a luminous natural yellow-green half-tone through the lower two-thirds of the hair plane, with restrained dark moss under the fringe and warm ivory at the top. At two small strand turns add a pale cool mint reflected accent. Preserve the current tapered shadows and smooth paint. Give each iris a small pale muted cyan highlight within the original iris edge. Keep the face, ink and cloth intact.\n\nRepaint the local shoulder fringe and the upper round blue foreground band. On the shoulder bring the pointed gold tips into fewer irregular softly squared tabs, with broad golden ochre reflecting into warm orange brown at joins. Keep the existing cap, position and footprint. On the foreground band paint a pale sky-cobalt facing, add a continuous short scarlet outer edge nearest the thigh, and keep the broad blue leg diagonal. Give blue satin a broad reflective patch that rolls to medium royal blue, with a single sharply stopped return at the seam. No geometry other than this edge and fringe texture should move."
+    },
+    {
+      "name": "tide-thin-ink-soft-glove",
+      "base": "tide-wider-publisher-imprint",
+      "reference": "ref-07",
+      "stage": "local-finish-refinement",
+      "attachments": [
+        "tide-wider-publisher-imprint.png"
+      ],
+      "editRegions": [
+        [
+          0.296,
+          0.203,
+          0.438,
+          0.145
+        ],
+        [
+          0,
+          0.654,
+          0.395,
+          0.163
+        ]
+      ],
+      "prompt": "Retouch image 1, the original adult Storm Scout cover, strictly within the areas named. Keep the original 940 by 1673 tall page and all content at its full four trim edges. Preserve the same adult character, facial likeness, gaze, eye placement, pale green hair silhouette, leftward sleeve, volume 3 badge and print, exact Japanese title and credits, black flare masthead, brand and original lower-leg diagonal. Keep the established shapes, colors and lettering in all other regions.\n\nSoften the small nose and under-eye highlights without moving the eyes or mouth. Use a single narrow warm ivory highlight along the lit side of the nose that fades through a peach plane into the cheek. Preserve the existing bold upper lash but use only the existing short lower charcoal accents, softening their taper where they meet skin. In the existing pale glove, group hard white specular flecks into a continuous cool ivory back-of-hand plane with one subdued lavender shade under the knuckle ridge and two small breaks at folds. Keep all current fingers, cuff and contact edge."
+    },
+    {
+      "name": "tide-muted-glove-and-gold",
+      "base": "tide-wider-publisher-imprint",
+      "reference": "ref-07",
+      "stage": "local-finish-refinement",
+      "attachments": [
+        "tide-wider-publisher-imprint.png"
+      ],
+      "editRegions": [
+        [
+          0.296,
+          0.203,
+          0.438,
+          0.145
+        ],
+        [
+          0,
+          0.654,
+          0.395,
+          0.163
+        ],
+        [
+          0.237,
+          0.342,
+          0.405,
+          0.157
+        ],
+        [
+          0.773,
+          0.442,
+          0.225,
+          0.138
+        ]
+      ],
+      "prompt": "Retouch image 1, the original adult Storm Scout cover, strictly within the areas named. Keep the original 940 by 1673 tall page and all content at its full four trim edges. Preserve the same adult character, facial likeness, gaze, eye placement, pale green hair silhouette, leftward sleeve, volume 3 badge and print, exact Japanese title and credits, black flare masthead, brand and original lower-leg diagonal. Keep the established shapes, colors and lettering in all other regions.\n\nSoften the small nose and under-eye highlights without moving the eyes or mouth. Use a single narrow warm ivory highlight along the lit side of the nose that fades through a peach plane into the cheek. Preserve the existing bold upper lash but use only the existing short lower charcoal accents, softening their taper where they meet skin. In the existing pale glove, group hard white specular flecks into a continuous cool ivory back-of-hand plane with one subdued lavender shade under the knuckle ridge and two small breaks at folds. Keep all current fingers, cuff and contact edge.\n\nOn the gold shoulder fringes keep the rounded hanging cord ends, exact shape and overlap, while joining the narrow hot lines into three warmer amber light clusters with orange-brown shadow beneath them. Give the cords subtle staggered shorter ends and just two dark separation turns. Keep the underlying fabric and belt. Adjust the render only inside existing gold surfaces and prevent the foil-sharp glare."
+    }
+  ]
+}

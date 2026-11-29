@@ -11,7 +11,7 @@ Read [the draft contract](references/draft.md) when writing or changing a draft.
 
 - **New image.** Write its moment and seven decisions. Use a plain caption for flexible spatial relationships. Add a layout when lettering, multiple panels, placement or overlaps need numbers.
 - **Reference-led.** Identify which image controls which visible attribute. Inspect each whole image and enlarge the few detail patches that distinguish the style. Separate recurring technique from subject, identity, pose, and artifacts in a screenshot. Use one authority per attribute. In a series, determine which decisions vary by cover.
-- **Edit.** Make the current image attachment 1. List what changes and what is preserved. Describe the smallest affected region and explain how it should join the surrounding image.
+- **Edit.** Make the current image attachment 1. List what changes and what is preserved. Describe the smallest affected region and explain how it should join the surrounding image. For Image API edits, use `mask` and `compile --target api --mask` to mark local edit regions.
 - **Draw and color separately.** Generate original ink art with major value shapes first, then use it as the edit target and a narrowly scoped material board as the paint reference. Use `edges` to check where strong boundaries may have moved in aligned comparisons.
 
 ## Work in one loop

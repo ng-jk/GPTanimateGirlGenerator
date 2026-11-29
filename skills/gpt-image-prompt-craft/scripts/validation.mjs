@@ -130,6 +130,50 @@ test('API canvas fitting requests nearby supported dimensions and keeps prompt f
   assert.match(cli('compile', path, '--target', 'codex', '--fit-canvas').stderr, /requires --target api/);
 });
 
+test('edit masks keep the target dimensions and mark exact edit boxes in the API manifest', async (t) => {
+  const folder = await directory(t);
+  const draftPath = join(folder, 'draft.json');
+  const target = join(folder, 'base.png');
+  const mask = join(folder, 'mask.png');
+  await sharp({ create: { width: 16, height: 32, channels: 3, background: '#193045' } }).png().toFile(target);
+  const original = await readFile(target);
+  const draft = await load(example('manga-cover'));
+  draft.mode = 'edit';
+  draft.change = ['Repaint the sleeve.'];
+  draft.preserve = ['Keep the face and title.'];
+  draft.references[0] = { ...draft.references[0], role: 'target', file: 'base.png' };
+  draft.references.push({ id: 'paint', role: 'finish', file: 'paint.png', use: 'Read the edge of the reflection.' });
+  await writeFile(draftPath, JSON.stringify(draft));
+
+  const created = cli('mask', target, '--edit-region', '0,0,0.25,0.25', '--edit-region', '0.5,0.5,0.5,0.5', '--out', mask);
+  assert.equal(created.status, 0, created.stderr);
+  const { data, info } = await sharp(mask).raw().toBuffer({ resolveWithObject: true });
+  assert.deepEqual([info.width, info.height, info.channels], [16, 32, 4]);
+  const alpha = (x, y) => data[(y * info.width + x) * info.channels + 3];
+  assert.deepEqual([alpha(0, 0), alpha(3, 7), alpha(4, 7), alpha(8, 16), alpha(15, 31), alpha(7, 31)], [0, 0, 255, 0, 0, 255]);
+  const compiled = cli('compile', draftPath, '--target', 'api', '--mask', mask);
+  assert.equal(compiled.status, 0, compiled.stderr);
+  const product = JSON.parse(compiled.stdout);
+  assert.equal(product.endpoint, '/v1/images/edits');
+  assert.deepEqual(product.files, [
+    { field: 'image[]', file: target },
+    { field: 'image[]', file: join(folder, 'paint.png') },
+    { field: 'mask', file: mask },
+  ]);
+  const without = cli('compile', draftPath, '--target', 'api', '--mask', mask, '--without-reference', 'paint');
+  assert.deepEqual(JSON.parse(without.stdout).files, [product.files[0], product.files[2]]);
+  assert.match(cli('compile', draftPath, '--target', 'codex', '--mask', mask).stderr, /edit draft and --target api/);
+  assert.match(cli('compile', draftPath, '--target', 'api', '--mask', mask, '--out', mask).stderr, /different path/);
+  assert.match(cli('mask', target, '--edit-region', '0,0,.25,.25', '--out', target).stderr, /different path/);
+  assert.deepEqual(await readFile(target), original);
+
+  const invalid = join(folder, 'invalid.png');
+  await sharp({ create: { width: 4, height: 8, channels: 4, background: '#00000000' } }).png().toFile(invalid);
+  assert.match(cli('compile', draftPath, '--target', 'api', '--mask', invalid).stderr, /oriented pixel dimensions/);
+  await sharp({ create: { width: 16, height: 32, channels: 4, background: '#000000ff' } }).png().toFile(invalid);
+  assert.match(cli('compile', draftPath, '--target', 'api', '--mask', invalid).stderr, /fully transparent pixels/);
+});
+
 test('a correction updates one decision and leaves the prior draft intact', async () => {
   const draft = await load(example('manga-cover'));
   const correction = await load(example('correction'));

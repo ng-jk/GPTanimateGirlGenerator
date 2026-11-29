@@ -1,5 +1,5 @@
 import { randomInt } from 'node:crypto';
-import { mkdir, realpath, writeFile } from 'node:fs/promises';
+import { mkdir, realpath, stat, writeFile } from 'node:fs/promises';
 import { basename, extname, join, resolve } from 'node:path';
 import sharp from 'sharp';
 import { validBox } from './core.mjs';
@@ -23,6 +23,50 @@ function pixelBox(box, width, height) {
   const right = Math.min(width, Math.ceil((box[0] + box[2]) * width));
   const bottom = Math.min(height, Math.ceil((box[1] + box[3]) * height));
   return { left, top, width: Math.max(1, right - left), height: Math.max(1, bottom - top) };
+}
+
+async function orientedSize(file) {
+  const { autoOrient, pages } = await sharp(file, { limitInputPixels }).metadata();
+  if ((pages ?? 1) !== 1) throw new Error('Use a single image for the edit target.');
+  return autoOrient;
+}
+
+export async function createEditMask(target, regions, output) {
+  if (!regions?.length) throw new Error('Give at least one edit region for the mask.');
+  const targetPath = await realpath(target);
+  const outputPath = await realpath(output).catch((error) => {
+    if (error.code === 'ENOENT') return resolve(output);
+    throw error;
+  });
+  if (targetPath === outputPath) throw new Error('Use a different path for the mask and the target image.');
+  const { width, height } = await orientedSize(target);
+  const alpha = Buffer.alloc(width * height, 255);
+  for (const region of regions) {
+    const box = pixelBox(region, width, height);
+    for (let row = box.top; row < box.top + box.height; row++) {
+      const offset = row * width + box.left;
+      alpha.fill(0, offset, offset + box.width);
+    }
+  }
+  const png = await sharp({ create: { width, height, channels: 3, background: '#000000' } })
+    .joinChannel(alpha, { raw: { width, height, channels: 1 } }).png().toBuffer();
+  if (png.length >= 4_000_000) throw new Error('The edit mask must be smaller than 4 MB.');
+  await writeFile(output, png);
+  return { width, height, regions };
+}
+
+export async function checkEditMask(target, file) {
+  if ((await stat(file)).size >= 4_000_000) throw new Error('The edit mask must be smaller than 4 MB.');
+  const image = sharp(file, { limitInputPixels });
+  const [targetSize, metadata] = await Promise.all([orientedSize(target), image.metadata()]);
+  if (metadata.format !== 'png' || !metadata.hasAlpha || (metadata.pages ?? 1) !== 1) {
+    throw new Error('Use a single PNG edit mask with an alpha channel.');
+  }
+  if (metadata.width !== targetSize.width || metadata.height !== targetSize.height) {
+    throw new Error('The edit mask must match the target’s oriented pixel dimensions.');
+  }
+  const { channels } = await image.stats();
+  if (channels.at(-1).min !== 0) throw new Error('The edit mask needs fully transparent pixels in the edit area.');
 }
 
 export async function inspect(file, region) {

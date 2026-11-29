@@ -32,6 +32,8 @@ For new artwork, start with a generation draft or use [separate ink and color pa
 
 The strict benchmark uses five visual axes and both thumbnail and detail views. It requires **100/100 style**, at least **90/100 illustration quality**, and at least **90/100 cover type**. The area and edge measurements support diagnosis. The final rating comes from independent visual review. Use `craft paired` to compare candidates across independent reviews that share the same starting cover. [Review protocol](skills/gpt-image-prompt-craft/references/review.md) · [Cover benchmark](benchmarks/cover-fidelity)
 
+For local edits through the Image API, the CLI can create a PNG mask and compile a validated multipart manifest. [Masked edit usage](skills/gpt-image-prompt-craft/references/draft.md#guide-a-local-api-edit-with-a-mask)
+
 ## Earlier browser app
 
 The previous Cover Studio browser app and ten illustrations are retained in this repository. Its gallery used an earlier rubric and threshold of 90. To run the app, copy `.env.example` to `.env`, set `OPENAI_API_KEY` for billable generation and review, and run `npm start`. The gallery works without a key. [Open Cover Studio](http://127.0.0.1:4077)

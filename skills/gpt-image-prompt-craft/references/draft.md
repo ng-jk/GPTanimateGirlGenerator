@@ -24,6 +24,17 @@ Run `layout` and inspect the preview. The optional source overlay should share t
 
 For API edits starting from an existing raster with uneven dimensions, use `compile draft.json --target api --fit-canvas`. This selects a neighboring GPT Image 2 size on the API's 16-pixel grid and sets it in both the request and prompt. The ratio can change by up to 2%. If no nearby supported size meets that limit, choose a supported design canvas. Check both returned dimensions before running `drift`. [GPT Image sizing rules](https://developers.openai.com/api/docs/guides/image-generation#size-and-quality-options)
 
+## Guide a local API edit with a mask
+
+Use `mask` to mark one or more rectangles on the first input image. The command writes a PNG with transparent edit regions and opaque surroundings, at the target's oriented pixel dimensions. `compile --target api --mask` checks the PNG and includes it under the `mask` multipart field. The target image stays first and optional references follow it.
+
+```shell
+node scripts/craft.mjs mask artwork.png --edit-region 0.2,0.3,0.4,0.14 --out sleeve-mask.png
+node scripts/craft.mjs compile edit-draft.json --target api --mask sleeve-mask.png --out sleeve-request.json
+```
+
+Use the manifest in your Image API client and send each listed file as multipart data. GPT Image uses the mask as editing guidance. Compare the result with the target to verify preserved artwork. If you also fit the output canvas, the mask dimensions still follow the input image. [OpenAI Image API edit reference](https://developers.openai.com/api/reference/resources/images/methods/edit)
+
 ## Reference-led reverse engineering
 
 1. Identify actual artwork bounds before measuring. Exclude status bars, watermarks, player controls and unrelated attachments from references. Keep an intact private source copy if needed.

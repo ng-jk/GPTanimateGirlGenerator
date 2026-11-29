@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **84.7/100** for style, with a range of **80–87/100**. Illustration scores range from 90 to 94 and manga-cover type from 92 to 96. Storm Scout uses the wider publisher imprint. It won all three direct comparisons against the outgoing cover. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **84.8/100** for style, with a range of **81–87/100**. Illustration scores range from 90 to 94 and manga-cover type from 92 to 96. Storm Scout uses the softer face and glove repaint. It won both direct comparisons against the outgoing cover. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -357,6 +357,12 @@ The separate construction changes scored 76–81 for style. Narrowing the red bo
 One compiled edit tested no boards, the grayscale ink board alone, the sampled paint board alone, and both boards. In the single-board comparison the scores were 76, 74 and 80. In the two-board comparison the scores were 78 without the boards and 83 with both. The paint softened some blue and lavender transitions. All four outputs widened the target aspect ratio by about 9%. Explicitly preserving the portrait dimensions restored the 940 × 1673 canvas in the target-only follow-up. That edit still changed 18.77% of sampled pixels outside the planned boxes. The corrected two-board variant remained wider and scored 77 in its review. Each condition used one render. [Draft](drafts/tide-ink-and-color-variants.json) · [Framing correction](corrections/tide-preserve-portrait-canvas.json) · [Measurements](tide-ink-and-junctions-measurements.json)
 
 The wider imprint won three direct comparisons against the outgoing shortlist cover, 80 to 75, 86 to 76, and 81 to 73. The shortlist uses the actual review closest to the median style score among reviews meeting both quality minimums. It scored 80 for style, 90 for illustration and 96 for type. The edit held the original canvas and changed 0.75% of sampled pixels outside the planned area. Reviewers still saw deep navy transitions across the sleeve and finer gold braid than in the reference. The ledger contains 308 generated studies and 406 blind rechecks. [Paired comparison report](tide-ink-and-junctions-paired.json) · [Trial ledger](trials.json)
+
+## Storm Scout grayscale drawing and highlight recovery
+
+The one-pass color redraw scored 73 for style. The color passes over new grayscale drawing scored 79–81 on their first comparisons, with illustration at 91–94. The incoming cover scored 85 in each of the two color comparisons. The grayscale approach kept the 940 × 1673 output and had a nearby strong transition for 97.3–99.7% of strong ink edges in the sampled sleeve, glove and foreground leg crops. Reviewers still identified matte cloth, pointed gold fringe and different hair color. Restoring green hair and a red-edged facing reached 79 and 83 for style in two comparisons. [Exact prompts](tide-line-mass-experiments.json) · [Color pass draft](drafts/tide-line-mass-color.json) · [Edge measurements](tide-line-mass-measurements.json)
+
+The direct repaint of the incoming cover grouped the bright cheek and glove marks into softer pink and lavender planes. It scored 81 to 77 and 81 to 75 in two matched blind reviews. Both gave it 90 for illustration and at least 93 for cover type. Its first review is recorded in the shortlist. The broader repaint that also adjusted the gold scored 80 and 79 for style. The selected repaint held the existing canvas and changed 3.06% of sampled pixels outside the planned rectangles. The cool outer sleeve band, compact credit stack and larger white opening beside the far sleeve still differ from the source. The ledger contains 318 generated studies and 417 blind rechecks. [Paired comparison report](tide-line-mass-paired.json) · [Trial ledger](trials.json)
 
 ## Run the benchmark
 

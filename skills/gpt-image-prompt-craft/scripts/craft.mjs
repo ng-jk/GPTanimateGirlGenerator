@@ -8,7 +8,7 @@ import { compareBlindReviews, evaluate, evaluateBatch } from './review.mjs';
 const usage = `GPT Image Prompt Craft
 
   craft lint DRAFT
-  craft compile DRAFT [--target chatgpt|codex|api] [--without-reference ID ...] [--out FILE] [--model ID] [--quality high] [--fit-canvas]
+  craft compile DRAFT [--target chatgpt|codex|api] [--without-reference ID]... [--out FILE] [--model ID] [--quality high] [--fit-canvas] [--mask FILE.png]
   craft layout DRAFT --out FILE.png [--overlay REFERENCE]
   craft plate DRAFT --out FILE.png
   craft board BOARD.json --out FILE.png
@@ -17,6 +17,7 @@ const usage = `GPT Image Prompt Craft
   craft verify CANDIDATE REFERENCE... [--region left,top,width,height] [--ref-region left,top,width,height] [--sheet FILE.png] [--out FILE.json]
   craft regions CANDIDATE REFERENCE REGIONS.json [--sheet FILE.png] [--out FILE.json]
   craft blind REFERENCE CANDIDATE CANDIDATE... --out NEW_DIRECTORY [--regions REGIONS.json]
+  craft mask TARGET --edit-region left,top,width,height [--edit-region ...] --out FILE.png
   craft drift BEFORE AFTER --edit-region left,top,width,height [--edit-region ...] [--out FILE.json]
   craft edges BEFORE AFTER [--region left,top,width,height] [--out FILE.json]
   craft apply DRAFT CORRECTION --out NEW-DRAFT.json
@@ -34,6 +35,7 @@ const options = {
   quality: { type: 'string' },
   'without-reference': { type: 'string', multiple: true },
   'fit-canvas': { type: 'boolean' },
+  mask: { type: 'string' },
   overlay: { type: 'string' },
   region: { type: 'string' },
   'ref-region': { type: 'string', multiple: true },
@@ -47,7 +49,7 @@ const options = {
 
 const spec = {
   lint: { paths: 1, options: [] },
-  compile: { paths: 1, options: ['target', 'out', 'model', 'quality', 'without-reference', 'fit-canvas'] },
+  compile: { paths: 1, options: ['target', 'out', 'model', 'quality', 'without-reference', 'fit-canvas', 'mask'] },
   layout: { paths: 1, options: ['out', 'overlay'], out: true },
   plate: { paths: 1, options: ['out'], out: true },
   board: { paths: 1, options: ['out'], out: true },
@@ -56,6 +58,7 @@ const spec = {
   verify: { paths: 2, variadic: true, options: ['region', 'ref-region', 'out', 'sheet'] },
   regions: { paths: 3, options: ['out', 'sheet'] },
   blind: { paths: 3, variadic: true, options: ['out', 'regions'], out: true },
+  mask: { paths: 1, options: ['edit-region', 'out'], out: true },
   drift: { paths: 2, options: ['out', 'edit-region'] },
   edges: { paths: 2, options: ['out', 'region'] },
   apply: { paths: 2, options: ['out'], out: true },
@@ -104,7 +107,11 @@ async function main() {
       const target = values.target ?? 'chatgpt';
       if (!['chatgpt', 'codex', 'api'].includes(target)) throw new Error('Target must be chatgpt, codex or api.');
       if (values['fit-canvas'] && target !== 'api') throw new Error('Canvas fitting requires --target api.');
-      const product = compile(await load(first), {
+      const draft = await load(first);
+      if (values.mask !== undefined && (target !== 'api' || draft.mode !== 'edit')) {
+        throw new Error('An edit mask requires an edit draft and --target api.');
+      }
+      const product = compile(draft, {
         model: values.model,
         quality: values.quality,
         withoutReference: values['without-reference'],
@@ -112,8 +119,17 @@ async function main() {
       });
       const base = dirname(resolve(first));
       const attachmentPaths = product.references.map(({ file }) => resolve(base, file));
+      const files = product.request.files.map((file, i) => ({ ...file, file: attachmentPaths[i] }));
+      if (values.mask !== undefined) {
+        if (values.out && [resolve(values.mask), ...attachmentPaths].includes(resolve(values.out))) {
+          throw new Error('Use a different path for the compiled manifest and its image files.');
+        }
+        const { checkEditMask } = await import('./vision.mjs');
+        await checkEditMask(attachmentPaths[0], values.mask);
+        files.push({ field: 'mask', file: resolve(values.mask) });
+      }
       const result = target === 'chatgpt' ? product.prompt : target === 'api'
-        ? { ...product.request, files: product.request.files.map((file, i) => ({ ...file, file: attachmentPaths[i] })) }
+        ? { ...product.request, files }
         : { prompt: product.prompt, ...(attachmentPaths.length ? { referenced_image_paths: attachmentPaths } : {}) };
       return emit(result, values.out);
     }
@@ -181,6 +197,12 @@ async function main() {
       const { blindReviewPack } = await import('./vision.mjs');
       const detailSpec = values.regions === undefined ? undefined : await load(values.regions);
       return emit(await blindReviewPack(first, paths.slice(1), values.out, detailSpec));
+    }
+    case 'mask': {
+      const { createEditMask } = await import('./vision.mjs');
+      const regions = values['edit-region']?.map(regionOf);
+      if (regions?.includes(undefined)) throw new Error('Give a normalized box for every edit region.');
+      return emit(await createEditMask(first, regions, values.out));
     }
     case 'drift':
     case 'edges': {
