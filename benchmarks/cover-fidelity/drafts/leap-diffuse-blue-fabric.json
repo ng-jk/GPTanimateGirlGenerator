@@ -1,0 +1,46 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Retouch this exact tall full-bleed manga cover. Paint only the existing blue fabric on the leaping adult acrobat.",
+  "focal": "The original face and pose remain the center, with quieter blue planes in the garment.",
+  "decisions": {
+    "moment": "Keep the exact original pose.",
+    "values": "Widen visible blue midtones and use local deep creases.",
+    "light": "Set broad soft reflected planes against short sharp contact edges.",
+    "space": "Preserve the original silhouette, crop and overlaps.",
+    "color": "Use dark cobalt, cool slate, small pale blue and muted mauve where present.",
+    "material": "Opaque quiet paint with local fold structure and subtle sheen.",
+    "finish": "Keep clean ink and original editorial hierarchy."
+  },
+  "references": [
+    {
+      "id": "target",
+      "file": "../reference-inputs/leap-underskirt-inked-scallops.png",
+      "role": "target",
+      "use": "The exact original complete generated cover. Preserve its illustration locations and all editorial elements."
+    },
+    {
+      "id": "paint",
+      "file": "../reference-inputs/leap-diffuse-blue-board.png",
+      "role": "finish",
+      "use": "Four close crops show the reference's broad shadow and opaque blue highlights. Use their edge transitions, reflection scale and balance of slate blue, cobalt and mauve. The diagrams of folds, pose, text and outlines of the original image remain the authority."
+    }
+  ],
+  "change": [
+    "Replace the longest bright electric-blue and violet streaks on the navy skirt and fitted bodice with a few broader opaque cobalt and blue-charcoal planes. Let a lit bulge be a soft medium-blue patch fading into the adjacent dark. Stop each highlight where an existing fold turns away.",
+    "Break the narrow continuous reflected light on the crossing blue sleeve into two or three short cooler satin highlights. Keep its long light-blue stripe in the same shape, with soft color inside the stripe and a firm outer edge.",
+    "Paint a small dark tapered ink mark at selected existing deep fold starts and leave the broad surfaces quiet. Retain a blue middle value and the darkest darks at contact rather than flattening the cloth into one shadow.",
+    "Keep the current pale scalloped lining, red front border, gold hardware, lifted boots, low periwinkle and pink field and all existing seams, curves and leg openings. Paint only inside the visible blue fabric."
+  ],
+  "preserve": [
+    "Hold the exact 106:183 narrow printed frame and the upper pose, face, hair, gloves, collar, all original outlines and painted objects, the existing large masthead, badge, editorial wording and their placements. Return the entire cover."
+  ],
+  "exclude": [
+    "continuous electric violet or cyan reflections",
+    "a new outer border",
+    "changed typography"
+  ]
+}

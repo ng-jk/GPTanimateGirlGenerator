@@ -1,0 +1,166 @@
+{
+  "method": "Compile each matched compact retouch with and without its optional four-tile fabric board. Use the same original cover, change list and paint-only preserve list for each pair. Follow up from each board-assisted repaint with a small reflection change, on the crossing sleeve stripe for Leap and under the knee binding for Tide.",
+  "origin": "generated-retouch",
+  "lanes": {
+    "leap": {
+      "reference": "ref-21",
+      "anchor": "leap-underskirt-inked-scallops.png",
+      "priorShortlist": "leap-underskirt-inked-scallops.png",
+      "reviewRegions": "phase68/leap-regions.json",
+      "editRegion": [
+        0.019,
+        0.337,
+        0.962,
+        0.655
+      ],
+      "probes": {
+        "front navy skirt": {
+          "ref": [
+            0.444,
+            0.706,
+            0.157,
+            0.191
+          ],
+          "target": [
+            0.437,
+            0.703,
+            0.158,
+            0.227
+          ]
+        },
+        "crossing sleeve below stripe": {
+          "ref": [
+            0.24,
+            0.42,
+            0.229,
+            0.065
+          ],
+          "target": [
+            0.218,
+            0.426,
+            0.231,
+            0.061
+          ]
+        }
+      },
+      "board": {
+        "recipe": "boards/leap-diffuse-blue-board.json",
+        "attachment": "leap-diffuse-blue-board.png"
+      },
+      "draft": "drafts/leap-diffuse-blue-fabric.json",
+      "conditions": [
+        {
+          "candidate": "leap-diffuse-blue-text.png",
+          "condition": "text",
+          "attachments": [
+            "leap-underskirt-inked-scallops.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRetouch this exact tall full-bleed manga cover. Paint only the existing blue fabric on the leaping adult acrobat.\n\nChange only these elements:\n- Replace the longest bright electric-blue and violet streaks on the navy skirt and fitted bodice with a few broader opaque cobalt and blue-charcoal planes. Let a lit bulge be a soft medium-blue patch fading into the adjacent dark. Stop each highlight where an existing fold turns away.\n- Break the narrow continuous reflected light on the crossing blue sleeve into two or three short cooler satin highlights. Keep its long light-blue stripe in the same shape, with soft color inside the stripe and a firm outer edge.\n- Paint a small dark tapered ink mark at selected existing deep fold starts and leave the broad surfaces quiet. Retain a blue middle value and the darkest darks at contact rather than flattening the cloth into one shadow.\n- Keep the current pale scalloped lining, red front border, gold hardware, lifted boots, low periwinkle and pink field and all existing seams, curves and leg openings. Paint only inside the visible blue fabric.\n\nPreserve these elements:\n- Hold the exact 106:183 narrow printed frame and the upper pose, face, hair, gloves, collar, all original outlines and painted objects, the existing large masthead, badge, editorial wording and their placements. Return the entire cover.\n\nImage inputs in attachment order:\nImage 1 (target): The exact original complete generated cover. Preserve its illustration locations and all editorial elements.\n\nKeep the image free of continuous electric violet or cyan reflections, a new outer border, changed typography."
+        },
+        {
+          "candidate": "leap-diffuse-blue-board.png",
+          "condition": "board",
+          "attachments": [
+            "leap-underskirt-inked-scallops.png",
+            "leap-diffuse-blue-board.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRetouch this exact tall full-bleed manga cover. Paint only the existing blue fabric on the leaping adult acrobat.\n\nChange only these elements:\n- Replace the longest bright electric-blue and violet streaks on the navy skirt and fitted bodice with a few broader opaque cobalt and blue-charcoal planes. Let a lit bulge be a soft medium-blue patch fading into the adjacent dark. Stop each highlight where an existing fold turns away.\n- Break the narrow continuous reflected light on the crossing blue sleeve into two or three short cooler satin highlights. Keep its long light-blue stripe in the same shape, with soft color inside the stripe and a firm outer edge.\n- Paint a small dark tapered ink mark at selected existing deep fold starts and leave the broad surfaces quiet. Retain a blue middle value and the darkest darks at contact rather than flattening the cloth into one shadow.\n- Keep the current pale scalloped lining, red front border, gold hardware, lifted boots, low periwinkle and pink field and all existing seams, curves and leg openings. Paint only inside the visible blue fabric.\n\nPreserve these elements:\n- Hold the exact 106:183 narrow printed frame and the upper pose, face, hair, gloves, collar, all original outlines and painted objects, the existing large masthead, badge, editorial wording and their placements. Return the entire cover.\n\nImage inputs in attachment order:\nImage 1 (target): The exact original complete generated cover. Preserve its illustration locations and all editorial elements.\nImage 2 (finish): Four close crops show the reference's broad shadow and opaque blue highlights. Use their edge transitions, reflection scale and balance of slate blue, cobalt and mauve. The diagrams of folds, pose, text and outlines of the original image remain the authority.\n\nKeep the image free of continuous electric violet or cyan reflections, a new outer border, changed typography."
+        },
+        {
+          "candidate": "leap-diffuse-blue-elbow-flash.png",
+          "condition": "two broken stripe highlights",
+          "attachments": [
+            "leap-diffuse-blue-board.png"
+          ],
+          "prompt": "Retouch this exact already printed tall full-bleed 106:183 manga cover. Edit only the broad pale blue stripe of the existing crossing sleeve between the shoulder at left and the white glove at right. Keep its exact outer shape and position. Within that stripe, give the elbow bend a short blue-gray fold shadow crossing the stripe at a slant, then a limited cool white-silver flash where the fabric turns toward light. Add one softer smaller powder-blue to ice-white reflection toward the wrist and keep broad calm cool blue between the two lights. The small reflected planes should paint as part of the cloth, with short firm starts and slightly soft ends. Keep every dark ink crease, existing opaque broad navy and cobalt body paint, left pale underskirt, red edging, original artwork and all original pose, shape, trim and print. Preserve the full complete tall cover exactly outside the stripe.",
+          "editRegion": [
+            0.19,
+            0.286,
+            0.563,
+            0.177
+          ]
+        }
+      ]
+    },
+    "tide": {
+      "reference": "ref-07",
+      "anchor": "tide-shape-junction-folded-binding.png",
+      "priorShortlist": "tide-shape-junction-folded-binding.png",
+      "reviewRegions": "phase68/tide-regions.json",
+      "editRegion": [
+        0,
+        0.374,
+        0.999,
+        0.626
+      ],
+      "probes": {
+        "front cobalt jacket": {
+          "ref": [
+            0.426,
+            0.446,
+            0.156,
+            0.106
+          ],
+          "target": [
+            0.443,
+            0.468,
+            0.154,
+            0.108
+          ]
+        },
+        "near knee blue plane": {
+          "ref": [
+            0.736,
+            0.852,
+            0.219,
+            0.117
+          ],
+          "target": [
+            0.705,
+            0.892,
+            0.249,
+            0.094
+          ]
+        }
+      },
+      "board": {
+        "recipe": "boards/tide-diffuse-blue-board.json",
+        "attachment": "tide-diffuse-blue-board.png"
+      },
+      "draft": "drafts/tide-diffuse-blue-fabric.json",
+      "conditions": [
+        {
+          "candidate": "tide-diffuse-blue-text.png",
+          "condition": "text",
+          "attachments": [
+            "tide-shape-junction-folded-binding.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRetouch this exact tall full-bleed manga cover. Paint only the existing blue fabric on the adult uniformed heroine.\n\nChange only these elements:\n- Repaint the blue jacket and blue stocking inside their exact existing outlines, with slightly lower cobalt saturation and wider visible blue midtone areas. Put the lit turn on each rounded fabric panel into a broad powder-cobalt plane fading softly into dark navy. Limit the strongest blues to a few small turns near the outer edge.\n- Keep the lit roll of the near knee and the cool farther edge distinct. Make the large knee light lower contrast and a little farther right, with a few opaque medium-blue shapes rather than full-width cyan. Paint only in the blue fabric and preserve the knee overlapping the distant sleeve.\n- Keep only slightly harder transitions immediately below the upper stocking cuff edge and where the sleeve bends. Retain the distinct folded blue cuff, sharp red binding turn, aged gold clasp, all contours, seams and layering, original red and gold hardware, white glove and pale thigh.\n\nPreserve these elements:\n- Hold the exact 106:183 narrow printed frame and the upper pose, face, hair, gloves, collar, all original outlines and painted objects, the existing large masthead, badge, editorial wording and their placements. Return the entire cover.\n\nImage inputs in attachment order:\nImage 1 (target): The exact original complete generated cover. Preserve its illustration locations and all editorial elements.\n\nKeep the image free of continuous electric violet or cyan reflections, a new outer border, changed typography."
+        },
+        {
+          "candidate": "tide-diffuse-blue-board.png",
+          "condition": "board",
+          "attachments": [
+            "tide-shape-junction-folded-binding.png",
+            "tide-diffuse-blue-board.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRetouch this exact tall full-bleed manga cover. Paint only the existing blue fabric on the adult uniformed heroine.\n\nChange only these elements:\n- Repaint the blue jacket and blue stocking inside their exact existing outlines, with slightly lower cobalt saturation and wider visible blue midtone areas. Put the lit turn on each rounded fabric panel into a broad powder-cobalt plane fading softly into dark navy. Limit the strongest blues to a few small turns near the outer edge.\n- Keep the lit roll of the near knee and the cool farther edge distinct. Make the large knee light lower contrast and a little farther right, with a few opaque medium-blue shapes rather than full-width cyan. Paint only in the blue fabric and preserve the knee overlapping the distant sleeve.\n- Keep only slightly harder transitions immediately below the upper stocking cuff edge and where the sleeve bends. Retain the distinct folded blue cuff, sharp red binding turn, aged gold clasp, all contours, seams and layering, original red and gold hardware, white glove and pale thigh.\n\nPreserve these elements:\n- Hold the exact 106:183 narrow printed frame and the upper pose, face, hair, gloves, collar, all original outlines and painted objects, the existing large masthead, badge, editorial wording and their placements. Return the entire cover.\n\nImage inputs in attachment order:\nImage 1 (target): The exact original complete generated cover. Preserve its illustration locations and all editorial elements.\nImage 2 (finish): Four close crops show the reference's broader softened blue midtones and the scale of isolated stronger highlights. Apply the paint behavior to the present jacket and knee. The original cover supplies all silhouettes, ink contours, lettering and position.\n\nKeep the image free of continuous electric violet or cyan reflections, a new outer border, changed typography."
+        },
+        {
+          "candidate": "tide-diffuse-blue-knee-return.png",
+          "condition": "localized cyan turn on knee and far sleeve",
+          "attachments": [
+            "tide-diffuse-blue-board.png"
+          ],
+          "prompt": "Retouch this exact original full-bleed tall 106:183 printed manga cover. Paint only the near blue stocking at the right half of the knee and its immediately adjacent distant blue sleeve edge. Restore a localized brighter cobalt and pale icy-blue sweep just below the red binding on the knee, broad and gently diagonal toward the outer right edge, with one firm upper turn and softer ends. Let it open into a medium cobalt body color as it falls down the near knee. Add only a narrow quieter blue reflection on the farther sleeve immediately above that overlap, leaving a slim dark contact that clearly separates sleeve and knee. Keep the other jacket and the knee's strong navy underneath. Hold the exact folded cuff shape, red piping, small gold fitting, light thigh, cyan sliver already at the right crop, knee silhouette, arm, face, material of all other areas, type, badge, and original paper trim. Return the complete exact cover.",
+          "editRegion": [
+            0.436,
+            0.756,
+            0.564,
+            0.244
+          ]
+        }
+      ]
+    }
+  }
+}
