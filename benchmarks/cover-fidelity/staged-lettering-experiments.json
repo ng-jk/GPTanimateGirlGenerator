@@ -1,0 +1,186 @@
+{
+  "method": "Create unlettered original full artwork using only a cropped local material board. Add the same printed cover elements to that generated painting with text alone or with a flat print proof. The one-pass control uses the same local material board, position instructions and proof to draw and letter a new cover together. Each condition has one native GPT Image sample.",
+  "lanes": {
+    "blade": {
+      "reference": "ref-19",
+      "anchor": "blade-narrow-finish-donor.png",
+      "priorShortlist": "blade-narrow-finish-donor.png",
+      "board": "boards/blade-unlettered-paint.json",
+      "proof": "drafts/blade-staged-lettering-proof.json",
+      "preparation": {
+        "candidate": "blade-unlettered-art.png",
+        "condition": "preparation",
+        "origin": "new-render",
+        "attachments": [
+          "blade-unlettered-paint.png"
+        ],
+        "prompt": "Draw a finished original, full-bleed painted manga page, 106 parts wide by 183 parts tall. Keep the flat white paper visible behind the artwork. An original adult duelist dives toward the viewer, rose-peach hair swept up into one broad plumed tail and short tapered rose locks. A plain lapis ear fin and olive-rose eyes distinguish her. Place the face at x 57 to 80 percent, y 15 to 36 percent, very close to the upper display area. Her navy violet coat with narrow vermilion seams and antique amber tabs twists toward the left. A foreshortened white glove and ochre round guard touch the left edge around a third down. A broad curved strip of cool steel goes diagonally down and sweeps up through the right trim about three-quarters down. Keep deep shadow contacts separate from its broad irregular ice-white specular face. The farther hand and a slim crossing piece of steel cut into the white on the right. Use a distinct arrangement of blue enamel protective plates, with a simple cobalt kite insignia, a separate amber bracket in the lower-left and pale angular white and blue faces across the lower-right. Let their overlaps read as formed plates with a few short tapered dark marks and large areas of quiet blue. Use broad coherent painted colors, a few opaque ivory reflections and alternating hard and fading edges. Place two quiet pale ochre light areas around the prominent gold and one blue bounce in the main navy panel. Highlight the hair in clumps of peach white and small cool lavender band breaks. Pale face planes use compact mouth and dark tapered eyelids, with just local rose contact shadow. Read Image 1 only as local ink and material samples. Create a distinct original heroine, line drawing, surface marks, exact geometry and details. This is the unlettered illustration master. Keep the painting in the positions described so that the largest figure or emblem partly interrupts an imaginary title spanning the top quarter. Show the complete image edge to edge with no visible characters, masthead, credits, circle seal, words, decorative text or lettering."
+      },
+      "editorialWindows": [
+        [
+          0,
+          0,
+          1,
+          0.265
+        ],
+        [
+          0.01,
+          0.472,
+          0.304,
+          0.16
+        ],
+        [
+          0.048,
+          0.625,
+          0.177,
+          0.102
+        ],
+        [
+          0,
+          0.945,
+          0.41,
+          0.047
+        ]
+      ],
+      "conditions": [
+        {
+          "candidate": "blade-lettering-one-pass.png",
+          "condition": "one pass",
+          "origin": "new-render",
+          "attachments": [
+            "blade-unlettered-paint.png",
+            "blade-staged-lettering-proof.png"
+          ],
+          "prompt": "Draw a finished original, full-bleed painted manga page, 106 parts wide by 183 parts tall. Keep the flat white paper visible behind the artwork. An original adult duelist dives toward the viewer, rose-peach hair swept up into one broad plumed tail and short tapered rose locks. A plain lapis ear fin and olive-rose eyes distinguish her. Place the face at x 57 to 80 percent, y 15 to 36 percent, very close to the upper display area. Her navy violet coat with narrow vermilion seams and antique amber tabs twists toward the left. A foreshortened white glove and ochre round guard touch the left edge around a third down. A broad curved strip of cool steel goes diagonally down and sweeps up through the right trim about three-quarters down. Keep deep shadow contacts separate from its broad irregular ice-white specular face. The farther hand and a slim crossing piece of steel cut into the white on the right. Use a distinct arrangement of blue enamel protective plates, with a simple cobalt kite insignia, a separate amber bracket in the lower-left and pale angular white and blue faces across the lower-right. Let their overlaps read as formed plates with a few short tapered dark marks and large areas of quiet blue. Use broad coherent painted colors, a few opaque ivory reflections and alternating hard and fading edges. Place two quiet pale ochre light areas around the prominent gold and one blue bounce in the main navy panel. Highlight the hair in clumps of peach white and small cool lavender band breaks. Pale face planes use compact mouth and dark tapered eyelids, with just local rose contact shadow. Read Image 1 only as local ink and material samples. Create a distinct original heroine, line drawing, surface marks, exact geometry and details. The final output is the full lettered, professionally printed manga jacket. Image 2 is a flat print proof and supplies lettering positions, scale and page trim. The proof's open white areas are blank guides. Draw all artwork according to the actual scene instructions. Use an oversized dark 'flare' in a heavy high-contrast lowercase serif behind her head and hair, running through both side edges. Let its visible lower edge fall near 23 percent page height. Add 城門奇譚の in black and フレア in vermilion on the preceding top line. Set a narrow, tightly stacked ruled black credit area with 原作 城門企画 and 漫画 御影ハル on the left from 47 to 61 percent page height, its white or pale support following a single existing art edge. Set the round red number 10 just beneath. Set the small tracked black GATEWARD COMICS+ over the existing art flush at the lower-left trim, using a red plus. Keep authentic overlap where depicted objects interrupt the big serif. Return a complete jacket, all four edges."
+        },
+        {
+          "candidate": "blade-lettering-staged-text.png",
+          "condition": "staged text",
+          "origin": "generated-retouch",
+          "attachments": [
+            "blade-unlettered-art.png"
+          ],
+          "prompt": "Finish this exact unlettered manga illustration as a complete printed, tall full-bleed cover, 106 parts wide by 183 parts tall. Add only the foreground and background printed layers with no change to existing figure, pose, drawing, clothing, props, ink, paint, highlights, whites, camera, edges or geometry. Use an oversized dark 'flare' in a heavy high-contrast lowercase serif behind her head and hair, running through both side edges. Let its visible lower edge fall near 23 percent page height. Add 城門奇譚の in black and フレア in vermilion on the preceding top line. Set a narrow, tightly stacked ruled black credit area with 原作 城門企画 and 漫画 御影ハル on the left from 47 to 61 percent page height, its white or pale support following a single existing art edge. Set the round red number 10 just beneath. Set the small tracked black GATEWARD COMICS+ over the existing art flush at the lower-left trim, using a red plus. Let the raised objects and portrait sit clearly in front of the large display word; keep every original face and hand contour, body and materials. Restore pale paint and ink along the lettering contacts if needed. Return the full resulting printed cover at its edges."
+        },
+        {
+          "candidate": "blade-lettering-staged-proof.png",
+          "condition": "staged proof",
+          "origin": "generated-retouch",
+          "attachments": [
+            "blade-unlettered-art.png",
+            "blade-staged-lettering-proof.png"
+          ],
+          "prompt": "Finish this exact unlettered manga illustration as a complete printed, tall full-bleed cover, 106 parts wide by 183 parts tall. Add only the foreground and background printed layers with no change to existing figure, pose, drawing, clothing, props, ink, paint, highlights, whites, camera, edges or geometry. Use an oversized dark 'flare' in a heavy high-contrast lowercase serif behind her head and hair, running through both side edges. Let its visible lower edge fall near 23 percent page height. Add 城門奇譚の in black and フレア in vermilion on the preceding top line. Set a narrow, tightly stacked ruled black credit area with 原作 城門企画 and 漫画 御影ハル on the left from 47 to 61 percent page height, its white or pale support following a single existing art edge. Set the round red number 10 just beneath. Set the small tracked black GATEWARD COMICS+ over the existing art flush at the lower-left trim, using a red plus. Let the raised objects and portrait sit clearly in front of the large display word; keep every original face and hand contour, body and materials. Restore pale paint and ink along the lettering contacts if needed. Return the full resulting printed cover at its edges. Image 2 is a flat placement proof solely for the scale and position of the print layers and the page trim. Its white paper is empty guidance. Use Image 1 for every figure, object and white art shape. Keep existing painted foreground shapes over the black masthead."
+        },
+        {
+          "candidate": "blade-lettering-crossing.png",
+          "condition": "crossing correction",
+          "origin": "generated-retouch",
+          "attachments": [
+            "blade-lettering-staged-text.png"
+          ],
+          "prompt": "Retouch this exact finished full-bleed tall manga jacket, 106 parts wide by 183 parts tall. Keep all existing print, adult heroine's face, hair, gaze, near hand and guard, clothing, main foreground curved steel arc, lower plates, paper and all paint. Refine only the thin existing second piece of steel at the far right. As an illustrated silhouette behind the broad foreground curve, let one narrow pointed steel diagonal sweep upward to the right edge with a short dark back contour and one ivory-blue face. It should emerge from behind the existing foreground arc around 64 percent height, and stay distinct from the larger pale lower plates. Leave a slender white or dark-blue interval wherever those silhouettes approach. Preserve shoulders and glove, and every existing element outside this small painted area. Return the full complete printed cover at its original trim.",
+          "editWindows": [
+            [
+              0.57,
+              0.28,
+              0.43,
+              0.533
+            ]
+          ]
+        }
+      ]
+    },
+    "rings": {
+      "reference": "ref-17",
+      "anchor": "rings-trim-reframe.png",
+      "priorShortlist": "rings-trim-reframe.png",
+      "board": "boards/rings-unlettered-paint.json",
+      "proof": "drafts/rings-staged-lettering-proof.json",
+      "preparation": {
+        "candidate": "rings-unlettered-art.png",
+        "condition": "preparation",
+        "origin": "new-render",
+        "attachments": [
+          "rings-unlettered-paint.png"
+        ],
+        "prompt": "Draw a finished original, full-bleed painted manga page, 106 parts wide by 183 parts tall. Keep the flat white paper visible behind the artwork. An original adult orbit courier, with dusty cobalt hair cut in short blue bangs and two low wavy tail sections tied with one pewter clasp, and warm brown eyes. The camera is directly below and slightly left. She rises on a diagonal from the lower-left corner toward mid-right. Use a compact oval face, broad simple chalk blue hair locks and sparse eyelid ink. Her crown starts near y 22 percent and the nose is near y 39 percent. A chalk-white glove splays upward in the far left at about x 18 percent and reaches the top letter area. Another angular raised glove and shoulder enter and mostly cut through the right trim at about y 40 percent, avoiding a balanced pair of overhead arms. Her indigo and charcoal cropped jacket has one vermilion diagonal seam with two flat brass discs, separate opaque blue shoulder pads and one narrow red cuff. Her hips and loose blue trousers extend through the lower-left diagonal. The nearer knee enters from the lower left and the lower-right edge retains alternating small openings of white and chain. Around her, cool-steel links pass behind one elbow, vanish under cloth and crowd the right-side credit area. Set one floating pale-rose emblem above the head at x 55 to 82 percent and y 4 to 22 percent. It has four uneven enclosed cream cells divided by clear dusty pink channels, a darker rose contour, one small sagging tapered edge, and a broad irregular pale pink-white bloom. Keep each cell simple and readably separate. Quiet low-chroma navy and dusty blue dominate. Use large chalky gloved areas, sharp cool pale turns and faint ink folds, broad opaque blue hair patches with tiny glints only where needed, matte charcoal planes with a few controlled magenta edges, and simple pale pink skin. Reserve strongest pale light for the emblem and upper hand. Let folds separate into roughly shaped large planes with tapered dark ink at some seams. Keep the white paper around the figure clean. Read Image 1 only as local ink and material samples. Create a distinct original heroine, line drawing, surface marks, exact geometry and details. This is the unlettered illustration master. Keep the painting in the positions described so that the largest figure or emblem partly interrupts an imaginary title spanning the top quarter. Show the complete image edge to edge with no visible characters, masthead, credits, circle seal, words, decorative text or lettering."
+      },
+      "editorialWindows": [
+        [
+          0,
+          0,
+          1,
+          0.265
+        ],
+        [
+          0.69,
+          0.745,
+          0.31,
+          0.179
+        ],
+        [
+          0.871,
+          0.252,
+          0.129,
+          0.099
+        ],
+        [
+          0.614,
+          0.949,
+          0.386,
+          0.037
+        ]
+      ],
+      "conditions": [
+        {
+          "candidate": "rings-lettering-one-pass.png",
+          "condition": "one pass",
+          "origin": "new-render",
+          "attachments": [
+            "rings-unlettered-paint.png",
+            "rings-staged-lettering-proof.png"
+          ],
+          "prompt": "Draw a finished original, full-bleed painted manga page, 106 parts wide by 183 parts tall. Keep the flat white paper visible behind the artwork. An original adult orbit courier, with dusty cobalt hair cut in short blue bangs and two low wavy tail sections tied with one pewter clasp, and warm brown eyes. The camera is directly below and slightly left. She rises on a diagonal from the lower-left corner toward mid-right. Use a compact oval face, broad simple chalk blue hair locks and sparse eyelid ink. Her crown starts near y 22 percent and the nose is near y 39 percent. A chalk-white glove splays upward in the far left at about x 18 percent and reaches the top letter area. Another angular raised glove and shoulder enter and mostly cut through the right trim at about y 40 percent, avoiding a balanced pair of overhead arms. Her indigo and charcoal cropped jacket has one vermilion diagonal seam with two flat brass discs, separate opaque blue shoulder pads and one narrow red cuff. Her hips and loose blue trousers extend through the lower-left diagonal. The nearer knee enters from the lower left and the lower-right edge retains alternating small openings of white and chain. Around her, cool-steel links pass behind one elbow, vanish under cloth and crowd the right-side credit area. Set one floating pale-rose emblem above the head at x 55 to 82 percent and y 4 to 22 percent. It has four uneven enclosed cream cells divided by clear dusty pink channels, a darker rose contour, one small sagging tapered edge, and a broad irregular pale pink-white bloom. Keep each cell simple and readably separate. Quiet low-chroma navy and dusty blue dominate. Use large chalky gloved areas, sharp cool pale turns and faint ink folds, broad opaque blue hair patches with tiny glints only where needed, matte charcoal planes with a few controlled magenta edges, and simple pale pink skin. Reserve strongest pale light for the emblem and upper hand. Let folds separate into roughly shaped large planes with tapered dark ink at some seams. Keep the white paper around the figure clean. Read Image 1 only as local ink and material samples. Create a distinct original heroine, line drawing, surface marks, exact geometry and details. The final output is the full lettered, professionally printed manga jacket. Image 2 is a flat print proof and supplies lettering positions, scale and page trim. The proof's open white areas are blank guides. Draw all artwork according to the actual scene instructions. Use an oversized dark 'flare' in a heavy high-contrast lowercase serif behind the raised hand, crown and pink emblem. Trim both sides and let the lower edge fall near 24 percent page height. Overlay the black 城門奇譚の and red フレア at the top, very near the right edge. Set a partly right-cropped red seal at x 87 percent and y 25 percent reading 7. Track the right credits 原作 城門企画 and 漫画 御影ハル in tight adjacent roles with thin dark rules down the lower-right edge. The chain passes into that area and the lettering has light overprint where it crosses it. Set small GATEWARD COMICS+ in black with a red plus at the bottom-right trim. Keep authentic overlap where depicted objects interrupt the big serif. Return a complete jacket, all four edges."
+        },
+        {
+          "candidate": "rings-lettering-staged-text.png",
+          "condition": "staged text",
+          "origin": "generated-retouch",
+          "attachments": [
+            "rings-unlettered-art.png"
+          ],
+          "prompt": "Finish this exact unlettered manga illustration as a complete printed, tall full-bleed cover, 106 parts wide by 183 parts tall. Add only the foreground and background printed layers with no change to existing figure, pose, drawing, clothing, props, ink, paint, highlights, whites, camera, edges or geometry. Use an oversized dark 'flare' in a heavy high-contrast lowercase serif behind the raised hand, crown and pink emblem. Trim both sides and let the lower edge fall near 24 percent page height. Overlay the black 城門奇譚の and red フレア at the top, very near the right edge. Set a partly right-cropped red seal at x 87 percent and y 25 percent reading 7. Track the right credits 原作 城門企画 and 漫画 御影ハル in tight adjacent roles with thin dark rules down the lower-right edge. The chain passes into that area and the lettering has light overprint where it crosses it. Set small GATEWARD COMICS+ in black with a red plus at the bottom-right trim. Let the raised objects and portrait sit clearly in front of the large display word; keep every original face and hand contour, body and materials. Restore pale paint and ink along the lettering contacts if needed. Return the full resulting printed cover at its edges."
+        },
+        {
+          "candidate": "rings-lettering-staged-proof.png",
+          "condition": "staged proof",
+          "origin": "generated-retouch",
+          "attachments": [
+            "rings-unlettered-art.png",
+            "rings-staged-lettering-proof.png"
+          ],
+          "prompt": "Finish this exact unlettered manga illustration as a complete printed, tall full-bleed cover, 106 parts wide by 183 parts tall. Add only the foreground and background printed layers with no change to existing figure, pose, drawing, clothing, props, ink, paint, highlights, whites, camera, edges or geometry. Use an oversized dark 'flare' in a heavy high-contrast lowercase serif behind the raised hand, crown and pink emblem. Trim both sides and let the lower edge fall near 24 percent page height. Overlay the black 城門奇譚の and red フレア at the top, very near the right edge. Set a partly right-cropped red seal at x 87 percent and y 25 percent reading 7. Track the right credits 原作 城門企画 and 漫画 御影ハル in tight adjacent roles with thin dark rules down the lower-right edge. The chain passes into that area and the lettering has light overprint where it crosses it. Set small GATEWARD COMICS+ in black with a red plus at the bottom-right trim. Let the raised objects and portrait sit clearly in front of the large display word; keep every original face and hand contour, body and materials. Restore pale paint and ink along the lettering contacts if needed. Return the full resulting printed cover at its edges. Image 2 is a flat placement proof solely for the scale and position of the print layers and the page trim. Its white paper is empty guidance. Use Image 1 for every figure, object and white art shape. Keep existing painted foreground shapes over the black masthead."
+        },
+        {
+          "candidate": "rings-lettering-tight-contacts.png",
+          "condition": "upper-contact correction",
+          "origin": "generated-retouch",
+          "attachments": [
+            "rings-lettering-one-pass.png"
+          ],
+          "prompt": "Retouch this exact finished original full-bleed printed manga cover, 106 parts wide by 183 parts tall. Keep the existing adult heroine's identity, expression, head proportions, pose, costume, pendant, color and material finish. Maintain original placement of all type, printed badge, arms, chain, knees and lower credits. Move only the existing crown and face together about three percent of page height upward so the foremost dark blue hair points just overlap the lower edge of the oversized black serif, while retaining the same skin, eyes and tilt. Redraw only the tiny back-neck join as needed. Move the pink emblem slightly upward to keep its current separation from the crown and keep its clear cream cells and broad pale halo. Preserve all four original page contacts, the color and title positions, and all artwork outside those two compact areas. Return the entire printed cover at its edges.",
+          "editWindows": [
+            [
+              0.13,
+              0.036,
+              0.838,
+              0.527
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "followup": "Make one layout correction on the strongest initial new cover in each lane. Refine the small crossing steel silhouette on Steel Warden and raise the crown and emblem on Rings."
+}

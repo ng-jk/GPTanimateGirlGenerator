@@ -560,6 +560,14 @@ The Rings trim-only follow-up returned 954 × 1648, within 0.07% of the source r
 
 The shortlist now averages 83.4 for style, compared with 84.1 before the replacement. The old Rings archived at 84 and scored 72 and 76 in the two direct comparisons. None of the ten reaches the required 100. The ledger contains 530 full-cover renders and 707 blind rechecks. [Updated ten-cover selection](reviews.json) · [Trial ledger](trials.json)
 
+## Painting the illustration before adding lettering
+
+Steel Warden and Rings each used a six-tile material board to generate an unlettered original cover. The next GPT Image pass added editorial type either from written placement alone or with a flat type proof. A one-pass control used the same paint guide and type proof to draw and letter the page together. The unlettered paintings are preparation assets. Eight finished covers, including two local follow-ups, stayed within 0.13% of the source aspect ratios. [Exact prompts and proof recipes](staged-lettering-experiments.json) · [Frame and edit measurements](staged-lettering-measurements.json)
+
+The text-only lettering pass changed 2.42% of sampled pixels outside the named print windows on Steel Warden and 5.65% on Rings. With the type proof attached, the corresponding changes were 80.79% and 60.61%. Steel Warden's proof version moved the face lower and repainted surrounding armor. On Rings the proof opened more space between the crown and the masthead. The staged text version scored higher than the proof version in both first-round comparisons. [Frame and edit measurements](staged-lettering-measurements.json) · [Blind comparisons](staged-lettering-paired.json)
+
+The staged text Steel Warden scored 78 to 76 and 75 to 71 against the one-pass control. The same comparison split on Rings. The follow-up on Steel Warden added part of an independently readable rear diagonal, which still merged into the armor. On Rings the crown remained below the display type after the upper-contact edit. Neither new cover won its direct comparison with the relevant shortlist cover. The ten-cover average stays at 83.4, with zero at the 100/100 style threshold. The ledger contains 538 complete cover renders and 717 blind rechecks. [Blind comparisons](staged-lettering-paired.json) · [Selected reviews](reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
