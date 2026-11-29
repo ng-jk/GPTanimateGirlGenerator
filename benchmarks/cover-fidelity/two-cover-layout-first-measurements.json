@@ -1,0 +1,1049 @@
+{
+  "method": "Report actual render dimensions and normalized crops. The visual comparisons determine style scores.",
+  "lanes": {
+    "profile": {
+      "reference": "ref-15",
+      "control": "profile-icy-sleeve-panel.png",
+      "renders": [
+        {
+          "candidate": "profile-icy-sleeve-panel.png",
+          "canvas": {
+            "width": 940,
+            "height": 1672
+          },
+          "aspectChangeFromControlPercent": 0,
+          "aspectChangeFromSourcePercent": -2.94,
+          "regions": [
+            {
+              "label": "Profile and windblown hair",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5668,
+                  "source": 0.5411,
+                  "difference": 0.0257
+                },
+                "brightShare": {
+                  "render": 0.3794,
+                  "source": 0.3687,
+                  "difference": 0.0107
+                },
+                "meanSaturation": {
+                  "render": 0.244,
+                  "source": 0.2301,
+                  "difference": 0.0139
+                },
+                "strongEdgeShare": {
+                  "render": 0.0713,
+                  "source": 0.0844,
+                  "difference": -0.0131
+                }
+              }
+            },
+            {
+              "label": "Sleeve stripe and coat opening",
+              "features": {
+                "meanLuma": {
+                  "render": 0.4906,
+                  "source": 0.5342,
+                  "difference": -0.0436
+                },
+                "brightShare": {
+                  "render": 0.2909,
+                  "source": 0.3189,
+                  "difference": -0.028
+                },
+                "meanSaturation": {
+                  "render": 0.4132,
+                  "source": 0.3972,
+                  "difference": 0.016
+                },
+                "strongEdgeShare": {
+                  "render": 0.0411,
+                  "source": 0.0524,
+                  "difference": -0.0113
+                }
+              }
+            },
+            {
+              "label": "Glove, book and imprint",
+              "features": {
+                "meanLuma": {
+                  "render": 0.3953,
+                  "source": 0.5182,
+                  "difference": -0.1229
+                },
+                "brightShare": {
+                  "render": 0.2481,
+                  "source": 0.3367,
+                  "difference": -0.0886
+                },
+                "meanSaturation": {
+                  "render": 0.5053,
+                  "source": 0.4063,
+                  "difference": 0.099
+                },
+                "strongEdgeShare": {
+                  "render": 0.0319,
+                  "source": 0.0442,
+                  "difference": -0.0123
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "profile-layout-first-plain.png",
+          "canvas": {
+            "width": 981,
+            "height": 1602
+          },
+          "aspectChangeFromControlPercent": 8.92,
+          "aspectChangeFromSourcePercent": 5.72,
+          "regions": [
+            {
+              "label": "Profile and windblown hair",
+              "features": {
+                "meanLuma": {
+                  "render": 0.592,
+                  "source": 0.5411,
+                  "difference": 0.0509
+                },
+                "brightShare": {
+                  "render": 0.3958,
+                  "source": 0.3687,
+                  "difference": 0.0271
+                },
+                "meanSaturation": {
+                  "render": 0.2604,
+                  "source": 0.2301,
+                  "difference": 0.0303
+                },
+                "strongEdgeShare": {
+                  "render": 0.0866,
+                  "source": 0.0844,
+                  "difference": 0.0022
+                }
+              }
+            },
+            {
+              "label": "Sleeve stripe and coat opening",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5,
+                  "source": 0.5342,
+                  "difference": -0.0342
+                },
+                "brightShare": {
+                  "render": 0.2789,
+                  "source": 0.3189,
+                  "difference": -0.04
+                },
+                "meanSaturation": {
+                  "render": 0.3566,
+                  "source": 0.3972,
+                  "difference": -0.0406
+                },
+                "strongEdgeShare": {
+                  "render": 0.0428,
+                  "source": 0.0524,
+                  "difference": -0.0096
+                }
+              }
+            },
+            {
+              "label": "Glove, book and imprint",
+              "features": {
+                "meanLuma": {
+                  "render": 0.4604,
+                  "source": 0.5182,
+                  "difference": -0.0578
+                },
+                "brightShare": {
+                  "render": 0.3002,
+                  "source": 0.3367,
+                  "difference": -0.0365
+                },
+                "meanSaturation": {
+                  "render": 0.3716,
+                  "source": 0.4063,
+                  "difference": -0.0347
+                },
+                "strongEdgeShare": {
+                  "render": 0.033,
+                  "source": 0.0442,
+                  "difference": -0.0112
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "profile-layout-first-cover.png",
+          "canvas": {
+            "width": 981,
+            "height": 1602
+          },
+          "aspectChangeFromControlPercent": 8.92,
+          "aspectChangeFromSourcePercent": 5.72,
+          "regions": [
+            {
+              "label": "Profile and windblown hair",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5533,
+                  "source": 0.5411,
+                  "difference": 0.0122
+                },
+                "brightShare": {
+                  "render": 0.3593,
+                  "source": 0.3687,
+                  "difference": -0.0094
+                },
+                "meanSaturation": {
+                  "render": 0.2705,
+                  "source": 0.2301,
+                  "difference": 0.0404
+                },
+                "strongEdgeShare": {
+                  "render": 0.0833,
+                  "source": 0.0844,
+                  "difference": -0.0011
+                }
+              }
+            },
+            {
+              "label": "Sleeve stripe and coat opening",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5349,
+                  "source": 0.5342,
+                  "difference": 0.0007
+                },
+                "brightShare": {
+                  "render": 0.3001,
+                  "source": 0.3189,
+                  "difference": -0.0188
+                },
+                "meanSaturation": {
+                  "render": 0.3595,
+                  "source": 0.3972,
+                  "difference": -0.0377
+                },
+                "strongEdgeShare": {
+                  "render": 0.0477,
+                  "source": 0.0524,
+                  "difference": -0.0047
+                }
+              }
+            },
+            {
+              "label": "Glove, book and imprint",
+              "features": {
+                "meanLuma": {
+                  "render": 0.4833,
+                  "source": 0.5182,
+                  "difference": -0.0349
+                },
+                "brightShare": {
+                  "render": 0.3349,
+                  "source": 0.3367,
+                  "difference": -0.0018
+                },
+                "meanSaturation": {
+                  "render": 0.3832,
+                  "source": 0.4063,
+                  "difference": -0.0231
+                },
+                "strongEdgeShare": {
+                  "render": 0.0458,
+                  "source": 0.0442,
+                  "difference": 0.0016
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "profile-layout-first-board.png",
+          "canvas": {
+            "width": 981,
+            "height": 1602
+          },
+          "aspectChangeFromControlPercent": 8.92,
+          "aspectChangeFromSourcePercent": 5.72,
+          "regions": [
+            {
+              "label": "Profile and windblown hair",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5784,
+                  "source": 0.5411,
+                  "difference": 0.0373
+                },
+                "brightShare": {
+                  "render": 0.3799,
+                  "source": 0.3687,
+                  "difference": 0.0112
+                },
+                "meanSaturation": {
+                  "render": 0.2696,
+                  "source": 0.2301,
+                  "difference": 0.0395
+                },
+                "strongEdgeShare": {
+                  "render": 0.1028,
+                  "source": 0.0844,
+                  "difference": 0.0184
+                }
+              }
+            },
+            {
+              "label": "Sleeve stripe and coat opening",
+              "features": {
+                "meanLuma": {
+                  "render": 0.4951,
+                  "source": 0.5342,
+                  "difference": -0.0391
+                },
+                "brightShare": {
+                  "render": 0.2619,
+                  "source": 0.3189,
+                  "difference": -0.057
+                },
+                "meanSaturation": {
+                  "render": 0.402,
+                  "source": 0.3972,
+                  "difference": 0.0048
+                },
+                "strongEdgeShare": {
+                  "render": 0.053,
+                  "source": 0.0524,
+                  "difference": 0.0006
+                }
+              }
+            },
+            {
+              "label": "Glove, book and imprint",
+              "features": {
+                "meanLuma": {
+                  "render": 0.4351,
+                  "source": 0.5182,
+                  "difference": -0.0831
+                },
+                "brightShare": {
+                  "render": 0.2817,
+                  "source": 0.3367,
+                  "difference": -0.055
+                },
+                "meanSaturation": {
+                  "render": 0.4293,
+                  "source": 0.4063,
+                  "difference": 0.023
+                },
+                "strongEdgeShare": {
+                  "render": 0.0343,
+                  "source": 0.0442,
+                  "difference": -0.0099
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "profile-layout-first-flat-face.png",
+          "canvas": {
+            "width": 982,
+            "height": 1602
+          },
+          "aspectChangeFromControlPercent": 9.03,
+          "aspectChangeFromSourcePercent": 5.83,
+          "regions": [
+            {
+              "label": "Profile and windblown hair",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5635,
+                  "source": 0.5411,
+                  "difference": 0.0224
+                },
+                "brightShare": {
+                  "render": 0.379,
+                  "source": 0.3687,
+                  "difference": 0.0103
+                },
+                "meanSaturation": {
+                  "render": 0.2802,
+                  "source": 0.2301,
+                  "difference": 0.0501
+                },
+                "strongEdgeShare": {
+                  "render": 0.0823,
+                  "source": 0.0844,
+                  "difference": -0.0021
+                }
+              }
+            },
+            {
+              "label": "Sleeve stripe and coat opening",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5426,
+                  "source": 0.5342,
+                  "difference": 0.0084
+                },
+                "brightShare": {
+                  "render": 0.3112,
+                  "source": 0.3189,
+                  "difference": -0.0077
+                },
+                "meanSaturation": {
+                  "render": 0.3674,
+                  "source": 0.3972,
+                  "difference": -0.0298
+                },
+                "strongEdgeShare": {
+                  "render": 0.047,
+                  "source": 0.0524,
+                  "difference": -0.0054
+                }
+              }
+            },
+            {
+              "label": "Glove, book and imprint",
+              "features": {
+                "meanLuma": {
+                  "render": 0.4841,
+                  "source": 0.5182,
+                  "difference": -0.0341
+                },
+                "brightShare": {
+                  "render": 0.3389,
+                  "source": 0.3367,
+                  "difference": 0.0022
+                },
+                "meanSaturation": {
+                  "render": 0.3956,
+                  "source": 0.4063,
+                  "difference": -0.0107
+                },
+                "strongEdgeShare": {
+                  "render": 0.0438,
+                  "source": 0.0442,
+                  "difference": -0.0004
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "profile-layout-first-face-crop.png",
+          "canvas": {
+            "width": 982,
+            "height": 1602
+          },
+          "aspectChangeFromControlPercent": 9.03,
+          "aspectChangeFromSourcePercent": 5.83,
+          "regions": [
+            {
+              "label": "Profile and windblown hair",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5656,
+                  "source": 0.5411,
+                  "difference": 0.0245
+                },
+                "brightShare": {
+                  "render": 0.3764,
+                  "source": 0.3687,
+                  "difference": 0.0077
+                },
+                "meanSaturation": {
+                  "render": 0.2808,
+                  "source": 0.2301,
+                  "difference": 0.0507
+                },
+                "strongEdgeShare": {
+                  "render": 0.0869,
+                  "source": 0.0844,
+                  "difference": 0.0025
+                }
+              }
+            },
+            {
+              "label": "Sleeve stripe and coat opening",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5421,
+                  "source": 0.5342,
+                  "difference": 0.0079
+                },
+                "brightShare": {
+                  "render": 0.3127,
+                  "source": 0.3189,
+                  "difference": -0.0062
+                },
+                "meanSaturation": {
+                  "render": 0.3622,
+                  "source": 0.3972,
+                  "difference": -0.035
+                },
+                "strongEdgeShare": {
+                  "render": 0.048,
+                  "source": 0.0524,
+                  "difference": -0.0044
+                }
+              }
+            },
+            {
+              "label": "Glove, book and imprint",
+              "features": {
+                "meanLuma": {
+                  "render": 0.4848,
+                  "source": 0.5182,
+                  "difference": -0.0334
+                },
+                "brightShare": {
+                  "render": 0.3388,
+                  "source": 0.3367,
+                  "difference": 0.0021
+                },
+                "meanSaturation": {
+                  "render": 0.3823,
+                  "source": 0.4063,
+                  "difference": -0.024
+                },
+                "strongEdgeShare": {
+                  "render": 0.0444,
+                  "source": 0.0442,
+                  "difference": 0.0002
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "tide": {
+      "reference": "ref-07",
+      "control": "tide-thin-ink-soft-glove.png",
+      "renders": [
+        {
+          "candidate": "tide-thin-ink-soft-glove.png",
+          "canvas": {
+            "width": 940,
+            "height": 1673
+          },
+          "aspectChangeFromControlPercent": 0,
+          "aspectChangeFromSourcePercent": -3,
+          "regions": [
+            {
+              "label": "Tapered eye and hair paint",
+              "features": {
+                "meanLuma": {
+                  "render": 0.7101,
+                  "source": 0.7455,
+                  "difference": -0.0354
+                },
+                "brightShare": {
+                  "render": 0.6529,
+                  "source": 0.6363,
+                  "difference": 0.0166
+                },
+                "meanSaturation": {
+                  "render": 0.2498,
+                  "source": 0.2488,
+                  "difference": 0.001
+                },
+                "strongEdgeShare": {
+                  "render": 0.0788,
+                  "source": 0.0341,
+                  "difference": 0.0447
+                }
+              }
+            },
+            {
+              "label": "Sleeve, epaulettes and chain gap",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5592,
+                  "source": 0.551,
+                  "difference": 0.0082
+                },
+                "brightShare": {
+                  "render": 0.3874,
+                  "source": 0.3271,
+                  "difference": 0.0603
+                },
+                "meanSaturation": {
+                  "render": 0.4784,
+                  "source": 0.4072,
+                  "difference": 0.0712
+                },
+                "strongEdgeShare": {
+                  "render": 0.0958,
+                  "source": 0.0676,
+                  "difference": 0.0282
+                }
+              }
+            },
+            {
+              "label": "Glove against the near knee",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5119,
+                  "source": 0.546,
+                  "difference": -0.0341
+                },
+                "brightShare": {
+                  "render": 0.336,
+                  "source": 0.3089,
+                  "difference": 0.0271
+                },
+                "meanSaturation": {
+                  "render": 0.5181,
+                  "source": 0.424,
+                  "difference": 0.0941
+                },
+                "strongEdgeShare": {
+                  "render": 0.0558,
+                  "source": 0.041,
+                  "difference": 0.0148
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "tide-layout-first-plain.png",
+          "canvas": {
+            "width": 981,
+            "height": 1603
+          },
+          "aspectChangeFromControlPercent": 8.92,
+          "aspectChangeFromSourcePercent": 5.65,
+          "regions": [
+            {
+              "label": "Tapered eye and hair paint",
+              "features": {
+                "meanLuma": {
+                  "render": 0.6387,
+                  "source": 0.7455,
+                  "difference": -0.1068
+                },
+                "brightShare": {
+                  "render": 0.5176,
+                  "source": 0.6363,
+                  "difference": -0.1187
+                },
+                "meanSaturation": {
+                  "render": 0.2389,
+                  "source": 0.2488,
+                  "difference": -0.0099
+                },
+                "strongEdgeShare": {
+                  "render": 0.1371,
+                  "source": 0.0341,
+                  "difference": 0.103
+                }
+              }
+            },
+            {
+              "label": "Sleeve, epaulettes and chain gap",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5349,
+                  "source": 0.551,
+                  "difference": -0.0161
+                },
+                "brightShare": {
+                  "render": 0.3603,
+                  "source": 0.3271,
+                  "difference": 0.0332
+                },
+                "meanSaturation": {
+                  "render": 0.3998,
+                  "source": 0.4072,
+                  "difference": -0.0074
+                },
+                "strongEdgeShare": {
+                  "render": 0.1344,
+                  "source": 0.0676,
+                  "difference": 0.0668
+                }
+              }
+            },
+            {
+              "label": "Glove against the near knee",
+              "features": {
+                "meanLuma": {
+                  "render": 0.4226,
+                  "source": 0.546,
+                  "difference": -0.1234
+                },
+                "brightShare": {
+                  "render": 0.2467,
+                  "source": 0.3089,
+                  "difference": -0.0622
+                },
+                "meanSaturation": {
+                  "render": 0.4697,
+                  "source": 0.424,
+                  "difference": 0.0457
+                },
+                "strongEdgeShare": {
+                  "render": 0.0843,
+                  "source": 0.041,
+                  "difference": 0.0433
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "tide-layout-first-cover.png",
+          "canvas": {
+            "width": 981,
+            "height": 1603
+          },
+          "aspectChangeFromControlPercent": 8.92,
+          "aspectChangeFromSourcePercent": 5.65,
+          "regions": [
+            {
+              "label": "Tapered eye and hair paint",
+              "features": {
+                "meanLuma": {
+                  "render": 0.679,
+                  "source": 0.7455,
+                  "difference": -0.0665
+                },
+                "brightShare": {
+                  "render": 0.6094,
+                  "source": 0.6363,
+                  "difference": -0.0269
+                },
+                "meanSaturation": {
+                  "render": 0.2636,
+                  "source": 0.2488,
+                  "difference": 0.0148
+                },
+                "strongEdgeShare": {
+                  "render": 0.1067,
+                  "source": 0.0341,
+                  "difference": 0.0726
+                }
+              }
+            },
+            {
+              "label": "Sleeve, epaulettes and chain gap",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5613,
+                  "source": 0.551,
+                  "difference": 0.0103
+                },
+                "brightShare": {
+                  "render": 0.3674,
+                  "source": 0.3271,
+                  "difference": 0.0403
+                },
+                "meanSaturation": {
+                  "render": 0.4,
+                  "source": 0.4072,
+                  "difference": -0.0072
+                },
+                "strongEdgeShare": {
+                  "render": 0.1171,
+                  "source": 0.0676,
+                  "difference": 0.0495
+                }
+              }
+            },
+            {
+              "label": "Glove against the near knee",
+              "features": {
+                "meanLuma": {
+                  "render": 0.4867,
+                  "source": 0.546,
+                  "difference": -0.0593
+                },
+                "brightShare": {
+                  "render": 0.306,
+                  "source": 0.3089,
+                  "difference": -0.0029
+                },
+                "meanSaturation": {
+                  "render": 0.4531,
+                  "source": 0.424,
+                  "difference": 0.0291
+                },
+                "strongEdgeShare": {
+                  "render": 0.0758,
+                  "source": 0.041,
+                  "difference": 0.0348
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "tide-layout-first-board.png",
+          "canvas": {
+            "width": 981,
+            "height": 1603
+          },
+          "aspectChangeFromControlPercent": 8.92,
+          "aspectChangeFromSourcePercent": 5.65,
+          "regions": [
+            {
+              "label": "Tapered eye and hair paint",
+              "features": {
+                "meanLuma": {
+                  "render": 0.6763,
+                  "source": 0.7455,
+                  "difference": -0.0692
+                },
+                "brightShare": {
+                  "render": 0.5892,
+                  "source": 0.6363,
+                  "difference": -0.0471
+                },
+                "meanSaturation": {
+                  "render": 0.2458,
+                  "source": 0.2488,
+                  "difference": -0.003
+                },
+                "strongEdgeShare": {
+                  "render": 0.1038,
+                  "source": 0.0341,
+                  "difference": 0.0697
+                }
+              }
+            },
+            {
+              "label": "Sleeve, epaulettes and chain gap",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5445,
+                  "source": 0.551,
+                  "difference": -0.0065
+                },
+                "brightShare": {
+                  "render": 0.3654,
+                  "source": 0.3271,
+                  "difference": 0.0383
+                },
+                "meanSaturation": {
+                  "render": 0.442,
+                  "source": 0.4072,
+                  "difference": 0.0348
+                },
+                "strongEdgeShare": {
+                  "render": 0.1334,
+                  "source": 0.0676,
+                  "difference": 0.0658
+                }
+              }
+            },
+            {
+              "label": "Glove against the near knee",
+              "features": {
+                "meanLuma": {
+                  "render": 0.4619,
+                  "source": 0.546,
+                  "difference": -0.0841
+                },
+                "brightShare": {
+                  "render": 0.2817,
+                  "source": 0.3089,
+                  "difference": -0.0272
+                },
+                "meanSaturation": {
+                  "render": 0.5054,
+                  "source": 0.424,
+                  "difference": 0.0814
+                },
+                "strongEdgeShare": {
+                  "render": 0.0746,
+                  "source": 0.041,
+                  "difference": 0.0336
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "tide-layout-first-raised-knee.png",
+          "canvas": {
+            "width": 940,
+            "height": 1673
+          },
+          "aspectChangeFromControlPercent": 0,
+          "aspectChangeFromSourcePercent": -3,
+          "regions": [
+            {
+              "label": "Tapered eye and hair paint",
+              "features": {
+                "meanLuma": {
+                  "render": 0.7095,
+                  "source": 0.7455,
+                  "difference": -0.036
+                },
+                "brightShare": {
+                  "render": 0.6522,
+                  "source": 0.6363,
+                  "difference": 0.0159
+                },
+                "meanSaturation": {
+                  "render": 0.2535,
+                  "source": 0.2488,
+                  "difference": 0.0047
+                },
+                "strongEdgeShare": {
+                  "render": 0.0781,
+                  "source": 0.0341,
+                  "difference": 0.044
+                }
+              }
+            },
+            {
+              "label": "Sleeve, epaulettes and chain gap",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5593,
+                  "source": 0.551,
+                  "difference": 0.0083
+                },
+                "brightShare": {
+                  "render": 0.3879,
+                  "source": 0.3271,
+                  "difference": 0.0608
+                },
+                "meanSaturation": {
+                  "render": 0.4806,
+                  "source": 0.4072,
+                  "difference": 0.0734
+                },
+                "strongEdgeShare": {
+                  "render": 0.0958,
+                  "source": 0.0676,
+                  "difference": 0.0282
+                }
+              }
+            },
+            {
+              "label": "Glove against the near knee",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5024,
+                  "source": 0.546,
+                  "difference": -0.0436
+                },
+                "brightShare": {
+                  "render": 0.3359,
+                  "source": 0.3089,
+                  "difference": 0.027
+                },
+                "meanSaturation": {
+                  "render": 0.5351,
+                  "source": 0.424,
+                  "difference": 0.1111
+                },
+                "strongEdgeShare": {
+                  "render": 0.0549,
+                  "source": 0.041,
+                  "difference": 0.0139
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "tide-layout-first-knee-crop.png",
+          "canvas": {
+            "width": 940,
+            "height": 1673
+          },
+          "aspectChangeFromControlPercent": 0,
+          "aspectChangeFromSourcePercent": -3,
+          "regions": [
+            {
+              "label": "Tapered eye and hair paint",
+              "features": {
+                "meanLuma": {
+                  "render": 0.7091,
+                  "source": 0.7455,
+                  "difference": -0.0364
+                },
+                "brightShare": {
+                  "render": 0.6519,
+                  "source": 0.6363,
+                  "difference": 0.0156
+                },
+                "meanSaturation": {
+                  "render": 0.255,
+                  "source": 0.2488,
+                  "difference": 0.0062
+                },
+                "strongEdgeShare": {
+                  "render": 0.0783,
+                  "source": 0.0341,
+                  "difference": 0.0442
+                }
+              }
+            },
+            {
+              "label": "Sleeve, epaulettes and chain gap",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5596,
+                  "source": 0.551,
+                  "difference": 0.0086
+                },
+                "brightShare": {
+                  "render": 0.3877,
+                  "source": 0.3271,
+                  "difference": 0.0606
+                },
+                "meanSaturation": {
+                  "render": 0.4823,
+                  "source": 0.4072,
+                  "difference": 0.0751
+                },
+                "strongEdgeShare": {
+                  "render": 0.0951,
+                  "source": 0.0676,
+                  "difference": 0.0275
+                }
+              }
+            },
+            {
+              "label": "Glove against the near knee",
+              "features": {
+                "meanLuma": {
+                  "render": 0.5005,
+                  "source": 0.546,
+                  "difference": -0.0455
+                },
+                "brightShare": {
+                  "render": 0.3377,
+                  "source": 0.3089,
+                  "difference": 0.0288
+                },
+                "meanSaturation": {
+                  "render": 0.5372,
+                  "source": 0.424,
+                  "difference": 0.1132
+                },
+                "strongEdgeShare": {
+                  "render": 0.0562,
+                  "source": 0.041,
+                  "difference": 0.0152
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

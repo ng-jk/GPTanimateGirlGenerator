@@ -388,6 +388,14 @@ The stronger route started a new drawing from a flat composition guide and a fac
 
 Three independent matched reviews preferred the new drawing 86 to 74, 83 to 73, and 81 to 74. The separate hair retouch comparison scored the drawing 82 and the two darker retouches 78 and 80. Reviewers still saw fine hair loops, long glossy marks, and white paper where the reference has pale blue and pink. The shortlist uses the new drawing's median matched review, which gave 83 for style, 93 for illustration, and 98 for manga-cover type. One additional comparison gave it 89 for illustration. The new drawing occupies the Acrobat Cadet slot based on its three matched wins. The ledger contains 348 full-cover studies and 452 blind rechecks. [Paired reviews](leap-close-staging-paired.json) · [Trial ledger](trials.json)
 
+## Profile Runner and Tide composition comparisons
+
+New drawings for each cover used the same compiled draft with a composition guide and an identity crop. The three conditions added a full-cover style attachment, added a board of three paint crops, or used only the two required attachments. Each condition used one render. All six new drawings widened the aspect ratio by 8.92% relative to the previous covers. Rebuild the paint boards from the named recipes under `boards/` into `reference-inputs/`, then use the recorded `--without-reference` arguments to reproduce each compiled prompt. [Profile Runner draft](drafts/profile-layout-first.json) · [Tide draft](drafts/tide-layout-first.json) · [Exact prompts and preparation](two-cover-layout-first-experiments.json)
+
+Profile Runner's full-reference redraw scored 82 for style against 79 for the previous cover and 72 for the paint-board redraw. A follow-up that simplified the cheeks and eye with a local face crop beat the previous cover 81 to 73 and 82 to 73. Both reviewers also preferred it to its redraw parent. The selected 982 × 1602 cover has a larger outlined eye, less modeled mouth and softer cheek shadows. Its long glossy hair and broad blue sleeve highlights still differ from the reference.
+
+Tide's full-reference redraw scored 77 and 83 in two comparisons. Reviewers noted angular shadows on the blue cloth. Raising the foreground knee on the previous cover kept its 940 × 1673 canvas, narrowed the white opening beside the far sleeve and won 81 to 77 and 85 to 82. The cyan rim and glossy blue fabric remain more pronounced than in the reference. The shortlist uses the lower of the two qualifying matched scores for each replacement. The ledger contains 358 full-cover studies and 467 blind rechecks. [Matched comparisons](two-cover-layout-first-paired.json) · [Canvas and detail measurements](two-cover-layout-first-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

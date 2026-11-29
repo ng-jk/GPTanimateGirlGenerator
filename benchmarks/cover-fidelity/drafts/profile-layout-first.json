@@ -1,0 +1,849 @@
+{
+  "mode": "generate",
+  "canvas": {
+    "width": 940,
+    "height": 1672
+  },
+  "brief": "Paint a new full-bleed FLARE issue 4 cover for a Japanese fantasy series. The original adult archive courier looks over her shoulder while crossing a corridor with a burgundy clasped dispatch book. The corridor stays implied by the pose on white paper.",
+  "focal": "The oblique pale profile and long uninterrupted silver-blue sleeve panel lead diagonally through a tall narrow crop.",
+  "decisions": {
+    "moment": "Catch her glancing upward over the high near shoulder as the air sends two broad honey-blonde hair loops to the left. Her near gloved hand hangs open and relaxed over her hip. Her far hand carries the little burgundy field book near the right trim.",
+    "values": "White paper and near-black display title above a continuous petrol-navy figure. Keep two broad beige and brown hair masses. Give the sleeve stripe and glove connected pale shapes around two breaks at existing fold turns. Keep enough open white between the far forearm and rose lining.",
+    "light": "Use diffuse light across the face, a long quiet upper-arm reflection and one short blue patch where the hip turns. Give the pale stripe a sustained icy-gray midtone and small white breaks. A handful of clean hair highlights sit on wide ochre sections, with heavier ink only at overlaps.",
+    "space": "Keep the face at the extreme upper right, tight under the cap, looking left and slightly upward, the lifted shoulder just left of it. The near arm travels down-left in a smooth long diagonal, almost straight in the lower half. The rear forearm and book frame a narrow paper opening. Hold the black title full bleed at the top, open white at left, and leave room for the full lower glove and a wrapped hip silhouette at the foot of the page.",
+    "color": "Deep petroleum blue and navy costume, silver ice-blue sleeve band, warm blonde and light sienna hair, faded rose lining, brick red cuff, dark claret book and restrained brass clasp. Emerald numeral field. White paper.",
+    "material": "Paint matte to soft-satin tailored cloth with narrow abrupt ink ends at the sleeve and hip seams. Use two broad pale panel planes rather than ridge-like metallic reflections. Make hair locks feel solid with irregular interior brush edges and short broken tapered strands. Keep the small pale glove in a few cool slate planes.",
+    "finish": "Printed Japanese manga-cover finish. Compose the massive black serif flare masthead behind the head and long hair. Set the black-red Japanese heading, small green gold-rim badge and compact black ruled credits. Thin tapered contours along cheek, glove edges and sleeve turns. Preserve tall page trim, clean text and white borderless ground. Draw new artwork using this original courier design."
+  },
+  "references": [
+    {
+      "id": "placement",
+      "role": "layout",
+      "file": "../placements/profile-layout-first.png",
+      "use": "Hold the scale, silhouette and overlaps of the near shoulder, long pale sleeve band, gloves and high turned face."
+    },
+    {
+      "id": "identity",
+      "role": "subject",
+      "file": "../reference-inputs/profile-layout-identity.png",
+      "use": "Redraw the original adult courier’s pale face, blonde hair and blue cap in the new page. Carry forward her distinct swept hair and existing courier design."
+    },
+    {
+      "id": "cover-style",
+      "role": "style",
+      "file": "../reference-inputs/ref-15.png",
+      "use": "Follow the drawing weight, broad cloth and hair paint, printing hierarchy and colour transitions. Use the new original courier’s design, exact Japanese credit strings and issue number."
+    },
+    {
+      "id": "paint-board",
+      "role": "finish",
+      "file": "../reference-inputs/profile-layout-paint.png",
+      "use": "Three independent paint crops show the face ink, controlled cool sleeve plane and pale cloth glove. They guide paint treatment and shapes within the draft’s design."
+    }
+  ],
+  "layout": [
+    {
+      "id": "rose-lining",
+      "kind": "subject",
+      "box": [
+        0,
+        0.327,
+        0.874,
+        0.673
+      ],
+      "z": 0,
+      "description": "Rose inner facing winds diagonally across the far side of the coat.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#de9dab",
+        "points": [
+          [
+            0.91,
+            0
+          ],
+          [
+            1,
+            0.035
+          ],
+          [
+            0.81,
+            0.26
+          ],
+          [
+            0.64,
+            0.4
+          ],
+          [
+            0.5,
+            0.46
+          ],
+          [
+            0.25,
+            0.82
+          ],
+          [
+            0.15,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0.2,
+            0.76
+          ],
+          [
+            0.4,
+            0.56
+          ],
+          [
+            0.6,
+            0.36
+          ],
+          [
+            0.76,
+            0.23
+          ]
+        ]
+      }
+    },
+    {
+      "id": "far-arm",
+      "kind": "subject",
+      "box": [
+        0.698,
+        0.37,
+        0.178,
+        0.51
+      ],
+      "z": 1,
+      "description": "Far sleeve leaves a slim unprinted opening beside the waist and carries the book.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#24455c",
+        "points": [
+          [
+            0.14,
+            0
+          ],
+          [
+            0.91,
+            0
+          ],
+          [
+            0.97,
+            0.31
+          ],
+          [
+            0.63,
+            0.47
+          ],
+          [
+            0.69,
+            0.64
+          ],
+          [
+            0.85,
+            0.85
+          ],
+          [
+            0.65,
+            1
+          ],
+          [
+            0.2,
+            0.98
+          ],
+          [
+            0.035,
+            0.64
+          ],
+          [
+            0,
+            0.46
+          ],
+          [
+            0.15,
+            0.28
+          ]
+        ]
+      }
+    },
+    {
+      "id": "outer-coat",
+      "kind": "subject",
+      "box": [
+        0.164,
+        0.229,
+        0.698,
+        0.771
+      ],
+      "z": 2,
+      "description": "Fitted curve of the back and weight of the navy coat below, extending through the bottom trim.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#183744",
+        "points": [
+          [
+            0.39,
+            0.015
+          ],
+          [
+            0.65,
+            0
+          ],
+          [
+            0.89,
+            0.11
+          ],
+          [
+            1,
+            0.22
+          ],
+          [
+            0.78,
+            0.32
+          ],
+          [
+            0.634,
+            0.43
+          ],
+          [
+            0.61,
+            0.49
+          ],
+          [
+            0.725,
+            0.55
+          ],
+          [
+            0.77,
+            0.62
+          ],
+          [
+            0.738,
+            0.73
+          ],
+          [
+            0.68,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0.018,
+            0.81
+          ],
+          [
+            0.127,
+            0.59
+          ],
+          [
+            0.14,
+            0.37
+          ],
+          [
+            0.19,
+            0.15
+          ]
+        ]
+      }
+    },
+    {
+      "id": "far-glove",
+      "kind": "subject",
+      "box": [
+        0.747,
+        0.747,
+        0.16,
+        0.144
+      ],
+      "z": 3,
+      "description": "Smaller pale glove turning around the outside edge of the dispatch book.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#b7bed3",
+        "points": [
+          [
+            0.04,
+            0
+          ],
+          [
+            0.66,
+            0.05
+          ],
+          [
+            0.79,
+            0.35
+          ],
+          [
+            1,
+            0.73
+          ],
+          [
+            0.85,
+            0.9
+          ],
+          [
+            0.64,
+            1
+          ],
+          [
+            0.3,
+            0.7
+          ],
+          [
+            0,
+            0.39
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dispatch-book",
+      "kind": "subject",
+      "box": [
+        0.809,
+        0.801,
+        0.191,
+        0.165
+      ],
+      "z": 4,
+      "description": "Compact claret book with one brass clasp against the right trim.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#692d43",
+        "points": [
+          [
+            0,
+            0.085
+          ],
+          [
+            0.25,
+            0
+          ],
+          [
+            1,
+            0.2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.17,
+            0.82
+          ]
+        ]
+      }
+    },
+    {
+      "id": "near-arm",
+      "kind": "subject",
+      "box": [
+        0.242,
+        0.239,
+        0.396,
+        0.552
+      ],
+      "z": 5,
+      "description": "Long sleeve anchored high by the face and angled down-left to its red cuff.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#23465e",
+        "points": [
+          [
+            0.51,
+            0.035
+          ],
+          [
+            0.73,
+            0
+          ],
+          [
+            0.96,
+            0.066
+          ],
+          [
+            1,
+            0.23
+          ],
+          [
+            0.78,
+            0.35
+          ],
+          [
+            0.65,
+            0.51
+          ],
+          [
+            0.52,
+            0.69
+          ],
+          [
+            0.43,
+            0.87
+          ],
+          [
+            0.345,
+            1
+          ],
+          [
+            0.06,
+            0.98
+          ],
+          [
+            0,
+            0.92
+          ],
+          [
+            0.12,
+            0.69
+          ],
+          [
+            0.2,
+            0.42
+          ],
+          [
+            0.21,
+            0.21
+          ]
+        ]
+      }
+    },
+    {
+      "id": "silver-sleeve",
+      "kind": "subject",
+      "box": [
+        0.295,
+        0.239,
+        0.281,
+        0.557
+      ],
+      "z": 6,
+      "description": "One wide icy stripe has two shallow organic turns, following the sleeve.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#a8b9cd",
+        "points": [
+          [
+            0.89,
+            0
+          ],
+          [
+            1,
+            0.02
+          ],
+          [
+            0.88,
+            0.13
+          ],
+          [
+            0.74,
+            0.23
+          ],
+          [
+            0.61,
+            0.37
+          ],
+          [
+            0.51,
+            0.47
+          ],
+          [
+            0.4,
+            0.59
+          ],
+          [
+            0.29,
+            0.72
+          ],
+          [
+            0.21,
+            0.86
+          ],
+          [
+            0.19,
+            1
+          ],
+          [
+            0,
+            0.99
+          ],
+          [
+            0.035,
+            0.86
+          ],
+          [
+            0.125,
+            0.7
+          ],
+          [
+            0.235,
+            0.55
+          ],
+          [
+            0.31,
+            0.44
+          ],
+          [
+            0.425,
+            0.31
+          ],
+          [
+            0.555,
+            0.19
+          ],
+          [
+            0.725,
+            0.06
+          ]
+        ]
+      }
+    },
+    {
+      "id": "red-cuff",
+      "kind": "subject",
+      "box": [
+        0.265,
+        0.737,
+        0.16,
+        0.065
+      ],
+      "z": 7,
+      "description": "Deep red cuff ends the long sleeve at three-quarters page height.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#a44343",
+        "points": [
+          [
+            0.03,
+            0.27
+          ],
+          [
+            0.65,
+            0
+          ],
+          [
+            1,
+            0.41
+          ],
+          [
+            0.94,
+            0.82
+          ],
+          [
+            0.2,
+            1
+          ],
+          [
+            0,
+            0.52
+          ]
+        ]
+      }
+    },
+    {
+      "id": "near-glove",
+      "kind": "subject",
+      "box": [
+        0.261,
+        0.784,
+        0.16,
+        0.194
+      ],
+      "z": 8,
+      "description": "Pale near hand and lower fingers have space to read as a compact closed silhouette.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#bfc8db",
+        "points": [
+          [
+            0.02,
+            0
+          ],
+          [
+            0.62,
+            0
+          ],
+          [
+            0.59,
+            0.52
+          ],
+          [
+            0.94,
+            0.7
+          ],
+          [
+            1,
+            0.81
+          ],
+          [
+            0.91,
+            0.85
+          ],
+          [
+            0.7,
+            0.765
+          ],
+          [
+            0.79,
+            0.97
+          ],
+          [
+            0.68,
+            1
+          ],
+          [
+            0.43,
+            0.84
+          ],
+          [
+            0.27,
+            0.63
+          ],
+          [
+            0,
+            0.53
+          ]
+        ]
+      }
+    },
+    {
+      "id": "turned-face",
+      "kind": "subject",
+      "box": [
+        0.604,
+        0.072,
+        0.303,
+        0.194
+      ],
+      "z": 9,
+      "description": "Turned pale face high in the top-right page, directed back toward the left.",
+      "guide": {
+        "shape": "ellipse",
+        "fill": "#efb9a9"
+      }
+    },
+    {
+      "id": "courier-cap",
+      "kind": "subject",
+      "box": [
+        0.72,
+        0.036,
+        0.28,
+        0.236
+      ],
+      "z": 10,
+      "description": "Dark navy beret sits behind the face against the upper-right trim.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#22435e",
+        "points": [
+          [
+            0.04,
+            0.39
+          ],
+          [
+            0.08,
+            0.21
+          ],
+          [
+            0.36,
+            0
+          ],
+          [
+            0.59,
+            0.06
+          ],
+          [
+            0.88,
+            0.21
+          ],
+          [
+            1,
+            0.51
+          ],
+          [
+            1,
+            0.77
+          ],
+          [
+            0.83,
+            1
+          ],
+          [
+            0.595,
+            0.82
+          ],
+          [
+            0.48,
+            0.53
+          ],
+          [
+            0.14,
+            0.399
+          ]
+        ]
+      }
+    },
+    {
+      "id": "windblown-hair",
+      "kind": "subject",
+      "box": [
+        0.06,
+        0.177,
+        0.86,
+        0.293
+      ],
+      "z": 11,
+      "description": "Two or three broad blonde locks cross the shoulder and sweep into the left, with the large pale loop at right.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#c1a47d",
+        "points": [
+          [
+            0.02,
+            0.25
+          ],
+          [
+            0.25,
+            0.14
+          ],
+          [
+            0.43,
+            0.2
+          ],
+          [
+            0.55,
+            0.12
+          ],
+          [
+            0.67,
+            0
+          ],
+          [
+            0.82,
+            0.03
+          ],
+          [
+            0.94,
+            0.18
+          ],
+          [
+            1,
+            0.43
+          ],
+          [
+            0.94,
+            0.82
+          ],
+          [
+            0.83,
+            1
+          ],
+          [
+            0.79,
+            0.75
+          ],
+          [
+            0.83,
+            0.62
+          ],
+          [
+            0.64,
+            0.57
+          ],
+          [
+            0.49,
+            0.48
+          ],
+          [
+            0.35,
+            0.56
+          ],
+          [
+            0.145,
+            0.54
+          ],
+          [
+            0.02,
+            0.41
+          ],
+          [
+            0,
+            0.31
+          ]
+        ]
+      }
+    },
+    {
+      "id": "masthead",
+      "kind": "text",
+      "box": [
+        0,
+        0,
+        1,
+        0.222
+      ],
+      "z": -4,
+      "description": "Pure black high-contrast serif behind the figure.",
+      "text": "flare"
+    },
+    {
+      "id": "series",
+      "kind": "text",
+      "box": [
+        0.318,
+        0.011,
+        0.65,
+        0.057
+      ],
+      "z": 14,
+      "description": "Black Japanese line, with the last word in red.",
+      "text": "城門奇譚のフレア"
+    },
+    {
+      "id": "volume",
+      "kind": "text",
+      "box": [
+        0.039,
+        0.396,
+        0.161,
+        0.088
+      ],
+      "z": 14,
+      "description": "White number in emerald disk with gold rim.",
+      "text": "4"
+    },
+    {
+      "id": "credits",
+      "kind": "text",
+      "box": [
+        0.013,
+        0.493,
+        0.254,
+        0.155
+      ],
+      "z": 14,
+      "description": "Four distinct left-aligned role and name lines, with slender rules.",
+      "text": "原作\n城門企画\n漫画\n御影ハル"
+    },
+    {
+      "id": "publisher",
+      "kind": "text",
+      "box": [
+        0.662,
+        0.961,
+        0.33,
+        0.031
+      ],
+      "z": 14,
+      "description": "Short tracked black sans serif publisher line at the lower right.",
+      "text": "GATEWARD COMICS"
+    }
+  ]
+}
