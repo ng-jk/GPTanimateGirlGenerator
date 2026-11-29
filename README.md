@@ -8,7 +8,13 @@ The workflow adapts the seven-decision, layout, validation and reference-compari
 
 Copy the [gpt-image-prompt-craft folder](skills/gpt-image-prompt-craft) into your agent's skills directory and invoke `$gpt-image-prompt-craft`. For raster tools, run `npm ci` within that folder. Prompt compilation, linting and review only need Node.js 22 or later. The skill can use Codex's built-in image generation tool without an API key.
 
-## Use the CLI
+## Compile a draft
+
+### Browser workspace
+
+Run `npm start` and open [Prompt Craft](http://127.0.0.1:4077/craft). Edit the seven visual decisions, open or save a draft JSON, and compile to a ChatGPT prompt, Codex imagegen payload, or Image API manifest. Each is compiled in your browser with the same validation as the CLI. Use the JSON editor to set attachment roles, layout, exact text and edit instructions. You can omit an optional attachment to compare prompt variants. Browser exports keep the attachment paths you entered. Compilation needs no API key and sends no generation request.
+
+### Command line
 
 Run these from the skill folder.
 

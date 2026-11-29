@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4ee">
+  <title>GPT Image Prompt Craft</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/craft.css">
+  <script type="module" src="/craft.js"></script>
+</head>
+<body>
+  <header class="mast">
+    <a href="/craft" class="brand"><span aria-hidden="true">P</span> GPT Image Prompt Craft</a>
+    <nav aria-label="Main"><a href="/">Cover Studio</a></nav>
+  </header>
+  <main class="wrap craft">
+    <section class="craft-intro" aria-labelledby="craft-title">
+      <div>
+        <h1 id="craft-title">GPT Image<br><em>prompt workspace.</em></h1>
+        <p>Turn seven visual decisions into a reusable GPT Image prompt.</p>
+      </div>
+      <div class="craft-examples">
+        <label for="example">Example draft</label>
+        <div class="actions">
+          <select id="example"><option value="story">Watercolor story page</option><option value="cover">Manga cover color pass</option><option value="cobalt">Cobalt skirt retouch</option></select>
+          <button class="button secondary" id="load-example" type="button">Load</button>
+        </div>
+      </div>
+    </section>
+    <div class="workspace craft-workspace">
+      <form id="draft-form" novalidate>
+        <h2>Image draft</h2>
+        <div class="craft-basics">
+          <div class="field"><label for="mode">Mode</label><select id="mode" name="mode"><option value="generate">Generate</option><option value="edit">Edit</option></select></div>
+          <div class="field"><label for="width">Width</label><input id="width" name="width" type="number" min="64" max="16384"></div>
+          <div class="field"><label for="height">Height</label><input id="height" name="height" type="number" min="64" max="16384"></div>
+        </div>
+        <div class="field"><label for="brief">Image brief</label><textarea id="brief" name="brief" rows="3"></textarea></div>
+        <div class="field"><label for="focal">Focal read</label><input id="focal" name="focal"></div>
+        <fieldset class="craft-decisions">
+          <legend>Seven visual decisions</legend>
+          <div id="decisions"></div>
+        </fieldset>
+        <details id="advanced" class="craft-advanced">
+          <summary>References, layout and draft JSON</summary>
+          <p class="hint">Use JSON to add ordered image inputs, exact lettering, and edit instructions.</p>
+          <div class="field"><label for="draft-json">Draft JSON</label><textarea id="draft-json" rows="12" spellcheck="false"></textarea></div>
+          <div class="actions">
+            <button class="button secondary" type="button" id="apply-draft">Apply JSON</button>
+            <input id="draft-file" type="file" accept=".json,application/json" hidden>
+            <button class="button secondary" type="button" id="load-draft">Open JSON</button>
+            <button class="button secondary" type="button" id="save-draft">Save draft</button>
+          </div>
+        </details>
+      </form>
+      <section class="run-panel craft-output" aria-labelledby="output-title">
+        <h2 id="output-title">Prompt output</h2>
+        <div class="field"><label for="target">Output format</label><select id="target"><option value="chatgpt">ChatGPT prompt</option><option value="codex">Codex imagegen JSON</option><option value="api">Image API manifest</option></select></div>
+        <div id="api-options" class="craft-api" hidden>
+          <div class="field"><label for="quality">API quality</label><select id="quality"><option>high</option><option>medium</option><option>low</option><option>auto</option></select></div>
+          <label class="check"><input type="checkbox" id="fit-canvas"> Fit nearest supported API size</label>
+        </div>
+        <div class="field" id="omit-field" hidden><label for="omit">Comparison variant</label><select id="omit"><option value="">Keep all references</option></select></div>
+        <div class="actions">
+          <button class="button primary" type="submit" form="draft-form">Compile prompt <span aria-hidden="true">↗</span></button>
+          <button class="button secondary" type="button" id="copy" disabled>Copy</button>
+          <button class="button secondary" type="button" id="save-output" disabled>Download</button>
+        </div>
+        <p id="craft-status" class="hint craft-status" role="status" aria-live="polite">Loading example draft…</p>
+        <div class="field"><label for="compiled">Compiled output</label><textarea id="compiled" readonly rows="14" spellcheck="false"></textarea></div>
+        <div id="attachment-panel" hidden><h3>Attachment order</h3><p class="hint">Use the listed files when running the prompt. JSON keeps paths as entered.</p><ol id="attachments"></ol></div>
+        <ul id="warnings" class="craft-warnings" hidden></ul>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap"><span>GPT Image Prompt Craft</span><a href="/">Open Cover Studio ↗</a></footer>
+</body>
+</html>

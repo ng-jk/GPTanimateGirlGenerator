@@ -1,0 +1,203 @@
+import { compile, slots } from '/craft-core.mjs';
+
+const $ = (id) => document.getElementById(id);
+const form = $('draft-form');
+const jsonFormat = (value) => JSON.stringify(value, null, 2) + '\n';
+const labels = Object.entries(slots);
+let draft = { mode: 'generate', canvas: { width: 1024, height: 1536 }, decisions: {} };
+let compiledFormat;
+let jsonEdited = false;
+
+for (const [key, description] of labels) {
+  const row = document.createElement('div');
+  row.className = 'field';
+  const label = document.createElement('label');
+  label.htmlFor = 'decision-' + key;
+  label.textContent = description;
+  const input = document.createElement('textarea');
+  input.id = label.htmlFor;
+  input.name = key;
+  input.rows = 2;
+  row.append(label, input);
+  $('decisions').append(row);
+}
+
+function announce(message, error = false) {
+  $('craft-status').textContent = message;
+  $('craft-status').toggleAttribute('data-error', error);
+}
+
+function currentDraft() {
+  const fields = new FormData(form);
+  return {
+    ...draft,
+    mode: fields.get('mode'),
+    brief: fields.get('brief'),
+    focal: fields.get('focal'),
+    canvas: { ...draft.canvas, width: Number(fields.get('width')), height: Number(fields.get('height')) },
+    decisions: { ...draft.decisions, ...Object.fromEntries(labels.map(([key]) => [key, fields.get(key)])) },
+  };
+}
+
+function clearOutput() {
+  $('compiled').value = '';
+  $('copy').disabled = true;
+  $('save-output').disabled = true;
+  $('attachment-panel').hidden = true;
+  $('warnings').hidden = true;
+}
+
+function useDraft(value) {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) throw new Error('Draft JSON must be an object.');
+  draft = value;
+  jsonEdited = false;
+  $('mode').value = value.mode ?? '';
+  $('brief').value = value.brief ?? '';
+  $('focal').value = value.focal ?? '';
+  $('width').value = value.canvas?.width ?? '';
+  $('height').value = value.canvas?.height ?? '';
+  for (const [key] of labels) $('decision-' + key).value = value.decisions?.[key] ?? '';
+  $('draft-json').value = jsonFormat(draft);
+  const choices = [new Option('Keep all references', '')];
+  for (const reference of Array.isArray(draft.references) ? draft.references : []) {
+    if (typeof reference?.id === 'string' && reference.role !== 'target') {
+      choices.push(new Option('Omit ' + reference.id, reference.id));
+    }
+  }
+  $('omit').replaceChildren(...choices);
+  $('omit-field').hidden = choices.length < 2;
+  clearOutput();
+}
+
+function download(name, value, type) {
+  const url = URL.createObjectURL(new Blob([value], { type }));
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = name;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function compileDraft() {
+  clearOutput();
+  if (jsonEdited) {
+    announce('Apply the edited draft JSON before compiling.', true);
+    return;
+  }
+  try {
+    const format = $('target').value;
+    const result = compile(currentDraft(), {
+      quality: $('quality').value,
+      withoutReference: $('omit').value || undefined,
+      fitCanvas: format === 'api' && $('fit-canvas').checked,
+    });
+    const paths = result.references.map(({ file }) => file);
+    const encoded = {
+      chatgpt: () => result.prompt,
+      codex: () => jsonFormat({ prompt: result.prompt, ...(paths.length ? { referenced_image_paths: paths } : {}) }),
+      api: () => jsonFormat(result.request),
+    };
+    $('compiled').value = encoded[format]();
+    compiledFormat = format;
+    $('copy').disabled = false;
+    $('save-output').disabled = false;
+    $('attachment-panel').hidden = paths.length === 0;
+    $('attachments').replaceChildren(...result.references.map(({ role, file }) => item(role + ' · ' + file)));
+    $('warnings').hidden = result.warnings.length === 0;
+    $('warnings').replaceChildren(...result.warnings.map(({ path, message }) => item(path + ' · ' + message)));
+    announce('Compiled. ' + (paths.length ? 'Attach the listed images in order.' : 'No image attachments required.'));
+  } catch (error) {
+    announce(error.message, true);
+  }
+}
+
+function item(text) {
+  const li = document.createElement('li');
+  li.textContent = text;
+  return li;
+}
+
+async function loadExample() {
+  $('load-example').disabled = true;
+  try {
+    const response = await fetch('/craft-examples/' + $('example').value + '.json');
+    if (!response.ok) throw new Error('The example could not be loaded.');
+    useDraft(await response.json());
+    compileDraft();
+  } catch (error) {
+    announce(error.message, true);
+  } finally {
+    $('load-example').disabled = false;
+  }
+}
+
+form.addEventListener('submit', (event) => {
+  event.preventDefault();
+  compileDraft();
+});
+form.addEventListener('input', (event) => {
+  if (!event.target.name) return;
+  if (!jsonEdited) $('draft-json').value = jsonFormat(currentDraft());
+  clearOutput();
+  announce('Draft changed. Compile again to update the output.');
+});
+$('advanced').addEventListener('toggle', () => {
+  if ($('advanced').open && !jsonEdited) $('draft-json').value = jsonFormat(currentDraft());
+});
+$('draft-json').addEventListener('input', () => {
+  jsonEdited = true;
+  clearOutput();
+  announce('Apply the edited draft JSON to update the form.');
+});
+$('load-example').addEventListener('click', loadExample);
+$('load-draft').addEventListener('click', () => $('draft-file').click());
+$('draft-file').addEventListener('change', async () => {
+  const file = $('draft-file').files[0];
+  if (!file) return;
+  try {
+    useDraft(JSON.parse(await file.text()));
+    compileDraft();
+  } catch (error) {
+    announce('Could not open draft JSON. ' + error.message, true);
+  } finally {
+    $('draft-file').value = '';
+  }
+});
+$('apply-draft').addEventListener('click', () => {
+  try {
+    useDraft(JSON.parse($('draft-json').value));
+    compileDraft();
+  } catch (error) {
+    announce('Could not apply draft JSON. ' + error.message, true);
+  }
+});
+$('save-draft').addEventListener('click', () => {
+  if (jsonEdited) {
+    announce('Apply the edited draft JSON before saving.', true);
+    return;
+  }
+  download('prompt-craft-draft.json', jsonFormat(currentDraft()), 'application/json');
+});
+$('target').addEventListener('change', () => {
+  $('api-options').hidden = $('target').value !== 'api';
+  compileDraft();
+});
+for (const id of ['quality', 'fit-canvas', 'omit']) $(id).addEventListener('change', compileDraft);
+$('copy').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText($('compiled').value);
+    announce('Copied to clipboard.');
+  } catch {
+    $('compiled').focus();
+    $('compiled').select();
+    announce('Output selected. Use your browser’s copy shortcut.');
+  }
+});
+$('save-output').addEventListener('click', () => {
+  const plain = compiledFormat === 'chatgpt';
+  download(plain ? 'gpt-image-prompt.txt' : 'gpt-image-' + compiledFormat + '.json', $('compiled').value,
+    plain ? 'text/plain' : 'application/json');
+});
+
+useDraft(draft);
+loadExample();

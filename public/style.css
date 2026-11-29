@@ -115,6 +115,9 @@ dialog a { margin-top: 11px; }
   .mast nav a { font-size: 12px; }
   #create { margin-top: 48px; }
 }
+@media (max-width: 380px) {
+  .mast nav { flex-wrap: wrap; justify-content: flex-end; gap: 4px 10px; }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }

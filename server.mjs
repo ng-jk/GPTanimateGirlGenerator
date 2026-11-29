@@ -20,9 +20,16 @@ const defaultReferences = await Promise.all(samples.covers.filter((cover) => cov
 const jobs = makeJobs({ root: join(root, 'runs'), profile, provider, defaultReferences });
 const examples = new Set(samples.covers.flatMap((cover) => [cover.file, cover.preview]));
 const staticFiles = {
-  '/': ['index.html', 'text/html; charset=utf-8'],
-  '/app.js': ['app.js', 'text/javascript; charset=utf-8'],
-  '/style.css': ['style.css', 'text/css; charset=utf-8'],
+  '/': ['public/index.html', 'text/html; charset=utf-8'],
+  '/app.js': ['public/app.js', 'text/javascript; charset=utf-8'],
+  '/style.css': ['public/style.css', 'text/css; charset=utf-8'],
+  '/craft': ['public/craft.html', 'text/html; charset=utf-8'],
+  '/craft.js': ['public/craft.js', 'text/javascript; charset=utf-8'],
+  '/craft.css': ['public/craft.css', 'text/css; charset=utf-8'],
+  '/craft-core.mjs': ['skills/gpt-image-prompt-craft/scripts/core.mjs', 'text/javascript; charset=utf-8'],
+  '/craft-examples/story.json': ['skills/gpt-image-prompt-craft/examples/two-panel.json', 'application/json; charset=utf-8'],
+  '/craft-examples/cover.json': ['skills/gpt-image-prompt-craft/examples/paint-pass.json', 'application/json; charset=utf-8'],
+  '/craft-examples/cobalt.json': ['benchmarks/cover-fidelity/drafts/reach-soft-cobalt-edit.json', 'application/json; charset=utf-8'],
 };
 const maxBody = 17 * 1024 * 1024;
 
@@ -75,7 +82,7 @@ const server = createServer(async (request, response) => {
     if (request.method === 'GET') {
       if (Object.hasOwn(staticFiles, path)) {
         const [file, type] = staticFiles[path];
-        return send(response, 200, type, await readFile(join(root, 'public', file)));
+        return send(response, 200, type, await readFile(join(root, file)));
       }
       if (path === '/api/studio') return json(response, 200, {
         configured: provider.ready, profile: profile.name, threshold, samples, imageModel: provider.imageModel, reviewModel: provider.reviewModel,

@@ -322,6 +322,12 @@ Carrying the braid and rose badge over to the extended cuff won three direct sty
 
 All ten edits held their input dimensions. The tapered braid changed 0.23% of sampled pixels outside its planned rectangles. The combined edit changed 0.64%. The ledger contains 272 generated studies and 339 blind rechecks. [Edit measurements](tide-trim-measurements.json) · [Trial ledger](trials.json)
 
+## Reaching Cartographer cobalt folds and crown
+
+The compiled cobalt edit broadened the angular skirt facets into softer blue planes. It won two matched reviews at 86 and 85 for style, with illustration at 89 and 90. A third reviewer scored it 85 for style and 90 for illustration and preferred the existing cover at 88, citing the clearer creases beneath the thumb and red piping. The ten-cover selection is unchanged. The browser Prompt Craft workspace loads the same draft and produces the exact prompt used for the cobalt edit. [Cobalt draft](drafts/reach-soft-cobalt-edit.json) · [Exact prompts](reach-cobalt-experiments.json)
+
+The smaller crown repaint led its first comparison at 85 for style and 89 for illustration. It reduced white glare while keeping some individual pale edge marks. The combined crown and imprint edit improved the print contrast in one review, but altered the cuff into a continuous bright pink rim and scored 80 and 78 for style. Its protected area changed by 3.87% of sampled pixels. The five edits all held their input dimensions. The ledger contains 277 generated studies and 348 blind rechecks. [Edit measurements](reach-cobalt-measurements.json) · [Trial ledger](trials.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
