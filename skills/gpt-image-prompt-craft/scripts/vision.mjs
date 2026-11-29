@@ -45,6 +45,46 @@ export async function compareCanvas(canvas, file, tolerancePercent) {
   };
 }
 
+export async function detectEdgeBands(file) {
+  const { data, width, height, channels } = await rawImage(file);
+  const sideSpecs = [
+    { side: 'top', first: 0, step: width, across: 1, depth: height, length: width },
+    { side: 'right', first: width - 1, step: -1, across: width, depth: width, length: height },
+    { side: 'bottom', first: (height - 1) * width, step: -width, across: 1, depth: height, length: width },
+    { side: 'left', first: 0, step: 1, across: width, depth: width, length: height },
+  ];
+  const bands = [];
+  for (const { side, first, step, across, depth, length } of sideSpecs) {
+    const minimum = Math.max(3, Math.ceil(depth * .005));
+    const maximum = Math.floor(depth * .15);
+    if (minimum > maximum) continue;
+
+    const toneShare = (distance, tone) => {
+      let matches = 0;
+      for (let line = 0; line < length; line++) {
+        const index = (first + distance * step + line * across) * channels;
+        const red = data[index], green = data[index + 1], blue = data[index + 2];
+        const matchesTone = tone === 'white'
+          ? Math.min(red, green, blue) >= 240
+          : Math.max(red, green, blue) <= 18;
+        matches += Number(matchesTone);
+      }
+      return matches / length;
+    };
+
+    const tone = toneShare(0, 'white') >= .99 ? 'white' : 'black';
+    let pixels = 0;
+    while (pixels <= maximum && toneShare(pixels, tone) >= .99) pixels++;
+    if (pixels < minimum || pixels > maximum) continue;
+    const interiorDistance = Math.min(depth - 1, pixels + Math.max(1, Math.round(depth * .004)));
+    const interiorToneShare = toneShare(interiorDistance, tone);
+    if (interiorToneShare <= .8) {
+      bands.push({ side, tone, pixels, thicknessPercent: round(pixels / depth * 100), interiorToneShare: round(interiorToneShare) });
+    }
+  }
+  return bands;
+}
+
 export async function createEditMask(target, regions, output) {
   if (!regions?.length) throw new Error('Give at least one edit region for the mask.');
   const targetPath = await realpath(target);

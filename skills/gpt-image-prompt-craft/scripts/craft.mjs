@@ -13,7 +13,7 @@ const usage = `GPT Image Prompt Craft
   craft plate DRAFT --out FILE.png [--full-size]
   craft board BOARD.json --out FILE.png
   craft probe IMAGE [--region left,top,width,height] [--out FILE.json]
-  craft frame DRAFT IMAGE [--tolerance PERCENT] [--out FILE.json]
+  craft frame DRAFT IMAGE [--tolerance PERCENT] [--check-bleed] [--out FILE.json]
   craft crop IMAGE --out DIRECTORY [--grid 3 | --region left,top,width,height] [--overlap .12]
   craft verify CANDIDATE REFERENCE... [--region left,top,width,height] [--ref-region left,top,width,height] [--sheet FILE.png] [--out FILE.json]
   craft regions CANDIDATE REFERENCE REGIONS.json [--sheet FILE.png] [--out FILE.json]
@@ -38,6 +38,7 @@ const options = {
   'fit-canvas': { type: 'boolean' },
   'full-size': { type: 'boolean' },
   tolerance: { type: 'string' },
+  'check-bleed': { type: 'boolean' },
   mask: { type: 'string' },
   overlay: { type: 'string' },
   region: { type: 'string' },
@@ -57,7 +58,7 @@ const spec = {
   plate: { paths: 1, options: ['out', 'full-size'], out: true },
   board: { paths: 1, options: ['out'], out: true },
   probe: { paths: 1, options: ['region', 'out'] },
-  frame: { paths: 2, options: ['tolerance', 'out'] },
+  frame: { paths: 2, options: ['tolerance', 'check-bleed', 'out'] },
   crop: { paths: 1, options: ['out', 'grid', 'overlap', 'region'], out: true },
   verify: { paths: 2, variadic: true, options: ['region', 'ref-region', 'out', 'sheet'] },
   regions: { paths: 3, options: ['out', 'sheet'] },
@@ -182,9 +183,10 @@ async function main() {
       }
       const draft = await load(first);
       compile(draft);
-      const { compareCanvas } = await import('./vision.mjs');
+      const { compareCanvas, detectEdgeBands } = await import('./vision.mjs');
       const report = await compareCanvas(draft.canvas, second, Number(tolerance));
-      if (!report.withinTolerance) process.exitCode = 2;
+      if (values['check-bleed']) report.edgeBands = await detectEdgeBands(second);
+      if (!report.withinTolerance || report.edgeBands?.length) process.exitCode = 2;
       return emit(report, values.out);
     }
     case 'crop': {

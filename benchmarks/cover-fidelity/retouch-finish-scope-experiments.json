@@ -1,0 +1,216 @@
+{
+  "method": "Two local paint corrections tested with short text only, a full reference image, and a local paint crop from that full reference. Full and crop prompts are identical. One GPT Image render per condition.",
+  "origin": "source-retouch",
+  "sourceDesign": {
+    "width": 1060,
+    "height": 1830
+  },
+  "lanes": {
+    "throne": {
+      "reference": "ref-14",
+      "anchor": "throne-source-slate.png",
+      "design": {
+        "width": 954,
+        "height": 1649
+      },
+      "crop": [
+        0.322,
+        0.562,
+        0.448,
+        0.222
+      ],
+      "editRegion": [
+        0.32,
+        0.56,
+        0.45,
+        0.228
+      ],
+      "probe": {
+        "name": "Lavender shoulder of raised knee",
+        "ref": [
+          0.466,
+          0.602,
+          0.258,
+          0.092
+        ],
+        "target": [
+          0.463,
+          0.6,
+          0.255,
+          0.095
+        ],
+        "metric": "meanSaturation"
+      },
+      "protectedPatch": [
+        0.264,
+        0.422,
+        0.48,
+        0.107
+      ],
+      "checks": [
+        {
+          "label": "Forehead, shoulder and title",
+          "reference": [
+            0,
+            0.04,
+            1,
+            0.38
+          ],
+          "candidate": [
+            0,
+            0.04,
+            1,
+            0.38
+          ]
+        },
+        {
+          "label": "Glove, knee and cape layering",
+          "reference": [
+            0.09,
+            0.535,
+            0.82,
+            0.31
+          ],
+          "candidate": [
+            0.09,
+            0.535,
+            0.82,
+            0.31
+          ]
+        }
+      ],
+      "regions": "regions/throne-local-study.json",
+      "trials": [
+        {
+          "candidate": "throne-local-text.png",
+          "condition": "text",
+          "attachments": [
+            "throne-source-slate.png"
+          ],
+          "prompt": "Retouch only the illuminated fabric on the raised knee of the first image. Keep the highlight attached to the existing upper contour. Bring pinkish lavender down to a quieter pale gray-lilac. End the light in a compact three-step shape: a short inward bend on the left, a flatter center edge, and a smaller blue-lilac downward step on the right. Keep the continuous shadow dark gray-blue, with a few soft brush starts just under the edge. Preserve the exact outline, hand positions, red cape paint, skin, letterforms and all original paper edges. Use the first image as the whole cover and return its exact 954 by 1649 tall trim."
+        },
+        {
+          "candidate": "throne-local-full.png",
+          "condition": "full",
+          "attachments": [
+            "throne-source-slate.png",
+            "ref-14.png"
+          ],
+          "prompt": "Retouch only the illuminated fabric on the raised knee of the first image. Keep the highlight attached to the existing upper contour. Bring pinkish lavender down to a quieter pale gray-lilac. End the light in a compact three-step shape: a short inward bend on the left, a flatter center edge, and a smaller blue-lilac downward step on the right. Keep the continuous shadow dark gray-blue, with a few soft brush starts just under the edge. Preserve the exact outline, hand positions, red cape paint, skin, letterforms and all original paper edges. Use the first image as the whole cover and return its exact 954 by 1649 tall trim.\n\nMatch the paint transitions and surface finish of the second image only inside the described edit. The first image supplies all geometry, lettering, color placement elsewhere, and final trim."
+        },
+        {
+          "candidate": "throne-local-crop.png",
+          "condition": "crop",
+          "attachments": [
+            "throne-source-slate.png",
+            "ref-14-region.png"
+          ],
+          "prompt": "Retouch only the illuminated fabric on the raised knee of the first image. Keep the highlight attached to the existing upper contour. Bring pinkish lavender down to a quieter pale gray-lilac. End the light in a compact three-step shape: a short inward bend on the left, a flatter center edge, and a smaller blue-lilac downward step on the right. Keep the continuous shadow dark gray-blue, with a few soft brush starts just under the edge. Preserve the exact outline, hand positions, red cape paint, skin, letterforms and all original paper edges. Use the first image as the whole cover and return its exact 954 by 1649 tall trim.\n\nMatch the paint transitions and surface finish of the second image only inside the described edit. The first image supplies all geometry, lettering, color placement elsewhere, and final trim."
+        }
+      ]
+    },
+    "blade": {
+      "reference": "ref-19",
+      "anchor": "blade-source-slate.png",
+      "design": {
+        "width": 954,
+        "height": 1649
+      },
+      "crop": [
+        0.514,
+        0.546,
+        0.486,
+        0.372
+      ],
+      "editRegion": [
+        0.513,
+        0.543,
+        0.487,
+        0.377
+      ],
+      "probe": {
+        "name": "Cyan blade bevel",
+        "ref": [
+          0.562,
+          0.66,
+          0.238,
+          0.064
+        ],
+        "target": [
+          0.557,
+          0.663,
+          0.229,
+          0.067
+        ],
+        "metric": "meanSaturation"
+      },
+      "protectedPatch": [
+        0.492,
+        0.223,
+        0.392,
+        0.17
+      ],
+      "checks": [
+        {
+          "label": "Masthead, face and shoulders lock",
+          "reference": [
+            0,
+            0.044,
+            1,
+            0.43
+          ],
+          "candidate": [
+            0,
+            0.044,
+            1,
+            0.43
+          ]
+        },
+        {
+          "label": "Intersecting blades and plate seams",
+          "reference": [
+            0.402,
+            0.518,
+            0.593,
+            0.449
+          ],
+          "candidate": [
+            0.402,
+            0.518,
+            0.593,
+            0.449
+          ]
+        }
+      ],
+      "regions": "regions/blade-local-study.json",
+      "trials": [
+        {
+          "candidate": "blade-local-text.png",
+          "condition": "text",
+          "attachments": [
+            "blade-source-slate.png"
+          ],
+          "prompt": "Retouch only the near-white foreground blade bevel and lower-right metal edges in the first image. Within the existing shapes, replace the long luminous cyan strip with shorter muted slate-blue reflections against the same broad white. Keep the thin charcoal-olive spine and the blade contour, adding only a few broken gray-blue streaks where the white meets the blue. The adjacent blue-white plate has quiet cool shadows, one narrow interrupted pale rim, and a few tiny tapered contact strokes at existing joints. Leave the gold fittings, white openings, entire figure, lettering and all edge cuts intact. Use the first image as the whole cover and return its exact 954 by 1649 tall trim."
+        },
+        {
+          "candidate": "blade-local-full.png",
+          "condition": "full",
+          "attachments": [
+            "blade-source-slate.png",
+            "ref-19.png"
+          ],
+          "prompt": "Retouch only the near-white foreground blade bevel and lower-right metal edges in the first image. Within the existing shapes, replace the long luminous cyan strip with shorter muted slate-blue reflections against the same broad white. Keep the thin charcoal-olive spine and the blade contour, adding only a few broken gray-blue streaks where the white meets the blue. The adjacent blue-white plate has quiet cool shadows, one narrow interrupted pale rim, and a few tiny tapered contact strokes at existing joints. Leave the gold fittings, white openings, entire figure, lettering and all edge cuts intact. Use the first image as the whole cover and return its exact 954 by 1649 tall trim.\n\nMatch the paint transitions and surface finish of the second image only inside the described edit. The first image supplies all geometry, lettering, color placement elsewhere, and final trim."
+        },
+        {
+          "candidate": "blade-local-crop.png",
+          "condition": "crop",
+          "attachments": [
+            "blade-source-slate.png",
+            "ref-19-region.png"
+          ],
+          "prompt": "Retouch only the near-white foreground blade bevel and lower-right metal edges in the first image. Within the existing shapes, replace the long luminous cyan strip with shorter muted slate-blue reflections against the same broad white. Keep the thin charcoal-olive spine and the blade contour, adding only a few broken gray-blue streaks where the white meets the blue. The adjacent blue-white plate has quiet cool shadows, one narrow interrupted pale rim, and a few tiny tapered contact strokes at existing joints. Leave the gold fittings, white openings, entire figure, lettering and all edge cuts intact. Use the first image as the whole cover and return its exact 954 by 1649 tall trim.\n\nMatch the paint transitions and surface finish of the second image only inside the described edit. The first image supplies all geometry, lettering, color placement elsewhere, and final trim."
+        }
+      ]
+    }
+  }
+}

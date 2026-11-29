@@ -452,6 +452,14 @@ Each supplied page received two short prompts with identical trim, portrait, col
 
 The shared-letter edits ranked first in all four new three-way blind comparisons. They scored 89, 93, 90 and 91 for style, with illustration at 93–96 and format recognition at 98–99. Prior individual scores on the older covers reached 95. The improvement here is based on the same-reviewer comparisons. Protected-region color changes ranged from 7.85% to 24.52% above the threshold. Reviewers still saw cooler waist fabric, smoother knee highlights, brighter sleeve and blade accents, and heavier local ink. The ledger contains 428 renders and 561 blind rechecks. [Blind comparisons](source-trim-paired.json) · [Selected tighter-trim studies](source-trim-reviews.json)
 
+## Local paint with full and cropped references
+
+Two source-edited covers received one local GPT Image pass under each condition. The text-only prompt specified the correction and preserved geometry. The other two used identical wording and attached either the full source or its matching detail crop. The throne pass targeted the knee sheen. The blade pass targeted an overly bright cyan bevel. [Prompts and review regions](retouch-finish-scope-experiments.json)
+
+The cropped blade reference moved mean saturation in the sampled bevel from 0.242 to 0.172, close to the source's 0.170. It won one blind comparison 91 to 88 and lost another 84 to 91. All three blade edits widened the page by 7.34%. The throne text-only edit retained 954 × 1649 and changed 1.27% of sampled pixels outside its edit area. Its knee light became a long stripe and scored 86 against the previous cover's 88. The full-reference and cropped throne edits also widened. These six variants left the selected covers in place. The ledger contains 434 renders and 567 blind rechecks. [Blind comparisons](retouch-finish-scope-paired.json) · [Paint and framing measurements](retouch-finish-scope-measurements.json)
+
+The new `frame --check-bleed` option detected all three strips identified in review. The throne crop added a 54-pixel white strip, the full throne reference added a 43-pixel black strip, and the blade text-only edit added a 39-pixel black strip. The other three edits and both original targets had no detected strip. This check also runs when the overall aspect ratio matches. [Bleed check](../../skills/gpt-image-prompt-craft/references/placement.md#check-the-paper-shape)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

@@ -644,6 +644,46 @@ test('full-size placement and frame checks use the draft canvas and oriented ima
   assert.equal(cli('frame', input, plate, '--out', plate).status, 1);
 });
 
+test('an exact frame can flag straight white or black edge bands without flagging open paper', async (t) => {
+  const folder = await directory(t);
+  const draft = await load(example('placement-cover'));
+  draft.canvas = { width: 512, height: 896 };
+  const input = join(folder, 'draft.json');
+  const padded = join(folder, 'padded.png');
+  const openPaper = join(folder, 'open-paper.png');
+  await writeFile(input, JSON.stringify(draft));
+
+  const { width, height } = draft.canvas;
+  await sharp({
+    create: { width: width - 52, height, channels: 3, background: '#667399' },
+  }).extend({
+    left: 24, right: 0, top: 0, bottom: 0, background: '#000000',
+  }).toFile(join(folder, 'left-band.png'));
+  await sharp(join(folder, 'left-band.png')).extend({
+    left: 0, right: 28, top: 0, bottom: 0, background: '#ffffff',
+  }).toFile(padded);
+
+  const ordinary = cli('frame', input, padded);
+  assert.equal(ordinary.status, 0, ordinary.stderr);
+  assert.equal(Object.hasOwn(JSON.parse(ordinary.stdout), 'edgeBands'), false);
+  const checked = cli('frame', input, padded, '--check-bleed');
+  assert.equal(checked.status, 2, checked.stderr);
+  const report = JSON.parse(checked.stdout);
+  assert.equal(report.exactPixels, true);
+  assert.deepEqual(report.edgeBands.map(({ side, tone, pixels }) => [side, tone, pixels]), [
+    ['right', 'white', 28], ['left', 'black', 24],
+  ]);
+
+  const inkPatch = await sharp({
+    create: { width: 320, height: 600, channels: 3, background: '#667399' },
+  }).png().toBuffer();
+  await sharp({ create: { width, height, channels: 3, background: '#ffffff' } })
+    .composite([{ input: inkPatch, top: 150, left: 192 }]).png().toFile(openPaper);
+  const clear = cli('frame', input, openPaper, '--check-bleed');
+  assert.equal(clear.status, 0, clear.stderr);
+  assert.deepEqual(JSON.parse(clear.stdout).edgeBands, []);
+});
+
 test('lettering guides expand around the alignment anchor and clip at the region', async (t) => {
   const folder = await directory(t);
   const path = join(folder, 'cover.json');

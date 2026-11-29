@@ -51,3 +51,5 @@ node scripts/craft.mjs frame examples/placement-cover.json render.png --toleranc
 ```
 
 `frame` reports the oriented render size, signed change in width-to-height ratio, and whether the ratio is within the requested percentage. The default tolerance is 2%. Use 0 for an exact ratio. Read `exactPixels` when the output must also match the design resolution. A ratio mismatch exits 2 so a local workflow can send the render back for another attempt. Review the page and subject proportions visually after checking the ratio.
+
+For full-bleed artwork, add `--check-bleed`. Look at `edgeBands` for straight near-white or near-black strips that run the length of a side and end at a visible change into the art. Each finding includes the side, thickness in pixels, and percentage of that dimension. A finding exits 2 even if the paper ratio matches. Inspect each flagged edge before revising the prompt. The check covers near-neutral strips and can also flag intentional borders.

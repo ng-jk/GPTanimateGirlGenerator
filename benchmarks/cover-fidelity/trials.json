@@ -19706,6 +19706,282 @@
       },
       "nextCorrection": "Vary the cyan edge and add tapered blue-gray hatch marks to the plate joins.",
       "sha256": "bd9b760263bbbbdf2f060ff4feb6353cb3fc740c8260573d4b8a04397992b566"
+    },
+    {
+      "candidate": "throne-local-text.png",
+      "origin": "source-retouch",
+      "variant": "local paint correction, text",
+      "references": [
+        "ref-14"
+      ],
+      "reviewer": "independent blind visual reviewer, reference scope throne text",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 19,
+          "evidence": "Close tight trim and pose."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Cooler even knee with less separation of dark leg planes."
+        },
+        "drawing": {
+          "score": 18,
+          "evidence": "Close silhouette, with sharper glove and tassel edges."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "One long horizontal stripe replaces irregular stepped patches."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "Same hierarchy, with a thinner central serif and brighter badge."
+        }
+      },
+      "quality": {
+        "score": 93,
+        "evidence": "Independent assessment of the finished illustration at cover and detail scales."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Independent assessment of the printed manga volume format."
+      },
+      "nextCorrection": "Reshape the straight knee light into staggered planes following the fabric.",
+      "sha256": "a3be08ef3a2efe6e64da709f5da6e95fb2326f5a9992e4da395c84a5edcb2a44"
+    },
+    {
+      "candidate": "throne-local-full.png",
+      "origin": "source-retouch",
+      "variant": "local paint correction, full",
+      "references": [
+        "ref-14"
+      ],
+      "reviewer": "independent blind visual reviewer, reference scope throne full",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 15,
+          "evidence": "Black right strip and lower figure and badge alter the composition."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Subdued knee light loses its pale plane."
+        },
+        "drawing": {
+          "score": 18,
+          "evidence": "Even face and glove ink."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "Fine texture and a blue rim replace the stepped sheen."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "Similar hierarchy, with the imprint lower."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Independent assessment of the finished illustration at cover and detail scales."
+      },
+      "type": {
+        "score": 92,
+        "evidence": "Independent assessment of the printed manga volume format."
+      },
+      "nextCorrection": "Recover a full-bleed right and original imprint clearance.",
+      "sha256": "0c546bb7554f68afedba8be89695895b2eb4f9e4d252ce96f4107c35528e5d8c"
+    },
+    {
+      "candidate": "throne-local-crop.png",
+      "origin": "source-retouch",
+      "variant": "local paint correction, crop",
+      "references": [
+        "ref-14"
+      ],
+      "reviewer": "independent blind visual reviewer, reference scope throne full",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "White right strip interrupts the existing bleed."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Knee light reads muted gray-lilac."
+        },
+        "drawing": {
+          "score": 18,
+          "evidence": "Lashes and glove creases look cleaner and more uniform."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "Broad feathered sheen replaces stepped material."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "Broad hierarchy matches, with a roomier right side."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Independent assessment of the finished illustration at cover and detail scales."
+      },
+      "type": {
+        "score": 94,
+        "evidence": "Independent assessment of the printed manga volume format."
+      },
+      "nextCorrection": "Remove the blank right strip by returning to the original trim.",
+      "sha256": "8c80d6e0e951430a62c4a1e25eeb830b225f864b17dc89191d10e574f3f07f9f"
+    },
+    {
+      "candidate": "blade-local-text.png",
+      "origin": "source-retouch",
+      "variant": "local paint correction, text",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, reference scope blade text",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 15,
+          "evidence": "Continuous black strip adds a second edge."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Black band and flatter white insets add new masses."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "Hard insets and a scratchy double blade stroke."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "Choppy gray steel and featureless white insets."
+        },
+        "typography": {
+          "score": 16,
+          "evidence": "Final serif merges into the right bar."
+        }
+      },
+      "quality": {
+        "score": 87,
+        "evidence": "Independent assessment of the finished illustration at cover and detail scales."
+      },
+      "type": {
+        "score": 88,
+        "evidence": "Independent assessment of the printed manga volume format."
+      },
+      "nextCorrection": "Return to a full-bleed right edge with the cover artwork continuing to trim.",
+      "sha256": "0e8f664ec24545847af0fd785ac95a8230426d60fdc5e6419c00a8df5f053fd6"
+    },
+    {
+      "candidate": "blade-local-full.png",
+      "origin": "source-retouch",
+      "variant": "local paint correction, full",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, reference scope blade full",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "Wide right crop exposes the rear point and chain tip."
+        },
+        "values": {
+          "score": 18,
+          "evidence": "White improves, with stronger dark steel and bright pinks."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "Uniform armor lines and a detached point."
+        },
+        "material": {
+          "score": 18,
+          "evidence": "Plausible diagonal steel hatching, more continuous than the source."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "Full upper line and last serif shift right-edge treatment."
+        }
+      },
+      "quality": {
+        "score": 94,
+        "evidence": "Independent assessment of the finished illustration at cover and detail scales."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Independent assessment of the printed manga volume format."
+      },
+      "nextCorrection": "Tighten the right crop to restore the rear accents and masthead bleed.",
+      "sha256": "e4202f9cc1bb46f76ad6586d8a224e3a37407c293aa8f283c87c10a1f5313617"
+    },
+    {
+      "candidate": "blade-local-crop.png",
+      "origin": "source-retouch",
+      "variant": "local paint correction, crop",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, reference scope blade full",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "Rear point clips but right field is wider and blade exit pinches."
+        },
+        "values": {
+          "score": 19,
+          "evidence": "Closest cool steel and plates with brighter hair and iris."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "Lashes and panels are uniformly dark; long right overlap line."
+        },
+        "material": {
+          "score": 19,
+          "evidence": "Feathered steel is closest, with more regular direction."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "Good layered masthead and stack, with more visible type at right."
+        }
+      },
+      "quality": {
+        "score": 93,
+        "evidence": "Independent assessment of the finished illustration at cover and detail scales."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Independent assessment of the printed manga volume format."
+      },
+      "nextCorrection": "Taper the right-blade overlap with a shorter light line while keeping the white exit broad.",
+      "sha256": "60633228e6f4928364c1ac3b28c7bec70a944201753e4fac97b8dcf79ae6c73e"
     }
   ],
   "crossChecks": [
@@ -28089,6 +28365,72 @@
         "type": 98
       },
       "note": "Narrow and desaturate the cyan blade streak and break it with short pale blue marks."
+    },
+    {
+      "candidate": "throne-source-slate.png",
+      "reference": "ref-14",
+      "group": "throne-full",
+      "scores": {
+        "style": 91,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Use cooler pale lavender and a firmer step at its lower edge."
+    },
+    {
+      "candidate": "throne-source-slate.png",
+      "reference": "ref-14",
+      "group": "throne-text",
+      "scores": {
+        "style": 88,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Break the pink knee sheen into two irregular flatter lavender planes."
+    },
+    {
+      "candidate": "throne-local-crop.png",
+      "reference": "ref-14",
+      "group": "throne-text",
+      "scores": {
+        "style": 84,
+        "quality": 93,
+        "type": 95
+      },
+      "note": "Restore the artwork boundary as the page's right edge."
+    },
+    {
+      "candidate": "blade-source-slate.png",
+      "reference": "ref-19",
+      "group": "blade-full",
+      "scores": {
+        "style": 88,
+        "quality": 92,
+        "type": 98
+      },
+      "note": "Desaturate the blade stripe to pearl blue and break it into short uneven marks."
+    },
+    {
+      "candidate": "blade-local-crop.png",
+      "reference": "ref-19",
+      "group": "blade-text",
+      "scores": {
+        "style": 84,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Tighten the right crop until the title and outer art reach trim."
+    },
+    {
+      "candidate": "blade-source-slate.png",
+      "reference": "ref-19",
+      "group": "blade-text",
+      "scores": {
+        "style": 91,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Feather the continuous cyan blade accent into short pale-blue shapes."
     }
   ]
 }

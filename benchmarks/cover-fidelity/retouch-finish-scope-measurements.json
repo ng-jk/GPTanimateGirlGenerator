@@ -1,0 +1,384 @@
+{
+  "method": "The normalized paint probes are diagnostic windows. Aligned drift and edges require the frame to remain within two percent of the edit target.",
+  "lanes": {
+    "throne": {
+      "reference": "ref-14",
+      "sourceHash": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+      "cropHash": "7d8447a23c16bcc85f8c941a566d09649836333383d1c1270c1d4747b9ebec74",
+      "crop": [
+        0.322,
+        0.562,
+        0.448,
+        0.222
+      ],
+      "sourceProbe": {
+        "region": [
+          0.466,
+          0.602,
+          0.258,
+          0.092
+        ],
+        "meanLuma": 0.4359,
+        "meanSaturation": 0.2659,
+        "meanBlueMinusRed": 0.0749,
+        "strongEdgeShare": 0.0011
+      },
+      "baseline": {
+        "candidate": "throne-source-slate.png",
+        "sha256": "31e2496529e04fb22dc92393e1ceb93a2c801757406ecd1354a809c47a64c6e3",
+        "frame": {
+          "design": {
+            "width": 954,
+            "height": 1649
+          },
+          "actual": {
+            "width": 954,
+            "height": 1649
+          },
+          "exactPixels": true,
+          "aspectChangePercent": 0,
+          "tolerancePercent": 2,
+          "withinTolerance": true
+        },
+        "probe": {
+          "region": [
+            0.463,
+            0.6,
+            0.255,
+            0.095
+          ],
+          "meanLuma": 0.432,
+          "meanSaturation": 0.2971,
+          "meanBlueMinusRed": 0.0628,
+          "strongEdgeShare": 0.0046
+        },
+        "edgeBands": []
+      },
+      "renders": [
+        {
+          "candidate": "throne-local-text.png",
+          "condition": "text",
+          "sha256": "a3be08ef3a2efe6e64da709f5da6e95fb2326f5a9992e4da395c84a5edcb2a44",
+          "frame": {
+            "design": {
+              "width": 954,
+              "height": 1649
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "probe": {
+            "region": [
+              0.463,
+              0.6,
+              0.255,
+              0.095
+            ],
+            "meanLuma": 0.3554,
+            "meanSaturation": 0.2985,
+            "meanBlueMinusRed": 0.0877,
+            "strongEdgeShare": 0.0027
+          },
+          "alignedChange": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 24549,
+              "meanChannelDelta": 0.0365,
+              "changedShare": 0.1677
+            },
+            "protected": {
+              "pixels": 212251,
+              "meanChannelDelta": 0.0114,
+              "changedShare": 0.0127
+            }
+          },
+          "protectedEdges": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "lumaThreshold": 0.16,
+              "tolerancePixels": 2
+            },
+            "region": [
+              0.264,
+              0.422,
+              0.48,
+              0.107
+            ],
+            "target": {
+              "edgePixels": 1028,
+              "matched": 1026,
+              "matchShare": 0.9981
+            },
+            "render": {
+              "edgePixels": 1012,
+              "matched": 1012,
+              "matchShare": 1
+            }
+          },
+          "edgeBands": []
+        },
+        {
+          "candidate": "throne-local-full.png",
+          "condition": "full",
+          "sha256": "0c546bb7554f68afedba8be89695895b2eb4f9e4d252ce96f4107c35528e5d8c",
+          "frame": {
+            "design": {
+              "width": 954,
+              "height": 1649
+            },
+            "actual": {
+              "width": 988,
+              "height": 1591
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 7.3394,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "probe": {
+            "region": [
+              0.463,
+              0.6,
+              0.255,
+              0.095
+            ],
+            "meanLuma": 0.3488,
+            "meanSaturation": 0.3285,
+            "meanBlueMinusRed": 0.0485,
+            "strongEdgeShare": 0.0064
+          },
+          "alignedChange": null,
+          "protectedEdges": null,
+          "edgeBands": [
+            {
+              "side": "right",
+              "tone": "black",
+              "pixels": 43,
+              "thicknessPercent": 4.3522,
+              "interiorToneShare": 0.0792
+            }
+          ]
+        },
+        {
+          "candidate": "throne-local-crop.png",
+          "condition": "crop",
+          "sha256": "8c80d6e0e951430a62c4a1e25eeb830b225f864b17dc89191d10e574f3f07f9f",
+          "frame": {
+            "design": {
+              "width": 954,
+              "height": 1649
+            },
+            "actual": {
+              "width": 988,
+              "height": 1591
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 7.3394,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "probe": {
+            "region": [
+              0.463,
+              0.6,
+              0.255,
+              0.095
+            ],
+            "meanLuma": 0.3923,
+            "meanSaturation": 0.2923,
+            "meanBlueMinusRed": 0.0449,
+            "strongEdgeShare": 0.007
+          },
+          "alignedChange": null,
+          "protectedEdges": null,
+          "edgeBands": [
+            {
+              "side": "right",
+              "tone": "white",
+              "pixels": 54,
+              "thicknessPercent": 5.4656,
+              "interiorToneShare": 0.3476
+            }
+          ]
+        }
+      ]
+    },
+    "blade": {
+      "reference": "ref-19",
+      "sourceHash": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+      "cropHash": "e8389bfb9b8a5ee85bafe2a1145d293aa5bd035dddd283b7c8930e5b4df957b1",
+      "crop": [
+        0.514,
+        0.546,
+        0.486,
+        0.372
+      ],
+      "sourceProbe": {
+        "region": [
+          0.562,
+          0.66,
+          0.238,
+          0.064
+        ],
+        "meanLuma": 0.7819,
+        "meanSaturation": 0.1701,
+        "meanBlueMinusRed": 0.078,
+        "strongEdgeShare": 0.0229
+      },
+      "baseline": {
+        "candidate": "blade-source-slate.png",
+        "sha256": "bd9b760263bbbbdf2f060ff4feb6353cb3fc740c8260573d4b8a04397992b566",
+        "frame": {
+          "design": {
+            "width": 954,
+            "height": 1649
+          },
+          "actual": {
+            "width": 954,
+            "height": 1649
+          },
+          "exactPixels": true,
+          "aspectChangePercent": 0,
+          "tolerancePercent": 2,
+          "withinTolerance": true
+        },
+        "probe": {
+          "region": [
+            0.557,
+            0.663,
+            0.229,
+            0.067
+          ],
+          "meanLuma": 0.7738,
+          "meanSaturation": 0.2417,
+          "meanBlueMinusRed": 0.1088,
+          "strongEdgeShare": 0.0341
+        },
+        "edgeBands": []
+      },
+      "renders": [
+        {
+          "candidate": "blade-local-text.png",
+          "condition": "text",
+          "sha256": "0e8f664ec24545847af0fd785ac95a8230426d60fdc5e6419c00a8df5f053fd6",
+          "frame": {
+            "design": {
+              "width": 954,
+              "height": 1649
+            },
+            "actual": {
+              "width": 988,
+              "height": 1591
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 7.3394,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "probe": {
+            "region": [
+              0.557,
+              0.663,
+              0.229,
+              0.067
+            ],
+            "meanLuma": 0.7669,
+            "meanSaturation": 0.1475,
+            "meanBlueMinusRed": 0.0367,
+            "strongEdgeShare": 0.0441
+          },
+          "alignedChange": null,
+          "protectedEdges": null,
+          "edgeBands": [
+            {
+              "side": "right",
+              "tone": "black",
+              "pixels": 39,
+              "thicknessPercent": 3.9474,
+              "interiorToneShare": 0.0603
+            }
+          ]
+        },
+        {
+          "candidate": "blade-local-full.png",
+          "condition": "full",
+          "sha256": "e4202f9cc1bb46f76ad6586d8a224e3a37407c293aa8f283c87c10a1f5313617",
+          "frame": {
+            "design": {
+              "width": 954,
+              "height": 1649
+            },
+            "actual": {
+              "width": 988,
+              "height": 1591
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 7.3394,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "probe": {
+            "region": [
+              0.557,
+              0.663,
+              0.229,
+              0.067
+            ],
+            "meanLuma": 0.7281,
+            "meanSaturation": 0.2145,
+            "meanBlueMinusRed": 0.0921,
+            "strongEdgeShare": 0.0353
+          },
+          "alignedChange": null,
+          "protectedEdges": null,
+          "edgeBands": []
+        },
+        {
+          "candidate": "blade-local-crop.png",
+          "condition": "crop",
+          "sha256": "60633228e6f4928364c1ac3b28c7bec70a944201753e4fac97b8dcf79ae6c73e",
+          "frame": {
+            "design": {
+              "width": 954,
+              "height": 1649
+            },
+            "actual": {
+              "width": 988,
+              "height": 1591
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 7.3394,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "probe": {
+            "region": [
+              0.557,
+              0.663,
+              0.229,
+              0.067
+            ],
+            "meanLuma": 0.7649,
+            "meanSaturation": 0.172,
+            "meanBlueMinusRed": 0.0757,
+            "strongEdgeShare": 0.0351
+          },
+          "alignedChange": null,
+          "protectedEdges": null,
+          "edgeBands": []
+        }
+      ]
+    }
+  }
+}
