@@ -1,0 +1,146 @@
+{
+  "method": "Compile compact local finish retouches with the exact same instructions and with or without an optional four-tile sampled detail board. Compare the existing armrest's reflection and the original profile's lash, cheek and jaw marks. Duet then reshapes the gold terminal on the stronger text repaint. Profile Runner tests a taller eye aperture and shorter lash directly from its original selected cover.",
+  "origin": "generated-retouch",
+  "lanes": {
+    "duet": {
+      "reference": "ref-18",
+      "anchor": "duet-figure-contact-chair-credits.png",
+      "priorShortlist": "duet-figure-contact-chair-credits.png",
+      "reviewRegions": "phase72/duet-regions.json",
+      "editRegion": [
+        0.505,
+        0.602,
+        0.495,
+        0.398
+      ],
+      "probes": {
+        "reflection below hand": [
+          0.671,
+          0.697,
+          0.141,
+          0.083
+        ],
+        "paint under credit block": [
+          0.632,
+          0.794,
+          0.129,
+          0.108
+        ],
+        "gold terminal rim": [
+          0.519,
+          0.926,
+          0.113,
+          0.064
+        ]
+      },
+      "board": {
+        "recipe": "boards/duet-local-finish-board.json",
+        "attachment": "duet-local-finish-board.png"
+      },
+      "draft": "drafts/duet-local-finish-edit.json",
+      "conditions": [
+        {
+          "candidate": "duet-local-finish-text.png",
+          "condition": "text",
+          "attachments": [
+            "duet-figure-contact-chair-credits.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRetouch the nearest gold chair armrest on this exact full-bleed printed manga cover, keeping its rounded terminal, hand, and overprinted credits exactly in place.\n\nChange only these elements:\n- Repaint the broad mostly even amber area of the gold armrest with two or three continuous, gently curved reflections that follow its existing taper. Use one long creamy pale-gold band and a short dusty pink-white return. Leave a broad ochre midtone and one deep brown narrow trough just on their dark side.\n- Let the light wrap over the rounded closed terminal while leaving its thin dark edge and the tiny strip of white paper below intact. Keep the existing finger shadows as distinct shapes above the lettering. Use firmer short value starts near the edge, quieter tails and a few broader opaque planes instead of tiny flare stars.\n- The Japanese author and artist lines and rules keep their exact text, positions, density and warm ivory edge. Keep the quiet amber face immediately behind the text but carry the curved reflections on its empty sides. Do not add a white credit box. Preserve the raised and reclined figures, identical poses, dark volume badge, masthead and full-page bleed.\n\nPreserve these elements:\n- Keep the exact 106:183 tall unbordered printed cover and every silhouette and editorial detail outside the described edit. Return the entire original full-bleed cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete generated cover for the original printed art, composition and every unmentioned detail.\n\nKeep the image free of an inset margin, changes to untouched words or type."
+        },
+        {
+          "candidate": "duet-local-finish-board.png",
+          "condition": "board",
+          "attachments": [
+            "duet-figure-contact-chair-credits.png",
+            "duet-local-finish-board.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRetouch the nearest gold chair armrest on this exact full-bleed printed manga cover, keeping its rounded terminal, hand, and overprinted credits exactly in place.\n\nChange only these elements:\n- Repaint the broad mostly even amber area of the gold armrest with two or three continuous, gently curved reflections that follow its existing taper. Use one long creamy pale-gold band and a short dusty pink-white return. Leave a broad ochre midtone and one deep brown narrow trough just on their dark side.\n- Let the light wrap over the rounded closed terminal while leaving its thin dark edge and the tiny strip of white paper below intact. Keep the existing finger shadows as distinct shapes above the lettering. Use firmer short value starts near the edge, quieter tails and a few broader opaque planes instead of tiny flare stars.\n- The Japanese author and artist lines and rules keep their exact text, positions, density and warm ivory edge. Keep the quiet amber face immediately behind the text but carry the curved reflections on its empty sides. Do not add a white credit box. Preserve the raised and reclined figures, identical poses, dark volume badge, masthead and full-page bleed.\n\nPreserve these elements:\n- Keep the exact 106:183 tall unbordered printed cover and every silhouette and editorial detail outside the described edit. Return the entire original full-bleed cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete generated cover for the original printed art, composition and every unmentioned detail.\nImage 2 (finish): Use only the curved cream, pink and brown reflection behavior, their width and the thin metal edging. Do not copy nearby objects or material placement. The original cover supplies all armrest contours, paper, printed marks and poses.\n\nKeep the image free of an inset margin, changes to untouched words or type."
+        },
+        {
+          "candidate": "duet-local-finish-rounded-cap.png",
+          "condition": "rounded gold terminal with wrap reflection",
+          "attachments": [
+            "duet-local-finish-text.png"
+          ],
+          "prompt": "Retouch only the bottom terminal of the nearest gold chair armrest on this exact original narrow tall 106:183 printed manga cover. Preserve the same ending height just inside the bottom trim and leave its tiny white-paper separation intact. At the bottom of its taper let the metal end in a softly rounded outlined step instead of the existing straight clipped rim. Add one short narrow dark curved contour wrapping around that lower cap, under the existing credits and out of their way. Carry a continuous cream-gold and slightly pink reflected ribbon from the adjacent face around that curvature, with a little dark amber return immediately inside the rim. Keep all gold reflections and hand shadows above this very small lower end unchanged, preserve all exact Japanese credits, ivory keyline, placement, logo and every other feature, both original figures and all type and crop. Return the entire exact full-bleed tall cover.",
+          "editRegion": [
+            0.495,
+            0.768,
+            0.402,
+            0.232
+          ]
+        }
+      ]
+    },
+    "profile": {
+      "reference": "ref-15",
+      "anchor": "profile-portrait-short-insert.png",
+      "priorShortlist": "profile-portrait-short-insert.png",
+      "reviewRegions": "phase72/profile-regions.json",
+      "editRegion": [
+        0.574,
+        0.085,
+        0.394,
+        0.191
+      ],
+      "probes": {
+        "cheek pale plane": [
+          0.644,
+          0.167,
+          0.117,
+          0.065
+        ],
+        "lower jaw value group": [
+          0.665,
+          0.21,
+          0.132,
+          0.055
+        ],
+        "upper eyelid and iris": [
+          0.691,
+          0.134,
+          0.104,
+          0.047
+        ]
+      },
+      "board": {
+        "recipe": "boards/profile-local-finish-board.json",
+        "attachment": "profile-local-finish-board.png"
+      },
+      "draft": "drafts/profile-local-finish-edit.json",
+      "conditions": [
+        {
+          "candidate": "profile-local-finish-text.png",
+          "condition": "text",
+          "attachments": [
+            "profile-portrait-short-insert.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRetouch only the small visible face and eye of the original adult Profile Runner character. Keep the exact upward profile and all other illustration and print.\n\nChange only these elements:\n- Keep the original face outline, head turn, upward gaze, iris color, brow angle, nose position and the ears and hair overlaps. Paint the visible cheek in a broad clean pale cream and very light blush plane, with subtle muted rose only where the cheek turns under the eye.\n- Shorten and soften the long warm jaw shadow into a very small cool pale pink shadow near the hair contact and beneath the chin. Leave the brow-to-cheek value groups clear in the thumbnail. Keep the mouth as two very short soft pink ink strokes with one tiny pale break, the nose as a small warm contour.\n- Thin the upper lash to a short fine tapered dark mark with two or three separate short lashes, and keep the original iris and expressive eye shape readable. Use restrained precise ink and broad pale paint with fine marks only at the actual contact edges. Hold all hair locks, nose and lip silhouette, clothing and pose, editorial letters, badge, framing and book without changes.\n\nPreserve these elements:\n- Keep the exact 106:183 tall unbordered printed cover and every silhouette and editorial detail outside the described edit. Return the entire original full-bleed cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete generated cover for the original printed art, composition and every unmentioned detail.\n\nKeep the image free of an inset margin, changes to untouched words or type."
+        },
+        {
+          "candidate": "profile-local-finish-board.png",
+          "condition": "board",
+          "attachments": [
+            "profile-portrait-short-insert.png",
+            "profile-local-finish-board.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRetouch only the small visible face and eye of the original adult Profile Runner character. Keep the exact upward profile and all other illustration and print.\n\nChange only these elements:\n- Keep the original face outline, head turn, upward gaze, iris color, brow angle, nose position and the ears and hair overlaps. Paint the visible cheek in a broad clean pale cream and very light blush plane, with subtle muted rose only where the cheek turns under the eye.\n- Shorten and soften the long warm jaw shadow into a very small cool pale pink shadow near the hair contact and beneath the chin. Leave the brow-to-cheek value groups clear in the thumbnail. Keep the mouth as two very short soft pink ink strokes with one tiny pale break, the nose as a small warm contour.\n- Thin the upper lash to a short fine tapered dark mark with two or three separate short lashes, and keep the original iris and expressive eye shape readable. Use restrained precise ink and broad pale paint with fine marks only at the actual contact edges. Hold all hair locks, nose and lip silhouette, clothing and pose, editorial letters, badge, framing and book without changes.\n\nPreserve these elements:\n- Keep the exact 106:183 tall unbordered printed cover and every silhouette and editorial detail outside the described edit. Return the entire original full-bleed cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete generated cover for the original printed art, composition and every unmentioned detail.\nImage 2 (finish): Use these tiny face patches for the width and taper of the eyelash, lip-edge mark, compact jaw shadows and pale cheek transitions. Preserve the adult character's identity, anatomy, exact gaze and pose from Image 1. Preserve the published hierarchy and all other paint from Image 1.\n\nKeep the image free of an inset margin, changes to untouched words or type."
+        },
+        {
+          "candidate": "profile-local-finish-rounded-eye.png",
+          "condition": "broader eye opening and short broken lash",
+          "attachments": [
+            "profile-portrait-short-insert.png"
+          ],
+          "prompt": "Retouch only the small visible eye and its immediate shadows on this exact printed tall full-bleed 106:183 manga cover of the same original adult heroine in sideward profile. Keep the original gaze direction, eye center, green iris and brow slant. Give the one clearly visible eye a slightly taller smoothly rounded opening, lifting its upper lid a little and bringing its existing lower edge down only slightly. Replace its long straight black outer lash wing with a short tapered curved upper line and two or three separate small dark lash points. Keep the green iris largely in the same position, with a little pale separation at the lower corner and only two small opaque glints. Retain the original parted pink mouth and nose mark exactly. Soften only the very long straight dark edge at the underside of the existing jaw into a short tapered warm pink-gray contact beneath the hair, suppressing it elsewhere, while holding the original neck, pale cheek, overall expression, all hair shapes and overlaps, pose, masthead, shirt, book, trim and print without changes. Return the entire narrow tall cover.",
+          "editRegion": [
+            0.615,
+            0.116,
+            0.222,
+            0.167
+          ]
+        }
+      ]
+    }
+  }
+}

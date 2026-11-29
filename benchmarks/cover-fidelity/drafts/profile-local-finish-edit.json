@@ -1,0 +1,44 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Retouch only the small visible face and eye of the original adult Profile Runner character. Keep the exact upward profile and all other illustration and print.",
+  "focal": "The same eyes and gesture with a pale cheek and fine short ink.",
+  "decisions": {
+    "moment": "Preserve the original scene while correcting the specified finish.",
+    "values": "Make legible broad midtones, a few dark pockets and contained highlights.",
+    "light": "Use short firm starts and interrupted reflected paint.",
+    "space": "Preserve the same shapes, overlap and full height.",
+    "color": "Match the target color hierarchy with a more specific local family.",
+    "material": "Keep a mixture of firm opaque planes and local soft turns.",
+    "finish": "Retain printed editorial details and the existing cover trim."
+  },
+  "references": [
+    {
+      "id": "target",
+      "file": "../reference-inputs/profile-portrait-short-insert.png",
+      "role": "target",
+      "use": "Use this complete generated cover for the original printed art, composition and every unmentioned detail."
+    },
+    {
+      "id": "paint",
+      "file": "../reference-inputs/profile-local-finish-board.png",
+      "role": "finish",
+      "use": "Use these tiny face patches for the width and taper of the eyelash, lip-edge mark, compact jaw shadows and pale cheek transitions. Preserve the adult character's identity, anatomy, exact gaze and pose from Image 1. Preserve the published hierarchy and all other paint from Image 1."
+    }
+  ],
+  "change": [
+    "Keep the original face outline, head turn, upward gaze, iris color, brow angle, nose position and the ears and hair overlaps. Paint the visible cheek in a broad clean pale cream and very light blush plane, with subtle muted rose only where the cheek turns under the eye.",
+    "Shorten and soften the long warm jaw shadow into a very small cool pale pink shadow near the hair contact and beneath the chin. Leave the brow-to-cheek value groups clear in the thumbnail. Keep the mouth as two very short soft pink ink strokes with one tiny pale break, the nose as a small warm contour.",
+    "Thin the upper lash to a short fine tapered dark mark with two or three separate short lashes, and keep the original iris and expressive eye shape readable. Use restrained precise ink and broad pale paint with fine marks only at the actual contact edges. Hold all hair locks, nose and lip silhouette, clothing and pose, editorial letters, badge, framing and book without changes."
+  ],
+  "preserve": [
+    "Keep the exact 106:183 tall unbordered printed cover and every silhouette and editorial detail outside the described edit. Return the entire original full-bleed cover."
+  ],
+  "exclude": [
+    "an inset margin",
+    "changes to untouched words or type"
+  ]
+}

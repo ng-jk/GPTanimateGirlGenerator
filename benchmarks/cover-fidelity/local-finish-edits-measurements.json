@@ -1,0 +1,737 @@
+{
+  "method": "Compare trim and actual input drift. Report near-white share, mean luminance and blue-minus-red balance in lower chair and face paint windows. Both pale paint and paper can contribute to near-white share.",
+  "lanes": {
+    "duet": {
+      "reference": "ref-18",
+      "sourceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+      "anchor": "duet-figure-contact-chair-credits.png",
+      "targetSha256": "0435306bb3752c5937c5d546c2cdad7accd0ed25c105509132d0cb6e0cac3c68",
+      "priorSha256": "0435306bb3752c5937c5d546c2cdad7accd0ed25c105509132d0cb6e0cac3c68",
+      "reviewRegions": [
+        {
+          "label": "Gold surface behind the hand",
+          "reference": [
+            0.555,
+            0.529,
+            0.445,
+            0.359
+          ],
+          "candidate": [
+            0.527,
+            0.531,
+            0.473,
+            0.361
+          ]
+        },
+        {
+          "label": "Armrest terminal and credit stack",
+          "reference": [
+            0.5,
+            0.724,
+            0.5,
+            0.276
+          ],
+          "candidate": [
+            0.501,
+            0.704,
+            0.499,
+            0.296
+          ]
+        },
+        {
+          "label": "Chair back and hand shadow",
+          "reference": [
+            0.134,
+            0.403,
+            0.865,
+            0.377
+          ],
+          "candidate": [
+            0.105,
+            0.406,
+            0.894,
+            0.384
+          ]
+        },
+        {
+          "label": "Portrait gap and display type",
+          "reference": [
+            0.18,
+            0.011,
+            0.82,
+            0.479
+          ],
+          "candidate": [
+            0.18,
+            0.001,
+            0.82,
+            0.477
+          ]
+        }
+      ],
+      "probes": {
+        "reflection below hand": [
+          0.671,
+          0.697,
+          0.141,
+          0.083
+        ],
+        "paint under credit block": [
+          0.632,
+          0.794,
+          0.129,
+          0.108
+        ],
+        "gold terminal rim": [
+          0.519,
+          0.926,
+          0.113,
+          0.064
+        ]
+      },
+      "sourceRegions": {
+        "reflection below hand": {
+          "nearWhiteShare": 0.0795,
+          "meanLuma": 0.6623,
+          "meanBlueMinusRed": -0.3505
+        },
+        "paint under credit block": {
+          "nearWhiteShare": 0.0889,
+          "meanLuma": 0.62,
+          "meanBlueMinusRed": -0.3042
+        },
+        "gold terminal rim": {
+          "nearWhiteShare": 0.1122,
+          "meanLuma": 0.6496,
+          "meanBlueMinusRed": -0.3542
+        }
+      },
+      "targetRegions": {
+        "reflection below hand": {
+          "nearWhiteShare": 0.0007,
+          "meanLuma": 0.5386,
+          "meanBlueMinusRed": -0.4052
+        },
+        "paint under credit block": {
+          "nearWhiteShare": 0.0013,
+          "meanLuma": 0.5331,
+          "meanBlueMinusRed": -0.4575
+        },
+        "gold terminal rim": {
+          "nearWhiteShare": 0.0261,
+          "meanLuma": 0.632,
+          "meanBlueMinusRed": -0.5961
+        }
+      },
+      "board": {
+        "recipe": "boards/duet-local-finish-board.json",
+        "attachment": "duet-local-finish-board.png",
+        "sha256": "423fc07ba45a2c9a0778cfa4d740293fd7d79d543ed46d82245eb2679272db81"
+      },
+      "frames": [
+        {
+          "candidate": "duet-local-finish-text.png",
+          "condition": "text",
+          "attachment": "duet-figure-contact-chair-credits.png",
+          "sha256": "4b0f97f957b07e265038d50c83e98393b55f8af9fd435e4b2079844965a8e5cd",
+          "inputSha256": "0435306bb3752c5937c5d546c2cdad7accd0ed25c105509132d0cb6e0cac3c68",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [
+            {
+              "side": "top",
+              "tone": "white",
+              "pixels": 20,
+              "thicknessPercent": 1.2136,
+              "interiorToneShare": 0.7662
+            }
+          ],
+          "patches": {
+            "reflection below hand": {
+              "nearWhiteShare": 0.0018,
+              "meanLuma": 0.5257,
+              "meanBlueMinusRed": -0.4233
+            },
+            "paint under credit block": {
+              "nearWhiteShare": 0.0022,
+              "meanLuma": 0.5122,
+              "meanBlueMinusRed": -0.4563
+            },
+            "gold terminal rim": {
+              "nearWhiteShare": 0.0375,
+              "meanLuma": 0.595,
+              "meanBlueMinusRed": -0.5681
+            }
+          },
+          "editRegion": [
+            0.505,
+            0.602,
+            0.495,
+            0.398
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 46920,
+              "meanChannelDelta": 0.0729,
+              "changedShare": 0.3128
+            },
+            "outside": {
+              "pixels": 189880,
+              "meanChannelDelta": 0.0126,
+              "changedShare": 0.0173
+            }
+          }
+        },
+        {
+          "candidate": "duet-local-finish-board.png",
+          "condition": "board",
+          "attachment": "duet-figure-contact-chair-credits.png",
+          "sha256": "e2da0ca3373ec529f4e41017f43b30b46583ebf3062b14cfa7787464f61ddf1f",
+          "inputSha256": "0435306bb3752c5937c5d546c2cdad7accd0ed25c105509132d0cb6e0cac3c68",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "reflection below hand": {
+              "nearWhiteShare": 0.0016,
+              "meanLuma": 0.5445,
+              "meanBlueMinusRed": -0.3981
+            },
+            "paint under credit block": {
+              "nearWhiteShare": 0.0263,
+              "meanLuma": 0.601,
+              "meanBlueMinusRed": -0.427
+            },
+            "gold terminal rim": {
+              "nearWhiteShare": 0.1018,
+              "meanLuma": 0.7613,
+              "meanBlueMinusRed": -0.4164
+            }
+          },
+          "editRegion": [
+            0.505,
+            0.602,
+            0.495,
+            0.398
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 46920,
+              "meanChannelDelta": 0.0938,
+              "changedShare": 0.3218
+            },
+            "outside": {
+              "pixels": 189880,
+              "meanChannelDelta": 0.0131,
+              "changedShare": 0.0205
+            }
+          }
+        },
+        {
+          "candidate": "duet-local-finish-rounded-cap.png",
+          "condition": "rounded gold terminal with wrap reflection",
+          "attachment": "duet-local-finish-text.png",
+          "sha256": "71d35d75512753cfee9bea735ff82375cb58e723f6e09515d9011547a75d5f33",
+          "inputSha256": "4b0f97f957b07e265038d50c83e98393b55f8af9fd435e4b2079844965a8e5cd",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [
+            {
+              "side": "top",
+              "tone": "white",
+              "pixels": 20,
+              "thicknessPercent": 1.2136,
+              "interiorToneShare": 0.7621
+            }
+          ],
+          "patches": {
+            "reflection below hand": {
+              "nearWhiteShare": 0.0013,
+              "meanLuma": 0.5299,
+              "meanBlueMinusRed": -0.4354
+            },
+            "paint under credit block": {
+              "nearWhiteShare": 0.0009,
+              "meanLuma": 0.5115,
+              "meanBlueMinusRed": -0.4709
+            },
+            "gold terminal rim": {
+              "nearWhiteShare": 0.0277,
+              "meanLuma": 0.5749,
+              "meanBlueMinusRed": -0.5821
+            }
+          },
+          "editRegion": [
+            0.495,
+            0.768,
+            0.402,
+            0.232
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 22201,
+              "meanChannelDelta": 0.0173,
+              "changedShare": 0.0524
+            },
+            "outside": {
+              "pixels": 214599,
+              "meanChannelDelta": 0.011,
+              "changedShare": 0.0114
+            }
+          }
+        }
+      ]
+    },
+    "profile": {
+      "reference": "ref-15",
+      "sourceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+      "anchor": "profile-portrait-short-insert.png",
+      "targetSha256": "260946dd4bb92aa0886ee28cc77d2c982d96d0985ca4fa1f36c9fe47285a3302",
+      "priorSha256": "260946dd4bb92aa0886ee28cc77d2c982d96d0985ca4fa1f36c9fe47285a3302",
+      "reviewRegions": [
+        {
+          "label": "Visible eye and upper cheek",
+          "reference": [
+            0.603,
+            0.098,
+            0.342,
+            0.162
+          ],
+          "candidate": [
+            0.572,
+            0.095,
+            0.365,
+            0.165
+          ]
+        },
+        {
+          "label": "Jaw and mouth value boundaries",
+          "reference": [
+            0.596,
+            0.146,
+            0.326,
+            0.154
+          ],
+          "candidate": [
+            0.587,
+            0.139,
+            0.308,
+            0.158
+          ]
+        },
+        {
+          "label": "Crown, eye and hair overlap",
+          "reference": [
+            0.209,
+            0.04,
+            0.79,
+            0.437
+          ],
+          "candidate": [
+            0.169,
+            0.034,
+            0.83,
+            0.453
+          ]
+        },
+        {
+          "label": "Glove, coat and book at trim",
+          "reference": [
+            0,
+            0.318,
+            1,
+            0.682
+          ],
+          "candidate": [
+            0,
+            0.309,
+            1,
+            0.691
+          ]
+        }
+      ],
+      "probes": {
+        "cheek pale plane": [
+          0.644,
+          0.167,
+          0.117,
+          0.065
+        ],
+        "lower jaw value group": [
+          0.665,
+          0.21,
+          0.132,
+          0.055
+        ],
+        "upper eyelid and iris": [
+          0.691,
+          0.134,
+          0.104,
+          0.047
+        ]
+      },
+      "sourceRegions": {
+        "cheek pale plane": {
+          "nearWhiteShare": 0.2592,
+          "meanLuma": 0.8288,
+          "meanBlueMinusRed": -0.1143
+        },
+        "lower jaw value group": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.7393,
+          "meanBlueMinusRed": -0.1513
+        },
+        "upper eyelid and iris": {
+          "nearWhiteShare": 0.1656,
+          "meanLuma": 0.7347,
+          "meanBlueMinusRed": -0.1001
+        }
+      },
+      "targetRegions": {
+        "cheek pale plane": {
+          "nearWhiteShare": 0.003,
+          "meanLuma": 0.851,
+          "meanBlueMinusRed": -0.1221
+        },
+        "lower jaw value group": {
+          "nearWhiteShare": 0.049,
+          "meanLuma": 0.7231,
+          "meanBlueMinusRed": -0.059
+        },
+        "upper eyelid and iris": {
+          "nearWhiteShare": 0.0049,
+          "meanLuma": 0.7716,
+          "meanBlueMinusRed": -0.0714
+        }
+      },
+      "board": {
+        "recipe": "boards/profile-local-finish-board.json",
+        "attachment": "profile-local-finish-board.png",
+        "sha256": "b228df7923a90a08204e924b9aa7b13bc9ea1c6d37b51e4b13917143e9ce55c4"
+      },
+      "frames": [
+        {
+          "candidate": "profile-local-finish-text.png",
+          "condition": "text",
+          "attachment": "profile-portrait-short-insert.png",
+          "sha256": "6f1613a3afe62f757c2d6b2d90513510541b37e7fee7c7d4b28edc702fc029d8",
+          "inputSha256": "260946dd4bb92aa0886ee28cc77d2c982d96d0985ca4fa1f36c9fe47285a3302",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0606,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "cheek pale plane": {
+              "nearWhiteShare": 0.0015,
+              "meanLuma": 0.8869,
+              "meanBlueMinusRed": -0.1045
+            },
+            "lower jaw value group": {
+              "nearWhiteShare": 0.0552,
+              "meanLuma": 0.7656,
+              "meanBlueMinusRed": -0.0356
+            },
+            "upper eyelid and iris": {
+              "nearWhiteShare": 0.0055,
+              "meanLuma": 0.8012,
+              "meanBlueMinusRed": -0.0606
+            }
+          },
+          "editRegion": [
+            0.574,
+            0.085,
+            0.394,
+            0.191
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 18081,
+              "meanChannelDelta": 0.0237,
+              "changedShare": 0.0555
+            },
+            "outside": {
+              "pixels": 218719,
+              "meanChannelDelta": 0.0083,
+              "changedShare": 0.0073
+            }
+          }
+        },
+        {
+          "candidate": "profile-local-finish-board.png",
+          "condition": "board",
+          "attachment": "profile-portrait-short-insert.png",
+          "sha256": "bff5a51a2d93d4db1cebebc50e69d7686d44047b609df16533a552275d6de9b3",
+          "inputSha256": "260946dd4bb92aa0886ee28cc77d2c982d96d0985ca4fa1f36c9fe47285a3302",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "cheek pale plane": {
+              "nearWhiteShare": 0.0021,
+              "meanLuma": 0.8794,
+              "meanBlueMinusRed": -0.1271
+            },
+            "lower jaw value group": {
+              "nearWhiteShare": 0.0549,
+              "meanLuma": 0.7615,
+              "meanBlueMinusRed": -0.05
+            },
+            "upper eyelid and iris": {
+              "nearWhiteShare": 0.0058,
+              "meanLuma": 0.7847,
+              "meanBlueMinusRed": -0.0712
+            }
+          },
+          "editRegion": [
+            0.574,
+            0.085,
+            0.394,
+            0.191
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 18081,
+              "meanChannelDelta": 0.02,
+              "changedShare": 0.0359
+            },
+            "outside": {
+              "pixels": 218719,
+              "meanChannelDelta": 0.0125,
+              "changedShare": 0.0182
+            }
+          }
+        },
+        {
+          "candidate": "profile-local-finish-rounded-eye.png",
+          "condition": "broader eye opening and short broken lash",
+          "attachment": "profile-portrait-short-insert.png",
+          "sha256": "213e428f321e34a9a3b2024b98f320eeeb987577884a09065a15ac7ca046dc84",
+          "inputSha256": "260946dd4bb92aa0886ee28cc77d2c982d96d0985ca4fa1f36c9fe47285a3302",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "cheek pale plane": {
+              "nearWhiteShare": 0.0037,
+              "meanLuma": 0.8579,
+              "meanBlueMinusRed": -0.1277
+            },
+            "lower jaw value group": {
+              "nearWhiteShare": 0.0569,
+              "meanLuma": 0.7336,
+              "meanBlueMinusRed": -0.0631
+            },
+            "upper eyelid and iris": {
+              "nearWhiteShare": 0.0084,
+              "meanLuma": 0.7707,
+              "meanBlueMinusRed": -0.0689
+            }
+          },
+          "editRegion": [
+            0.615,
+            0.116,
+            0.222,
+            0.167
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 8964,
+              "meanChannelDelta": 0.0201,
+              "changedShare": 0.0309
+            },
+            "outside": {
+              "pixels": 227836,
+              "meanChannelDelta": 0.011,
+              "changedShare": 0.015
+            }
+          }
+        }
+      ]
+    }
+  }
+}

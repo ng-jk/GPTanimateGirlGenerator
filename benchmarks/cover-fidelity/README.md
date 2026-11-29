@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **84.0/100** for style, with a range of **78–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **83.7/100** for style, with a range of **80–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -668,7 +668,17 @@ Duet's text edit opened the white gap and made the leaning shoulder and sleeve r
 
 Throne's guide brought both gloves in around the raised knee and led the text edit 85 to 80 and 85 to 83. Shortening the left fingertips split the two follow-up comparisons with the guided edit. Both received a finish score below 90 in one recheck. The existing Throne cover stays selected. [Blind comparisons](figure-contact-edits-paired.json)
 
-Duet enters at the lower style review of 78. The outgoing cover's archived score was 87 and its two direct rechecks in the final groups were 73 and 77. The selection average is 84.0, down from 84.9. Zero meet the 100/100 style target. The ledger contains 605 renders and 926 blind rechecks. [Ten-cover selection](reviews.json)
+Duet entered at the lower style review of 78. The outgoing cover's archived score was 87 and its two direct rechecks in the final groups were 73 and 77. The selection average was 84.0, down from 84.9. The ledger then contained 605 renders and 926 blind rechecks.
+
+## Curving gold reflections and opening the visible eye
+
+Duet and Profile Runner used the same compact local finish instructions in two conditions per cover, with and without a four-tile detail board. All six results, including both follow-ups, measured within 0.13% of the source aspect ratio. [Exact prompts and board recipes](local-finish-edits-experiments.json) · [Measurements](local-finish-edits-measurements.json)
+
+In Duet, the written edit restored curved cream and rose light beside a brown return while keeping the pale outline around the credits. It beat the board-assisted edit 82 to 80 and 83 to 80, and beat the outgoing cover in all four shared reviews. The rounded terminal follow-up split the two comparisons with the text edit. Its lower end became a dark oval opening in one recheck. The selected text edit still has a near-straight cap and hard fingertip shadows. [Blind comparisons](local-finish-edits-paired.json)
+
+In Profile Runner, lightening the cheek and reducing edge marks in the two initial conditions left the eye narrow. The targeted follow-up widened the lid opening from the original selected cover and kept the upward gaze. It won 86 to 84 and 80 to 79 against that cover, with an illustration score of 94 in both comparisons. The outer lash still reads as a continuous wing, and the jaw shade remains straighter than in the source. [Blind comparisons](local-finish-edits-paired.json)
+
+Both replacements enter at style 80 on their conservative recorded reviews. The ten-cover average is 83.7, compared with 84.0 before the replacements. Zero meet the 100/100 style target. The ledger contains 611 renders and 944 blind rechecks. [Ten-cover selection](reviews.json)
 
 ## Run the benchmark
 
