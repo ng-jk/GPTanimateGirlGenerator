@@ -1,0 +1,359 @@
+{
+  "profile": {
+    "anchor": "profile-prop-direct.png",
+    "references": [
+      "ref-15"
+    ],
+    "reviewers": [
+      "independent blind visual reviewer, prop contact and capture profile",
+      "independent blind visual reviewer, prop contact and capture profile repeat"
+    ],
+    "comparisons": [
+      {
+        "candidate": "profile-detail-blend.png",
+        "reviewed": 2,
+        "wins": 2,
+        "ties": 0,
+        "losses": 0,
+        "style": {
+          "minimum": 96,
+          "median": 96,
+          "maximum": 96
+        },
+        "pairedStyleDifference": {
+          "minimum": 3,
+          "median": 3.5,
+          "maximum": 4
+        },
+        "quality": {
+          "minimum": 96,
+          "median": 96.5,
+          "maximum": 97
+        },
+        "type": {
+          "minimum": 99,
+          "median": 99,
+          "maximum": 99
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, prop contact and capture profile",
+            "anchorStyle": 93,
+            "style": 96,
+            "quality": 97,
+            "type": 99
+          },
+          {
+            "reviewer": "independent blind visual reviewer, prop contact and capture profile repeat",
+            "anchorStyle": 92,
+            "style": 96,
+            "quality": 96,
+            "type": 99
+          }
+        ]
+      },
+      {
+        "candidate": "profile-detail-shallow.png",
+        "reviewed": 2,
+        "wins": 2,
+        "ties": 0,
+        "losses": 0,
+        "style": {
+          "minimum": 96,
+          "median": 96.5,
+          "maximum": 97
+        },
+        "pairedStyleDifference": {
+          "minimum": 4,
+          "median": 4,
+          "maximum": 4
+        },
+        "quality": {
+          "minimum": 96,
+          "median": 97,
+          "maximum": 98
+        },
+        "type": {
+          "minimum": 99,
+          "median": 99,
+          "maximum": 99
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, prop contact and capture profile",
+            "anchorStyle": 93,
+            "style": 97,
+            "quality": 98,
+            "type": 99
+          },
+          {
+            "reviewer": "independent blind visual reviewer, prop contact and capture profile repeat",
+            "anchorStyle": 92,
+            "style": 96,
+            "quality": 96,
+            "type": 99
+          }
+        ]
+      }
+    ]
+  },
+  "blade": {
+    "anchor": "blade-prop-direct.png",
+    "references": [
+      "ref-19"
+    ],
+    "reviewers": [
+      "independent blind visual reviewer, prop contact and capture blade",
+      "independent blind visual reviewer, prop contact and capture blade cleanup"
+    ],
+    "comparisons": [
+      {
+        "candidate": "blade-detail-facets.png",
+        "reviewed": 1,
+        "wins": 0,
+        "ties": 0,
+        "losses": 1,
+        "style": {
+          "minimum": 92,
+          "median": 92,
+          "maximum": 92
+        },
+        "pairedStyleDifference": {
+          "minimum": -3,
+          "median": -3,
+          "maximum": -3
+        },
+        "quality": {
+          "minimum": 96,
+          "median": 96,
+          "maximum": 96
+        },
+        "type": {
+          "minimum": 99,
+          "median": 99,
+          "maximum": 99
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, prop contact and capture blade",
+            "anchorStyle": 95,
+            "style": 92,
+            "quality": 96,
+            "type": 99
+          }
+        ]
+      },
+      {
+        "candidate": "blade-detail-clean.png",
+        "reviewed": 1,
+        "wins": 0,
+        "ties": 0,
+        "losses": 1,
+        "style": {
+          "minimum": 90,
+          "median": 90,
+          "maximum": 90
+        },
+        "pairedStyleDifference": {
+          "minimum": -5,
+          "median": -5,
+          "maximum": -5
+        },
+        "quality": {
+          "minimum": 96,
+          "median": 96,
+          "maximum": 96
+        },
+        "type": {
+          "minimum": 99,
+          "median": 99,
+          "maximum": 99
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, prop contact and capture blade",
+            "anchorStyle": 95,
+            "style": 90,
+            "quality": 96,
+            "type": 99
+          }
+        ]
+      },
+      {
+        "candidate": "blade-capture-only.png",
+        "reviewed": 1,
+        "wins": 0,
+        "ties": 0,
+        "losses": 1,
+        "style": {
+          "minimum": 84,
+          "median": 84,
+          "maximum": 84
+        },
+        "pairedStyleDifference": {
+          "minimum": -11,
+          "median": -11,
+          "maximum": -11
+        },
+        "quality": {
+          "minimum": 93,
+          "median": 93,
+          "maximum": 93
+        },
+        "type": {
+          "minimum": 98,
+          "median": 98,
+          "maximum": 98
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, prop contact and capture blade cleanup",
+            "anchorStyle": 95,
+            "style": 84,
+            "quality": 93,
+            "type": 98
+          }
+        ]
+      }
+    ]
+  },
+  "tide": {
+    "anchor": "tide-source-object.png",
+    "references": [
+      "ref-07"
+    ],
+    "reviewers": [
+      "independent blind visual reviewer, prop contact and capture tide",
+      "independent blind visual reviewer, prop contact and capture tide repeat"
+    ],
+    "comparisons": [
+      {
+        "candidate": "tide-detail-engraving.png",
+        "reviewed": 2,
+        "wins": 1,
+        "ties": 0,
+        "losses": 1,
+        "style": {
+          "minimum": 94,
+          "median": 94,
+          "maximum": 94
+        },
+        "pairedStyleDifference": {
+          "minimum": -1,
+          "median": 0,
+          "maximum": 1
+        },
+        "quality": {
+          "minimum": 95,
+          "median": 95,
+          "maximum": 95
+        },
+        "type": {
+          "minimum": 99,
+          "median": 99,
+          "maximum": 99
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, prop contact and capture tide",
+            "anchorStyle": 93,
+            "style": 94,
+            "quality": 95,
+            "type": 99
+          },
+          {
+            "reviewer": "independent blind visual reviewer, prop contact and capture tide repeat",
+            "anchorStyle": 95,
+            "style": 94,
+            "quality": 95,
+            "type": 99
+          }
+        ]
+      }
+    ]
+  },
+  "leap": {
+    "anchor": "leap-source-object.png",
+    "references": [
+      "ref-21"
+    ],
+    "reviewers": [
+      "independent blind visual reviewer, prop contact and capture leap",
+      "independent blind visual reviewer, prop contact and capture leap cleanup"
+    ],
+    "comparisons": [
+      {
+        "candidate": "leap-detail-stripe.png",
+        "reviewed": 1,
+        "wins": 0,
+        "ties": 0,
+        "losses": 1,
+        "style": {
+          "minimum": 96,
+          "median": 96,
+          "maximum": 96
+        },
+        "pairedStyleDifference": {
+          "minimum": -1,
+          "median": -1,
+          "maximum": -1
+        },
+        "quality": {
+          "minimum": 96,
+          "median": 96,
+          "maximum": 96
+        },
+        "type": {
+          "minimum": 99,
+          "median": 99,
+          "maximum": 99
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, prop contact and capture leap",
+            "anchorStyle": 97,
+            "style": 96,
+            "quality": 96,
+            "type": 99
+          }
+        ]
+      },
+      {
+        "candidate": "leap-capture-only.png",
+        "reviewed": 1,
+        "wins": 0,
+        "ties": 0,
+        "losses": 1,
+        "style": {
+          "minimum": 91,
+          "median": 91,
+          "maximum": 91
+        },
+        "pairedStyleDifference": {
+          "minimum": -6,
+          "median": -6,
+          "maximum": -6
+        },
+        "quality": {
+          "minimum": 97,
+          "median": 97,
+          "maximum": 97
+        },
+        "type": {
+          "minimum": 99,
+          "median": 99,
+          "maximum": 99
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, prop contact and capture leap cleanup",
+            "anchorStyle": 97,
+            "style": 91,
+            "quality": 97,
+            "type": 99
+          }
+        ]
+      }
+    ]
+  }
+}

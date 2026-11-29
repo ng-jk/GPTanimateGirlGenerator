@@ -1,0 +1,465 @@
+{
+  "requested": 10,
+  "reviews": [
+    {
+      "candidate": "reach-prop-brief.png",
+      "origin": "source-retouch",
+      "variant": "small prop change from supplied cover",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, prop paint continuity reach",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 20,
+          "evidence": "Same figure placement and typography overlap."
+        },
+        "values": {
+          "score": 19,
+          "evidence": "Similar dark lit planes with broader bright transitions."
+        },
+        "drawing": {
+          "score": 19,
+          "evidence": "Close overlap and small changes in the rounded ends."
+        },
+        "material": {
+          "score": 18,
+          "evidence": "More regular gold crescents and smoother falloff."
+        },
+        "typography": {
+          "score": 20,
+          "evidence": "Same letter scale and hierarchy."
+        }
+      },
+      "quality": {
+        "score": 98,
+        "evidence": "Blind visual assessment of illustration finish and join quality."
+      },
+      "type": {
+        "score": 99,
+        "evidence": "Blind visual recognition of printed manga-volume treatment."
+      },
+      "nextCorrection": "Break the crescents into asymmetric gold patches with lost brown edges.",
+      "sha256": "abd868c3c308888a193c9684d9aedd3d1a0f06c40e2e98da64372c67493d662b"
+    },
+    {
+      "candidate": "throne-prop-continuity.png",
+      "origin": "source-retouch",
+      "variant": "small prop change with matching ink and light instructions",
+      "references": [
+        "ref-14"
+      ],
+      "reviewer": "independent blind visual reviewer, prop paint continuity throne",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 19,
+          "evidence": "The new loop reaches slightly higher at the hair boundary."
+        },
+        "values": {
+          "score": 19,
+          "evidence": "Close broad hierarchy with slightly darker cord turns."
+        },
+        "drawing": {
+          "score": 19,
+          "evidence": "Tight asymmetric open loops show sharper outlines."
+        },
+        "material": {
+          "score": 19,
+          "evidence": "Rounded braided treatment is close, with more repeated glints."
+        },
+        "typography": {
+          "score": 20,
+          "evidence": "Same title, credits and imprint style."
+        }
+      },
+      "quality": {
+        "score": 99,
+        "evidence": "Blind visual assessment of illustration finish and join quality."
+      },
+      "type": {
+        "score": 99,
+        "evidence": "Blind visual recognition of printed manga-volume treatment."
+      },
+      "nextCorrection": "Shorten and dim glints where the two right loops overlap.",
+      "sha256": "33dcaeeec6c7e40d02a4d28fe100599d56e3085d66edbd45513422ce5d6e4248"
+    },
+    {
+      "candidate": "profile-detail-shallow.png",
+      "origin": "source-retouch",
+      "variant": "local prop detail from the supplied cover",
+      "references": [
+        "ref-15"
+      ],
+      "reviewer": "independent blind visual reviewer, prop contact and capture profile repeat",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 20,
+          "evidence": "Same crop, figure overlaps and print positions."
+        },
+        "values": {
+          "score": 19,
+          "evidence": "Upper book face slightly darker and warmer."
+        },
+        "drawing": {
+          "score": 19,
+          "evidence": "Elongated four-point emblem has narrower clean edges."
+        },
+        "material": {
+          "score": 18,
+          "evidence": "Smooth shading and gold read well with a sharper highlight."
+        },
+        "typography": {
+          "score": 20,
+          "evidence": "Same title, credits, and imprint style."
+        }
+      },
+      "quality": {
+        "score": 96,
+        "evidence": "Blind visual assessment of illustration finish and join quality."
+      },
+      "type": {
+        "score": 99,
+        "evidence": "Blind visual recognition of printed manga-volume treatment."
+      },
+      "nextCorrection": "Raise and neutralize the upper book face toward gray-violet.",
+      "sha256": "a5f48e421eeddfb4ac5bfdc45e9ef07dab9b025f5753cfcb0b703c04a0075c9c"
+    },
+    {
+      "candidate": "blade-prop-direct.png",
+      "origin": "source-retouch",
+      "variant": "reapply correction from supplied cover",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, prop refinement blade repeat",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 20,
+          "evidence": "Blade and face placement and crop match."
+        },
+        "values": {
+          "score": 19,
+          "evidence": "Similar bright-dark value grouping with a slightly smoother lower gradient."
+        },
+        "drawing": {
+          "score": 18,
+          "evidence": "Gold joins existing collar ink cleanly; facets have more even lines."
+        },
+        "material": {
+          "score": 18,
+          "evidence": "Broader smooth highlights replace short broken reflections."
+        },
+        "typography": {
+          "score": 20,
+          "evidence": "Same typographic hierarchy and styling."
+        }
+      },
+      "quality": {
+        "score": 97,
+        "evidence": "Blind visual assessment of illustration finish and join quality."
+      },
+      "type": {
+        "score": 100,
+        "evidence": "Blind visual recognition of printed manga-volume treatment."
+      },
+      "nextCorrection": "Break the broad neck ornament highlight and soften the facet line.",
+      "sha256": "08597ba1b4d29e4ee26da5f1041d7158abd378de5923167041cc18fa5fb2f47d"
+    },
+    {
+      "candidate": "epee-source-object.png",
+      "origin": "source-retouch",
+      "variant": "one-object edit retaining original lettering",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, preserved print epee",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 20,
+          "evidence": "Visible placement and crop match."
+        },
+        "values": {
+          "score": 19,
+          "evidence": "Localized brighter gold is the main difference."
+        },
+        "drawing": {
+          "score": 19,
+          "evidence": "Simpler leaf contours with smoother relief."
+        },
+        "material": {
+          "score": 19,
+          "evidence": "Smoother specular leaves contrast with subdued hardware."
+        },
+        "typography": {
+          "score": 20,
+          "evidence": "Letter size, placement and crop match."
+        }
+      },
+      "quality": {
+        "score": 97,
+        "evidence": "Blind visual assessment of the finished print illustration at full and detail scales."
+      },
+      "type": {
+        "score": 99,
+        "evidence": "Blind visual assessment of manga-volume print elements and page treatment."
+      },
+      "nextCorrection": "Soften the leaf ridges and deepen the shadow under the pin.",
+      "sha256": "f6078a8398b35356439e0f45555c2c12768abaccb71caf68165976f0b6cc442a"
+    },
+    {
+      "candidate": "tide-source-object.png",
+      "origin": "source-retouch",
+      "variant": "one-object edit retaining original lettering",
+      "references": [
+        "ref-07"
+      ],
+      "reviewer": "independent blind visual reviewer, preserved print tide",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 20,
+          "evidence": "Scale, chain placement and hierarchy match."
+        },
+        "values": {
+          "score": 19,
+          "evidence": "Closer broad range, with brighter and deeper narrow buckle accents."
+        },
+        "drawing": {
+          "score": 19,
+          "evidence": "Same contours aside from a fine braided line and etched diagonal."
+        },
+        "material": {
+          "score": 18,
+          "evidence": "Buckle texture is grainier and has sharper relief."
+        },
+        "typography": {
+          "score": 20,
+          "evidence": "Similar lettering, badge and imprint treatment."
+        }
+      },
+      "quality": {
+        "score": 95,
+        "evidence": "Blind visual assessment of the finished print illustration at full and detail scales."
+      },
+      "type": {
+        "score": 99,
+        "evidence": "Blind visual assessment of manga-volume print elements and page treatment."
+      },
+      "nextCorrection": "Soften buckle grooves and use broad bronze center shading.",
+      "sha256": "e7a95a63e5ff59d4246618412a232b45bf69b9106597569a438991d87582a337"
+    },
+    {
+      "candidate": "cartographer-source-object.png",
+      "origin": "source-retouch",
+      "variant": "one-object edit retaining original lettering",
+      "references": [
+        "ref-13"
+      ],
+      "reviewer": "independent blind visual reviewer, preserved print cartographer",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 20,
+          "evidence": "Figure, chains and cover furniture align."
+        },
+        "values": {
+          "score": 19,
+          "evidence": "Same cover-level grouping, with brighter gold streak and deeper cuff marks."
+        },
+        "drawing": {
+          "score": 19,
+          "evidence": "Continuous matching drawing outside two new lines."
+        },
+        "material": {
+          "score": 18,
+          "evidence": "Crisp parallel grooves look layered against smooth orange."
+        },
+        "typography": {
+          "score": 20,
+          "evidence": "Visible type matches across positions and weights."
+        }
+      },
+      "quality": {
+        "score": 96,
+        "evidence": "Blind visual assessment of the finished print illustration at full and detail scales."
+      },
+      "type": {
+        "score": 99,
+        "evidence": "Blind visual assessment of manga-volume print elements and page treatment."
+      },
+      "nextCorrection": "Restore a single smooth specular sweep with faint tool marks.",
+      "sha256": "c44fda0b36d4ea7e864327b820e2370ec3aa460d82a638f9a2fdb318e5a7f92b"
+    },
+    {
+      "candidate": "rings-prop-continuity.png",
+      "origin": "source-retouch",
+      "variant": "small prop change with matching ink and light instructions",
+      "references": [
+        "ref-17"
+      ],
+      "reviewer": "independent blind visual reviewer, prop paint continuity rings",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 20,
+          "evidence": "Same layout and broad visual staging."
+        },
+        "values": {
+          "score": 19,
+          "evidence": "Near-source balance with slightly stronger edge value."
+        },
+        "drawing": {
+          "score": 19,
+          "evidence": "Tighter new hooked crescent with a short abrupt transition."
+        },
+        "material": {
+          "score": 19,
+          "evidence": "Local gel-like falloff is close."
+        },
+        "typography": {
+          "score": 20,
+          "evidence": "Same visible print treatment."
+        }
+      },
+      "quality": {
+        "score": 98,
+        "evidence": "Blind visual assessment of illustration finish and join quality."
+      },
+      "type": {
+        "score": 99,
+        "evidence": "Blind visual recognition of printed manga-volume treatment."
+      },
+      "nextCorrection": "Taper the upper-left curve into the surrounding glow.",
+      "sha256": "0804f2d22a9c90bd583f3d3d9591c5bb9f730f326578e9e0e75ca2c492fa211e"
+    },
+    {
+      "candidate": "duet-prop-continuity.png",
+      "origin": "source-retouch",
+      "variant": "small prop change with matching ink and light instructions",
+      "references": [
+        "ref-18"
+      ],
+      "reviewer": "independent blind visual reviewer, prop paint continuity duet",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 20,
+          "evidence": "Same placement, white space and print overlap."
+        },
+        "values": {
+          "score": 19,
+          "evidence": "Close local value layout, with brighter fold reflection."
+        },
+        "drawing": {
+          "score": 19,
+          "evidence": "Compact flower retains layers and striations."
+        },
+        "material": {
+          "score": 19,
+          "evidence": "Broad smooth fold highlight differs from short soft strokes."
+        },
+        "typography": {
+          "score": 20,
+          "evidence": "Matching type and imprint hierarchy."
+        }
+      },
+      "quality": {
+        "score": 99,
+        "evidence": "Blind visual assessment of illustration finish and join quality."
+      },
+      "type": {
+        "score": 100,
+        "evidence": "Blind visual recognition of printed manga-volume treatment."
+      },
+      "nextCorrection": "Reduce the bright fold glint to faint broken striations.",
+      "sha256": "1e6cdde53096e2daba9bc1783ace8d90053586009b5632104a781846d1355d74"
+    },
+    {
+      "candidate": "leap-source-object.png",
+      "origin": "source-retouch",
+      "variant": "one-object edit retaining original lettering",
+      "references": [
+        "ref-21"
+      ],
+      "reviewer": "independent blind visual reviewer, preserved print leap",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 20,
+          "evidence": "Pose and page overlaps match at viewed scales."
+        },
+        "values": {
+          "score": 20,
+          "evidence": "White, cobalt and lower pastel masses match."
+        },
+        "drawing": {
+          "score": 19,
+          "evidence": "The two new bands have firmer ends than the source junctions."
+        },
+        "material": {
+          "score": 19,
+          "evidence": "Close teal and neighboring sheen, with more uniform pale band brightness."
+        },
+        "typography": {
+          "score": 20,
+          "evidence": "Same hierarchy, outlined credits and imprint."
+        }
+      },
+      "quality": {
+        "score": 96,
+        "evidence": "Blind visual assessment of the finished print illustration at full and detail scales."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of manga-volume print elements and page treatment."
+      },
+      "nextCorrection": "Taper the fabric bands and blue-gray shade their ends where they meet the contour.",
+      "sha256": "68d201f5121ade048a697a6edadb53ffda0369dc15763e4d2df13baa32a611d2"
+    }
+  ]
+}

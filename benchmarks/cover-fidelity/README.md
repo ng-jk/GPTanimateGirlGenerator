@@ -490,6 +490,14 @@ All eight variants beat their respective previous covers in both blind compariso
 
 The ten source-edited covers average 96.2 for style, with a range of 94–98, after using the lower observed score for each replacement. Finished illustration scores range from 95 to 99 and printed-volume recognition from 98 to 100. The 100/100 style gate accepts zero. The ledger contains 466 renders and 611 blind rechecks. [Updated ten-cover selection](prop-paint-continuity-reviews.json)
 
+## Gilt details and capture-mark cleanup
+
+Six GPT Image edits started from the supplied covers. The book and blade each tested two prompts, and the belt and ribbon each tested one smaller design change. The six edited directly from the supplied covers stayed within 0.13% of the source aspect ratio. Two cleanup renders started from the already edited blade and ribbon covers. Both widened their immediate targets by 7.34%. [Exact prompts](prop-contact-detail-experiments.json) · [Framing and drift](prop-contact-detail-measurements.json)
+
+The selected book edit retained the original gold rails, page edge and glove overlap while adding a small four-point accent. It won 97 to 93 and 96 to 92 against the previous book. The companion edit with additional blending instructions scored 96 in both comparisons. The belt change won its first comparison and lost its second. The ribbon and blade prop alternatives scored below their respective previous versions. [Blind comparisons](prop-contact-detail-paired.json)
+
+The combined blade prompt cleared the original viewer-interface mark and scored 90 against its 95 control. The separate blade cleanup left a faint trace and scored 84. The separate ribbon cleanup removed the gray display sliver and scored 91 against its 97 control after widening the composition. The selected blade and ribbon retain their original capture marks. The updated ten source edits average 96.4 for style and range from 95 to 98. None qualifies at 100. The ledger contains 474 renders and 622 blind rechecks. [Updated ten-cover selection](prop-contact-detail-reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
