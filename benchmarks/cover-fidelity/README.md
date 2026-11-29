@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **85.0/100** for style, with a range of **81–87/100**. Illustration scores range from 90 to 94 and manga-cover type from 92 to 96. Profile Runner uses the lowered badge and faceted ice-white sleeve edit. Its median style score was 81 across three blind reviews. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **84.7/100** for style, with a range of **80–87/100**. Illustration scores range from 90 to 94 and manga-cover type from 92 to 96. Storm Scout uses the wider publisher imprint. It won all three direct comparisons against the outgoing cover. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -349,6 +349,14 @@ All six edits kept the input dimensions. The target-only satin edit changed 1.17
 Lowering the creator stack won three direct comparisons against the incoming cover by three, four and three style points. The green badge center moved from 38.9% to 43.6% of page height. The reference badge is at 43.8%. The separate masthead edit brought black ink to the top trim, but the wider gaps between letters earned 79 for style against 81 for its control. The compiled credit edit scored 78 with the target alone and 76 with a placement proof. The proof widened the canvas aspect ratio by 8.92% and placed the disk lower than requested. Each condition used one render. [Exact prompts](profile-glints-and-print-experiments.json) · [Credit proof](drafts/profile-lower-credit-proof.json) · [Measurements](profile-glints-and-print-measurements.json)
 
 The ice-white sleeve repaint won both direct comparisons against the incoming cover, 81 to 72 and 80 to 74. It also led its comparison against the lowered badge version at 85 to 79. Its median review earned 81 for style, 90 for illustration and 96 for cover type. The revised silver band follows the sleeve bends. Reviewers still saw some foil-like ridges, finer facial lines and broad gold hair highlights. The edit changed 0.71% of sampled pixels outside its planned area. The ledger contains 296 generated studies and 385 blind rechecks. [Paired comparison report](profile-glints-and-print-paired.json) · [Trial ledger](trials.json)
+
+## Storm Scout ink, paint and publisher imprint
+
+The separate construction changes scored 76–81 for style. Narrowing the red boot edge erased a separate blue cuff face. The glove revision improved standalone illustration to 91 in its comparison, with sharper finger joints than the source. [Exact prompts](tide-ink-and-junctions-experiments.json)
+
+One compiled edit tested no boards, the grayscale ink board alone, the sampled paint board alone, and both boards. In the single-board comparison the scores were 76, 74 and 80. In the two-board comparison the scores were 78 without the boards and 83 with both. The paint softened some blue and lavender transitions. All four outputs widened the target aspect ratio by about 9%. Explicitly preserving the portrait dimensions restored the 940 × 1673 canvas in the target-only follow-up. That edit still changed 18.77% of sampled pixels outside the planned boxes. The corrected two-board variant remained wider and scored 77 in its review. Each condition used one render. [Draft](drafts/tide-ink-and-color-variants.json) · [Framing correction](corrections/tide-preserve-portrait-canvas.json) · [Measurements](tide-ink-and-junctions-measurements.json)
+
+The wider imprint won three direct comparisons against the outgoing shortlist cover, 80 to 75, 86 to 76, and 81 to 73. The shortlist uses the actual review closest to the median style score among reviews meeting both quality minimums. It scored 80 for style, 90 for illustration and 96 for type. The edit held the original canvas and changed 0.75% of sampled pixels outside the planned area. Reviewers still saw deep navy transitions across the sleeve and finer gold braid than in the reference. The ledger contains 308 generated studies and 406 blind rechecks. [Paired comparison report](tide-ink-and-junctions-paired.json) · [Trial ledger](trials.json)
 
 ## Run the benchmark
 

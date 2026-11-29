@@ -8,7 +8,7 @@ import { compareBlindReviews, evaluate, evaluateBatch } from './review.mjs';
 const usage = `GPT Image Prompt Craft
 
   craft lint DRAFT
-  craft compile DRAFT [--target chatgpt|codex|api] [--without-reference ID] [--out FILE] [--model ID] [--quality high] [--fit-canvas]
+  craft compile DRAFT [--target chatgpt|codex|api] [--without-reference ID ...] [--out FILE] [--model ID] [--quality high] [--fit-canvas]
   craft layout DRAFT --out FILE.png [--overlay REFERENCE]
   craft plate DRAFT --out FILE.png
   craft board BOARD.json --out FILE.png
@@ -32,7 +32,7 @@ const options = {
   out: { type: 'string' },
   model: { type: 'string' },
   quality: { type: 'string' },
-  'without-reference': { type: 'string' },
+  'without-reference': { type: 'string', multiple: true },
   'fit-canvas': { type: 'boolean' },
   overlay: { type: 'string' },
   region: { type: 'string' },

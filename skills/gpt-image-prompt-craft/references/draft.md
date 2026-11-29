@@ -32,7 +32,7 @@ For API edits starting from an existing raster with uneven dimensions, use `comp
 4. Translate facts into directions. For example, keep the title roughly one quarter of page height, leave the lower-left area open for a two-tier credit, put the bright band only on the outside fold, or reserve glossy gold for a single foreground accent. Keep sample-specific numbers local to that study.
 5. Use `verify` on a render. If the gap is widespread, inspect camera and value structure first. When the structure holds, make one correction with the affected region, slot and evidence.
 
-## Testing one optional reference
+## Testing optional references
 
 Compile an edit draft twice to see what a finish attachment contributes. Put the full edit target first, set the additional image's role to `finish`, and give it an ID such as `paint`. Put image-specific instructions in each reference's `use` field so they follow the attachment when the compiler renumbers the list. Keep camera, paint and preservation directions the same across both runs.
 
@@ -42,6 +42,12 @@ node scripts/craft.mjs compile draft.json --target codex --without-reference pai
 ```
 
 The control omits the reference and its instruction, and keeps the remaining attachments in order. Run both prompts and send the outputs in a shuffled order for visual comparison. Compare the result against the generated target as well as the style reference, especially where a full-page attachment contains its own face, lettering or composition.
+
+Repeat `--without-reference` to remove several optional inputs from the same draft. With an ink board and a paint board, compile four conditions with both boards, each alone, and neither. Keep the common brief and change list identical. Run the variants against the same target so each comparison can trace which visible changes accompanied each attachment. Keep the edit target in every condition.
+
+```shell
+node scripts/craft.mjs compile draft.json --target codex --without-reference ink --without-reference paint --out target-only.json
+```
 
 ## Keeping a face through a pose edit
 

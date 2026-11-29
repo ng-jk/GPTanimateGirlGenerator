@@ -230,12 +230,13 @@ export function compile(draft, { model = 'gpt-image-2', quality = 'high', withou
   const canvas = fitCanvas ? fitApiCanvas(draft.canvas) : draft.canvas;
   const { width, height } = canvas;
   const inputs = draft.references ?? [];
-  if (withoutReference !== undefined) {
-    const omitted = inputs.find(({ id }) => id === withoutReference);
-    if (!omitted) throw new Error('Unknown reference ID: ' + withoutReference);
-    if (omitted.role === 'target') throw new Error('The edit target is required in both prompt variants.');
+  const omitIds = new Set(withoutReference === undefined ? [] : [withoutReference].flat());
+  for (const id of omitIds) {
+    const omitted = inputs.find((input) => input.id === id);
+    if (!omitted) throw new Error('Unknown reference ID: ' + id);
+    if (omitted.role === 'target') throw new Error('The edit target is required in every prompt variant.');
   }
-  const refs = inputs.filter(({ id }) => id !== withoutReference).map((ref, i) => ({ ...ref, index: i + 1 }));
+  const refs = inputs.filter(({ id }) => !omitIds.has(id)).map((ref, i) => ({ ...ref, index: i + 1 }));
   const sections = [
     draft.brief.trim(),
     'Use a ' + width + ' × ' + height + ' design canvas (width × height).',

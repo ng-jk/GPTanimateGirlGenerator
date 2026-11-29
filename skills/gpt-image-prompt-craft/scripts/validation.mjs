@@ -80,6 +80,12 @@ test('matched compile variants remove only the optional attachment and its promp
   assert.equal(control.prompt, full.prompt
     .replace('Image 2 (finish): Use the broken highlights.\n', '')
     .replace('Image 3 (subject)', 'Image 2 (subject)'));
+  const targetOnlyRun = cli('compile', file, '--target', 'codex', '--without-reference', 'face', '--without-reference', 'paint');
+  assert.equal(targetOnlyRun.status, 0, targetOnlyRun.stderr);
+  const targetOnly = JSON.parse(targetOnlyRun.stdout);
+  assert.deepEqual(targetOnly.referenced_image_paths, [full.referenced_image_paths[0]]);
+  assert.deepEqual(compile(draft, { withoutReference: ['face', 'paint'] }).references.map(({ id }) => id), [editTarget]);
+  assert.equal(targetOnly.prompt, control.prompt.replace('\nImage 2 (subject): Use the same facial proportions.', ''));
   assert.equal(draft.references.length, 3);
   const missingTarget = cli('compile', file, '--without-reference', editTarget);
   assert.equal(missingTarget.status, 1);

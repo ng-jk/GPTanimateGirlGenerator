@@ -1,0 +1,47 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 940,
+    "height": 1673
+  },
+  "brief": "Retouch the gloved near hand, two short facial contours, and specific blue reflections on this original Storm Scout cover.",
+  "focal": "The existing green-haired adult courier's downturned eyes are the first read. The glove connects the near sleeve to the broad front diagonal.",
+  "decisions": {
+    "moment": "Keep the same original adult woman, lowered head, confident smile, outward arm and hand resting on the near hip.",
+    "values": "Hold large connected navy shadows under the sleeve and at the lower contour. Add a few short cool reflections to show where cobalt fabric turns. Pale skin and paper keep distinct values.",
+    "light": "Place one broader sky-blue reflection near the outside of the upper sleeve. End it at a dark short crease, then use a narrower petrol reflection near the upper thigh edge. Reflections follow the existing folds.",
+    "space": "Preserve all figure and prop positions and the full-frame crop. Keep the wrist and fingertips on the existing garment, and the same continuous blue leg diagonal behind the red binding.",
+    "color": "Cobalt, deep petrol, cool ivory and muted lavender. Keep original warm skin, pale olive hair, red cuff and gold braids.",
+    "material": "Blue satin has large opaque half-tones and a few irregular narrow glints. Separate adjacent blue surfaces with a slim dark seam. The glove bends through broad ivory planes with shorter lavender creases.",
+    "finish": "Keep the original eye shape and color. Sharpen only the near upper lash break and taper the jaw contour into the lit cheek. Draw distinct overlapping knuckles and fingertips with variable brush weight, and keep the lower lash and glove knuckle marks short."
+  },
+  "references": [
+    {
+      "id": "art",
+      "file": "../reference-inputs/tide-cuff-with-braid-and-rose.png",
+      "role": "target",
+      "use": "The existing original cover artwork. It controls every contour, proportion and identity, and every element outside the requested small retouches."
+    },
+    {
+      "id": "ink",
+      "file": "../reference-inputs/tide-ink-junctions.png",
+      "role": "finish",
+      "use": "Use the grayscale tiles only for interrupted upper lash weight and the tapered dark joins between glove fingers. Keep the target's face, anatomy, placement and color."
+    },
+    {
+      "id": "paint",
+      "file": "../reference-inputs/tide-petrol-and-cobalt.png",
+      "role": "finish",
+      "use": "Use the soft color tiles only for the ratio of petrol shadow, opaque cobalt midtone and brief sky reflections. Paint inside the target's existing surfaces and preserve its drawing."
+    }
+  ],
+  "change": [
+    "Refine the near upper lash and the lit jaw line without changing the face, iris scale, or expression.",
+    "Make the touching glove fingers distinct and properly overlapped, with restrained blue-violet tendon lines.",
+    "Shape the near upper-sleeve and blue-thigh reflections inside the current seams."
+  ],
+  "preserve": [
+    "Original full portrait, cropped blue leg diagonal, red binding, pink thigh and garment, braid, chains, layout, masthead, red title accent, number 3, stacked credits and lower imprint.",
+    "Existing wrist pose, clothing edges, facial expression, hair volumes and white background."
+  ]
+}

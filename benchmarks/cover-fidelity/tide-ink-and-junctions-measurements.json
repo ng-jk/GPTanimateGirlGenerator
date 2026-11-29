@@ -1,0 +1,1533 @@
+{
+  "finding": "Outside-box changes are measured on aligned canvases. Region features describe image properties and do not measure style fidelity.",
+  "trials": [
+    {
+      "candidate": "tide-cuff-single-structured-turn.png",
+      "base": "tide-cuff-with-braid-and-rose.png",
+      "reference": "ref-07",
+      "recipe": "regions/tide-ink-and-junctions.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0.123,
+          0.782,
+          0.865,
+          0.214
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 43056,
+          "meanChannelDelta": 0.0561,
+          "changedShare": 0.1569
+        },
+        "protected": {
+          "pixels": 187344,
+          "meanChannelDelta": 0.0096,
+          "changedShare": 0.0098
+        }
+      },
+      "regions": [
+        {
+          "label": "Eye, cheek and fringe junctions",
+          "measures": {
+            "meanLuma": {
+              "render": 0.7522,
+              "source": 0.7377,
+              "delta": 0.0145
+            },
+            "meanSaturation": {
+              "render": 0.2645,
+              "source": 0.273,
+              "delta": -0.0085
+            },
+            "strongEdgeShare": {
+              "render": 0.0757,
+              "source": 0.0161,
+              "delta": 0.0596
+            }
+          }
+        },
+        {
+          "label": "Blue shoulder and sleeve light",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5215,
+              "source": 0.608,
+              "delta": -0.0865
+            },
+            "meanSaturation": {
+              "render": 0.537,
+              "source": 0.3822,
+              "delta": 0.1548
+            },
+            "strongEdgeShare": {
+              "render": 0.0693,
+              "source": 0.0275,
+              "delta": 0.0418
+            }
+          }
+        },
+        {
+          "label": "Near glove, wrist and finger overlaps",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6287,
+              "source": 0.6589,
+              "delta": -0.0302
+            },
+            "meanSaturation": {
+              "render": 0.3651,
+              "source": 0.2993,
+              "delta": 0.0658
+            },
+            "strongEdgeShare": {
+              "render": 0.0446,
+              "source": 0.0179,
+              "delta": 0.0267
+            }
+          }
+        },
+        {
+          "label": "Foreground thigh and boot seam",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4661,
+              "source": 0.472,
+              "delta": -0.0059
+            },
+            "meanSaturation": {
+              "render": 0.5665,
+              "source": 0.5126,
+              "delta": 0.0539
+            },
+            "strongEdgeShare": {
+              "render": 0.0309,
+              "source": 0.0088,
+              "delta": 0.0221
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "tide-cuff-glove-joints.png",
+      "base": "tide-cuff-with-braid-and-rose.png",
+      "reference": "ref-07",
+      "recipe": "regions/tide-ink-and-junctions.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0,
+          0.655,
+          0.368,
+          0.16
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 13699,
+          "meanChannelDelta": 0.1036,
+          "changedShare": 0.4006
+        },
+        "protected": {
+          "pixels": 216701,
+          "meanChannelDelta": 0.0113,
+          "changedShare": 0.019
+        }
+      },
+      "regions": [
+        {
+          "label": "Eye, cheek and fringe junctions",
+          "measures": {
+            "meanLuma": {
+              "render": 0.7567,
+              "source": 0.7377,
+              "delta": 0.019
+            },
+            "meanSaturation": {
+              "render": 0.2593,
+              "source": 0.273,
+              "delta": -0.0137
+            },
+            "strongEdgeShare": {
+              "render": 0.0772,
+              "source": 0.0161,
+              "delta": 0.0611
+            }
+          }
+        },
+        {
+          "label": "Blue shoulder and sleeve light",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5249,
+              "source": 0.608,
+              "delta": -0.0831
+            },
+            "meanSaturation": {
+              "render": 0.533,
+              "source": 0.3822,
+              "delta": 0.1508
+            },
+            "strongEdgeShare": {
+              "render": 0.0697,
+              "source": 0.0275,
+              "delta": 0.0422
+            }
+          }
+        },
+        {
+          "label": "Near glove, wrist and finger overlaps",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6101,
+              "source": 0.6589,
+              "delta": -0.0488
+            },
+            "meanSaturation": {
+              "render": 0.3669,
+              "source": 0.2993,
+              "delta": 0.0676
+            },
+            "strongEdgeShare": {
+              "render": 0.0485,
+              "source": 0.0179,
+              "delta": 0.0306
+            }
+          }
+        },
+        {
+          "label": "Foreground thigh and boot seam",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4328,
+              "source": 0.472,
+              "delta": -0.0392
+            },
+            "meanSaturation": {
+              "render": 0.6093,
+              "source": 0.5126,
+              "delta": 0.0967
+            },
+            "strongEdgeShare": {
+              "render": 0.0313,
+              "source": 0.0088,
+              "delta": 0.0225
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "tide-cuff-two-junctions.png",
+      "base": "tide-cuff-with-braid-and-rose.png",
+      "reference": "ref-07",
+      "recipe": "regions/tide-ink-and-junctions.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0.123,
+          0.782,
+          0.865,
+          0.214
+        ],
+        [
+          0,
+          0.655,
+          0.368,
+          0.16
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 54797,
+          "meanChannelDelta": 0.0588,
+          "changedShare": 0.1797
+        },
+        "protected": {
+          "pixels": 175603,
+          "meanChannelDelta": 0.0095,
+          "changedShare": 0.0097
+        }
+      },
+      "regions": [
+        {
+          "label": "Eye, cheek and fringe junctions",
+          "measures": {
+            "meanLuma": {
+              "render": 0.7499,
+              "source": 0.7377,
+              "delta": 0.0122
+            },
+            "meanSaturation": {
+              "render": 0.273,
+              "source": 0.273,
+              "delta": 0
+            },
+            "strongEdgeShare": {
+              "render": 0.0807,
+              "source": 0.0161,
+              "delta": 0.0646
+            }
+          }
+        },
+        {
+          "label": "Blue shoulder and sleeve light",
+          "measures": {
+            "meanLuma": {
+              "render": 0.518,
+              "source": 0.608,
+              "delta": -0.09
+            },
+            "meanSaturation": {
+              "render": 0.5423,
+              "source": 0.3822,
+              "delta": 0.1601
+            },
+            "strongEdgeShare": {
+              "render": 0.0715,
+              "source": 0.0275,
+              "delta": 0.044
+            }
+          }
+        },
+        {
+          "label": "Near glove, wrist and finger overlaps",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6102,
+              "source": 0.6589,
+              "delta": -0.0487
+            },
+            "meanSaturation": {
+              "render": 0.3759,
+              "source": 0.2993,
+              "delta": 0.0766
+            },
+            "strongEdgeShare": {
+              "render": 0.0475,
+              "source": 0.0179,
+              "delta": 0.0296
+            }
+          }
+        },
+        {
+          "label": "Foreground thigh and boot seam",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4633,
+              "source": 0.472,
+              "delta": -0.0087
+            },
+            "meanSaturation": {
+              "render": 0.5795,
+              "source": 0.5126,
+              "delta": 0.0669
+            },
+            "strongEdgeShare": {
+              "render": 0.0317,
+              "source": 0.0088,
+              "delta": 0.0229
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "tide-junctions-target.png",
+      "base": "tide-cuff-with-braid-and-rose.png",
+      "reference": "ref-07",
+      "recipe": "regions/tide-ink-and-junctions.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          981,
+          1603
+        ],
+        "aspectChangePercent": 8.92
+      },
+      "intendedEdits": [
+        [
+          0,
+          0.368,
+          0.378,
+          0.158
+        ],
+        [
+          0.345,
+          0.215,
+          0.396,
+          0.153
+        ],
+        [
+          0,
+          0.648,
+          0.373,
+          0.158
+        ],
+        [
+          0.317,
+          0.813,
+          0.66,
+          0.187
+        ]
+      ],
+      "drift": null,
+      "regions": [
+        {
+          "label": "Eye, cheek and fringe junctions",
+          "measures": {
+            "meanLuma": {
+              "render": 0.7413,
+              "source": 0.7377,
+              "delta": 0.0036
+            },
+            "meanSaturation": {
+              "render": 0.2917,
+              "source": 0.273,
+              "delta": 0.0187
+            },
+            "strongEdgeShare": {
+              "render": 0.0942,
+              "source": 0.0161,
+              "delta": 0.0781
+            }
+          }
+        },
+        {
+          "label": "Blue shoulder and sleeve light",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4881,
+              "source": 0.608,
+              "delta": -0.1199
+            },
+            "meanSaturation": {
+              "render": 0.5486,
+              "source": 0.3822,
+              "delta": 0.1664
+            },
+            "strongEdgeShare": {
+              "render": 0.0789,
+              "source": 0.0275,
+              "delta": 0.0514
+            }
+          }
+        },
+        {
+          "label": "Near glove, wrist and finger overlaps",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5922,
+              "source": 0.6589,
+              "delta": -0.0667
+            },
+            "meanSaturation": {
+              "render": 0.3707,
+              "source": 0.2993,
+              "delta": 0.0714
+            },
+            "strongEdgeShare": {
+              "render": 0.0485,
+              "source": 0.0179,
+              "delta": 0.0306
+            }
+          }
+        },
+        {
+          "label": "Foreground thigh and boot seam",
+          "measures": {
+            "meanLuma": {
+              "render": 0.3932,
+              "source": 0.472,
+              "delta": -0.0788
+            },
+            "meanSaturation": {
+              "render": 0.6331,
+              "source": 0.5126,
+              "delta": 0.1205
+            },
+            "strongEdgeShare": {
+              "render": 0.0317,
+              "source": 0.0088,
+              "delta": 0.0229
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "tide-junctions-ink.png",
+      "base": "tide-cuff-with-braid-and-rose.png",
+      "reference": "ref-07",
+      "recipe": "regions/tide-ink-and-junctions.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          981,
+          1603
+        ],
+        "aspectChangePercent": 8.92
+      },
+      "intendedEdits": [
+        [
+          0,
+          0.368,
+          0.378,
+          0.158
+        ],
+        [
+          0.345,
+          0.215,
+          0.396,
+          0.153
+        ],
+        [
+          0,
+          0.648,
+          0.373,
+          0.158
+        ],
+        [
+          0.317,
+          0.813,
+          0.66,
+          0.187
+        ]
+      ],
+      "drift": null,
+      "regions": [
+        {
+          "label": "Eye, cheek and fringe junctions",
+          "measures": {
+            "meanLuma": {
+              "render": 0.7275,
+              "source": 0.7377,
+              "delta": -0.0102
+            },
+            "meanSaturation": {
+              "render": 0.2864,
+              "source": 0.273,
+              "delta": 0.0134
+            },
+            "strongEdgeShare": {
+              "render": 0.0942,
+              "source": 0.0161,
+              "delta": 0.0781
+            }
+          }
+        },
+        {
+          "label": "Blue shoulder and sleeve light",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4793,
+              "source": 0.608,
+              "delta": -0.1287
+            },
+            "meanSaturation": {
+              "render": 0.5603,
+              "source": 0.3822,
+              "delta": 0.1781
+            },
+            "strongEdgeShare": {
+              "render": 0.0719,
+              "source": 0.0275,
+              "delta": 0.0444
+            }
+          }
+        },
+        {
+          "label": "Near glove, wrist and finger overlaps",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5822,
+              "source": 0.6589,
+              "delta": -0.0767
+            },
+            "meanSaturation": {
+              "render": 0.3893,
+              "source": 0.2993,
+              "delta": 0.09
+            },
+            "strongEdgeShare": {
+              "render": 0.0461,
+              "source": 0.0179,
+              "delta": 0.0282
+            }
+          }
+        },
+        {
+          "label": "Foreground thigh and boot seam",
+          "measures": {
+            "meanLuma": {
+              "render": 0.3632,
+              "source": 0.472,
+              "delta": -0.1088
+            },
+            "meanSaturation": {
+              "render": 0.617,
+              "source": 0.5126,
+              "delta": 0.1044
+            },
+            "strongEdgeShare": {
+              "render": 0.03,
+              "source": 0.0088,
+              "delta": 0.0212
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "tide-junctions-paint.png",
+      "base": "tide-cuff-with-braid-and-rose.png",
+      "reference": "ref-07",
+      "recipe": "regions/tide-ink-and-junctions.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          981,
+          1603
+        ],
+        "aspectChangePercent": 8.92
+      },
+      "intendedEdits": [
+        [
+          0,
+          0.368,
+          0.378,
+          0.158
+        ],
+        [
+          0.345,
+          0.215,
+          0.396,
+          0.153
+        ],
+        [
+          0,
+          0.648,
+          0.373,
+          0.158
+        ],
+        [
+          0.317,
+          0.813,
+          0.66,
+          0.187
+        ]
+      ],
+      "drift": null,
+      "regions": [
+        {
+          "label": "Eye, cheek and fringe junctions",
+          "measures": {
+            "meanLuma": {
+              "render": 0.7317,
+              "source": 0.7377,
+              "delta": -0.006
+            },
+            "meanSaturation": {
+              "render": 0.3075,
+              "source": 0.273,
+              "delta": 0.0345
+            },
+            "strongEdgeShare": {
+              "render": 0.0933,
+              "source": 0.0161,
+              "delta": 0.0772
+            }
+          }
+        },
+        {
+          "label": "Blue shoulder and sleeve light",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4806,
+              "source": 0.608,
+              "delta": -0.1274
+            },
+            "meanSaturation": {
+              "render": 0.5417,
+              "source": 0.3822,
+              "delta": 0.1595
+            },
+            "strongEdgeShare": {
+              "render": 0.0752,
+              "source": 0.0275,
+              "delta": 0.0477
+            }
+          }
+        },
+        {
+          "label": "Near glove, wrist and finger overlaps",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5886,
+              "source": 0.6589,
+              "delta": -0.0703
+            },
+            "meanSaturation": {
+              "render": 0.3749,
+              "source": 0.2993,
+              "delta": 0.0756
+            },
+            "strongEdgeShare": {
+              "render": 0.0457,
+              "source": 0.0179,
+              "delta": 0.0278
+            }
+          }
+        },
+        {
+          "label": "Foreground thigh and boot seam",
+          "measures": {
+            "meanLuma": {
+              "render": 0.3958,
+              "source": 0.472,
+              "delta": -0.0762
+            },
+            "meanSaturation": {
+              "render": 0.6212,
+              "source": 0.5126,
+              "delta": 0.1086
+            },
+            "strongEdgeShare": {
+              "render": 0.0295,
+              "source": 0.0088,
+              "delta": 0.0207
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "tide-junctions-ink-plus-paint.png",
+      "base": "tide-cuff-with-braid-and-rose.png",
+      "reference": "ref-07",
+      "recipe": "regions/tide-ink-and-junctions.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          981,
+          1604
+        ],
+        "aspectChangePercent": 8.85
+      },
+      "intendedEdits": [
+        [
+          0,
+          0.368,
+          0.378,
+          0.158
+        ],
+        [
+          0.345,
+          0.215,
+          0.396,
+          0.153
+        ],
+        [
+          0,
+          0.648,
+          0.373,
+          0.158
+        ],
+        [
+          0.317,
+          0.813,
+          0.66,
+          0.187
+        ]
+      ],
+      "drift": null,
+      "regions": [
+        {
+          "label": "Eye, cheek and fringe junctions",
+          "measures": {
+            "meanLuma": {
+              "render": 0.7438,
+              "source": 0.7377,
+              "delta": 0.0061
+            },
+            "meanSaturation": {
+              "render": 0.2983,
+              "source": 0.273,
+              "delta": 0.0253
+            },
+            "strongEdgeShare": {
+              "render": 0.0974,
+              "source": 0.0161,
+              "delta": 0.0813
+            }
+          }
+        },
+        {
+          "label": "Blue shoulder and sleeve light",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4827,
+              "source": 0.608,
+              "delta": -0.1253
+            },
+            "meanSaturation": {
+              "render": 0.5596,
+              "source": 0.3822,
+              "delta": 0.1774
+            },
+            "strongEdgeShare": {
+              "render": 0.0782,
+              "source": 0.0275,
+              "delta": 0.0507
+            }
+          }
+        },
+        {
+          "label": "Near glove, wrist and finger overlaps",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5966,
+              "source": 0.6589,
+              "delta": -0.0623
+            },
+            "meanSaturation": {
+              "render": 0.3837,
+              "source": 0.2993,
+              "delta": 0.0844
+            },
+            "strongEdgeShare": {
+              "render": 0.05,
+              "source": 0.0179,
+              "delta": 0.0321
+            }
+          }
+        },
+        {
+          "label": "Foreground thigh and boot seam",
+          "measures": {
+            "meanLuma": {
+              "render": 0.3895,
+              "source": 0.472,
+              "delta": -0.0825
+            },
+            "meanSaturation": {
+              "render": 0.6569,
+              "source": 0.5126,
+              "delta": 0.1443
+            },
+            "strongEdgeShare": {
+              "render": 0.029,
+              "source": 0.0088,
+              "delta": 0.0202
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "tide-broad-periwinkle-sleeve.png",
+      "base": "tide-cuff-with-braid-and-rose.png",
+      "reference": "ref-07",
+      "recipe": "regions/tide-ink-and-junctions.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0,
+          0.347,
+          0.511,
+          0.206
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 24288,
+          "meanChannelDelta": 0.0348,
+          "changedShare": 0.2583
+        },
+        "protected": {
+          "pixels": 206112,
+          "meanChannelDelta": 0.0092,
+          "changedShare": 0.0091
+        }
+      },
+      "regions": [
+        {
+          "label": "Eye, cheek and fringe junctions",
+          "measures": {
+            "meanLuma": {
+              "render": 0.7544,
+              "source": 0.7377,
+              "delta": 0.0167
+            },
+            "meanSaturation": {
+              "render": 0.2628,
+              "source": 0.273,
+              "delta": -0.0102
+            },
+            "strongEdgeShare": {
+              "render": 0.0775,
+              "source": 0.0161,
+              "delta": 0.0614
+            }
+          }
+        },
+        {
+          "label": "Blue shoulder and sleeve light",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5193,
+              "source": 0.608,
+              "delta": -0.0887
+            },
+            "meanSaturation": {
+              "render": 0.5181,
+              "source": 0.3822,
+              "delta": 0.1359
+            },
+            "strongEdgeShare": {
+              "render": 0.0684,
+              "source": 0.0275,
+              "delta": 0.0409
+            }
+          }
+        },
+        {
+          "label": "Near glove, wrist and finger overlaps",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6316,
+              "source": 0.6589,
+              "delta": -0.0273
+            },
+            "meanSaturation": {
+              "render": 0.3596,
+              "source": 0.2993,
+              "delta": 0.0603
+            },
+            "strongEdgeShare": {
+              "render": 0.0446,
+              "source": 0.0179,
+              "delta": 0.0267
+            }
+          }
+        },
+        {
+          "label": "Foreground thigh and boot seam",
+          "measures": {
+            "meanLuma": {
+              "render": 0.432,
+              "source": 0.472,
+              "delta": -0.04
+            },
+            "meanSaturation": {
+              "render": 0.6087,
+              "source": 0.5126,
+              "delta": 0.0961
+            },
+            "strongEdgeShare": {
+              "render": 0.0307,
+              "source": 0.0088,
+              "delta": 0.0219
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "tide-wider-publisher-imprint.png",
+      "base": "tide-cuff-with-braid-and-rose.png",
+      "reference": "ref-07",
+      "recipe": "regions/tide-ink-and-junctions.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0,
+          0.939,
+          0.391,
+          0.06
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 5640,
+          "meanChannelDelta": 0.1056,
+          "changedShare": 0.2468
+        },
+        "protected": {
+          "pixels": 224760,
+          "meanChannelDelta": 0.0095,
+          "changedShare": 0.0075
+        }
+      },
+      "regions": [
+        {
+          "label": "Eye, cheek and fringe junctions",
+          "measures": {
+            "meanLuma": {
+              "render": 0.7558,
+              "source": 0.7377,
+              "delta": 0.0181
+            },
+            "meanSaturation": {
+              "render": 0.2618,
+              "source": 0.273,
+              "delta": -0.0112
+            },
+            "strongEdgeShare": {
+              "render": 0.0752,
+              "source": 0.0161,
+              "delta": 0.0591
+            }
+          }
+        },
+        {
+          "label": "Blue shoulder and sleeve light",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5236,
+              "source": 0.608,
+              "delta": -0.0844
+            },
+            "meanSaturation": {
+              "render": 0.5361,
+              "source": 0.3822,
+              "delta": 0.1539
+            },
+            "strongEdgeShare": {
+              "render": 0.0697,
+              "source": 0.0275,
+              "delta": 0.0422
+            }
+          }
+        },
+        {
+          "label": "Near glove, wrist and finger overlaps",
+          "measures": {
+            "meanLuma": {
+              "render": 0.633,
+              "source": 0.6589,
+              "delta": -0.0259
+            },
+            "meanSaturation": {
+              "render": 0.3624,
+              "source": 0.2993,
+              "delta": 0.0631
+            },
+            "strongEdgeShare": {
+              "render": 0.0453,
+              "source": 0.0179,
+              "delta": 0.0274
+            }
+          }
+        },
+        {
+          "label": "Foreground thigh and boot seam",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4375,
+              "source": 0.472,
+              "delta": -0.0345
+            },
+            "meanSaturation": {
+              "render": 0.6069,
+              "source": 0.5126,
+              "delta": 0.0943
+            },
+            "strongEdgeShare": {
+              "render": 0.0329,
+              "source": 0.0088,
+              "delta": 0.0241
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "tide-sleeve-and-imprint.png",
+      "base": "tide-cuff-with-braid-and-rose.png",
+      "reference": "ref-07",
+      "recipe": "regions/tide-ink-and-junctions.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0,
+          0.347,
+          0.511,
+          0.206
+        ],
+        [
+          0,
+          0.939,
+          0.391,
+          0.06
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 29928,
+          "meanChannelDelta": 0.0397,
+          "changedShare": 0.1853
+        },
+        "protected": {
+          "pixels": 200472,
+          "meanChannelDelta": 0.0081,
+          "changedShare": 0.0038
+        }
+      },
+      "regions": [
+        {
+          "label": "Eye, cheek and fringe junctions",
+          "measures": {
+            "meanLuma": {
+              "render": 0.7518,
+              "source": 0.7377,
+              "delta": 0.0141
+            },
+            "meanSaturation": {
+              "render": 0.2724,
+              "source": 0.273,
+              "delta": -0.0006
+            },
+            "strongEdgeShare": {
+              "render": 0.0733,
+              "source": 0.0161,
+              "delta": 0.0572
+            }
+          }
+        },
+        {
+          "label": "Blue shoulder and sleeve light",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5224,
+              "source": 0.608,
+              "delta": -0.0856
+            },
+            "meanSaturation": {
+              "render": 0.5192,
+              "source": 0.3822,
+              "delta": 0.137
+            },
+            "strongEdgeShare": {
+              "render": 0.0683,
+              "source": 0.0275,
+              "delta": 0.0408
+            }
+          }
+        },
+        {
+          "label": "Near glove, wrist and finger overlaps",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6297,
+              "source": 0.6589,
+              "delta": -0.0292
+            },
+            "meanSaturation": {
+              "render": 0.3661,
+              "source": 0.2993,
+              "delta": 0.0668
+            },
+            "strongEdgeShare": {
+              "render": 0.0445,
+              "source": 0.0179,
+              "delta": 0.0266
+            }
+          }
+        },
+        {
+          "label": "Foreground thigh and boot seam",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4312,
+              "source": 0.472,
+              "delta": -0.0408
+            },
+            "meanSaturation": {
+              "render": 0.6145,
+              "source": 0.5126,
+              "delta": 0.1019
+            },
+            "strongEdgeShare": {
+              "render": 0.0303,
+              "source": 0.0088,
+              "delta": 0.0215
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "tide-junctions-tall-target.png",
+      "base": "tide-cuff-with-braid-and-rose.png",
+      "reference": "ref-07",
+      "recipe": "regions/tide-ink-and-junctions.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdits": [
+        [
+          0,
+          0.368,
+          0.378,
+          0.158
+        ],
+        [
+          0.345,
+          0.215,
+          0.396,
+          0.153
+        ],
+        [
+          0,
+          0.648,
+          0.373,
+          0.158
+        ],
+        [
+          0.317,
+          0.813,
+          0.66,
+          0.187
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 70448,
+          "meanChannelDelta": 0.0487,
+          "changedShare": 0.2761
+        },
+        "protected": {
+          "pixels": 159952,
+          "meanChannelDelta": 0.0245,
+          "changedShare": 0.1877
+        }
+      },
+      "regions": [
+        {
+          "label": "Eye, cheek and fringe junctions",
+          "measures": {
+            "meanLuma": {
+              "render": 0.7411,
+              "source": 0.7377,
+              "delta": 0.0034
+            },
+            "meanSaturation": {
+              "render": 0.2811,
+              "source": 0.273,
+              "delta": 0.0081
+            },
+            "strongEdgeShare": {
+              "render": 0.0859,
+              "source": 0.0161,
+              "delta": 0.0698
+            }
+          }
+        },
+        {
+          "label": "Blue shoulder and sleeve light",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4942,
+              "source": 0.608,
+              "delta": -0.1138
+            },
+            "meanSaturation": {
+              "render": 0.5416,
+              "source": 0.3822,
+              "delta": 0.1594
+            },
+            "strongEdgeShare": {
+              "render": 0.0725,
+              "source": 0.0275,
+              "delta": 0.045
+            }
+          }
+        },
+        {
+          "label": "Near glove, wrist and finger overlaps",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5996,
+              "source": 0.6589,
+              "delta": -0.0593
+            },
+            "meanSaturation": {
+              "render": 0.3768,
+              "source": 0.2993,
+              "delta": 0.0775
+            },
+            "strongEdgeShare": {
+              "render": 0.0484,
+              "source": 0.0179,
+              "delta": 0.0305
+            }
+          }
+        },
+        {
+          "label": "Foreground thigh and boot seam",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4074,
+              "source": 0.472,
+              "delta": -0.0646
+            },
+            "meanSaturation": {
+              "render": 0.6321,
+              "source": 0.5126,
+              "delta": 0.1195
+            },
+            "strongEdgeShare": {
+              "render": 0.0311,
+              "source": 0.0088,
+              "delta": 0.0223
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "tide-junctions-tall-both.png",
+      "base": "tide-cuff-with-braid-and-rose.png",
+      "reference": "ref-07",
+      "recipe": "regions/tide-ink-and-junctions.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          981,
+          1603
+        ],
+        "aspectChangePercent": 8.92
+      },
+      "intendedEdits": [
+        [
+          0,
+          0.368,
+          0.378,
+          0.158
+        ],
+        [
+          0.345,
+          0.215,
+          0.396,
+          0.153
+        ],
+        [
+          0,
+          0.648,
+          0.373,
+          0.158
+        ],
+        [
+          0.317,
+          0.813,
+          0.66,
+          0.187
+        ]
+      ],
+      "drift": null,
+      "regions": [
+        {
+          "label": "Eye, cheek and fringe junctions",
+          "measures": {
+            "meanLuma": {
+              "render": 0.7414,
+              "source": 0.7377,
+              "delta": 0.0037
+            },
+            "meanSaturation": {
+              "render": 0.2988,
+              "source": 0.273,
+              "delta": 0.0258
+            },
+            "strongEdgeShare": {
+              "render": 0.0953,
+              "source": 0.0161,
+              "delta": 0.0792
+            }
+          }
+        },
+        {
+          "label": "Blue shoulder and sleeve light",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4836,
+              "source": 0.608,
+              "delta": -0.1244
+            },
+            "meanSaturation": {
+              "render": 0.5579,
+              "source": 0.3822,
+              "delta": 0.1757
+            },
+            "strongEdgeShare": {
+              "render": 0.0733,
+              "source": 0.0275,
+              "delta": 0.0458
+            }
+          }
+        },
+        {
+          "label": "Near glove, wrist and finger overlaps",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6076,
+              "source": 0.6589,
+              "delta": -0.0513
+            },
+            "meanSaturation": {
+              "render": 0.3673,
+              "source": 0.2993,
+              "delta": 0.068
+            },
+            "strongEdgeShare": {
+              "render": 0.0465,
+              "source": 0.0179,
+              "delta": 0.0286
+            }
+          }
+        },
+        {
+          "label": "Foreground thigh and boot seam",
+          "measures": {
+            "meanLuma": {
+              "render": 0.3871,
+              "source": 0.472,
+              "delta": -0.0849
+            },
+            "meanSaturation": {
+              "render": 0.6438,
+              "source": 0.5126,
+              "delta": 0.1312
+            },
+            "strongEdgeShare": {
+              "render": 0.0305,
+              "source": 0.0088,
+              "delta": 0.0217
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
