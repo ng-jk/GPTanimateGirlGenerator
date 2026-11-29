@@ -1,0 +1,46 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Rebalance the front knee and painted brass arm of Duet’s original two-adult manga cover.",
+  "focal": "Rebalance the front knee and painted brass arm of Duet’s original two-adult manga cover.",
+  "decisions": {
+    "moment": "Preserve the same scene and character action.",
+    "values": "Group the revised area into a few large readable painted planes.",
+    "light": "Place a short uneven light turn along the actual form and vary edge softness.",
+    "space": "Keep all outside silhouettes and use the given small region for the new shape.",
+    "color": "Use the present limited palette and maintain localized warm and cool color turns.",
+    "material": "Favor broad opaque paint with tapered contact boundaries and restrained secondary marks.",
+    "finish": "Keep the complete original full-bleed printed manga cover."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/duet-print-accents-gold-keyline.png",
+      "use": "Use Image 1 as the complete original generated cover. Keep its adult characters, unmentioned contours, paint, and print fixed."
+    },
+    {
+      "id": "map",
+      "role": "layout",
+      "file": "../reference-inputs/duet-paired-shape-map-guide.png",
+      "use": "The transparent map marks the locations and sizes of a few revised silhouette and paint planes. Redraw them as natural curves and opaque paint with varied edges inside the named windows. Retain existing typography and use Image 1 for anatomy and surfaces."
+    }
+  ],
+  "change": [
+    "Keep the same two adults, body positions and limb orientation. Recompose only the bottom foreground where the reclining adult’s bent front knee and skirt pass through the gold chair. Bring the crest of the raised pale knee a little into the page and up, with its narrow pale highlight following the turn. Let the pink edge close above the lower trim, returning into a dense near-navy lap and red hem along the bottom left. Preserve a thin continuous white pocket under the dark lower seat. The pale knee covers a smaller area than before. Keep the pose and all clothing intact.",
+    "On the same foreground-facing right chair arm, keep its curved outline, perspective and contact with the resting glove-free hand. Replace the continuous narrow yellow gloss along the broad front face with three larger opaque light and dark shapes: warm dull ochre facing the light, one creamy taper where the curve turns, and a wider deep umber return beside the fingers. Give that cream taper one brief interruption and one feathered edge where it turns into warm gold. Make the original black Mincho credits clear over this paint by retaining their exact size and placement and using a subtle ivory edge. Keep the distant gold chair back fixed."
+  ],
+  "preserve": [
+    "Keep both adult faces and expressions, upper body positions, book design and hand poses, uniform details, original on-art credits and other display lettering, badge and imprint. Keep the original complete unbordered 106:183 trim.",
+    "Return the complete page."
+  ],
+  "exclude": [
+    "a new border",
+    "new labels",
+    "mechanically straight polygon edges",
+    "a change outside the specified windows"
+  ]
+}

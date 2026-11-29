@@ -1,0 +1,46 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Restore a clearer pointed hair fan and a compact hanging grip on Reach’s original adult manga cover.",
+  "focal": "Restore a clearer pointed hair fan and a compact hanging grip on Reach’s original adult manga cover.",
+  "decisions": {
+    "moment": "Preserve the same scene and character action.",
+    "values": "Group the revised area into a few large readable painted planes.",
+    "light": "Place a short uneven light turn along the actual form and vary edge softness.",
+    "space": "Keep all outside silhouettes and use the given small region for the new shape.",
+    "color": "Use the present limited palette and maintain localized warm and cool color turns.",
+    "material": "Favor broad opaque paint with tapered contact boundaries and restrained secondary marks.",
+    "finish": "Keep the complete original full-bleed printed manga cover."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/reach-crown-planes-steel-drape.png",
+      "use": "Use Image 1 as the complete original generated cover. Keep its adult characters, unmentioned contours, paint, and print fixed."
+    },
+    {
+      "id": "map",
+      "role": "layout",
+      "file": "../reference-inputs/reach-paired-shape-map-guide.png",
+      "use": "The transparent map marks the locations and sizes of a few revised silhouette and paint planes. Redraw them as natural curves and opaque paint with varied edges inside the named windows. Retain existing typography and use Image 1 for anatomy and surfaces."
+    }
+  ],
+  "change": [
+    "Keep the face, fringe, short hair that crosses the cheek and teal hair tie from Image 1. Reorganize only the larger coral ponytail mass radiating from that tie in the upper left. Use three large sharply tapered locks, one reaching up to the trim, one sweeping right behind the roman letter shoulder and one turning left and then back under the knot. Leave visible white gaps between their tapered ends. Keep base colors salmon, cool pink and dusty lilac. Paint short pearl-pink edges at the upper bends and a few firm plum contact lines, using broad connected planes and only a few interior strokes.",
+    "Keep the rear forearm nearly horizontal and retain the existing gold cuff and the chain running above it. Adjust only the tiny far hand beyond the cuff: two compact hooked fingers hold the chain along its upper side, while one distinct loosened finger drops diagonally below the cuff line. Read the hand as one pale shape with warm rose between fingers and a brief lavender turn. Leave the original foreground reaching hand and rest of the adult character intact."
+  ],
+  "preserve": [
+    "Preserve the complete full-bleed tall 106:183 sheet, all display letters, badge, credits and imprint, corridor of white by the rear arm, original face and close foreground hand, sash and navy uniform.",
+    "Return the complete page."
+  ],
+  "exclude": [
+    "a new border",
+    "new labels",
+    "mechanically straight polygon edges",
+    "a change outside the specified windows"
+  ]
+}

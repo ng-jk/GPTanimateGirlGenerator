@@ -1,0 +1,40 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Clean up Reach’s existing close hand and group its reflected pink-violet shadow.",
+  "focal": "Clean up Reach’s existing close hand and group its reflected pink-violet shadow.",
+  "decisions": {
+    "moment": "Preserve the same scene and character action.",
+    "values": "Group the revised area into a few large readable painted planes.",
+    "light": "Place a short uneven light turn along the actual form and vary edge softness.",
+    "space": "Keep all outside silhouettes and use the given small region for the new shape.",
+    "color": "Use the present limited palette and maintain localized warm and cool color turns.",
+    "material": "Favor broad opaque paint with tapered contact boundaries and restrained secondary marks.",
+    "finish": "Keep the complete original full-bleed printed manga cover."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/reach-paired-shape-map-mapped.png",
+      "use": "Use Image 1 as the complete original generated cover. Keep its adult characters, unmentioned contours, paint, and print fixed."
+    }
+  ],
+  "change": [
+    "Repaint only the large forward palm, three visible curled fingertips and lower thumb. Keep the same reaching action, exact wrist and gold cuff overlaps, finger count, direction and framing. Shorten the teardrop shape of the downward thumb tip a little and make it a gently bent action with a clear joint. Keep the tip well connected to the original thumb base. Make the other main fingertips turn toward the camera with one compact nail plane each and a single clean tapered contour where each bends.",
+    "Replace the many peach and white finger and palm glints with three connected pale peach, cool pale-pink and muted mauve planes. The broad palm base is a single subdued pink-violet shadow with a short firm boundary beside the gold cuff and a clean pink transition at the center. Keep exactly the existing color and placement of the cuff. Every contour, fill, and print mark elsewhere is unchanged."
+  ],
+  "preserve": [
+    "Preserve exact full-bleed 106:183 trim, all type, and all adult illustration outside the named paint area. Return the complete original cover."
+  ],
+  "exclude": [
+    "borders",
+    "extra lettering",
+    "additional fingers",
+    "small repeated specular streaks",
+    "scratchy knuckle lines"
+  ]
+}

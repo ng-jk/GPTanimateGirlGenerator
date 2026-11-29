@@ -779,6 +779,16 @@ Two single-target edits followed the reviews. On Tide, the shorter crease and br
 
 The selected Leap records the lower of its two style scores, 83. The outgoing archived score was 84 from an earlier reviewer, so the ten-cover average moves from 81.1 to 81.0 despite both direct wins. The ledger holds 664 finished covers and 1,119 blind rechecks. Zero selected covers meet 100/100. [Ten-cover selection](reviews.json) · [Full ledger](trials.json)
 
+## Mapping silhouette and paint on Reach and Duet
+
+Each cover had a text edit and a matched edit with a transparent, full-size map. The Reach map grouped the coral hair locks and marked the rear finger position. The Duet map marked the knee, lower hem and three brass values. The compiled requests shared the same target and editing instructions. The map variant added one attachment and its usage line. This comparison used one render per condition. [Exact prompts and map drafts](paired-shape-maps-experiments.json)
+
+Reach's mapped edit beat the text edit at 80 to 78 and 80 to 79. Reviewers found the narrower upward hair lock and loose rear grip closer. A follow-up repainted the large foreground hand and earned 82 and 81 for style, against 76 and 74 for the selected cover in those comparisons. Its illustration finish scores were 89 and 88. The wider skirt, more saturated sash and softer palm transitions remained distinct. An archive recheck gave the selected cover 87 for style and 89 for finish, with style scores of 82 and 84 for its two older challengers. [Blind comparisons](paired-shape-maps-paired.json)
+
+Duet's mapped edit beat the text edit at 81 to 80 and 79 to 78. It kept more of the surrounding cover stable. In the sampled pixels outside the intended edit window, 2.05% changed above threshold with the map and 7.34% changed with text alone. Reviewers still saw a rounded opening at the knee, and one gave the mapped edit 89 for finish. The brass repaint from the text edit scored 75 for style in both groups. The flatter gold bands clashed with the existing glossy chair back. The older dark-folio version led one archive comparison at 77 to 76, with the credits still in the white margin. [Frame and edit measurements](paired-shape-maps-measurements.json) · [Blind comparisons](paired-shape-maps-paired.json)
+
+All six renders held the reference aspect ratio within 0.07%. The shortlist remains at 81.0 for style, with zero covers at 100. The ledger contains 670 covers and 1,143 blind rechecks. [Ten-cover selection](reviews.json) · [Full ledger](trials.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
