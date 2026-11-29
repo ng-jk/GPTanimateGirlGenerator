@@ -55,6 +55,8 @@ Use `layout` for labeled boundaries and `plate` for an uncluttered attachment. G
 
 Add `--transparent` to export the authored marks on a clear PNG layer. The layer keeps the canvas size and any explicit guide fills, including white marks. This is useful when placing a proof over artwork in a graphics editor. For testing a transparent proof as a GPT Image attachment, compare it with a white-ground proof and a text-only control.
 
+When a volume badge sits below an oversized masthead, specify the bottom of the nearest letter, the top of the badge, and the strip of paper between them. Check the gap at thumbnail size, where two dark shapes can merge visually. If the enlarged title touches the badge, use that render as the target for a local edit to the badge and nearby letter tip. Compare the follow-up with the original enlargement for overall finish and lettering.
+
 ```shell
 node scripts/craft.mjs plate examples/placement-cover.json --full-size --transparent --out placement-overlay.png
 ```

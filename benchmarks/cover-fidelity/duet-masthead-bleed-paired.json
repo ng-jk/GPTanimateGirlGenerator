@@ -1,0 +1,719 @@
+{
+  "anchor": "duet-jacket-value-study-color.png",
+  "references": [
+    "ref-18"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, duet title a",
+    "independent blind visual reviewer, duet title b",
+    "independent blind visual reviewer, duet clearance a",
+    "independent blind visual reviewer, duet clearance b"
+  ],
+  "comparisons": [
+    {
+      "candidate": "duet-masthead-bleed-words.png",
+      "reviewed": 2,
+      "wins": 2,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 77,
+        "median": 80.5,
+        "maximum": 84
+      },
+      "pairedStyleDifference": {
+        "minimum": 2,
+        "median": 3.5,
+        "maximum": 5
+      },
+      "quality": {
+        "minimum": 92,
+        "median": 92,
+        "maximum": 92
+      },
+      "type": {
+        "minimum": 97,
+        "median": 97,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, duet title a",
+          "anchorStyle": 75,
+          "style": 77,
+          "quality": 92,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, duet title b",
+          "anchorStyle": 79,
+          "style": 84,
+          "quality": 92,
+          "type": 97
+        }
+      ]
+    },
+    {
+      "candidate": "duet-masthead-bleed-proof.png",
+      "reviewed": 4,
+      "wins": 3,
+      "ties": 0,
+      "losses": 1,
+      "style": {
+        "minimum": 78,
+        "median": 80.5,
+        "maximum": 84
+      },
+      "pairedStyleDifference": {
+        "minimum": -4,
+        "median": 2.5,
+        "maximum": 5
+      },
+      "quality": {
+        "minimum": 89,
+        "median": 91,
+        "maximum": 92
+      },
+      "type": {
+        "minimum": 95,
+        "median": 97,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, duet title a",
+          "anchorStyle": 75,
+          "style": 78,
+          "quality": 92,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, duet title b",
+          "anchorStyle": 79,
+          "style": 84,
+          "quality": 92,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, duet clearance a",
+          "anchorStyle": 84,
+          "style": 80,
+          "quality": 89,
+          "type": 95
+        },
+        {
+          "reviewer": "independent blind visual reviewer, duet clearance b",
+          "anchorStyle": 79,
+          "style": 81,
+          "quality": 90,
+          "type": 97
+        }
+      ]
+    },
+    {
+      "candidate": "duet-masthead-bleed-clearance.png",
+      "reviewed": 2,
+      "wins": 1,
+      "ties": 0,
+      "losses": 1,
+      "style": {
+        "minimum": 82,
+        "median": 82.5,
+        "maximum": 83
+      },
+      "pairedStyleDifference": {
+        "minimum": -2,
+        "median": 1,
+        "maximum": 4
+      },
+      "quality": {
+        "minimum": 89,
+        "median": 89.5,
+        "maximum": 90
+      },
+      "type": {
+        "minimum": 96,
+        "median": 97,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, duet clearance a",
+          "anchorStyle": 84,
+          "style": 82,
+          "quality": 89,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, duet clearance b",
+          "anchorStyle": 79,
+          "style": 83,
+          "quality": 90,
+          "type": 98
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "duet-title-a": [
+      {
+        "candidate": "duet-masthead-bleed-words.png",
+        "sha256": "f339be66a825f9ecc0fab3a0e6492d7508776f6cdf9f469e3248d3d2388c1b32",
+        "origin": "generated-retouch",
+        "variant": "masthead bleed, words",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet title a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The two figures and chair follow the source diagonal, but the bowed head sits lower."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Deep navy and red match the source palette, while the seat gold runs brighter and more orange."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The face uses finer feature lines and more strand contours than the source."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The chair has narrow white and pink glints where the source uses wider, irregular reflections."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized black title and credit stack echo the source, but the badge overlaps the title."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the full cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the chair with broader, broken cream highlights and deeper brown shadow shapes."
+      },
+      {
+        "candidate": "duet-masthead-bleed-proof.png",
+        "sha256": "5e42502fc76ca7d0ce69c151de9ca9e4ab263a6a54d175d13e684f18c40d1274",
+        "origin": "generated-retouch",
+        "variant": "masthead bleed, proof",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet title a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The diagonal figure overlap is close, but the chair leaves more white space in the lower right."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The white field and dark uniforms are close, while the skin and gold skew warmer."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The bowed face has a finer nose and jaw contour than the source."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The hair shine resolves into fine glossy ribbons where the source groups it into wider patches."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The tall black serif title and clipped edges are close, though the title extends behind the badge."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the full cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Merge the narrow hair reflections into larger, irregular blue and cream highlight shapes."
+      },
+      {
+        "candidate": "duet-jacket-value-study-color.png",
+        "sha256": "c5439642123c4000288b2beadd14036bd6bd0fbb9b07aa608a276ff45393f34c",
+        "origin": "generated-retouch",
+        "variant": "jacket value study, color",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet title a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The figure diagonal holds, but the shorter title opens more white space above the badge."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Navy and red retain the source contrast, while the chair is brighter and more orange."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The long finger contours and individual hair strands are finer than in the source."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The sleeve trim and chair edge use thin luminous lines where the source uses broader painted bands."
+          },
+          "typography": {
+            "score": 15,
+            "evidence": "The inset, softly shaded serif title has less bleed and black weight than the source."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the full cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Set the roman title in flat black and enlarge it until the outer letters crop at the cover edges while keeping the badge clear."
+      }
+    ],
+    "duet-title-b": [
+      {
+        "candidate": "duet-masthead-bleed-words.png",
+        "sha256": "f339be66a825f9ecc0fab3a0e6492d7508776f6cdf9f469e3248d3d2388c1b32",
+        "origin": "generated-retouch",
+        "variant": "masthead bleed, words",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet title b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The diagonal duet and gold-armrest crop match the source, while the foreground leg fills more of the bottom edge."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Navy, red and gold retain the source palette, with warmer skin and brighter orange reflections."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The faces have finer contours and more individually rendered hair strands than the source."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Thin white glints make the gold look smoother than the source’s broad, irregular painted reflections."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif masthead reaches both edges, while the volume badge crowds its lower-left stroke."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the full cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace several thin armrest glints with broad, irregular cream highlights and deeper brown shadow shapes."
+      },
+      {
+        "candidate": "duet-masthead-bleed-proof.png",
+        "sha256": "5e42502fc76ca7d0ce69c151de9ca9e4ab263a6a54d175d13e684f18c40d1274",
+        "origin": "generated-retouch",
+        "variant": "masthead bleed, proof",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet title b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The leaning silhouette overlaps the full-width masthead as in the source, though its head sits lower."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The deep navy uniforms and red trim match the source, while the faces carry stronger peach highlights."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The fingers and fringe use delicate outlines where the source uses firmer enclosing lines."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The gold epaulet has tightly outlined specular accents compared with the source’s broader painted marks."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The large black masthead and red kana establish the hierarchy, while the blue badge touches the title footprint."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the full cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add a narrow white gap between the volume badge and the lower edge of the masthead."
+      },
+      {
+        "candidate": "duet-jacket-value-study-color.png",
+        "sha256": "c5439642123c4000288b2beadd14036bd6bd0fbb9b07aa608a276ff45393f34c",
+        "origin": "generated-retouch",
+        "variant": "jacket value study, color",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet title b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The duet preserves the source’s diagonal arrangement, while the shorter masthead opens extra white space beside the leaning head."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The navy uniforms and bright red straps echo the source, while orange gold and peach skin warm the lower half."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The finely separated hair locks and soft facial modeling differ from the source’s chunkier shapes and dark contours."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The fingers carry small polished highlights, while the source groups their light and shadow into broader patches."
+          },
+          "typography": {
+            "score": 15,
+            "evidence": "The inset, shorter serif masthead has less visual weight than the source’s edge-cropped black lettering."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the full cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Enlarge the masthead until the outer letters reach the cover edges and the leaning head obscures more of the letterforms."
+      }
+    ],
+    "duet-clearance-a": [
+      {
+        "candidate": "duet-masthead-bleed-clearance.png",
+        "sha256": "fb1cd02e0a67b52b354ba890e20d7b24e7b290c2e062234e39e5443d8b1448e7",
+        "origin": "generated-retouch",
+        "variant": "masthead bleed, clearance",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet clearance a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The figures follow the source diagonal, with the standing head lower and the seated head higher."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Navy, red, and gold carry over, with hotter orange metal and brighter skin highlights."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The hair breaks into more fine strands, and the sleeve contours are less firmly outlined."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The armrest uses thin white streaks where the source uses broad yellow reflections."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The volume badge clears the black type, but the masthead extends farther down the cover."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the full cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Shorten the masthead vertically while retaining its full width and keeping the badge clear."
+      },
+      {
+        "candidate": "duet-jacket-value-study-color.png",
+        "sha256": "c5439642123c4000288b2beadd14036bd6bd0fbb9b07aa608a276ff45393f34c",
+        "origin": "generated-retouch",
+        "variant": "jacket value study, color",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet clearance a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The isolated left badge and open space above the seated figure closely echo the source."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The palette matches the major color roles, with more saturated orange and pink reflections."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The face and hair use finer interior lines, and the uniform edges carry less dark ink."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The polished trim and armrest have sharper specular streaks than the source's broader strokes."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The badge sits below the masthead, whose letters are inset from the top and subtly shaded."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the full cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Set the masthead in flat black and extend its tallest ascender to the top trim."
+      },
+      {
+        "candidate": "duet-masthead-bleed-proof.png",
+        "sha256": "5e42502fc76ca7d0ce69c151de9ca9e4ab263a6a54d175d13e684f18c40d1274",
+        "origin": "generated-retouch",
+        "variant": "masthead bleed, proof",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet clearance a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The two-figure diagonal is preserved, but the volume badge shares the masthead's vertical space."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The red and navy balance is close, while the armrest runs warmer and brighter."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Fine strands along the standing figure's fringe replace the source's larger, inked hair shapes."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The armrest's narrow white and pink glints differ from the source's wide yellow highlight bands."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The black rim of the volume badge merges into the masthead's left foot."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the full cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Lower the volume badge until a visible white gap separates its rim from the masthead."
+      }
+    ],
+    "duet-clearance-b": [
+      {
+        "candidate": "duet-masthead-bleed-proof.png",
+        "sha256": "5e42502fc76ca7d0ce69c151de9ca9e4ab263a6a54d175d13e684f18c40d1274",
+        "origin": "generated-retouch",
+        "variant": "masthead bleed, proof",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet clearance b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The diagonal two-figure arrangement matches, while the foreground leg runs through the bottom edge."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Navy, red and gold recur, with warmer coral skin and brighter orange metal."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Fine hair strands and angular knuckles replace the source’s broader ink contours."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The armrest has thin white flares where the source uses broad yellow reflections."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The cropped black serif title matches in scale, but the volume badge overlaps its baseline."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the full cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Lower the volume badge until a narrow white gap clears the serif baseline."
+      },
+      {
+        "candidate": "duet-jacket-value-study-color.png",
+        "sha256": "c5439642123c4000288b2beadd14036bd6bd0fbb9b07aa608a276ff45393f34c",
+        "origin": "generated-retouch",
+        "variant": "jacket value study, color",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet clearance b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The two figures keep the source’s diagonal, but a larger white gap opens below the title."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The navy uniform and red trim match the palette, while skin and metal skew coral and orange."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The face and hands use finer contours and sharper internal edges than the source."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The gold armrest is built from narrow, polished streaks instead of broad painted highlights."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The inset, shaded serif title loses the source’s flat-black edge crop."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the full cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Enlarge the serif title to bleed past both side edges and fill it with flat black."
+      },
+      {
+        "candidate": "duet-masthead-bleed-clearance.png",
+        "sha256": "fb1cd02e0a67b52b354ba890e20d7b24e7b290c2e062234e39e5443d8b1448e7",
+        "origin": "generated-retouch",
+        "variant": "masthead bleed, clearance",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet clearance b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The upper-left figure, lower-right face and separated left badge closely match the source’s placement."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The white field and navy-red uniforms match, while skin and gold are warmer and brighter."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The hair breaks into narrow strands and the fingers have finer edge lines than the source."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Bright pink-white streaks on the armrest look glossier than the source’s wide yellow highlight bands."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The edge-cropped black wordmark and clear badge match the hierarchy, while the credits have a crisp outline."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the full cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the gold armrest with fewer, wider yellow highlight bands and deeper brown shadow shapes."
+      }
+    ]
+  }
+}

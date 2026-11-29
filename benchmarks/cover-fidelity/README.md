@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.3/100** for style, with a range of **78–83/100**. Illustration scores range from 90 to 94 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.2/100** for style, with a range of **77–83/100**. Illustration scores range from 90 to 94 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -878,6 +878,12 @@ A follow-up asked for a broad cap and two subdued midtones, using the source's r
 Three Duet edits used the same jacket direction and full-cover target. The color and grayscale boards used the same two source crops, so their prompts and positions stayed fixed. The words-only edit omitted the board and its usage line. All three restored a pale plane through the sleeve. Reviewers saw a clearer, smoother silver stripe in the two board-assisted versions and grain across the words-only shoulder. [Exact prompts and board recipes](duet-jacket-value-study-experiments.json)
 
 The color edit scored 78 and 84 for style against 72 and 76 for the outgoing cover. The grayscale edit scored 78 and 82 against 72 and 75. The two edits tied at 78 when reviewed together. The words-only edit scored 78 and 79 and had one illustration score of 89. All three renders stayed within 0.11% of the source ratio. The color and grayscale edits each met the illustration and manga-type minimums in both reviews. The color edit enters at the lower style score of 78 because it changed 1.72% of sampled pixels outside the planned edit window, compared with 3.47% for grayscale. The chair still has more and narrower glints than the source. The shortlist average stays at 81.3, with zero of ten at 100 for style. The ledger contains 718 complete renders and 1,258 blind rechecks. [Blind comparisons](duet-jacket-value-study-paired.json) · [Frame and drift measurements](duet-jacket-value-study-measurements.json)
+
+## Enlarging Duet's masthead and clearing the badge
+
+Both Duet edits enlarged the black masthead past the side trim, put a tall ascender through the top and kept the leaning head in front. The words-only edit scored 77 and 84 for style, and the edit with a transparent proof scored 78 and 84. The outgoing cover scored 75 and 79 in those reviews. Each contender scored 92 for finish in both groups. Both renders crowded the badge with the lower end of the first letter. The sampled dark share across the masthead region went from 20.1% on the outgoing cover to 33.3% and 33.6%. The source measured 27.1%. [Exact prompts and proof recipe](duet-masthead-bleed-experiments.json) · [Print and frame measurements](duet-masthead-bleed-measurements.json)
+
+Moving the badge down and lifting the nearby letter tip restored a narrow white gap. The clearance edit beat its immediate input 82 to 80 and 83 to 81 for style. Against the outgoing shortlist cover it scored 82 to 84 and 83 to 79. Its finish scores were 89 and 90. The proof version also scored 89 for finish in one of its two rechecks. All three renders stayed within 0.07% of the reference ratio. The words-only edit enters at its lower blind score of 77 because it beat the outgoing cover in both shared reviews and met both finish and cover-type minimums. Its badge still crowds the title. The archived average moves from 81.3 to 81.2. The ledger contains 721 complete covers and 1,267 blind rechecks. [Blind comparisons](duet-masthead-bleed-paired.json) · [Current selection](reviews.json)
 
 ## Run the benchmark
 

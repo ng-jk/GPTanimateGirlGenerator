@@ -1,0 +1,38 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Restore a narrow paper gap between the large black title and the blue volume badge.",
+  "focal": "The volume badge stays visually isolated beneath the clipped serif masthead.",
+  "decisions": {
+    "moment": "Hold adult figures and poses.",
+    "values": "Neutral black ink on clean white stock.",
+    "light": "A muted cool crest turns into a deep broad shadow at the elbow.",
+    "space": "Keep silhouettes and paper gaps exactly as drawn.",
+    "color": "Charcoal-navy with smoky lavender-gray mids, a cool off-white inlay and restrained original gold.",
+    "material": "Dense painted fabric with hard fold junctions and brief half-tone transitions.",
+    "finish": "Masthead bleed and generous editorial hierarchy."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/duet-masthead-bleed-proof-render.png",
+      "use": "Use this exact complete original cover as the full edit target."
+    }
+  ],
+  "change": [
+    "Adjust only the lower-left tip of the huge black letter f and the blue circular volume badge. Slightly lift the lowest tip of the black f above the badge so the letter ends near 23 percent down the page in this small area. Leave its high-contrast upper curve and its contact with the left paper trim. Keep the rest of the masthead unchanged.",
+    "Move the complete existing blue badge with its rings and white number 9 straight down. Its center is about 8 percent across and 29 percent down the cover. Restore solid white paper where the badge was moved. Leave a thin visible crescent of white paper, about 1 percent of the page height at its narrowest point, between the top of this badge and the lower black letter. Leave the same thin white gap to the jacket edge on its right."
+  ],
+  "preserve": [
+    "Keep both original adult characters, face, hair and clothing, the gray jacket and sleeve, gold chair, Japanese title, all other type and exact cover trim. Preserve every other edge of the oversized black serif masthead."
+  ],
+  "exclude": [
+    "white outline around the masthead",
+    "new lettering",
+    "added border"
+  ]
+}

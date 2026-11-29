@@ -33046,6 +33046,144 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Remove the grain from the sleeve and give the silver panel continuous, sharply defined edges through the elbow."
+    },
+    {
+      "candidate": "duet-masthead-bleed-words.png",
+      "sha256": "f339be66a825f9ecc0fab3a0e6492d7508776f6cdf9f469e3248d3d2388c1b32",
+      "origin": "generated-retouch",
+      "variant": "masthead bleed, words",
+      "references": [
+        "ref-18"
+      ],
+      "reviewer": "independent blind visual reviewer, duet title a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The two figures and chair follow the source diagonal, but the bowed head sits lower."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Deep navy and red match the source palette, while the seat gold runs brighter and more orange."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The face uses finer feature lines and more strand contours than the source."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "The chair has narrow white and pink glints where the source uses wider, irregular reflections."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The oversized black title and credit stack echo the source, but the badge overlaps the title."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the full cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Repaint the chair with broader, broken cream highlights and deeper brown shadow shapes."
+    },
+    {
+      "candidate": "duet-masthead-bleed-proof.png",
+      "sha256": "5e42502fc76ca7d0ce69c151de9ca9e4ab263a6a54d175d13e684f18c40d1274",
+      "origin": "generated-retouch",
+      "variant": "masthead bleed, proof",
+      "references": [
+        "ref-18"
+      ],
+      "reviewer": "independent blind visual reviewer, duet title a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The diagonal figure overlap is close, but the chair leaves more white space in the lower right."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The white field and dark uniforms are close, while the skin and gold skew warmer."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The bowed face has a finer nose and jaw contour than the source."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "The hair shine resolves into fine glossy ribbons where the source groups it into wider patches."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The tall black serif title and clipped edges are close, though the title extends behind the badge."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the full cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Merge the narrow hair reflections into larger, irregular blue and cream highlight shapes."
+    },
+    {
+      "candidate": "duet-masthead-bleed-clearance.png",
+      "sha256": "fb1cd02e0a67b52b354ba890e20d7b24e7b290c2e062234e39e5443d8b1448e7",
+      "origin": "generated-retouch",
+      "variant": "masthead bleed, clearance",
+      "references": [
+        "ref-18"
+      ],
+      "reviewer": "independent blind visual reviewer, duet clearance a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The figures follow the source diagonal, with the standing head lower and the seated head higher."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Navy, red, and gold carry over, with hotter orange metal and brighter skin highlights."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The hair breaks into more fine strands, and the sleeve contours are less firmly outlined."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "The armrest uses thin white streaks where the source uses broad yellow reflections."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The volume badge clears the black type, but the masthead extends farther down the cover."
+        }
+      },
+      "quality": {
+        "score": 89,
+        "evidence": "Blind visual assessment of illustration finish in the full cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Shorten the masthead vertically while retaining its full width and keeping the badge clear."
     }
   ],
   "crossChecks": [
@@ -49096,6 +49234,105 @@
         "type": 96
       },
       "note": "Keep the coat silhouette and rose embroidery, then mute the cyan and merge the sleeve streaks into a few broad charcoal and lavender folds."
+    },
+    {
+      "candidate": "duet-jacket-value-study-color.png",
+      "reference": "ref-18",
+      "group": "duet-title-a",
+      "scores": {
+        "style": 75,
+        "quality": 92,
+        "type": 95
+      },
+      "note": "Set the roman title in flat black and enlarge it until the outer letters crop at the cover edges while keeping the badge clear."
+    },
+    {
+      "candidate": "duet-masthead-bleed-words.png",
+      "reference": "ref-18",
+      "group": "duet-title-b",
+      "scores": {
+        "style": 84,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Replace several thin armrest glints with broad, irregular cream highlights and deeper brown shadow shapes."
+    },
+    {
+      "candidate": "duet-masthead-bleed-proof.png",
+      "reference": "ref-18",
+      "group": "duet-title-b",
+      "scores": {
+        "style": 84,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Add a narrow white gap between the volume badge and the lower edge of the masthead."
+    },
+    {
+      "candidate": "duet-jacket-value-study-color.png",
+      "reference": "ref-18",
+      "group": "duet-title-b",
+      "scores": {
+        "style": 79,
+        "quality": 92,
+        "type": 94
+      },
+      "note": "Enlarge the masthead until the outer letters reach the cover edges and the leaning head obscures more of the letterforms."
+    },
+    {
+      "candidate": "duet-jacket-value-study-color.png",
+      "reference": "ref-18",
+      "group": "duet-clearance-a",
+      "scores": {
+        "style": 84,
+        "quality": 89,
+        "type": 96
+      },
+      "note": "Set the masthead in flat black and extend its tallest ascender to the top trim."
+    },
+    {
+      "candidate": "duet-masthead-bleed-proof.png",
+      "reference": "ref-18",
+      "group": "duet-clearance-a",
+      "scores": {
+        "style": 80,
+        "quality": 89,
+        "type": 95
+      },
+      "note": "Lower the volume badge until a visible white gap separates its rim from the masthead."
+    },
+    {
+      "candidate": "duet-masthead-bleed-proof.png",
+      "reference": "ref-18",
+      "group": "duet-clearance-b",
+      "scores": {
+        "style": 81,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Lower the volume badge until a narrow white gap clears the serif baseline."
+    },
+    {
+      "candidate": "duet-jacket-value-study-color.png",
+      "reference": "ref-18",
+      "group": "duet-clearance-b",
+      "scores": {
+        "style": 79,
+        "quality": 90,
+        "type": 96
+      },
+      "note": "Enlarge the serif title to bleed past both side edges and fill it with flat black."
+    },
+    {
+      "candidate": "duet-masthead-bleed-clearance.png",
+      "reference": "ref-18",
+      "group": "duet-clearance-b",
+      "scores": {
+        "style": 83,
+        "quality": 90,
+        "type": 98
+      },
+      "note": "Repaint the gold armrest with fewer, wider yellow highlight bands and deeper brown shadow shapes."
     }
   ]
 }
