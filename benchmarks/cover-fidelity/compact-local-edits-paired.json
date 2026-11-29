@@ -1,0 +1,1257 @@
+{
+  "reach": {
+    "againstFull": {
+      "anchor": "reach-trim-full.png",
+      "references": [
+        "ref-13"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, compact local edit reach compare"
+      ],
+      "comparisons": [
+        {
+          "candidate": "reach-trim-compact.png",
+          "reviewed": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 75,
+            "median": 75,
+            "maximum": 75
+          },
+          "pairedStyleDifference": {
+            "minimum": -2,
+            "median": -2,
+            "maximum": -2
+          },
+          "quality": {
+            "minimum": 90,
+            "median": 90,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 96,
+            "median": 96,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, compact local edit reach compare",
+              "anchorStyle": 77,
+              "style": 75,
+              "quality": 90,
+              "type": 96
+            }
+          ]
+        },
+        {
+          "candidate": "reach-curved-coarse-hair-masses.png",
+          "reviewed": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 79,
+            "median": 79,
+            "maximum": 79
+          },
+          "pairedStyleDifference": {
+            "minimum": 2,
+            "median": 2,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 91,
+            "median": 91,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 96,
+            "median": 96,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, compact local edit reach compare",
+              "anchorStyle": 77,
+              "style": 79,
+              "quality": 91,
+              "type": 96
+            }
+          ]
+        }
+      ]
+    },
+    "againstPrior": {
+      "anchor": "reach-curved-coarse-hair-masses.png",
+      "references": [
+        "ref-13"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, compact local edit reach compare"
+      ],
+      "comparisons": [
+        {
+          "candidate": "reach-trim-compact.png",
+          "reviewed": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 75,
+            "median": 75,
+            "maximum": 75
+          },
+          "pairedStyleDifference": {
+            "minimum": -4,
+            "median": -4,
+            "maximum": -4
+          },
+          "quality": {
+            "minimum": 90,
+            "median": 90,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 96,
+            "median": 96,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, compact local edit reach compare",
+              "anchorStyle": 79,
+              "style": 75,
+              "quality": 90,
+              "type": 96
+            }
+          ]
+        },
+        {
+          "candidate": "reach-trim-full.png",
+          "reviewed": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 77,
+            "median": 77,
+            "maximum": 77
+          },
+          "pairedStyleDifference": {
+            "minimum": -2,
+            "median": -2,
+            "maximum": -2
+          },
+          "quality": {
+            "minimum": 92,
+            "median": 92,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 96,
+            "median": 96,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, compact local edit reach compare",
+              "anchorStyle": 79,
+              "style": 77,
+              "quality": 92,
+              "type": 96
+            }
+          ]
+        }
+      ]
+    },
+    "reviews": {
+      "reach-compare": [
+        {
+          "candidate": "reach-trim-compact.png",
+          "origin": "generated-retouch",
+          "variant": "compact local edit, compact",
+          "references": [
+            "ref-13"
+          ],
+          "reviewer": "independent blind visual reviewer, compact local edit reach compare",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Tighter overall theme, though fan-shaped hair and a large low glove open more space beside the masthead."
+            },
+            "values": {
+              "score": 14,
+              "evidence": "Pink highlights read as isolated chips over saturated coral."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "The straight lock shapes become thick sweeps and many face lines."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "The gloves use pebbly pink patches and hotter gold, while the cloth is faceted."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "The serif and credit roles remain clear, with more clearance and a soft imprint fade."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Join the highlight chips into one broad interrupted band across the fringe.",
+          "sha256": "f09f3bca96d21fb3750f2310364ae28a329ca2a240395a7adb6debc8831e8281"
+        },
+        {
+          "candidate": "reach-trim-full.png",
+          "origin": "generated-retouch",
+          "variant": "compact local edit, full",
+          "references": [
+            "ref-13"
+          ],
+          "reviewer": "independent blind visual reviewer, compact local edit reach compare",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Tall cover with a larger near hand and wider hair silhouette."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "The crown links into a broken rose band ending near mid-fringe."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Lateral loops and thicker cheek locks differ from the reference's compact upright silhouette."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "The lighter band is restrained; foreground shading and cyan fabric edges are stronger."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "The giant serif and teal badge follow the hierarchy, with more space around credits."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Extend the crown arc onto the right fringe with a soft cool rose fade.",
+          "sha256": "a00333ef9656c237bcf5d8c2f55683aab3df2bdea62ead1e4a17cb0fd3bbc5ae"
+        },
+        {
+          "candidate": "reach-curved-coarse-hair-masses.png",
+          "origin": "generated-retouch",
+          "variant": "hair grouping and seam",
+          "sha256": "9b517600afe293d9f3758f4badb7c51ca7501d13ba46c301c97705e6872c0664",
+          "references": [
+            "ref-13"
+          ],
+          "reviewer": "independent blind visual reviewer, compact local edit reach compare",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Main silhouette holds, but the large glove and swept crown occupy lower and wider positions."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "The blush-white band continues across more fringe, with a harder saturated edge."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Looped strands and broad side locks differ from the source's solid crown and straight locks."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Crown sheen is closest, while pink facets and cyan sash read sharper."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Printed type hierarchy fits, with less crowding and more halo beneath the imprint."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Feather and desaturate the pink lower edge while keeping the bright crown crest."
+        }
+      ]
+    }
+  },
+  "rings": {
+    "againstFull": {
+      "anchor": "rings-trim-full.png",
+      "references": [
+        "ref-17"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, compact local edit rings compare"
+      ],
+      "comparisons": [
+        {
+          "candidate": "rings-trim-compact.png",
+          "reviewed": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 74,
+            "median": 74,
+            "maximum": 74
+          },
+          "pairedStyleDifference": {
+            "minimum": -4,
+            "median": -4,
+            "maximum": -4
+          },
+          "quality": {
+            "minimum": 92,
+            "median": 92,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 91,
+            "median": 91,
+            "maximum": 91
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, compact local edit rings compare",
+              "anchorStyle": 78,
+              "style": 74,
+              "quality": 92,
+              "type": 91
+            }
+          ]
+        },
+        {
+          "candidate": "rings-compact-cell-glow.png",
+          "reviewed": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 72,
+            "median": 72,
+            "maximum": 72
+          },
+          "pairedStyleDifference": {
+            "minimum": -6,
+            "median": -6,
+            "maximum": -6
+          },
+          "quality": {
+            "minimum": 93,
+            "median": 93,
+            "maximum": 93
+          },
+          "type": {
+            "minimum": 90,
+            "median": 90,
+            "maximum": 90
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, compact local edit rings compare",
+              "anchorStyle": 78,
+              "style": 72,
+              "quality": 93,
+              "type": 90
+            }
+          ]
+        }
+      ]
+    },
+    "againstPrior": {
+      "anchor": "rings-compact-cell-glow.png",
+      "references": [
+        "ref-17"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, compact local edit rings compare",
+        "independent blind visual reviewer, compact local edit rings shortlist",
+        "independent blind visual reviewer, compact local edit rings repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "rings-trim-compact.png",
+          "reviewed": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 74,
+            "median": 74,
+            "maximum": 74
+          },
+          "pairedStyleDifference": {
+            "minimum": 2,
+            "median": 2,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 92,
+            "median": 92,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 91,
+            "median": 91,
+            "maximum": 91
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, compact local edit rings compare",
+              "anchorStyle": 72,
+              "style": 74,
+              "quality": 92,
+              "type": 91
+            }
+          ]
+        },
+        {
+          "candidate": "rings-trim-full.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 78,
+            "median": 79,
+            "maximum": 80
+          },
+          "pairedStyleDifference": {
+            "minimum": 4,
+            "median": 5,
+            "maximum": 6
+          },
+          "quality": {
+            "minimum": 92,
+            "median": 92,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 91,
+            "median": 92.5,
+            "maximum": 94
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, compact local edit rings compare",
+              "anchorStyle": 72,
+              "style": 78,
+              "quality": 92,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, compact local edit rings repeat",
+              "anchorStyle": 76,
+              "style": 80,
+              "quality": 92,
+              "type": 91
+            }
+          ]
+        },
+        {
+          "candidate": "rings-trim-clear-compartments.png",
+          "reviewed": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 75,
+            "median": 75,
+            "maximum": 75
+          },
+          "pairedStyleDifference": {
+            "minimum": 3,
+            "median": 3,
+            "maximum": 3
+          },
+          "quality": {
+            "minimum": 93,
+            "median": 93,
+            "maximum": 93
+          },
+          "type": {
+            "minimum": 96,
+            "median": 96,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, compact local edit rings shortlist",
+              "anchorStyle": 72,
+              "style": 75,
+              "quality": 93,
+              "type": 96
+            }
+          ]
+        },
+        {
+          "candidate": "rings-trim-reframe.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 77,
+            "median": 79,
+            "maximum": 81
+          },
+          "pairedStyleDifference": {
+            "minimum": 5,
+            "median": 5,
+            "maximum": 5
+          },
+          "quality": {
+            "minimum": 92,
+            "median": 92,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 92,
+            "median": 94.5,
+            "maximum": 97
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, compact local edit rings shortlist",
+              "anchorStyle": 72,
+              "style": 77,
+              "quality": 92,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, compact local edit rings repeat",
+              "anchorStyle": 76,
+              "style": 81,
+              "quality": 92,
+              "type": 92
+            }
+          ]
+        }
+      ]
+    },
+    "reviews": {
+      "rings-compare": [
+        {
+          "candidate": "rings-trim-compact.png",
+          "origin": "generated-retouch",
+          "variant": "compact local edit, compact",
+          "references": [
+            "ref-17"
+          ],
+          "reviewer": "independent blind visual reviewer, compact local edit rings compare",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 14,
+              "evidence": "Wider paper gives the gloves and emblem more open fields."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "One pale opening and two smaller highlights dissolve into saturated pink lobes."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Finer hair strokes and softer internal emblem divisions differ."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Satin-purple cloth and pink glove reflections are more glossy."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Large serif and credits anchor the page, with wider clearances."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 91,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Deepen and widen the boundaries around secondary pale lobes so they read as openings.",
+          "sha256": "4c3e8f6cccac276d2640e96af48074db621a0f9fd709db6f5cf55986b04635dd"
+        },
+        {
+          "candidate": "rings-trim-full.png",
+          "origin": "generated-retouch",
+          "variant": "compact local edit, full",
+          "references": [
+            "ref-17"
+          ],
+          "reviewer": "independent blind visual reviewer, compact local edit rings compare",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Narrow trim brings hands and headline nearer the paper edge; the credit block remains inset."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Broad pale core and gentle bloom come closest, with a softer continuous pink body."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "The mark and figure are still separated by extra air; soft edges retain an S-shaped sweep."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Blue strands and bright pink rims are smooth compared with the source's angular folds."
+            },
+            "typography": {
+              "score": 16,
+              "evidence": "The main print roles are convincing but credit spacing and imprint tracking differ."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Define the internal pale boundaries and outer silhouette while keeping the broad core and soft halo.",
+          "sha256": "c39c0159957441b111eac3c434543036ecc5c9cf9af2381fa3825d9ab6b5c1e0"
+        },
+        {
+          "candidate": "rings-compact-cell-glow.png",
+          "origin": "generated-retouch",
+          "variant": "compact glow comparison",
+          "sha256": "3b08f13b848e42eba6f15a1a698158bd8083eeede7b4ddc0e2429c992fb9a63b",
+          "references": [
+            "ref-17"
+          ],
+          "reviewer": "independent blind visual reviewer, compact local edit rings compare",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 14,
+              "evidence": "Wide paper and larger open sides loosen the figure and title overlap."
+            },
+            "values": {
+              "score": 13,
+              "evidence": "An electric white rim and bright interior glints compete with title black."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "The clearest small separate shapes are still finer than source areas."
+            },
+            "material": {
+              "score": 12,
+              "evidence": "Polished inner swirls and glossy uniform push toward a digital treatment."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "The page furniture reads well, with a condensed low imprint."
+            }
+          },
+          "quality": {
+            "score": 93,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 90,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Replace the white rim and swirl paint with irregular soft pink contours and broader shade."
+        }
+      ],
+      "rings-followup": [
+        {
+          "candidate": "rings-trim-reframe.png",
+          "origin": "generated-retouch",
+          "variant": "compact local edit, reframe",
+          "references": [
+            "ref-17"
+          ],
+          "reviewer": "independent blind visual reviewer, compact local edit rings followup",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 14,
+              "evidence": "The elbow grazes trim, while right hand and badge remain inside."
+            },
+            "values": {
+              "score": 13,
+              "evidence": "The soft rose-purple edge has less near-white outer light."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "The S-shaped crease fails to enclose multiple pale cells."
+            },
+            "material": {
+              "score": 12,
+              "evidence": "Glossy gloves and silky cloth differ from opaque white and angular dark folds."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Oversized title and credit roles read clearly, with more clearance."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 91,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Build irregular closed pale chambers with a nearly white pale-rose outer bloom.",
+          "sha256": "629292bfd76b1dfa47b49144d58df2c6fbd477a31f3a7640e14eb1e8d3f91b7c"
+        },
+        {
+          "candidate": "rings-trim-full.png",
+          "origin": "generated-retouch",
+          "variant": "compact local edit, full",
+          "references": [
+            "ref-17"
+          ],
+          "reviewer": "independent blind visual reviewer, compact local edit rings followup",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "The left elbow clips trim, with a tighter vertical read and too much space at right."
+            },
+            "values": {
+              "score": 13,
+              "evidence": "The quiet rose bloom is dimmer around the edges than the source."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Fuzzy spots and an open S do not divide the pale cells."
+            },
+            "material": {
+              "score": 12,
+              "evidence": "Thin blue strands and long magenta reflections are more polished."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Title and badge positions are clear, but the source lets type and chain crowd the trim."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 92,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Move the right glove and badge into the edge while holding the left elbow crop.",
+          "sha256": "c39c0159957441b111eac3c434543036ecc5c9cf9af2381fa3825d9ab6b5c1e0"
+        },
+        {
+          "candidate": "rings-trim-clear-compartments.png",
+          "origin": "generated-retouch",
+          "variant": "compact local edit, reframe and defined emblem cells",
+          "references": [
+            "ref-17"
+          ],
+          "reviewer": "independent blind visual reviewer, compact local edit rings followup",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 13,
+              "evidence": "A white gutter separates the left elbow from the page edge and the central geometry is looser."
+            },
+            "values": {
+              "score": 12,
+              "evidence": "Saturated hot pink leaves less near-white bloom against the title."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Small ovals are clearer but read as speculars instead of closed pale compartments."
+            },
+            "material": {
+              "score": 12,
+              "evidence": "Lavender glazing and glossy hardware create a more plastic finish."
+            },
+            "typography": {
+              "score": 16,
+              "evidence": "The main type hierarchy is readable but sits farther from figure and trim."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 89,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Regrade the hot pink to pale ivory-rose diffusion while holding defined pale cells.",
+          "sha256": "16dece7c336f45c29f7a523ced3382d05e243a2b4818e3824cf3c4708447ea60"
+        }
+      ],
+      "rings-shortlist": [
+        {
+          "candidate": "rings-trim-clear-compartments.png",
+          "origin": "generated-retouch",
+          "variant": "compact local edit, reframe and defined emblem cells",
+          "references": [
+            "ref-17"
+          ],
+          "reviewer": "independent blind visual reviewer, compact local edit rings shortlist",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "Both elbows remain inside and the crown clears the masthead."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Pale cells are clear, but the large pink gradient has a dark open curve."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Fine glossy strands and a clearer inner boundary differ from broad source marks."
+            },
+            "material": {
+              "score": 12,
+              "evidence": "Smooth fabric, glossy hardware and saturated cobalt stay more rendered."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "The strong serif and black-red header carry the design, with quiet isolated credits."
+            }
+          },
+          "quality": {
+            "score": 93,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Break the dark S into enclosed cream cells edged with soft pink.",
+          "sha256": "16dece7c336f45c29f7a523ced3382d05e243a2b4818e3824cf3c4708447ea60"
+        },
+        {
+          "candidate": "rings-trim-reframe.png",
+          "origin": "generated-retouch",
+          "variant": "compact local edit, reframe",
+          "references": [
+            "ref-17"
+          ],
+          "reviewer": "independent blind visual reviewer, compact local edit rings shortlist",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Narrow trim and left elbow contact come closer; the crown and right arm remain free."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Major dark and pale contrasts match; the emblem cells are too diffuse."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Finer glossy hair and the continuous sleeve edge soften source contours."
+            },
+            "material": {
+              "score": 11,
+              "evidence": "The smooth cloth ramp and diffuse empty bloom lose angular folds and cellular paint."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "The cropped black serif and volume badge read with a compact inset footer."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Raise the crown to overlap the bottom of the serif while holding the left elbow crop.",
+          "sha256": "629292bfd76b1dfa47b49144d58df2c6fbd477a31f3a7640e14eb1e8d3f91b7c"
+        },
+        {
+          "candidate": "rings-compact-cell-glow.png",
+          "origin": "generated-retouch",
+          "variant": "compact glow comparison",
+          "sha256": "3b08f13b848e42eba6f15a1a698158bd8083eeede7b4ddc0e2429c992fb9a63b",
+          "references": [
+            "ref-17"
+          ],
+          "reviewer": "independent blind visual reviewer, compact local edit rings shortlist",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 14,
+              "evidence": "The wider frame gives the right side and credits greater separation."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Strong white perimeter dominates the pale islands and pink bloom."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "The left elbow clips, but the hands and hair read finer and more polished."
+            },
+            "material": {
+              "score": 10,
+              "evidence": "Glossy internal ribbons and continuous fabric gradients depart from the reference."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Large serif, color-split title and badge establish the format with a detached imprint."
+            }
+          },
+          "quality": {
+            "score": 94,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Remove the bright outline and use an irregular pink edge with a diffuse pale halo."
+        }
+      ],
+      "rings-repeat": [
+        {
+          "candidate": "rings-trim-full.png",
+          "origin": "generated-retouch",
+          "variant": "compact local edit, full",
+          "references": [
+            "ref-17"
+          ],
+          "reviewer": "independent blind visual reviewer, compact local edit rings repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Slightly narrower than source, with inset badge and white gap over the crown."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Pale center and darker pink haze remain unevenly separated."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Fine contours and an S crease divide soft gradients instead of enclosed pale cells."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Smooth hair and sleeves differ from broad chalk-blue highlights and angular indigo."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Cropped serif, Japanese line and colophon hold, with a miniature inset imprint."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 91,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Replace the S crease with irregular separate pale cells and a soft white-to-pink halo.",
+          "sha256": "c39c0159957441b111eac3c434543036ecc5c9cf9af2381fa3825d9ab6b5c1e0"
+        },
+        {
+          "candidate": "rings-compact-cell-glow.png",
+          "origin": "generated-retouch",
+          "variant": "compact glow comparison",
+          "sha256": "3b08f13b848e42eba6f15a1a698158bd8083eeede7b4ddc0e2429c992fb9a63b",
+          "references": [
+            "ref-17"
+          ],
+          "reviewer": "independent blind visual reviewer, compact local edit rings repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 13,
+              "evidence": "Substantial width and low imprint magnify gaps around the arms."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "White neon perimeter and strong gel lighting dominate a few separated pale marks."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Clean hair, eyes and glove anatomy use more even and slender lines than the source."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "The hard outer stroke and silky gradients differ from matte cloth and diffuse bloom."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "The large serif and top line are strong with a condensed lower imprint."
+            }
+          },
+          "quality": {
+            "score": 93,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 87,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Reframe to the source ratio so the badge reaches the right trim and retain body proportions."
+        },
+        {
+          "candidate": "rings-trim-reframe.png",
+          "origin": "generated-retouch",
+          "variant": "compact local edit, reframe",
+          "references": [
+            "ref-17"
+          ],
+          "reviewer": "independent blind visual reviewer, compact local edit rings repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Closest tall ratio, but the right sleeve clears the edge and the crown falls below the title."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Pink grading and broad value groups are convincing, with strongest whites trapped inside the emblem."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Clear tapered hair, chain and red binding use finer marks and rounder folds."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Gold and blue shoulder plates read well; cloth, hair and gloves have continuous gloss."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "The oversized title and black-red hierarchy fit, with smaller credits and condensed imprint."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 92,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Bring the right badge to the trim and lift the crown into a slight masthead overlap.",
+          "sha256": "629292bfd76b1dfa47b49144d58df2c6fbd477a31f3a7640e14eb1e8d3f91b7c"
+        }
+      ]
+    },
+    "againstFollowupTarget": {
+      "anchor": "rings-trim-full.png",
+      "references": [
+        "ref-17"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, compact local edit rings followup",
+        "independent blind visual reviewer, compact local edit rings repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "rings-trim-reframe.png",
+          "reviewed": 2,
+          "wins": 1,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 70,
+            "median": 75.5,
+            "maximum": 81
+          },
+          "pairedStyleDifference": {
+            "minimum": -1,
+            "median": 0,
+            "maximum": 1
+          },
+          "quality": {
+            "minimum": 92,
+            "median": 92,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 91,
+            "median": 91.5,
+            "maximum": 92
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, compact local edit rings followup",
+              "anchorStyle": 71,
+              "style": 70,
+              "quality": 92,
+              "type": 91
+            },
+            {
+              "reviewer": "independent blind visual reviewer, compact local edit rings repeat",
+              "anchorStyle": 80,
+              "style": 81,
+              "quality": 92,
+              "type": 92
+            }
+          ]
+        },
+        {
+          "candidate": "rings-trim-clear-compartments.png",
+          "reviewed": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 68,
+            "median": 68,
+            "maximum": 68
+          },
+          "pairedStyleDifference": {
+            "minimum": -3,
+            "median": -3,
+            "maximum": -3
+          },
+          "quality": {
+            "minimum": 91,
+            "median": 91,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 89,
+            "median": 89,
+            "maximum": 89
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, compact local edit rings followup",
+              "anchorStyle": 71,
+              "style": 68,
+              "quality": 91,
+              "type": 89
+            }
+          ]
+        },
+        {
+          "candidate": "rings-compact-cell-glow.png",
+          "reviewed": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 76,
+            "median": 76,
+            "maximum": 76
+          },
+          "pairedStyleDifference": {
+            "minimum": -4,
+            "median": -4,
+            "maximum": -4
+          },
+          "quality": {
+            "minimum": 93,
+            "median": 93,
+            "maximum": 93
+          },
+          "type": {
+            "minimum": 87,
+            "median": 87,
+            "maximum": 87
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, compact local edit rings repeat",
+              "anchorStyle": 80,
+              "style": 76,
+              "quality": 93,
+              "type": 87
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

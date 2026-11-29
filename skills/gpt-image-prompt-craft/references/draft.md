@@ -69,6 +69,17 @@ Repeat `--without-reference` to remove several optional inputs from the same dra
 node scripts/craft.mjs compile draft.json --target codex --without-reference ink --without-reference paint --out target-only.json
 ```
 
+## Compact prompts for local edits
+
+Use `--compact-edit` with an edit draft when the current image already has the pose, composition and typography you want. The short prompt leads with the width-to-height ratio and includes the brief, `change`, `preserve`, ordered references, and any layout, palette and exclusions. Use a full compile to include the focal read and all seven decisions. Carry any visual direction essential to the compact prompt into `change` or `preserve`. For a prepared insert, describe its position and name the details it should supply in the reference's `use` field.
+
+```shell
+node scripts/craft.mjs compile examples/local-cover-edit.json --target codex --compact-edit
+node scripts/craft.mjs compile examples/local-cover-edit.json --target codex --compact-edit --without-reference sleeve-detail
+```
+
+Set the example's image paths before running GPT Image. If size is the main concern, run `frame` after rendering and measure drift against the target when the proportions agree. When compiling for the Image API with `--fit-canvas`, the prompt uses the fitted ratio and the request carries the fitted pixel size. [Local edit draft](../examples/local-cover-edit.json) · [Trim checks](placement.md#check-the-paper-shape)
+
 ## Keeping a face through a pose edit
 
 Start with the full generated artwork as the first image and sole `target`. State the new face location, scale, gaze and relationship to nearby shapes in `change`. Put the distinguishing facial features that should carry through in `preserve`.

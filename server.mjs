@@ -31,6 +31,7 @@ const staticFiles = {
   '/craft-examples/cover.json': ['skills/gpt-image-prompt-craft/examples/paint-pass.json', 'application/json; charset=utf-8'],
   '/craft-examples/cobalt.json': ['benchmarks/cover-fidelity/drafts/reach-soft-cobalt-edit.json', 'application/json; charset=utf-8'],
   '/craft-examples/profile.json': ['benchmarks/cover-fidelity/drafts/profile-broken-teal-planes.json', 'application/json; charset=utf-8'],
+  '/craft-examples/local-edit.json': ['skills/gpt-image-prompt-craft/examples/local-cover-edit.json', 'application/json; charset=utf-8'],
 };
 const maxBody = 17 * 1024 * 1024;
 

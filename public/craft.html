@@ -28,6 +28,7 @@
             <option value="cover">Manga cover color pass</option>
             <option value="cobalt">Cobalt skirt retouch</option>
             <option value="profile">Profile Runner satin study</option>
+            <option value="local-edit">Local manga cover edit</option>
           </select>
           <button class="button secondary" id="load-example" type="button">Load</button>
         </div>
@@ -100,6 +101,10 @@
       <section class="run-panel craft-output" aria-labelledby="output-title">
         <h2 id="output-title">Prompt output</h2>
         <div class="field"><label for="target">Output format</label><select id="target"><option value="chatgpt">ChatGPT prompt</option><option value="codex">Codex imagegen JSON</option><option value="api">Image API manifest</option></select></div>
+        <div id="compact-edit-options" hidden>
+          <label class="check"><input type="checkbox" id="compact-edit" aria-describedby="compact-edit-hint"> Compact edit prompt</label>
+          <p id="compact-edit-hint" class="hint">Lead with the aspect ratio. Put essential visual directions in the brief, changes, or preserved elements.</p>
+        </div>
         <div id="api-options" class="craft-api" hidden>
           <div class="field"><label for="quality">API quality</label><select id="quality"><option>high</option><option>medium</option><option>low</option><option>auto</option></select></div>
           <label class="check"><input type="checkbox" id="fit-canvas"> Fit nearest supported API size</label>

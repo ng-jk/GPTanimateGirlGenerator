@@ -227,7 +227,18 @@ function fitApiCanvas(canvas) {
   return best;
 }
 
-export function compile(draft, { model = 'gpt-image-2', quality = 'high', withoutReference, fitCanvas = false } = {}) {
+function trimInstruction({ width, height }) {
+  let divisor = width;
+  let remainder = height;
+  while (remainder) {
+    const next = divisor % remainder;
+    divisor = remainder;
+    remainder = next;
+  }
+  return `Return the entire image at ${width / divisor} parts wide by ${height / divisor} parts tall.`;
+}
+
+export function compile(draft, { model = 'gpt-image-2', quality = 'high', withoutReference, fitCanvas = false, compactEdit = false } = {}) {
   const issues = lint(draft);
   if (issues.some(({ level }) => level === 'error')) {
     throw new Error(issues.filter(({ level }) => level === 'error').map(({ path, message }) => path + ': ' + message).join('\n'));
@@ -235,6 +246,7 @@ export function compile(draft, { model = 'gpt-image-2', quality = 'high', withou
   if (!hasText(model) || !['low', 'medium', 'high', 'auto'].includes(quality)) {
     throw new Error('Use a GPT Image model and quality low, medium, high or auto.');
   }
+  if (compactEdit && draft.mode !== 'edit') throw new Error('A compact edit prompt requires an edit draft.');
   const customCanvas = model.startsWith('gpt-image-2');
   if (fitCanvas && !customCanvas) throw new Error('Canvas fitting requires a GPT Image 2 model.');
   const canvas = fitCanvas ? fitApiCanvas(draft.canvas) : draft.canvas;
@@ -247,12 +259,17 @@ export function compile(draft, { model = 'gpt-image-2', quality = 'high', withou
     if (omitted.role === 'target') throw new Error('The edit target is required in every prompt variant.');
   }
   const refs = inputs.filter(({ id }) => !omitIds.has(id)).map((ref, i) => ({ ...ref, index: i + 1 }));
-  const sections = [
-    draft.brief.trim(),
-    'Use a ' + width + ' × ' + height + ' design canvas (width × height).',
-    'Focal read: ' + draft.focal.trim(),
-    ...Object.entries(slots).map(([key, title]) => title + ': ' + draft.decisions[key].trim()),
-  ];
+  const editInstructions = [];
+  if (draft.change?.length) editInstructions.push('Change only these elements:\n' + draft.change.map((entry) => '- ' + entry).join('\n'));
+  if (draft.preserve?.length) editInstructions.push('Preserve these elements:\n' + draft.preserve.map((entry) => '- ' + entry).join('\n'));
+  const sections = compactEdit
+    ? [trimInstruction(canvas), draft.brief.trim(), ...editInstructions]
+    : [
+        draft.brief.trim(),
+        'Use a ' + width + ' × ' + height + ' design canvas (width × height).',
+        'Focal read: ' + draft.focal.trim(),
+        ...Object.entries(slots).map(([key, title]) => title + ': ' + draft.decisions[key].trim()),
+      ];
   if (refs.length) sections.push('Image inputs in attachment order:\n' + refs.map(({ index, role, use }) =>
     'Image ' + index + ' (' + role + '): ' + use.trim()).join('\n'));
   if (draft.layout?.length) {
@@ -268,8 +285,7 @@ export function compile(draft, { model = 'gpt-image-2', quality = 'high', withou
     }).join('\n'));
   }
   if (draft.palette?.length) sections.push('Palette cues: ' + draft.palette.map(({ hex, use }) => hex.toUpperCase() + ' for ' + use).join(', ') + '.');
-  if (draft.change?.length) sections.push('Change only these elements:\n' + draft.change.map((entry) => '- ' + entry).join('\n'));
-  if (draft.preserve?.length) sections.push('Preserve these elements:\n' + draft.preserve.map((entry) => '- ' + entry).join('\n'));
+  if (!compactEdit) sections.push(...editInstructions);
   if (draft.exclude?.length) sections.push('Keep the image free of ' + draft.exclude.join(', ') + '.');
   const prompt = sections.join('\n\n');
   const size = customCanvas ? apiSize(canvas) : 'auto';

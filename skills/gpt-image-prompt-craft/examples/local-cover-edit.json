@@ -1,0 +1,37 @@
+{
+  "mode": "edit",
+  "canvas": { "width": 1060, "height": 1830 },
+  "brief": "Retouch this full-bleed manga cover. Work only on the near sleeve of the existing cobalt uniform.",
+  "focal": "The existing portrait stays dominant while the near sleeve has one restrained reflected light.",
+  "decisions": {
+    "moment": "Keep the current turn of the figure and relaxed hand.",
+    "values": "Keep one dark cobalt mass and a small pale-blue reflected plane.",
+    "light": "End the reflection at the existing elbow fold with a short soft edge.",
+    "space": "Keep every trim contact, the sleeve silhouette, and the overlap between the portrait and masthead.",
+    "color": "Use cobalt and cool slate, retaining the existing red piping and white glove.",
+    "material": "Paint broad satin values inside the original seam with one firm highlight start.",
+    "finish": "Retain the tapered fold ink and all printed editorial elements."
+  },
+  "references": [
+    {
+      "id": "target",
+      "file": "generated-cover.png",
+      "role": "target",
+      "use": "Use this full cover for the figure, existing ink, crop, and all print elements."
+    },
+    {
+      "id": "sleeve-detail",
+      "file": "prepared-sleeve.png",
+      "role": "insert",
+      "use": "Transfer only the short blue reflection into the corresponding place on the near elbow. Use Image 1 for the sleeve outline and all positioning."
+    }
+  ],
+  "change": [
+    "Paint one short cool slate-blue highlight beside the existing near elbow fold. Start firmly at the seam and let the reflection soften into cobalt."
+  ],
+  "preserve": [
+    "Keep the existing sleeve contour, seam, red piping, pale glove, and all artwork outside the reflection.",
+    "Keep the masthead, volume mark, credits, imprint, and every page-edge contact."
+  ],
+  "exclude": ["an inset border", "a continuous cyan glint"]
+}

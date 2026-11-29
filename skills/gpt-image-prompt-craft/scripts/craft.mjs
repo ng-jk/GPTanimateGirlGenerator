@@ -8,7 +8,7 @@ import { compareBlindReviews, evaluate, evaluateBatch } from './review.mjs';
 const usage = `GPT Image Prompt Craft
 
   craft lint DRAFT
-  craft compile DRAFT [--target chatgpt|codex|api] [--without-reference ID]... [--out FILE] [--model ID] [--quality high] [--fit-canvas] [--mask FILE.png]
+  craft compile DRAFT [--target chatgpt|codex|api] [--compact-edit] [--without-reference ID]... [--out FILE] [--model ID] [--quality high] [--fit-canvas] [--mask FILE.png]
   craft layout DRAFT --out FILE.png [--overlay REFERENCE]
   craft plate DRAFT --out FILE.png [--full-size]
   craft board BOARD.json --out FILE.png
@@ -35,6 +35,7 @@ const options = {
   model: { type: 'string' },
   quality: { type: 'string' },
   'without-reference': { type: 'string', multiple: true },
+  'compact-edit': { type: 'boolean' },
   'fit-canvas': { type: 'boolean' },
   'full-size': { type: 'boolean' },
   tolerance: { type: 'string' },
@@ -55,7 +56,7 @@ const options = {
 
 const spec = {
   lint: { paths: 1, options: [] },
-  compile: { paths: 1, options: ['target', 'out', 'model', 'quality', 'without-reference', 'fit-canvas', 'mask'] },
+  compile: { paths: 1, options: ['target', 'out', 'model', 'quality', 'compact-edit', 'without-reference', 'fit-canvas', 'mask'] },
   layout: { paths: 1, options: ['out', 'overlay'], out: true },
   plate: { paths: 1, options: ['out', 'full-size'], out: true },
   board: { paths: 1, options: ['out'], out: true },
@@ -123,6 +124,7 @@ async function main() {
         quality: values.quality,
         withoutReference: values['without-reference'],
         fitCanvas: values['fit-canvas'],
+        compactEdit: values['compact-edit'],
       });
       const base = dirname(resolve(first));
       const attachmentPaths = product.references.map(({ file }) => resolve(base, file));

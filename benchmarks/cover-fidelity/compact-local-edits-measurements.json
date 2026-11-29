@@ -1,0 +1,461 @@
+{
+  "method": "Measure frame proportions relative to the reference and each actual edit input. Compare pixels outside the named local region only when the edit and actual input have aspect ratios within 2 percent.",
+  "lanes": {
+    "reach": {
+      "reference": "ref-13",
+      "anchor": "reach-curved-coarse-hair-masses.png",
+      "sourceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+      "targetSha256": "9b517600afe293d9f3758f4badb7c51ca7501d13ba46c301c97705e6872c0664",
+      "initialFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 940,
+          "height": 1673
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -2.9988,
+        "tolerancePercent": 2,
+        "withinTolerance": false
+      },
+      "crop": [
+        0.249,
+        0.103,
+        0.499,
+        0.321
+      ],
+      "reviewRegions": [
+        {
+          "label": "Crown and broken reflection",
+          "reference": [
+            0.202,
+            0.087,
+            0.561,
+            0.309
+          ],
+          "candidate": [
+            0.15,
+            0.082,
+            0.63,
+            0.324
+          ]
+        },
+        {
+          "label": "Face and ink",
+          "reference": [
+            0.246,
+            0.222,
+            0.482,
+            0.243
+          ],
+          "candidate": [
+            0.202,
+            0.216,
+            0.512,
+            0.266
+          ]
+        },
+        {
+          "label": "Near glove and gold outside edit",
+          "reference": [
+            0,
+            0.431,
+            0.447,
+            0.402
+          ],
+          "candidate": [
+            0,
+            0.447,
+            0.475,
+            0.399
+          ]
+        },
+        {
+          "label": "Title and paper crop",
+          "reference": [
+            0,
+            0,
+            1,
+            0.274
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.274
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "candidate": "reach-trim-full.png",
+          "condition": "full",
+          "attachment": "reach-curved-coarse-hair-masses.png",
+          "sha256": "a00333ef9656c237bcf5d8c2f55683aab3df2bdea62ead1e4a17cb0fd3bbc5ae",
+          "inputSha256": "9b517600afe293d9f3758f4badb7c51ca7501d13ba46c301c97705e6872c0664",
+          "promptCharacters": 2040,
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 938,
+              "height": 1677
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -3.4361,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "targetFrame": {
+            "design": {
+              "width": 940,
+              "height": 1673
+            },
+            "actual": {
+              "width": 938,
+              "height": 1677
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.4508,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "differences": {
+            "sample": {
+              "width": 360,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 37467,
+              "meanChannelDelta": 0.0217,
+              "changedShare": 0.0585
+            },
+            "outside": {
+              "pixels": 192933,
+              "meanChannelDelta": 0.0117,
+              "changedShare": 0.014
+            }
+          }
+        },
+        {
+          "candidate": "reach-trim-compact.png",
+          "condition": "compact",
+          "attachment": "reach-curved-coarse-hair-masses.png",
+          "sha256": "f09f3bca96d21fb3750f2310364ae28a329ca2a240395a7adb6debc8831e8281",
+          "inputSha256": "9b517600afe293d9f3758f4badb7c51ca7501d13ba46c301c97705e6872c0664",
+          "promptCharacters": 1219,
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 940,
+              "height": 1672
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -2.9408,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "targetFrame": {
+            "design": {
+              "width": 940,
+              "height": 1673
+            },
+            "actual": {
+              "width": 940,
+              "height": 1672
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 0.0598,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "differences": {
+            "sample": {
+              "width": 360,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 37467,
+              "meanChannelDelta": 0.02,
+              "changedShare": 0.0437
+            },
+            "outside": {
+              "pixels": 192933,
+              "meanChannelDelta": 0.0091,
+              "changedShare": 0.0051
+            }
+          }
+        }
+      ]
+    },
+    "rings": {
+      "reference": "ref-17",
+      "anchor": "rings-compact-cell-glow.png",
+      "sourceSha256": "e67fbdd649b3ca829b14580a34972cb00696481eacf078932e6ed2423ba4bb6b",
+      "targetSha256": "3b08f13b848e42eba6f15a1a698158bd8083eeede7b4ddc0e2429c992fb9a63b",
+      "initialFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 1053,
+          "height": 1493
+        },
+        "exactPixels": false,
+        "aspectChangePercent": 21.7626,
+        "tolerancePercent": 2,
+        "withinTolerance": false
+      },
+      "crop": [
+        0.445,
+        0.047,
+        0.314,
+        0.2
+      ],
+      "reviewRegions": [
+        {
+          "label": "Pink emblem and title ink",
+          "reference": [
+            0.47,
+            0.02,
+            0.43,
+            0.24
+          ],
+          "candidate": [
+            0.431,
+            0.027,
+            0.38,
+            0.229
+          ]
+        },
+        {
+          "label": "Face and hair below the emblem",
+          "reference": [
+            0.262,
+            0.242,
+            0.659,
+            0.389
+          ],
+          "candidate": [
+            0.26,
+            0.234,
+            0.607,
+            0.401
+          ]
+        },
+        {
+          "label": "Raised gloves and sleeves",
+          "reference": [
+            0.057,
+            0.101,
+            0.943,
+            0.524
+          ],
+          "candidate": [
+            0.055,
+            0.095,
+            0.945,
+            0.545
+          ]
+        },
+        {
+          "label": "Cover hierarchy and edge contacts",
+          "reference": [
+            0,
+            0,
+            1,
+            0.4
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.4
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "candidate": "rings-trim-full.png",
+          "condition": "full",
+          "attachment": "rings-compact-cell-glow.png",
+          "sha256": "c39c0159957441b111eac3c434543036ecc5c9cf9af2381fa3825d9ab6b5c1e0",
+          "inputSha256": "3b08f13b848e42eba6f15a1a698158bd8083eeede7b4ddc0e2429c992fb9a63b",
+          "promptCharacters": 2010,
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 938,
+              "height": 1677
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -3.4361,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "targetFrame": {
+            "design": {
+              "width": 1053,
+              "height": 1493
+            },
+            "actual": {
+              "width": 938,
+              "height": 1677
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -20.6949,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "edgeBands": [],
+          "differences": null
+        },
+        {
+          "candidate": "rings-trim-compact.png",
+          "condition": "compact",
+          "attachment": "rings-compact-cell-glow.png",
+          "sha256": "4c3e8f6cccac276d2640e96af48074db621a0f9fd709db6f5cf55986b04635dd",
+          "inputSha256": "3b08f13b848e42eba6f15a1a698158bd8083eeede7b4ddc0e2429c992fb9a63b",
+          "promptCharacters": 1190,
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 1054,
+              "height": 1493
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 21.8782,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "targetFrame": {
+            "design": {
+              "width": 1053,
+              "height": 1493
+            },
+            "actual": {
+              "width": 1054,
+              "height": 1493
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 0.095,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "differences": {
+            "sample": {
+              "width": 451,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 18447,
+              "meanChannelDelta": 0.0462,
+              "changedShare": 0.2665
+            },
+            "outside": {
+              "pixels": 270193,
+              "meanChannelDelta": 0.01,
+              "changedShare": 0.0158
+            }
+          }
+        },
+        {
+          "candidate": "rings-trim-reframe.png",
+          "condition": "reframe",
+          "attachment": "rings-trim-full.png",
+          "sha256": "629292bfd76b1dfa47b49144d58df2c6fbd477a31f3a7640e14eb1e8d3f91b7c",
+          "inputSha256": "c39c0159957441b111eac3c434543036ecc5c9cf9af2381fa3825d9ab6b5c1e0",
+          "promptCharacters": 647,
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "targetFrame": {
+            "design": {
+              "width": 938,
+              "height": 1677
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 3.4955,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "edgeBands": [],
+          "differences": null
+        },
+        {
+          "candidate": "rings-trim-clear-compartments.png",
+          "condition": "reframe and defined emblem cells",
+          "attachment": "rings-trim-full.png",
+          "sha256": "16dece7c336f45c29f7a523ced3382d05e243a2b4818e3824cf3c4708447ea60",
+          "inputSha256": "c39c0159957441b111eac3c434543036ecc5c9cf9af2381fa3825d9ab6b5c1e0",
+          "promptCharacters": 1019,
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 989,
+              "height": 1591
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 7.3177,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "targetFrame": {
+            "design": {
+              "width": 938,
+              "height": 1677
+            },
+            "actual": {
+              "width": 989,
+              "height": 1591
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 11.1364,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "edgeBands": [],
+          "differences": null
+        }
+      ]
+    }
+  }
+}

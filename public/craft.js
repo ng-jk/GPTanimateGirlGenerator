@@ -54,6 +54,7 @@ function useDraft(value, retainOmission = false) {
   draft = value;
   jsonEdited = false;
   $('mode').value = value.mode ?? '';
+  $('compact-edit-options').hidden = value.mode !== 'edit';
   $('brief').value = value.brief ?? '';
   $('focal').value = value.focal ?? '';
   $('width').value = value.canvas?.width ?? '';
@@ -151,7 +152,10 @@ function correctDraft() {
     useDraft(updated, true);
     compileDraft();
     status.hidden = false;
-    status.textContent = 'Revised ' + slots[correction.slot].toLowerCase() + '. The previous decision is in revision history.';
+    const message = 'Revised ' + slots[correction.slot].toLowerCase() + '.';
+    status.textContent = !$('compact-edit-options').hidden && $('compact-edit').checked
+      ? message + ' Add this direction to the brief or change list to include it in the compact output.'
+      : message + ' The previous decision is in revision history.';
     status.removeAttribute('data-error');
   } catch (error) {
     status.textContent = error.message;
@@ -176,10 +180,12 @@ function compileDraft() {
   }
   try {
     const format = $('target').value;
-    const result = compile(currentDraft(), {
+    const input = currentDraft();
+    const result = compile(input, {
       quality: $('quality').value,
       withoutReference: $('omit').value || undefined,
       fitCanvas: format === 'api' && $('fit-canvas').checked,
+      compactEdit: input.mode === 'edit' && $('compact-edit').checked,
     });
     const paths = result.references.map(({ file }) => file);
     const encoded = {
@@ -227,6 +233,7 @@ form.addEventListener('submit', (event) => {
 });
 form.addEventListener('input', (event) => {
   if (!event.target.name) return;
+  if (event.target.name === 'mode') $('compact-edit-options').hidden = event.target.value !== 'edit';
   if (!jsonEdited) $('draft-json').value = jsonFormat(currentDraft());
   clearOutput();
   announce('Draft changed. Compile again to update the output.');
@@ -309,7 +316,7 @@ $('target').addEventListener('change', () => {
   $('api-options').hidden = $('target').value !== 'api';
   compileDraft();
 });
-for (const id of ['quality', 'fit-canvas', 'omit']) $(id).addEventListener('change', compileDraft);
+for (const id of ['quality', 'fit-canvas', 'omit', 'compact-edit']) $(id).addEventListener('change', compileDraft);
 $('copy').addEventListener('click', async () => {
   try {
     await navigator.clipboard.writeText($('compiled').value);

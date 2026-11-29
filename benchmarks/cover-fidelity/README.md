@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **84.1/100** for style, with a range of **78–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **83.4/100** for style, with a range of **77–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -551,6 +551,14 @@ Steel Warden's board repaint had clearer opaque facets than its text control, wi
 The three Tide passes brought the page to within 0.28% of the source aspect ratio, from an original 5.65% wider at equal height. A follow-up added a compact cyan reflection at the knee bend while holding the tall crop to within 0.34% of the reference. It won 80 to 79 and 80 to 75 against the previous selection, with illustration at 92 and 94 and cover type at 97 and 96. Reviewers still saw simpler knee construction, a missing longer rim reflection and different edge contacts. [Blind comparisons](formed-surface-edits-paired.json)
 
 The revised Tide enters the shortlist at 80, one point below the outgoing cover's archival review despite winning both direct comparisons. The ten-cover average moves from 84.2 to 84.1, with zero passing the strict style gate. The ledger contains 524 cover renders and 698 blind rechecks. [Updated ten-cover selection](reviews.json) · [Trial ledger](trials.json)
+
+## Compiling a shorter prompt for a local edit
+
+The same Reach and Rings drafts each compiled as a full prompt and as a compact edit, with the same attachment, change list and preservation list per cover. The compact format starts with the simplified aspect ratio. In these runs, it came roughly 40% shorter and tracked the input proportions within 0.1% on both covers. Reach changed 0.51% of sampled pixels outside the crown window under the compact prompt and 1.40% under the full prompt. Reach's full prompt led 77 to 75 in blind review, and the starting cover scored 79. The compact Rings edit preserved a wide input. The full prompt brought that cover closer to the source shape and scored 78 to 74 in blind review. [Exact prompts and drafts](compact-local-edits-experiments.json) · [Measurements](compact-local-edits-measurements.json) · [Compact edit format](../../skills/gpt-image-prompt-craft/references/draft.md#compact-prompts-for-local-edits)
+
+The Rings trim-only follow-up returned 954 × 1648, within 0.07% of the source ratio. It split two comparisons with the intermediate render, 70 to 71 and 81 to 80, and beat the old shortlist cover twice, 77 to 72 and 81 to 76. The parallel trim-and-compartment request returned a wider frame and received a manga-cover score below 90 in one review. The trim-only cover enters the shortlist at its median style review of 77. Its right glove and badge still sit inside the trim, its crown stays below the masthead, and its emblem has softer pale boundaries than the source. [Blind comparisons](compact-local-edits-paired.json)
+
+The shortlist now averages 83.4 for style, compared with 84.1 before the replacement. The old Rings archived at 84 and scored 72 and 76 in the two direct comparisons. None of the ten reaches the required 100. The ledger contains 530 full-cover renders and 707 blind rechecks. [Updated ten-cover selection](reviews.json) · [Trial ledger](trials.json)
 
 ## Run the benchmark
 

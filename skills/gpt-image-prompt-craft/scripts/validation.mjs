@@ -130,6 +130,36 @@ test('API canvas fitting requests nearby supported dimensions and keeps prompt f
   assert.match(cli('compile', path, '--target', 'codex', '--fit-canvas').stderr, /requires --target api/);
 });
 
+test('compact editing prioritizes trim and change while retaining attachments and exact print fields', async () => {
+  const draftFile = fileURLToPath(example('local-cover-edit'));
+  const draft = await load(example('local-cover-edit'));
+  const full = compile(draft);
+  const compact = compile(draft, { compactEdit: true });
+  assert.match(full.prompt, /^Retouch.*\n\nUse a 1060 × 1830 design canvas/);
+  assert.match(compact.prompt, /^Return the entire image at 106 parts wide by 183 parts tall\./);
+  assert.ok(compact.prompt.length < full.prompt.length);
+  assert.doesNotMatch(compact.prompt, /Focal read|Drawing and finish|design canvas/);
+  assert.match(compact.prompt, /Paint one short cool slate-blue highlight/);
+  assert.match(compact.prompt, /Keep the masthead, volume mark, credits, imprint, and every page-edge contact/);
+  assert.match(compact.prompt, /Image 2 \(insert\): Transfer only the short blue reflection/);
+  assert.deepEqual(compact.request.files, full.request.files);
+
+  const control = cli('compile', draftFile, '--target', 'codex', '--compact-edit', '--without-reference', 'sleeve-detail');
+  assert.equal(control.status, 0, control.stderr);
+  const payload = JSON.parse(control.stdout);
+  assert.equal(payload.referenced_image_paths.length, 1);
+  assert.match(payload.referenced_image_paths[0], /generated-cover\.png$/);
+  assert.equal(payload.prompt, compact.prompt.replace('\nImage 2 (insert): ' + draft.references[1].use, ''));
+
+  const layout = [{ id: 'imprint', kind: 'text', z: 1, box: [0, .9, .2, .1], description: 'Keep the imprint.', text: 'GATEWARD' }];
+  const fitted = compile({ ...draft, layout }, { fitCanvas: true, compactEdit: true });
+  assert.equal(fitted.request.fields.size, '1056x1824');
+  assert.match(fitted.prompt, /^Return the entire image at 11 parts wide by 19 parts tall\./);
+  assert.match(fitted.prompt, /Render exactly "GATEWARD"/);
+  const generation = await load(example('two-panel'));
+  assert.throws(() => compile(generation, { compactEdit: true }), /requires an edit draft/);
+});
+
 test('edit masks keep the target dimensions and mark exact edit boxes in the API manifest', async (t) => {
   const folder = await directory(t);
   const draftPath = join(folder, 'draft.json');
