@@ -1,0 +1,108 @@
+{
+  "mode": "generate",
+  "canvas": {
+    "width": 1440,
+    "height": 912
+  },
+  "brief": "Paint an original reference sheet for a hand-painted color manga cover. Draw six newly composed material samples arranged exactly like the example board.",
+  "focal": "The fabric, brass, glove and skin paint each have a visibly separate treatment.",
+  "decisions": {
+    "moment": "Six original painted material samples for a shared manga cover style.",
+    "values": "Separate large clear midtones from a few darker occlusion pockets and short reflected lights.",
+    "light": "Use restrained key light, brief colored bounce and varied, physically motivated edge softness.",
+    "space": "Six ordered isolated samples in a three-column, two-row board.",
+    "color": "Navy, muted cobalt, pale periwinkle, turned burgundy, warm gold and ivory. Use clean paper gaps.",
+    "material": "Opaque digital brush planes, irregular edge transitions, limited tapered ink and one or two directional highlights per material.",
+    "finish": "A clean print-quality board of original samples. No text or ornament around the samples."
+  },
+  "layout": [
+    {
+      "id": "sample-1",
+      "kind": "object",
+      "z": 0,
+      "box": [
+        0.018,
+        0.026,
+        0.308,
+        0.445
+      ],
+      "description": "Original dark cobalt twill folding diagonally with separate muted periwinkle, cobalt and dark violet planes. Sparse tapered ink terminates at the crease. Finish with one pronounced edge and a short soft turn."
+    },
+    {
+      "id": "sample-2",
+      "kind": "object",
+      "z": 0,
+      "box": [
+        0.34600000000000003,
+        0.026,
+        0.308,
+        0.445
+      ],
+      "description": "Original rolled cobalt fabric over a rounded padded knee-shaped form. The contact uses a deep navy-blue notch paired with a short cool slate reflection. Thin ink wraps with the bend."
+    },
+    {
+      "id": "sample-3",
+      "kind": "object",
+      "z": 0,
+      "box": [
+        0.674,
+        0.026,
+        0.308,
+        0.445
+      ],
+      "description": "Original crimson welt folded around a patch of navy cloth. Deep red underside over a compact cobalt contact. Gold fastening is small and rounded."
+    },
+    {
+      "id": "sample-4",
+      "kind": "object",
+      "z": 0,
+      "box": [
+        0.018,
+        0.518,
+        0.308,
+        0.445
+      ],
+      "description": "Original small brass epaulet and curved tab, with ochre middle values, a soft charcoal pocket and two imperfect pale reflective facets. Simplify the chatter and avoid decorative filigree."
+    },
+    {
+      "id": "sample-5",
+      "kind": "object",
+      "z": 0,
+      "box": [
+        0.34600000000000003,
+        0.518,
+        0.308,
+        0.445
+      ],
+      "description": "Original ivory glove fingers curling softly over a seam. Build only the gloved form, using blue-gray shadows, short taper at finger seams and one pale broad light."
+    },
+    {
+      "id": "sample-6",
+      "kind": "object",
+      "z": 0,
+      "box": [
+        0.674,
+        0.518,
+        0.308,
+        0.445
+      ],
+      "description": "Original study of a light peach upper shoulder with one short warm-pink cast shadow crossing it from blue fabric. Keep the skin warm cream with color edge and a spare thin ink contact."
+    }
+  ],
+  "references": [
+    {
+      "id": "paint-crops",
+      "role": "finish",
+      "file": "../reference-inputs/shared-material-study-source-board.png",
+      "use": "Use the example tiles in their same order for style of ink edges, highlight scale, color temperatures and use of opaque paint. Create original independent objects and local forms with this visual grammar."
+    }
+  ],
+  "exclude": [
+    "text",
+    "cover type or series marks",
+    "complete characters",
+    "realistic photography",
+    "fine woven noise",
+    "a continuous chrome stripe across every material"
+  ]
+}

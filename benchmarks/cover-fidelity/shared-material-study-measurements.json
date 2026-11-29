@@ -1,0 +1,851 @@
+{
+  "method": "Measure frame, edit drift and color in the planned fabric patches. The measurements for the Leap hair repair also check its preserved skirt.",
+  "preparation": {
+    "sourceBoard": {
+      "file": "shared-material-study-source-board.png",
+      "sha256": "de3ec8b3439594cd1c1cb61eb75d0e5f66ebd7de60fccaf2df5d434e543614c0"
+    },
+    "paintedStudy": {
+      "file": "shared-material-study-original-sheet.png",
+      "sha256": "627dc43cbe7d60f608bf09d9a61ccd2b0fd369b37998920875ec860f732f96c1"
+    }
+  },
+  "lanes": {
+    "tide": {
+      "reference": "ref-07",
+      "sourceSha256": "706f03025ae670fe2115c15a531dac8953ef2c8b2fb3a50080c15e9ddfa677f5",
+      "anchor": "tide-shape-junction-folded-binding.png",
+      "targetSha256": "c158b0217f12823a8351ce0c7b8c3312bb3f8b3de5acbfb467dd5310071389f8",
+      "reviewRegions": [
+        {
+          "label": "Folded welt and knee contact",
+          "reference": [
+            0.463,
+            0.734,
+            0.537,
+            0.266
+          ],
+          "candidate": [
+            0.253,
+            0.741,
+            0.747,
+            0.259
+          ]
+        },
+        {
+          "label": "Cobalt, skin and glove overlap",
+          "reference": [
+            0.011,
+            0.59,
+            0.983,
+            0.372
+          ],
+          "candidate": [
+            0.009,
+            0.566,
+            0.98,
+            0.397
+          ]
+        },
+        {
+          "label": "Brass shoulder and upper cloth",
+          "reference": [
+            0.045,
+            0.3,
+            0.915,
+            0.363
+          ],
+          "candidate": [
+            0.007,
+            0.335,
+            0.984,
+            0.338
+          ]
+        },
+        {
+          "label": "Face, ink and printed hierarchy",
+          "reference": [
+            0.021,
+            0.008,
+            0.977,
+            0.386
+          ],
+          "candidate": [
+            0.01,
+            0,
+            0.99,
+            0.445
+          ]
+        }
+      ],
+      "probes": {
+        "deep blue below binding": [
+          0.346,
+          0.835,
+          0.23,
+          0.11
+        ],
+        "near knee directional light": [
+          0.591,
+          0.866,
+          0.244,
+          0.111
+        ],
+        "red-side fold area": [
+          0.109,
+          0.791,
+          0.229,
+          0.1
+        ]
+      },
+      "sourceRegions": {
+        "deep blue below binding": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.6114,
+          "meanBlueMinusRed": -0.0415,
+          "meanSaturation": 0.3405,
+          "p10": 0.2157,
+          "p50": 0.6706,
+          "p90": 0.8784
+        },
+        "near knee directional light": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.2809,
+          "meanBlueMinusRed": 0.2927,
+          "meanSaturation": 0.6897,
+          "p10": 0.1216,
+          "p50": 0.2039,
+          "p90": 0.6078
+        },
+        "red-side fold area": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.5695,
+          "meanBlueMinusRed": 0.1228,
+          "meanSaturation": 0.4136,
+          "p10": 0.2196,
+          "p50": 0.5412,
+          "p90": 0.8745
+        }
+      },
+      "targetRegions": {
+        "deep blue below binding": {
+          "nearWhiteShare": 0.0019,
+          "meanLuma": 0.3882,
+          "meanBlueMinusRed": 0.4964,
+          "meanSaturation": 0.7369,
+          "p10": 0.2039,
+          "p50": 0.3608,
+          "p90": 0.6314
+        },
+        "near knee directional light": {
+          "nearWhiteShare": 0.0129,
+          "meanLuma": 0.2398,
+          "meanBlueMinusRed": 0.5353,
+          "meanSaturation": 0.8351,
+          "p10": 0.1451,
+          "p50": 0.2196,
+          "p90": 0.3529
+        },
+        "red-side fold area": {
+          "nearWhiteShare": 0.0002,
+          "meanLuma": 0.709,
+          "meanBlueMinusRed": -0.0588,
+          "meanSaturation": 0.3334,
+          "p10": 0.2471,
+          "p50": 0.8863,
+          "p90": 0.8941
+        }
+      },
+      "frames": [
+        {
+          "candidate": "tide-material-study-crops.png",
+          "condition": "crops",
+          "attachment": "tide-shape-junction-folded-binding.png",
+          "sha256": "bfa998de8dc5bbffa6d3514f356e7e92c8ce57e951c9e530c1c684193afe3a68",
+          "inputSha256": "c158b0217f12823a8351ce0c7b8c3312bb3f8b3de5acbfb467dd5310071389f8",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "deep blue below binding": {
+              "nearWhiteShare": 0.0016,
+              "meanLuma": 0.3597,
+              "meanBlueMinusRed": 0.5039,
+              "meanSaturation": 0.7671,
+              "p10": 0.1922,
+              "p50": 0.3216,
+              "p90": 0.5451
+            },
+            "near knee directional light": {
+              "nearWhiteShare": 0.0126,
+              "meanLuma": 0.2503,
+              "meanBlueMinusRed": 0.5678,
+              "meanSaturation": 0.8402,
+              "p10": 0.1647,
+              "p50": 0.2431,
+              "p90": 0.3412
+            },
+            "red-side fold area": {
+              "nearWhiteShare": 0.0003,
+              "meanLuma": 0.7058,
+              "meanBlueMinusRed": -0.0731,
+              "meanSaturation": 0.3334,
+              "p10": 0.2157,
+              "p50": 0.8941,
+              "p90": 0.898
+            }
+          },
+          "editRegions": [
+            [
+              0.139,
+              0.756,
+              0.861,
+              0.244
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 50083,
+              "meanChannelDelta": 0.0258,
+              "changedShare": 0.0935
+            },
+            "outside": {
+              "pixels": 186717,
+              "meanChannelDelta": 0.0162,
+              "changedShare": 0.0419
+            }
+          }
+        },
+        {
+          "candidate": "tide-material-study-repainted.png",
+          "condition": "repainted",
+          "attachment": "tide-shape-junction-folded-binding.png",
+          "sha256": "220aa1504c2aa9c8a4dc1f317adeb30c04efade6efb90560c5691049dfbe7ee8",
+          "inputSha256": "c158b0217f12823a8351ce0c7b8c3312bb3f8b3de5acbfb467dd5310071389f8",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "deep blue below binding": {
+              "nearWhiteShare": 0.0015,
+              "meanLuma": 0.3318,
+              "meanBlueMinusRed": 0.4061,
+              "meanSaturation": 0.7256,
+              "p10": 0.1294,
+              "p50": 0.302,
+              "p90": 0.5216
+            },
+            "near knee directional light": {
+              "nearWhiteShare": 0.0144,
+              "meanLuma": 0.24,
+              "meanBlueMinusRed": 0.5048,
+              "meanSaturation": 0.8145,
+              "p10": 0.1529,
+              "p50": 0.2275,
+              "p90": 0.3373
+            },
+            "red-side fold area": {
+              "nearWhiteShare": 0.0004,
+              "meanLuma": 0.6963,
+              "meanBlueMinusRed": -0.0968,
+              "meanSaturation": 0.3328,
+              "p10": 0.1412,
+              "p50": 0.8941,
+              "p90": 0.898
+            }
+          },
+          "editRegions": [
+            [
+              0.139,
+              0.756,
+              0.861,
+              0.244
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 50083,
+              "meanChannelDelta": 0.033,
+              "changedShare": 0.1422
+            },
+            "outside": {
+              "pixels": 186717,
+              "meanChannelDelta": 0.0148,
+              "changedShare": 0.0383
+            }
+          }
+        },
+        {
+          "candidate": "tide-material-study-short-fold.png",
+          "condition": "reviewer-directed local paint repair",
+          "attachment": "tide-shape-junction-folded-binding.png",
+          "sha256": "47e44533ad4e892f0eeb7425e09e384691a4f06734fbd51f9e5aee28e02576b5",
+          "inputSha256": "c158b0217f12823a8351ce0c7b8c3312bb3f8b3de5acbfb467dd5310071389f8",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 955,
+              "height": 1647
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 0.1048,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 955,
+              "height": 1647
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 0.1656,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "deep blue below binding": {
+              "nearWhiteShare": 0.002,
+              "meanLuma": 0.3336,
+              "meanBlueMinusRed": 0.5265,
+              "meanSaturation": 0.7892,
+              "p10": 0.2039,
+              "p50": 0.2902,
+              "p90": 0.5412
+            },
+            "near knee directional light": {
+              "nearWhiteShare": 0.0129,
+              "meanLuma": 0.254,
+              "meanBlueMinusRed": 0.5732,
+              "meanSaturation": 0.8459,
+              "p10": 0.1608,
+              "p50": 0.2235,
+              "p90": 0.3647
+            },
+            "red-side fold area": {
+              "nearWhiteShare": 0.0003,
+              "meanLuma": 0.7088,
+              "meanBlueMinusRed": -0.0524,
+              "meanSaturation": 0.3321,
+              "p10": 0.2431,
+              "p50": 0.8863,
+              "p90": 0.8941
+            }
+          },
+          "editRegions": [
+            [
+              0.205,
+              0.852,
+              0.795,
+              0.148
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 28025,
+              "meanChannelDelta": 0.0339,
+              "changedShare": 0.1211
+            },
+            "outside": {
+              "pixels": 208775,
+              "meanChannelDelta": 0.009,
+              "changedShare": 0.0064
+            }
+          }
+        }
+      ]
+    },
+    "leap": {
+      "reference": "ref-21",
+      "sourceSha256": "b71ac3d8f7e27d970f4eec1a9a2c67356bfa3f2b062f652eec8ec812a98d96a2",
+      "anchor": "leap-diffuse-blue-elbow-flash.png",
+      "targetSha256": "6deec2110c5d5e6fc1addcb7a5a72c8bc33f25b80e30c8d7bb65551cd74fe24b",
+      "reviewRegions": [
+        {
+          "label": "Main skirt fold and reflection",
+          "reference": [
+            0.127,
+            0.606,
+            0.773,
+            0.393
+          ],
+          "candidate": [
+            0.111,
+            0.616,
+            0.809,
+            0.383
+          ]
+        },
+        {
+          "label": "Red welt and deep fold at hem",
+          "reference": [
+            0.121,
+            0.748,
+            0.793,
+            0.252
+          ],
+          "candidate": [
+            0.103,
+            0.739,
+            0.868,
+            0.261
+          ]
+        },
+        {
+          "label": "Crossed forearm and pale glove",
+          "reference": [
+            0.13,
+            0.284,
+            0.87,
+            0.301
+          ],
+          "candidate": [
+            0.116,
+            0.274,
+            0.884,
+            0.32
+          ]
+        },
+        {
+          "label": "Head, rear arm and title",
+          "reference": [
+            0.008,
+            0.003,
+            0.987,
+            0.449
+          ],
+          "candidate": [
+            0.006,
+            0.006,
+            0.986,
+            0.458
+          ]
+        }
+      ],
+      "probes": {
+        "central fabric patch": [
+          0.358,
+          0.739,
+          0.261,
+          0.159
+        ],
+        "upper right fold break": [
+          0.572,
+          0.662,
+          0.146,
+          0.122
+        ],
+        "lower dark cloth gap": [
+          0.384,
+          0.873,
+          0.228,
+          0.102
+        ]
+      },
+      "sourceRegions": {
+        "central fabric patch": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.1835,
+          "meanBlueMinusRed": 0.2708,
+          "meanSaturation": 0.7124,
+          "p10": 0.1451,
+          "p50": 0.1686,
+          "p90": 0.2588
+        },
+        "upper right fold break": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.2774,
+          "meanBlueMinusRed": 0.2443,
+          "meanSaturation": 0.6543,
+          "p10": 0.1569,
+          "p50": 0.2784,
+          "p90": 0.4784
+        },
+        "lower dark cloth gap": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.1896,
+          "meanBlueMinusRed": 0.1856,
+          "meanSaturation": 0.6633,
+          "p10": 0.1294,
+          "p50": 0.1647,
+          "p90": 0.2588
+        }
+      },
+      "targetRegions": {
+        "central fabric patch": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.2434,
+          "meanBlueMinusRed": 0.4756,
+          "meanSaturation": 0.8179,
+          "p10": 0.1686,
+          "p50": 0.2392,
+          "p90": 0.3373
+        },
+        "upper right fold break": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.1946,
+          "meanBlueMinusRed": 0.1688,
+          "meanSaturation": 0.8191,
+          "p10": 0.1098,
+          "p50": 0.1843,
+          "p90": 0.3059
+        },
+        "lower dark cloth gap": {
+          "nearWhiteShare": 0,
+          "meanLuma": 0.1621,
+          "meanBlueMinusRed": 0.3189,
+          "meanSaturation": 0.8615,
+          "p10": 0.1216,
+          "p50": 0.1686,
+          "p90": 0.1882
+        }
+      },
+      "frames": [
+        {
+          "candidate": "leap-material-study-crops.png",
+          "condition": "crops",
+          "attachment": "leap-diffuse-blue-elbow-flash.png",
+          "sha256": "1b460fe2ab9ae48fae8e7e06c4ebaf7c6777858300f9ad2c01edb057f8bb97e5",
+          "inputSha256": "6deec2110c5d5e6fc1addcb7a5a72c8bc33f25b80e30c8d7bb65551cd74fe24b",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "central fabric patch": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.1786,
+              "meanBlueMinusRed": 0.3399,
+              "meanSaturation": 0.7983,
+              "p10": 0.1176,
+              "p50": 0.149,
+              "p90": 0.302
+            },
+            "upper right fold break": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.2262,
+              "meanBlueMinusRed": 0.1244,
+              "meanSaturation": 0.7598,
+              "p10": 0.0941,
+              "p50": 0.2275,
+              "p90": 0.3765
+            },
+            "lower dark cloth gap": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.1414,
+              "meanBlueMinusRed": 0.2323,
+              "meanSaturation": 0.8028,
+              "p10": 0.102,
+              "p50": 0.1216,
+              "p90": 0.2275
+            }
+          },
+          "editRegions": [
+            [
+              0.225,
+              0.635,
+              0.563,
+              0.35
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 47025,
+              "meanChannelDelta": 0.0531,
+              "changedShare": 0.4248
+            },
+            "outside": {
+              "pixels": 189775,
+              "meanChannelDelta": 0.0145,
+              "changedShare": 0.0383
+            }
+          }
+        },
+        {
+          "candidate": "leap-material-study-repainted.png",
+          "condition": "repainted",
+          "attachment": "leap-diffuse-blue-elbow-flash.png",
+          "sha256": "c8cbc0315e2940de577088d2d4b269afadddde5d2ebfa396d878faf39fed2846",
+          "inputSha256": "6deec2110c5d5e6fc1addcb7a5a72c8bc33f25b80e30c8d7bb65551cd74fe24b",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "central fabric patch": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.1504,
+              "meanBlueMinusRed": 0.2984,
+              "meanSaturation": 0.7976,
+              "p10": 0.1059,
+              "p50": 0.1216,
+              "p90": 0.251
+            },
+            "upper right fold break": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.2039,
+              "meanBlueMinusRed": 0.1579,
+              "meanSaturation": 0.7779,
+              "p10": 0.098,
+              "p50": 0.2039,
+              "p90": 0.3059
+            },
+            "lower dark cloth gap": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.135,
+              "meanBlueMinusRed": 0.2016,
+              "meanSaturation": 0.7783,
+              "p10": 0.1059,
+              "p50": 0.1137,
+              "p90": 0.1922
+            }
+          },
+          "editRegions": [
+            [
+              0.225,
+              0.635,
+              0.563,
+              0.35
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 47025,
+              "meanChannelDelta": 0.0627,
+              "changedShare": 0.4494
+            },
+            "outside": {
+              "pixels": 189775,
+              "meanChannelDelta": 0.0208,
+              "changedShare": 0.0542
+            }
+          }
+        },
+        {
+          "candidate": "leap-material-study-teal-locks.png",
+          "condition": "reviewer-directed local paint repair",
+          "attachment": "leap-material-study-repainted.png",
+          "sha256": "557f7cd2b2234e14b19a6a8f198482a781430075d3442ffb53f0f3414bcf1d5a",
+          "inputSha256": "c8cbc0315e2940de577088d2d4b269afadddde5d2ebfa396d878faf39fed2846",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "central fabric patch": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.1516,
+              "meanBlueMinusRed": 0.3011,
+              "meanSaturation": 0.7945,
+              "p10": 0.1098,
+              "p50": 0.1255,
+              "p90": 0.2471
+            },
+            "upper right fold break": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.2013,
+              "meanBlueMinusRed": 0.1514,
+              "meanSaturation": 0.7865,
+              "p10": 0.0941,
+              "p50": 0.2,
+              "p90": 0.3137
+            },
+            "lower dark cloth gap": {
+              "nearWhiteShare": 0,
+              "meanLuma": 0.1382,
+              "meanBlueMinusRed": 0.2003,
+              "meanSaturation": 0.7757,
+              "p10": 0.1059,
+              "p50": 0.1176,
+              "p90": 0.1922
+            }
+          },
+          "editRegions": [
+            [
+              0.001,
+              0.103,
+              0.548,
+              0.328
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 43044,
+              "meanChannelDelta": 0.0947,
+              "changedShare": 0.4039
+            },
+            "outside": {
+              "pixels": 193756,
+              "meanChannelDelta": 0.0113,
+              "changedShare": 0.0268
+            }
+          }
+        }
+      ]
+    }
+  }
+}

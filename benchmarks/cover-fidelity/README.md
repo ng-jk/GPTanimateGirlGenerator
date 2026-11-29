@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.1/100** for style, with a range of **75–85/100**. Illustration scores range from 90 to 95 and manga-cover type from 92 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.0/100** for style, with a range of **75–85/100**. Illustration scores range from 90 to 94 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -770,6 +770,14 @@ The Épée text control filled the left opening behind the existing pink lock an
 The Profile Runner finish board brought the hair closer to the reference's warm gray and pale cream while retaining the existing book crop. It beat the text edit in both groups and the outgoing cover in all four shared groups. Reviewers rated it 83, 79, 79 and 75 for style. The softened eyelid follow-up tied it in both groups. The board edit stays selected. The front sleeve and hip retain longer shiny blue reflections than the source. All six finished renders held the reference ratio within 0.13%. [Crop, color and drift measurements](archive-informed-edits-measurements.json)
 
 The two replacements enter at 83 and 79 style under the lower-middle selection rule. The ten-cover average falls from 81.4 to 81.1 because the older Épée score came from a different reviewer and was higher than the new recorded score. Zero covers meet 100/100. The ledger contains 658 finished renders and 1,101 blind rechecks. [Ten-cover selection](reviews.json) · [Full ledger](trials.json)
+
+## Testing a painted material study on Tide and Leap
+
+GPT Image generated a six-tile study from reference crops of fabric, brass, glove and skin. Each lane used two full-cover edit requests with identical wording and the same first input. The second input was either the crop board or the generated study. The crop board led on Tide at 79 to 77 and 78 to 77. Leap split at 81 to 79 and 71 to 73 in the same order. This comparison used one render per condition. [Drafts and exact attachment order](shared-material-study-experiments.json) · [Shuffled blind reviews](shared-material-study-paired.json)
+
+Two single-target edits followed the reviews. On Tide, the shorter crease and broken cyan reflection split against the selected cover at 79 to 81 and 82 to 80. Reviewers still saw a broad horizontal blue area where the reference has a diagonal foreground fold. On Leap, grouping the electric-blue hair strands into broad teal locks with pale lavender light won at 83 to 80 and 84 to 82 against the selected cover. Reviewers gave it 92 and 91 for illustration and 98 for cover type in both comparisons. Their remaining concerns included continuous hair sheen and the size and line density of the glove. All six covers held the reference aspect ratio within 0.11%. The Leap hair edit changed 2.68% of sampled pixels outside the planned window. [Blind comparisons](shared-material-study-paired.json) · [Frame and edit measurements](shared-material-study-measurements.json)
+
+The selected Leap records the lower of its two style scores, 83. The outgoing archived score was 84 from an earlier reviewer, so the ten-cover average moves from 81.1 to 81.0 despite both direct wins. The ledger holds 664 finished covers and 1,119 blind rechecks. Zero selected covers meet 100/100. [Ten-cover selection](reviews.json) · [Full ledger](trials.json)
 
 ## Run the benchmark
 

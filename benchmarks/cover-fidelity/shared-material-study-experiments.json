@@ -1,0 +1,185 @@
+{
+  "method": "Generate an original six-tile material study with GPT Image from close-up reference crops. Compare that new painted study against the underlying detail crops as the second input to matched full-cover edit requests. Keep the same first input and written directions. Treat the material study as preparation only. Follow-up edits test the short curved Tide fold and grouped teal Leap hair based on the blind feedback.",
+  "origin": "generated-retouch",
+  "preparation": {
+    "draft": "drafts/shared-material-study-sheet.json",
+    "board": "boards/shared-material-study-source-board.json",
+    "attachment": "shared-material-study-source-board.png",
+    "candidate": "shared-material-study-original-sheet.png",
+    "prompt": "Paint an original reference sheet for a hand-painted color manga cover. Draw six newly composed material samples arranged exactly like the example board.\n\nUse a 1440 × 912 design canvas (width × height).\n\nFocal read: The fabric, brass, glove and skin paint each have a visibly separate treatment.\n\nMoment and subject: Six original painted material samples for a shared manga cover style.\n\nValue structure: Separate large clear midtones from a few darker occlusion pockets and short reflected lights.\n\nLight and falloff: Use restrained key light, brief colored bounce and varied, physically motivated edge softness.\n\nFraming and depth: Six ordered isolated samples in a three-column, two-row board.\n\nColor roles: Navy, muted cobalt, pale periwinkle, turned burgundy, warm gold and ivory. Use clean paper gaps.\n\nSurface behavior: Opaque digital brush planes, irregular edge transitions, limited tapered ink and one or two directional highlights per material.\n\nDrawing and finish: A clean print-quality board of original samples. No text or ornament around the samples.\n\nImage inputs in attachment order:\nImage 1 (finish): Use the example tiles in their same order for style of ink edges, highlight scale, color temperatures and use of opaque paint. Create original independent objects and local forms with this visual grammar.\n\nComposition from back to front. Positions are approximate shares of the full canvas from its upper-left corner.\nsample-1 — left 1.8%, top 2.6%, width 30.8%, height 44.5%. Original dark cobalt twill folding diagonally with separate muted periwinkle, cobalt and dark violet planes. Sparse tapered ink terminates at the crease. Finish with one pronounced edge and a short soft turn.\nsample-2 — left 34.6%, top 2.6%, width 30.8%, height 44.5%. Original rolled cobalt fabric over a rounded padded knee-shaped form. The contact uses a deep navy-blue notch paired with a short cool slate reflection. Thin ink wraps with the bend.\nsample-3 — left 67.4%, top 2.6%, width 30.8%, height 44.5%. Original crimson welt folded around a patch of navy cloth. Deep red underside over a compact cobalt contact. Gold fastening is small and rounded.\nsample-4 — left 1.8%, top 51.8%, width 30.8%, height 44.5%. Original small brass epaulet and curved tab, with ochre middle values, a soft charcoal pocket and two imperfect pale reflective facets. Simplify the chatter and avoid decorative filigree.\nsample-5 — left 34.6%, top 51.8%, width 30.8%, height 44.5%. Original ivory glove fingers curling softly over a seam. Build only the gloved form, using blue-gray shadows, short taper at finger seams and one pale broad light.\nsample-6 — left 67.4%, top 51.8%, width 30.8%, height 44.5%. Original study of a light peach upper shoulder with one short warm-pink cast shadow crossing it from blue fabric. Keep the skin warm cream with color edge and a spare thin ink contact.\n\nKeep the image free of text, cover type or series marks, complete characters, realistic photography, fine woven noise, a continuous chrome stripe across every material."
+  },
+  "lanes": {
+    "tide": {
+      "reference": "ref-07",
+      "anchor": "tide-shape-junction-folded-binding.png",
+      "priorShortlist": "tide-shape-junction-folded-binding.png",
+      "reviewRegions": "regions/tide-material-study.json",
+      "draft": "drafts/tide-material-study.json",
+      "matrix": "drafts/tide-material-study-matrix.json",
+      "editRegions": [
+        [
+          0.139,
+          0.756,
+          0.861,
+          0.244
+        ]
+      ],
+      "probes": {
+        "deep blue below binding": [
+          0.346,
+          0.835,
+          0.23,
+          0.11
+        ],
+        "near knee directional light": [
+          0.591,
+          0.866,
+          0.244,
+          0.111
+        ],
+        "red-side fold area": [
+          0.109,
+          0.791,
+          0.229,
+          0.1
+        ]
+      },
+      "matrixBaseline": "crops",
+      "conditions": [
+        {
+          "candidate": "tide-material-study-crops.png",
+          "condition": "crops",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": []
+          },
+          "attachments": [
+            "tide-shape-junction-folded-binding.png",
+            "shared-material-study-source-board.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRefine the local fold paint on this exact existing original adult Tide cover.\n\nChange only these elements:\n- Refine only the large forward stocking knee and its red folded binding. Keep the shallow long knee exactly where it is. Deepen the short blue fold immediately below the red turn, tipping its visible inner edge diagonally toward the lower left. Wrap it around the original joint and stop before the next seam. Use a narrow midnight-blue contact beneath the dark red underside, one short slate-blue reflection above it and a broader controlled cobalt body.\n- Keep the edge of the folded red band distinct. Replace the flat bright gold on its small clasp with a muted ochre midtone, a tiny near-cream facet and a dark curved pocket where it actually touches red cloth. Follow the blue fold, red welt and small brass examples for paint edges only. Protect the original pale cuff, knee position, raised glove, hair and all other artwork.\n\nPreserve these elements:\n- Keep the same exact adult figure, pose, navy chest, exposed thigh and all outer contours, trim, masthead, credits, badge and imprint. Return the entire tall unbordered 106:183 cover.\n- Return the complete original full-bleed printed cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete original generated cover for the same adult, illustration, type and full sheet. Keep every contour and painted area outside the requested change.\nImage 2 (finish): Use the six study tiles only for the scale of broken value shapes, opaque paint transitions, hue of reflected light and marking of hard contacts on fabrics and brass. Use the first image for exact all anatomy, materials and shapes. Paint inside the regions named below.\n\nKeep the image free of borders, extra lettering, uniform woven texture, repeated bright diagonal ribbons."
+        },
+        {
+          "candidate": "tide-material-study-repainted.png",
+          "condition": "repainted",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": [
+              "material"
+            ]
+          },
+          "attachments": [
+            "tide-shape-junction-folded-binding.png",
+            "shared-material-study-original-sheet.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRefine the local fold paint on this exact existing original adult Tide cover.\n\nChange only these elements:\n- Refine only the large forward stocking knee and its red folded binding. Keep the shallow long knee exactly where it is. Deepen the short blue fold immediately below the red turn, tipping its visible inner edge diagonally toward the lower left. Wrap it around the original joint and stop before the next seam. Use a narrow midnight-blue contact beneath the dark red underside, one short slate-blue reflection above it and a broader controlled cobalt body.\n- Keep the edge of the folded red band distinct. Replace the flat bright gold on its small clasp with a muted ochre midtone, a tiny near-cream facet and a dark curved pocket where it actually touches red cloth. Follow the blue fold, red welt and small brass examples for paint edges only. Protect the original pale cuff, knee position, raised glove, hair and all other artwork.\n\nPreserve these elements:\n- Keep the same exact adult figure, pose, navy chest, exposed thigh and all outer contours, trim, masthead, credits, badge and imprint. Return the entire tall unbordered 106:183 cover.\n- Return the complete original full-bleed printed cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete original generated cover for the same adult, illustration, type and full sheet. Keep every contour and painted area outside the requested change.\nImage 2 (finish): Use the six study tiles only for the scale of broken value shapes, opaque paint transitions, hue of reflected light and marking of hard contacts on fabrics and brass. Use the first image for exact all anatomy, materials and shapes. Paint inside the regions named below.\n\nKeep the image free of borders, extra lettering, uniform woven texture, repeated bright diagonal ribbons."
+        },
+        {
+          "candidate": "tide-material-study-short-fold.png",
+          "condition": "reviewer-directed local paint repair",
+          "draft": "drafts/tide-material-study-short-fold.json",
+          "attachments": [
+            "tide-shape-junction-folded-binding.png"
+          ],
+          "editRegions": [
+            [
+              0.205,
+              0.852,
+              0.795,
+              0.148
+            ]
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nPaint a short curved tuck and a broken cyan reflection on the original Tide foreground stocking.\n\nChange only these elements:\n- Edit the cobalt stocking below the thin red binding at the lower right only. Shorten the long pointed dark crease in the bottom-left part of that blue shape to a short curved navy tuck, with a single firm start and a tapered edge lost quickly into the cobalt. Keep the crease attached to the existing fold. Do not change any red trim, unclothed area, or garment outline.\n- Along the upper-right turn of that same blue stocking, use one shallow uneven muted cyan crest. Keep a break of mid-blue between that crest and a second smaller pale-blue touch near the right edge. Paint both as broad opaque shapes conforming to the bend, with one crisp edge toward the contact and a brief soft edge into cobalt. Preserve the first image everywhere else, including all lettering.\n\nPreserve these elements:\n- Preserve the exact full-bleed 106:183 trim and every printed mark. Return the complete original cover with the named edit.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete original generated cover for the same adult, illustration, type and full sheet. Keep every contour and painted area outside the requested change.\n\nKeep the image free of borders, extra lettering, parallel paint streaks, continuous neon shines, added seams."
+        }
+      ]
+    },
+    "leap": {
+      "reference": "ref-21",
+      "anchor": "leap-diffuse-blue-elbow-flash.png",
+      "priorShortlist": "leap-diffuse-blue-elbow-flash.png",
+      "reviewRegions": "regions/leap-material-study.json",
+      "draft": "drafts/leap-material-study.json",
+      "matrix": "drafts/leap-material-study-matrix.json",
+      "editRegions": [
+        [
+          0.225,
+          0.635,
+          0.563,
+          0.35
+        ]
+      ],
+      "probes": {
+        "central fabric patch": [
+          0.358,
+          0.739,
+          0.261,
+          0.159
+        ],
+        "upper right fold break": [
+          0.572,
+          0.662,
+          0.146,
+          0.122
+        ],
+        "lower dark cloth gap": [
+          0.384,
+          0.873,
+          0.228,
+          0.102
+        ]
+      },
+      "matrixBaseline": "crops",
+      "conditions": [
+        {
+          "candidate": "leap-material-study-crops.png",
+          "condition": "crops",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": []
+          },
+          "attachments": [
+            "leap-diffuse-blue-elbow-flash.png",
+            "shared-material-study-source-board.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRefine the local fold paint on this exact existing original adult Leap cover.\n\nChange only these elements:\n- Refine only the broad central skirt panel bordered by red below the gold belt. Keep the existing silhouette, creases and red welt. Lay one continuous dark cobalt underlying plane. Shape the existing bright blue oval as one uneven slate-blue plane near the upper-right crease, a smaller muted violet reflection near the hem and deep navy in between. Start each light sharply only where it meets a genuine crease, soften its other edge quickly, and retain two short tapered colored ink marks along the existing fold.\n- Preserve the exact original red welt placement and curve. Give it one muted vermilion face and narrow dark wine-red inside turn. Do not add a new fold, blue shine ribbon, sleeve mark or metal part. The original main action, crossed sleeve and angled lower hem remain unchanged.\n\nPreserve these elements:\n- Keep exactly the same adult face and pose, hair, all outer contours, glove and elbow stripe, both legs, credits, publisher mark, badge, overscale masthead and tall 106:183 trim.\n- Return the complete original full-bleed printed cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete original generated cover for the same adult, illustration, type and full sheet. Keep every contour and painted area outside the requested change.\nImage 2 (finish): Use the six study tiles only for the scale of broken value shapes, opaque paint transitions, hue of reflected light and marking of hard contacts on fabrics and brass. Use the first image for exact all anatomy, materials and shapes. Paint inside the regions named below.\n\nKeep the image free of borders, extra lettering, uniform woven texture, repeated bright diagonal ribbons."
+        },
+        {
+          "candidate": "leap-material-study-repainted.png",
+          "condition": "repainted",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": [
+              "material"
+            ]
+          },
+          "attachments": [
+            "leap-diffuse-blue-elbow-flash.png",
+            "shared-material-study-original-sheet.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRefine the local fold paint on this exact existing original adult Leap cover.\n\nChange only these elements:\n- Refine only the broad central skirt panel bordered by red below the gold belt. Keep the existing silhouette, creases and red welt. Lay one continuous dark cobalt underlying plane. Shape the existing bright blue oval as one uneven slate-blue plane near the upper-right crease, a smaller muted violet reflection near the hem and deep navy in between. Start each light sharply only where it meets a genuine crease, soften its other edge quickly, and retain two short tapered colored ink marks along the existing fold.\n- Preserve the exact original red welt placement and curve. Give it one muted vermilion face and narrow dark wine-red inside turn. Do not add a new fold, blue shine ribbon, sleeve mark or metal part. The original main action, crossed sleeve and angled lower hem remain unchanged.\n\nPreserve these elements:\n- Keep exactly the same adult face and pose, hair, all outer contours, glove and elbow stripe, both legs, credits, publisher mark, badge, overscale masthead and tall 106:183 trim.\n- Return the complete original full-bleed printed cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete original generated cover for the same adult, illustration, type and full sheet. Keep every contour and painted area outside the requested change.\nImage 2 (finish): Use the six study tiles only for the scale of broken value shapes, opaque paint transitions, hue of reflected light and marking of hard contacts on fabrics and brass. Use the first image for exact all anatomy, materials and shapes. Paint inside the regions named below.\n\nKeep the image free of borders, extra lettering, uniform woven texture, repeated bright diagonal ribbons."
+        },
+        {
+          "candidate": "leap-material-study-teal-locks.png",
+          "condition": "reviewer-directed local paint repair",
+          "draft": "drafts/leap-material-study-teal-locks.json",
+          "attachments": [
+            "leap-material-study-repainted.png"
+          ],
+          "editRegions": [
+            [
+              0.001,
+              0.103,
+              0.548,
+              0.328
+            ]
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRepaint Leap’s existing blue hair with fewer, broader teal planes and restrained pink-lavender light.\n\nChange only these elements:\n- Repaint only the existing blue hair around the forehead and the two looped masses. Keep exactly the same hair silhouette, actions, bun positions, individual large locks and forehead boundary. Group the fine electric-blue filaments into three or four broad connected dark teal and petrol-blue leaf-shaped planes. Keep one narrow dark ink separation where two large locks actually overlap.\n- Paint a few short muted pearly pink-lavender shape accents along the turning faces of the upper fringe and the nearest loop. Keep their sharp edge at the change of plane and taper the other edge into dark teal. Keep the face, eyebrows, ear, hair outline, full white gaps, black type behind the hair, clothes and the exact placement of every other printed mark and paint area.\n\nPreserve these elements:\n- Preserve the exact full-bleed 106:183 trim and every printed mark. Return the complete original cover with the named edit.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete original generated cover for the same adult, illustration, type and full sheet. Keep every contour and painted area outside the requested change.\n\nKeep the image free of borders, extra lettering, long parallel glossy strands, new hair extensions, new ribbons, glitter."
+        }
+      ]
+    }
+  }
+}
