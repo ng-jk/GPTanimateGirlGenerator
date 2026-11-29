@@ -1,0 +1,168 @@
+{
+  "method": "Use the same original generated target and finish crop to compare a paint correction on one surface with the same correction plus one related surface. The second condition adds one edit instruction. No other prompt lines or attachments change.",
+  "origin": "generated-retouch",
+  "lanes": {
+    "rings": {
+      "reference": "ref-17",
+      "anchor": "rings-portrait-contact-opaque-orb.png",
+      "target": "rings-junction-scope-glove-planes.png",
+      "draft": "drafts/rings-material-continuity.json",
+      "matrix": "drafts/rings-material-continuity-matrix.json",
+      "reviewRegions": "regions/rings-material-continuity.json",
+      "editRegions": {
+        "one": [
+          [
+            0.74,
+            0.297,
+            0.26,
+            0.265
+          ]
+        ],
+        "both": [
+          [
+            0.74,
+            0.297,
+            0.26,
+            0.265
+          ],
+          [
+            0.139,
+            0.045,
+            0.298,
+            0.279
+          ]
+        ]
+      },
+      "crop": {
+        "attachment": "rings-material-continuity-finish.png",
+        "sourceBox": [
+          0,
+          0.035,
+          1,
+          0.515
+        ]
+      },
+      "matrixBaseline": "one",
+      "conditions": [
+        {
+          "candidate": "rings-material-continuity-one.png",
+          "condition": "one",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": []
+          },
+          "attachments": [
+            "rings-junction-scope-glove-planes.png",
+            "rings-material-continuity-finish.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nUnify the cool white glove finish on Rings’ original airborne figure.\n\nChange only these elements:\n- Repaint the lower raised glove at the far right only. Keep its exact silhouette, original finger count, direction, overlap and the cuff. Group the silvery lavender shine into one broad pale off-white palm and one cool powder-blue plane along its underside, similar to the already painted upper-left glove. Give the dark-to-light contact one decisive short edge around the thumb turn and a short softened transition along the rest. Leave two small narrow nail or bend accents where the existing fingertips actually turn. Keep all the fingers legible and separate.\n\nPreserve these elements:\n- Keep the exact original adult pose, white background and type, red cuff color, orb, lower uniform with both buckles, all chains and trim. Preserve the original complete full-bleed 106:183 tall page.\n- Return the complete original cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete original generated cover as the artwork to edit.\nImage 2 (finish): Use this source crop for larger cool-white glove paint and restrained short crease marks. Keep Image 1 for glove silhouette, figure, fingers, letters, orb and every other shape.\n\nKeep the image free of borders, additional writing, decorative repetitive glints."
+        },
+        {
+          "candidate": "rings-material-continuity-both.png",
+          "condition": "both",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": [],
+            "instructions": {
+              "before": [
+                "Repaint the lower raised glove at the far right only. Keep its exact silhouette, original finger count, direction, overlap and the cuff. Group the silvery lavender shine into one broad pale off-white palm and one cool powder-blue plane along its underside, similar to the already painted upper-left glove. Give the dark-to-light contact one decisive short edge around the thumb turn and a short softened transition along the rest. Leave two small narrow nail or bend accents where the existing fingertips actually turn. Keep all the fingers legible and separate."
+              ],
+              "after": [
+                "Repaint the lower raised glove at the far right only. Keep its exact silhouette, original finger count, direction, overlap and the cuff. Group the silvery lavender shine into one broad pale off-white palm and one cool powder-blue plane along its underside, similar to the already painted upper-left glove. Give the dark-to-light contact one decisive short edge around the thumb turn and a short softened transition along the rest. Leave two small narrow nail or bend accents where the existing fingertips actually turn. Keep all the fingers legible and separate.",
+                "In the upper-left glove only, keep its established broad ivory and blue planes. Bring back one delicate tapered blue-gray crease near the base of the thumb and one softer half-crease across the curled finger roots. Both stop before the glove outline and stay quieter than the dark masthead. Use the same powder-blue shadow temperature as on the far glove."
+              ]
+            }
+          },
+          "attachments": [
+            "rings-junction-scope-glove-planes.png",
+            "rings-material-continuity-finish.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nUnify the cool white glove finish on Rings’ original airborne figure.\n\nChange only these elements:\n- Repaint the lower raised glove at the far right only. Keep its exact silhouette, original finger count, direction, overlap and the cuff. Group the silvery lavender shine into one broad pale off-white palm and one cool powder-blue plane along its underside, similar to the already painted upper-left glove. Give the dark-to-light contact one decisive short edge around the thumb turn and a short softened transition along the rest. Leave two small narrow nail or bend accents where the existing fingertips actually turn. Keep all the fingers legible and separate.\n- In the upper-left glove only, keep its established broad ivory and blue planes. Bring back one delicate tapered blue-gray crease near the base of the thumb and one softer half-crease across the curled finger roots. Both stop before the glove outline and stay quieter than the dark masthead. Use the same powder-blue shadow temperature as on the far glove.\n\nPreserve these elements:\n- Keep the exact original adult pose, white background and type, red cuff color, orb, lower uniform with both buckles, all chains and trim. Preserve the original complete full-bleed 106:183 tall page.\n- Return the complete original cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete original generated cover as the artwork to edit.\nImage 2 (finish): Use this source crop for larger cool-white glove paint and restrained short crease marks. Keep Image 1 for glove silhouette, figure, fingers, letters, orb and every other shape.\n\nKeep the image free of borders, additional writing, decorative repetitive glints."
+        }
+      ]
+    },
+    "blade": {
+      "reference": "ref-19",
+      "anchor": "blade-occlusion-crop-backing.png",
+      "target": "blade-occlusion-crop-backing.png",
+      "draft": "drafts/blade-material-continuity.json",
+      "matrix": "drafts/blade-material-continuity-matrix.json",
+      "reviewRegions": "regions/blade-material-continuity.json",
+      "editRegions": {
+        "one": [
+          [
+            0.086,
+            0.314,
+            0.914,
+            0.433
+          ]
+        ],
+        "both": [
+          [
+            0.086,
+            0.314,
+            0.914,
+            0.433
+          ],
+          [
+            0.575,
+            0.635,
+            0.425,
+            0.365
+          ]
+        ]
+      },
+      "crop": {
+        "attachment": "blade-material-continuity-finish.png",
+        "sourceBox": [
+          0.33,
+          0.455,
+          0.67,
+          0.507
+        ]
+      },
+      "matrixBaseline": "one",
+      "conditions": [
+        {
+          "candidate": "blade-material-continuity-one.png",
+          "condition": "one",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": []
+          },
+          "attachments": [
+            "blade-occlusion-crop-backing.png",
+            "blade-material-continuity-finish.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRebalance the pale cutting face and the adjoining lower armor on the original Steel Warden cover.\n\nChange only these elements:\n- Paint the front curved sword face as one broad near-white ivory-steel plane with a thin cool blue reflected shape near the crossing. The outline, curve, tip, width and black spine do not move. Compress the little parallel brush streaks and dark blue gradient into a short irregular slate to ice-blue reflection on the inward face where the straight rear blade passes behind. Leave the cutting edge bright and preserve a narrow dark spine, with one short heavier portion near the crossing and a taper along the outward curve. Keep the existing white opening and rear blade intact.\n\nPreserve these elements:\n- Keep the existing original adult figure, both blade silhouettes, grip, exact white right opening, plate construction and all original type. Preserve the complete full-bleed tall 106:183 cover.\n- Return the complete original cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete original generated cover as the artwork to edit.\nImage 2 (finish): Use this reference only for the broad pale steel planes, small blue-gray accents and dark or soft turns at adjoining metal. Keep the exact wire and shape structure of the complete artwork in Image 1.\n\nKeep the image free of borders, additional writing, decorative repetitive glints."
+        },
+        {
+          "candidate": "blade-material-continuity-both.png",
+          "condition": "both",
+          "changes": {
+            "added": [],
+            "removed": [],
+            "replaced": [],
+            "instructions": {
+              "before": [
+                "Paint the front curved sword face as one broad near-white ivory-steel plane with a thin cool blue reflected shape near the crossing. The outline, curve, tip, width and black spine do not move. Compress the little parallel brush streaks and dark blue gradient into a short irregular slate to ice-blue reflection on the inward face where the straight rear blade passes behind. Leave the cutting edge bright and preserve a narrow dark spine, with one short heavier portion near the crossing and a taper along the outward curve. Keep the existing white opening and rear blade intact."
+              ],
+              "after": [
+                "Paint the front curved sword face as one broad near-white ivory-steel plane with a thin cool blue reflected shape near the crossing. The outline, curve, tip, width and black spine do not move. Compress the little parallel brush streaks and dark blue gradient into a short irregular slate to ice-blue reflection on the inward face where the straight rear blade passes behind. Leave the cutting edge bright and preserve a narrow dark spine, with one short heavier portion near the crossing and a taper along the outward curve. Keep the existing white opening and rear blade intact.",
+                "On the large lower-right silver plate below that same curved sword, hold the exact outline and existing stepped seams. Replace repeated diagonal streaking with one broad pale blue-white field and one shorter wedge of cool slate under the step. End the wedge with a clean angular contact edge and a brief calm transition into silver. Leave the small warm reflection, cyan inset, plate edges and gold bracket where they are."
+              ]
+            }
+          },
+          "attachments": [
+            "blade-occlusion-crop-backing.png",
+            "blade-material-continuity-finish.png"
+          ],
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRebalance the pale cutting face and the adjoining lower armor on the original Steel Warden cover.\n\nChange only these elements:\n- Paint the front curved sword face as one broad near-white ivory-steel plane with a thin cool blue reflected shape near the crossing. The outline, curve, tip, width and black spine do not move. Compress the little parallel brush streaks and dark blue gradient into a short irregular slate to ice-blue reflection on the inward face where the straight rear blade passes behind. Leave the cutting edge bright and preserve a narrow dark spine, with one short heavier portion near the crossing and a taper along the outward curve. Keep the existing white opening and rear blade intact.\n- On the large lower-right silver plate below that same curved sword, hold the exact outline and existing stepped seams. Replace repeated diagonal streaking with one broad pale blue-white field and one shorter wedge of cool slate under the step. End the wedge with a clean angular contact edge and a brief calm transition into silver. Leave the small warm reflection, cyan inset, plate edges and gold bracket where they are.\n\nPreserve these elements:\n- Keep the existing original adult figure, both blade silhouettes, grip, exact white right opening, plate construction and all original type. Preserve the complete full-bleed tall 106:183 cover.\n- Return the complete original cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete original generated cover as the artwork to edit.\nImage 2 (finish): Use this reference only for the broad pale steel planes, small blue-gray accents and dark or soft turns at adjoining metal. Keep the exact wire and shape structure of the complete artwork in Image 1.\n\nKeep the image free of borders, additional writing, decorative repetitive glints."
+        }
+      ]
+    }
+  }
+}

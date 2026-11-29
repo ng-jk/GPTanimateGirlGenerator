@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **82.1/100** for style, with a range of **79–85/100**. Illustration scores range from 90 to 94 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.6/100** for style, with a range of **79–85/100**. Illustration scores range from 90 to 94 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -828,6 +828,16 @@ Rings' cropped reference led the full-cover reference at 83 to 81 and 81 to 80. 
 Steel Warden's crop and full reference split at 81 to 82 and 80 to 79. The full reference produced a clearer rear blade in the first review and changed 7.50% of sampled pixels outside the edit window, compared with 5.13% for the crop. The foreground steel follow-up broke the continuous reflection, earning 79 and 82 for style and 90 and 91 for finish. The selected cover scored 81 and 83 in those groups, with a better white opening around the rear blade. All six covers stayed within 0.07% of the reference aspect ratio. [Blind comparisons](junction-reference-scope-paired.json) · [Frame and drift measurements](junction-reference-scope-measurements.json)
 
 The shortlist average remains 82.1, with zero covers at 100. The ledger contains 690 completed covers and 1,189 blind rechecks. [Ten-cover selection](reviews.json) · [Full ledger](trials.json)
+
+## Matching finishes across neighboring surfaces
+
+The wording matrix compiled one request for a single surface and another with one extra instruction for an adjoining surface. Both retained the same generated edit target, source crop and preservation directions. Rings started from the previous glove study with its blue-white raised palm and thigh buckles. Steel Warden started from the selected cover with the right-side blade opening. Each version had one full render. [Exact prompts and input order](material-continuity-experiments.json)
+
+On Rings, bringing the far glove into the existing blue-white treatment scored 82 and 83 for style, against 77 and 78 for the selected cover. The two-glove version scored 80 and 82. The far-glove version earned 93 and 92 for finish. Reviewers still saw the glossy face, hair and cloth as departures, and one wanted a small defining crease on the far palm. [Blind comparisons](material-continuity-paired.json)
+
+Steel Warden's blade-only repaint scored 79 and 82 for style and 90 and 91 for finish. It beat the selected cover by three style points in both shared reviews. Adding the adjoining lower plate split the style comparison with the blade-only repaint at 80 to 79 and 81 to 82, and received 89 for finish in one review. The rear opening and front cutting edge remain distinct. The lower armor still shows more sheen and panel lines than the source. The blade-only version changed 3.86% of sampled pixels outside the larger shared edit area, compared with 6.54% for the two-surface version. All four full covers held the reference ratio within 0.07%. [Blind comparisons](material-continuity-paired.json) · [Frame and drift measurements](material-continuity-measurements.json)
+
+Rings and Steel Warden enter at their lower style reviews, 82 and 79. The outgoing Steel Warden had an archived 84 from an earlier reviewer, so the recorded ten-cover average moves from 82.1 to 81.6. Zero selected covers reach 100. The ledger contains 694 complete covers and 1,197 blind rechecks. [Ten-cover selection](reviews.json) · [Full ledger](trials.json)
 
 ## Run the benchmark
 

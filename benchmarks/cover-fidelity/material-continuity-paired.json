@@ -1,0 +1,962 @@
+{
+  "rings": {
+    "againstOne": {
+      "anchor": "rings-material-continuity-one.png",
+      "references": [
+        "ref-17"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, material continuity rings methods",
+        "independent blind visual reviewer, material continuity rings repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "rings-material-continuity-both.png",
+          "reviewed": 2,
+          "wins": 0,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 80,
+            "median": 81,
+            "maximum": 82
+          },
+          "pairedStyleDifference": {
+            "minimum": -2,
+            "median": -1.5,
+            "maximum": -1
+          },
+          "quality": {
+            "minimum": 92,
+            "median": 92,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 98,
+            "median": 98,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, material continuity rings methods",
+              "anchorStyle": 82,
+              "style": 80,
+              "quality": 92,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, material continuity rings repeat",
+              "anchorStyle": 83,
+              "style": 82,
+              "quality": 92,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "rings-portrait-contact-opaque-orb.png",
+          "reviewed": 2,
+          "wins": 0,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 77,
+            "median": 77.5,
+            "maximum": 78
+          },
+          "pairedStyleDifference": {
+            "minimum": -5,
+            "median": -5,
+            "maximum": -5
+          },
+          "quality": {
+            "minimum": 90,
+            "median": 90.5,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97.5,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, material continuity rings methods",
+              "anchorStyle": 82,
+              "style": 77,
+              "quality": 90,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, material continuity rings repeat",
+              "anchorStyle": 83,
+              "style": 78,
+              "quality": 91,
+              "type": 98
+            }
+          ]
+        }
+      ]
+    },
+    "againstPrior": {
+      "anchor": "rings-portrait-contact-opaque-orb.png",
+      "references": [
+        "ref-17"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, material continuity rings methods",
+        "independent blind visual reviewer, material continuity rings repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "rings-material-continuity-both.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 80,
+            "median": 81,
+            "maximum": 82
+          },
+          "pairedStyleDifference": {
+            "minimum": 3,
+            "median": 3.5,
+            "maximum": 4
+          },
+          "quality": {
+            "minimum": 92,
+            "median": 92,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 98,
+            "median": 98,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, material continuity rings methods",
+              "anchorStyle": 77,
+              "style": 80,
+              "quality": 92,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, material continuity rings repeat",
+              "anchorStyle": 78,
+              "style": 82,
+              "quality": 92,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "rings-material-continuity-one.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 82,
+            "median": 82.5,
+            "maximum": 83
+          },
+          "pairedStyleDifference": {
+            "minimum": 5,
+            "median": 5,
+            "maximum": 5
+          },
+          "quality": {
+            "minimum": 92,
+            "median": 92.5,
+            "maximum": 93
+          },
+          "type": {
+            "minimum": 98,
+            "median": 98,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, material continuity rings methods",
+              "anchorStyle": 77,
+              "style": 82,
+              "quality": 93,
+              "type": 98
+            },
+            {
+              "reviewer": "independent blind visual reviewer, material continuity rings repeat",
+              "anchorStyle": 78,
+              "style": 83,
+              "quality": 92,
+              "type": 98
+            }
+          ]
+        }
+      ]
+    },
+    "reviews": {
+      "rings-methods": [
+        {
+          "candidate": "rings-material-continuity-both.png",
+          "origin": "generated-retouch",
+          "variant": "material continuity, both",
+          "references": [
+            "ref-17"
+          ],
+          "reviewer": "independent blind visual reviewer, material continuity rings methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Masthead and upper overlap are close, with a wider lower-right gap."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Navy is darker and the facial rim and orb are warmer."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Soft creases and fuller curls differ from sparse source ink."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Glove, leg and button finish is smoother and glossier."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Strong print hierarchy with smaller credits and imprint."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Break waist and skirt gradients into angular navy planes and thin seam accents.",
+          "sha256": "e3ee8b442382cc88fed25a94d78a1fb2e277f82fc1af6771e34b3287363bac78"
+        },
+        {
+          "candidate": "rings-material-continuity-one.png",
+          "origin": "generated-retouch",
+          "variant": "material continuity, one",
+          "references": [
+            "ref-17"
+          ],
+          "reviewer": "independent blind visual reviewer, material continuity rings methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Tilt and upper overlap fit, with an outward sleeve and extra lower-right white."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Better blue-white glove separation, with periwinkle hair and crimson orb."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Sparse palm marks fit, with denser lashes and curls."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Glove planes fit better, while stockings and gold remain glossy."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Title and volume device are close with a smaller imprint."
+            }
+          },
+          "quality": {
+            "score": 93,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Break pink ribbon shine into short pale strokes and tapered strand accents.",
+          "sha256": "43ebde7451d7d97b3a43d517e3261d2ce3af956c07124d90fb0f630b6fe0ef66"
+        },
+        {
+          "candidate": "rings-portrait-contact-opaque-orb.png",
+          "origin": "generated-retouch",
+          "variant": "portrait and trim contacts, opaque pale cells inside orb",
+          "sha256": "6ae7993ac4255d35d43bea8dc94f32c0402d50ed86933b29b9d010390fe3f71b",
+          "references": [
+            "ref-17"
+          ],
+          "reviewer": "independent blind visual reviewer, material continuity rings methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Cover scaffold holds with a stronger kick and larger lower-right gap."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Violet gloves and dark legs reduce source color breaks."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Segmented knuckles and palm detailing are busier."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Glossy glove and stocking gradients are more modeled."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Close volume hierarchy with smaller credits and imprint."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Group the glove lights and shadows, leaving only selected crease marks."
+        }
+      ],
+      "rings-repeat": [
+        {
+          "candidate": "rings-portrait-contact-opaque-orb.png",
+          "origin": "generated-retouch",
+          "variant": "portrait and trim contacts, opaque pale cells inside orb",
+          "sha256": "6ae7993ac4255d35d43bea8dc94f32c0402d50ed86933b29b9d010390fe3f71b",
+          "references": [
+            "ref-17"
+          ],
+          "reviewer": "independent blind visual reviewer, material continuity rings repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Raised palms and masthead fit with more open space and missing buckle cues."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Core colors fit with lavender gloves and warm coral skin."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Repeated palm and finger details are denser."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Luminous glove and burnished hardware are slicker."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Title, badge and credits fit, with an inset small imprint."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Paint both gloves with one light, one broad cool shadow and a few crease lines."
+        },
+        {
+          "candidate": "rings-material-continuity-both.png",
+          "origin": "generated-retouch",
+          "variant": "material continuity, both",
+          "references": [
+            "ref-17"
+          ],
+          "reviewer": "independent blind visual reviewer, material continuity rings repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Buckles strengthen lower rhythm while gaps still open around feet."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Pale gloves recover better cool contrast, with warmer hair and face."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Knuckle and wrist lines are softer than source ink."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Gloves are quieter with polished hair and chest reflections."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Strong hierarchy, with a smaller imprint and longer rule."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Break crown light into asymmetric cyan-white brush marks.",
+          "sha256": "e3ee8b442382cc88fed25a94d78a1fb2e277f82fc1af6771e34b3287363bac78"
+        },
+        {
+          "candidate": "rings-material-continuity-one.png",
+          "origin": "generated-retouch",
+          "variant": "material continuity, one",
+          "references": [
+            "ref-17"
+          ],
+          "reviewer": "independent blind visual reviewer, material continuity rings repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Buckles and raised hands match the graphic positions, with a deeper white wedge."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Pale left palm helps, with redder orb and face rims."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Economical left palm structure, with one missing right crease."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Large glove planes help, with more soft shade transitions on fabric."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Editorial roles match closely with smaller inset imprint."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Harden the blue at the wrist and add one short crease to the right palm.",
+          "sha256": "43ebde7451d7d97b3a43d517e3261d2ce3af956c07124d90fb0f630b6fe0ef66"
+        }
+      ]
+    }
+  },
+  "blade": {
+    "againstOne": {
+      "anchor": "blade-material-continuity-one.png",
+      "references": [
+        "ref-19"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, material continuity blade methods",
+        "independent blind visual reviewer, material continuity blade repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "blade-occlusion-crop-backing.png",
+          "reviewed": 2,
+          "wins": 0,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 76,
+            "median": 77.5,
+            "maximum": 79
+          },
+          "pairedStyleDifference": {
+            "minimum": -3,
+            "median": -3,
+            "maximum": -3
+          },
+          "quality": {
+            "minimum": 87,
+            "median": 88,
+            "maximum": 89
+          },
+          "type": {
+            "minimum": 96,
+            "median": 96.5,
+            "maximum": 97
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, material continuity blade methods",
+              "anchorStyle": 79,
+              "style": 76,
+              "quality": 87,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, material continuity blade repeat",
+              "anchorStyle": 82,
+              "style": 79,
+              "quality": 89,
+              "type": 97
+            }
+          ]
+        },
+        {
+          "candidate": "blade-material-continuity-both.png",
+          "reviewed": 2,
+          "wins": 1,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 80,
+            "median": 80.5,
+            "maximum": 81
+          },
+          "pairedStyleDifference": {
+            "minimum": -1,
+            "median": 0,
+            "maximum": 1
+          },
+          "quality": {
+            "minimum": 89,
+            "median": 89.5,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97,
+            "maximum": 97
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, material continuity blade methods",
+              "anchorStyle": 79,
+              "style": 80,
+              "quality": 89,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, material continuity blade repeat",
+              "anchorStyle": 82,
+              "style": 81,
+              "quality": 90,
+              "type": 97
+            }
+          ]
+        }
+      ]
+    },
+    "againstPrior": {
+      "anchor": "blade-occlusion-crop-backing.png",
+      "references": [
+        "ref-19"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, material continuity blade methods",
+        "independent blind visual reviewer, material continuity blade repeat"
+      ],
+      "comparisons": [
+        {
+          "candidate": "blade-material-continuity-both.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 80,
+            "median": 80.5,
+            "maximum": 81
+          },
+          "pairedStyleDifference": {
+            "minimum": 2,
+            "median": 3,
+            "maximum": 4
+          },
+          "quality": {
+            "minimum": 89,
+            "median": 89.5,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97,
+            "maximum": 97
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, material continuity blade methods",
+              "anchorStyle": 76,
+              "style": 80,
+              "quality": 89,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, material continuity blade repeat",
+              "anchorStyle": 79,
+              "style": 81,
+              "quality": 90,
+              "type": 97
+            }
+          ]
+        },
+        {
+          "candidate": "blade-material-continuity-one.png",
+          "reviewed": 2,
+          "wins": 2,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 79,
+            "median": 80.5,
+            "maximum": 82
+          },
+          "pairedStyleDifference": {
+            "minimum": 3,
+            "median": 3,
+            "maximum": 3
+          },
+          "quality": {
+            "minimum": 90,
+            "median": 90.5,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97,
+            "maximum": 97
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, material continuity blade methods",
+              "anchorStyle": 76,
+              "style": 79,
+              "quality": 90,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, material continuity blade repeat",
+              "anchorStyle": 79,
+              "style": 82,
+              "quality": 91,
+              "type": 97
+            }
+          ]
+        }
+      ]
+    },
+    "reviews": {
+      "blade-methods": [
+        {
+          "candidate": "blade-occlusion-crop-backing.png",
+          "origin": "generated-retouch",
+          "variant": "occlusion contact, cropped backing plane",
+          "sha256": "7af6d54ec26ca45f65accf1e474d58ce1270fb589ebd4e54042315678ca3add4",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, material continuity blade methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Sword and title sweep fit with heavier lower armor and less white."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Long blue steel band makes the field bluer."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Even metal contours and dense facial detail shift ink organization."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Fine brushed texture and repeated armor slashes differ."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Print hierarchy holds with plain rules and tighter tracking."
+            }
+          },
+          "quality": {
+            "score": 87,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Concentrate the blue reflection and leave most of the edge white."
+        },
+        {
+          "candidate": "blade-material-continuity-both.png",
+          "origin": "generated-retouch",
+          "variant": "material continuity, both",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, material continuity blade methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Crossing poses fit, with a heavy lower wedge."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Pale blade restores contrast, but background remains cool and full."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Fine hair and even metal contours are stronger."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Quiet facets help, with an abruptly ending reflection and uniform lower gradient."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Main publication hierarchy is convincing, with a different rule."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Use one tapered directional highlight at the main lower bevel.",
+          "sha256": "e1f92787f6404eeabc1f9fdf0d6747bf7ab4336fa4837236e317f1d0a2075cf2"
+        },
+        {
+          "candidate": "blade-material-continuity-one.png",
+          "origin": "generated-retouch",
+          "variant": "material continuity, one",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, material continuity blade methods",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Sweeping sword offers close geometry with heavier right armor."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "White steel improves, and bright plate flashes compete."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Eye and bevel outlines remain finer and more uniform."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Repeated glints feel like brushed metal, with clean bevel construction."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Strong print order with plainer rules and less tracking."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Keep the small highlight at the step and dim longer diagonal glints.",
+          "sha256": "38ce306cb7708b5d127111c419c45f004200f6049988d87b32bb5097b8522805"
+        }
+      ],
+      "blade-repeat": [
+        {
+          "candidate": "blade-material-continuity-both.png",
+          "origin": "generated-retouch",
+          "variant": "material continuity, both",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, material continuity blade repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Blade arc and credits align with larger face and plate."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Brighter pale blue and pink replace broken slate and white."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Fine strands and even seams add activity."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "White sword is close, but lower plate gradient is uniform."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Strong volume structure with cleaner, less compressed credits."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Place one bounded slate plane beneath the raised plate face.",
+          "sha256": "e1f92787f6404eeabc1f9fdf0d6747bf7ab4336fa4837236e317f1d0a2075cf2"
+        },
+        {
+          "candidate": "blade-occlusion-crop-backing.png",
+          "origin": "generated-retouch",
+          "variant": "occlusion contact, cropped backing plane",
+          "sha256": "7af6d54ec26ca45f65accf1e474d58ce1270fb589ebd4e54042315678ca3add4",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, material continuity blade repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Crossing reads with larger plate and less open right."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Full-length ice-blue darkens the cutting face."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Continued fine hair and repeated ink breaks cost economy."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Continuous grain and slashes appear too polished."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Title and issue device fit with smaller footer detail."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Restore a white cutting edge and localize the blue brushing."
+        },
+        {
+          "candidate": "blade-material-continuity-one.png",
+          "origin": "generated-retouch",
+          "variant": "material continuity, one",
+          "references": [
+            "ref-19"
+          ],
+          "reviewer": "independent blind visual reviewer, material continuity blade repeat",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Strong thumbnail hierarchy, with more lower armor mass."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "White steel against navy is close, with more chroma elsewhere."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Thin bevel contours and fragmented hair add fine marks."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Localized cool reflection and selective flashes separate the metals."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Volume print is coherent with a finer footer."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish and integration in the full cover."
+          },
+          "type": {
+            "score": 97,
+            "evidence": "Blind visual assessment of recognition as a printed manga volume."
+          },
+          "nextCorrection": "Consolidate lower armor reflections into a pale plane and one cool angular shadow.",
+          "sha256": "38ce306cb7708b5d127111c419c45f004200f6049988d87b32bb5097b8522805"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,761 @@
+{
+  "method": "Measure full-cover aspect, local paint, and drift against the actual edit target. Report changes outside each edit and outside the shared union of both surfaces.",
+  "lanes": {
+    "rings": {
+      "reference": "ref-17",
+      "sourceSha256": "e67fbdd649b3ca829b14580a34972cb00696481eacf078932e6ed2423ba4bb6b",
+      "anchor": "rings-portrait-contact-opaque-orb.png",
+      "anchorSha256": "6ae7993ac4255d35d43bea8dc94f32c0402d50ed86933b29b9d010390fe3f71b",
+      "target": "rings-junction-scope-glove-planes.png",
+      "targetSha256": "5f5110fdd84d0428e904ae76b1ab2d1ce1de476548110479b0a3ba9b587ffff4",
+      "reviewRegions": [
+        {
+          "label": "Far glove at right edge",
+          "reference": [
+            0.811,
+            0.342,
+            0.189,
+            0.229
+          ],
+          "candidate": [
+            0.742,
+            0.282,
+            0.258,
+            0.252
+          ]
+        },
+        {
+          "label": "Raised left glove and masthead",
+          "reference": [
+            0.105,
+            0.019,
+            0.389,
+            0.315
+          ],
+          "candidate": [
+            0.105,
+            0.031,
+            0.366,
+            0.319
+          ]
+        },
+        {
+          "label": "Crown, orb and palette",
+          "reference": [
+            0.195,
+            0.04,
+            0.685,
+            0.49
+          ],
+          "candidate": [
+            0.219,
+            0.029,
+            0.622,
+            0.504
+          ]
+        },
+        {
+          "label": "Leg overlap and credits",
+          "reference": [
+            0,
+            0.632,
+            1,
+            0.368
+          ],
+          "candidate": [
+            0,
+            0.64,
+            1,
+            0.36
+          ]
+        }
+      ],
+      "sourceRegions": {
+        "Far glove at right edge": {
+          "nearWhiteShare": 0.334,
+          "meanLuma": 0.7033,
+          "meanBlueMinusRed": 0.113,
+          "meanSaturation": 0.246,
+          "p10": 0.3255,
+          "p50": 0.6941,
+          "p90": 1
+        },
+        "Raised left glove and masthead": {
+          "nearWhiteShare": 0.4183,
+          "meanLuma": 0.6414,
+          "meanBlueMinusRed": 0.0582,
+          "meanSaturation": 0.1287,
+          "p10": 0,
+          "p50": 0.8,
+          "p90": 1
+        },
+        "Crown, orb and palette": {
+          "nearWhiteShare": 0.2184,
+          "meanLuma": 0.6466,
+          "meanBlueMinusRed": 0.0572,
+          "meanSaturation": 0.2378,
+          "p10": 0.1569,
+          "p50": 0.7294,
+          "p90": 1
+        },
+        "Leg overlap and credits": {
+          "nearWhiteShare": 0.2201,
+          "meanLuma": 0.4677,
+          "meanBlueMinusRed": 0.0089,
+          "meanSaturation": 0.2556,
+          "p10": 0.1569,
+          "p50": 0.3098,
+          "p90": 1
+        }
+      },
+      "targetRegions": {
+        "Far glove at right edge": {
+          "nearWhiteShare": 0.3785,
+          "meanLuma": 0.7047,
+          "meanBlueMinusRed": 0.0788,
+          "meanSaturation": 0.2327,
+          "p10": 0.2431,
+          "p50": 0.7804,
+          "p90": 0.9961
+        },
+        "Raised left glove and masthead": {
+          "nearWhiteShare": 0.2845,
+          "meanLuma": 0.6263,
+          "meanBlueMinusRed": 0.0856,
+          "meanSaturation": 0.2278,
+          "p10": 0.0275,
+          "p50": 0.7176,
+          "p90": 0.9961
+        },
+        "Crown, orb and palette": {
+          "nearWhiteShare": 0.2045,
+          "meanLuma": 0.601,
+          "meanBlueMinusRed": 0.0483,
+          "meanSaturation": 0.2956,
+          "p10": 0.0863,
+          "p50": 0.6314,
+          "p90": 0.9922
+        },
+        "Leg overlap and credits": {
+          "nearWhiteShare": 0.3623,
+          "meanLuma": 0.5185,
+          "meanBlueMinusRed": 0.0219,
+          "meanSaturation": 0.2591,
+          "p10": 0.1451,
+          "p50": 0.2941,
+          "p90": 0.9961
+        }
+      },
+      "crop": {
+        "attachment": "rings-material-continuity-finish.png",
+        "sourceBox": [
+          0,
+          0.035,
+          1,
+          0.515
+        ],
+        "sha256": "c556662861f36dabc7f31e7dcf2dc89dabd4ff6c6a7f985ee29a4a15fbed6e25"
+      },
+      "frames": [
+        {
+          "candidate": "rings-material-continuity-one.png",
+          "condition": "one",
+          "attachments": [
+            "rings-junction-scope-glove-planes.png",
+            "rings-material-continuity-finish.png"
+          ],
+          "sha256": "43ebde7451d7d97b3a43d517e3261d2ce3af956c07124d90fb0f630b6fe0ef66",
+          "inputSha256": "5f5110fdd84d0428e904ae76b1ab2d1ce1de476548110479b0a3ba9b587ffff4",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "Far glove at right edge": {
+              "nearWhiteShare": 0.3609,
+              "meanLuma": 0.7261,
+              "meanBlueMinusRed": 0.0642,
+              "meanSaturation": 0.2244,
+              "p10": 0.2471,
+              "p50": 0.8863,
+              "p90": 0.9961
+            },
+            "Raised left glove and masthead": {
+              "nearWhiteShare": 0.2889,
+              "meanLuma": 0.6296,
+              "meanBlueMinusRed": 0.0873,
+              "meanSaturation": 0.2276,
+              "p10": 0.0235,
+              "p50": 0.7137,
+              "p90": 0.9961
+            },
+            "Crown, orb and palette": {
+              "nearWhiteShare": 0.2061,
+              "meanLuma": 0.6024,
+              "meanBlueMinusRed": 0.0512,
+              "meanSaturation": 0.2934,
+              "p10": 0.0863,
+              "p50": 0.6314,
+              "p90": 0.9961
+            },
+            "Leg overlap and credits": {
+              "nearWhiteShare": 0.3627,
+              "meanLuma": 0.5213,
+              "meanBlueMinusRed": 0.02,
+              "meanSaturation": 0.2562,
+              "p10": 0.149,
+              "p50": 0.302,
+              "p90": 0.9961
+            }
+          },
+          "editRegions": [
+            [
+              0.74,
+              0.297,
+              0.26,
+              0.265
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 16490,
+              "meanChannelDelta": 0.0303,
+              "changedShare": 0.1479
+            },
+            "outside": {
+              "pixels": 220310,
+              "meanChannelDelta": 0.0099,
+              "changedShare": 0.0138
+            },
+            "outsideCommonWindows": {
+              "pixels": 200330,
+              "meanChannelDelta": 0.0093,
+              "changedShare": 0.0114
+            }
+          }
+        },
+        {
+          "candidate": "rings-material-continuity-both.png",
+          "condition": "both",
+          "attachments": [
+            "rings-junction-scope-glove-planes.png",
+            "rings-material-continuity-finish.png"
+          ],
+          "sha256": "e3ee8b442382cc88fed25a94d78a1fb2e277f82fc1af6771e34b3287363bac78",
+          "inputSha256": "5f5110fdd84d0428e904ae76b1ab2d1ce1de476548110479b0a3ba9b587ffff4",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "Far glove at right edge": {
+              "nearWhiteShare": 0.4224,
+              "meanLuma": 0.7271,
+              "meanBlueMinusRed": 0.0699,
+              "meanSaturation": 0.2242,
+              "p10": 0.2471,
+              "p50": 0.8627,
+              "p90": 0.9961
+            },
+            "Raised left glove and masthead": {
+              "nearWhiteShare": 0.3455,
+              "meanLuma": 0.6304,
+              "meanBlueMinusRed": 0.0946,
+              "meanSaturation": 0.2404,
+              "p10": 0.0196,
+              "p50": 0.7255,
+              "p90": 0.9961
+            },
+            "Crown, orb and palette": {
+              "nearWhiteShare": 0.2262,
+              "meanLuma": 0.605,
+              "meanBlueMinusRed": 0.0562,
+              "meanSaturation": 0.2969,
+              "p10": 0.0863,
+              "p50": 0.6431,
+              "p90": 0.9922
+            },
+            "Leg overlap and credits": {
+              "nearWhiteShare": 0.3619,
+              "meanLuma": 0.5221,
+              "meanBlueMinusRed": 0.0175,
+              "meanSaturation": 0.2533,
+              "p10": 0.1529,
+              "p50": 0.3059,
+              "p90": 0.9961
+            }
+          },
+          "editRegions": [
+            [
+              0.74,
+              0.297,
+              0.26,
+              0.265
+            ],
+            [
+              0.139,
+              0.045,
+              0.298,
+              0.279
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 36470,
+              "meanChannelDelta": 0.03,
+              "changedShare": 0.1233
+            },
+            "outside": {
+              "pixels": 200330,
+              "meanChannelDelta": 0.0122,
+              "changedShare": 0.0173
+            },
+            "outsideCommonWindows": {
+              "pixels": 200330,
+              "meanChannelDelta": 0.0122,
+              "changedShare": 0.0173
+            }
+          }
+        }
+      ]
+    },
+    "blade": {
+      "reference": "ref-19",
+      "sourceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+      "anchor": "blade-occlusion-crop-backing.png",
+      "anchorSha256": "7af6d54ec26ca45f65accf1e474d58ce1270fb589ebd4e54042315678ca3add4",
+      "target": "blade-occlusion-crop-backing.png",
+      "targetSha256": "7af6d54ec26ca45f65accf1e474d58ce1270fb589ebd4e54042315678ca3add4",
+      "reviewRegions": [
+        {
+          "label": "Curved steel and crossing",
+          "reference": [
+            0.116,
+            0.419,
+            0.884,
+            0.353
+          ],
+          "candidate": [
+            0.107,
+            0.383,
+            0.893,
+            0.409
+          ]
+        },
+        {
+          "label": "Lower plate value divisions",
+          "reference": [
+            0.527,
+            0.595,
+            0.473,
+            0.405
+          ],
+          "candidate": [
+            0.584,
+            0.598,
+            0.416,
+            0.402
+          ]
+        },
+        {
+          "label": "Rear blade and white opening",
+          "reference": [
+            0.465,
+            0.311,
+            0.535,
+            0.369
+          ],
+          "candidate": [
+            0.493,
+            0.339,
+            0.507,
+            0.374
+          ]
+        },
+        {
+          "label": "Preserved face and masthead",
+          "reference": [
+            0,
+            0,
+            1,
+            0.455
+          ],
+          "candidate": [
+            0,
+            0,
+            1,
+            0.459
+          ]
+        }
+      ],
+      "sourceRegions": {
+        "Curved steel and crossing": {
+          "nearWhiteShare": 0.2113,
+          "meanLuma": 0.6191,
+          "meanBlueMinusRed": 0.0311,
+          "meanSaturation": 0.2896,
+          "p10": 0.1725,
+          "p50": 0.6706,
+          "p90": 1
+        },
+        "Lower plate value divisions": {
+          "nearWhiteShare": 0.2908,
+          "meanLuma": 0.7122,
+          "meanBlueMinusRed": 0.0823,
+          "meanSaturation": 0.2232,
+          "p10": 0.3137,
+          "p50": 0.7412,
+          "p90": 1
+        },
+        "Rear blade and white opening": {
+          "nearWhiteShare": 0.2091,
+          "meanLuma": 0.6192,
+          "meanBlueMinusRed": 0.047,
+          "meanSaturation": 0.2715,
+          "p10": 0.1686,
+          "p50": 0.6863,
+          "p90": 1
+        },
+        "Preserved face and masthead": {
+          "nearWhiteShare": 0.1772,
+          "meanLuma": 0.5762,
+          "meanBlueMinusRed": -0.0432,
+          "meanSaturation": 0.3009,
+          "p10": 0.098,
+          "p50": 0.6392,
+          "p90": 1
+        }
+      },
+      "targetRegions": {
+        "Curved steel and crossing": {
+          "nearWhiteShare": 0.1254,
+          "meanLuma": 0.6323,
+          "meanBlueMinusRed": 0.1313,
+          "meanSaturation": 0.3536,
+          "p10": 0.2118,
+          "p50": 0.7333,
+          "p90": 0.9647
+        },
+        "Lower plate value divisions": {
+          "nearWhiteShare": 0.0656,
+          "meanLuma": 0.7679,
+          "meanBlueMinusRed": 0.2298,
+          "meanSaturation": 0.2657,
+          "p10": 0.651,
+          "p50": 0.7922,
+          "p90": 0.9216
+        },
+        "Rear blade and white opening": {
+          "nearWhiteShare": 0.1274,
+          "meanLuma": 0.625,
+          "meanBlueMinusRed": 0.1376,
+          "meanSaturation": 0.3634,
+          "p10": 0.2275,
+          "p50": 0.7333,
+          "p90": 0.9686
+        },
+        "Preserved face and masthead": {
+          "nearWhiteShare": 0.1025,
+          "meanLuma": 0.5835,
+          "meanBlueMinusRed": -0.0107,
+          "meanSaturation": 0.3471,
+          "p10": 0.1294,
+          "p50": 0.6549,
+          "p90": 0.9569
+        }
+      },
+      "crop": {
+        "attachment": "blade-material-continuity-finish.png",
+        "sourceBox": [
+          0.33,
+          0.455,
+          0.67,
+          0.507
+        ],
+        "sha256": "8582ab330b975474410155693e02b44ea6cadeb08fb059f79e333894f93eeb01"
+      },
+      "frames": [
+        {
+          "candidate": "blade-material-continuity-one.png",
+          "condition": "one",
+          "attachments": [
+            "blade-occlusion-crop-backing.png",
+            "blade-material-continuity-finish.png"
+          ],
+          "sha256": "38ce306cb7708b5d127111c419c45f004200f6049988d87b32bb5097b8522805",
+          "inputSha256": "7af6d54ec26ca45f65accf1e474d58ce1270fb589ebd4e54042315678ca3add4",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "Curved steel and crossing": {
+              "nearWhiteShare": 0.162,
+              "meanLuma": 0.6548,
+              "meanBlueMinusRed": 0.1029,
+              "meanSaturation": 0.3215,
+              "p10": 0.2157,
+              "p50": 0.7647,
+              "p90": 0.9765
+            },
+            "Lower plate value divisions": {
+              "nearWhiteShare": 0.0895,
+              "meanLuma": 0.7937,
+              "meanBlueMinusRed": 0.1865,
+              "meanSaturation": 0.2168,
+              "p10": 0.6667,
+              "p50": 0.8157,
+              "p90": 0.9451
+            },
+            "Rear blade and white opening": {
+              "nearWhiteShare": 0.133,
+              "meanLuma": 0.6386,
+              "meanBlueMinusRed": 0.1155,
+              "meanSaturation": 0.3417,
+              "p10": 0.2314,
+              "p50": 0.7529,
+              "p90": 0.9686
+            },
+            "Preserved face and masthead": {
+              "nearWhiteShare": 0.1074,
+              "meanLuma": 0.5861,
+              "meanBlueMinusRed": -0.011,
+              "meanSaturation": 0.3473,
+              "p10": 0.1333,
+              "p50": 0.6549,
+              "p90": 0.9608
+            }
+          },
+          "editRegions": [
+            [
+              0.086,
+              0.314,
+              0.914,
+              0.433
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 94581,
+              "meanChannelDelta": 0.0435,
+              "changedShare": 0.1881
+            },
+            "outside": {
+              "pixels": 142219,
+              "meanChannelDelta": 0.0184,
+              "changedShare": 0.0479
+            },
+            "outsideCommonWindows": {
+              "pixels": 116781,
+              "meanChannelDelta": 0.0163,
+              "changedShare": 0.0386
+            }
+          }
+        },
+        {
+          "candidate": "blade-material-continuity-both.png",
+          "condition": "both",
+          "attachments": [
+            "blade-occlusion-crop-backing.png",
+            "blade-material-continuity-finish.png"
+          ],
+          "sha256": "e1f92787f6404eeabc1f9fdf0d6747bf7ab4336fa4837236e317f1d0a2075cf2",
+          "inputSha256": "7af6d54ec26ca45f65accf1e474d58ce1270fb589ebd4e54042315678ca3add4",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "inputFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "Curved steel and crossing": {
+              "nearWhiteShare": 0.1333,
+              "meanLuma": 0.6524,
+              "meanBlueMinusRed": 0.1121,
+              "meanSaturation": 0.3302,
+              "p10": 0.2118,
+              "p50": 0.7725,
+              "p90": 0.9686
+            },
+            "Lower plate value divisions": {
+              "nearWhiteShare": 0.0436,
+              "meanLuma": 0.8002,
+              "meanBlueMinusRed": 0.1913,
+              "meanSaturation": 0.2199,
+              "p10": 0.6745,
+              "p50": 0.8431,
+              "p90": 0.9059
+            },
+            "Rear blade and white opening": {
+              "nearWhiteShare": 0.1133,
+              "meanLuma": 0.6367,
+              "meanBlueMinusRed": 0.1241,
+              "meanSaturation": 0.3531,
+              "p10": 0.2235,
+              "p50": 0.7569,
+              "p90": 0.9647
+            },
+            "Preserved face and masthead": {
+              "nearWhiteShare": 0.1053,
+              "meanLuma": 0.586,
+              "meanBlueMinusRed": -0.0128,
+              "meanSaturation": 0.3525,
+              "p10": 0.1333,
+              "p50": 0.6588,
+              "p90": 0.9608
+            }
+          },
+          "editRegions": [
+            [
+              0.086,
+              0.314,
+              0.914,
+              0.433
+            ],
+            [
+              0.575,
+              0.635,
+              0.425,
+              0.365
+            ]
+          ],
+          "differences": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 120019,
+              "meanChannelDelta": 0.0442,
+              "changedShare": 0.2189
+            },
+            "outside": {
+              "pixels": 116781,
+              "meanChannelDelta": 0.0202,
+              "changedShare": 0.0654
+            },
+            "outsideCommonWindows": {
+              "pixels": 116781,
+              "meanChannelDelta": 0.0202,
+              "changedShare": 0.0654
+            }
+          }
+        }
+      ]
+    }
+  }
+}
