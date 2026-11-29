@@ -1,0 +1,1224 @@
+{
+  "method": "Record full-frame geometry and color statistics in named windows. When source and target proportions each match within 2%, sample outside-window changes against the generated target and nearby strong edges versus the original style reference. These diagnostics do not rate style.",
+  "lanes": {
+    "profile": {
+      "reference": "ref-15",
+      "sourceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+      "anchor": "profile-fresh-paint-board.png",
+      "targetSha256": "ee7525223a64d83db5ba6b4ea9ba0b5e7af24ea40d2c147acf43f3da347027a3",
+      "priorShortlist": "profile-wide-finish-reframe.png",
+      "priorSha256": "e6380b26bb00c5f0beaf63595ce99572682f780f35125fed0d7d9673882e2853",
+      "attachmentHashes": {
+        "profile-fresh-paint-board.png": "ee7525223a64d83db5ba6b4ea9ba0b5e7af24ea40d2c147acf43f3da347027a3",
+        "profile-figure-edge-studies.png": "87c2c992ea1b4369663969777262ac61ab348e8d7989c32a6ee151f5cb43c757",
+        "profile-figure-value-studies.png": "2ee7932a6aed24f97522e23a84ee95626d1d3c21cbe61ffdee22bf29dbac872c"
+      },
+      "editRegions": {
+        "shoulderAndSleeve": [
+          0.18,
+          0.24,
+          0.43,
+          0.57
+        ],
+        "glove": [
+          0.18,
+          0.733,
+          0.286,
+          0.267
+        ],
+        "hip": [
+          0.35,
+          0.58,
+          0.355,
+          0.403
+        ]
+      },
+      "reviewRegions": [
+        {
+          "label": "Broken shoulder stripe",
+          "reference": [
+            0.32,
+            0.236,
+            0.305,
+            0.266
+          ],
+          "candidate": [
+            0.32,
+            0.236,
+            0.305,
+            0.266
+          ]
+        },
+        {
+          "label": "Sleeve stripe and elbow",
+          "reference": [
+            0.25,
+            0.414,
+            0.254,
+            0.334
+          ],
+          "candidate": [
+            0.25,
+            0.414,
+            0.254,
+            0.334
+          ]
+        },
+        {
+          "label": "Near cuff and glove",
+          "reference": [
+            0.275,
+            0.72,
+            0.228,
+            0.275
+          ],
+          "candidate": [
+            0.275,
+            0.72,
+            0.228,
+            0.275
+          ]
+        },
+        {
+          "label": "Navy hip planes",
+          "reference": [
+            0.385,
+            0.604,
+            0.31,
+            0.345
+          ],
+          "candidate": [
+            0.385,
+            0.604,
+            0.31,
+            0.345
+          ]
+        }
+      ],
+      "sourcePatches": {
+        "shoulderAndSleeve": {
+          "meanLuma": 0.4664,
+          "meanSaturation": 0.4598,
+          "meanBlueMinusRed": 0.115,
+          "strongEdgeShare": 0.0551
+        },
+        "glove": {
+          "meanLuma": 0.4346,
+          "meanSaturation": 0.5076,
+          "meanBlueMinusRed": 0.1255,
+          "strongEdgeShare": 0.022
+        },
+        "hip": {
+          "meanLuma": 0.4016,
+          "meanSaturation": 0.5668,
+          "meanBlueMinusRed": 0.1703,
+          "strongEdgeShare": 0.0228
+        }
+      },
+      "targetPatches": {
+        "shoulderAndSleeve": {
+          "meanLuma": 0.4955,
+          "meanSaturation": 0.4524,
+          "meanBlueMinusRed": 0.1436,
+          "strongEdgeShare": 0.0619
+        },
+        "glove": {
+          "meanLuma": 0.3776,
+          "meanSaturation": 0.5909,
+          "meanBlueMinusRed": 0.1644,
+          "strongEdgeShare": 0.0232
+        },
+        "hip": {
+          "meanLuma": 0.3813,
+          "meanSaturation": 0.6243,
+          "meanBlueMinusRed": 0.1998,
+          "strongEdgeShare": 0.0157
+        }
+      },
+      "frames": [
+        {
+          "candidate": "profile-material-plain.png",
+          "condition": "plain",
+          "input": "profile-fresh-paint-board.png",
+          "sha256": "ecf78a64609496520c03a8d6f2e89077d36846b9671c0bec6c53ac5b06b02e47",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "targetFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "shoulderAndSleeve": {
+              "meanLuma": 0.4674,
+              "meanSaturation": 0.4382,
+              "meanBlueMinusRed": 0.1022,
+              "strongEdgeShare": 0.0516
+            },
+            "glove": {
+              "meanLuma": 0.3691,
+              "meanSaturation": 0.568,
+              "meanBlueMinusRed": 0.1327,
+              "strongEdgeShare": 0.0217
+            },
+            "hip": {
+              "meanLuma": 0.346,
+              "meanSaturation": 0.612,
+              "meanBlueMinusRed": 0.1537,
+              "strongEdgeShare": 0.0125
+            }
+          },
+          "differences": {
+            "fromTarget": {
+              "sample": {
+                "width": 370,
+                "height": 640,
+                "channelThreshold": 24
+              },
+              "edit": {
+                "pixels": 86455,
+                "meanChannelDelta": 0.0549,
+                "changedShare": 0.2657
+              },
+              "outsideEdit": {
+                "pixels": 150345,
+                "meanChannelDelta": 0.0161,
+                "changedShare": 0.0586
+              }
+            },
+            "sourceStrongEdges": [
+              {
+                "label": "Broken shoulder stripe",
+                "sample": {
+                  "width": 371,
+                  "height": 640,
+                  "lumaThreshold": 0.16,
+                  "tolerancePixels": 2
+                },
+                "reference": {
+                  "edgePixels": 2650,
+                  "matched": 1553,
+                  "matchShare": 0.586
+                },
+                "output": {
+                  "edgePixels": 2862,
+                  "matched": 1524,
+                  "matchShare": 0.5325
+                }
+              },
+              {
+                "label": "Sleeve stripe and elbow",
+                "sample": {
+                  "width": 371,
+                  "height": 640,
+                  "lumaThreshold": 0.16,
+                  "tolerancePixels": 2
+                },
+                "reference": {
+                  "edgePixels": 2654,
+                  "matched": 977,
+                  "matchShare": 0.3681
+                },
+                "output": {
+                  "edgePixels": 2046,
+                  "matched": 941,
+                  "matchShare": 0.4599
+                }
+              },
+              {
+                "label": "Near cuff and glove",
+                "sample": {
+                  "width": 371,
+                  "height": 640,
+                  "lumaThreshold": 0.16,
+                  "tolerancePixels": 2
+                },
+                "reference": {
+                  "edgePixels": 1882,
+                  "matched": 656,
+                  "matchShare": 0.3486
+                },
+                "output": {
+                  "edgePixels": 1166,
+                  "matched": 640,
+                  "matchShare": 0.5489
+                }
+              },
+              {
+                "label": "Navy hip planes",
+                "sample": {
+                  "width": 371,
+                  "height": 640,
+                  "lumaThreshold": 0.16,
+                  "tolerancePixels": 2
+                },
+                "reference": {
+                  "edgePixels": 1498,
+                  "matched": 563,
+                  "matchShare": 0.3758
+                },
+                "output": {
+                  "edgePixels": 736,
+                  "matched": 591,
+                  "matchShare": 0.803
+                }
+              }
+            ]
+          }
+        },
+        {
+          "candidate": "profile-material-ink.png",
+          "condition": "ink",
+          "input": "profile-fresh-paint-board.png",
+          "sha256": "ac1f92f7729b21bdd28ed403b7b00092eec1033142d705ab813f299536cfd0b4",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "targetFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "shoulderAndSleeve": {
+              "meanLuma": 0.4672,
+              "meanSaturation": 0.3681,
+              "meanBlueMinusRed": 0.083,
+              "strongEdgeShare": 0.0572
+            },
+            "glove": {
+              "meanLuma": 0.3675,
+              "meanSaturation": 0.4759,
+              "meanBlueMinusRed": 0.1044,
+              "strongEdgeShare": 0.0218
+            },
+            "hip": {
+              "meanLuma": 0.3435,
+              "meanSaturation": 0.4927,
+              "meanBlueMinusRed": 0.1131,
+              "strongEdgeShare": 0.0127
+            }
+          },
+          "differences": {
+            "fromTarget": {
+              "sample": {
+                "width": 370,
+                "height": 640,
+                "channelThreshold": 24
+              },
+              "edit": {
+                "pixels": 86455,
+                "meanChannelDelta": 0.0574,
+                "changedShare": 0.3151
+              },
+              "outsideEdit": {
+                "pixels": 150345,
+                "meanChannelDelta": 0.0175,
+                "changedShare": 0.0635
+              }
+            },
+            "sourceStrongEdges": [
+              {
+                "label": "Broken shoulder stripe",
+                "sample": {
+                  "width": 371,
+                  "height": 640,
+                  "lumaThreshold": 0.16,
+                  "tolerancePixels": 2
+                },
+                "reference": {
+                  "edgePixels": 2650,
+                  "matched": 1709,
+                  "matchShare": 0.6449
+                },
+                "output": {
+                  "edgePixels": 3352,
+                  "matched": 1660,
+                  "matchShare": 0.4952
+                }
+              },
+              {
+                "label": "Sleeve stripe and elbow",
+                "sample": {
+                  "width": 371,
+                  "height": 640,
+                  "lumaThreshold": 0.16,
+                  "tolerancePixels": 2
+                },
+                "reference": {
+                  "edgePixels": 2654,
+                  "matched": 1080,
+                  "matchShare": 0.4069
+                },
+                "output": {
+                  "edgePixels": 2383,
+                  "matched": 991,
+                  "matchShare": 0.4159
+                }
+              },
+              {
+                "label": "Near cuff and glove",
+                "sample": {
+                  "width": 371,
+                  "height": 640,
+                  "lumaThreshold": 0.16,
+                  "tolerancePixels": 2
+                },
+                "reference": {
+                  "edgePixels": 1882,
+                  "matched": 676,
+                  "matchShare": 0.3592
+                },
+                "output": {
+                  "edgePixels": 1230,
+                  "matched": 679,
+                  "matchShare": 0.552
+                }
+              },
+              {
+                "label": "Navy hip planes",
+                "sample": {
+                  "width": 371,
+                  "height": 640,
+                  "lumaThreshold": 0.16,
+                  "tolerancePixels": 2
+                },
+                "reference": {
+                  "edgePixels": 1498,
+                  "matched": 536,
+                  "matchShare": 0.3578
+                },
+                "output": {
+                  "edgePixels": 761,
+                  "matched": 586,
+                  "matchShare": 0.77
+                }
+              }
+            ]
+          }
+        },
+        {
+          "candidate": "profile-material-paint.png",
+          "condition": "paint",
+          "input": "profile-fresh-paint-board.png",
+          "sha256": "964d90819167c60e970464d0bb896320db8d8bc54fd47c0ff06758100b9d90b9",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "targetFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "shoulderAndSleeve": {
+              "meanLuma": 0.4783,
+              "meanSaturation": 0.4271,
+              "meanBlueMinusRed": 0.1083,
+              "strongEdgeShare": 0.0542
+            },
+            "glove": {
+              "meanLuma": 0.3689,
+              "meanSaturation": 0.573,
+              "meanBlueMinusRed": 0.1432,
+              "strongEdgeShare": 0.0205
+            },
+            "hip": {
+              "meanLuma": 0.3478,
+              "meanSaturation": 0.6126,
+              "meanBlueMinusRed": 0.1575,
+              "strongEdgeShare": 0.0123
+            }
+          },
+          "differences": {
+            "fromTarget": {
+              "sample": {
+                "width": 370,
+                "height": 640,
+                "channelThreshold": 24
+              },
+              "edit": {
+                "pixels": 86455,
+                "meanChannelDelta": 0.055,
+                "changedShare": 0.2333
+              },
+              "outsideEdit": {
+                "pixels": 150345,
+                "meanChannelDelta": 0.0164,
+                "changedShare": 0.0579
+              }
+            },
+            "sourceStrongEdges": [
+              {
+                "label": "Broken shoulder stripe",
+                "sample": {
+                  "width": 371,
+                  "height": 640,
+                  "lumaThreshold": 0.16,
+                  "tolerancePixels": 2
+                },
+                "reference": {
+                  "edgePixels": 2650,
+                  "matched": 1570,
+                  "matchShare": 0.5925
+                },
+                "output": {
+                  "edgePixels": 3110,
+                  "matched": 1552,
+                  "matchShare": 0.499
+                }
+              },
+              {
+                "label": "Sleeve stripe and elbow",
+                "sample": {
+                  "width": 371,
+                  "height": 640,
+                  "lumaThreshold": 0.16,
+                  "tolerancePixels": 2
+                },
+                "reference": {
+                  "edgePixels": 2654,
+                  "matched": 1035,
+                  "matchShare": 0.39
+                },
+                "output": {
+                  "edgePixels": 2285,
+                  "matched": 963,
+                  "matchShare": 0.4214
+                }
+              },
+              {
+                "label": "Near cuff and glove",
+                "sample": {
+                  "width": 371,
+                  "height": 640,
+                  "lumaThreshold": 0.16,
+                  "tolerancePixels": 2
+                },
+                "reference": {
+                  "edgePixels": 1882,
+                  "matched": 653,
+                  "matchShare": 0.347
+                },
+                "output": {
+                  "edgePixels": 1126,
+                  "matched": 621,
+                  "matchShare": 0.5515
+                }
+              },
+              {
+                "label": "Navy hip planes",
+                "sample": {
+                  "width": 371,
+                  "height": 640,
+                  "lumaThreshold": 0.16,
+                  "tolerancePixels": 2
+                },
+                "reference": {
+                  "edgePixels": 1498,
+                  "matched": 536,
+                  "matchShare": 0.3578
+                },
+                "output": {
+                  "edgePixels": 738,
+                  "matched": 578,
+                  "matchShare": 0.7832
+                }
+              }
+            ]
+          }
+        },
+        {
+          "candidate": "profile-material-both.png",
+          "condition": "both",
+          "input": "profile-fresh-paint-board.png",
+          "sha256": "b7e19ec27545fab50d97b9d2e7bcaec4f167ee8adff6084ae12be4eedcb9c992",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "targetFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "edgeBands": [],
+          "patches": {
+            "shoulderAndSleeve": {
+              "meanLuma": 0.4805,
+              "meanSaturation": 0.4058,
+              "meanBlueMinusRed": 0.1058,
+              "strongEdgeShare": 0.0565
+            },
+            "glove": {
+              "meanLuma": 0.3812,
+              "meanSaturation": 0.5228,
+              "meanBlueMinusRed": 0.1316,
+              "strongEdgeShare": 0.0218
+            },
+            "hip": {
+              "meanLuma": 0.3589,
+              "meanSaturation": 0.5557,
+              "meanBlueMinusRed": 0.1554,
+              "strongEdgeShare": 0.0121
+            }
+          },
+          "differences": {
+            "fromTarget": {
+              "sample": {
+                "width": 370,
+                "height": 640,
+                "channelThreshold": 24
+              },
+              "edit": {
+                "pixels": 86455,
+                "meanChannelDelta": 0.0466,
+                "changedShare": 0.1822
+              },
+              "outsideEdit": {
+                "pixels": 150345,
+                "meanChannelDelta": 0.0144,
+                "changedShare": 0.0392
+              }
+            },
+            "sourceStrongEdges": [
+              {
+                "label": "Broken shoulder stripe",
+                "sample": {
+                  "width": 371,
+                  "height": 640,
+                  "lumaThreshold": 0.16,
+                  "tolerancePixels": 2
+                },
+                "reference": {
+                  "edgePixels": 2650,
+                  "matched": 1715,
+                  "matchShare": 0.6472
+                },
+                "output": {
+                  "edgePixels": 3323,
+                  "matched": 1655,
+                  "matchShare": 0.498
+                }
+              },
+              {
+                "label": "Sleeve stripe and elbow",
+                "sample": {
+                  "width": 371,
+                  "height": 640,
+                  "lumaThreshold": 0.16,
+                  "tolerancePixels": 2
+                },
+                "reference": {
+                  "edgePixels": 2654,
+                  "matched": 1002,
+                  "matchShare": 0.3775
+                },
+                "output": {
+                  "edgePixels": 2410,
+                  "matched": 950,
+                  "matchShare": 0.3942
+                }
+              },
+              {
+                "label": "Near cuff and glove",
+                "sample": {
+                  "width": 371,
+                  "height": 640,
+                  "lumaThreshold": 0.16,
+                  "tolerancePixels": 2
+                },
+                "reference": {
+                  "edgePixels": 1882,
+                  "matched": 633,
+                  "matchShare": 0.3363
+                },
+                "output": {
+                  "edgePixels": 1122,
+                  "matched": 603,
+                  "matchShare": 0.5374
+                }
+              },
+              {
+                "label": "Navy hip planes",
+                "sample": {
+                  "width": 371,
+                  "height": 640,
+                  "lumaThreshold": 0.16,
+                  "tolerancePixels": 2
+                },
+                "reference": {
+                  "edgePixels": 1498,
+                  "matched": 561,
+                  "matchShare": 0.3745
+                },
+                "output": {
+                  "edgePixels": 720,
+                  "matched": 580,
+                  "matchShare": 0.8056
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "throne": {
+      "reference": "ref-14",
+      "sourceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+      "anchor": "throne-figure-fresh.png",
+      "targetSha256": "cf6561ab2de7d06f310448cafee5bd7fca81cddfcc6333e54d7657b74ffa7310",
+      "priorShortlist": "throne-print-ivory-stack.png",
+      "priorSha256": "f6f20b15bdecb1098dca4b4ba67a0aecdb4b2d815eaf036f99ebdfe14fbe9b32",
+      "attachmentHashes": {
+        "throne-figure-fresh.png": "cf6561ab2de7d06f310448cafee5bd7fca81cddfcc6333e54d7657b74ffa7310",
+        "throne-figure-edge-studies.png": "3e48a13646cb6a1f12c17e3f68300ae46ff15a60ae9ecadefc202225b1c9928a",
+        "throne-figure-value-studies.png": "7fb8aa51957244d3515dbbba4e9b7e5d09c189c090e596412f3cd6f4f6fcd804",
+        "throne-material-both.png": "59d91fe66f544ccf89807aa4ecfc3a76de3674c70edde509f86d2145d944128a"
+      },
+      "editRegions": {
+        "leftCape": [
+          0,
+          0.36,
+          0.39,
+          0.313
+        ],
+        "rightCape": [
+          0.609,
+          0.36,
+          0.391,
+          0.313
+        ],
+        "glovesAndLeg": [
+          0.028,
+          0.61,
+          0.954,
+          0.34
+        ]
+      },
+      "reviewRegions": [
+        {
+          "label": "Left cape red bands",
+          "reference": [
+            0,
+            0.377,
+            0.344,
+            0.244
+          ],
+          "candidate": [
+            0,
+            0.377,
+            0.344,
+            0.244
+          ]
+        },
+        {
+          "label": "Right cape and shadow",
+          "reference": [
+            0.648,
+            0.38,
+            0.352,
+            0.223
+          ],
+          "candidate": [
+            0.648,
+            0.38,
+            0.352,
+            0.223
+          ]
+        },
+        {
+          "label": "Raised knee and leg",
+          "reference": [
+            0.25,
+            0.59,
+            0.697,
+            0.32
+          ],
+          "candidate": [
+            0.25,
+            0.59,
+            0.697,
+            0.32
+          ]
+        },
+        {
+          "label": "Cool glove planes",
+          "reference": [
+            0.708,
+            0.589,
+            0.292,
+            0.193
+          ],
+          "candidate": [
+            0.708,
+            0.589,
+            0.292,
+            0.193
+          ]
+        }
+      ],
+      "sourcePatches": {
+        "leftCape": {
+          "meanLuma": 0.3779,
+          "meanSaturation": 0.5577,
+          "meanBlueMinusRed": -0.2114,
+          "strongEdgeShare": 0.023
+        },
+        "rightCape": {
+          "meanLuma": 0.366,
+          "meanSaturation": 0.5751,
+          "meanBlueMinusRed": -0.2377,
+          "strongEdgeShare": 0.02
+        },
+        "glovesAndLeg": {
+          "meanLuma": 0.3684,
+          "meanSaturation": 0.3252,
+          "meanBlueMinusRed": 0.0806,
+          "strongEdgeShare": 0.0403
+        }
+      },
+      "targetPatches": {
+        "leftCape": {
+          "meanLuma": 0.3446,
+          "meanSaturation": 0.4793,
+          "meanBlueMinusRed": -0.15,
+          "strongEdgeShare": 0.0566
+        },
+        "rightCape": {
+          "meanLuma": 0.3339,
+          "meanSaturation": 0.5041,
+          "meanBlueMinusRed": -0.1656,
+          "strongEdgeShare": 0.0462
+        },
+        "glovesAndLeg": {
+          "meanLuma": 0.3123,
+          "meanSaturation": 0.3035,
+          "meanBlueMinusRed": 0.0513,
+          "strongEdgeShare": 0.0534
+        }
+      },
+      "frames": [
+        {
+          "candidate": "throne-material-plain.png",
+          "condition": "plain",
+          "input": "throne-figure-fresh.png",
+          "sha256": "086e0c00f7b6e993690782ba351a9a078c4e7c0cd27f376b3acb9f60a55be3ff",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 938,
+              "height": 1677
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -3.4361,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "targetFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 938,
+              "height": 1677
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -3.3774,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "edgeBands": [],
+          "patches": {
+            "leftCape": {
+              "meanLuma": 0.304,
+              "meanSaturation": 0.5859,
+              "meanBlueMinusRed": -0.171,
+              "strongEdgeShare": 0.044
+            },
+            "rightCape": {
+              "meanLuma": 0.284,
+              "meanSaturation": 0.6083,
+              "meanBlueMinusRed": -0.1825,
+              "strongEdgeShare": 0.0369
+            },
+            "glovesAndLeg": {
+              "meanLuma": 0.274,
+              "meanSaturation": 0.408,
+              "meanBlueMinusRed": 0.056,
+              "strongEdgeShare": 0.0439
+            }
+          },
+          "differences": null
+        },
+        {
+          "candidate": "throne-material-ink.png",
+          "condition": "ink",
+          "input": "throne-figure-fresh.png",
+          "sha256": "1e812687e266ed87fb539bf363c6119c7c67371f9981b0cd738304177a32273f",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 938,
+              "height": 1677
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -3.4361,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "targetFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 938,
+              "height": 1677
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -3.3774,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "edgeBands": [],
+          "patches": {
+            "leftCape": {
+              "meanLuma": 0.3028,
+              "meanSaturation": 0.5752,
+              "meanBlueMinusRed": -0.1595,
+              "strongEdgeShare": 0.0452
+            },
+            "rightCape": {
+              "meanLuma": 0.2802,
+              "meanSaturation": 0.5941,
+              "meanBlueMinusRed": -0.1646,
+              "strongEdgeShare": 0.0373
+            },
+            "glovesAndLeg": {
+              "meanLuma": 0.2776,
+              "meanSaturation": 0.3912,
+              "meanBlueMinusRed": 0.0552,
+              "strongEdgeShare": 0.0444
+            }
+          },
+          "differences": null
+        },
+        {
+          "candidate": "throne-material-paint.png",
+          "condition": "paint",
+          "input": "throne-figure-fresh.png",
+          "sha256": "8f0b3ebc962a57badbc2b827ac94b6ca7026e8c2d9d4113951c964ebe5e98a32",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 938,
+              "height": 1677
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -3.4361,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "targetFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 938,
+              "height": 1677
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -3.3774,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "edgeBands": [],
+          "patches": {
+            "leftCape": {
+              "meanLuma": 0.3083,
+              "meanSaturation": 0.5807,
+              "meanBlueMinusRed": -0.1634,
+              "strongEdgeShare": 0.0437
+            },
+            "rightCape": {
+              "meanLuma": 0.2903,
+              "meanSaturation": 0.6034,
+              "meanBlueMinusRed": -0.1762,
+              "strongEdgeShare": 0.0364
+            },
+            "glovesAndLeg": {
+              "meanLuma": 0.2801,
+              "meanSaturation": 0.405,
+              "meanBlueMinusRed": 0.0686,
+              "strongEdgeShare": 0.0415
+            }
+          },
+          "differences": null
+        },
+        {
+          "candidate": "throne-material-both.png",
+          "condition": "both",
+          "input": "throne-figure-fresh.png",
+          "sha256": "59d91fe66f544ccf89807aa4ecfc3a76de3674c70edde509f86d2145d944128a",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 938,
+              "height": 1677
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -3.4361,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "targetFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 938,
+              "height": 1677
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -3.3774,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "edgeBands": [],
+          "patches": {
+            "leftCape": {
+              "meanLuma": 0.2981,
+              "meanSaturation": 0.5858,
+              "meanBlueMinusRed": -0.1674,
+              "strongEdgeShare": 0.0453
+            },
+            "rightCape": {
+              "meanLuma": 0.2847,
+              "meanSaturation": 0.6009,
+              "meanBlueMinusRed": -0.1711,
+              "strongEdgeShare": 0.0398
+            },
+            "glovesAndLeg": {
+              "meanLuma": 0.2784,
+              "meanSaturation": 0.3872,
+              "meanBlueMinusRed": 0.0507,
+              "strongEdgeShare": 0.0458
+            }
+          },
+          "differences": null
+        },
+        {
+          "candidate": "throne-knee-frame-text.png",
+          "condition": "knee and trim with text only",
+          "input": "throne-material-both.png",
+          "sha256": "b7313de745faf427c577921512e532fa1e9139225a645d8a4ac43c83de8df0bc",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "targetFrame": {
+            "design": {
+              "width": 938,
+              "height": 1677
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 3.4955,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "edgeBands": [],
+          "patches": {
+            "leftTrim": {
+              "meanLuma": 0.5506,
+              "meanSaturation": 0.3766,
+              "meanBlueMinusRed": -0.0387,
+              "strongEdgeShare": 0.1308
+            },
+            "rightTrim": {
+              "meanLuma": 0.5947,
+              "meanSaturation": 0.3696,
+              "meanBlueMinusRed": -0.1252,
+              "strongEdgeShare": 0.1477
+            },
+            "knees": {
+              "meanLuma": 0.2096,
+              "meanSaturation": 0.4327,
+              "meanBlueMinusRed": 0.0436,
+              "strongEdgeShare": 0.019
+            }
+          },
+          "differences": null
+        },
+        {
+          "candidate": "throne-knee-frame-reference.png",
+          "condition": "knee and trim with generated frame reference",
+          "input": "throne-material-both.png",
+          "sha256": "6ff85a34750d2591905a5ecc244d81ea2c12e8d5b7c12d60fc96fe016443e946",
+          "sourceFrame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "targetFrame": {
+            "design": {
+              "width": 938,
+              "height": 1677
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": 3.4955,
+            "tolerancePercent": 2,
+            "withinTolerance": false
+          },
+          "edgeBands": [],
+          "patches": {
+            "leftTrim": {
+              "meanLuma": 0.605,
+              "meanSaturation": 0.3361,
+              "meanBlueMinusRed": -0.1278,
+              "strongEdgeShare": 0.1863
+            },
+            "rightTrim": {
+              "meanLuma": 0.6169,
+              "meanSaturation": 0.3086,
+              "meanBlueMinusRed": -0.1103,
+              "strongEdgeShare": 0.1765
+            },
+            "knees": {
+              "meanLuma": 0.2024,
+              "meanSaturation": 0.4436,
+              "meanBlueMinusRed": 0.0387,
+              "strongEdgeShare": 0.0195
+            }
+          },
+          "differences": null
+        }
+      ]
+    }
+  }
+}

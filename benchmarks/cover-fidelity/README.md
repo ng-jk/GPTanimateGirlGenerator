@@ -524,6 +524,16 @@ Starting from the fresh profile, the text-only repaint scored 80 and the board r
 
 The previous ten-cover selections remain in place. No new render reaches 100 for style. The ledger contains 496 renders and 657 blind rechecks. [New artwork selection](reviews.json) · [Source edit selection](local-pigment-reviews.json)
 
+## Testing fold edges and paint values as separate references
+
+Profile Runner and Throne each used a compiled edit draft with two optional attachments. The grayscale board shows where folds have hard or soft edges. The sampled color board shows the relative size and brightness of major paint shapes. Both boards use the same four crop rectangles per cover. Each draft produced one render with no board, one with each board alone, and one with both boards. [Profile draft](drafts/profile-figure-material-planes.json) · [Throne draft](drafts/throne-figure-material-planes.json) · [Exact prompts and board recipes](figure-material-planes-experiments.json)
+
+The grayscale board led the matched one-board comparison on both covers, scoring 76 against 68 for the profile text control and 84 against 78 for the throne text control. The two-board profile repaint tied the edit target across two reviews, winning 84 to 81 and losing 76 to 79. It held the input dimensions and changed 3.92% of sampled pixels outside the planned windows, the least of the four profile edits. Reviewers still saw regular diagonal bars in the stripe where the reference had uneven highlights following individual folds. [Blind reviews](figure-material-planes-paired.json) · [Framing and drift measurements](figure-material-planes-measurements.json)
+
+The throne with both boards scored 83 against the unpainted target's 82, and 89 against the prior shortlist cover's 77 in another review. Reviewers saw clearer red cape bands and shadow pockets. All four throne repaints came back with a width-to-height ratio 3.44% below the source. The two follow-ups both restored the ratio to within 0.07%, one from text alone and one with an earlier generated cover for framing. Both won against the prior shortlist cover in one review and lost in the repeat. Their smaller knee light still tended to hug the rim, and reviewers found that the cape lost broad red midtones to dark burgundy channels and bright continuous reflections. [Blind reviews](figure-material-planes-paired.json) · [Exact frame and knee prompts](figure-material-planes-experiments.json)
+
+The ten-cover selection stays at 83.5 on average, with zero passing the strict style gate. This round brought the ledger to 506 renders and 674 blind rechecks. [New artwork selection](reviews.json) · [Trial ledger](trials.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

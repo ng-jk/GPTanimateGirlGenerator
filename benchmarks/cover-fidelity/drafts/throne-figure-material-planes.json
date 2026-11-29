@@ -1,0 +1,55 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 1060,
+    "height": 1830
+  },
+  "brief": "Retouch selected cloth and glove paint on this exact original adult regent manga cover. Return the complete full-bleed cover with the same composition.",
+  "focal": "The existing lifted face, followed by the broad red cape and one pale lilac highlight on the raised knee.",
+  "decisions": {
+    "moment": "Keep the calm lifted face, lowered gloves, seated posture and angle of the dominant crossed leg.",
+    "values": "Separate bright cold gloves and gold from dark uniform and the red cape. Concentrate the brightest violet into one compact patch bending over the foreground knee and a thin edge nearby. Keep the remainder of the leg broad and dark.",
+    "light": "Let the existing frontal overhead light draw long, smooth red bands with irregular tapered ends. Put a few deep wine pockets where cloth turns under. Leave small hard glints on seated forms and keep the narrow darks.",
+    "space": "Keep the same throne, shoulder width, overlap of the two legs, both glove silhouettes and page placement. Keep the existing gold and blue frame and white cover spaces.",
+    "color": "Use near-black navy-violet and cool lilac for the legs, saturated scarlet to ruby and wine for the cape, and cool white to periwinkle for the gloves. Preserve the tiny red knot and antique gold elsewhere.",
+    "material": "Use broad glossy paint planes that turn smoothly inside folds, with occasional firm edges. Place long vermilion reflection ribbons along the large cape folds rather than setting up many brush facets. Use a rounded uneven lilac island bordered by a narrow navy turn on the knee. Model gloves in cool white shapes with a few short tapered blue marks.",
+    "finish": "Remove powdery texture and small angular fragments within the listed materials. Keep the tapered contour at shadow contacts. Preserve the printing hierarchy and everything outside those materials."
+  },
+  "change": [
+    "Consolidate the cape's angular light fragments into longer broad red ribbons with localized deep wine pockets.",
+    "Restate the foreground knee and dark shin with one compact lilac highlight and a few broad navy planes.",
+    "Within their existing shapes make the gloves read as cold white with fewer, more deliberate ink creases."
+  ],
+  "preserve": [
+    "Identical facial construction, parted aubergine waves, knot, eye contact, pose, leg contours and both gloves and their placement.",
+    "The existing regent costume, belt, gold chains, seam paths, epaulette silhouette, throne and background.",
+    "Every page edge, masthead, issue 2 badge, creator column and publisher imprint."
+  ],
+  "exclude": [
+    "glitter",
+    "uniform gloss",
+    "small triangular facets",
+    "paper texture",
+    "unrelated layout changes"
+  ],
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/throne-figure-fresh.png",
+      "use": "Use this generated cover as the sole editable page. It supplies the precise identity, composition, typography, shapes and geometry."
+    },
+    {
+      "id": "ink",
+      "role": "finish",
+      "file": "../reference-inputs/throne-figure-edge-studies.png",
+      "use": "Use the unlabelled grayscale tiles solely for local distribution of firm folds and lost reflection edges on the left and right cape, kneecap and glove in row order. Keep the target geometry and hues."
+    },
+    {
+      "id": "paint",
+      "role": "finish",
+      "file": "../reference-inputs/throne-figure-value-studies.png",
+      "use": "Use the sampled color tiles solely for the size and value grouping of left and right cape ribbons, lilac knee and cold glove lights in row order. Follow the editable target for every pose, outline and page position."
+    }
+  ]
+}
