@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **83.3/100** for style, with a range of **76–89/100**. The selected illustration scores range from 90 to 94 and manga-cover type from 92 to 95. The compact pink compass won three direct comparisons and entered the shortlist with its original score of 82. The outgoing compass had scored 87 in its primary review and 91 in a separate comparison, so the recorded average moved from 83.8 to 83.3. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **83.7/100** for style, with a range of **76–89/100**. The selected illustration scores range from 90 to 94 and manga-cover type from 92 to 95. The softer reaching fingertips and throne nose plane won their direct comparisons and entered the shortlist. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Close-up reference board experiments
 
@@ -261,6 +261,12 @@ The preparatory drawings establish large grayscale folds and printed hierarchy b
 Extending the compass masthead raised style from 71 to 77 and cover type from 87 to 94 in its matched comparison. Opening the leap eyes moved style from 74 to 75. The separate one-pass leap picked up an unrelated pink arc from the shared prompt. Its corrected upper field still left a lighter matte palette and different figure proportions. The ten new color renders and two preparatory drawings are documented with their exact prompts. [Exact prompts](value-stage-experiments.json) · [Local edit measurements](value-stage-local-drift.json)
 
 The earlier compact pink compass won direct comparisons at 82, 84 and 83 against 79 in each comparison for the outgoing render. Its illustration scores were 91, 92 and 92. The new muted-glow correction on the outgoing render scored 82 for style and 87 for illustration. The compact pink version entered the shortlist. The ledger contains 211 color renders and 224 blind rechecks. [Trial ledger](trials.json)
+
+## Grayscale contour references for local drawing
+
+Three local edit pairs compared prose with the same corrections plus grayscale detail boards from other covers. The reaching-hand board retained a shallow sideways hook on one finger and a fuller forward-facing bend on the other. It scored 83 for style in two blind comparisons, one point above prose in each. The grouped throne fringe scored 81 with the board and 80 with prose in its first comparison. The profile eye board narrowed the lid and scored 70, below prose at 71 and the control at 72. The muted taupe hair edit improved hue while making the locks more uniformly fine. [Board recipes](boards) · [Exact prompts](grayscale-drawing-experiments.json)
+
+Softening the reaching fingertips' nail highlights scored 81 and 84 for style, with illustration at 90 and 93. Lowering the throne nose highlight after the fringe edit scored 86 and 82 for style, with illustration at 92 and 90. Both entered the shortlist after winning their respective direct comparisons. The nail pass changed 0.58% of sampled pixels outside its edit box relative to the curved-finger version. The nose pass changed 0.39% outside its box relative to the grouped fringe. The ledger contains 221 color renders and 244 blind rechecks. [Crop and drift measurements](grayscale-drawing-measurements.json) · [Trial ledger](trials.json)
 
 ## Run the benchmark
 

@@ -1,0 +1,1005 @@
+{
+  "finding": "Outside-box changes and local edge diagnostics are measured on aligned canvases. Region features cannot rate style.",
+  "trials": [
+    {
+      "candidate": "profile-drawing-eye-prose.png",
+      "base": "profile-sleeve-compression.png",
+      "reference": "ref-15",
+      "recipe": "regions/profile-eye-shape.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdit": [
+        0.656,
+        0.103,
+        0.19,
+        0.084
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 3795,
+          "meanChannelDelta": 0.0318,
+          "changedShare": 0.1215
+        },
+        "protected": {
+          "pixels": 226605,
+          "meanChannelDelta": 0.0109,
+          "changedShare": 0.0173
+        }
+      },
+      "editEdges": {
+        "before": {
+          "edgePixels": 1152,
+          "matched": 1148,
+          "matchShare": 0.9965
+        },
+        "after": {
+          "edgePixels": 1162,
+          "matched": 1157,
+          "matchShare": 0.9957
+        },
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "lumaThreshold": 0.16,
+          "tolerancePixels": 2
+        }
+      },
+      "regions": [
+        {
+          "label": "Near upper lid and iris",
+          "measures": {
+            "meanLuma": {
+              "render": 0.775,
+              "source": 0.7493,
+              "delta": 0.0257
+            },
+            "meanSaturation": {
+              "render": 0.2482,
+              "source": 0.1866,
+              "delta": 0.0616
+            },
+            "strongEdgeShare": {
+              "render": 0.005,
+              "source": 0.0032,
+              "delta": 0.0018
+            }
+          }
+        },
+        {
+          "label": "Face profile and ink",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6704,
+              "source": 0.6422,
+              "delta": 0.0282
+            },
+            "meanSaturation": {
+              "render": 0.31,
+              "source": 0.2344,
+              "delta": 0.0756
+            },
+            "strongEdgeShare": {
+              "render": 0.0296,
+              "source": 0.026,
+              "delta": 0.0036
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "throne-drawing-fringe-prose.png",
+      "base": "throne-slate-midtones.png",
+      "reference": "ref-14",
+      "recipe": "regions/throne-fringe-shape.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdit": [
+        0.26,
+        0.092,
+        0.44,
+        0.235
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 24168,
+          "meanChannelDelta": 0.0531,
+          "changedShare": 0.2066
+        },
+        "protected": {
+          "pixels": 206232,
+          "meanChannelDelta": 0.0125,
+          "changedShare": 0.0168
+        }
+      },
+      "editEdges": {
+        "before": {
+          "edgePixels": 5809,
+          "matched": 5129,
+          "matchShare": 0.8829
+        },
+        "after": {
+          "edgePixels": 4904,
+          "matched": 4750,
+          "matchShare": 0.9686
+        },
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "lumaThreshold": 0.16,
+          "tolerancePixels": 2
+        }
+      },
+      "regions": [
+        {
+          "label": "Fringe and upper eyes",
+          "measures": {
+            "meanLuma": {
+              "render": 0.3011,
+              "source": 0.4118,
+              "delta": -0.1107
+            },
+            "meanSaturation": {
+              "render": 0.4096,
+              "source": 0.4229,
+              "delta": -0.0133
+            },
+            "strongEdgeShare": {
+              "render": 0.0467,
+              "source": 0.0387,
+              "delta": 0.008
+            }
+          }
+        },
+        {
+          "label": "Face contour and expression",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4271,
+              "source": 0.59,
+              "delta": -0.1629
+            },
+            "meanSaturation": {
+              "render": 0.3663,
+              "source": 0.2828,
+              "delta": 0.0835
+            },
+            "strongEdgeShare": {
+              "render": 0.0314,
+              "source": 0.0276,
+              "delta": 0.0038
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "reach-drawing-pinched-tips-prose.png",
+      "base": "reach-head-overlap.png",
+      "reference": "ref-13",
+      "recipe": "regions/reach-near-fingertips.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdit": [
+        0,
+        0.435,
+        0.34,
+        0.294
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 23247,
+          "meanChannelDelta": 0.0621,
+          "changedShare": 0.2519
+        },
+        "protected": {
+          "pixels": 207153,
+          "meanChannelDelta": 0.0109,
+          "changedShare": 0.0103
+        }
+      },
+      "editEdges": {
+        "before": {
+          "edgePixels": 4318,
+          "matched": 3705,
+          "matchShare": 0.858
+        },
+        "after": {
+          "edgePixels": 4303,
+          "matched": 3753,
+          "matchShare": 0.8722
+        },
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "lumaThreshold": 0.16,
+          "tolerancePixels": 2
+        }
+      },
+      "regions": [
+        {
+          "label": "Near hand and fingertip bends",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5901,
+              "source": 0.647,
+              "delta": -0.0569
+            },
+            "meanSaturation": {
+              "render": 0.401,
+              "source": 0.3309,
+              "delta": 0.0701
+            },
+            "strongEdgeShare": {
+              "render": 0.0735,
+              "source": 0.0631,
+              "delta": 0.0104
+            }
+          }
+        },
+        {
+          "label": "Upper edge and fingertip planes",
+          "measures": {
+            "meanLuma": {
+              "render": 0.7703,
+              "source": 0.6745,
+              "delta": 0.0958
+            },
+            "meanSaturation": {
+              "render": 0.2423,
+              "source": 0.3229,
+              "delta": -0.0806
+            },
+            "strongEdgeShare": {
+              "render": 0.0431,
+              "source": 0.0444,
+              "delta": -0.0013
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "profile-drawing-eye-board.png",
+      "base": "profile-sleeve-compression.png",
+      "reference": "ref-15",
+      "recipe": "regions/profile-eye-shape.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdit": [
+        0.656,
+        0.103,
+        0.19,
+        0.084
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 3795,
+          "meanChannelDelta": 0.0289,
+          "changedShare": 0.0812
+        },
+        "protected": {
+          "pixels": 226605,
+          "meanChannelDelta": 0.0109,
+          "changedShare": 0.0069
+        }
+      },
+      "editEdges": {
+        "before": {
+          "edgePixels": 1152,
+          "matched": 1147,
+          "matchShare": 0.9957
+        },
+        "after": {
+          "edgePixels": 1150,
+          "matched": 1147,
+          "matchShare": 0.9974
+        },
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "lumaThreshold": 0.16,
+          "tolerancePixels": 2
+        }
+      },
+      "regions": [
+        {
+          "label": "Near upper lid and iris",
+          "measures": {
+            "meanLuma": {
+              "render": 0.7862,
+              "source": 0.7493,
+              "delta": 0.0369
+            },
+            "meanSaturation": {
+              "render": 0.2381,
+              "source": 0.1866,
+              "delta": 0.0515
+            },
+            "strongEdgeShare": {
+              "render": 0.0083,
+              "source": 0.0032,
+              "delta": 0.0051
+            }
+          }
+        },
+        {
+          "label": "Face profile and ink",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6772,
+              "source": 0.6422,
+              "delta": 0.035
+            },
+            "meanSaturation": {
+              "render": 0.3101,
+              "source": 0.2344,
+              "delta": 0.0757
+            },
+            "strongEdgeShare": {
+              "render": 0.036,
+              "source": 0.026,
+              "delta": 0.01
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "throne-drawing-fringe-board.png",
+      "base": "throne-slate-midtones.png",
+      "reference": "ref-14",
+      "recipe": "regions/throne-fringe-shape.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdit": [
+        0.26,
+        0.092,
+        0.44,
+        0.235
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 24168,
+          "meanChannelDelta": 0.0521,
+          "changedShare": 0.1804
+        },
+        "protected": {
+          "pixels": 206232,
+          "meanChannelDelta": 0.0114,
+          "changedShare": 0.0082
+        }
+      },
+      "editEdges": {
+        "before": {
+          "edgePixels": 5809,
+          "matched": 5270,
+          "matchShare": 0.9072
+        },
+        "after": {
+          "edgePixels": 4850,
+          "matched": 4719,
+          "matchShare": 0.973
+        },
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "lumaThreshold": 0.16,
+          "tolerancePixels": 2
+        }
+      },
+      "regions": [
+        {
+          "label": "Fringe and upper eyes",
+          "measures": {
+            "meanLuma": {
+              "render": 0.3007,
+              "source": 0.4118,
+              "delta": -0.1111
+            },
+            "meanSaturation": {
+              "render": 0.3958,
+              "source": 0.4229,
+              "delta": -0.0271
+            },
+            "strongEdgeShare": {
+              "render": 0.0455,
+              "source": 0.0387,
+              "delta": 0.0068
+            }
+          }
+        },
+        {
+          "label": "Face contour and expression",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4244,
+              "source": 0.59,
+              "delta": -0.1656
+            },
+            "meanSaturation": {
+              "render": 0.3718,
+              "source": 0.2828,
+              "delta": 0.089
+            },
+            "strongEdgeShare": {
+              "render": 0.0299,
+              "source": 0.0276,
+              "delta": 0.0023
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "reach-drawing-pinched-tips-board.png",
+      "base": "reach-head-overlap.png",
+      "reference": "ref-13",
+      "recipe": "regions/reach-near-fingertips.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdit": [
+        0,
+        0.435,
+        0.34,
+        0.294
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 23247,
+          "meanChannelDelta": 0.0746,
+          "changedShare": 0.276
+        },
+        "protected": {
+          "pixels": 207153,
+          "meanChannelDelta": 0.0117,
+          "changedShare": 0.0117
+        }
+      },
+      "editEdges": {
+        "before": {
+          "edgePixels": 4318,
+          "matched": 3727,
+          "matchShare": 0.8631
+        },
+        "after": {
+          "edgePixels": 4460,
+          "matched": 3733,
+          "matchShare": 0.837
+        },
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "lumaThreshold": 0.16,
+          "tolerancePixels": 2
+        }
+      },
+      "regions": [
+        {
+          "label": "Near hand and fingertip bends",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5856,
+              "source": 0.647,
+              "delta": -0.0614
+            },
+            "meanSaturation": {
+              "render": 0.4043,
+              "source": 0.3309,
+              "delta": 0.0734
+            },
+            "strongEdgeShare": {
+              "render": 0.0757,
+              "source": 0.0631,
+              "delta": 0.0126
+            }
+          }
+        },
+        {
+          "label": "Upper edge and fingertip planes",
+          "measures": {
+            "meanLuma": {
+              "render": 0.7559,
+              "source": 0.6745,
+              "delta": 0.0814
+            },
+            "meanSaturation": {
+              "render": 0.2472,
+              "source": 0.3229,
+              "delta": -0.0757
+            },
+            "strongEdgeShare": {
+              "render": 0.0485,
+              "source": 0.0444,
+              "delta": 0.0041
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "reach-drawing-soft-nails.png",
+      "base": "reach-drawing-pinched-tips-board.png",
+      "reference": "ref-13",
+      "recipe": "regions/reach-near-fingertips.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdit": [
+        0.039,
+        0.47,
+        0.29,
+        0.11
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 7560,
+          "meanChannelDelta": 0.0162,
+          "changedShare": 0.0274
+        },
+        "protected": {
+          "pixels": 222840,
+          "meanChannelDelta": 0.0109,
+          "changedShare": 0.0058
+        }
+      },
+      "editEdges": {
+        "before": {
+          "edgePixels": 2022,
+          "matched": 2015,
+          "matchShare": 0.9965
+        },
+        "after": {
+          "edgePixels": 1947,
+          "matched": 1947,
+          "matchShare": 1
+        },
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "lumaThreshold": 0.16,
+          "tolerancePixels": 2
+        }
+      },
+      "regions": [
+        {
+          "label": "Near hand and fingertip bends",
+          "measures": {
+            "meanLuma": {
+              "render": 0.5901,
+              "source": 0.647,
+              "delta": -0.0569
+            },
+            "meanSaturation": {
+              "render": 0.4058,
+              "source": 0.3309,
+              "delta": 0.0749
+            },
+            "strongEdgeShare": {
+              "render": 0.0725,
+              "source": 0.0631,
+              "delta": 0.0094
+            }
+          }
+        },
+        {
+          "label": "Upper edge and fingertip planes",
+          "measures": {
+            "meanLuma": {
+              "render": 0.7596,
+              "source": 0.6745,
+              "delta": 0.0851
+            },
+            "meanSaturation": {
+              "render": 0.2465,
+              "source": 0.3229,
+              "delta": -0.0764
+            },
+            "strongEdgeShare": {
+              "render": 0.0467,
+              "source": 0.0444,
+              "delta": 0.0023
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "throne-drawing-plum-irises.png",
+      "base": "throne-drawing-fringe-board.png",
+      "reference": "ref-14",
+      "recipe": "regions/throne-fringe-shape.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdit": [
+        0.369,
+        0.181,
+        0.223,
+        0.051
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 2788,
+          "meanChannelDelta": 0.0173,
+          "changedShare": 0.0402
+        },
+        "protected": {
+          "pixels": 227612,
+          "meanChannelDelta": 0.0105,
+          "changedShare": 0.0024
+        }
+      },
+      "editEdges": {
+        "before": {
+          "edgePixels": 842,
+          "matched": 842,
+          "matchShare": 1
+        },
+        "after": {
+          "edgePixels": 825,
+          "matched": 825,
+          "matchShare": 1
+        },
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "lumaThreshold": 0.16,
+          "tolerancePixels": 2
+        }
+      },
+      "regions": [
+        {
+          "label": "Fringe and upper eyes",
+          "measures": {
+            "meanLuma": {
+              "render": 0.3041,
+              "source": 0.4118,
+              "delta": -0.1077
+            },
+            "meanSaturation": {
+              "render": 0.4005,
+              "source": 0.4229,
+              "delta": -0.0224
+            },
+            "strongEdgeShare": {
+              "render": 0.0451,
+              "source": 0.0387,
+              "delta": 0.0064
+            }
+          }
+        },
+        {
+          "label": "Face contour and expression",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4257,
+              "source": 0.59,
+              "delta": -0.1643
+            },
+            "meanSaturation": {
+              "render": 0.3768,
+              "source": 0.2828,
+              "delta": 0.094
+            },
+            "strongEdgeShare": {
+              "render": 0.0304,
+              "source": 0.0276,
+              "delta": 0.0028
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "profile-drawing-taupe-hair.png",
+      "base": "profile-sleeve-compression.png",
+      "reference": "ref-15",
+      "recipe": "regions/profile-eye-shape.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdit": [
+        0,
+        0.081,
+        0.977,
+        0.286
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 64768,
+          "meanChannelDelta": 0.0952,
+          "changedShare": 0.3661
+        },
+        "protected": {
+          "pixels": 165632,
+          "meanChannelDelta": 0.0105,
+          "changedShare": 0.002
+        }
+      },
+      "editEdges": {
+        "before": {
+          "edgePixels": 11404,
+          "matched": 10060,
+          "matchShare": 0.8821
+        },
+        "after": {
+          "edgePixels": 11640,
+          "matched": 9849,
+          "matchShare": 0.8461
+        },
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "lumaThreshold": 0.16,
+          "tolerancePixels": 2
+        }
+      },
+      "regions": [
+        {
+          "label": "Near upper lid and iris",
+          "measures": {
+            "meanLuma": {
+              "render": 0.7591,
+              "source": 0.7493,
+              "delta": 0.0098
+            },
+            "meanSaturation": {
+              "render": 0.2131,
+              "source": 0.1866,
+              "delta": 0.0265
+            },
+            "strongEdgeShare": {
+              "render": 0.0058,
+              "source": 0.0032,
+              "delta": 0.0026
+            }
+          }
+        },
+        {
+          "label": "Face profile and ink",
+          "measures": {
+            "meanLuma": {
+              "render": 0.6354,
+              "source": 0.6422,
+              "delta": -0.0068
+            },
+            "meanSaturation": {
+              "render": 0.2787,
+              "source": 0.2344,
+              "delta": 0.0443
+            },
+            "strongEdgeShare": {
+              "render": 0.0355,
+              "source": 0.026,
+              "delta": 0.0095
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "throne-drawing-soft-nose.png",
+      "base": "throne-drawing-fringe-board.png",
+      "reference": "ref-14",
+      "recipe": "regions/throne-fringe-shape.json",
+      "canvas": {
+        "before": [
+          940,
+          1673
+        ],
+        "after": [
+          940,
+          1673
+        ],
+        "aspectChangePercent": 0
+      },
+      "intendedEdit": [
+        0.45,
+        0.199,
+        0.081,
+        0.047
+      ],
+      "drift": {
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 930,
+          "meanChannelDelta": 0.023,
+          "changedShare": 0.0989
+        },
+        "protected": {
+          "pixels": 229470,
+          "meanChannelDelta": 0.0112,
+          "changedShare": 0.0039
+        }
+      },
+      "editEdges": {
+        "before": {
+          "edgePixels": 159,
+          "matched": 148,
+          "matchShare": 0.9308
+        },
+        "after": {
+          "edgePixels": 121,
+          "matched": 121,
+          "matchShare": 1
+        },
+        "sample": {
+          "width": 360,
+          "height": 640,
+          "lumaThreshold": 0.16,
+          "tolerancePixels": 2
+        }
+      },
+      "regions": [
+        {
+          "label": "Fringe and upper eyes",
+          "measures": {
+            "meanLuma": {
+              "render": 0.3056,
+              "source": 0.4118,
+              "delta": -0.1062
+            },
+            "meanSaturation": {
+              "render": 0.3844,
+              "source": 0.4229,
+              "delta": -0.0385
+            },
+            "strongEdgeShare": {
+              "render": 0.0441,
+              "source": 0.0387,
+              "delta": 0.0054
+            }
+          }
+        },
+        {
+          "label": "Face contour and expression",
+          "measures": {
+            "meanLuma": {
+              "render": 0.4285,
+              "source": 0.59,
+              "delta": -0.1615
+            },
+            "meanSaturation": {
+              "render": 0.3669,
+              "source": 0.2828,
+              "delta": 0.0841
+            },
+            "strongEdgeShare": {
+              "render": 0.0298,
+              "source": 0.0276,
+              "delta": 0.0022
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

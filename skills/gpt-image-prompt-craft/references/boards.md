@@ -12,4 +12,6 @@ Set the example's reference filename to your local image. Inspect the board befo
 
 Set `"sampleGrid": 8` at the top level to retain broad color and light shapes with less fine drawing detail. The command samples each completed tile onto an 8-by-8 grid and enlarges it back to the board's regular tile size. The allowed range is 4–32. Smaller grids merge nearby tones more strongly. Use this option for broad material light or a [color pass](ink-and-color.md). Fine ink and narrow reflections need a full-detail crop or a precise written cue. Check the resulting board for any recognizable source detail before using it.
 
+Set `"monochrome": true` on an individual tile to show its contours and values in grayscale. Keep a face crop to the eye or crease that matters. A crop of a hand can show which fingertips overlap and which joints take stronger ink. Describe that role separately from the existing image's identity, palette and pose. Leave neighboring tiles in color when they need to demonstrate hue or reflected light.
+
 Compare a full-reference attempt with a board-assisted attempt using the same brief. Have a reviewer examine both without knowing which approach produced them. Color statistics can help investigate results. Visual evidence at page and detail scale decides the comparison.

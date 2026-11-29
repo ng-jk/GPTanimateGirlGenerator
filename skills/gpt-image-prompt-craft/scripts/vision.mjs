@@ -540,6 +540,9 @@ export async function referenceBoard(spec, directory, output) {
         (labels && (typeof tile.label !== 'string' || !tile.label.trim() || tile.label.length > 50))) {
       throw new Error('Tile ' + (i + 1) + ' needs a file, normalized region, and a short label when labels are enabled.');
     }
+    if (tile.monochrome !== undefined && typeof tile.monochrome !== 'boolean') {
+      throw new Error('Tile ' + (i + 1) + ' monochrome must be a Boolean.');
+    }
     if (resolve(directory, tile.file) === destination) throw new Error('The board must use a new file path.');
   }
   const cellWidth = 460, cellHeight = 440, gutter = 14;
@@ -560,8 +563,10 @@ export async function referenceBoard(spec, directory, output) {
     const left = gutter + (i % columns) * (cellWidth + gutter);
     const top = gutter + Math.floor(i / columns) * rowHeight;
     const region = pixelBox(tile.region, source.width, source.height);
-    let input = await sharp(source.data, { raw: source }).extract(region)
-      .resize(cellWidth, cellHeight, { fit: 'contain', background: '#ffffff' }).png().toBuffer();
+    const view = sharp(source.data, { raw: source }).extract(region)
+      .resize(cellWidth, cellHeight, { fit: 'contain', background: '#ffffff' });
+    if (tile.monochrome) view.greyscale();
+    let input = await view.png().toBuffer();
     if (sampleGrid !== undefined) {
       const samples = await sharp(input).resize(sampleGrid, sampleGrid, { fit: 'fill' }).png().toBuffer();
       input = await sharp(samples).resize(cellWidth, cellHeight, { fit: 'fill', kernel: 'cubic' }).png().toBuffer();
