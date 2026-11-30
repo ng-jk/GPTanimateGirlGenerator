@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **82.1/100** for style, with a range of **79–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.9/100** for style, with a range of **77–87/100**. Illustration scores range from 91 to 95 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -962,6 +962,12 @@ Near-white coverage in the sampled strip beneath the seat was 33.82% with the gu
 Both revisions started from the guided foreground. They asked for a readable tapered upper eyelid, a short dark mouth line and broad pale skin planes. One request added two reference face crops. The words-only edit scored 78 for style in both blind reviews and 90 for finish both times. The edit with crops scored 82 and 81 for style, 91 and 92 for finish, and 96 and 97 for manga-cover recognition. The outgoing shortlist cover scored 66 and 65 for style in the same groups. [Prompts and crop recipe](duet-face-ink-experiments.json) · [Blind comparisons](duet-face-ink-paired.json)
 
 Reviewers saw clearer eyelid ink and a restrained mouth line in the crop-assisted edit. The model also opened the leaning figure's eye and painted a thin red spectacle bridge across the nose. Softer thigh and hand shading still differed from the reference. Outside the two planned windows, 4.05% of sampled pixels changed with the crops and 11.72% with words alone. The crop-assisted edit enters the shortlist at 81, its lower review score. The ten-cover average is 82.1, with zero of ten reaching 100. The ledger holds 754 covers and 1,338 blind rechecks. [Frame, paint and drift measurements](duet-face-ink-measurements.json) · [Updated selection](reviews.json)
+
+## Re-inking Steel Warden's face and regrouping its crown light
+
+The paired requests shared the selected cover, a board of face and hair crops, and the same facial ink and skin directions. The second added one instruction to enlarge the ivory and rose shapes inside the pink crown. The face-only edit scored 77 and 78 for style and 91 and 92 for finish. The edit with a crown repaint scored 78 and 75 for style and 93 and 91 for finish. The previous selection scored 68 for style in both groups. Reviewers saw more continuous eyelid ink in both revisions and split on the crown, where broader highlights could still read as smooth ribbons. [Exact prompts and crop recipe](warden-face-crown-experiments.json) · [Blind comparisons](warden-face-crown-paired.json)
+
+The face-only edit enters at 77, the higher of the two edits' minimum style scores. The outgoing record of 79 came from an earlier review, so the archived ten-cover mean moves from 82.1 to 81.9 despite the gain in both matched reviews. Both edits kept the exact canvas. The face-only edit changed 2.89% of sampled pixels outside the planned head window, compared with 3.18% for the combination. The lower-right plate still takes up more of the page than in the source. The ledger holds 756 covers and 1,342 blind rechecks. [Frame and paint measurements](warden-face-crown-measurements.json)
 
 ## Run the benchmark
 

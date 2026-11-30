@@ -34702,6 +34702,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Knock back the sheen on the hand and thigh and use broad, more sharply bounded pink and mauve shadow planes."
+    },
+    {
+      "candidate": "warden-face-crown-face.png",
+      "sha256": "4e86fe5e906f45882a7adf8290df746f141591c36de4f98da23589e110d7281e",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden face and crown, face",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, warden crown a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 14,
+          "evidence": "The high figure and sweeping foreground blade echo Source, while the broad lower-right silver plate replaces several smaller overlapping silhouettes."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The cooler, brighter steel and saturated rose hair crowd out Source’s deeper navy and warmer ivory highlights."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The eyes use heavier, sharper black lash wedges than Source’s finer, varied contours."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "Broken hair highlights echo Source’s brushwork, though the steel uses more uniform diagonal polishing marks."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The oversized serif title, stacked credits, and round volume badge echo Source’s hierarchy, while the straight credit rules replace the pointed separators."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Break the lower-right plate into smaller overlapping forms with clear white gaps so the lower silhouette has the same depth as Source."
+    },
+    {
+      "candidate": "warden-face-crown-face-and-crown.png",
+      "sha256": "db280a432a10c0997304987a05e153f96ade75320d2da3dbfc77db1aa9ed4152",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden face and crown, face-and-crown",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, warden crown a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 14,
+          "evidence": "The blade creates a similar foreground sweep, but the larger head and armor leave less open white beside the arm on the right."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Broad cream highlights against mauve hair approach Source’s light relationships, though the surrounding steel is brighter and bluer."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The face has coherent contours and clear lashes, with a more angular jaw and heavier lash wedges than Source."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "The large hair highlights land in the right places, but their smooth transitions omit the broken brush edges visible in Source."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The upper title and left-hand credit stack sit in similar positions, while the lower, slightly smaller volume badge shifts the balance of the credit block."
+        }
+      },
+      "quality": {
+        "score": 93,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Reduce the coverage of the upper-right figure and restore the broad white opening beside the outstretched arm."
     }
   ],
   "crossChecks": [
@@ -51632,6 +51724,50 @@
         "type": 97
       },
       "note": "Paint the hanging hand with flatter, sharper pink and mauve shadow shapes across the finger joints, and reduce the gloss on the nails."
+    },
+    {
+      "candidate": "blade-material-continuity-one.png",
+      "reference": "ref-19",
+      "group": "warden-crown-a",
+      "scores": {
+        "style": 68,
+        "quality": 83,
+        "type": 97
+      },
+      "note": "Repaint the eye and fringe boundary with continuous ink contours, keeping the brightest marks within the iris and hair planes."
+    },
+    {
+      "candidate": "warden-face-crown-face-and-crown.png",
+      "reference": "ref-19",
+      "group": "warden-crown-b",
+      "scores": {
+        "style": 75,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Break the continuous cream highlight across the fringe into short, irregular brush strokes with pink gaps."
+    },
+    {
+      "candidate": "warden-face-crown-face.png",
+      "reference": "ref-19",
+      "group": "warden-crown-b",
+      "scores": {
+        "style": 78,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Reduce the lower-right plate’s footprint to open a larger wedge of paper white beside the extended arm and behind the sword."
+    },
+    {
+      "candidate": "blade-material-continuity-one.png",
+      "reference": "ref-19",
+      "group": "warden-crown-b",
+      "scores": {
+        "style": 68,
+        "quality": 81,
+        "type": 95
+      },
+      "note": "Repaint the face with one soft pink blush gradient and a subdued cool jaw reflection, keeping the eyelid ink continuous."
     }
   ]
 }

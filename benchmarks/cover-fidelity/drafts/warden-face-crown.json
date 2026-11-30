@@ -1,0 +1,44 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Give the forward swordswoman a clear inked gaze and a few coherent paint planes.",
+  "focal": "The woman’s red eyes under the pink crown, with the existing sword arc layered in front.",
+  "decisions": {
+    "moment": "Hold the charging pose and concentrated look exactly.",
+    "values": "Dark tapered outlines with restrained pale face reflections.",
+    "light": "One soft high light source, short transitions at skin and main lock turns.",
+    "space": "The forward face remains exactly in place between the existing pink locks.",
+    "color": "Pale rose, muted periwinkle, crimson iris and ivory reflection.",
+    "material": "Opaque paint planes, irregular light and selective dark ink contours.",
+    "finish": "Keep the original trim, printed lettering and the entire original scene."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/blade-material-continuity-one.png",
+      "use": "Retouch the existing character in this full printed manga cover."
+    },
+    {
+      "id": "ink-board",
+      "role": "finish",
+      "file": "../reference-inputs/warden-face-crown-board.png",
+      "use": "Use the face crop for thick tapered eyelid ink, softly bounded pink on the skin and one small nose mark. Use the pink crown crop to understand light grouping on the requested hair regions. Retain the original generated character’s identity, posture and wardrobe from Image 1."
+    }
+  ],
+  "change": [
+    "Retouch the one existing adult swordswoman’s facial ink and painted skin. Keep the exact forward-tilted head angle, determined gaze, eye positions, red irises, mouth shape and nose placement. Connect each upper lash into a firm dark tapered shape, strongest toward the outer corner. Use one short pale vertical dab in each iris plus a tiny point of light nearby. Simplify the fragmented red and white eye rim reflections and put the nearby skin into a single soft pale-pink plane. Put one small cool cream brush accent on the nose and a thin dark tapered crease at the mouth. Keep a solid rose cheek under the pink hair and a soft short rose-to-periwinkle turn at the jaw. Use one small light wedge at the chin and leave the rest of the jaw edge clean."
+  ],
+  "preserve": [
+    "Preserve the original adult character, her head placement and face shape, the blue feather, pink streamer silhouette, complete reaching arms and clothing, both blade outlines and paint, armor, lettering, volume badge, left publisher mark, all edge contacts and the exact 106:183 full cover trim. Leave all areas except the specifically named face or crown untouched. Return the entire cover."
+  ],
+  "exclude": [
+    "added accessories",
+    "parallel lens-like glints on skin",
+    "new lettering",
+    "border"
+  ]
+}
