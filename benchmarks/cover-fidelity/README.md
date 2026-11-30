@@ -1505,6 +1505,16 @@ In the matched corner crop, near-white coverage fell from 50.73% in the direct i
 
 The words-only revision missed the 90 finish threshold in three reviews. The ten-cover shortlist still averages 83.6 for style, with zero at 100. The ledger contains 929 renders and 2,245 blind rechecks. [Exact prompts, local measurements and four rotated blind reviews](warden-interleaved-corner-study.json)
 
+## Grouping Profile Runner's windswept locks
+
+Both edits replaced the separate glossy ribbons behind the left shoulder with a more connected sweep. They used identical wording, with one adding two source paint crops. The crop-guided edit scored 83, 83 and 87 for style, winning two comparisons and tying the selected cover in the third. The words-only edit scored 82, 80 and 83 for style and 92, 92 and 93 for illustration finish. Reviewers preferred the guided edit's high hooked crest, connected underside and beige light. They found its lower shadows too cool and too evenly scalloped.
+
+The follow-up asked for three short internal shadow boundaries while retaining the existing silhouette. It produced a larger, flatter inner edge and scored 83, 84 and 79 for style, with finish at 87, 88 and 85. In the same three fresh comparisons the crop-guided input scored 86, 86 and 79 for style, beating the selected cover in all three. The input received two finish scores of 89 across both panels. The follow-up tied its input once and lost twice.
+
+In the matched hair crop, near-white coverage was 28.50% on the selected cover, 24.36% in the crop-guided edit, 22.01% in the words-only edit and 25.08% in the follow-up, against 25.20% in the source. The two grouped-hair versions changed 2.49% and 1.10% of sampled pixels outside the intended window, respectively. The follow-up changed 0.77% outside its smaller window. All three stayed within 0.13% of the source ratio. Near-white coverage describes the amount of light hair and visible paper in this crop. The shape of the openings was judged in the blind panels.
+
+The ten-cover shortlist averages 83.6 for style, with zero at 100. The ledger contains 932 renders and 2,260 blind rechecks. [Drafts, crop recipes, blind reviews and measurements](profile-grouped-locks-and-shadow-edges-study.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

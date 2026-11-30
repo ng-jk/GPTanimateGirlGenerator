@@ -42811,6 +42811,147 @@
       "nextCorrection": "Shorten the bright rim into two offset sections and expose a thin white break.",
       "origin": "generated-retouch",
       "variant": "Steel Warden staggered corner plates with a transparent position guide"
+    },
+    {
+      "candidate": "profile-coherent-wind-swept-locks-board.png",
+      "sha256": "22fb4947adb4f7e5624de133c5ef70bd5a1f4659b9636cfde53c2467b5e8db94",
+      "references": [
+        "ref-15"
+      ],
+      "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+      "reviewer": "independent blind visual reviewer, Profile Runner grouped locks sweep 1",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "The broad left sweep and low lobe echo the source, with a higher face and more space around the book."
+        },
+        "values": {
+          "score": 18,
+          "evidence": "Tan-beige is the closest color match, though the lower hair skews mauve."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The top hook and fine tips hold, while lower scallops obscure separate overlaps."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "Broad reflection and blurred grooves lose the source's broken shadow shapes."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The oversized masthead and credits hold, with a smaller publisher imprint."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind recognition as a printed manga cover."
+      },
+      "nextCorrection": "Draw two or three tapered overlaps across the lower scallops using firmer ochre shadow edges.",
+      "origin": "generated-retouch",
+      "variant": "Profile Runner grouped windswept locks with two source paint crops"
+    },
+    {
+      "candidate": "profile-coherent-wind-swept-locks-words.png",
+      "sha256": "9902cadb69643f0407d1734dedf27e865ea1f5795134ef936822f294664abc1b",
+      "references": [
+        "ref-15"
+      ],
+      "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+      "reviewer": "independent blind visual reviewer, Profile Runner grouped locks sweep 1",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "The compact sweep preserves solid mass and volume badge clearance."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Teal gives strong contrast, while rose copper shifts warmer in pink and cooler in yellow."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "Tips taper but interior lines follow parallel curves."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "Directional striations read as hair with glossier continuous highlights."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The serif, title and stacked credits remain credible, with a smaller footer."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind recognition as a printed manga cover."
+      },
+      "nextCorrection": "Break the two strongest shine bands and add short irregular straw-gold accents.",
+      "origin": "generated-retouch",
+      "variant": "Profile Runner grouped windswept locks using the same wording alone"
+    },
+    {
+      "candidate": "profile-lower-lock-shadow-edges.png",
+      "sha256": "e310d19a588a9f3fd55f02e121a5d785a37cf61afdb1b6a63d9acb3e28696936",
+      "references": [
+        "ref-15"
+      ],
+      "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+      "reviewer": "independent blind visual reviewer, Profile Runner grouped locks underside 1",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 19,
+          "evidence": "The same grouped silhouette follows the source's footprint."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Dusty mauve and high ivory differ from warm khaki blond."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The lower lock forms a broad, nearly flat-bottomed inset."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The broad smooth hair plane loses structure and looks embossed."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The masthead, print stack and badge hold with a smaller imprint."
+        }
+      },
+      "quality": {
+        "score": 87,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
+      },
+      "type": {
+        "score": 93,
+        "evidence": "Blind recognition as a printed manga cover."
+      },
+      "nextCorrection": "Replace the broad inset with staggered crescent shadows following the curls.",
+      "origin": "generated-retouch",
+      "variant": "Profile Runner local lower-lock shadow edges from the guided hair"
     }
   ],
   "crossChecks": [
@@ -69718,6 +69859,171 @@
         "type": 90
       },
       "note": "Turn the notch into a projecting lower plate with a distinct overlapping edge."
+    },
+    {
+      "candidate": "profile-fold-pass-combined.png",
+      "reference": "ref-15",
+      "group": "profile-grouped-locks-sweep-1",
+      "scores": {
+        "style": 83,
+        "quality": 93,
+        "type": 95
+      },
+      "note": "Connect the two lower strands with a shaded overlap and retain their separate tips."
+    },
+    {
+      "candidate": "profile-fold-pass-combined.png",
+      "reference": "ref-15",
+      "group": "profile-grouped-locks-sweep-2",
+      "scores": {
+        "style": 75,
+        "quality": 87,
+        "type": 95
+      },
+      "note": "Join the lower left locks into two tapered overlapping masses and leave one top opening."
+    },
+    {
+      "candidate": "profile-coherent-wind-swept-locks-words.png",
+      "reference": "ref-15",
+      "group": "profile-grouped-locks-sweep-2",
+      "scores": {
+        "style": 80,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Break the longest highlight into irregular cream facets edged with warm khaki."
+    },
+    {
+      "candidate": "profile-coherent-wind-swept-locks-board.png",
+      "reference": "ref-15",
+      "group": "profile-grouped-locks-sweep-2",
+      "scores": {
+        "style": 83,
+        "quality": 89,
+        "type": 96
+      },
+      "note": "Divide the lower mass into tapered clumps with thin contours and stepped values."
+    },
+    {
+      "candidate": "profile-coherent-wind-swept-locks-words.png",
+      "reference": "ref-15",
+      "group": "profile-grouped-locks-sweep-3",
+      "scores": {
+        "style": 83,
+        "quality": 93,
+        "type": 95
+      },
+      "note": "Use three irregular tufts with short broad cream highlights on their crests."
+    },
+    {
+      "candidate": "profile-coherent-wind-swept-locks-board.png",
+      "reference": "ref-15",
+      "group": "profile-grouped-locks-sweep-3",
+      "scores": {
+        "style": 87,
+        "quality": 92,
+        "type": 95
+      },
+      "note": "Replace the underside scallops with distinct shadow shapes and a few tapered ink accents."
+    },
+    {
+      "candidate": "profile-fold-pass-combined.png",
+      "reference": "ref-15",
+      "group": "profile-grouped-locks-sweep-3",
+      "scores": {
+        "style": 81,
+        "quality": 91,
+        "type": 94
+      },
+      "note": "Merge two lower loops into a solid overlap with a small negative-space opening."
+    },
+    {
+      "candidate": "profile-fold-pass-combined.png",
+      "reference": "ref-15",
+      "group": "profile-grouped-locks-underside-1",
+      "scores": {
+        "style": 79,
+        "quality": 90,
+        "type": 92
+      },
+      "note": "Close some white channels and join the lower locks into one sweep with a few hooks."
+    },
+    {
+      "candidate": "profile-coherent-wind-swept-locks-board.png",
+      "reference": "ref-15",
+      "group": "profile-grouped-locks-underside-1",
+      "scores": {
+        "style": 86,
+        "quality": 92,
+        "type": 94
+      },
+      "note": "Sharpen two tapered internal boundaries and warm the muted hair shadows."
+    },
+    {
+      "candidate": "profile-coherent-wind-swept-locks-board.png",
+      "reference": "ref-15",
+      "group": "profile-grouped-locks-underside-2",
+      "scores": {
+        "style": 86,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Replace repeated grooves with two tapered shadow edges and a fine accent near the left tip."
+    },
+    {
+      "candidate": "profile-lower-lock-shadow-edges.png",
+      "reference": "ref-15",
+      "group": "profile-grouped-locks-underside-2",
+      "scores": {
+        "style": 84,
+        "quality": 88,
+        "type": 96
+      },
+      "note": "Taper the flat edge around two curls and add a small cool lower plane."
+    },
+    {
+      "candidate": "profile-fold-pass-combined.png",
+      "reference": "ref-15",
+      "group": "profile-grouped-locks-underside-2",
+      "scores": {
+        "style": 81,
+        "quality": 90,
+        "type": 95
+      },
+      "note": "Bridge the two largest lower gaps and shorten the white rims."
+    },
+    {
+      "candidate": "profile-lower-lock-shadow-edges.png",
+      "reference": "ref-15",
+      "group": "profile-grouped-locks-underside-3",
+      "scores": {
+        "style": 79,
+        "quality": 85,
+        "type": 91
+      },
+      "note": "Add tapered warm shadow shapes with one curved seam and retain the firm main edge."
+    },
+    {
+      "candidate": "profile-fold-pass-combined.png",
+      "reference": "ref-15",
+      "group": "profile-grouped-locks-underside-3",
+      "scores": {
+        "style": 76,
+        "quality": 92,
+        "type": 92
+      },
+      "note": "Join two lower locks, leave one small opening and reserve pale light for the top turn."
+    },
+    {
+      "candidate": "profile-coherent-wind-swept-locks-board.png",
+      "reference": "ref-15",
+      "group": "profile-grouped-locks-underside-3",
+      "scores": {
+        "style": 79,
+        "quality": 89,
+        "type": 91
+      },
+      "note": "Merge repeated arcs into two larger warm planes and taper one contour along the lowest curl."
     }
   ]
 }

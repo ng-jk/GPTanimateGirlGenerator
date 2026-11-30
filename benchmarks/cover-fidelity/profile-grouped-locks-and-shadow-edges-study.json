@@ -1,0 +1,2149 @@
+{
+  "reference": "ref-15",
+  "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+  "anchor": "profile-fold-pass-combined.png",
+  "anchorSha256": "4e5a0a8ae0e54dbeb608a012bd3e5802abc956895d172db3022112d6f0c83e13",
+  "evidence": [
+    {
+      "candidate": "profile-coherent-wind-swept-locks-board.png",
+      "sha256": "22fb4947adb4f7e5624de133c5ef70bd5a1f4659b9636cfde53c2467b5e8db94",
+      "target": "profile-fold-pass-combined.png",
+      "targetSha256": "4e5a0a8ae0e54dbeb608a012bd3e5802abc956895d172db3022112d6f0c83e13",
+      "origin": "generated-retouch",
+      "draft": "drafts/profile-coherent-wind-swept-locks.json",
+      "boardRecipe": "boards/profile-coherent-wind-swept-locks.json",
+      "regions": "regions/profile-coherent-wind-swept-locks.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nGroup the broad leftward hair sweep into two overlapping champagne and taupe masses with fewer open loops.\n\nChange only these elements:\n- Redraw and repaint the body of champagne hair that streams into the white left half behind the teal near shoulder. Condense the mass of isolated S-shaped ribbons into two interleaved groups with a larger continuous shaded body across the lower middle. Where three large white gaps cut the middle and lower wisps apart, bridge the innermost gaps with medium warm taupe hair behind the lighter upper locks. Leave two smaller openings around the turning top shapes and one tiny air nick at the very outside. Bring the tips in from the left paper edge slightly and concentrate the loose animation in a few thick curved points above the issue badge. Keep the direction of the biggest top arc and its shoulder contact. Use light beige on the upper facing locks, warm medium taupe on the folds beneath, and hook a few little irregular ivory lights into the turns. Keep the dark contour taper and show clear volumes with slightly opaque shaded edges. The paper outside this hair still feels clean and open.\n\nPreserve these elements:\n- Return the exact full 954 × 1648 portrait, or exactly 477 parts wide by 824 tall. Keep the existing face and gaze, cap, forward hair around the temple and jaw, tied hair on the viewer's right, running pose, blue teal and pink uniform, glove, book, cropped typography, number disk, credits, and imprint.\n\nImage inputs in attachment order:\nImage 1 (target): Edit and return the full first printed cover. Keep the original adult character and the cover typography exact.\nImage 2 (finish): Study the ratio of connected taupe hair to paper openings, the dry tapered ivory along the outer light, and the larger shadow under the swept locks. Apply the paint and overlap hierarchy to the existing windswept silhouette in Image 1.\n\nKeep the image free of long continuous glossy strips through each lock, hollow spirals across the lower body of hair, new color in the background, new hair decorations, new text, changed trim.",
+      "attachments": [
+        "profile-fold-pass-combined.png",
+        "profile-coherent-wind-swept-locks-board.png"
+      ],
+      "attachmentDigests": {
+        "profile-fold-pass-combined.png": "4e5a0a8ae0e54dbeb608a012bd3e5802abc956895d172db3022112d6f0c83e13",
+        "profile-coherent-wind-swept-locks-board.png": "22fb4947adb4f7e5624de133c5ef70bd5a1f4659b9636cfde53c2467b5e8db94"
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 0.13,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "draftFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 0.13,
+        "withinTolerance": true
+      },
+      "editRegions": [
+        [
+          0.004,
+          0.217,
+          0.607,
+          0.224
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 32770,
+          "changedPixels": 13497,
+          "meanChannelDelta": 0.1189,
+          "changedShare": 0.4119
+        },
+        "protected": {
+          "pixels": 204030,
+          "changedPixels": 5071,
+          "meanChannelDelta": 0.0119,
+          "changedShare": 0.0249
+        }
+      },
+      "paint": [
+        {
+          "label": "Swept hair and open paper",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5934,
+              "min": 0.5877,
+              "max": 0.5877,
+              "median": 0.5877,
+              "delta": 0.0057,
+              "outside": 0.0057
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0077,
+              "min": -0.0133,
+              "max": -0.0133,
+              "median": -0.0133,
+              "delta": 0.021,
+              "outside": 0.021
+            },
+            "nearWhiteShare": {
+              "observed": 0.2436,
+              "min": 0.252,
+              "max": 0.252,
+              "median": 0.252,
+              "delta": -0.0084,
+              "outside": -0.0084
+            },
+            "strongEdgeShare": {
+              "observed": 0.0441,
+              "min": 0.0441,
+              "max": 0.0441,
+              "median": 0.0441,
+              "delta": 0,
+              "outside": 0
+            }
+          }
+        },
+        {
+          "label": "Eye, shoulder and hair contact",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5316,
+              "min": 0.5263,
+              "max": 0.5263,
+              "median": 0.5263,
+              "delta": 0.0053,
+              "outside": 0.0053
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0415,
+              "min": 0.0192,
+              "max": 0.0192,
+              "median": 0.0192,
+              "delta": 0.0223,
+              "outside": 0.0223
+            },
+            "nearWhiteShare": {
+              "observed": 0.1816,
+              "min": 0.1733,
+              "max": 0.1733,
+              "median": 0.1733,
+              "delta": 0.0083,
+              "outside": 0.0083
+            },
+            "strongEdgeShare": {
+              "observed": 0.0802,
+              "min": 0.0796,
+              "max": 0.0796,
+              "median": 0.0796,
+              "delta": 0.0006,
+              "outside": 0.0006
+            }
+          }
+        },
+        {
+          "label": "Title, pose and editorial context",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5699,
+              "min": 0.5829,
+              "max": 0.5829,
+              "median": 0.5829,
+              "delta": -0.013,
+              "outside": -0.013
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.03,
+              "min": 0.025,
+              "max": 0.025,
+              "median": 0.025,
+              "delta": 0.005,
+              "outside": 0.005
+            },
+            "nearWhiteShare": {
+              "observed": 0.323,
+              "min": 0.3331,
+              "max": 0.3331,
+              "median": 0.3331,
+              "delta": -0.0101,
+              "outside": -0.0101
+            },
+            "strongEdgeShare": {
+              "observed": 0.0834,
+              "min": 0.0863,
+              "max": 0.0863,
+              "median": 0.0863,
+              "delta": -0.0029,
+              "outside": -0.0029
+            }
+          }
+        }
+      ],
+      "targetPaint": [
+        {
+          "label": "Swept hair and open paper",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6192,
+              "min": 0.5877,
+              "max": 0.5877,
+              "median": 0.5877,
+              "delta": 0.0315,
+              "outside": 0.0315
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0231,
+              "min": -0.0133,
+              "max": -0.0133,
+              "median": -0.0133,
+              "delta": 0.0364,
+              "outside": 0.0364
+            },
+            "nearWhiteShare": {
+              "observed": 0.285,
+              "min": 0.252,
+              "max": 0.252,
+              "median": 0.252,
+              "delta": 0.033,
+              "outside": 0.033
+            },
+            "strongEdgeShare": {
+              "observed": 0.0593,
+              "min": 0.0441,
+              "max": 0.0441,
+              "median": 0.0441,
+              "delta": 0.0152,
+              "outside": 0.0152
+            }
+          }
+        },
+        {
+          "label": "Eye, shoulder and hair contact",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5247,
+              "min": 0.5263,
+              "max": 0.5263,
+              "median": 0.5263,
+              "delta": -0.0016,
+              "outside": -0.0016
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0379,
+              "min": 0.0192,
+              "max": 0.0192,
+              "median": 0.0192,
+              "delta": 0.0187,
+              "outside": 0.0187
+            },
+            "nearWhiteShare": {
+              "observed": 0.1818,
+              "min": 0.1733,
+              "max": 0.1733,
+              "median": 0.1733,
+              "delta": 0.0085,
+              "outside": 0.0085
+            },
+            "strongEdgeShare": {
+              "observed": 0.0816,
+              "min": 0.0796,
+              "max": 0.0796,
+              "median": 0.0796,
+              "delta": 0.002,
+              "outside": 0.002
+            }
+          }
+        },
+        {
+          "label": "Title, pose and editorial context",
+          "features": {
+            "meanLuma": {
+              "observed": 0.572,
+              "min": 0.5829,
+              "max": 0.5829,
+              "median": 0.5829,
+              "delta": -0.0109,
+              "outside": -0.0109
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.03,
+              "min": 0.025,
+              "max": 0.025,
+              "median": 0.025,
+              "delta": 0.005,
+              "outside": 0.005
+            },
+            "nearWhiteShare": {
+              "observed": 0.3304,
+              "min": 0.3331,
+              "max": 0.3331,
+              "median": 0.3331,
+              "delta": -0.0027,
+              "outside": -0.0027
+            },
+            "strongEdgeShare": {
+              "observed": 0.0876,
+              "min": 0.0863,
+              "max": 0.0863,
+              "median": 0.0863,
+              "delta": 0.0013,
+              "outside": 0.0013
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "profile-coherent-wind-swept-locks-words.png",
+      "sha256": "9902cadb69643f0407d1734dedf27e865ea1f5795134ef936822f294664abc1b",
+      "target": "profile-fold-pass-combined.png",
+      "targetSha256": "4e5a0a8ae0e54dbeb608a012bd3e5802abc956895d172db3022112d6f0c83e13",
+      "origin": "generated-retouch",
+      "draft": "drafts/profile-coherent-wind-swept-locks.json",
+      "regions": "regions/profile-coherent-wind-swept-locks.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nGroup the broad leftward hair sweep into two overlapping champagne and taupe masses with fewer open loops.\n\nChange only these elements:\n- Redraw and repaint the body of champagne hair that streams into the white left half behind the teal near shoulder. Condense the mass of isolated S-shaped ribbons into two interleaved groups with a larger continuous shaded body across the lower middle. Where three large white gaps cut the middle and lower wisps apart, bridge the innermost gaps with medium warm taupe hair behind the lighter upper locks. Leave two smaller openings around the turning top shapes and one tiny air nick at the very outside. Bring the tips in from the left paper edge slightly and concentrate the loose animation in a few thick curved points above the issue badge. Keep the direction of the biggest top arc and its shoulder contact. Use light beige on the upper facing locks, warm medium taupe on the folds beneath, and hook a few little irregular ivory lights into the turns. Keep the dark contour taper and show clear volumes with slightly opaque shaded edges. The paper outside this hair still feels clean and open.\n\nPreserve these elements:\n- Return the exact full 954 × 1648 portrait, or exactly 477 parts wide by 824 tall. Keep the existing face and gaze, cap, forward hair around the temple and jaw, tied hair on the viewer's right, running pose, blue teal and pink uniform, glove, book, cropped typography, number disk, credits, and imprint.\n\nImage inputs in attachment order:\nImage 1 (target): Edit and return the full first printed cover. Keep the original adult character and the cover typography exact.\n\nKeep the image free of long continuous glossy strips through each lock, hollow spirals across the lower body of hair, new color in the background, new hair decorations, new text, changed trim.",
+      "attachments": [
+        "profile-fold-pass-combined.png"
+      ],
+      "attachmentDigests": {
+        "profile-fold-pass-combined.png": "4e5a0a8ae0e54dbeb608a012bd3e5802abc956895d172db3022112d6f0c83e13"
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 0.13,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "draftFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 0.13,
+        "withinTolerance": true
+      },
+      "editRegions": [
+        [
+          0.004,
+          0.217,
+          0.607,
+          0.224
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 32770,
+          "changedPixels": 13349,
+          "meanChannelDelta": 0.1164,
+          "changedShare": 0.4074
+        },
+        "protected": {
+          "pixels": 204030,
+          "changedPixels": 2245,
+          "meanChannelDelta": 0.0083,
+          "changedShare": 0.011
+        }
+      },
+      "paint": [
+        {
+          "label": "Swept hair and open paper",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5919,
+              "min": 0.5877,
+              "max": 0.5877,
+              "median": 0.5877,
+              "delta": 0.0042,
+              "outside": 0.0042
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0003,
+              "min": -0.0133,
+              "max": -0.0133,
+              "median": -0.0133,
+              "delta": 0.013,
+              "outside": 0.013
+            },
+            "nearWhiteShare": {
+              "observed": 0.2201,
+              "min": 0.252,
+              "max": 0.252,
+              "median": 0.252,
+              "delta": -0.0319,
+              "outside": -0.0319
+            },
+            "strongEdgeShare": {
+              "observed": 0.0448,
+              "min": 0.0441,
+              "max": 0.0441,
+              "median": 0.0441,
+              "delta": 0.0007,
+              "outside": 0.0007
+            }
+          }
+        },
+        {
+          "label": "Eye, shoulder and hair contact",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5261,
+              "min": 0.5263,
+              "max": 0.5263,
+              "median": 0.5263,
+              "delta": -0.0002,
+              "outside": -0.0002
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0355,
+              "min": 0.0192,
+              "max": 0.0192,
+              "median": 0.0192,
+              "delta": 0.0163,
+              "outside": 0.0163
+            },
+            "nearWhiteShare": {
+              "observed": 0.1787,
+              "min": 0.1733,
+              "max": 0.1733,
+              "median": 0.1733,
+              "delta": 0.0054,
+              "outside": 0.0054
+            },
+            "strongEdgeShare": {
+              "observed": 0.0802,
+              "min": 0.0796,
+              "max": 0.0796,
+              "median": 0.0796,
+              "delta": 0.0006,
+              "outside": 0.0006
+            }
+          }
+        },
+        {
+          "label": "Title, pose and editorial context",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5668,
+              "min": 0.5829,
+              "max": 0.5829,
+              "median": 0.5829,
+              "delta": -0.0161,
+              "outside": -0.0161
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0255,
+              "min": 0.025,
+              "max": 0.025,
+              "median": 0.025,
+              "delta": 0.0005,
+              "outside": 0.0005
+            },
+            "nearWhiteShare": {
+              "observed": 0.3171,
+              "min": 0.3331,
+              "max": 0.3331,
+              "median": 0.3331,
+              "delta": -0.016,
+              "outside": -0.016
+            },
+            "strongEdgeShare": {
+              "observed": 0.0838,
+              "min": 0.0863,
+              "max": 0.0863,
+              "median": 0.0863,
+              "delta": -0.0025,
+              "outside": -0.0025
+            }
+          }
+        }
+      ],
+      "targetPaint": [
+        {
+          "label": "Swept hair and open paper",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6192,
+              "min": 0.5877,
+              "max": 0.5877,
+              "median": 0.5877,
+              "delta": 0.0315,
+              "outside": 0.0315
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0231,
+              "min": -0.0133,
+              "max": -0.0133,
+              "median": -0.0133,
+              "delta": 0.0364,
+              "outside": 0.0364
+            },
+            "nearWhiteShare": {
+              "observed": 0.285,
+              "min": 0.252,
+              "max": 0.252,
+              "median": 0.252,
+              "delta": 0.033,
+              "outside": 0.033
+            },
+            "strongEdgeShare": {
+              "observed": 0.0593,
+              "min": 0.0441,
+              "max": 0.0441,
+              "median": 0.0441,
+              "delta": 0.0152,
+              "outside": 0.0152
+            }
+          }
+        },
+        {
+          "label": "Eye, shoulder and hair contact",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5247,
+              "min": 0.5263,
+              "max": 0.5263,
+              "median": 0.5263,
+              "delta": -0.0016,
+              "outside": -0.0016
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0379,
+              "min": 0.0192,
+              "max": 0.0192,
+              "median": 0.0192,
+              "delta": 0.0187,
+              "outside": 0.0187
+            },
+            "nearWhiteShare": {
+              "observed": 0.1818,
+              "min": 0.1733,
+              "max": 0.1733,
+              "median": 0.1733,
+              "delta": 0.0085,
+              "outside": 0.0085
+            },
+            "strongEdgeShare": {
+              "observed": 0.0816,
+              "min": 0.0796,
+              "max": 0.0796,
+              "median": 0.0796,
+              "delta": 0.002,
+              "outside": 0.002
+            }
+          }
+        },
+        {
+          "label": "Title, pose and editorial context",
+          "features": {
+            "meanLuma": {
+              "observed": 0.572,
+              "min": 0.5829,
+              "max": 0.5829,
+              "median": 0.5829,
+              "delta": -0.0109,
+              "outside": -0.0109
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.03,
+              "min": 0.025,
+              "max": 0.025,
+              "median": 0.025,
+              "delta": 0.005,
+              "outside": 0.005
+            },
+            "nearWhiteShare": {
+              "observed": 0.3304,
+              "min": 0.3331,
+              "max": 0.3331,
+              "median": 0.3331,
+              "delta": -0.0027,
+              "outside": -0.0027
+            },
+            "strongEdgeShare": {
+              "observed": 0.0876,
+              "min": 0.0863,
+              "max": 0.0863,
+              "median": 0.0863,
+              "delta": 0.0013,
+              "outside": 0.0013
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "profile-lower-lock-shadow-edges.png",
+      "sha256": "e310d19a588a9f3fd55f02e121a5d785a37cf61afdb1b6a63d9acb3e28696936",
+      "target": "profile-coherent-wind-swept-locks-board.png",
+      "targetSha256": "22fb4947adb4f7e5624de133c5ef70bd5a1f4659b9636cfde53c2467b5e8db94",
+      "origin": "generated-retouch",
+      "draft": "drafts/profile-lower-lock-shadow-edges.json",
+      "regions": "regions/profile-lower-lock-shadow-edges.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nDefine three uneven shadow edges between the lower overlapping champagne hair locks above the volume badge.\n\nChange only these elements:\n- Inside the broad shaded left hair mass below the bright upper crest and immediately above and to the right of the green volume badge, make just three unequal overlapping shadow shapes in place of the repeated soft inner scallops. Closest to the white left paper, use one short ochre-gray tapered edge from the lower left curl inward, stopping after a finger-width. Above the badge at mid hair, give the brightest lower lock a flat warm taupe underside meeting the next lock at one slightly angular corner. Toward the shoulder let a slimmer curved dark contact tuck under the final lock and dissolve into a soft brown-gray midtone. Make these lines selective and only dark enough to describe depth. The lower locks should separate by paint and the tips remain connected behind the shoulder. Keep the upper two white openings, hooked crest, surrounding white paper, outer edges, and badge clearance exactly as drawn.\n\nPreserve these elements:\n- Return full original 954 × 1648, exactly 477:824. Preserve the masthead, title, badge, credit stack, imprint, gaze, face, cap, right ponytail, coat and glove, and book.\n\nImage inputs in attachment order:\nImage 1 (target): Keep this full generated cover and preserve all drawing outside the lower internal hair faces.\n\nKeep the image free of new hair openings, long parallel grooves, broad added gloss, changed outline, visible annotation, new text.",
+      "attachments": [
+        "profile-coherent-wind-swept-locks-board.png"
+      ],
+      "attachmentDigests": {
+        "profile-coherent-wind-swept-locks-board.png": "22fb4947adb4f7e5624de133c5ef70bd5a1f4659b9636cfde53c2467b5e8db94"
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 0.13,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0606,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "draftFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0606,
+        "tolerancePercent": 0.13,
+        "withinTolerance": true
+      },
+      "editRegions": [
+        [
+          0.036,
+          0.291,
+          0.441,
+          0.151
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 15908,
+          "changedPixels": 5637,
+          "meanChannelDelta": 0.0846,
+          "changedShare": 0.3544
+        },
+        "protected": {
+          "pixels": 220892,
+          "changedPixels": 1706,
+          "meanChannelDelta": 0.0087,
+          "changedShare": 0.0077
+        }
+      },
+      "paint": [
+        {
+          "label": "Swept hair and open paper",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6265,
+              "min": 0.5877,
+              "max": 0.5877,
+              "median": 0.5877,
+              "delta": 0.0388,
+              "outside": 0.0388
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0075,
+              "min": -0.0133,
+              "max": -0.0133,
+              "median": -0.0133,
+              "delta": 0.0208,
+              "outside": 0.0208
+            },
+            "nearWhiteShare": {
+              "observed": 0.2508,
+              "min": 0.252,
+              "max": 0.252,
+              "median": 0.252,
+              "delta": -0.0012,
+              "outside": -0.0012
+            },
+            "strongEdgeShare": {
+              "observed": 0.0431,
+              "min": 0.0441,
+              "max": 0.0441,
+              "median": 0.0441,
+              "delta": -0.001,
+              "outside": -0.001
+            }
+          }
+        },
+        {
+          "label": "Lower hair shadow and badge",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5901,
+              "min": 0.6283,
+              "max": 0.6283,
+              "median": 0.6283,
+              "delta": -0.0382,
+              "outside": -0.0382
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.038,
+              "min": -0.0324,
+              "max": -0.0324,
+              "median": -0.0324,
+              "delta": -0.0056,
+              "outside": -0.0056
+            },
+            "nearWhiteShare": {
+              "observed": 0.1456,
+              "min": 0.283,
+              "max": 0.283,
+              "median": 0.283,
+              "delta": -0.1374,
+              "outside": -0.1374
+            },
+            "strongEdgeShare": {
+              "observed": 0.0226,
+              "min": 0.0206,
+              "max": 0.0206,
+              "median": 0.0206,
+              "delta": 0.002,
+              "outside": 0.002
+            }
+          }
+        },
+        {
+          "label": "Eye and shoulder contact",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5368,
+              "min": 0.5263,
+              "max": 0.5263,
+              "median": 0.5263,
+              "delta": 0.0105,
+              "outside": 0.0105
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.045,
+              "min": 0.0192,
+              "max": 0.0192,
+              "median": 0.0192,
+              "delta": 0.0258,
+              "outside": 0.0258
+            },
+            "nearWhiteShare": {
+              "observed": 0.183,
+              "min": 0.1733,
+              "max": 0.1733,
+              "median": 0.1733,
+              "delta": 0.0097,
+              "outside": 0.0097
+            },
+            "strongEdgeShare": {
+              "observed": 0.081,
+              "min": 0.0796,
+              "max": 0.0796,
+              "median": 0.0796,
+              "delta": 0.0014,
+              "outside": 0.0014
+            }
+          }
+        }
+      ],
+      "targetPaint": [
+        {
+          "label": "Swept hair and open paper",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5934,
+              "min": 0.5877,
+              "max": 0.5877,
+              "median": 0.5877,
+              "delta": 0.0057,
+              "outside": 0.0057
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0077,
+              "min": -0.0133,
+              "max": -0.0133,
+              "median": -0.0133,
+              "delta": 0.021,
+              "outside": 0.021
+            },
+            "nearWhiteShare": {
+              "observed": 0.2436,
+              "min": 0.252,
+              "max": 0.252,
+              "median": 0.252,
+              "delta": -0.0084,
+              "outside": -0.0084
+            },
+            "strongEdgeShare": {
+              "observed": 0.0441,
+              "min": 0.0441,
+              "max": 0.0441,
+              "median": 0.0441,
+              "delta": 0,
+              "outside": 0
+            }
+          }
+        },
+        {
+          "label": "Lower hair shadow and badge",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5293,
+              "min": 0.6283,
+              "max": 0.6283,
+              "median": 0.6283,
+              "delta": -0.099,
+              "outside": -0.099
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0326,
+              "min": -0.0324,
+              "max": -0.0324,
+              "median": -0.0324,
+              "delta": -0.0002,
+              "outside": -0.0002
+            },
+            "nearWhiteShare": {
+              "observed": 0.1357,
+              "min": 0.283,
+              "max": 0.283,
+              "median": 0.283,
+              "delta": -0.1473,
+              "outside": -0.1473
+            },
+            "strongEdgeShare": {
+              "observed": 0.023,
+              "min": 0.0206,
+              "max": 0.0206,
+              "median": 0.0206,
+              "delta": 0.0024,
+              "outside": 0.0024
+            }
+          }
+        },
+        {
+          "label": "Eye and shoulder contact",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5316,
+              "min": 0.5263,
+              "max": 0.5263,
+              "median": 0.5263,
+              "delta": 0.0053,
+              "outside": 0.0053
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0415,
+              "min": 0.0192,
+              "max": 0.0192,
+              "median": 0.0192,
+              "delta": 0.0223,
+              "outside": 0.0223
+            },
+            "nearWhiteShare": {
+              "observed": 0.1816,
+              "min": 0.1733,
+              "max": 0.1733,
+              "median": 0.1733,
+              "delta": 0.0083,
+              "outside": 0.0083
+            },
+            "strongEdgeShare": {
+              "observed": 0.0802,
+              "min": 0.0796,
+              "max": 0.0796,
+              "median": 0.0796,
+              "delta": 0.0006,
+              "outside": 0.0006
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "sweep": [
+      [
+        {
+          "candidate": "profile-coherent-wind-swept-locks-board.png",
+          "sha256": "22fb4947adb4f7e5624de133c5ef70bd5a1f4659b9636cfde53c2467b5e8db94",
+          "references": [
+            "ref-15"
+          ],
+          "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+          "reviewer": "independent blind visual reviewer, Profile Runner grouped locks sweep 1",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "The broad left sweep and low lobe echo the source, with a higher face and more space around the book."
+            },
+            "values": {
+              "score": 18,
+              "evidence": "Tan-beige is the closest color match, though the lower hair skews mauve."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "The top hook and fine tips hold, while lower scallops obscure separate overlaps."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Broad reflection and blurred grooves lose the source's broken shadow shapes."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "The oversized masthead and credits hold, with a smaller publisher imprint."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Draw two or three tapered overlaps across the lower scallops using firmer ochre shadow edges.",
+          "origin": "generated-retouch",
+          "variant": "Profile Runner grouped windswept locks with two source paint crops"
+        },
+        {
+          "candidate": "profile-fold-pass-combined.png",
+          "sha256": "4e5a0a8ae0e54dbeb608a012bd3e5802abc956895d172db3022112d6f0c83e13",
+          "references": [
+            "ref-15"
+          ],
+          "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+          "reviewer": "independent blind visual reviewer, Profile Runner grouped locks sweep 1",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Open loops spread into the white channel between masthead and badge."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Cream highlights maintain value structure, with cooler violet-taupe and saturated teal and pink."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Hooked tips are well defined, with more white openings than in the source."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Distinct shadow bands show structure, though the rims are brighter and smoother."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "The strong shared hierarchy holds, with a smaller foot imprint."
+            }
+          },
+          "quality": {
+            "score": 93,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Connect the two lower strands with a shaded overlap and retain their separate tips.",
+          "origin": "generated-retouch",
+          "variant": "fold pass order, combined"
+        },
+        {
+          "candidate": "profile-coherent-wind-swept-locks-words.png",
+          "sha256": "9902cadb69643f0407d1734dedf27e865ea1f5795134ef936822f294664abc1b",
+          "references": [
+            "ref-15"
+          ],
+          "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+          "reviewer": "independent blind visual reviewer, Profile Runner grouped locks sweep 1",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "The compact sweep preserves solid mass and volume badge clearance."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Teal gives strong contrast, while rose copper shifts warmer in pink and cooler in yellow."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Tips taper but interior lines follow parallel curves."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Directional striations read as hair with glossier continuous highlights."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "The serif, title and stacked credits remain credible, with a smaller footer."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Break the two strongest shine bands and add short irregular straw-gold accents.",
+          "origin": "generated-retouch",
+          "variant": "Profile Runner grouped windswept locks using the same wording alone"
+        }
+      ],
+      [
+        {
+          "candidate": "profile-fold-pass-combined.png",
+          "sha256": "4e5a0a8ae0e54dbeb608a012bd3e5802abc956895d172db3022112d6f0c83e13",
+          "references": [
+            "ref-15"
+          ],
+          "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+          "reviewer": "independent blind visual reviewer, Profile Runner grouped locks sweep 2",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "The figure, credit column and book align, while repeated white openings fragment the left silhouette."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Teal and pink carry over with cooler mauve-brown hair."
+            },
+            "drawing": {
+              "score": 13,
+              "evidence": "Separate S-ribbons and angular face depart from grouped locks and a rounder eye."
+            },
+            "material": {
+              "score": 12,
+              "evidence": "Repeated smooth shine and cloth gradients lose broken light and ink edges."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "The masthead, title, roundel and imprint follow the layout with different widths."
+            }
+          },
+          "quality": {
+            "score": 87,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Join the lower left locks into two tapered overlapping masses and leave one top opening.",
+          "origin": "generated-retouch",
+          "variant": "fold pass order, combined"
+        },
+        {
+          "candidate": "profile-coherent-wind-swept-locks-words.png",
+          "sha256": "9902cadb69643f0407d1734dedf27e865ea1f5795134ef936822f294664abc1b",
+          "references": [
+            "ref-15"
+          ],
+          "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+          "reviewer": "independent blind visual reviewer, Profile Runner grouped locks sweep 2",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "A full left sweep balances the head and badge."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Rose-taupe shifts away from the source's cream and honey."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Broad tapered locks interleave cleanly, with fewer internal lines and a smaller eye."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Polished shine and soft gradients smooth out angular reflections."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "The shared masthead, title, badge and imprint preserve the hierarchy."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Break the longest highlight into irregular cream facets edged with warm khaki.",
+          "origin": "generated-retouch",
+          "variant": "Profile Runner grouped windswept locks using the same wording alone"
+        },
+        {
+          "candidate": "profile-coherent-wind-swept-locks-board.png",
+          "sha256": "22fb4947adb4f7e5624de133c5ef70bd5a1f4659b9636cfde53c2467b5e8db94",
+          "references": [
+            "ref-15"
+          ],
+          "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+          "reviewer": "independent blind visual reviewer, Profile Runner grouped locks sweep 2",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "The left sweep, top opening and badge clearance follow the source closely."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "The beige crown and cream glints are close, with a darker cooler underside."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Hooked tips and fine lines fit, while the lower sweep merges into one mass."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Repeated blur makes the lower hair less sharply drawn."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Masthead, credits, number and small imprint work in the printed hierarchy."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Divide the lower mass into tapered clumps with thin contours and stepped values.",
+          "origin": "generated-retouch",
+          "variant": "Profile Runner grouped windswept locks with two source paint crops"
+        }
+      ],
+      [
+        {
+          "candidate": "profile-coherent-wind-swept-locks-words.png",
+          "sha256": "9902cadb69643f0407d1734dedf27e865ea1f5795134ef936822f294664abc1b",
+          "references": [
+            "ref-15"
+          ],
+          "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+          "reviewer": "independent blind visual reviewer, Profile Runner grouped locks sweep 3",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "The white field and profile crop hold while compact hair hangs nearer the badge."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Teal, pink and white work, with cooler rose-taupe hair."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Repeated S-curves lose irregular hooked edges and ink."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Shiny rim lines and silky gradients look glossier."
+            },
+            "typography": {
+              "score": 19,
+              "evidence": "The serif, title, medallion and imprint read cleanly."
+            }
+          },
+          "quality": {
+            "score": 93,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Use three irregular tufts with short broad cream highlights on their crests.",
+          "origin": "generated-retouch",
+          "variant": "Profile Runner grouped windswept locks using the same wording alone"
+        },
+        {
+          "candidate": "profile-coherent-wind-swept-locks-board.png",
+          "sha256": "22fb4947adb4f7e5624de133c5ef70bd5a1f4659b9636cfde53c2467b5e8db94",
+          "references": [
+            "ref-15"
+          ],
+          "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+          "reviewer": "independent blind visual reviewer, Profile Runner grouped locks sweep 3",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "The connected silhouette, high crest and recurved tip are closest, with a fuller lower edge."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Beige crests approach the source with pink-mauve underneath."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Tapered outlines and connected locks are convincing, with fewer angular interior shapes."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Broad highlight bands fit, while scalloped shadows are soft and repetitive."
+            },
+            "typography": {
+              "score": 19,
+              "evidence": "The shared number, title and credits give a convincing printed hierarchy."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Replace the underside scallops with distinct shadow shapes and a few tapered ink accents.",
+          "origin": "generated-retouch",
+          "variant": "Profile Runner grouped windswept locks with two source paint crops"
+        },
+        {
+          "candidate": "profile-fold-pass-combined.png",
+          "sha256": "4e5a0a8ae0e54dbeb608a012bd3e5802abc956895d172db3022112d6f0c83e13",
+          "references": [
+            "ref-15"
+          ],
+          "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+          "reviewer": "independent blind visual reviewer, Profile Runner grouped locks sweep 3",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Title, figure and badge hold while white holes break up the left fan."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Pale highlights and ash-lilac grooves give cool color and strong contrast."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Open alternating ribbons read thinner than the source's thick tufts."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Smooth narrow gloss looks satin-like."
+            },
+            "typography": {
+              "score": 19,
+              "evidence": "The masthead, header, badge and imprint remain legible."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Merge two lower loops into a solid overlap with a small negative-space opening.",
+          "origin": "generated-retouch",
+          "variant": "fold pass order, combined"
+        }
+      ]
+    ],
+    "underside": [
+      [
+        {
+          "candidate": "profile-fold-pass-combined.png",
+          "sha256": "4e5a0a8ae0e54dbeb608a012bd3e5802abc956895d172db3022112d6f0c83e13",
+          "references": [
+            "ref-15"
+          ],
+          "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+          "reviewer": "independent blind visual reviewer, Profile Runner grouped locks underside 1",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Shared printed composition holds, with white channels through the swept hair."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Navy, pale blue and pink fit, with cooler mauve hair and repeated ivory."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Individually outlined ribbons have more gaps and separation than the source."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Repeated gloss makes the hair read like polished ribbon."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Type follows the correct hierarchy with a smaller imprint and brighter badge."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 92,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Close some white channels and join the lower locks into one sweep with a few hooks.",
+          "origin": "generated-retouch",
+          "variant": "fold pass order, combined"
+        },
+        {
+          "candidate": "profile-coherent-wind-swept-locks-board.png",
+          "sha256": "22fb4947adb4f7e5624de133c5ef70bd5a1f4659b9636cfde53c2467b5e8db94",
+          "references": [
+            "ref-15"
+          ],
+          "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+          "reviewer": "independent blind visual reviewer, Profile Runner grouped locks underside 1",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 19,
+              "evidence": "The grouped hair mass leaves a source-like shape above the badge."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Deep teal and pink preserve the palette structure, with mauve under beige."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Nested tapered forms echo the source pattern, though face contours are sleeker."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Shadow bands give more depth, with smoother paint than the source's sharp facets."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Masthead and stacked credits hold with a more compact imprint."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Sharpen two tapered internal boundaries and warm the muted hair shadows.",
+          "origin": "generated-retouch",
+          "variant": "Profile Runner grouped windswept locks with two source paint crops"
+        },
+        {
+          "candidate": "profile-lower-lock-shadow-edges.png",
+          "sha256": "e310d19a588a9f3fd55f02e121a5d785a37cf61afdb1b6a63d9acb3e28696936",
+          "references": [
+            "ref-15"
+          ],
+          "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+          "reviewer": "independent blind visual reviewer, Profile Runner grouped locks underside 1",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 19,
+              "evidence": "The same grouped silhouette follows the source's footprint."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Dusty mauve and high ivory differ from warm khaki blond."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "The lower lock forms a broad, nearly flat-bottomed inset."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "The broad smooth hair plane loses structure and looks embossed."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "The masthead, print stack and badge hold with a smaller imprint."
+            }
+          },
+          "quality": {
+            "score": 87,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 93,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Replace the broad inset with staggered crescent shadows following the curls.",
+          "origin": "generated-retouch",
+          "variant": "Profile Runner local lower-lock shadow edges from the guided hair"
+        }
+      ],
+      [
+        {
+          "candidate": "profile-coherent-wind-swept-locks-board.png",
+          "sha256": "22fb4947adb4f7e5624de133c5ef70bd5a1f4659b9636cfde53c2467b5e8db94",
+          "references": [
+            "ref-15"
+          ],
+          "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+          "reviewer": "independent blind visual reviewer, Profile Runner grouped locks underside 2",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 19,
+              "evidence": "The compact, joined hair covers the source's left silhouette."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Cool mauve differs from beige, ochre and cream in the source."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Nested directional hooks preserve the lock flow."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Repeated blended grooves and glossy rims replace selective hard edges."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Serif and printed elements retain the hierarchy, with a smaller imprint."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Replace repeated grooves with two tapered shadow edges and a fine accent near the left tip.",
+          "origin": "generated-retouch",
+          "variant": "Profile Runner grouped windswept locks with two source paint crops"
+        },
+        {
+          "candidate": "profile-lower-lock-shadow-edges.png",
+          "sha256": "e310d19a588a9f3fd55f02e121a5d785a37cf61afdb1b6a63d9acb3e28696936",
+          "references": [
+            "ref-15"
+          ],
+          "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+          "reviewer": "independent blind visual reviewer, Profile Runner grouped locks underside 2",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 19,
+              "evidence": "The compact shape and cover geometry correspond to the source."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Navy, teal and pink match broadly, while the shaded locks remain cool."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "A shelf-like edge replaces nested hooks in the lower mass."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "A simpler transition gives a blank, less articulated plane."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "The shared masthead, title, badge and small imprint preserve format."
+            }
+          },
+          "quality": {
+            "score": 88,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Taper the flat edge around two curls and add a small cool lower plane.",
+          "origin": "generated-retouch",
+          "variant": "Profile Runner local lower-lock shadow edges from the guided hair"
+        },
+        {
+          "candidate": "profile-fold-pass-combined.png",
+          "sha256": "4e5a0a8ae0e54dbeb608a012bd3e5802abc956895d172db3022112d6f0c83e13",
+          "references": [
+            "ref-15"
+          ],
+          "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+          "reviewer": "independent blind visual reviewer, Profile Runner grouped locks underside 2",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Pose, title and imprint align, with white gaps across the left mass."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Bright rims and mauve-lilac shadow differ from cream and ochre."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Separate S-curves open up more paper than source."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Polished reflective rims make the hair look like ribbons."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "The oversized masthead and stacked credits keep the print hierarchy."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Bridge the two largest lower gaps and shorten the white rims.",
+          "origin": "generated-retouch",
+          "variant": "fold pass order, combined"
+        }
+      ],
+      [
+        {
+          "candidate": "profile-lower-lock-shadow-edges.png",
+          "sha256": "e310d19a588a9f3fd55f02e121a5d785a37cf61afdb1b6a63d9acb3e28696936",
+          "references": [
+            "ref-15"
+          ],
+          "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+          "reviewer": "independent blind visual reviewer, Profile Runner grouped locks underside 3",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "The main hierarchy and broad left sweep work, with a fuller lower lobe."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "A cool mauve underside lacks the source's warmer stone and caramel."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "The major shadow edge is definite but has little curved internal drawing."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Cream speculars and suit light remain smooth and glossy."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "The large serif, credits and disk hold, with a smaller and thinner imprint."
+            }
+          },
+          "quality": {
+            "score": 85,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 91,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Add tapered warm shadow shapes with one curved seam and retain the firm main edge.",
+          "origin": "generated-retouch",
+          "variant": "Profile Runner local lower-lock shadow edges from the guided hair"
+        },
+        {
+          "candidate": "profile-fold-pass-combined.png",
+          "sha256": "4e5a0a8ae0e54dbeb608a012bd3e5802abc956895d172db3022112d6f0c83e13",
+          "references": [
+            "ref-15"
+          ],
+          "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+          "reviewer": "independent blind visual reviewer, Profile Runner grouped locks underside 3",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Open loops change the paper balance around the volume badge."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Similar costume colors contrast with lilac and repeated pale rims."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Clean separated ribbons lose a unified lock silhouette."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Metallic gloss covers almost every ribbon."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "The shared printed hierarchy holds with smaller footer type."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 92,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Join two lower locks, leave one small opening and reserve pale light for the top turn.",
+          "origin": "generated-retouch",
+          "variant": "fold pass order, combined"
+        },
+        {
+          "candidate": "profile-coherent-wind-swept-locks-board.png",
+          "sha256": "22fb4947adb4f7e5624de133c5ef70bd5a1f4659b9636cfde53c2467b5e8db94",
+          "references": [
+            "ref-15"
+          ],
+          "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+          "reviewer": "independent blind visual reviewer, Profile Runner grouped locks underside 3",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "The broad wave and unified underside approach source with more weight under the crown."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Cool taupe and pink bands make the underside darker and busier."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Nested contours convey locks, though drawing depends on blurred shading."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Gradual transitions replace the reference's firm light boundaries."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Strong masthead, title and stacked credits retain hierarchy, with an undersized imprint."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 91,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Merge repeated arcs into two larger warm planes and taper one contour along the lowest curl.",
+          "origin": "generated-retouch",
+          "variant": "Profile Runner grouped windswept locks with two source paint crops"
+        }
+      ]
+    ]
+  },
+  "comparisons": {
+    "sweep": {
+      "anchor": "profile-fold-pass-combined.png",
+      "references": [
+        "ref-15"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, Profile Runner grouped locks sweep 1",
+        "independent blind visual reviewer, Profile Runner grouped locks sweep 2",
+        "independent blind visual reviewer, Profile Runner grouped locks sweep 3"
+      ],
+      "comparisons": [
+        {
+          "candidate": "profile-coherent-wind-swept-locks-board.png",
+          "reviewed": 3,
+          "wins": 2,
+          "ties": 1,
+          "losses": 0,
+          "style": {
+            "minimum": 83,
+            "median": 83,
+            "maximum": 87
+          },
+          "pairedStyleDifference": {
+            "minimum": 0,
+            "median": 6,
+            "maximum": 8
+          },
+          "quality": {
+            "minimum": 89,
+            "median": 90,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 95,
+            "median": 96,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Profile Runner grouped locks sweep 1",
+              "anchorStyle": 83,
+              "style": 83,
+              "quality": 90,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Profile Runner grouped locks sweep 2",
+              "anchorStyle": 75,
+              "style": 83,
+              "quality": 89,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Profile Runner grouped locks sweep 3",
+              "anchorStyle": 81,
+              "style": 87,
+              "quality": 92,
+              "type": 95
+            }
+          ]
+        },
+        {
+          "candidate": "profile-coherent-wind-swept-locks-words.png",
+          "reviewed": 3,
+          "wins": 2,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 80,
+            "median": 82,
+            "maximum": 83
+          },
+          "pairedStyleDifference": {
+            "minimum": -1,
+            "median": 2,
+            "maximum": 5
+          },
+          "quality": {
+            "minimum": 92,
+            "median": 92,
+            "maximum": 93
+          },
+          "type": {
+            "minimum": 95,
+            "median": 96,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Profile Runner grouped locks sweep 1",
+              "anchorStyle": 83,
+              "style": 82,
+              "quality": 92,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Profile Runner grouped locks sweep 2",
+              "anchorStyle": 75,
+              "style": 80,
+              "quality": 92,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Profile Runner grouped locks sweep 3",
+              "anchorStyle": 81,
+              "style": 83,
+              "quality": 93,
+              "type": 95
+            }
+          ]
+        }
+      ]
+    },
+    "underside": {
+      "anchor": "profile-fold-pass-combined.png",
+      "references": [
+        "ref-15"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, Profile Runner grouped locks underside 1",
+        "independent blind visual reviewer, Profile Runner grouped locks underside 2",
+        "independent blind visual reviewer, Profile Runner grouped locks underside 3"
+      ],
+      "comparisons": [
+        {
+          "candidate": "profile-coherent-wind-swept-locks-board.png",
+          "reviewed": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 79,
+            "median": 86,
+            "maximum": 86
+          },
+          "pairedStyleDifference": {
+            "minimum": 3,
+            "median": 5,
+            "maximum": 7
+          },
+          "quality": {
+            "minimum": 89,
+            "median": 91,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 91,
+            "median": 94,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Profile Runner grouped locks underside 1",
+              "anchorStyle": 79,
+              "style": 86,
+              "quality": 92,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Profile Runner grouped locks underside 2",
+              "anchorStyle": 81,
+              "style": 86,
+              "quality": 91,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Profile Runner grouped locks underside 3",
+              "anchorStyle": 76,
+              "style": 79,
+              "quality": 89,
+              "type": 91
+            }
+          ]
+        },
+        {
+          "candidate": "profile-lower-lock-shadow-edges.png",
+          "reviewed": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 79,
+            "median": 83,
+            "maximum": 84
+          },
+          "pairedStyleDifference": {
+            "minimum": 3,
+            "median": 3,
+            "maximum": 4
+          },
+          "quality": {
+            "minimum": 85,
+            "median": 87,
+            "maximum": 88
+          },
+          "type": {
+            "minimum": 91,
+            "median": 93,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Profile Runner grouped locks underside 1",
+              "anchorStyle": 79,
+              "style": 83,
+              "quality": 87,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Profile Runner grouped locks underside 2",
+              "anchorStyle": 81,
+              "style": 84,
+              "quality": 88,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Profile Runner grouped locks underside 3",
+              "anchorStyle": 76,
+              "style": 79,
+              "quality": 85,
+              "type": 91
+            }
+          ]
+        }
+      ]
+    },
+    "undersideAgainstBoard": {
+      "anchor": "profile-coherent-wind-swept-locks-board.png",
+      "references": [
+        "ref-15"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, Profile Runner grouped locks underside 1",
+        "independent blind visual reviewer, Profile Runner grouped locks underside 2",
+        "independent blind visual reviewer, Profile Runner grouped locks underside 3"
+      ],
+      "comparisons": [
+        {
+          "candidate": "profile-fold-pass-combined.png",
+          "reviewed": 3,
+          "wins": 0,
+          "ties": 0,
+          "losses": 3,
+          "style": {
+            "minimum": 76,
+            "median": 79,
+            "maximum": 81
+          },
+          "pairedStyleDifference": {
+            "minimum": -7,
+            "median": -5,
+            "maximum": -3
+          },
+          "quality": {
+            "minimum": 90,
+            "median": 90,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 92,
+            "median": 92,
+            "maximum": 95
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Profile Runner grouped locks underside 1",
+              "anchorStyle": 86,
+              "style": 79,
+              "quality": 90,
+              "type": 92
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Profile Runner grouped locks underside 2",
+              "anchorStyle": 86,
+              "style": 81,
+              "quality": 90,
+              "type": 95
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Profile Runner grouped locks underside 3",
+              "anchorStyle": 79,
+              "style": 76,
+              "quality": 92,
+              "type": 92
+            }
+          ]
+        },
+        {
+          "candidate": "profile-lower-lock-shadow-edges.png",
+          "reviewed": 3,
+          "wins": 0,
+          "ties": 1,
+          "losses": 2,
+          "style": {
+            "minimum": 79,
+            "median": 83,
+            "maximum": 84
+          },
+          "pairedStyleDifference": {
+            "minimum": -3,
+            "median": -2,
+            "maximum": 0
+          },
+          "quality": {
+            "minimum": 85,
+            "median": 87,
+            "maximum": 88
+          },
+          "type": {
+            "minimum": 91,
+            "median": 93,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Profile Runner grouped locks underside 1",
+              "anchorStyle": 86,
+              "style": 83,
+              "quality": 87,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Profile Runner grouped locks underside 2",
+              "anchorStyle": 86,
+              "style": 84,
+              "quality": 88,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Profile Runner grouped locks underside 3",
+              "anchorStyle": 79,
+              "style": 79,
+              "quality": 85,
+              "type": 91
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
