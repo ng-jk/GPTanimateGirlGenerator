@@ -39946,6 +39946,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Break the straight bevel beneath the foreground plate into two stepped planes with dark edges."
+    },
+    {
+      "candidate": "warden-front-plate-overlap-crop.png",
+      "sha256": "e397d40b33ba1b773fb3cdfe46c3492ee37e0ee30c9a68101ab581ac7c947352",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden stepped front armor overlap with a source metal crop",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, front plate overlap a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The plates restore layering with a larger lower-right wedge."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Two pale reflections over a dark base recover steel contrast."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The head angle and gaze are close, with a softer jaw and finer strands."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "Overlap thickness reads, but the straight bright edge and notch look machined."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "Title, credits and badge follow the source order with a glossier title and smaller badge."
+        }
+      },
+      "quality": {
+        "score": 89,
+        "evidence": "Blind visual assessment of illustration finish across the cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Round the abrupt notch and taper the bevel highlight through the bend."
+    },
+    {
+      "candidate": "warden-front-plate-overlap-words.png",
+      "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden curved front armor overlap and contact shadow, words only",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, front plate overlap a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "Sword and curved overlap preserve depth with a larger lower-right opening."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Pale steel faces and blue base are close, while the torso stays darker."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "Forward stare holds; the cheek is rounder and hair contours finer."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "The curved bevel and graded reflection are close, with sparse plate details."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "Oversize serif and stacked credits carry hierarchy with a shinier title and smaller badge."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Blind visual assessment of illustration finish across the cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Elongate the cyan inset into a recessed inlay following the plate contour."
     }
   ],
   "crossChecks": [
@@ -62915,6 +63007,116 @@
         "type": 96
       },
       "note": "Add a short cyan reflection along the lower-right seam and taper its outline."
+    },
+    {
+      "candidate": "warden-lower-plate-local-seam.png",
+      "reference": "ref-19",
+      "group": "warden-front-plate-overlap-a",
+      "scores": {
+        "style": 76,
+        "quality": 86,
+        "type": 97
+      },
+      "note": "Replace the value boundary with a raised overlap and a narrow contact shadow."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-with-board.png",
+      "reference": "ref-19",
+      "group": "warden-front-plate-overlap-a",
+      "scores": {
+        "style": 74,
+        "quality": 86,
+        "type": 96
+      },
+      "note": "Replace the largest lower fold with a blue metal underplate."
+    },
+    {
+      "candidate": "warden-front-plate-overlap-words.png",
+      "reference": "ref-19",
+      "group": "warden-front-plate-overlap-b",
+      "scores": {
+        "style": 79,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Square off the joint and carry a thin recessed edge down from the blade."
+    },
+    {
+      "candidate": "warden-front-plate-overlap-crop.png",
+      "reference": "ref-19",
+      "group": "warden-front-plate-overlap-b",
+      "scores": {
+        "style": 80,
+        "quality": 91,
+        "type": 97
+      },
+      "note": "Brighten the face below the blade and stop the blue falloff at the stepped edge."
+    },
+    {
+      "candidate": "warden-lower-plate-local-seam.png",
+      "reference": "ref-19",
+      "group": "warden-front-plate-overlap-b",
+      "scores": {
+        "style": 78,
+        "quality": 87,
+        "type": 97
+      },
+      "note": "Give the plate division a bevel highlight and short contact shadow."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-with-board.png",
+      "reference": "ref-19",
+      "group": "warden-front-plate-overlap-b",
+      "scores": {
+        "style": 77,
+        "quality": 89,
+        "type": 97
+      },
+      "note": "Add overlapping blue support planes beneath the foreground plate."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-with-board.png",
+      "reference": "ref-19",
+      "group": "warden-front-plate-overlap-c",
+      "scores": {
+        "style": 75,
+        "quality": 89,
+        "type": 98
+      },
+      "note": "Break the lower plate into offset pieces with a narrow contact shadow."
+    },
+    {
+      "candidate": "warden-front-plate-overlap-crop.png",
+      "reference": "ref-19",
+      "group": "warden-front-plate-overlap-c",
+      "scores": {
+        "style": 81,
+        "quality": 92,
+        "type": 98
+      },
+      "note": "Broaden the dark cast shadow just below the notch."
+    },
+    {
+      "candidate": "warden-front-plate-overlap-words.png",
+      "reference": "ref-19",
+      "group": "warden-front-plate-overlap-c",
+      "scores": {
+        "style": 80,
+        "quality": 91,
+        "type": 98
+      },
+      "note": "Straighten the lower half of the curved join into an angular break."
+    },
+    {
+      "candidate": "warden-lower-plate-local-seam.png",
+      "reference": "ref-19",
+      "group": "warden-front-plate-overlap-c",
+      "scores": {
+        "style": 78,
+        "quality": 90,
+        "type": 98
+      },
+      "note": "Turn the thin seam below the diamond into a raised edge with a darker side face."
     }
   ]
 }

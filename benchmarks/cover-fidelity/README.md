@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.9/100** for style, with a range of **77–86/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. All ten renders are within 0.13% of their reference aspect ratios. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **82.1/100** for style, with a range of **79–86/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. All ten renders are within 0.13% of their reference aspect ratios. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -1344,6 +1344,12 @@ The first GPT Image edit replaced the continuous navy drapery with layered blue 
 A second edit added localized cyan reflections and separated the lower-left overlap. Three fresh blind reviewers scored it 80, 83 and 81 for style, three to six points above the current selection in the same reviews. Finish scored 92, 92 and 80. Cover type scored 97, 97 and 96. The remaining broad frontal plate needs a more distinct overlap with a tapered dark seam and short reflected edge. Both revisions stayed within 0.07% of the source aspect ratio. The second changed 1.47% of sampled pixels outside its planned edit area. [Drafts, crops, measurements and blind reviews](warden-armor-plane-and-seam-study.json)
 
 The latest variant missed the finish minimum in one review. The selected covers still average 81.9 for style, with zero at 100. The ledger holds 868 renders and 1,887 blind rechecks. [Current selection](reviews.json)
+
+## Separating Steel Warden's front plates
+
+Two GPT Image edits started from the same cyan-seam trial and separated the front armor under the curved sword. One sent a source crop that showed an angular inset. The words-only variant formed a gently curved bevel and made the contact shadow visible. Three clean reviewers scored the words-only version 81, 79 and 80 for style, 90, 90 and 91 for finish, and 97, 97 and 98 for cover type. The crop variant scored 80, 80 and 81 for style and 89, 91 and 92 for finish. Reviewers liked its clearer step and disagreed about the finish of its dark notch and bright rim. Both variants beat the selected cover for style in all three matched reviews. The selected cover scored 74, 77 and 75 in those same comparisons.
+
+Both edits stayed within 0.07% of the reference aspect ratio. The crop changed 1.03% of sampled pixels outside the planned window and the words-only edit changed 1.49%. The front armor sample in the selected revision is 17.66% near-white, compared with 24.45% in the source. The larger uninterrupted white opening below the plate and the glossy torso modeling remain visible differences. The words-only revision enters the shortlist at its lowest style review of 79. The ten-cover mean is now 82.1, with zero at 100. The ledger holds 870 renders and 1,897 blind rechecks. [Draft, exact prompts, measurements and matched reviews](warden-front-plate-overlap-study.json) · [Updated shortlist](reviews.json)
 
 ## Run the benchmark
 

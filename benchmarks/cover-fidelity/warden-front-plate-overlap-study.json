@@ -1,0 +1,1448 @@
+{
+  "reference": "ref-19",
+  "sourceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+  "regions": [
+    {
+      "label": "Front armor under the curved blade",
+      "reference": [
+        0.435,
+        0.628,
+        0.563,
+        0.339
+      ],
+      "candidate": [
+        0.417,
+        0.635,
+        0.582,
+        0.318
+      ]
+    },
+    {
+      "label": "Inset and seam paint",
+      "reference": [
+        0.526,
+        0.674,
+        0.404,
+        0.246
+      ],
+      "candidate": [
+        0.491,
+        0.706,
+        0.431,
+        0.227
+      ]
+    },
+    {
+      "label": "Focal pose and masthead",
+      "reference": [
+        0.26,
+        0.035,
+        0.715,
+        0.62
+      ],
+      "candidate": [
+        0.236,
+        0.032,
+        0.713,
+        0.64
+      ]
+    }
+  ],
+  "anchor": "warden-matched-ink-and-materials-with-board.png",
+  "direct": "warden-lower-plate-local-seam.png",
+  "priorDigests": {
+    "warden-matched-ink-and-materials-with-board.png": "9e7e7a31c73530e656258f28d5e4db47711f8f244e5f81c84ec2278345f251f8",
+    "warden-lower-plate-local-seam.png": "acbdc2176bc1d9cc408c2d225e8c4dc5e8061875fe8a3204669de100f4835065"
+  },
+  "finishCrop": {
+    "file": "warden-front-plate-overlap-finish.png",
+    "region": [
+      0.537,
+      0.665,
+      0.461,
+      0.29
+    ],
+    "sha256": "b5c79a11927e5f27e41fb39a580025026c7869f819e49c3539b44ea6af4b71db"
+  },
+  "evidence": [
+    {
+      "candidate": "warden-front-plate-overlap-crop.png",
+      "sha256": "e397d40b33ba1b773fb3cdfe46c3492ee37e0ee30c9a68101ab581ac7c947352",
+      "origin": "generated-retouch",
+      "draft": "drafts/warden-front-plate-overlap.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nSeparate the existing pale front armor into two overlapping plates within its existing outline.\n\nChange only these elements:\n- Edit only the large pale steel plate visible immediately BELOW the broad curved blade, inside its current outer rim. Keep the cyan diamond anchored in the narrow left-hand piece. Let the larger pale piece overlap on its right, forming a single shaded joint to the right of the diamond. Start this joint just beneath the blade around two thirds across the page, slope slightly right as it descends, change angle across one small inset step, then taper down and left toward the existing bottom point of the plate. Paint the seam as a blue-black recess with a short uneven ink lip at the step, and a narrow blue-gray turning face immediately to its right. Keep the darkest ink concentrated within one short interruption in the seam. Let the right-hand piece show a broad ivory-to-blue painted face with soft mids, and a single cool edge reflection near where it crosses over the left piece. Retain darker cobalt on the small left-facing section beneath the diamond. Keep the pale plate's current large silhouette intact. Make the new overlap read as two assembled pieces of enamel-painted metal with quiet opaque fields and a few deliberate marks.\n\nPreserve these elements:\n- Return the entire existing 477:824 cover. Keep the face, hair, pose, all clothing and gold fittings, both blade silhouettes and colors, cyan diamond, lower cyan reflections, dark armor tiers, ochre bracket, white right opening, every letter and badge, and every edge contact.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this complete generated page in place. Retain the original outline of every piece, except for the internal seam and painted modeling described in the change.\nImage 2 (finish): Read the transition where an ivory face overlaps an inset blue face: the dark stepped border, short cool reflection, and loss of its edge into midtone. Apply that handling to the original design in Image 1. Keep the generated diamond and all existing signs in Image 1.\n\nKeep the image free of second graphic or gem, large raised bolts, uniform heavy outlines, long glossy streaks, new clothing, new text, new background.",
+      "attachments": [
+        "warden-lower-plate-local-seam.png",
+        "warden-front-plate-overlap-finish.png"
+      ],
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "editRegions": [
+        [
+          0.407,
+          0.673,
+          0.589,
+          0.242
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 34164,
+          "meanChannelDelta": 0.057,
+          "changedShare": 0.3066
+        },
+        "protected": {
+          "pixels": 202636,
+          "meanChannelDelta": 0.0127,
+          "changedShare": 0.0103
+        }
+      },
+      "paint": [
+        {
+          "label": "Front armor under the curved blade",
+          "features": {
+            "meanLuma": {
+              "observed": 0.694,
+              "min": 0.6862,
+              "max": 0.6862,
+              "median": 0.6862,
+              "delta": 0.0078,
+              "outside": 0.0078
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.1274,
+              "min": 0.1142,
+              "max": 0.1142,
+              "median": 0.1142,
+              "delta": 0.0132,
+              "outside": 0.0132
+            },
+            "nearWhiteShare": {
+              "observed": 0.1801,
+              "min": 0.2445,
+              "max": 0.2445,
+              "median": 0.2445,
+              "delta": -0.0644,
+              "outside": -0.0644
+            },
+            "strongEdgeShare": {
+              "observed": 0.0314,
+              "min": 0.0508,
+              "max": 0.0508,
+              "median": 0.0508,
+              "delta": -0.0194,
+              "outside": -0.0194
+            }
+          }
+        },
+        {
+          "label": "Inset and seam paint",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6916,
+              "min": 0.7241,
+              "max": 0.7241,
+              "median": 0.7241,
+              "delta": -0.0325,
+              "outside": -0.0325
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.1655,
+              "min": 0.1226,
+              "max": 0.1226,
+              "median": 0.1226,
+              "delta": 0.0429,
+              "outside": 0.0429
+            },
+            "nearWhiteShare": {
+              "observed": 0.1479,
+              "min": 0.2412,
+              "max": 0.2412,
+              "median": 0.2412,
+              "delta": -0.0933,
+              "outside": -0.0933
+            },
+            "strongEdgeShare": {
+              "observed": 0.0221,
+              "min": 0.037,
+              "max": 0.037,
+              "median": 0.037,
+              "delta": -0.0149,
+              "outside": -0.0149
+            }
+          }
+        },
+        {
+          "label": "Focal pose and masthead",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5756,
+              "min": 0.5753,
+              "max": 0.5753,
+              "median": 0.5753,
+              "delta": 0.0003,
+              "outside": 0.0003
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0288,
+              "min": -0.0062,
+              "max": -0.0062,
+              "median": -0.0062,
+              "delta": 0.035,
+              "outside": 0.035
+            },
+            "nearWhiteShare": {
+              "observed": 0.1191,
+              "min": 0.1582,
+              "max": 0.1582,
+              "median": 0.1582,
+              "delta": -0.0391,
+              "outside": -0.0391
+            },
+            "strongEdgeShare": {
+              "observed": 0.112,
+              "min": 0.13,
+              "max": 0.13,
+              "median": 0.13,
+              "delta": -0.018,
+              "outside": -0.018
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "warden-front-plate-overlap-words.png",
+      "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+      "origin": "generated-retouch",
+      "draft": "drafts/warden-front-plate-overlap.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nSeparate the existing pale front armor into two overlapping plates within its existing outline.\n\nChange only these elements:\n- Edit only the large pale steel plate visible immediately BELOW the broad curved blade, inside its current outer rim. Keep the cyan diamond anchored in the narrow left-hand piece. Let the larger pale piece overlap on its right, forming a single shaded joint to the right of the diamond. Start this joint just beneath the blade around two thirds across the page, slope slightly right as it descends, change angle across one small inset step, then taper down and left toward the existing bottom point of the plate. Paint the seam as a blue-black recess with a short uneven ink lip at the step, and a narrow blue-gray turning face immediately to its right. Keep the darkest ink concentrated within one short interruption in the seam. Let the right-hand piece show a broad ivory-to-blue painted face with soft mids, and a single cool edge reflection near where it crosses over the left piece. Retain darker cobalt on the small left-facing section beneath the diamond. Keep the pale plate's current large silhouette intact. Make the new overlap read as two assembled pieces of enamel-painted metal with quiet opaque fields and a few deliberate marks.\n\nPreserve these elements:\n- Return the entire existing 477:824 cover. Keep the face, hair, pose, all clothing and gold fittings, both blade silhouettes and colors, cyan diamond, lower cyan reflections, dark armor tiers, ochre bracket, white right opening, every letter and badge, and every edge contact.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this complete generated page in place. Retain the original outline of every piece, except for the internal seam and painted modeling described in the change.\n\nKeep the image free of second graphic or gem, large raised bolts, uniform heavy outlines, long glossy streaks, new clothing, new text, new background.",
+      "attachments": [
+        "warden-lower-plate-local-seam.png"
+      ],
+      "withoutReference": "metal-edge",
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "editRegions": [
+        [
+          0.407,
+          0.673,
+          0.589,
+          0.242
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 34164,
+          "meanChannelDelta": 0.0493,
+          "changedShare": 0.2439
+        },
+        "protected": {
+          "pixels": 202636,
+          "meanChannelDelta": 0.0129,
+          "changedShare": 0.0149
+        }
+      },
+      "paint": [
+        {
+          "label": "Front armor under the curved blade",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6971,
+              "min": 0.6862,
+              "max": 0.6862,
+              "median": 0.6862,
+              "delta": 0.0109,
+              "outside": 0.0109
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.1255,
+              "min": 0.1142,
+              "max": 0.1142,
+              "median": 0.1142,
+              "delta": 0.0113,
+              "outside": 0.0113
+            },
+            "nearWhiteShare": {
+              "observed": 0.1766,
+              "min": 0.2445,
+              "max": 0.2445,
+              "median": 0.2445,
+              "delta": -0.0679,
+              "outside": -0.0679
+            },
+            "strongEdgeShare": {
+              "observed": 0.0323,
+              "min": 0.0508,
+              "max": 0.0508,
+              "median": 0.0508,
+              "delta": -0.0185,
+              "outside": -0.0185
+            }
+          }
+        },
+        {
+          "label": "Inset and seam paint",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6928,
+              "min": 0.7241,
+              "max": 0.7241,
+              "median": 0.7241,
+              "delta": -0.0313,
+              "outside": -0.0313
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.1626,
+              "min": 0.1226,
+              "max": 0.1226,
+              "median": 0.1226,
+              "delta": 0.04,
+              "outside": 0.04
+            },
+            "nearWhiteShare": {
+              "observed": 0.1377,
+              "min": 0.2412,
+              "max": 0.2412,
+              "median": 0.2412,
+              "delta": -0.1035,
+              "outside": -0.1035
+            },
+            "strongEdgeShare": {
+              "observed": 0.0227,
+              "min": 0.037,
+              "max": 0.037,
+              "median": 0.037,
+              "delta": -0.0143,
+              "outside": -0.0143
+            }
+          }
+        },
+        {
+          "label": "Focal pose and masthead",
+          "features": {
+            "meanLuma": {
+              "observed": 0.579,
+              "min": 0.5753,
+              "max": 0.5753,
+              "median": 0.5753,
+              "delta": 0.0037,
+              "outside": 0.0037
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0283,
+              "min": -0.0062,
+              "max": -0.0062,
+              "median": -0.0062,
+              "delta": 0.0345,
+              "outside": 0.0345
+            },
+            "nearWhiteShare": {
+              "observed": 0.1202,
+              "min": 0.1582,
+              "max": 0.1582,
+              "median": 0.1582,
+              "delta": -0.038,
+              "outside": -0.038
+            },
+            "strongEdgeShare": {
+              "observed": 0.1115,
+              "min": 0.13,
+              "max": 0.13,
+              "median": 0.13,
+              "delta": -0.0185,
+              "outside": -0.0185
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "comparisons": {
+    "selection": {
+      "anchor": "warden-matched-ink-and-materials-with-board.png",
+      "references": [
+        "ref-19"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, front plate overlap a",
+        "independent blind visual reviewer, front plate overlap b",
+        "independent blind visual reviewer, front plate overlap c"
+      ],
+      "comparisons": [
+        {
+          "candidate": "warden-lower-plate-local-seam.png",
+          "reviewed": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 76,
+            "median": 78,
+            "maximum": 78
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 2,
+            "maximum": 3
+          },
+          "quality": {
+            "minimum": 86,
+            "median": 87,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap a",
+              "anchorStyle": 74,
+              "style": 76,
+              "quality": 86,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap b",
+              "anchorStyle": 77,
+              "style": 78,
+              "quality": 87,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap c",
+              "anchorStyle": 75,
+              "style": 78,
+              "quality": 90,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "warden-front-plate-overlap-crop.png",
+          "reviewed": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 80,
+            "median": 80,
+            "maximum": 81
+          },
+          "pairedStyleDifference": {
+            "minimum": 3,
+            "median": 6,
+            "maximum": 6
+          },
+          "quality": {
+            "minimum": 89,
+            "median": 91,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap a",
+              "anchorStyle": 74,
+              "style": 80,
+              "quality": 89,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap b",
+              "anchorStyle": 77,
+              "style": 80,
+              "quality": 91,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap c",
+              "anchorStyle": 75,
+              "style": 81,
+              "quality": 92,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "warden-front-plate-overlap-words.png",
+          "reviewed": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 79,
+            "median": 80,
+            "maximum": 81
+          },
+          "pairedStyleDifference": {
+            "minimum": 2,
+            "median": 5,
+            "maximum": 7
+          },
+          "quality": {
+            "minimum": 90,
+            "median": 90,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap a",
+              "anchorStyle": 74,
+              "style": 81,
+              "quality": 90,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap b",
+              "anchorStyle": 77,
+              "style": 79,
+              "quality": 90,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap c",
+              "anchorStyle": 75,
+              "style": 80,
+              "quality": 91,
+              "type": 98
+            }
+          ]
+        }
+      ]
+    },
+    "priorEdit": {
+      "anchor": "warden-lower-plate-local-seam.png",
+      "references": [
+        "ref-19"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, front plate overlap a",
+        "independent blind visual reviewer, front plate overlap b",
+        "independent blind visual reviewer, front plate overlap c"
+      ],
+      "comparisons": [
+        {
+          "candidate": "warden-matched-ink-and-materials-with-board.png",
+          "reviewed": 3,
+          "wins": 0,
+          "ties": 0,
+          "losses": 3,
+          "style": {
+            "minimum": 74,
+            "median": 75,
+            "maximum": 77
+          },
+          "pairedStyleDifference": {
+            "minimum": -3,
+            "median": -2,
+            "maximum": -1
+          },
+          "quality": {
+            "minimum": 86,
+            "median": 89,
+            "maximum": 89
+          },
+          "type": {
+            "minimum": 96,
+            "median": 97,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap a",
+              "anchorStyle": 76,
+              "style": 74,
+              "quality": 86,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap b",
+              "anchorStyle": 78,
+              "style": 77,
+              "quality": 89,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap c",
+              "anchorStyle": 78,
+              "style": 75,
+              "quality": 89,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "warden-front-plate-overlap-crop.png",
+          "reviewed": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 80,
+            "median": 80,
+            "maximum": 81
+          },
+          "pairedStyleDifference": {
+            "minimum": 2,
+            "median": 3,
+            "maximum": 4
+          },
+          "quality": {
+            "minimum": 89,
+            "median": 91,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap a",
+              "anchorStyle": 76,
+              "style": 80,
+              "quality": 89,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap b",
+              "anchorStyle": 78,
+              "style": 80,
+              "quality": 91,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap c",
+              "anchorStyle": 78,
+              "style": 81,
+              "quality": 92,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "warden-front-plate-overlap-words.png",
+          "reviewed": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 79,
+            "median": 80,
+            "maximum": 81
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 2,
+            "maximum": 5
+          },
+          "quality": {
+            "minimum": 90,
+            "median": 90,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap a",
+              "anchorStyle": 76,
+              "style": 81,
+              "quality": 90,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap b",
+              "anchorStyle": 78,
+              "style": 79,
+              "quality": 90,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap c",
+              "anchorStyle": 78,
+              "style": 80,
+              "quality": 91,
+              "type": 98
+            }
+          ]
+        }
+      ]
+    },
+    "textOnly": {
+      "anchor": "warden-front-plate-overlap-words.png",
+      "references": [
+        "ref-19"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, front plate overlap a",
+        "independent blind visual reviewer, front plate overlap b",
+        "independent blind visual reviewer, front plate overlap c"
+      ],
+      "comparisons": [
+        {
+          "candidate": "warden-lower-plate-local-seam.png",
+          "reviewed": 3,
+          "wins": 0,
+          "ties": 0,
+          "losses": 3,
+          "style": {
+            "minimum": 76,
+            "median": 78,
+            "maximum": 78
+          },
+          "pairedStyleDifference": {
+            "minimum": -5,
+            "median": -2,
+            "maximum": -1
+          },
+          "quality": {
+            "minimum": 86,
+            "median": 87,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap a",
+              "anchorStyle": 81,
+              "style": 76,
+              "quality": 86,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap b",
+              "anchorStyle": 79,
+              "style": 78,
+              "quality": 87,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap c",
+              "anchorStyle": 80,
+              "style": 78,
+              "quality": 90,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "warden-matched-ink-and-materials-with-board.png",
+          "reviewed": 3,
+          "wins": 0,
+          "ties": 0,
+          "losses": 3,
+          "style": {
+            "minimum": 74,
+            "median": 75,
+            "maximum": 77
+          },
+          "pairedStyleDifference": {
+            "minimum": -7,
+            "median": -5,
+            "maximum": -2
+          },
+          "quality": {
+            "minimum": 86,
+            "median": 89,
+            "maximum": 89
+          },
+          "type": {
+            "minimum": 96,
+            "median": 97,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap a",
+              "anchorStyle": 81,
+              "style": 74,
+              "quality": 86,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap b",
+              "anchorStyle": 79,
+              "style": 77,
+              "quality": 89,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap c",
+              "anchorStyle": 80,
+              "style": 75,
+              "quality": 89,
+              "type": 98
+            }
+          ]
+        },
+        {
+          "candidate": "warden-front-plate-overlap-crop.png",
+          "reviewed": 3,
+          "wins": 2,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 80,
+            "median": 80,
+            "maximum": 81
+          },
+          "pairedStyleDifference": {
+            "minimum": -1,
+            "median": 1,
+            "maximum": 1
+          },
+          "quality": {
+            "minimum": 89,
+            "median": 91,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 97,
+            "median": 97,
+            "maximum": 98
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap a",
+              "anchorStyle": 81,
+              "style": 80,
+              "quality": 89,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap b",
+              "anchorStyle": 79,
+              "style": 80,
+              "quality": 91,
+              "type": 97
+            },
+            {
+              "reviewer": "independent blind visual reviewer, front plate overlap c",
+              "anchorStyle": 80,
+              "style": 81,
+              "quality": 92,
+              "type": 98
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "reviews": {
+    "a": [
+      {
+        "candidate": "warden-lower-plate-local-seam.png",
+        "sha256": "acbdc2176bc1d9cc408c2d225e8c4dc5e8061875fe8a3204669de100f4835065",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden segmented backing with local cyan highlights and short seams",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, front plate overlap a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The blade holds the diagonal while a single plate flattens lower-right depth."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Navy, gold and pink recur with deeper violet shadows and a harsher plate value break."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Rounder cheek, finer contours and loose hair loops depart from the source."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The hard color step and groove read as a flat surface."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The publishing hierarchy holds, with a glossy title and small red badge."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish across the cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the value boundary with a raised overlap and a narrow contact shadow."
+      },
+      {
+        "candidate": "warden-matched-ink-and-materials-with-board.png",
+        "sha256": "9e7e7a31c73530e656258f28d5e4db47711f8f244e5f81c84ec2278345f251f8",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden eye contours and adjacent material reflections, with-board",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, front plate overlap a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 14,
+            "evidence": "Broad folds replace stacked armor and open the lower silhouette."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "Violet cloth displaces cyan and light steel."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Sharp upper eye lines are close, while cheek and torso contours are rounder."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Uniform diagonal brushing covers most of the plate."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Large serif masthead and credits maintain hierarchy, with a shinier title and compact badge."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish across the cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the largest lower fold with a blue metal underplate."
+      },
+      {
+        "candidate": "warden-front-plate-overlap-crop.png",
+        "sha256": "e397d40b33ba1b773fb3cdfe46c3492ee37e0ee30c9a68101ab581ac7c947352",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden stepped front armor overlap with a source metal crop",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, front plate overlap a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The plates restore layering with a larger lower-right wedge."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Two pale reflections over a dark base recover steel contrast."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The head angle and gaze are close, with a softer jaw and finer strands."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Overlap thickness reads, but the straight bright edge and notch look machined."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Title, credits and badge follow the source order with a glossier title and smaller badge."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish across the cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Round the abrupt notch and taper the bevel highlight through the bend."
+      },
+      {
+        "candidate": "warden-front-plate-overlap-words.png",
+        "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden curved front armor overlap and contact shadow, words only",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, front plate overlap a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "Sword and curved overlap preserve depth with a larger lower-right opening."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Pale steel faces and blue base are close, while the torso stays darker."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Forward stare holds; the cheek is rounder and hair contours finer."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "The curved bevel and graded reflection are close, with sparse plate details."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Oversize serif and stacked credits carry hierarchy with a shinier title and smaller badge."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish across the cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Elongate the cyan inset into a recessed inlay following the plate contour."
+      }
+    ],
+    "b": [
+      {
+        "candidate": "warden-front-plate-overlap-words.png",
+        "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden curved front armor overlap and contact shadow, words only",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, front plate overlap b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "Sweeping blade anchors the cover with a larger hair mass and open lower-right wedge."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Similar color families with a darker violet base and less near-white steel."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Fine fringe and long eyes soften the face."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Reflected streaks follow the split, with a curved shallow joint."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The serif masthead, credits and badge register, with wider credit glow."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish across the cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Square off the joint and carry a thin recessed edge down from the blade."
+      },
+      {
+        "candidate": "warden-front-plate-overlap-crop.png",
+        "sha256": "e397d40b33ba1b773fb3cdfe46c3492ee37e0ee30c9a68101ab581ac7c947352",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden stepped front armor overlap with a source metal crop",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, front plate overlap b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "Blade hierarchy and stacked lower shapes hold, with a larger hair fan."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Bright plate reads against the base, while overall white and cyan are reduced."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Fine hair, narrow eyes and rounder chest shading soften the structure."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Bevel and dark notch define the join, with shared brushing across both faces."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Masthead and credits follow source hierarchy, with a tighter imprint."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish across the cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Brighten the face below the blade and stop the blue falloff at the stepped edge."
+      },
+      {
+        "candidate": "warden-lower-plate-local-seam.png",
+        "sha256": "acbdc2176bc1d9cc408c2d225e8c4dc5e8061875fe8a3204669de100f4835065",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden segmented backing with local cyan highlights and short seams",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, front plate overlap b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "Main diagonal holds, with a broad plate filling the lower frame."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Hard diagonal value boundary is conspicuous."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Fine eye and fringe lines persist with little armor linework at the join."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Angular highlight and hairline join read as a single sheet."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Credit hierarchy holds, with a brighter red-orange badge."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish across the cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Give the plate division a bevel highlight and short contact shadow."
+      },
+      {
+        "candidate": "warden-matched-ink-and-materials-with-board.png",
+        "sha256": "9e7e7a31c73530e656258f28d5e4db47711f8f244e5f81c84ec2278345f251f8",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden eye contours and adjacent material reflections, with-board",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, front plate overlap b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "Blade and face lead, while folds flatten the lower stack."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Violet dominates the foot, with a more evenly blue plate."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Cleaner lashes sharpen the eyes, while longer shapes and finer fringe differ."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The brushed plate looks metallic, with fewer rigid surfaces beneath it."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Oversized serif and badge register, with a smaller imprint."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish across the cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add overlapping blue support planes beneath the foreground plate."
+      }
+    ],
+    "c": [
+      {
+        "candidate": "warden-matched-ink-and-materials-with-board.png",
+        "sha256": "9e7e7a31c73530e656258f28d5e4db47711f8f244e5f81c84ec2278345f251f8",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden eye contours and adjacent material reflections, with-board",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, front plate overlap c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 14,
+            "evidence": "Blade diagonal holds, while purple folds and white wedge simplify the layered silhouette."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Purple dominates the lower half in place of brighter steel and cyan."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Fine strands, narrow eyes and soft nose modeling depart from heavier ink."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Single smooth plate reads above cloth, while the diamond seam lacks relief."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Oversized title and credits match hierarchy with a smaller redder seal."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish across the cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the lower plate into offset pieces with a narrow contact shadow."
+      },
+      {
+        "candidate": "warden-front-plate-overlap-crop.png",
+        "sha256": "e397d40b33ba1b773fb3cdfe46c3492ee37e0ee30c9a68101ab581ac7c947352",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden stepped front armor overlap with a source metal crop",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, front plate overlap c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "Split plates restore depth with a larger head and lower white opening."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Cool white steel and cyan return, with spread warm highlights."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Fine face lines and expression are softer than the source."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Straight join, lit rim and shadow pocket separate the plates."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Title and credits carry hierarchy with a smaller redder seal."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish across the cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Broaden the dark cast shadow just below the notch."
+      },
+      {
+        "candidate": "warden-front-plate-overlap-words.png",
+        "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden curved front armor overlap and contact shadow, words only",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, front plate overlap c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "Layered lower silhouette holds at thumbnail scale with a larger head and white wedge."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Cool steel and cyan balance red trim, while the plate highlights spread softly."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The lower join bows, with fine face lines and a softened expression."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The distinct plates have a long curved bevel, rounder than the source metalwork."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Headline overlap and credit stack are close, with a less prominent red seal."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish across the cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Straighten the lower half of the curved join into an angular break."
+      },
+      {
+        "candidate": "warden-lower-plate-local-seam.png",
+        "sha256": "acbdc2176bc1d9cc408c2d225e8c4dc5e8061875fe8a3204669de100f4835065",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden segmented backing with local cyan highlights and short seams",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, front plate overlap c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "Blue undershell restores depth while the front plate stays one mass."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The white-to-blue split recalls strong value changes, but reads like a lighting boundary."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Fine face contours and diamond incision have less line-weight variation."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Blue metal reads below, with the fine seam looking like engraving."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Oversized title and credits follow hierarchy, with a smaller redder seal."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish across the cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Turn the thin seam below the diamond into a raised edge with a darker side face."
+      }
+    ]
+  }
+}
