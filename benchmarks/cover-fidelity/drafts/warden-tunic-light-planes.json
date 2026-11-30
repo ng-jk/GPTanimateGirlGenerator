@@ -1,0 +1,46 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Turn the existing dark tunic through two distinct blue-gray light shapes and a deep cool fold.",
+  "focal": "The fitted navy tunic beneath the face and above the curved foreground blade.",
+  "decisions": {
+    "moment": "Hold the existing torso twist and reaching action.",
+    "values": "Deep slate-navy shadow with two separate muted steel-blue reflection shapes.",
+    "light": "Broad upper-left illumination turns sharply at a fabric fold, with a short softened edge.",
+    "space": "Keep the two sides of the existing tunic divided by its red trim.",
+    "color": "Slate navy, gray-periwinkle, a warm gray reflection and restrained violet-blue shadow.",
+    "material": "A few opaque satin-painted shapes with selective ink at creases.",
+    "finish": "Preserve the entire cover, original drawing and exact trim."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/warden-muted-hair-uniform-hair.png",
+      "use": "Use the whole cover as the only edit target."
+    },
+    {
+      "id": "fabric-board",
+      "role": "finish",
+      "file": "../reference-inputs/warden-tunic-light-planes-board.png",
+      "optional": true,
+      "use": "Use the fabric crops for the width of the pale steel-blue and blue-gray areas, their edge changes, and the deep slate navy around them. Preserve the target’s original folds, red piping, hardware and anatomy."
+    }
+  ],
+  "change": [
+    "Repaint only the navy cloth between the collar and the foreground sword. Keep the actual torso pose, contour, seams, red tape and gold buttons. On the viewer-left upper chest, place a broad cool gray-lilac light shape that starts just below the collar, fans down toward the breastbone, and stops in two short quiet angles above a deep navy inward fold. On the other side of the red band, use a softer rounded steel-blue light with a slightly warm gray center and a sharper dark blue cut at its lower crease. Keep the two light shapes distinct and readable at thumbnail size. Let the shade below remain deep slate navy with a little violet instead of overall bright blue.",
+    "Paint smooth opaque color inside each major shape with a short, hand-painted transition at one edge and a firm change at the seam. Leave a narrow muted blue reflection where the fabric meets the blade. Keep the left and right sleeves, pink hair, visible shoulder trim, red piping and gold buttons fixed. Keep parallel bright streaks away from the chest and shadow."
+  ],
+  "preserve": [
+    "Keep the original adult face and limbs, hair and its muted rose colors, white glove, both swords and olive reflection, lower armor, white areas, masthead, credits, badge and imprint. Preserve the exact proportions of the tunic and its folds, outlines and decorations. Return the full tall cover."
+  ],
+  "exclude": [
+    "added plates or ornamental lines on the outside of the shirt",
+    "gloss streaks",
+    "new lettering",
+    "border"
+  ]
+}

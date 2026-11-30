@@ -35438,6 +35438,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Replace the diffuse chest sheen with two broad, pale blue-gray specular shapes with defined edges, following the reference’s reflective bodice."
+    },
+    {
+      "candidate": "warden-tunic-light-planes-words.png",
+      "sha256": "43b29501a5c4d28edb4479c1b6a2241bf266875423c1a08deeceb64a6abbe041",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden tunic light planes, words",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, tunic light a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The foreground sword and overlapping masthead recreate the reference’s depth, while the larger swept hair and open lower-right corner shift the silhouette."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The chest carries broad lavender and steel-blue midtones where the reference concentrates brighter reflections into smaller areas of deep navy."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "Fine, even hair contours, a narrow chin, and a smoothly rounded chest panel differ from the reference’s heavier contours and more angular seams."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The blurred chest sheen and glossy gold button read as polished digital rendering, with fewer broken paint edges and short ink marks than the reference."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The oversized cropped serif masthead, red Japanese subtitle accent, and circular number repeat the reference’s hierarchy, while thin credit rules and the small bottom imprint change its density."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Break the broad chest gradients into smaller angular highlight patches with a few short seam strokes and selectively softened edges."
+    },
+    {
+      "candidate": "warden-tunic-light-planes-with-board.png",
+      "sha256": "9203aa4a8f5766a2d5f778fdee34e14da42a0c1c125a7abe133ae4302b2db66c",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden tunic light planes, with-board",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, tunic light a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The crossing blades and head-over-type overlap reproduce the reference’s layering, while the lower costume tapers into a larger white margin."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Strong navy shadows and a cool chest sheen approach the reference’s contrast, but the large pale upper-tunic plane spreads the light over more of the torso."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The eyes, pointed chin, and fine continuous outline around the chest read cleaner and more uniform than the reference’s varied and interrupted contour work."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "The hard lower edge of the upper-tunic reflection echoes cel shading, but its long straight segments and broad flat fill differ from the reference’s clustered angular patches."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The large serif title, Japanese accent line, stacked credits, and circular volume number make the same elements prominent, while the lower imprint is smaller."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Split the large upper-tunic reflection into two or three smaller shapes that follow the folds, with a mix of crisp and feathered edges."
     }
   ],
   "crossChecks": [
@@ -53050,6 +53142,83 @@
         "type": 96
       },
       "note": "Open the eye shapes vertically and strengthen the upper contour through the center of each eye to approach the source’s rounder, more heavily inked gaze."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair.png",
+      "reference": "ref-19",
+      "group": "tunic-light-a",
+      "scores": {
+        "style": 80,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Replace the repeated diagonal chest streaks with a few irregular reflections that follow the garment’s seams and curvature."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair.png",
+      "reference": "ref-19",
+      "group": "tunic-light-b",
+      "scores": {
+        "style": 80,
+        "quality": 94,
+        "type": 97
+      },
+      "note": "Add a concentrated, irregular warm-gray highlight beside the upper brass button, feathering into deep blue toward the waist."
+    },
+    {
+      "candidate": "warden-tunic-light-planes-words.png",
+      "reference": "ref-19",
+      "group": "tunic-light-b",
+      "scores": {
+        "style": 84,
+        "quality": 95,
+        "type": 97
+      },
+      "note": "Vary the ink weight along the jaw and tunic silhouette, with heavier shadow-side contours and thinner light-side edges."
+    },
+    {
+      "candidate": "warden-tunic-light-planes-with-board.png",
+      "reference": "ref-19",
+      "group": "tunic-light-b",
+      "scores": {
+        "style": 79,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Break the lavender chest polygon into a smaller irregular highlight with a soft cobalt transition and a few narrow hard edges at the folds."
+    },
+    {
+      "candidate": "warden-tunic-light-planes-words.png",
+      "reference": "ref-19",
+      "group": "tunic-light-c",
+      "scores": {
+        "style": 75,
+        "quality": 92,
+        "type": 98
+      },
+      "note": "Concentrate the broad tunic gradient into a smaller cream-blue reflection with a broken edge where it meets the navy shadow."
+    },
+    {
+      "candidate": "warden-tunic-light-planes-with-board.png",
+      "reference": "ref-19",
+      "group": "tunic-light-c",
+      "scores": {
+        "style": 77,
+        "quality": 90,
+        "type": 98
+      },
+      "note": "Re-ink the outer bangs and a few interior strand breaks with black tapered strokes to bring back the reference’s hair line weight."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair.png",
+      "reference": "ref-19",
+      "group": "tunic-light-c",
+      "scores": {
+        "style": 73,
+        "quality": 91,
+        "type": 98
+      },
+      "note": "Replace the broad violet chest streaks with a compact pale reflection over the raised fold and a deep navy shadow directly below it."
     }
   ]
 }

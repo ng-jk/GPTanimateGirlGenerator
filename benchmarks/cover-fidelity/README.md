@@ -1013,6 +1013,12 @@ The prompts shared a four-tile board. One requested dusty rose and lilac hair, a
 
 The hair-only prompt scored 79, 82 and 81 for style and 90, 94 and 92 for finish. The two-change prompt scored 77, 85 and 79 for style with one finish score of 88. The prior shortlist cover scored 69, 73 and 68 in the same groups. Reviewers saw closer color relationships and still flagged the diffuse chest lighting. The render from the hair-only prompt enters at its minimum score of 79, keeping the ten-cover mean at 82.1. Zero covers meet 100 for style. This brought the ledger to 770 renders and 1,400 blind rechecks. [Blind comparisons](warden-muted-hair-uniform-paired.json)
 
+## Testing steel-blue light shapes on Steel Warden's tunic
+
+The two edits asked for separate slate-blue light shapes on the chest. One used only the instructions, and the other added two reference crops. Both held the 954 × 1648 canvas and met the finish minimum in every review. The words-only edit scored 77, 84 and 75 for style. The crop-assisted edit scored 79, 79 and 77. Against the selected cover's 80, 80 and 73, the words-only edit won twice and the crop-assisted edit won once. Reviewers saw a broad gradient with words alone and an overly flat lavender shape with the crops. [Exact prompts and board recipe](warden-tunic-light-planes-experiments.json) · [Blind comparisons](warden-tunic-light-planes-paired.json)
+
+The words-only edit changed 2.87% of sampled pixels outside the planned area, compared with 3.12% for the crop-assisted edit. The muted-palette cover remains selected. The ten-cover mean is 82.1, with zero at 100. The ledger holds 772 renders and 1,407 blind rechecks. [Frame, paint and drift measurements](warden-tunic-light-planes-measurements.json) · [Current selection](reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

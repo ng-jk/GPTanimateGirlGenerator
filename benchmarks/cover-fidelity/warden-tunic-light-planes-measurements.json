@@ -1,0 +1,479 @@
+{
+  "reference": "ref-19",
+  "sourceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+  "anchor": "warden-muted-hair-uniform-hair.png",
+  "anchorSha256": "e946328aeb12f14dd33db8dd4ed0de65b88b15258c9d7741a2ed3bd0991a0dba",
+  "anchorFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1648
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.0607,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "target": "warden-muted-hair-uniform-hair.png",
+  "targetSha256": "e946328aeb12f14dd33db8dd4ed0de65b88b15258c9d7741a2ed3bd0991a0dba",
+  "sampling": "regions/warden-tunic-light-planes.json",
+  "anchorPaint": [
+    {
+      "label": "Torso light and shadow planes",
+      "metrics": {
+        "p50": {
+          "render": 0.3294,
+          "source": 0.3765
+        },
+        "p90": {
+          "render": 0.8314,
+          "source": 0.8549
+        },
+        "meanLuma": {
+          "render": 0.4214,
+          "source": 0.4257
+        },
+        "brightShare": {
+          "render": 0.2057,
+          "source": 0.1803
+        },
+        "nearWhiteShare": {
+          "render": 0.0389,
+          "source": 0.0225
+        },
+        "meanSaturation": {
+          "render": 0.457,
+          "source": 0.399
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1081,
+          "source": 0.0647
+        },
+        "strongEdgeShare": {
+          "render": 0.0315,
+          "source": 0.0359
+        },
+        "quietEdgeShare": {
+          "render": 0.8772,
+          "source": 0.8544
+        }
+      }
+    },
+    {
+      "label": "Untrimmed blue cloth under collar",
+      "metrics": {
+        "p50": {
+          "render": 0.3059,
+          "source": 0.2078
+        },
+        "p90": {
+          "render": 0.4549,
+          "source": 0.5059
+        },
+        "meanLuma": {
+          "render": 0.3333,
+          "source": 0.2785
+        },
+        "brightShare": {
+          "render": 0.0158,
+          "source": 0.005
+        },
+        "nearWhiteShare": {
+          "render": 0.0013,
+          "source": 0
+        },
+        "meanSaturation": {
+          "render": 0.4887,
+          "source": 0.4906
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1587,
+          "source": 0.125
+        },
+        "strongEdgeShare": {
+          "render": 0.0036,
+          "source": 0.0018
+        },
+        "quietEdgeShare": {
+          "render": 0.951,
+          "source": 0.9612
+        }
+      }
+    }
+  ],
+  "targetPaint": [
+    {
+      "label": "Torso light and shadow planes",
+      "metrics": {
+        "p50": {
+          "render": 0.3294,
+          "source": 0.3765
+        },
+        "p90": {
+          "render": 0.8314,
+          "source": 0.8549
+        },
+        "meanLuma": {
+          "render": 0.4214,
+          "source": 0.4257
+        },
+        "brightShare": {
+          "render": 0.2057,
+          "source": 0.1803
+        },
+        "nearWhiteShare": {
+          "render": 0.0389,
+          "source": 0.0225
+        },
+        "meanSaturation": {
+          "render": 0.457,
+          "source": 0.399
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1081,
+          "source": 0.0647
+        },
+        "strongEdgeShare": {
+          "render": 0.0315,
+          "source": 0.0359
+        },
+        "quietEdgeShare": {
+          "render": 0.8772,
+          "source": 0.8544
+        }
+      }
+    },
+    {
+      "label": "Untrimmed blue cloth under collar",
+      "metrics": {
+        "p50": {
+          "render": 0.3059,
+          "source": 0.2078
+        },
+        "p90": {
+          "render": 0.4549,
+          "source": 0.5059
+        },
+        "meanLuma": {
+          "render": 0.3333,
+          "source": 0.2785
+        },
+        "brightShare": {
+          "render": 0.0158,
+          "source": 0.005
+        },
+        "nearWhiteShare": {
+          "render": 0.0013,
+          "source": 0
+        },
+        "meanSaturation": {
+          "render": 0.4887,
+          "source": 0.4906
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1587,
+          "source": 0.125
+        },
+        "strongEdgeShare": {
+          "render": 0.0036,
+          "source": 0.0018
+        },
+        "quietEdgeShare": {
+          "render": 0.951,
+          "source": 0.9612
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "warden-tunic-light-planes-words.png",
+      "condition": "words",
+      "sha256": "43b29501a5c4d28edb4479c1b6a2241bf266875423c1a08deeceb64a6abbe041",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Torso light and shadow planes",
+          "metrics": {
+            "p50": {
+              "render": 0.4039,
+              "source": 0.3765
+            },
+            "p90": {
+              "render": 0.8275,
+              "source": 0.8549
+            },
+            "meanLuma": {
+              "render": 0.4451,
+              "source": 0.4257
+            },
+            "brightShare": {
+              "render": 0.2056,
+              "source": 0.1803
+            },
+            "nearWhiteShare": {
+              "render": 0.0394,
+              "source": 0.0225
+            },
+            "meanSaturation": {
+              "render": 0.4222,
+              "source": 0.399
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0758,
+              "source": 0.0647
+            },
+            "strongEdgeShare": {
+              "render": 0.0288,
+              "source": 0.0359
+            },
+            "quietEdgeShare": {
+              "render": 0.8906,
+              "source": 0.8544
+            }
+          }
+        },
+        {
+          "label": "Untrimmed blue cloth under collar",
+          "metrics": {
+            "p50": {
+              "render": 0.4549,
+              "source": 0.2078
+            },
+            "p90": {
+              "render": 0.6118,
+              "source": 0.5059
+            },
+            "meanLuma": {
+              "render": 0.3966,
+              "source": 0.2785
+            },
+            "brightShare": {
+              "render": 0.0157,
+              "source": 0.005
+            },
+            "nearWhiteShare": {
+              "render": 0.0018,
+              "source": 0
+            },
+            "meanSaturation": {
+              "render": 0.3989,
+              "source": 0.4906
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0831,
+              "source": 0.125
+            },
+            "strongEdgeShare": {
+              "render": 0.0031,
+              "source": 0.0018
+            },
+            "quietEdgeShare": {
+              "render": 0.9596,
+              "source": 0.9612
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.347,
+          0.359,
+          0.493,
+          0.231
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 27267,
+          "meanChannelDelta": 0.0695,
+          "changedShare": 0.4085
+        },
+        "protected": {
+          "pixels": 209533,
+          "meanChannelDelta": 0.0139,
+          "changedShare": 0.0287
+        }
+      }
+    },
+    {
+      "candidate": "warden-tunic-light-planes-with-board.png",
+      "condition": "with-board",
+      "sha256": "9203aa4a8f5766a2d5f778fdee34e14da42a0c1c125a7abe133ae4302b2db66c",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Torso light and shadow planes",
+          "metrics": {
+            "p50": {
+              "render": 0.4196,
+              "source": 0.3765
+            },
+            "p90": {
+              "render": 0.8314,
+              "source": 0.8549
+            },
+            "meanLuma": {
+              "render": 0.4477,
+              "source": 0.4257
+            },
+            "brightShare": {
+              "render": 0.2049,
+              "source": 0.1803
+            },
+            "nearWhiteShare": {
+              "render": 0.0395,
+              "source": 0.0225
+            },
+            "meanSaturation": {
+              "render": 0.4239,
+              "source": 0.399
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0863,
+              "source": 0.0647
+            },
+            "strongEdgeShare": {
+              "render": 0.0304,
+              "source": 0.0359
+            },
+            "quietEdgeShare": {
+              "render": 0.8889,
+              "source": 0.8544
+            }
+          }
+        },
+        {
+          "label": "Untrimmed blue cloth under collar",
+          "metrics": {
+            "p50": {
+              "render": 0.4784,
+              "source": 0.2078
+            },
+            "p90": {
+              "render": 0.6078,
+              "source": 0.5059
+            },
+            "meanLuma": {
+              "render": 0.3967,
+              "source": 0.2785
+            },
+            "brightShare": {
+              "render": 0.0158,
+              "source": 0.005
+            },
+            "nearWhiteShare": {
+              "render": 0.0015,
+              "source": 0
+            },
+            "meanSaturation": {
+              "render": 0.4254,
+              "source": 0.4906
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1209,
+              "source": 0.125
+            },
+            "strongEdgeShare": {
+              "render": 0.0043,
+              "source": 0.0018
+            },
+            "quietEdgeShare": {
+              "render": 0.956,
+              "source": 0.9612
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.347,
+          0.359,
+          0.493,
+          0.231
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 27267,
+          "meanChannelDelta": 0.0779,
+          "changedShare": 0.4151
+        },
+        "protected": {
+          "pixels": 209533,
+          "meanChannelDelta": 0.0143,
+          "changedShare": 0.0312
+        }
+      }
+    }
+  ]
+}
