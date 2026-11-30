@@ -1,0 +1,380 @@
+{
+  "anchor": "duet-masthead-bleed-words.png",
+  "references": [
+    "ref-18"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, hand ink a",
+    "independent blind visual reviewer, hand ink b"
+  ],
+  "comparisons": [
+    {
+      "candidate": "duet-hand-ink-round-tips-and-paint.png",
+      "reviewed": 2,
+      "wins": 2,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 80,
+        "median": 81.5,
+        "maximum": 83
+      },
+      "pairedStyleDifference": {
+        "minimum": 11,
+        "median": 12.5,
+        "maximum": 14
+      },
+      "quality": {
+        "minimum": 89,
+        "median": 89,
+        "maximum": 89
+      },
+      "type": {
+        "minimum": 97,
+        "median": 97,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, hand ink a",
+          "anchorStyle": 72,
+          "style": 83,
+          "quality": 89,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, hand ink b",
+          "anchorStyle": 66,
+          "style": 80,
+          "quality": 89,
+          "type": 97
+        }
+      ]
+    },
+    {
+      "candidate": "duet-hand-ink-round-tips.png",
+      "reviewed": 2,
+      "wins": 2,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 78,
+        "median": 81.5,
+        "maximum": 85
+      },
+      "pairedStyleDifference": {
+        "minimum": 12,
+        "median": 12.5,
+        "maximum": 13
+      },
+      "quality": {
+        "minimum": 89,
+        "median": 90,
+        "maximum": 91
+      },
+      "type": {
+        "minimum": 97,
+        "median": 97,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, hand ink a",
+          "anchorStyle": 72,
+          "style": 85,
+          "quality": 91,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, hand ink b",
+          "anchorStyle": 66,
+          "style": 78,
+          "quality": 89,
+          "type": 97
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "hand-ink-a": [
+      {
+        "candidate": "duet-masthead-bleed-words.png",
+        "sha256": "f339be66a825f9ecc0fab3a0e6492d7508776f6cdf9f469e3248d3d2388c1b32",
+        "origin": "generated-retouch",
+        "variant": "masthead bleed, words",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, hand ink a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The two figures preserve the upper-left to lower-right diagonal, but the enlarged foreground thigh and nearly empty lower-right corner change the balance of the silhouette."
+          },
+          "values": {
+            "score": 13,
+            "evidence": "The hand and gold support have much brighter white highlights and more saturated orange midtones than the source’s pale pink skin and yellow-to-violet metal."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The hanging fingers are longer and narrower than the source’s, and their knuckles read as sharp, white facets."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Thin luminous streaks trace the rim of the gold support, where the source uses broader, irregular bands of reflected color."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized black serif masthead and round volume badge retain the hierarchy, while the credits use a crisp white outline where the source has a softer halo."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the gold support with broad, irregular yellow and pink reflections over a deeper violet-brown shadow, removing the thin luminous rim streaks."
+      },
+      {
+        "candidate": "duet-hand-ink-round-tips-and-paint.png",
+        "sha256": "6c29ebb4f4a51953229731d26c73849b529fb37038c3c182153cffa6675dec5b",
+        "origin": "generated-retouch",
+        "variant": "Duet hand, round-tips-and-paint",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, hand ink a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The small gold shape at the bottom right reprises the source’s cropped corner accent, though the foreground thigh fills more of the lower-left cover."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The broader yellow and violet-brown metal bands are close to the source, but the hand has a more uniformly pink upper plane."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Repeated triangular tendon shadows and abrupt bands across the fingers make the hand look more diagrammatic than the source’s irregular shading and fine knuckle marks."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Broad painted reflections restore the heft of the gold support, though the surface is smoother and has fewer secondary reflections than the source."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The top Japanese line, round badge, and bottom imprint recreate the print hierarchy, while the credit rules introduce center diamonds and tightly outlined lettering."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break up the repeated triangular tendon shadows with smaller, irregular pink shapes and fine knuckle marks."
+      },
+      {
+        "candidate": "duet-hand-ink-round-tips.png",
+        "sha256": "ba69d64504c124c61e77b5d6f7919eafb120f0c42821f70cc0a3afd07c094c2a",
+        "origin": "generated-retouch",
+        "variant": "Duet hand, round-tips",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, hand ink a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The facing heads and repeated gold forms keep the source’s diagonal, while the larger foreground leg and lower placement of the upper figure compress the open space."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Cream and pink highlights over violet-brown metal come close to the source, though the skin and red trim read warmer and more saturated."
+          },
+          "drawing": {
+            "score": 18,
+            "evidence": "Fine crease marks and varied shading around the hanging knuckles come close to the source’s ink treatment, though the fingers remain longer."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "The armrest carries broad pink and cream reflections, but its long, smooth gradients have fewer angular breaks and reflected details than the source."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The dominant black serif title and small bottom imprint give the cover a clear volume hierarchy, while the credit letters have a narrower and harder white edge than the source."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Reduce the foreground thigh’s scale and raise the upper figure’s head slightly to recover more of the source’s negative space and cover balance."
+      }
+    ],
+    "hand-ink-b": [
+      {
+        "candidate": "duet-masthead-bleed-words.png",
+        "sha256": "f339be66a825f9ecc0fab3a0e6492d7508776f6cdf9f469e3248d3d2388c1b32",
+        "origin": "generated-retouch",
+        "variant": "masthead bleed, words",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, hand ink b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The oversized masthead and overlapping figures echo the source hierarchy, with the foreground thigh filling more of the lower left and the chair leaving a larger white wedge at lower right."
+          },
+          "values": {
+            "score": 12,
+            "evidence": "The chair runs bright orange and the hand has pure-white streaks, where the source uses yellow gold, violet-brown reflections, and muted pink skin shadows."
+          },
+          "drawing": {
+            "score": 12,
+            "evidence": "The hanging fingers are elongated and unevenly tapered, with thin contours around the nails. The source has rounder fingertips and more continuous dark ink."
+          },
+          "material": {
+            "score": 11,
+            "evidence": "Narrow white and red glints trace the chair rim and make it look lacquered. The source models the metal with broad, irregular bands and distinct finger shadows."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The black serif masthead, red Japanese accent, and circular number badge follow the source's hierarchy. The credits use crisp white keylines and diamond rules where the source uses a soft white halo and plain rules."
+          }
+        },
+        "quality": {
+          "score": 84,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the chair with wider yellow and pink reflection bands, violet-brown shadow planes, and clearly shaped shadows under the fingers."
+      },
+      {
+        "candidate": "duet-hand-ink-round-tips.png",
+        "sha256": "ba69d64504c124c61e77b5d6f7919eafb120f0c42821f70cc0a3afd07c094c2a",
+        "origin": "generated-retouch",
+        "variant": "Duet hand, round-tips",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, hand ink b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The masthead, two-figure overlap, and separate gold shape at lower right reproduce the source's main visual layers. The foreground thigh is larger and the lower-right white opening is wider."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The chair's ochre highlights, violet-brown midtones, and pink reflection approach the source palette. The bright red sash and near-white hand highlights still pull more focus."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The black finger contours and nail marks approach the source ink weight, while narrow white streaks on the hand soften the distinction between the knuckles."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Broad cream and pink highlights and visible finger shadows give the chair painted depth. Its large, smooth color planes are more uniform than the source's broken reflections and outlined lower seam."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The stacked Japanese credits and bottom-right publisher wordmark align with the source's print hierarchy. The sharp white outlines and diamond rules give the credits a harder edge."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Redraw the hand with shorter fingertips and replace the narrow white tendon streaks with softly bounded pink knuckle planes and a few fine crease marks."
+      },
+      {
+        "candidate": "duet-hand-ink-round-tips-and-paint.png",
+        "sha256": "6c29ebb4f4a51953229731d26c73849b529fb37038c3c182153cffa6675dec5b",
+        "origin": "generated-retouch",
+        "variant": "Duet hand, round-tips-and-paint",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, hand ink b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The standing figure overlaps the title above the reclining figure, and the cropped gold shape anchors the lower-right corner. The larger foreground thigh and wider white opening change the balance of the lower half."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Pale pink skin, rose finger shadows, and the chair's cream, yellow, and violet bands are close to the source. The red sash remains more saturated than the source's crimson trim."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Dark finger contours and rounded nails resemble the source, while the repeated pointed shadows between the knuckles make the hand look more angular."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The chair uses broad painted reflections and soft cast shadows like the source, with a simpler lower tip and fewer irregular breaks in the gold surface."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The black masthead, red Japanese lettering, and round volume badge preserve the source's hierarchy. The stacked credits have crisper white borders and more prominent rules."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Round and vary the pointed knuckle shadows so each follows the shape of its finger, and add the source's short, fine ink creases."
+      }
+    ]
+  }
+}

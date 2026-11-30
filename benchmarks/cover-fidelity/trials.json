@@ -34426,6 +34426,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Round and slightly shorten the fingertips, and simplify the knuckle and nail rendering to match the reference’s hand drawing."
+    },
+    {
+      "candidate": "duet-hand-ink-round-tips-and-paint.png",
+      "sha256": "6c29ebb4f4a51953229731d26c73849b529fb37038c3c182153cffa6675dec5b",
+      "origin": "generated-retouch",
+      "variant": "Duet hand, round-tips-and-paint",
+      "references": [
+        "ref-18"
+      ],
+      "reviewer": "independent blind visual reviewer, hand ink a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The small gold shape at the bottom right reprises the source’s cropped corner accent, though the foreground thigh fills more of the lower-left cover."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "The broader yellow and violet-brown metal bands are close to the source, but the hand has a more uniformly pink upper plane."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "Repeated triangular tendon shadows and abrupt bands across the fingers make the hand look more diagrammatic than the source’s irregular shading and fine knuckle marks."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "Broad painted reflections restore the heft of the gold support, though the surface is smoother and has fewer secondary reflections than the source."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The top Japanese line, round badge, and bottom imprint recreate the print hierarchy, while the credit rules introduce center diamonds and tightly outlined lettering."
+        }
+      },
+      "quality": {
+        "score": 89,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Break up the repeated triangular tendon shadows with smaller, irregular pink shapes and fine knuckle marks."
+    },
+    {
+      "candidate": "duet-hand-ink-round-tips.png",
+      "sha256": "ba69d64504c124c61e77b5d6f7919eafb120f0c42821f70cc0a3afd07c094c2a",
+      "origin": "generated-retouch",
+      "variant": "Duet hand, round-tips",
+      "references": [
+        "ref-18"
+      ],
+      "reviewer": "independent blind visual reviewer, hand ink a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The facing heads and repeated gold forms keep the source’s diagonal, while the larger foreground leg and lower placement of the upper figure compress the open space."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Cream and pink highlights over violet-brown metal come close to the source, though the skin and red trim read warmer and more saturated."
+        },
+        "drawing": {
+          "score": 18,
+          "evidence": "Fine crease marks and varied shading around the hanging knuckles come close to the source’s ink treatment, though the fingers remain longer."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "The armrest carries broad pink and cream reflections, but its long, smooth gradients have fewer angular breaks and reflected details than the source."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The dominant black serif title and small bottom imprint give the cover a clear volume hierarchy, while the credit letters have a narrower and harder white edge than the source."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Reduce the foreground thigh’s scale and raise the upper figure’s head slightly to recover more of the source’s negative space and cover balance."
     }
   ],
   "crossChecks": [
@@ -51224,6 +51316,50 @@
         "type": 97
       },
       "note": "Round and slightly shorten the hanging fingers, and replace the thin white knuckle streaks with broad pale-pink planes."
+    },
+    {
+      "candidate": "duet-masthead-bleed-words.png",
+      "reference": "ref-18",
+      "group": "hand-ink-a",
+      "scores": {
+        "style": 72,
+        "quality": 86,
+        "type": 96
+      },
+      "note": "Repaint the gold support with broad, irregular yellow and pink reflections over a deeper violet-brown shadow, removing the thin luminous rim streaks."
+    },
+    {
+      "candidate": "duet-masthead-bleed-words.png",
+      "reference": "ref-18",
+      "group": "hand-ink-b",
+      "scores": {
+        "style": 66,
+        "quality": 84,
+        "type": 96
+      },
+      "note": "Repaint the chair with wider yellow and pink reflection bands, violet-brown shadow planes, and clearly shaped shadows under the fingers."
+    },
+    {
+      "candidate": "duet-hand-ink-round-tips.png",
+      "reference": "ref-18",
+      "group": "hand-ink-b",
+      "scores": {
+        "style": 78,
+        "quality": 89,
+        "type": 97
+      },
+      "note": "Redraw the hand with shorter fingertips and replace the narrow white tendon streaks with softly bounded pink knuckle planes and a few fine crease marks."
+    },
+    {
+      "candidate": "duet-hand-ink-round-tips-and-paint.png",
+      "reference": "ref-18",
+      "group": "hand-ink-b",
+      "scores": {
+        "style": 80,
+        "quality": 89,
+        "type": 97
+      },
+      "note": "Round and vary the pointed knuckle shadows so each follows the shape of its finger, and add the source's short, fine ink creases."
     }
   ]
 }

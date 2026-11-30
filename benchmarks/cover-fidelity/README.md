@@ -945,6 +945,12 @@ Three edits used the rounded armrest as their drawing target and kept the same d
 
 The shadow edit scored 75 and 79 for style, the reflection edit 79 and 77, and the combined edit 78 twice. The existing shortlist cover scored 68 or 69 in the same packets. Each new edit scored 89 and 90 for finish, below the requirement of 90 in both reviews. Reviewers noted that the long, pointed fingertips differed from the reference's rounder hand drawing. The combined edit changed 1.22% of sampled pixels outside the planned window, the smallest change of the three. The shortlist remained at 81.7 with zero of ten at 100. This brought the ledger to 748 covers and 1,326 blind rechecks. [Frame and paint measurements](duet-chair-shadow-shape-measurements.json)
 
+## Redrawing Duet's fingertips and skin planes
+
+Both prompts asked for shorter, rounder tips on the hanging hand while preserving the cuff, pose, and brass highlights. The second added broader pink skin planes. The fingertip edit scored 85 and 78 for style, the edit with simplified paint scored 83 and 80, and the older shortlist cover scored 72 and 66 in the same reviews. Illustration finish was 91 and 89 for the fingertip edit, 89 twice for the paint edit, and 86 and 84 for the shortlist cover. Reviewers saw a cleaner fingertip silhouette and pointed out the remaining white knuckle streaks or repeated triangular shadows. Both also flagged the oversized foreground thigh. Neither edit cleared the finish minimum in both reviews, and the shortlist's recorded mean stayed at 81.7 with zero of ten at 100. The ledger holds 750 covers and 1,330 blind rechecks. [Prompts](duet-hand-ink-experiments.json) · [Blind comparisons](duet-hand-ink-paired.json)
+
+Both edits kept the 954 × 1648 canvas. The share of sampled pixels changed outside the planned window was 1.82% for the fingertip edit and 1.31% with the added skin paint. [Frame, paint and drift measurements](duet-hand-ink-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
