@@ -1423,6 +1423,14 @@ Extending the blue backing toward the bottom trim reduced the near-white share i
 
 The words-only repaint’s finish fell to 86 on a later blind recheck. The board version lost one of its matched style comparisons. The existing selection stays, with a ten-cover style mean of 83.4 and zero at 100. The ledger holds 902 renders and 2,078 blind rechecks. [Drafts, reference board recipe, independent comparisons, and measurements](warden-coordinated-paint-and-backing-study.json)
 
+## Testing a monochrome construction reference and smaller eye highlights
+
+A preparatory GPT Image pass converted the stepped-backing cover to monochrome with fewer shadow shapes. Two full-color edits used the same color target and written directions. One included the monochrome drawing as an additional layout reference. The ink-guided version scored 76, 76 and 71 for style, five to six points below the words-only result in each matched review. Reviewers saw flatter plate color and jagged cloth light where the source uses shorter brush edges and softer transitions. The drawing attachment also increased the sample share changed outside the planned edit boxes from 8.51% to 19.77%.
+
+A narrower follow-up used an eye crop from the words-only render to show compact iris reflections. It removed several bright lower-lid flecks and changed 1.21% of sampled pixels outside the eye window. Reviewers saw clean contours, but wanted rounder lower lids and more variation inside the red irises. Style scored 83, 83 and 82. Illustration finish scored 92, 88 and 89. All three color renders stayed within 0.13% of the reference aspect ratio.
+
+The selected ten covers still average 83.4 for style, with zero at 100. There are 905 color renders and 2,099 blind rechecks in the ledger. The monochrome drawing is recorded alongside the comparison as a preparatory input. [Drafts, exact prompts, matched reviews, and measurements](warden-construction-guided-finish-study.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
