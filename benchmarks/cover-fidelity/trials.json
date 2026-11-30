@@ -35162,6 +35162,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Give the lower plate a smaller highlight along each bevel and add one more recessed enamel facet so the steel reads as layered construction."
+    },
+    {
+      "candidate": "warden-tapered-face-ink-ink.png",
+      "sha256": "f17ffbe7ed5f56fab861dfd82d63f43323efb85b0ff2ef731498babc90e78a1a",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden taper and reflected light, ink",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, tapered face a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The head and sword overlap the masthead and torso in a comparable sequence, with more white space beside the lower silhouette."
+        },
+        "values": {
+          "score": 14,
+          "evidence": "The irises have a closer wine-red range, and the jaw reflection stays pale pink where the source shifts toward icy blue."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "The eye contours are tapered, but the lower face is longer and the mouth has a flatter curve."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "The armor has a broad, softly brushed highlight and one cyan inset, where the source plate is divided into crisp blue planes with multiple luminous insets."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The oversized serif lettering, short Japanese header, stacked credits, badge, and imprint recreate the source's reading order."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Repaint the large foreground armor plate into crisp blue planes around two irregular, dark-edged cyan-white insets."
+    },
+    {
+      "candidate": "warden-tapered-face-ink-ink-and-light.png",
+      "sha256": "4ba5402224543bc648082b191aafb64cbb463d482032cf4f844337e7eea91fce",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden taper and reflected light, ink-and-light",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, tapered face a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The foreshortened sword arm and foreground blade build comparable depth, while the isolated lower-right silhouette leaves a larger white wedge."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The cool blue-lavender reflection under the jaw comes closest to the source, and the hair and coat remain brighter and more saturated."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "The softened red irises and tapered eyelids are closer to the source, with a longer chin and a flatter lower lip line."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "The sword face stays uniformly pearly with a narrow dark edge, while the source blade has a broad olive-black spine and irregular blue-white reflections."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The title scale, top Japanese line, left-side credits and badge, and foot imprint follow the same print-cover conventions."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Give the foreground sword a broad olive-black spine and break the bright face into irregular blue-white reflections."
     }
   ],
   "crossChecks": [
@@ -52543,6 +52635,83 @@
         "type": 96
       },
       "note": "Soften the face by cutting back the black upper lash wedges and easing the jaw’s taper into the chin."
+    },
+    {
+      "candidate": "warden-plate-light-shapes-words.png",
+      "reference": "ref-19",
+      "group": "tapered-face-a",
+      "scores": {
+        "style": 71,
+        "quality": 91,
+        "type": 98
+      },
+      "note": "Repaint the irises from dark burgundy at the top through muted red to gray-lavender at the lower edge."
+    },
+    {
+      "candidate": "warden-tapered-face-ink-ink-and-light.png",
+      "reference": "ref-19",
+      "group": "tapered-face-b",
+      "scores": {
+        "style": 77,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Repaint the blade with a distinct dark inner facet and a broken pale-blue reflected-light band along the cutting edge."
+    },
+    {
+      "candidate": "warden-tapered-face-ink-ink.png",
+      "reference": "ref-19",
+      "group": "tapered-face-b",
+      "scores": {
+        "style": 79,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Divide the broad thigh plate into distinct reflected-light planes and let a few heavier, irregular ink edges define the bevels."
+    },
+    {
+      "candidate": "warden-plate-light-shapes-words.png",
+      "reference": "ref-19",
+      "group": "tapered-face-b",
+      "scores": {
+        "style": 75,
+        "quality": 90,
+        "type": 96
+      },
+      "note": "Redraw the eyes with a broken, tapered upper lash edge and deeper burgundy irises, reserving bright red for the directly lit area."
+    },
+    {
+      "candidate": "warden-tapered-face-ink-ink.png",
+      "reference": "ref-19",
+      "group": "tapered-face-c",
+      "scores": {
+        "style": 76,
+        "quality": 90,
+        "type": 96
+      },
+      "note": "Repaint the foreground sword with an irregular dark reflection band and sharply broken white highlights along the curve."
+    },
+    {
+      "candidate": "warden-plate-light-shapes-words.png",
+      "reference": "ref-19",
+      "group": "tapered-face-c",
+      "scores": {
+        "style": 74,
+        "quality": 89,
+        "type": 96
+      },
+      "note": "Break the smooth shading of the hip plate into a few hard-edged silver-blue reflection planes bounded by dark, weight-varied ink."
+    },
+    {
+      "candidate": "warden-tapered-face-ink-ink-and-light.png",
+      "reference": "ref-19",
+      "group": "tapered-face-c",
+      "scores": {
+        "style": 77,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Give the foreground blade a sharply bounded, uneven dark reflection band with a cool white edge highlight."
     }
   ]
 }

@@ -1,0 +1,535 @@
+{
+  "anchor": "warden-plate-light-shapes-words.png",
+  "references": [
+    "ref-19"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, tapered face a",
+    "independent blind visual reviewer, tapered face b",
+    "independent blind visual reviewer, tapered face c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "warden-tapered-face-ink-ink.png",
+      "reviewed": 3,
+      "wins": 3,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 74,
+        "median": 76,
+        "maximum": 79
+      },
+      "pairedStyleDifference": {
+        "minimum": 2,
+        "median": 3,
+        "maximum": 4
+      },
+      "quality": {
+        "minimum": 90,
+        "median": 92,
+        "maximum": 92
+      },
+      "type": {
+        "minimum": 96,
+        "median": 96,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, tapered face a",
+          "anchorStyle": 71,
+          "style": 74,
+          "quality": 92,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, tapered face b",
+          "anchorStyle": 75,
+          "style": 79,
+          "quality": 92,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, tapered face c",
+          "anchorStyle": 74,
+          "style": 76,
+          "quality": 90,
+          "type": 96
+        }
+      ]
+    },
+    {
+      "candidate": "warden-tapered-face-ink-ink-and-light.png",
+      "reviewed": 3,
+      "wins": 3,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 75,
+        "median": 77,
+        "maximum": 77
+      },
+      "pairedStyleDifference": {
+        "minimum": 2,
+        "median": 3,
+        "maximum": 4
+      },
+      "quality": {
+        "minimum": 91,
+        "median": 91,
+        "maximum": 92
+      },
+      "type": {
+        "minimum": 96,
+        "median": 96,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, tapered face a",
+          "anchorStyle": 71,
+          "style": 75,
+          "quality": 92,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, tapered face b",
+          "anchorStyle": 75,
+          "style": 77,
+          "quality": 91,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, tapered face c",
+          "anchorStyle": 74,
+          "style": 77,
+          "quality": 91,
+          "type": 96
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "tapered-face-a": [
+      {
+        "candidate": "warden-plate-light-shapes-words.png",
+        "sha256": "115e80300bee397138f326ce1207e2ca16cb55e076cbedae80bd6b3e47429b23",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden plate illumination, words",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, tapered face a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The oversized masthead and sweeping foreground sword establish the same hierarchy, with a larger white opening at lower right."
+          },
+          "values": {
+            "score": 12,
+            "evidence": "The scarlet irises, hot pink hair, and electric blue coat are more saturated than the source palette."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "A broad black wing extends from the right upper eyelid, and the chin contour is longer and more sharply pointed."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The blade has a soft, continuous blue-white gradient, while the source uses a dark olive spine and broken pale reflections."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The cropped serif masthead, stacked credits, circular volume badge, and bottom imprint are in comparable positions."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the irises from dark burgundy at the top through muted red to gray-lavender at the lower edge."
+      },
+      {
+        "candidate": "warden-tapered-face-ink-ink.png",
+        "sha256": "f17ffbe7ed5f56fab861dfd82d63f43323efb85b0ff2ef731498babc90e78a1a",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden taper and reflected light, ink",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, tapered face a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The head and sword overlap the masthead and torso in a comparable sequence, with more white space beside the lower silhouette."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The irises have a closer wine-red range, and the jaw reflection stays pale pink where the source shifts toward icy blue."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The eye contours are tapered, but the lower face is longer and the mouth has a flatter curve."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The armor has a broad, softly brushed highlight and one cyan inset, where the source plate is divided into crisp blue planes with multiple luminous insets."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized serif lettering, short Japanese header, stacked credits, badge, and imprint recreate the source's reading order."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the large foreground armor plate into crisp blue planes around two irregular, dark-edged cyan-white insets."
+      },
+      {
+        "candidate": "warden-tapered-face-ink-ink-and-light.png",
+        "sha256": "4ba5402224543bc648082b191aafb64cbb463d482032cf4f844337e7eea91fce",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden taper and reflected light, ink-and-light",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, tapered face a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The foreshortened sword arm and foreground blade build comparable depth, while the isolated lower-right silhouette leaves a larger white wedge."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The cool blue-lavender reflection under the jaw comes closest to the source, and the hair and coat remain brighter and more saturated."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The softened red irises and tapered eyelids are closer to the source, with a longer chin and a flatter lower lip line."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The sword face stays uniformly pearly with a narrow dark edge, while the source blade has a broad olive-black spine and irregular blue-white reflections."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title scale, top Japanese line, left-side credits and badge, and foot imprint follow the same print-cover conventions."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Give the foreground sword a broad olive-black spine and break the bright face into irregular blue-white reflections."
+      }
+    ],
+    "tapered-face-b": [
+      {
+        "candidate": "warden-tapered-face-ink-ink-and-light.png",
+        "sha256": "4ba5402224543bc648082b191aafb64cbb463d482032cf4f844337e7eea91fce",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden taper and reflected light, ink-and-light",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, tapered face b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The foreground blade and receding glove establish the source’s depth, while the hair takes up more of the masthead and the lower-right white opening is larger."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The pink hair and cobalt costume read more vividly than the source’s dusty lilac and slate navy, and a broad violet reflection runs under the chin."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The upper lashes taper to fine points, but the longer eye shapes and smoothly rounded cheek contour feel less angular than the source."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The blade has a smooth blue-to-white gradient, and the thigh plate has regular diagonal brushing where the source uses broken reflections and more varied ink edges."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized serif masthead and stacked Japanese credits read like the source’s hierarchy. The circled volume number is smaller and sits lower."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the blade with a distinct dark inner facet and a broken pale-blue reflected-light band along the cutting edge."
+      },
+      {
+        "candidate": "warden-tapered-face-ink-ink.png",
+        "sha256": "f17ffbe7ed5f56fab861dfd82d63f43323efb85b0ff2ef731498babc90e78a1a",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden taper and reflected light, ink",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, tapered face b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The crossing blades and isolated glove preserve a clear foreground and background, while the larger head and longer white wedge at bottom right shift the silhouette balance."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The face’s rose-to-cool highlight transition is restrained, though the hair and uniform retain brighter magenta and cobalt than the source."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Small breaks around the lower lids and tapered upper lashes come close to the source’s inking. The chin and mouth are drawn in smoother, more continuous curves."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The thigh plate reads as an evenly brushed blue plane with a tiny inset gem. The source layers brighter white facets, cyan insets and irregular dark seams."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The black and red Japanese title line and lower-left publisher mark sit in familiar positions, with a tighter credit block and smaller volume circle."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Divide the broad thigh plate into distinct reflected-light planes and let a few heavier, irregular ink edges define the bevels."
+      },
+      {
+        "candidate": "warden-plate-light-shapes-words.png",
+        "sha256": "115e80300bee397138f326ce1207e2ca16cb55e076cbedae80bd6b3e47429b23",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden plate illumination, words",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, tapered face b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The sweeping sword drives the eye across the cover and the glove reads clearly against white, while the enlarged head and open lower-right corner redistribute the source’s visual weight."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The brilliant red irises and hot pink hair produce a stronger local color contrast than the source’s burgundy irises and quieter lilac highlights."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The thick, nearly continuous upper lash bands and wide eye openings give the face a harder look than the source’s more varied eyelid contours."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The broad metal surfaces use smooth gradients and regular brush marks, while the source’s blade and armor alternate between darker facets and more abrupt pale reflections."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The large serif logo and Japanese credits establish a convincing volume-cover hierarchy, though the volume circle is smaller and further down than in the source."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Redraw the eyes with a broken, tapered upper lash edge and deeper burgundy irises, reserving bright red for the directly lit area."
+      }
+    ],
+    "tapered-face-c": [
+      {
+        "candidate": "warden-tapered-face-ink-ink.png",
+        "sha256": "f17ffbe7ed5f56fab861dfd82d63f43323efb85b0ff2ef731498babc90e78a1a",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden taper and reflected light, ink",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, tapered face c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The title, face and foreground sword retain the reference hierarchy. The wider sweep of the blade and the open white wedge below the hip make the pose read more diagonally."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The softer burgundy irises sit close to the reference, while the electric blue costume, magenta hair and pink jaw are more saturated than the reference's slate blues and cool chin highlight."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The inward tilt of the brows and the small mouth carry the expression. The lids stretch farther into narrow corners, and the lower face ends in a smoother, sharper point."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The blade has a uniform dark edge and satin gradient, and the hip plate shows repeated diagonal brush marks. The reference metal uses hard reflection breaks and bolder inset shapes."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif title, Japanese credits, red volume circle and bottom-left imprint read in the same order. The volume circle sits slightly lower and the credits are set against a more conspicuous pale patch."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the foreground sword with an irregular dark reflection band and sharply broken white highlights along the curve."
+      },
+      {
+        "candidate": "warden-plate-light-shapes-words.png",
+        "sha256": "115e80300bee397138f326ce1207e2ca16cb55e076cbedae80bd6b3e47429b23",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden plate illumination, words",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, tapered face c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The near hilt and far hand preserve the depth cues. The near blade takes up more of the center, and the lower-right white opening is broader."
+          },
+          "values": {
+            "score": 13,
+            "evidence": "The scarlet irises and solid black lash bands create a stronger focal contrast than the reference's cooler burgundy and slate-gray eye shadows."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The deep upper-lid wedges create a stern stare, but the solid black bands and flared outer corners are heavier than the reference's more varied lid contours."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The hip plate has a regular bevel and softly brushed blue planes. The reference gives its plate more angular dark seams and harder changes in reflected light."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The cropped display title and small Japanese line align with the reference's top-heavy lettering. The credits and volume badge sit slightly lower."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the smooth shading of the hip plate into a few hard-edged silver-blue reflection planes bounded by dark, weight-varied ink."
+      },
+      {
+        "candidate": "warden-tapered-face-ink-ink-and-light.png",
+        "sha256": "4ba5402224543bc648082b191aafb64cbb463d482032cf4f844337e7eea91fce",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden taper and reflected light, ink-and-light",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, tapered face c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The hair overlaps the masthead and the curved blade separates foreground from torso as in the reference. The forward lean leaves a larger clear triangle at the lower right."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The blue-violet bounce along the jaw brings the face closer to the reference's cool lower cheek. The forehead and nose still have a sharper white shine against stronger pink."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The taper of the eye ink and the subtle mouth line approach the reference. The chin contour is longer and smoother, and the eyelid corners project farther."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The pale blade gradient, uniformly brushed armor and simple cyan diamond look polished. The reference has irregular blade reflections and more graphic inset linework on the hip guard."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The combination of large serif letters, compact Japanese credits, circular number and corner imprint reads as a manga cover. The pale credit backing and lower number placement remain slightly more conspicuous."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Give the foreground blade a sharply bounded, uneven dark reflection band with a cool white edge highlight."
+      }
+    ]
+  }
+}

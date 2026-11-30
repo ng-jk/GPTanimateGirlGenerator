@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.5/100** for style, with a range of **73–87/100** in their archived selection reviews. Those reviews put illustration at 92–95 and manga-cover type at 95–98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.7/100** for style, with a range of **75–87/100** in their archived selection reviews. Those reviews put illustration at 92–95 and manga-cover type at 95–98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -994,6 +994,12 @@ Near-white coverage in the sampled upper pocket rose from 13.19% to 91.80% with 
 Both edits kept the restored glove and repainted the steel faces under the front sword. The second used a transparent map for the broad white reflection, deep blue-violet turn and short cool accent. The words-only edit scored 80 and 73 for style against the shortlist cover's 75 and 66, then 79 and 77 against the starting glove cover's 75 and 75. It led the guided edit in three groups and tied it in one. Its finish scores were 92, 92, 93 and 90, and its cover-type scores ranged from 95 to 97. [Exact prompts and guide](warden-plate-light-shapes-experiments.json) · [Four blind comparisons](warden-plate-light-shapes-paired.json)
 
 Both edits kept the 954 × 1648 canvas. The words-only edit changed 2.49% of sampled pixels outside the planned window, compared with 4.28% for the guide. Reviewers identified two isolated cyan accents on the guided cover. On the words-only cover they still saw a large pale patch, a regular bevel and heavier eyelid ink than in the source. The words-only edit replaces the prior shortlist cover at 73, its lowest review score, keeping the ten-cover mean at 81.5. Zero covers meet 100 for style. The ledger holds 764 renders and 1,379 blind rechecks. [Frame and paint measurements](warden-plate-light-shapes-measurements.json) · [Updated selection](reviews.json)
+
+## Tapering Steel Warden's eye ink and cooling the jaw light
+
+The two edits shared the same cover and detail board. Both asked for finer upper lids, more muted irises and a softer chin edge. The second added cool reflected light beneath the jaw. The combined edit scored 75, 77 and 77 for style, compared with 74, 79 and 76 for ink alone and 71, 75 and 74 for the prior shortlist cover. Its finish scores were 92, 91 and 91. Reviewers saw closer iris color and better taper, with the chin still longer and the foreground sword more evenly shaded than the reference. [Exact prompts and crop recipe](warden-tapered-face-ink-experiments.json) · [Blind comparisons](warden-tapered-face-ink-paired.json)
+
+The combined edit changed 2.36% of sampled pixels outside the face window and held the full 954 × 1648 crop. It enters the shortlist at its lower score of 75. The ten-cover average rises to 81.7, with zero at 100. This brought the ledger to 766 renders and 1,386 blind rechecks. [Frame and paint measurements](warden-tapered-face-ink-measurements.json)
 
 ## Run the benchmark
 

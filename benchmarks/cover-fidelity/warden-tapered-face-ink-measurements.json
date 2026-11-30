@@ -1,0 +1,511 @@
+{
+  "reference": "ref-19",
+  "sourceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+  "anchor": "warden-plate-light-shapes-words.png",
+  "anchorSha256": "115e80300bee397138f326ce1207e2ca16cb55e076cbedae80bd6b3e47429b23",
+  "anchorFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1648
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.0607,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "target": "warden-plate-light-shapes-words.png",
+  "targetSha256": "115e80300bee397138f326ce1207e2ca16cb55e076cbedae80bd6b3e47429b23",
+  "sampling": "regions/warden-tapered-face-ink.json",
+  "anchorPaint": [
+    {
+      "label": "Both eyes and eyelid taper",
+      "metrics": {
+        "p50": {
+          "render": 0.7451,
+          "source": 0.6745
+        },
+        "p90": {
+          "render": 0.8824,
+          "source": 0.8902
+        },
+        "meanLuma": {
+          "render": 0.6587,
+          "source": 0.6294
+        },
+        "brightShare": {
+          "render": 0.4944,
+          "source": 0.2924
+        },
+        "darkShare": {
+          "render": 0.0716,
+          "source": 0.0508
+        },
+        "nearWhiteShare": {
+          "render": 0.0417,
+          "source": 0.0362
+        },
+        "meanSaturation": {
+          "render": 0.3299,
+          "source": 0.3035
+        },
+        "meanBlueMinusRed": {
+          "render": -0.1629,
+          "source": -0.1397
+        },
+        "strongEdgeShare": {
+          "render": 0.0923,
+          "source": 0.086
+        },
+        "quietEdgeShare": {
+          "render": 0.7081,
+          "source": 0.688
+        }
+      }
+    },
+    {
+      "label": "Cheek, mouth and jaw reflection",
+      "metrics": {
+        "p50": {
+          "render": 0.7843,
+          "source": 0.7333
+        },
+        "p90": {
+          "render": 0.8549,
+          "source": 0.8627
+        },
+        "meanLuma": {
+          "render": 0.6113,
+          "source": 0.5852
+        },
+        "brightShare": {
+          "render": 0.536,
+          "source": 0.4539
+        },
+        "darkShare": {
+          "render": 0.0401,
+          "source": 0.0576
+        },
+        "nearWhiteShare": {
+          "render": 0.0269,
+          "source": 0.0138
+        },
+        "meanSaturation": {
+          "render": 0.3981,
+          "source": 0.3311
+        },
+        "meanBlueMinusRed": {
+          "render": -0.0369,
+          "source": -0.0861
+        },
+        "strongEdgeShare": {
+          "render": 0.0344,
+          "source": 0.0384
+        },
+        "quietEdgeShare": {
+          "render": 0.8518,
+          "source": 0.8243
+        }
+      }
+    }
+  ],
+  "targetPaint": [
+    {
+      "label": "Both eyes and eyelid taper",
+      "metrics": {
+        "p50": {
+          "render": 0.7451,
+          "source": 0.6745
+        },
+        "p90": {
+          "render": 0.8824,
+          "source": 0.8902
+        },
+        "meanLuma": {
+          "render": 0.6587,
+          "source": 0.6294
+        },
+        "brightShare": {
+          "render": 0.4944,
+          "source": 0.2924
+        },
+        "darkShare": {
+          "render": 0.0716,
+          "source": 0.0508
+        },
+        "nearWhiteShare": {
+          "render": 0.0417,
+          "source": 0.0362
+        },
+        "meanSaturation": {
+          "render": 0.3299,
+          "source": 0.3035
+        },
+        "meanBlueMinusRed": {
+          "render": -0.1629,
+          "source": -0.1397
+        },
+        "strongEdgeShare": {
+          "render": 0.0923,
+          "source": 0.086
+        },
+        "quietEdgeShare": {
+          "render": 0.7081,
+          "source": 0.688
+        }
+      }
+    },
+    {
+      "label": "Cheek, mouth and jaw reflection",
+      "metrics": {
+        "p50": {
+          "render": 0.7843,
+          "source": 0.7333
+        },
+        "p90": {
+          "render": 0.8549,
+          "source": 0.8627
+        },
+        "meanLuma": {
+          "render": 0.6113,
+          "source": 0.5852
+        },
+        "brightShare": {
+          "render": 0.536,
+          "source": 0.4539
+        },
+        "darkShare": {
+          "render": 0.0401,
+          "source": 0.0576
+        },
+        "nearWhiteShare": {
+          "render": 0.0269,
+          "source": 0.0138
+        },
+        "meanSaturation": {
+          "render": 0.3981,
+          "source": 0.3311
+        },
+        "meanBlueMinusRed": {
+          "render": -0.0369,
+          "source": -0.0861
+        },
+        "strongEdgeShare": {
+          "render": 0.0344,
+          "source": 0.0384
+        },
+        "quietEdgeShare": {
+          "render": 0.8518,
+          "source": 0.8243
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "warden-tapered-face-ink-ink.png",
+      "condition": "ink",
+      "sha256": "f17ffbe7ed5f56fab861dfd82d63f43323efb85b0ff2ef731498babc90e78a1a",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Both eyes and eyelid taper",
+          "metrics": {
+            "p50": {
+              "render": 0.749,
+              "source": 0.6745
+            },
+            "p90": {
+              "render": 0.8784,
+              "source": 0.8902
+            },
+            "meanLuma": {
+              "render": 0.6704,
+              "source": 0.6294
+            },
+            "brightShare": {
+              "render": 0.4958,
+              "source": 0.2924
+            },
+            "darkShare": {
+              "render": 0.055,
+              "source": 0.0508
+            },
+            "nearWhiteShare": {
+              "render": 0.0239,
+              "source": 0.0362
+            },
+            "meanSaturation": {
+              "render": 0.3229,
+              "source": 0.3035
+            },
+            "meanBlueMinusRed": {
+              "render": -0.1632,
+              "source": -0.1397
+            },
+            "strongEdgeShare": {
+              "render": 0.0965,
+              "source": 0.086
+            },
+            "quietEdgeShare": {
+              "render": 0.6979,
+              "source": 0.688
+            }
+          }
+        },
+        {
+          "label": "Cheek, mouth and jaw reflection",
+          "metrics": {
+            "p50": {
+              "render": 0.7922,
+              "source": 0.7333
+            },
+            "p90": {
+              "render": 0.8549,
+              "source": 0.8627
+            },
+            "meanLuma": {
+              "render": 0.6159,
+              "source": 0.5852
+            },
+            "brightShare": {
+              "render": 0.5485,
+              "source": 0.4539
+            },
+            "darkShare": {
+              "render": 0.0389,
+              "source": 0.0576
+            },
+            "nearWhiteShare": {
+              "render": 0.0173,
+              "source": 0.0138
+            },
+            "meanSaturation": {
+              "render": 0.3944,
+              "source": 0.3311
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0302,
+              "source": -0.0861
+            },
+            "strongEdgeShare": {
+              "render": 0.0363,
+              "source": 0.0384
+            },
+            "quietEdgeShare": {
+              "render": 0.8481,
+              "source": 0.8243
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.486,
+          0.247,
+          0.341,
+          0.149
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 12192,
+          "meanChannelDelta": 0.0385,
+          "changedShare": 0.142
+        },
+        "protected": {
+          "pixels": 224608,
+          "meanChannelDelta": 0.0145,
+          "changedShare": 0.0244
+        }
+      }
+    },
+    {
+      "candidate": "warden-tapered-face-ink-ink-and-light.png",
+      "condition": "ink-and-light",
+      "sha256": "4ba5402224543bc648082b191aafb64cbb463d482032cf4f844337e7eea91fce",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Both eyes and eyelid taper",
+          "metrics": {
+            "p50": {
+              "render": 0.7255,
+              "source": 0.6745
+            },
+            "p90": {
+              "render": 0.8745,
+              "source": 0.8902
+            },
+            "meanLuma": {
+              "render": 0.6596,
+              "source": 0.6294
+            },
+            "brightShare": {
+              "render": 0.4422,
+              "source": 0.2924
+            },
+            "darkShare": {
+              "render": 0.0566,
+              "source": 0.0508
+            },
+            "nearWhiteShare": {
+              "render": 0.0359,
+              "source": 0.0362
+            },
+            "meanSaturation": {
+              "render": 0.3405,
+              "source": 0.3035
+            },
+            "meanBlueMinusRed": {
+              "render": -0.1637,
+              "source": -0.1397
+            },
+            "strongEdgeShare": {
+              "render": 0.0929,
+              "source": 0.086
+            },
+            "quietEdgeShare": {
+              "render": 0.6987,
+              "source": 0.688
+            }
+          }
+        },
+        {
+          "label": "Cheek, mouth and jaw reflection",
+          "metrics": {
+            "p50": {
+              "render": 0.7529,
+              "source": 0.7333
+            },
+            "p90": {
+              "render": 0.8314,
+              "source": 0.8627
+            },
+            "meanLuma": {
+              "render": 0.6033,
+              "source": 0.5852
+            },
+            "brightShare": {
+              "render": 0.5025,
+              "source": 0.4539
+            },
+            "darkShare": {
+              "render": 0.041,
+              "source": 0.0576
+            },
+            "nearWhiteShare": {
+              "render": 0.0216,
+              "source": 0.0138
+            },
+            "meanSaturation": {
+              "render": 0.4062,
+              "source": 0.3311
+            },
+            "meanBlueMinusRed": {
+              "render": -0.03,
+              "source": -0.0861
+            },
+            "strongEdgeShare": {
+              "render": 0.033,
+              "source": 0.0384
+            },
+            "quietEdgeShare": {
+              "render": 0.8543,
+              "source": 0.8243
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.486,
+          0.247,
+          0.341,
+          0.149
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 12192,
+          "meanChannelDelta": 0.0534,
+          "changedShare": 0.2204
+        },
+        "protected": {
+          "pixels": 224608,
+          "meanChannelDelta": 0.0145,
+          "changedShare": 0.0236
+        }
+      }
+    }
+  ]
+}
