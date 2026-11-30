@@ -364,6 +364,39 @@ test('API manifests retain a separate markup overlay and validate its oriented d
   assert.match(cli(...options).stderr, /Include visible markup/);
 });
 
+test('markup traces outlines over a transparent oriented canvas and compiles into API requests', async (t) => {
+  const folder = await directory(t);
+  const target = join(folder, 'target.jpg');
+  const polygon = join(folder, 'crease.json');
+  const markup = join(folder, 'overlay.png');
+  const draftPath = join(folder, 'draft.json');
+  const draft = await load(example('local-cover-edit'));
+  draft.references[0].file = 'target.jpg';
+  await writeFile(draftPath, JSON.stringify(draft));
+  await sharp({ create: { width: 80, height: 120, channels: 3, background: '#193045' } })
+    .withMetadata({ orientation: 6 }).jpeg().toFile(target);
+  const points = [[.65, .25], [.9, .25], [.8, .75]];
+  await writeFile(polygon, JSON.stringify(points));
+  const options = ['markup', target, '--edit-region', '.1,.25,.3,.5', '--edit-polygon', polygon, '--out', markup];
+  const outlined = cli(...options, '--color', '#ffaa00');
+  assert.equal(outlined.status, 0, outlined.stderr);
+  assert.deepEqual(JSON.parse(outlined.stdout), {
+    width: 120, height: 80, regions: [[.1, .25, .3, .5]], polygons: [points], color: '#ffaa00',
+  });
+  const { data, info } = await sharp(markup).raw().toBuffer({ resolveWithObject: true });
+  assert.deepEqual([info.width, info.height, info.channels], [120, 80, 4]);
+  const pixel = (x, y) => [...data.subarray((y * info.width + x) * 4, (y * info.width + x + 1) * 4)];
+  assert.deepEqual(pixel(22, 20), [255, 170, 0, 255]);
+  assert.deepEqual(pixel(90, 20), [255, 170, 0, 255]);
+  assert.equal(pixel(22, 34)[3], 0);
+  assert.equal(pixel(92, 32)[3], 0);
+  assert.equal(pixel(0, 0)[3], 0);
+  const compiled = cli('compile', draftPath, '--target', 'api', '--model', 'gpt-image-2.6-flare', '--markup', markup);
+  assert.equal(compiled.status, 0, compiled.stderr);
+  assert.deepEqual(JSON.parse(compiled.stdout).files.at(-1), { field: 'markup', file: markup });
+  assert.match(cli(...options, '--color', 'orange').stderr, /six-digit hex color/);
+});
+
 test('polygon guides and alpha masks preserve the requested shape at target resolution', async (t) => {
   const folder = await directory(t);
   const target = join(folder, 'base.png');

@@ -22,6 +22,8 @@ For masked edits, install the raster tools with `npm --prefix skills/gpt-image-p
 
 On GPT Image 2.5 and 2.6 Sunburst or Flare, choose **Markup overlay** in the render panel to point out a contour, fold, or placement. Upload a transparent PNG up to 4 MiB with visible marks and the same oriented dimensions as the target. The render sends the overlay in the Image API's `markup` field. Use one guide per edit. [Markup-guided edits](https://developers.openai.com/api/docs/guides/image-generation#guide-an-edit-with-markup)
 
+Generate a transparent outline with `node scripts/craft.mjs markup artwork.png --edit-region .2,.3,.4,.14 --out sleeve-overlay.png` from `skills/gpt-image-prompt-craft`. Upload the PNG in the render panel or pass it to `compile --target api --markup`. [Create and attach a markup overlay](skills/gpt-image-prompt-craft/references/draft.md#guide-a-local-api-edit-with-markup)
+
 ### Command line
 
 Run these from the skill folder.

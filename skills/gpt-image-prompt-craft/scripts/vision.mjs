@@ -5,6 +5,7 @@ import sharp from 'sharp';
 import { validBox } from './core.mjs';
 
 const limitInputPixels = 50_000_000;
+const limitMarkupPixels = 16_777_216;
 const open = (file) => sharp(file, { limitInputPixels }).autoOrient().toColourspace('srgb').flatten({ background: '#ffffff' });
 const round = (n) => Number(n.toFixed(4));
 const zeroGrid = () => Array.from({ length: 6 }, () => Array(6).fill(0));
@@ -99,33 +100,43 @@ function validatePolygon(polygon, label) {
 
 function polygonMark(polygon, width, height) {
   const points = polygon.map(([x, y]) => (x * width).toFixed(2) + ',' + (y * height).toFixed(2)).join(' ');
-  return '<polygon fill="#fff" points="' + points + '"/>';
+  return '<polygon points="' + points + '"/>';
+}
+
+function guideSurface(width, height, content) {
+  const vector = '<svg xmlns="http://www.w3.org/2000/svg" width="' + width + '" height="' + height + '">' +
+    content + '</svg>';
+  return sharp(Buffer.from(vector), { limitInputPixels });
 }
 
 function coverageSurface(width, height, shapes) {
-  const vector = '<svg xmlns="http://www.w3.org/2000/svg" width="' + width + '" height="' + height + '">' +
-    '<rect width="100%" height="100%" fill="#000"/>' + shapes + '</svg>';
-  return sharp(Buffer.from(vector), { limitInputPixels }).removeAlpha();
+  const paint = '<rect width="100%" height="100%" fill="#000"/><g fill="#fff">' + shapes + '</g>';
+  return guideSurface(width, height, paint).removeAlpha();
 }
 
-export async function createEditMask(target, regions = [], output, { polygons = [], guide = false } = {}) {
-  if (!regions.length && !polygons.length) throw new Error('Give at least one edit region or polygon for the mask.');
+async function editGuideShapes(target, regions, output, polygons, kind) {
+  if (!regions.length && !polygons.length) throw new Error('Give at least one edit region or polygon for the ' + kind + '.');
   const targetPath = await realpath(target);
   const outputPath = await realpath(output).catch((error) => {
     if (error.code === 'ENOENT') return resolve(output);
     throw error;
   });
-  if (targetPath === outputPath) throw new Error('Use a different path for the mask and the target image.');
+  if (targetPath === outputPath) throw new Error('Use a different path for the ' + kind + ' and the target image.');
   const { width, height } = await orientedSize(target);
   const rectangles = regions.map((region) => {
     const { left, top, width: boxWidth, height: boxHeight } = pixelBox(region, width, height);
-    return '<rect x="' + left + '" y="' + top + '" width="' + boxWidth + '" height="' + boxHeight + '" fill="#fff"/>';
+    return '<rect x="' + left + '" y="' + top + '" width="' + boxWidth + '" height="' + boxHeight + '"/>';
   });
   const shapes = polygons.map((polygon) => {
     validatePolygon(polygon, 'An edit polygon');
     return polygonMark(polygon, width, height);
   });
-  const coverage = coverageSurface(width, height, rectangles.join('') + shapes.join(''));
+  return { width, height, outlines: rectangles.join('') + shapes.join('') };
+}
+
+export async function createEditMask(target, regions = [], output, { polygons = [], guide = false } = {}) {
+  const { width, height, outlines } = await editGuideShapes(target, regions, output, polygons, 'mask');
+  const coverage = coverageSurface(width, height, outlines);
   let png;
   if (guide) {
     png = await coverage.png().toBuffer();
@@ -138,6 +149,18 @@ export async function createEditMask(target, regions = [], output, { polygons = 
   }
   await writeFile(output, png);
   return { width, height, regions, ...(polygons.length ? { polygons } : {}), ...(guide ? { guide: true } : {}) };
+}
+
+export async function createEditMarkup(target, regions = [], output, { polygons = [], color = '#ff2d55' } = {}) {
+  if (!/^#[a-f\d]{6}$/i.test(color)) throw new Error('Use a six-digit hex color such as #ff2d55 for the markup.');
+  const { width, height, outlines } = await editGuideShapes(target, regions, output, polygons, 'markup overlay');
+  if (width * height > limitMarkupPixels) throw new Error('The markup overlay and target must each contain at most 16,777,216 pixels.');
+  const stroke = Math.max(2, Math.round(Math.min(width, height) * 0.004));
+  const marks = '<g fill="none" stroke="' + color + '" stroke-width="' + stroke + '" stroke-linejoin="round">' + outlines + '</g>';
+  const png = await guideSurface(width, height, marks).png().toBuffer();
+  await checkEditMarkup(target, png);
+  await writeFile(output, png);
+  return { width, height, regions, ...(polygons.length ? { polygons } : {}), color };
 }
 
 export async function checkEditMask(target, file) {
@@ -167,7 +190,7 @@ export async function checkEditMarkup(target, file) {
   if (width !== targetSize.width || height !== targetSize.height) {
     throw new Error('The markup overlay must match the target’s oriented pixel dimensions.');
   }
-  if (width * height > 16_777_216) throw new Error('The markup overlay and target must each contain at most 16,777,216 pixels.');
+  if (width * height > limitMarkupPixels) throw new Error('The markup overlay and target must each contain at most 16,777,216 pixels.');
   const { channels, isOpaque } = await image.stats();
   if (isOpaque || channels.at(-1).max === 0) throw new Error('Include visible markup on a transparent background.');
 }

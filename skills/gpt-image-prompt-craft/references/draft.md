@@ -48,7 +48,10 @@ Use the manifest in your Image API client and send each listed file as multipart
 
 Use markup when a circle, line, or sketch can locate a change more precisely than prose. Keep the original image as the first attachment. Draw the annotations on a separate transparent PNG with the same dimensions as that image after orientation. State what each mark locates and describe the surrounding details the model should preserve. Use GPT Image 2.5 or 2.6 Sunburst or Flare and send one edit guide per request. [OpenAI markup guide](https://developers.openai.com/api/docs/guides/image-generation#guide-an-edit-with-markup)
 
+The `markup` command traces an outline from normalized coordinates and leaves its interior transparent. Pass repeatable `--edit-region` or `--edit-polygon` arguments and optionally set `--color` to a six-digit hex value. You can also draw the overlay yourself.
+
 ```shell
+node scripts/craft.mjs markup artwork.png --edit-region .2,.3,.4,.14 --out sleeve-overlay.png
 node scripts/craft.mjs compile edit-draft.json --target api --model gpt-image-2.6-flare --markup sleeve-overlay.png --out sleeve-request.json
 ```
 
