@@ -1,0 +1,643 @@
+{
+  "reference": "ref-19",
+  "sourceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+  "anchor": "blade-material-continuity-one.png",
+  "anchorSha256": "38ce306cb7708b5d127111c419c45f004200f6049988d87b32bb5097b8522805",
+  "anchorFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1648
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.0607,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "target": "warden-lower-plate-overlap-placement.png",
+  "targetSha256": "eb7b3de99debb34fa443c709bd922a6fc454c6d9c7680ac8a58f02d068ba3c98",
+  "sampling": "regions/warden-faceted-backing.json",
+  "anchorPaint": [
+    {
+      "label": "Lower panels, sword and corner",
+      "metrics": {
+        "p50": {
+          "render": 0.8196,
+          "source": 0.7059
+        },
+        "p90": {
+          "render": 0.9647,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.7849,
+          "source": 0.6822
+        },
+        "brightShare": {
+          "render": 0.7016,
+          "source": 0.4215
+        },
+        "nearWhiteShare": {
+          "render": 0.1207,
+          "source": 0.25
+        },
+        "meanSaturation": {
+          "render": 0.232,
+          "source": 0.2587
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1632,
+          "source": 0.1121
+        },
+        "strongEdgeShare": {
+          "render": 0.0361,
+          "source": 0.0642
+        },
+        "quietEdgeShare": {
+          "render": 0.9136,
+          "source": 0.8424
+        }
+      }
+    },
+    {
+      "label": "Gold return and lower paper",
+      "metrics": {
+        "p50": {
+          "render": 0.7529,
+          "source": 0.7725
+        },
+        "p90": {
+          "render": 0.8196,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.744,
+          "source": 0.7251
+        },
+        "brightShare": {
+          "render": 0.5138,
+          "source": 0.521
+        },
+        "nearWhiteShare": {
+          "render": 0.0016,
+          "source": 0.2396
+        },
+        "meanSaturation": {
+          "render": 0.2945,
+          "source": 0.2086
+        },
+        "meanBlueMinusRed": {
+          "render": 0.265,
+          "source": -0.0061
+        },
+        "strongEdgeShare": {
+          "render": 0.0084,
+          "source": 0.0198
+        },
+        "quietEdgeShare": {
+          "render": 0.9687,
+          "source": 0.9322
+        }
+      }
+    },
+    {
+      "label": "Tab contact with paper",
+      "metrics": {
+        "p50": {
+          "render": 0.7412,
+          "source": 0.6471
+        },
+        "p90": {
+          "render": 0.7961,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.7354,
+          "source": 0.7035
+        },
+        "brightShare": {
+          "render": 0.4242,
+          "source": 0.4364
+        },
+        "nearWhiteShare": {
+          "render": 0.0014,
+          "source": 0.387
+        },
+        "meanSaturation": {
+          "render": 0.315,
+          "source": 0.2112
+        },
+        "meanBlueMinusRed": {
+          "render": 0.2855,
+          "source": -0.0122
+        },
+        "strongEdgeShare": {
+          "render": 0.0028,
+          "source": 0.0116
+        },
+        "quietEdgeShare": {
+          "render": 0.9794,
+          "source": 0.9385
+        }
+      }
+    }
+  ],
+  "targetPaint": [
+    {
+      "label": "Lower panels, sword and corner",
+      "metrics": {
+        "p50": {
+          "render": 0.851,
+          "source": 0.7059
+        },
+        "p90": {
+          "render": 0.9961,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.7413,
+          "source": 0.6822
+        },
+        "brightShare": {
+          "render": 0.6535,
+          "source": 0.4215
+        },
+        "nearWhiteShare": {
+          "render": 0.2111,
+          "source": 0.25
+        },
+        "meanSaturation": {
+          "render": 0.2626,
+          "source": 0.2587
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1468,
+          "source": 0.1121
+        },
+        "strongEdgeShare": {
+          "render": 0.0283,
+          "source": 0.0642
+        },
+        "quietEdgeShare": {
+          "render": 0.9215,
+          "source": 0.8424
+        }
+      }
+    },
+    {
+      "label": "Gold return and lower paper",
+      "metrics": {
+        "p50": {
+          "render": 0.9922,
+          "source": 0.7725
+        },
+        "p90": {
+          "render": 0.9961,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.8361,
+          "source": 0.7251
+        },
+        "brightShare": {
+          "render": 0.7536,
+          "source": 0.521
+        },
+        "nearWhiteShare": {
+          "render": 0.6217,
+          "source": 0.2396
+        },
+        "meanSaturation": {
+          "render": 0.161,
+          "source": 0.2086
+        },
+        "meanBlueMinusRed": {
+          "render": 0.0485,
+          "source": -0.0061
+        },
+        "strongEdgeShare": {
+          "render": 0.0132,
+          "source": 0.0198
+        },
+        "quietEdgeShare": {
+          "render": 0.9501,
+          "source": 0.9322
+        }
+      }
+    },
+    {
+      "label": "Tab contact with paper",
+      "metrics": {
+        "p50": {
+          "render": 0.9961,
+          "source": 0.6471
+        },
+        "p90": {
+          "render": 0.9961,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.9312,
+          "source": 0.7035
+        },
+        "brightShare": {
+          "render": 0.8949,
+          "source": 0.4364
+        },
+        "nearWhiteShare": {
+          "render": 0.8933,
+          "source": 0.387
+        },
+        "meanSaturation": {
+          "render": 0.0574,
+          "source": 0.2112
+        },
+        "meanBlueMinusRed": {
+          "render": 0.0353,
+          "source": -0.0122
+        },
+        "strongEdgeShare": {
+          "render": 0.0033,
+          "source": 0.0116
+        },
+        "quietEdgeShare": {
+          "render": 0.9855,
+          "source": 0.9385
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "warden-faceted-backing-facets.png",
+      "condition": "facets",
+      "sha256": "4638b414720c9a90e1b87d7dd2ad97b04d0e56ac3b4a0d2e1dc57a93b59162fc",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Lower panels, sword and corner",
+          "metrics": {
+            "p50": {
+              "render": 0.7373,
+              "source": 0.7059
+            },
+            "p90": {
+              "render": 0.9922,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.684,
+              "source": 0.6822
+            },
+            "brightShare": {
+              "render": 0.4761,
+              "source": 0.4215
+            },
+            "nearWhiteShare": {
+              "render": 0.1931,
+              "source": 0.25
+            },
+            "meanSaturation": {
+              "render": 0.3091,
+              "source": 0.2587
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1801,
+              "source": 0.1121
+            },
+            "strongEdgeShare": {
+              "render": 0.0325,
+              "source": 0.0642
+            },
+            "quietEdgeShare": {
+              "render": 0.9113,
+              "source": 0.8424
+            }
+          }
+        },
+        {
+          "label": "Gold return and lower paper",
+          "metrics": {
+            "p50": {
+              "render": 0.9922,
+              "source": 0.7725
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.8056,
+              "source": 0.7251
+            },
+            "brightShare": {
+              "render": 0.654,
+              "source": 0.521
+            },
+            "nearWhiteShare": {
+              "render": 0.6207,
+              "source": 0.2396
+            },
+            "meanSaturation": {
+              "render": 0.1849,
+              "source": 0.2086
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0636,
+              "source": -0.0061
+            },
+            "strongEdgeShare": {
+              "render": 0.0104,
+              "source": 0.0198
+            },
+            "quietEdgeShare": {
+              "render": 0.9489,
+              "source": 0.9322
+            }
+          }
+        },
+        {
+          "label": "Tab contact with paper",
+          "metrics": {
+            "p50": {
+              "render": 0.9922,
+              "source": 0.6471
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.9302,
+              "source": 0.7035
+            },
+            "brightShare": {
+              "render": 0.8952,
+              "source": 0.4364
+            },
+            "nearWhiteShare": {
+              "render": 0.8937,
+              "source": 0.387
+            },
+            "meanSaturation": {
+              "render": 0.0588,
+              "source": 0.2112
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0371,
+              "source": -0.0122
+            },
+            "strongEdgeShare": {
+              "render": 0.0033,
+              "source": 0.0116
+            },
+            "quietEdgeShare": {
+              "render": 0.9874,
+              "source": 0.9385
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.403,
+          0.633,
+          0.597,
+          0.367
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 51935,
+          "meanChannelDelta": 0.0641,
+          "changedShare": 0.279
+        },
+        "protected": {
+          "pixels": 184865,
+          "meanChannelDelta": 0.0158,
+          "changedShare": 0.04
+        }
+      }
+    },
+    {
+      "candidate": "warden-faceted-backing-facets-and-tab.png",
+      "condition": "facets-and-tab",
+      "sha256": "259b55d6a5d487ddb37912b03ff63aba87a7068ccb5441d363a776ecf95ec7d8",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Lower panels, sword and corner",
+          "metrics": {
+            "p50": {
+              "render": 0.749,
+              "source": 0.7059
+            },
+            "p90": {
+              "render": 0.9922,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.6876,
+              "source": 0.6822
+            },
+            "brightShare": {
+              "render": 0.4991,
+              "source": 0.4215
+            },
+            "nearWhiteShare": {
+              "render": 0.1957,
+              "source": 0.25
+            },
+            "meanSaturation": {
+              "render": 0.3082,
+              "source": 0.2587
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1748,
+              "source": 0.1121
+            },
+            "strongEdgeShare": {
+              "render": 0.0344,
+              "source": 0.0642
+            },
+            "quietEdgeShare": {
+              "render": 0.9135,
+              "source": 0.8424
+            }
+          }
+        },
+        {
+          "label": "Gold return and lower paper",
+          "metrics": {
+            "p50": {
+              "render": 0.9922,
+              "source": 0.7725
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.8243,
+              "source": 0.7251
+            },
+            "brightShare": {
+              "render": 0.6899,
+              "source": 0.521
+            },
+            "nearWhiteShare": {
+              "render": 0.6308,
+              "source": 0.2396
+            },
+            "meanSaturation": {
+              "render": 0.1708,
+              "source": 0.2086
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0447,
+              "source": -0.0061
+            },
+            "strongEdgeShare": {
+              "render": 0.0172,
+              "source": 0.0198
+            },
+            "quietEdgeShare": {
+              "render": 0.9442,
+              "source": 0.9322
+            }
+          }
+        },
+        {
+          "label": "Tab contact with paper",
+          "metrics": {
+            "p50": {
+              "render": 0.9922,
+              "source": 0.6471
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.9372,
+              "source": 0.7035
+            },
+            "brightShare": {
+              "render": 0.9137,
+              "source": 0.4364
+            },
+            "nearWhiteShare": {
+              "render": 0.9122,
+              "source": 0.387
+            },
+            "meanSaturation": {
+              "render": 0.0489,
+              "source": 0.2112
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0254,
+              "source": -0.0122
+            },
+            "strongEdgeShare": {
+              "render": 0.0037,
+              "source": 0.0116
+            },
+            "quietEdgeShare": {
+              "render": 0.9892,
+              "source": 0.9385
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.403,
+          0.633,
+          0.597,
+          0.367
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 51935,
+          "meanChannelDelta": 0.0708,
+          "changedShare": 0.3624
+        },
+        "protected": {
+          "pixels": 184865,
+          "meanChannelDelta": 0.0143,
+          "changedShare": 0.0205
+        }
+      }
+    }
+  ]
+}

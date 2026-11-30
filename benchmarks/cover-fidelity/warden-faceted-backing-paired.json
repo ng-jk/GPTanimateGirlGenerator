@@ -1,0 +1,760 @@
+{
+  "archive": {
+    "anchor": "blade-material-continuity-one.png",
+    "references": [
+      "ref-19"
+    ],
+    "reviewers": [
+      "independent blind visual reviewer, archive a",
+      "independent blind visual reviewer, archive b"
+    ],
+    "comparisons": [
+      {
+        "candidate": "warden-faceted-backing-facets.png",
+        "reviewed": 2,
+        "wins": 2,
+        "ties": 0,
+        "losses": 0,
+        "style": {
+          "minimum": 70,
+          "median": 70.5,
+          "maximum": 71
+        },
+        "pairedStyleDifference": {
+          "minimum": 6,
+          "median": 7,
+          "maximum": 8
+        },
+        "quality": {
+          "minimum": 88,
+          "median": 88.5,
+          "maximum": 89
+        },
+        "type": {
+          "minimum": 97,
+          "median": 97,
+          "maximum": 97
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, archive a",
+            "anchorStyle": 62,
+            "style": 70,
+            "quality": 88,
+            "type": 97
+          },
+          {
+            "reviewer": "independent blind visual reviewer, archive b",
+            "anchorStyle": 65,
+            "style": 71,
+            "quality": 89,
+            "type": 97
+          }
+        ]
+      },
+      {
+        "candidate": "warden-faceted-backing-facets-and-tab.png",
+        "reviewed": 2,
+        "wins": 2,
+        "ties": 0,
+        "losses": 0,
+        "style": {
+          "minimum": 73,
+          "median": 73,
+          "maximum": 73
+        },
+        "pairedStyleDifference": {
+          "minimum": 8,
+          "median": 9.5,
+          "maximum": 11
+        },
+        "quality": {
+          "minimum": 90,
+          "median": 90,
+          "maximum": 90
+        },
+        "type": {
+          "minimum": 97,
+          "median": 97,
+          "maximum": 97
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, archive a",
+            "anchorStyle": 62,
+            "style": 73,
+            "quality": 90,
+            "type": 97
+          },
+          {
+            "reviewer": "independent blind visual reviewer, archive b",
+            "anchorStyle": 65,
+            "style": 73,
+            "quality": 90,
+            "type": 97
+          }
+        ]
+      }
+    ]
+  },
+  "immediate": {
+    "anchor": "warden-lower-plate-overlap-placement.png",
+    "references": [
+      "ref-19"
+    ],
+    "reviewers": [
+      "independent blind visual reviewer, target a",
+      "independent blind visual reviewer, target b"
+    ],
+    "comparisons": [
+      {
+        "candidate": "warden-faceted-backing-facets-and-tab.png",
+        "reviewed": 2,
+        "wins": 2,
+        "ties": 0,
+        "losses": 0,
+        "style": {
+          "minimum": 73,
+          "median": 74.5,
+          "maximum": 76
+        },
+        "pairedStyleDifference": {
+          "minimum": 4,
+          "median": 4.5,
+          "maximum": 5
+        },
+        "quality": {
+          "minimum": 92,
+          "median": 92,
+          "maximum": 92
+        },
+        "type": {
+          "minimum": 96,
+          "median": 96,
+          "maximum": 96
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, target a",
+            "anchorStyle": 71,
+            "style": 76,
+            "quality": 92,
+            "type": 96
+          },
+          {
+            "reviewer": "independent blind visual reviewer, target b",
+            "anchorStyle": 69,
+            "style": 73,
+            "quality": 92,
+            "type": 96
+          }
+        ]
+      },
+      {
+        "candidate": "warden-faceted-backing-facets.png",
+        "reviewed": 2,
+        "wins": 2,
+        "ties": 0,
+        "losses": 0,
+        "style": {
+          "minimum": 71,
+          "median": 72.5,
+          "maximum": 74
+        },
+        "pairedStyleDifference": {
+          "minimum": 2,
+          "median": 2.5,
+          "maximum": 3
+        },
+        "quality": {
+          "minimum": 91,
+          "median": 91,
+          "maximum": 91
+        },
+        "type": {
+          "minimum": 96,
+          "median": 96,
+          "maximum": 96
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, target a",
+            "anchorStyle": 71,
+            "style": 74,
+            "quality": 91,
+            "type": 96
+          },
+          {
+            "reviewer": "independent blind visual reviewer, target b",
+            "anchorStyle": 69,
+            "style": 71,
+            "quality": 91,
+            "type": 96
+          }
+        ]
+      }
+    ]
+  },
+  "reviews": {
+    "archive-a": [
+      {
+        "candidate": "blade-material-continuity-one.png",
+        "sha256": "38ce306cb7708b5d127111c419c45f004200f6049988d87b32bb5097b8522805",
+        "origin": "generated-retouch",
+        "variant": "material continuity, one",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, archive a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 12,
+            "evidence": "The face and sweeping blade anchor the cover, but the broad lower plate fills the right edge where the reference breaks into white pockets around overlapping shapes."
+          },
+          "values": {
+            "score": 12,
+            "evidence": "The cool jaw reflection echoes the reference, while the hot pink hair and saturated blue fabric overwhelm its quieter mauve, navy and pale steel balance."
+          },
+          "drawing": {
+            "score": 12,
+            "evidence": "Stray dark marks and sharp highlight seams interrupt the eyelids and fringe, where the reference uses thinner, continuous strokes."
+          },
+          "material": {
+            "score": 10,
+            "evidence": "Long brushed highlights run across the shield's broad faces. The reference divides its armor into smaller planes with crisp ink edges and distinct cyan, red and gold insets."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The oversized serif title, Japanese credits and red volume badge establish the same hierarchy, though the credits and badge sit lower and use longer separator rules."
+          }
+        },
+        "quality": {
+          "score": 79,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the lower plate into overlapping white-blue facets with distinct colored insets and leave an irregular white pocket at the lower right."
+      },
+      {
+        "candidate": "warden-faceted-backing-facets.png",
+        "sha256": "4638b414720c9a90e1b87d7dd2ad97b04d0e56ac3b4a0d2e1dc57a93b59162fc",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden armor facets, facets",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, archive a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The diagonal blade separates the figure from the foreground armor clearly, but the lower-right white space is a single straight wedge where the reference has an irregular silhouette."
+          },
+          "values": {
+            "score": 13,
+            "evidence": "The navy, steel blue and gold relationship reads clearly, though the armor is more uniformly lavender-blue and the reference carries brighter near-white planes and a cooler lower face."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The eyes and hair have cleaner contours than A, but the heavy black lash wedges, large red irises and broad sleeves differ from the reference's finer contours and slimmer figure."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "The cyan insert and stepped seam add structure, but the broad plate and cloth still share a similar brushed finish. The reference gives metal, cloth and trim distinct edges and reflections."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The title, stacked credits and outlined volume badge match the overall hierarchy, while the credit block has wider rules and the publisher mark is smaller."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the main armor plate as distinct near-white and cool blue planes with thin ink boundaries and short highlights that stop at each bevel."
+      },
+      {
+        "candidate": "warden-faceted-backing-facets-and-tab.png",
+        "sha256": "259b55d6a5d487ddb37912b03ff63aba87a7068ccb5441d363a776ecf95ec7d8",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden armor facets, facets-and-tab",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, archive a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The folded gold tab interrupts the right edge and introduces an extra layer against the white field, closer to the reference's silhouette, though the lower white pocket remains larger and simpler."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The gold fold adds a warm accent beside the blue plate, but the broad armor stays mid-blue where the reference moves sharply from white to cool shadow."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The face has a clean jaw and readable expression, but thick lash wedges and large red irises give the eyes more graphic weight than the finer eyelid and iris work in the reference."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The angular cyan insert, defined bevel and folded gold tab give the armor more depth, though the broad plate retains a continuous brushed gradient where the reference shows separate painted facets."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The serif masthead, Japanese title and red volume badge are immediately legible as manga packaging, while the lower credit placement and compact imprint differ from the reference."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Divide the broad lower plate into a pale inset plane and a cooler outer plane with a thin ink seam and a separate edge highlight."
+      }
+    ],
+    "archive-b": [
+      {
+        "candidate": "warden-faceted-backing-facets.png",
+        "sha256": "4638b414720c9a90e1b87d7dd2ad97b04d0e56ac3b4a0d2e1dc57a93b59162fc",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden armor facets, facets",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, archive b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 14,
+            "evidence": "The face above the crossing blades and the left-side credit stack preserve the source hierarchy. Blue swirls fill the spaces around the arms, and the widest white opening falls below the right armor."
+          },
+          "values": {
+            "score": 13,
+            "evidence": "The pink hair, navy uniform, and gold fittings follow the source palette. More saturated blues in the surrounding shapes weaken the separation between the dark figure and its pale setting."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The tapered eyes and foreshortened sword arm read clearly. The eyelids use thicker, more even black lines, and the face has fewer small ink accents around the eyes and mouth."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "The lower-right plate reads as one brushed surface with a small cyan inset. The source breaks up this area with overlapping panels, dark seams, and larger luminous shapes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized serif title, black-and-red Japanese lettering, circled number, and lower-left imprint establish the same hierarchy. The number badge sits lower and is proportionally smaller."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Split the lower-right plate into overlapping planes with darker inked seams and reserve the bright reflections for individual facets."
+      },
+      {
+        "candidate": "warden-faceted-backing-facets-and-tab.png",
+        "sha256": "259b55d6a5d487ddb37912b03ff63aba87a7068ccb5441d363a776ecf95ec7d8",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden armor facets, facets-and-tab",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, archive b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The curved blade leads across the face-and-torso composition, and the angular gold flap adds a small silhouette break at the lower right. The right arm still has less clear white space around it than in the source."
+          },
+          "values": {
+            "score": 13,
+            "evidence": "The pale blade separates well from the navy uniform. The blue and violet background stays saturated around the shoulders and credits, where the source uses broader areas of white and pale cyan."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The forward arm and sharp gaze carry the pose. The uniform contours are smoother and the upper lashes more uniformly heavy than the source’s more varied pen strokes."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The angular plate seam, cyan inset, and gold flap add depth to the armor. Repeated diagonal brushing across the silver planes makes the plate feel more uniform than the source’s mix of hard-edged highlights and painted shadows."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The serif masthead and Japanese title lockup sit in the expected layers behind and above the head. Long credit rules and the smaller, lower volume circle give the left stack a different rhythm."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the saturated blue swirls immediately behind the extended arms with broad white and pale-cyan shapes so the sleeves separate more clearly at thumbnail size."
+      },
+      {
+        "candidate": "blade-material-continuity-one.png",
+        "sha256": "38ce306cb7708b5d127111c419c45f004200f6049988d87b32bb5097b8522805",
+        "origin": "generated-retouch",
+        "variant": "material continuity, one",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, archive b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 11,
+            "evidence": "The face and crossed blades remain easy to find. The oversized silver slab runs to the bottom and right edges, filling the white opening and giving the lower-right corner more weight than in the source."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The peach skin, cyan reflected light, and pale blue metal echo the source’s warm and cool lighting. The cyan cast on the jaw forms a hard diagonal patch, while the large plate concentrates the brightest values in one corner."
+          },
+          "drawing": {
+            "score": 12,
+            "evidence": "The eyes retain the source’s pointed sweep, but broken bright rims around the lashes and across the brow interrupt the ink contours. The source keeps these contours continuous and varies their weight."
+          },
+          "material": {
+            "score": 11,
+            "evidence": "Long parallel streaks cover the large lower plate, and the facial highlights have conspicuous hard edges. The source uses more localized reflections with smaller, individually outlined armor elements."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The large serif title, Japanese subtitle, credit stack, volume circle, and imprint read as a manga cover. The smaller badge sits lower, and the credit dividers run wider than the source’s."
+          }
+        },
+        "quality": {
+          "score": 84,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Divide the lower-right slab into offset armor plates and confine the strongest brushed highlights to their edges and bends."
+      }
+    ],
+    "target-a": [
+      {
+        "candidate": "warden-lower-plate-overlap-placement.png",
+        "sha256": "eb7b3de99debb34fa443c709bd922a6fc454c6d9c7680ac8a58f02d068ba3c98",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden lower plate overlap, placement",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, target a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 14,
+            "evidence": "The masthead, face, and sweeping blade establish a similar hierarchy. The long straight lower-right contour opens a larger wedge of white than the reference."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The cobalt cloth and orange gold are more saturated, and the face lacks the reference’s cool reflected light beneath the jaw."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The eyes have thicker, more uniform upper lash lines and brighter, more circular irises than the reference."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The broad hip plate has a continuous brushed sheen across a single surface. The reference breaks its armor into inked panels, inset accents, and sharply bounded reflections."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The oversized serif masthead and circular volume badge echo the reference. The credits and badge sit lower and read smaller at thumbnail size."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the hip plate into two overlapping, ink-edged facets and give each facet a distinct reflection."
+      },
+      {
+        "candidate": "warden-faceted-backing-facets-and-tab.png",
+        "sha256": "259b55d6a5d487ddb37912b03ff63aba87a7068ccb5441d363a776ecf95ec7d8",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden armor facets, facets-and-tab",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, target a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The gold facet interrupts the lower-right silhouette and adds a layer behind the plate. The white wedge beneath it remains broader than in the reference."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The darker blue facet adds a clear light-to-shadow step. The pinks and reds in the face remain brighter and more uniform than in the reference."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The upper lashes read as heavy black wedges and the irises as clean disks. The reference uses finer lid edges and more varied marks within the eyes."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The inked seam, cyan inset, and small gold facet create distinct planes. The broad surfaces still carry a more uniform brushed sheen than the reference."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The masthead and badge give the cover a similar hierarchy. Long straight rules and evenly spaced rows make the credit block more rigid than the reference."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Redraw the eyes with narrower, tapered upper lash lines and a less uniform lower iris edge."
+      },
+      {
+        "candidate": "warden-faceted-backing-facets.png",
+        "sha256": "4638b414720c9a90e1b87d7dd2ad97b04d0e56ac3b4a0d2e1dc57a93b59162fc",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden armor facets, facets",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, target a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 14,
+            "evidence": "The face, diagonal blade, and masthead align well with the reference hierarchy. The uninterrupted taper of the lower-right silhouette leaves a large triangular white area."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The hip plate has a stronger blue value change across its seam. The vivid magenta hair and red irises remain more saturated than the reference."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The crisp, continuous jaw and thick upper lash contours look more uniform than the reference’s varying line weight."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The diagonal seam and faceted cyan inset add structure. The gold edge and plate still read as broad, smoothly shaded surfaces with few changes in texture."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The serif title, Japanese credits, and round badge sit in comparable roles. The rules are longer and the badge is smaller relative to the cover."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Extend the lower gold layer into two short angular overlaps that interrupt the straight edge of the lower-right white area."
+      }
+    ],
+    "target-b": [
+      {
+        "candidate": "warden-lower-plate-overlap-placement.png",
+        "sha256": "eb7b3de99debb34fa443c709bd922a6fc454c6d9c7680ac8a58f02d068ba3c98",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden lower plate overlap, placement",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, target b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 14,
+            "evidence": "The face, sword arc, and oversized masthead retain the thumbnail hierarchy. The enlarged foreground plate and long lower-right white wedge simplify the source’s more layered silhouette."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "Pink hair, navy fabric, and yellow metal preserve the palette relationships. The face has a smoother pink gradient and the chin loses the source’s cool reflected light."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The eyes have heavier, more uniform black rims, and the jaw and nose are rendered with fewer small ink accents than in the source."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "Broad diagonal brushing and a continuous bright bevel make the foreground plate look polished and nearly uninterrupted. The source uses more abrupt plane changes, ink seams, and inset details."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The large serif masthead, Japanese credits, and circular volume badge create the same reading order. The credits sit lower, with straight rules and a softer blue-white backdrop."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the large foreground plate into overlapping ink-outlined planes with an angular inset and localized highlights."
+      },
+      {
+        "candidate": "warden-faceted-backing-facets.png",
+        "sha256": "4638b414720c9a90e1b87d7dd2ad97b04d0e56ac3b4a0d2e1dc57a93b59162fc",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden armor facets, facets",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, target b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 14,
+            "evidence": "The title, face, and sword dominate the thumbnail, but the broad plate and single tapered edge leave a cleaner lower-right white area than the source."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The cooler blue plate is closer to the source’s shaded metal. The saturated red irises and pink cheek gradient still lack the source’s gray-violet iris tones and blue-white jaw reflection."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The crisp angular seam helps recover the armor drawing, while the larger, sharply tapered eyes and uniform upper lash weight remain noticeably different."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "A cyan inset and irregular seam restore some small-scale construction detail. The plate still has more even diagonal brushing and fewer separate painted planes than the source."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The oversized serif title, stacked credits, and volume medallion read clearly. The credit stack sits lower and uses straight dividers where the source has more compact ornamental breaks."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Redraw the eyelids and hair contours with more varied ink weight, especially through the upper lash taper and bangs."
+      },
+      {
+        "candidate": "warden-faceted-backing-facets-and-tab.png",
+        "sha256": "259b55d6a5d487ddb37912b03ff63aba87a7068ccb5441d363a776ecf95ec7d8",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden armor facets, facets-and-tab",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, target b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The angular gold tab gives the lower-right edge another overlap and a more articulated silhouette. The largest white opening is still a single broad wedge."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "Cool blue metal and warm gold remain close to the source’s palette structure, while the face stays uniformly pink through the jaw and the eyes are more saturated red."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The inset contour and tab introduce angular construction lines, but the enlarged face still has smooth contours and thick, consistently dark upper lash edges."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The stepped seam, cyan inset, and folded gold tab add distinct planes and localized highlights. Broad brushing and the clean bevel still read more uniformly than the source’s metal."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The masthead scale and credit-to-badge hierarchy are convincing. The lower credit position, straight rules, and orange-red badge center differ visibly from the source."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Redraw the face with finer, more varied eyelid and lower-lash ink, smaller iris highlights, and a less sharply tapered outer eye contour."
+      }
+    ]
+  }
+}

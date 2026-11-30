@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **82.1/100** for style, with a range of **79–87/100** in their archived selection reviews. Those reviews put illustration at 90–95 and manga-cover type at 95–98. Later reviewers scored the current Steel Warden cover below the finish minimum. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.5/100** for style, with a range of **73–87/100** in their archived selection reviews. Those reviews put illustration at 90–95 and manga-cover type at 95–98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -974,6 +974,14 @@ The face-only edit advanced provisionally at 77, the higher of the two edits' mi
 Both armor edits started from the face-only version. The prompts shared the same wording and one added a transparent guide to position the pale plate, blue backing, gold underside and white opening. The guided edit scored 77 and 73 for style, compared with 75 and 71 for words alone and 72 and 67 for the face-only starting cover. Its initial finish scores were 92 and 91. Both variants restored a near-white lower-right corner in the sampled window. Reviewers found the opening taller and more continuous than the reference's small gaps between the armor pieces. The guide changed 1.85% of sampled pixels outside the planned area, compared with 2.55% for words alone. [Prompts and guide recipe](warden-lower-plate-overlap-experiments.json) · [Blind comparisons](warden-lower-plate-overlap-paired.json) · [Measurements](warden-lower-plate-overlap-measurements.json)
 
 Two fresh reviewers compared the three stages directly. Each put the guided edit first, at 73 and 66 for style, followed by the face-only edit at 68 and 65 and the original shortlist cover at 64 in both groups. The guided edit scored 88 and 89 for finish and the face-only edit 87 and 88. Those rechecks ruled out both replacements. The original shortlist cover also scored below 90 for finish in the rechecks. The archive returns to its previous ten covers, averaging 82.1 across the selection reviews, with zero at 100. The ledger holds 758 renders and 1,352 blind rechecks. [Direct comparison across all three stages](warden-revision-chain-paired.json)
+
+## Separating Steel Warden's armor facets and gold tab
+
+Both requests started from the guided armor edit. They used the same source board and asked for smaller overlapping steel faces, a short seam and a compact cyan inset. The second request added one instruction for a folded gold tab along the right white opening. Two independent reviewers compared each revision with the archived cover and two others compared it with the immediate edit target. [Exact prompts and board recipe](warden-faceted-backing-experiments.json)
+
+The edit with the tab scored 73 and 73 against the archived cover's 62 and 65, then 76 and 73 against the edit target's 71 and 69. It also beat the facets-only edit in every shared review. Its finish scores were 90, 90, 92 and 92, and its type scores were 96–97. The tab added an overlap, though the armor's broad brushed texture and lower white opening still differ from the reference. Near-white coverage in the wider gold-and-paper crop was 63.08%, compared with 23.96% in the source. The tab edit changed 2.05% of sampled pixels outside the planned window. [Four blind comparisons](warden-faceted-backing-paired.json) · [Frame and paint measurements](warden-faceted-backing-measurements.json)
+
+The tab edit replaces the archived cover at its lower observed style score of 73. The previous entry's 79 came from an earlier review. The recorded mean moves from 82.1 to 81.5 even though this version won all four matched comparisons. Zero covers meet 100 for style. The ledger holds 760 renders and 1,362 blind rechecks. [Updated selection](reviews.json)
 
 ## Run the benchmark
 
