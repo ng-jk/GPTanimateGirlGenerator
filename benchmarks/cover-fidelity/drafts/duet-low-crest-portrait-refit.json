@@ -1,0 +1,44 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Fit the low curved chair-back cover to the full tall portrait trim and retain its painted forms.",
+  "focal": "The two figures and the rounded brass roll keep their current relationship within the narrow full printed cover.",
+  "decisions": {
+    "moment": "Hold both adult officers' opposing gaze and the current hand positions.",
+    "values": "Keep the low gold back and the white saddle around the faces.",
+    "light": "Keep the broad reflection and local darker return on the small crest above the book.",
+    "space": "Fit the wider image into the narrow cover shape in Image 2. Keep all of the composition, preserving the top and bottom mark positions and letting suitable existing forms meet the side trims.",
+    "color": "Hold the original image's brass, navy, pink and white.",
+    "material": "Preserve the exact wood and polished brass contours, cloth folds and skin paint.",
+    "finish": "Output the complete borderless cover at the requested portrait ratio and preserve all printing."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/duet-low-chair-back-arc-words.png",
+      "use": "This is the artwork to keep. The low curved chair back, the fuller left crest, character artwork and type are final."
+    },
+    {
+      "id": "format",
+      "role": "layout",
+      "file": "../reference-inputs/duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "use": "Use only the outer tall page proportions, 954 by 1648. Use the low brass back and art from Image 1."
+    }
+  ],
+  "change": [
+    "Reformat the first image to exactly 477 units wide by 824 units high, ideally 954 × 1648. Fit the entire illustration within that tall cover. Retain both heads, the lower-right curved brass arm, foreground knee, book, all mirrored contacts and the fuller cream highlight and rounded left crest of the low brass back. Keep the title and printed credits at their established places. Let side-cropped shapes reach the paper trim as they already do. Deliver the full art to all four edges."
+  ],
+  "preserve": [
+    "Keep the picture, low crest and white opening, exact lettering and colors. Return a flat completed cover with no white bands or decorative border."
+  ],
+  "exclude": [
+    "high diagonal chair back",
+    "scale squeezed in one direction",
+    "neutral added side bands",
+    "new text"
+  ]
+}

@@ -1525,6 +1525,16 @@ The warm edit returned the exact 954 × 1648 draft dimensions and changed 1.08% 
 
 Profile Runner enters the shortlist at its lowest matched style score of 82, up from 81. The ten-cover shortlist averages 83.7, with zero at 100. The ledger contains 934 renders and 2,274 blind rechecks. [Exact prompts, protected detail measurements and rotated reviews](profile-warm-underlocks-and-curl-study.json)
 
+## Lowering Duet's brass chair back and restoring the portrait trim
+
+Both first-pass edits requested a low curve between the two figures. The words-only render added a fuller round crest beside the book. It won all three matched style comparisons at 85, 84 and 86, with finish at 90, 94 and 91. At 989 × 1591 it was 7.38% wider in aspect ratio than the 954 × 1648 draft. The location-guided version kept the exact tall trim and scored 84, 82 and 84 for style. Its finish scored 89, 92 and 89. Reviewers found its shallower crest and narrow highlight less like the source's rounded brass.
+
+The first follow-up used the selected cover as a format guide to refit the wide render. The second used a crop of the fuller crest to retouch the narrow guided cover. Both returned 954 × 1648. The refit won three of four matched comparisons against the selection and scored 82, 79, 82 and 83 for style. Finish scored 91, 89, 89 and 87. The local repaint scored 81, 81, 80 and 81 for style and 90, 90, 88 and 85 for finish. It changed 1.80% of sampled pixels outside its planned crest window.
+
+The first panel favored the lower curve for clearing the seated face. The second panel found the resulting central white area more open than the reference, which has other figure and object shapes in that interval. The refit's matched chair-and-figure crop was 36.62% near-white, compared with 16.85% for the selection and 5.71% for the source. That crop includes several different subjects. The next contour comparison can retain a small lift near the book and use a shallower central drop.
+
+The ten-cover shortlist still averages 83.7 for style, with zero at 100. The ledger contains 938 renders and 2,295 blind rechecks. [Exact prompts, crop coordinates, blind reviews and measurements](duet-chair-back-arc-and-portrait-study.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

@@ -1,0 +1,2665 @@
+{
+  "reference": "ref-18",
+  "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+  "anchor": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+  "anchorSha256": "0726225e9ddee74be85507d1d7dcde3f4e567126cd2eb2f85f74f39f2a53507f",
+  "anchorPaint": [
+    {
+      "label": "Brass back between the figures",
+      "features": {
+        "meanLuma": {
+          "observed": 0.5435,
+          "min": 0.4899,
+          "max": 0.4899,
+          "median": 0.4899,
+          "delta": 0.0536,
+          "outside": 0.0536
+        },
+        "meanBlueMinusRed": {
+          "observed": -0.205,
+          "min": -0.1227,
+          "max": -0.1227,
+          "median": -0.1227,
+          "delta": -0.0823,
+          "outside": -0.0823
+        },
+        "nearWhiteShare": {
+          "observed": 0.1685,
+          "min": 0.0571,
+          "max": 0.0571,
+          "median": 0.0571,
+          "delta": 0.1114,
+          "outside": 0.1114
+        },
+        "strongEdgeShare": {
+          "observed": 0.0668,
+          "min": 0.0766,
+          "max": 0.0766,
+          "median": 0.0766,
+          "delta": -0.0098,
+          "outside": -0.0098
+        }
+      }
+    },
+    {
+      "label": "Seated head, shoulder and chair",
+      "features": {
+        "meanLuma": {
+          "observed": 0.5841,
+          "min": 0.6062,
+          "max": 0.6062,
+          "median": 0.6062,
+          "delta": -0.0221,
+          "outside": -0.0221
+        },
+        "meanBlueMinusRed": {
+          "observed": -0.0914,
+          "min": -0.0568,
+          "max": -0.0568,
+          "median": -0.0568,
+          "delta": -0.0346,
+          "outside": -0.0346
+        },
+        "nearWhiteShare": {
+          "observed": 0.2264,
+          "min": 0.2231,
+          "max": 0.2231,
+          "median": 0.2231,
+          "delta": 0.0033,
+          "outside": 0.0033
+        },
+        "strongEdgeShare": {
+          "observed": 0.0822,
+          "min": 0.0792,
+          "max": 0.0792,
+          "median": 0.0792,
+          "delta": 0.003,
+          "outside": 0.003
+        }
+      }
+    },
+    {
+      "label": "Full pose and print context",
+      "features": {
+        "meanLuma": {
+          "observed": 0.5193,
+          "min": 0.5331,
+          "max": 0.5331,
+          "median": 0.5331,
+          "delta": -0.0138,
+          "outside": -0.0138
+        },
+        "meanBlueMinusRed": {
+          "observed": -0.088,
+          "min": -0.0608,
+          "max": -0.0608,
+          "median": -0.0608,
+          "delta": -0.0272,
+          "outside": -0.0272
+        },
+        "nearWhiteShare": {
+          "observed": 0.2065,
+          "min": 0.2123,
+          "max": 0.2123,
+          "median": 0.2123,
+          "delta": -0.0058,
+          "outside": -0.0058
+        },
+        "strongEdgeShare": {
+          "observed": 0.1154,
+          "min": 0.1086,
+          "max": 0.1086,
+          "median": 0.1086,
+          "delta": 0.0068,
+          "outside": 0.0068
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "candidate": "duet-low-chair-back-arc-overlay.png",
+      "sha256": "aac8a36b996b26aaec686e03c316dfe22ac6f084b3af27baa25f67f15fa2e04e",
+      "target": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "targetSha256": "0726225e9ddee74be85507d1d7dcde3f4e567126cd2eb2f85f74f39f2a53507f",
+      "origin": "generated-retouch",
+      "draft": "drafts/duet-low-chair-back-arc.json",
+      "regionRecipe": "regions/duet-low-chair-back-arc.json",
+      "editPolygon": "regions/duet-low-chair-back-arc-edit-polygon.json",
+      "protectedPolygon": "regions/duet-low-chair-back-arc-protected-head.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nLower the center of the brass chair back so its small left-hand roll leads into a low saddle between the figures.\n\nChange only these elements:\n- At the narrow gold chair-back ridge between the blue-book hand and the right-hand seated head, alter the brass backrest's existing upper silhouette. Retain the original left contact behind the standing figure and right contact behind the seated hair. In the middle between those fixed contacts, lower the gold edge by about one small hair-lock thickness so the open central paper shape extends a little farther down. Let the backrest roll to a short raised curve just behind the left side of the book, then settle into a low shallow saddle that runs toward the seated neck. Use a single short cream catch on the left corner of this roll and paint the descending flat arc in muted brass, with a thin shaded lip underneath. Keep the bottom of the existing brass back and its broad reflections and preserve the left book, lower hand, both faces and hair contours, and all parts of both right armrests. Paint the strip vacated by brass with the existing clean white background.\n\nPreserve these elements:\n- Return the full exact 954 × 1648 portrait or 477:824. Preserve borderless trim, position and silhouette of both figures, all ink and paint of faces, the book, the fingers, the foreground leg and seat contact, the lower right gold chair arm, the exact masthead and lettering, badge, credits, and imprint.\n\nImage inputs in attachment order:\nImage 1 (target): Keep this original generated cover and its two adult characters. Alter just the named brass backrest edge.\nImage 2 (layout): The transparent outline marks the central brass backrest area where its edge may move. Use for location only and return clean artwork.\n\nKeep the image free of new backrest panel line, straight horizontal rail, decorative added trim, new ornaments, noticeable annotation, altered faces, changed lettering.",
+      "attachments": [
+        "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+        "duet-low-chair-back-arc-overlay.png"
+      ],
+      "attachmentDigests": {
+        "duet-foreground-leg-light-and-crop-paint-and-crop.png": "0726225e9ddee74be85507d1d7dcde3f4e567126cd2eb2f85f74f39f2a53507f",
+        "duet-low-chair-back-arc-overlay.png": "aac8a36b996b26aaec686e03c316dfe22ac6f084b3af27baa25f67f15fa2e04e"
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 0.13,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "draftFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 0.13,
+        "withinTolerance": true
+      },
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 6753,
+          "changedPixels": 6014,
+          "meanChannelDelta": 0.3785,
+          "changedShare": 0.8906
+        },
+        "protected": {
+          "pixels": 230047,
+          "changedPixels": 6237,
+          "meanChannelDelta": 0.0135,
+          "changedShare": 0.0271
+        },
+        "protectedDetail": {
+          "polygon": [
+            [
+              0.616,
+              0.298
+            ],
+            [
+              0.673,
+              0.286
+            ],
+            [
+              0.72,
+              0.28
+            ],
+            [
+              0.756,
+              0.32
+            ],
+            [
+              0.797,
+              0.348
+            ],
+            [
+              0.839,
+              0.357
+            ],
+            [
+              0.87,
+              0.39
+            ],
+            [
+              0.883,
+              0.426
+            ],
+            [
+              0.855,
+              0.45
+            ],
+            [
+              0.799,
+              0.444
+            ],
+            [
+              0.737,
+              0.44
+            ],
+            [
+              0.675,
+              0.399
+            ],
+            [
+              0.637,
+              0.353
+            ]
+          ],
+          "pixels": 6086,
+          "changedPixels": 145,
+          "meanChannelDelta": 0.013,
+          "changedShare": 0.0238
+        }
+      },
+      "paint": [
+        {
+          "label": "Brass back between the figures",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6283,
+              "min": 0.4899,
+              "max": 0.4899,
+              "median": 0.4899,
+              "delta": 0.1384,
+              "outside": 0.1384
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0702,
+              "min": -0.1227,
+              "max": -0.1227,
+              "median": -0.1227,
+              "delta": 0.0525,
+              "outside": 0.0525
+            },
+            "nearWhiteShare": {
+              "observed": 0.382,
+              "min": 0.0571,
+              "max": 0.0571,
+              "median": 0.0571,
+              "delta": 0.3249,
+              "outside": 0.3249
+            },
+            "strongEdgeShare": {
+              "observed": 0.0664,
+              "min": 0.0766,
+              "max": 0.0766,
+              "median": 0.0766,
+              "delta": -0.0102,
+              "outside": -0.0102
+            }
+          }
+        },
+        {
+          "label": "Seated head, shoulder and chair",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6097,
+              "min": 0.6062,
+              "max": 0.6062,
+              "median": 0.6062,
+              "delta": 0.0035,
+              "outside": 0.0035
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0403,
+              "min": -0.0568,
+              "max": -0.0568,
+              "median": -0.0568,
+              "delta": 0.0165,
+              "outside": 0.0165
+            },
+            "nearWhiteShare": {
+              "observed": 0.2987,
+              "min": 0.2231,
+              "max": 0.2231,
+              "median": 0.2231,
+              "delta": 0.0756,
+              "outside": 0.0756
+            },
+            "strongEdgeShare": {
+              "observed": 0.0844,
+              "min": 0.0792,
+              "max": 0.0792,
+              "median": 0.0792,
+              "delta": 0.0052,
+              "outside": 0.0052
+            }
+          }
+        },
+        {
+          "label": "Full pose and print context",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5328,
+              "min": 0.5331,
+              "max": 0.5331,
+              "median": 0.5331,
+              "delta": -0.0003,
+              "outside": -0.0003
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0692,
+              "min": -0.0608,
+              "max": -0.0608,
+              "median": -0.0608,
+              "delta": -0.0084,
+              "outside": -0.0084
+            },
+            "nearWhiteShare": {
+              "observed": 0.2391,
+              "min": 0.2123,
+              "max": 0.2123,
+              "median": 0.2123,
+              "delta": 0.0268,
+              "outside": 0.0268
+            },
+            "strongEdgeShare": {
+              "observed": 0.1164,
+              "min": 0.1086,
+              "max": 0.1086,
+              "median": 0.1086,
+              "delta": 0.0078,
+              "outside": 0.0078
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "duet-low-chair-back-arc-words.png",
+      "sha256": "065e2725fbdb7cf56f4f3b543a7ba928b6778d9f5d9403379fce0d1a921596d8",
+      "target": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "targetSha256": "0726225e9ddee74be85507d1d7dcde3f4e567126cd2eb2f85f74f39f2a53507f",
+      "origin": "generated-retouch",
+      "draft": "drafts/duet-low-chair-back-arc.json",
+      "regionRecipe": "regions/duet-low-chair-back-arc.json",
+      "editPolygon": "regions/duet-low-chair-back-arc-edit-polygon.json",
+      "protectedPolygon": "regions/duet-low-chair-back-arc-protected-head.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nLower the center of the brass chair back so its small left-hand roll leads into a low saddle between the figures.\n\nChange only these elements:\n- At the narrow gold chair-back ridge between the blue-book hand and the right-hand seated head, alter the brass backrest's existing upper silhouette. Retain the original left contact behind the standing figure and right contact behind the seated hair. In the middle between those fixed contacts, lower the gold edge by about one small hair-lock thickness so the open central paper shape extends a little farther down. Let the backrest roll to a short raised curve just behind the left side of the book, then settle into a low shallow saddle that runs toward the seated neck. Use a single short cream catch on the left corner of this roll and paint the descending flat arc in muted brass, with a thin shaded lip underneath. Keep the bottom of the existing brass back and its broad reflections and preserve the left book, lower hand, both faces and hair contours, and all parts of both right armrests. Paint the strip vacated by brass with the existing clean white background.\n\nPreserve these elements:\n- Return the full exact 954 × 1648 portrait or 477:824. Preserve borderless trim, position and silhouette of both figures, all ink and paint of faces, the book, the fingers, the foreground leg and seat contact, the lower right gold chair arm, the exact masthead and lettering, badge, credits, and imprint.\n\nImage inputs in attachment order:\nImage 1 (target): Keep this original generated cover and its two adult characters. Alter just the named brass backrest edge.\n\nKeep the image free of new backrest panel line, straight horizontal rail, decorative added trim, new ornaments, noticeable annotation, altered faces, changed lettering.",
+      "attachments": [
+        "duet-foreground-leg-light-and-crop-paint-and-crop.png"
+      ],
+      "attachmentDigests": {
+        "duet-foreground-leg-light-and-crop-paint-and-crop.png": "0726225e9ddee74be85507d1d7dcde3f4e567126cd2eb2f85f74f39f2a53507f"
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 989,
+          "height": 1591
+        },
+        "exactPixels": false,
+        "aspectChangePercent": 7.3177,
+        "tolerancePercent": 0.13,
+        "withinTolerance": false
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 989,
+          "height": 1591
+        },
+        "exactPixels": false,
+        "aspectChangePercent": 7.3829,
+        "tolerancePercent": 2,
+        "withinTolerance": false
+      },
+      "draftFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 989,
+          "height": 1591
+        },
+        "exactPixels": false,
+        "aspectChangePercent": 7.3829,
+        "tolerancePercent": 0.13,
+        "withinTolerance": false
+      },
+      "paint": [
+        {
+          "label": "Brass back between the figures",
+          "features": {
+            "meanLuma": {
+              "observed": 0.628,
+              "min": 0.4899,
+              "max": 0.4899,
+              "median": 0.4899,
+              "delta": 0.1381,
+              "outside": 0.1381
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0722,
+              "min": -0.1227,
+              "max": -0.1227,
+              "median": -0.1227,
+              "delta": 0.0505,
+              "outside": 0.0505
+            },
+            "nearWhiteShare": {
+              "observed": 0.3716,
+              "min": 0.0571,
+              "max": 0.0571,
+              "median": 0.0571,
+              "delta": 0.3145,
+              "outside": 0.3145
+            },
+            "strongEdgeShare": {
+              "observed": 0.0692,
+              "min": 0.0766,
+              "max": 0.0766,
+              "median": 0.0766,
+              "delta": -0.0074,
+              "outside": -0.0074
+            }
+          }
+        },
+        {
+          "label": "Seated head, shoulder and chair",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6136,
+              "min": 0.6062,
+              "max": 0.6062,
+              "median": 0.6062,
+              "delta": 0.0074,
+              "outside": 0.0074
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0413,
+              "min": -0.0568,
+              "max": -0.0568,
+              "median": -0.0568,
+              "delta": 0.0155,
+              "outside": 0.0155
+            },
+            "nearWhiteShare": {
+              "observed": 0.3012,
+              "min": 0.2231,
+              "max": 0.2231,
+              "median": 0.2231,
+              "delta": 0.0781,
+              "outside": 0.0781
+            },
+            "strongEdgeShare": {
+              "observed": 0.0823,
+              "min": 0.0792,
+              "max": 0.0792,
+              "median": 0.0792,
+              "delta": 0.0031,
+              "outside": 0.0031
+            }
+          }
+        },
+        {
+          "label": "Full pose and print context",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5379,
+              "min": 0.5331,
+              "max": 0.5331,
+              "median": 0.5331,
+              "delta": 0.0048,
+              "outside": 0.0048
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0704,
+              "min": -0.0608,
+              "max": -0.0608,
+              "median": -0.0608,
+              "delta": -0.0096,
+              "outside": -0.0096
+            },
+            "nearWhiteShare": {
+              "observed": 0.2432,
+              "min": 0.2123,
+              "max": 0.2123,
+              "median": 0.2123,
+              "delta": 0.0309,
+              "outside": 0.0309
+            },
+            "strongEdgeShare": {
+              "observed": 0.1132,
+              "min": 0.1086,
+              "max": 0.1086,
+              "median": 0.1086,
+              "delta": 0.0046,
+              "outside": 0.0046
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "duet-low-crest-portrait-refit.png",
+      "sha256": "7ee63b4f2d8b836be40580b22d7701b490d665e2e8b90a937bd1b98076b6f4e7",
+      "target": "duet-low-chair-back-arc-words.png",
+      "targetSha256": "065e2725fbdb7cf56f4f3b543a7ba928b6778d9f5d9403379fce0d1a921596d8",
+      "origin": "generated-retouch",
+      "draft": "drafts/duet-low-crest-portrait-refit.json",
+      "regionRecipe": "regions/duet-crest-local-rounded-return.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nFit the low curved chair-back cover to the full tall portrait trim and retain its painted forms.\n\nChange only these elements:\n- Reformat the first image to exactly 477 units wide by 824 units high, ideally 954 × 1648. Fit the entire illustration within that tall cover. Retain both heads, the lower-right curved brass arm, foreground knee, book, all mirrored contacts and the fuller cream highlight and rounded left crest of the low brass back. Keep the title and printed credits at their established places. Let side-cropped shapes reach the paper trim as they already do. Deliver the full art to all four edges.\n\nPreserve these elements:\n- Keep the picture, low crest and white opening, exact lettering and colors. Return a flat completed cover with no white bands or decorative border.\n\nImage inputs in attachment order:\nImage 1 (target): This is the artwork to keep. The low curved chair back, the fuller left crest, character artwork and type are final.\nImage 2 (layout): Use only the outer tall page proportions, 954 by 1648. Use the low brass back and art from Image 1.\n\nKeep the image free of high diagonal chair back, scale squeezed in one direction, neutral added side bands, new text.",
+      "attachments": [
+        "duet-low-chair-back-arc-words.png",
+        "duet-foreground-leg-light-and-crop-paint-and-crop.png"
+      ],
+      "attachmentDigests": {
+        "duet-low-chair-back-arc-words.png": "065e2725fbdb7cf56f4f3b543a7ba928b6778d9f5d9403379fce0d1a921596d8",
+        "duet-foreground-leg-light-and-crop-paint-and-crop.png": "0726225e9ddee74be85507d1d7dcde3f4e567126cd2eb2f85f74f39f2a53507f"
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 0.13,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 989,
+          "height": 1591
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -6.8753,
+        "tolerancePercent": 2,
+        "withinTolerance": false
+      },
+      "draftFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 0.13,
+        "withinTolerance": true
+      },
+      "paint": [
+        {
+          "label": "Brass back between the figures",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6311,
+              "min": 0.4899,
+              "max": 0.4899,
+              "median": 0.4899,
+              "delta": 0.1412,
+              "outside": 0.1412
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0789,
+              "min": -0.1227,
+              "max": -0.1227,
+              "median": -0.1227,
+              "delta": 0.0438,
+              "outside": 0.0438
+            },
+            "nearWhiteShare": {
+              "observed": 0.3662,
+              "min": 0.0571,
+              "max": 0.0571,
+              "median": 0.0571,
+              "delta": 0.3091,
+              "outside": 0.3091
+            },
+            "strongEdgeShare": {
+              "observed": 0.0682,
+              "min": 0.0766,
+              "max": 0.0766,
+              "median": 0.0766,
+              "delta": -0.0084,
+              "outside": -0.0084
+            }
+          }
+        },
+        {
+          "label": "Left brass crest and held object",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5239,
+              "min": 0.4879,
+              "max": 0.4879,
+              "median": 0.4879,
+              "delta": 0.036,
+              "outside": 0.036
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0822,
+              "min": -0.1665,
+              "max": -0.1665,
+              "median": -0.1665,
+              "delta": 0.0843,
+              "outside": 0.0843
+            },
+            "nearWhiteShare": {
+              "observed": 0.1418,
+              "min": 0.036,
+              "max": 0.036,
+              "median": 0.036,
+              "delta": 0.1058,
+              "outside": 0.1058
+            },
+            "strongEdgeShare": {
+              "observed": 0.0671,
+              "min": 0.0431,
+              "max": 0.0431,
+              "median": 0.0431,
+              "delta": 0.024,
+              "outside": 0.024
+            }
+          }
+        },
+        {
+          "label": "Seated face and print",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6207,
+              "min": 0.6062,
+              "max": 0.6062,
+              "median": 0.6062,
+              "delta": 0.0145,
+              "outside": 0.0145
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0424,
+              "min": -0.0568,
+              "max": -0.0568,
+              "median": -0.0568,
+              "delta": 0.0144,
+              "outside": 0.0144
+            },
+            "nearWhiteShare": {
+              "observed": 0.3022,
+              "min": 0.2231,
+              "max": 0.2231,
+              "median": 0.2231,
+              "delta": 0.0791,
+              "outside": 0.0791
+            },
+            "strongEdgeShare": {
+              "observed": 0.0837,
+              "min": 0.0792,
+              "max": 0.0792,
+              "median": 0.0792,
+              "delta": 0.0045,
+              "outside": 0.0045
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "duet-crest-local-rounded-return.png",
+      "sha256": "476adda48140c32b7124bae3059d10fbd444569d9d472d2fd5e10a87a28bb6e9",
+      "target": "duet-low-chair-back-arc-overlay.png",
+      "targetSha256": "aac8a36b996b26aaec686e03c316dfe22ac6f084b3af27baa25f67f15fa2e04e",
+      "origin": "generated-retouch",
+      "draft": "drafts/duet-crest-local-rounded-return.json",
+      "regionRecipe": "regions/duet-crest-local-rounded-return.json",
+      "editPolygon": "regions/duet-crest-local-rounded-return-edit-polygon.json",
+      "protectedPolygon": "regions/duet-low-chair-back-arc-protected-head.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRound just the left crest of the low brass chair back above the book.\n\nChange only these elements:\n- Only at the upper-left brass edge above the slanting top of the blue book, make the existing small turn fuller and slightly higher over a short distance. Use one raised convex crest that rises and then descends cleanly into the current low chair saddle before halfway across the visible back. Keep its connection to the left figure and preserve the entire rightmost curve. Put a single broad irregular cream glint on the left face of the crest, then taper it into muted golden brass. A narrow chestnut shadow turns underneath the crest, and the large white area stays clean immediately above. Preserve both faces, hair, hand, book and shoulder contours exactly.\n\nPreserve these elements:\n- Return the entire full exact tall portrait, 954 × 1648 or 477:824. Preserve the central low edge, all other artwork and all printed lettering in place.\n\nImage inputs in attachment order:\nImage 1 (target): Keep this full original narrow cover exactly as drawn outside the named brass crest.\nImage 2 (finish): Use only the short fuller curve on the left of this brass back and the broader irregular pale glint on the turning surface. Keep the lower trim and central low curve of Image 1.\n\nKeep the image free of high diagonal chair back, changed book, decorative crest trim, white bands, new text.",
+      "attachments": [
+        "duet-low-chair-back-arc-overlay.png",
+        "duet-crest-local-rounded-return-crop.png"
+      ],
+      "attachmentDigests": {
+        "duet-low-chair-back-arc-overlay.png": "aac8a36b996b26aaec686e03c316dfe22ac6f084b3af27baa25f67f15fa2e04e",
+        "duet-crest-local-rounded-return-crop.png": "ec8f3824335d84fc92ba75c545d2c274e9fb60b7668b4bae84285753eb1b591b"
+      },
+      "prepCrop": {
+        "target": "duet-low-chair-back-arc-words.png",
+        "sha256": "065e2725fbdb7cf56f4f3b543a7ba928b6778d9f5d9403379fce0d1a921596d8",
+        "region": [
+          0.207,
+          0.448,
+          0.239,
+          0.095
+        ]
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 0.13,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "draftFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 0.13,
+        "withinTolerance": true
+      },
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 1830,
+          "changedPixels": 1055,
+          "meanChannelDelta": 0.1905,
+          "changedShare": 0.5765
+        },
+        "protected": {
+          "pixels": 234970,
+          "changedPixels": 4232,
+          "meanChannelDelta": 0.0117,
+          "changedShare": 0.018
+        },
+        "protectedDetail": {
+          "polygon": [
+            [
+              0.616,
+              0.298
+            ],
+            [
+              0.673,
+              0.286
+            ],
+            [
+              0.72,
+              0.28
+            ],
+            [
+              0.756,
+              0.32
+            ],
+            [
+              0.797,
+              0.348
+            ],
+            [
+              0.839,
+              0.357
+            ],
+            [
+              0.87,
+              0.39
+            ],
+            [
+              0.883,
+              0.426
+            ],
+            [
+              0.855,
+              0.45
+            ],
+            [
+              0.799,
+              0.444
+            ],
+            [
+              0.737,
+              0.44
+            ],
+            [
+              0.675,
+              0.399
+            ],
+            [
+              0.637,
+              0.353
+            ]
+          ],
+          "pixels": 6086,
+          "changedPixels": 66,
+          "meanChannelDelta": 0.0113,
+          "changedShare": 0.0108
+        }
+      },
+      "paint": [
+        {
+          "label": "Brass back between the figures",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6232,
+              "min": 0.4899,
+              "max": 0.4899,
+              "median": 0.4899,
+              "delta": 0.1333,
+              "outside": 0.1333
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0826,
+              "min": -0.1227,
+              "max": -0.1227,
+              "median": -0.1227,
+              "delta": 0.0401,
+              "outside": 0.0401
+            },
+            "nearWhiteShare": {
+              "observed": 0.3632,
+              "min": 0.0571,
+              "max": 0.0571,
+              "median": 0.0571,
+              "delta": 0.3061,
+              "outside": 0.3061
+            },
+            "strongEdgeShare": {
+              "observed": 0.0655,
+              "min": 0.0766,
+              "max": 0.0766,
+              "median": 0.0766,
+              "delta": -0.0111,
+              "outside": -0.0111
+            }
+          }
+        },
+        {
+          "label": "Left brass crest and held object",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5136,
+              "min": 0.4879,
+              "max": 0.4879,
+              "median": 0.4879,
+              "delta": 0.0257,
+              "outside": 0.0257
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0928,
+              "min": -0.1665,
+              "max": -0.1665,
+              "median": -0.1665,
+              "delta": 0.0737,
+              "outside": 0.0737
+            },
+            "nearWhiteShare": {
+              "observed": 0.1355,
+              "min": 0.036,
+              "max": 0.036,
+              "median": 0.036,
+              "delta": 0.0995,
+              "outside": 0.0995
+            },
+            "strongEdgeShare": {
+              "observed": 0.0607,
+              "min": 0.0431,
+              "max": 0.0431,
+              "median": 0.0431,
+              "delta": 0.0176,
+              "outside": 0.0176
+            }
+          }
+        },
+        {
+          "label": "Seated face and print",
+          "features": {
+            "meanLuma": {
+              "observed": 0.609,
+              "min": 0.6062,
+              "max": 0.6062,
+              "median": 0.6062,
+              "delta": 0.0028,
+              "outside": 0.0028
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0405,
+              "min": -0.0568,
+              "max": -0.0568,
+              "median": -0.0568,
+              "delta": 0.0163,
+              "outside": 0.0163
+            },
+            "nearWhiteShare": {
+              "observed": 0.2999,
+              "min": 0.2231,
+              "max": 0.2231,
+              "median": 0.2231,
+              "delta": 0.0768,
+              "outside": 0.0768
+            },
+            "strongEdgeShare": {
+              "observed": 0.0857,
+              "min": 0.0792,
+              "max": 0.0792,
+              "median": 0.0792,
+              "delta": 0.0065,
+              "outside": 0.0065
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "arc": [
+      [
+        {
+          "candidate": "duet-low-chair-back-arc-words.png",
+          "sha256": "065e2725fbdb7cf56f4f3b543a7ba928b6778d9f5d9403379fce0d1a921596d8",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back arc 1",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "The prominent crest and dip frame the source-like gap between eyelines."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Navy, red, gold and white align with stronger cyan and orange."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Fine strands, a book in the flower's position, and ornate clothing depart from the source."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Smooth skin and gold glints read with fewer broadly interlocking reflections."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Serif, Japanese line, seal and credits fit, with a smaller imprint."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Broaden the pale reflection over the book and give it a dark brown return.",
+          "origin": "generated-retouch",
+          "variant": "Duet lowered chair back using the same words alone"
+        },
+        {
+          "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+          "sha256": "0726225e9ddee74be85507d1d7dcde3f4e567126cd2eb2f85f74f39f2a53507f",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back arc 1",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "A high chair edge fills the gap behind the seated head."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "The orange-gold occupies more space relative to navy, red and white."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "The heavy contour runs into the hair while figure drawing stays clear."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Large smooth orange bands read flatter than lacquer."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Bold title, red Japanese emphasis, seal and lower-right credits hold."
+            }
+          },
+          "quality": {
+            "score": 87,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Drop the edge below the seated jaw to reveal white paper behind the cheek.",
+          "origin": "generated-retouch",
+          "variant": "Duet foreground pale skin and shape, paint-and-crop"
+        },
+        {
+          "candidate": "duet-low-chair-back-arc-overlay.png",
+          "sha256": "aac8a36b996b26aaec686e03c316dfe22ac6f084b3af27baa25f67f15fa2e04e",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back arc 1",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "The low curve opens the center, with a shallow backrest beside the book."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Navy, red and white hold with more restrained gold."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Opposing angles and fingers remain legible with dense ornament."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Armrest glints resolve, while the ledge has a narrow even highlight."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "The oversized title and small print follow the source's hierarchy."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Round and lift the left end of the arc, while keeping the middle low.",
+          "origin": "generated-retouch",
+          "variant": "Duet lowered chair back with a location guide"
+        }
+      ],
+      [
+        {
+          "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+          "sha256": "0726225e9ddee74be85507d1d7dcde3f4e567126cd2eb2f85f74f39f2a53507f",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back arc 2",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "The figure diagonal and badge hold, while a rising seat back occupies the white gap."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Broad orange and yellow outweigh the warm accents in the source."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "A steeper chin and thin hair subdivisions make the drawing busier."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Large angular bands flatten the rolled gold."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Serif, Japanese upper line, medallion and imprint convey print."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Lower the seat back below the seated jaw and restore white between the figures.",
+          "origin": "generated-retouch",
+          "variant": "Duet foreground pale skin and shape, paint-and-crop"
+        },
+        {
+          "candidate": "duet-low-chair-back-arc-overlay.png",
+          "sha256": "aac8a36b996b26aaec686e03c316dfe22ac6f084b3af27baa25f67f15fa2e04e",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back arc 2",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "A low rail clears the face, with a small crest near the held object."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "White, navy and red balance better while cyan and orange are bright."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Fine hair, angular chin and a dense book pattern keep the drawing busier."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "A narrow continuous rim looks more mechanical than broad reflected brass."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Cover hierarchy holds with a smaller imprint."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Round and brighten the left crest with a compact irregular reflection.",
+          "origin": "generated-retouch",
+          "variant": "Duet lowered chair back with a location guide"
+        },
+        {
+          "candidate": "duet-low-chair-back-arc-words.png",
+          "sha256": "065e2725fbdb7cf56f4f3b543a7ba928b6778d9f5d9403379fce0d1a921596d8",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back arc 2",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "The fuller crest and wide opening in the center come closest to reference."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Cool and warm value blocks hold, with stronger red, cyan and orange."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Hair and braid are intricate and the chin is angular."
+            },
+            "material": {
+              "score": 17,
+              "evidence": "The broad glint describes curved gold, while small trim glints are sharper."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Masthead and badge read immediately, with credits on the gold."
+            }
+          },
+          "quality": {
+            "score": 94,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Group braid and button highlights into broader softer gold reflections.",
+          "origin": "generated-retouch",
+          "variant": "Duet lowered chair back using the same words alone"
+        }
+      ],
+      [
+        {
+          "candidate": "duet-low-chair-back-arc-overlay.png",
+          "sha256": "aac8a36b996b26aaec686e03c316dfe22ac6f084b3af27baa25f67f15fa2e04e",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back arc 3",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "The low back opens a pocket, with flatter piping at the left crest."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Red, cyan and gold are brighter within the source's value family."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Braids, fingers and brows read with finer contours."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "The armrest retains gloss while the crest light is thin and even."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Large serif, Japanese line and lower-right credits hold with less contrast."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Round the left crest and widen the light before the dip.",
+          "origin": "generated-retouch",
+          "variant": "Duet lowered chair back with a location guide"
+        },
+        {
+          "candidate": "duet-low-chair-back-arc-words.png",
+          "sha256": "065e2725fbdb7cf56f4f3b543a7ba928b6778d9f5d9403379fce0d1a921596d8",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back arc 3",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "A rounded crest turns into a low saddle and keeps the white pocket."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Dark navy, red, gold and pink match broadly, with brighter accents."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "The opposing gazes and hands read, with a stronger chin angle."
+            },
+            "material": {
+              "score": 17,
+              "evidence": "A defined light-to-shadow turn describes the crest despite sharper glints."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Printed hierarchy reads with less separation around some credits."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Break the rim highlight through the dip into a broader reflection.",
+          "origin": "generated-retouch",
+          "variant": "Duet lowered chair back using the same words alone"
+        },
+        {
+          "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+          "sha256": "0726225e9ddee74be85507d1d7dcde3f4e567126cd2eb2f85f74f39f2a53507f",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back arc 3",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 15,
+              "evidence": "A steep gold panel closes the white silhouette behind the reclining face."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "A large orange midtone crowds the navy, red and white."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Fine outlines and sharp gaze remain readable."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Broad bands and stark dark edge flatten the metal."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Serif, badge, credits and imprint convey the cover system."
+            }
+          },
+          "quality": {
+            "score": 85,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Lower the chair's upper edge into a shallow saddle to open the gap.",
+          "origin": "generated-retouch",
+          "variant": "Duet foreground pale skin and shape, paint-and-crop"
+        }
+      ]
+    ],
+    "crest": [
+      [
+        {
+          "candidate": "duet-low-chair-back-arc-words.png",
+          "sha256": "065e2725fbdb7cf56f4f3b543a7ba928b6778d9f5d9403379fce0d1a921596d8",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back crest 1",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "A wider footprint and broad center opening accompany the reference-like figure diagonal."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "White, red, navy and gold align with brighter cyan."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Longer glossy fingers, angular chin and segmented hair depart from the source."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "The rounded chair light works while the book has dense hard glints."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Masthead, Japanese line, issue number and credits fit the hierarchy."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Tighten the white opening by lifting the rim modestly near the standing figure.",
+          "origin": "generated-retouch",
+          "variant": "Duet lowered chair back using the same words alone"
+        },
+        {
+          "candidate": "duet-low-crest-portrait-refit.png",
+          "sha256": "7ee63b4f2d8b836be40580b22d7701b490d665e2e8b90a937bd1b98076b6f4e7",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back crest 1",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "The tall stage holds a white bowl more open than the source."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Red and navy against white keep the broad value structure."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Faces and fingers remain angular under the detailed hair."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "A warm dark rim and contained specular streak give the chair form."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Title, red accent, volume and credits have the expected hierarchy."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Thin bright book filigree and reserve the strongest glints around the grip.",
+          "origin": "generated-retouch",
+          "variant": "Duet narrow cover refit using the fuller crest from the wide words-only image"
+        },
+        {
+          "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+          "sha256": "0726225e9ddee74be85507d1d7dcde3f4e567126cd2eb2f85f74f39f2a53507f",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back crest 1",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "A rising chair closes the center with strong figure overlap."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "A broad orange panel dominates what the source divides among several values."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Eye, braids and hand outlines share a rather angular treatment."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Long straight-edged paint bands and heavy upper rim make the chair flatter."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "The titles and marks retain the large-to-small order."
+            }
+          },
+          "quality": {
+            "score": 88,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Break the broad orange band into smaller uneven reflections and thin the dark edge.",
+          "origin": "generated-retouch",
+          "variant": "Duet foreground pale skin and shape, paint-and-crop"
+        },
+        {
+          "candidate": "duet-crest-local-rounded-return.png",
+          "sha256": "476adda48140c32b7124bae3059d10fbd444569d9d472d2fd5e10a87a28bb6e9",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back crest 1",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "The tall diagonal holds with excess white at the center."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Pale skin, navy, red and gold read clearly, with stronger cyan and orange."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Fine outlines are consistent, with sharper hair structure and chin."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "A single soft cream streak and smooth gradient replace varied smaller glints."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "The serif masthead, Japanese credits, badge and imprint read as a volume."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Divide the broad glint into a thin irregular highlight and small reflected spots.",
+          "origin": "generated-retouch",
+          "variant": "Duet fuller local brass crest using a crop of the wide render"
+        }
+      ],
+      [
+        {
+          "candidate": "duet-low-crest-portrait-refit.png",
+          "sha256": "7ee63b4f2d8b836be40580b22d7701b490d665e2e8b90a937bd1b98076b6f4e7",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back crest 2",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "The top title and diagonal pair hold with a larger blank window."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Navy, red and gold align, while cyan and yellow on the book compete for attention."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Eyes, hands and clothing read clearly with more intricate braids and trim."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "A smooth amber gradient replaces broken pale and plum reflections."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Serif, red accent, badge and footer carry the hierarchy with lighter credits."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Add a broken cream reflection and deeper plum shadow to the left crest.",
+          "origin": "generated-retouch",
+          "variant": "Duet narrow cover refit using the fuller crest from the wide words-only image"
+        },
+        {
+          "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+          "sha256": "0726225e9ddee74be85507d1d7dcde3f4e567126cd2eb2f85f74f39f2a53507f",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back crest 2",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "The diagonal is clear, but the raised chair crowds the face-side gap."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "A large orange-yellow area reduces white and dark separation."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Readable details share the more intricate contours, alongside a heavy chair line."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Long bright bands feel broad beside the source's localized reflections."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "The title, seal and credits remain legible in the same order."
+            }
+          },
+          "quality": {
+            "score": 85,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 93,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Lower the crest under the chin and restore a clear white pocket.",
+          "origin": "generated-retouch",
+          "variant": "Duet foreground pale skin and shape, paint-and-crop"
+        },
+        {
+          "candidate": "duet-crest-local-rounded-return.png",
+          "sha256": "476adda48140c32b7124bae3059d10fbd444569d9d472d2fd5e10a87a28bb6e9",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back crest 2",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "A rounded left curl drops behind the held object and between the faces."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Distinct white, navy, red and gold hold with strong blue chroma."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Gestures are legible with denser strand and trim detail."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Cream against brown gives reflective punch, with brighter studs and ornament."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Headline, volume and imprint remain clear with thinner credits."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Dim the cyan and simplify the small gold diagram on the book.",
+          "origin": "generated-retouch",
+          "variant": "Duet fuller local brass crest using a crop of the wide render"
+        },
+        {
+          "candidate": "duet-low-chair-back-arc-words.png",
+          "sha256": "065e2725fbdb7cf56f4f3b543a7ba928b6778d9f5d9403379fce0d1a921596d8",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back crest 2",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "A wider shape changes the title and foreground spread while preserving the pair."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Cyan on the book and golden reflections compete."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Faces and hands hold with finer hair than source."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Smooth polished gold has a tight highlight and sharp jewelry reflections."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "The wordmark, seal and imprint stay clear, with a light credit stack."
+            }
+          },
+          "quality": {
+            "score": 88,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Restore tall proportions without crowding the lower-right credits.",
+          "origin": "generated-retouch",
+          "variant": "Duet lowered chair back using the same words alone"
+        }
+      ],
+      [
+        {
+          "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+          "sha256": "0726225e9ddee74be85507d1d7dcde3f4e567126cd2eb2f85f74f39f2a53507f",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back crest 3",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Continuous chair mass joins both figures, though the back rises sharply."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Broad ochre-brown contrast is closest to the source."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Clear face and hands retain more segmented hair and ornament."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Flat gold and long diagonal streaks weaken rounded relief."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Lowercase display word, badge and credits preserve hierarchy."
+            }
+          },
+          "quality": {
+            "score": 87,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Break the streaks into compact white glints and one plum reflection around the crest.",
+          "origin": "generated-retouch",
+          "variant": "Duet foreground pale skin and shape, paint-and-crop"
+        },
+        {
+          "candidate": "duet-crest-local-rounded-return.png",
+          "sha256": "476adda48140c32b7124bae3059d10fbd444569d9d472d2fd5e10a87a28bb6e9",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back crest 3",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "A low bowl creates conspicuous white space in the center."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "A large cream patch dominates the gold, navy and red."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "The outlined rim reads, with intricate shared face and hand drawing."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Smooth light and shadow make the crest look airbrushed."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "The oversized title and low credits identify the cover."
+            }
+          },
+          "quality": {
+            "score": 88,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Shrink the cream patch to a narrower broken reflection.",
+          "origin": "generated-retouch",
+          "variant": "Duet fuller local brass crest using a crop of the wide render"
+        },
+        {
+          "candidate": "duet-low-chair-back-arc-words.png",
+          "sha256": "065e2725fbdb7cf56f4f3b543a7ba928b6778d9f5d9403379fce0d1a921596d8",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back crest 3",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "The paired poses and larger white gap retain their arrangement."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "The gold crest reflection is compact and the dark uniform has room."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "A clean curve and busy fringe coexist with strong faces."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Beads and trim have more isolated bright facets than source."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Shared masthead, seal and credits preserve the genre."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Group silver shoulder fringe into broad shapes with fewer bright flecks.",
+          "origin": "generated-retouch",
+          "variant": "Duet lowered chair back using the same words alone"
+        },
+        {
+          "candidate": "duet-low-crest-portrait-refit.png",
+          "sha256": "7ee63b4f2d8b836be40580b22d7701b490d665e2e8b90a937bd1b98076b6f4e7",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back crest 3",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "An open center follows the paired diagonals and a coherent curve."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Smooth ochre midtone lacks smaller dark reflections."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Strong facial contours hold while gold trim is busy."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "The chair reflection is slightly more diffuse than the nearest value match."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Small badges, masthead and credits make the print hierarchy clear."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Add a small dark plum reflection beneath the crest.",
+          "origin": "generated-retouch",
+          "variant": "Duet narrow cover refit using the fuller crest from the wide words-only image"
+        }
+      ],
+      [
+        {
+          "candidate": "duet-crest-local-rounded-return.png",
+          "sha256": "476adda48140c32b7124bae3059d10fbd444569d9d472d2fd5e10a87a28bb6e9",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back crest 4",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Tall leaning and reclining figures frame a greater white bowl."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Navy, red and gold hold with a broad pale shine and saturated cyan."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Braids and angular face read, with fine glints around hair and grip."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "The curved lip reads as gold with softer blends than source."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Serif, small header, badge and narrow imprint identify the format."
+            }
+          },
+          "quality": {
+            "score": 85,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 93,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Give the broad cream catch a narrow white section and darker brown turn.",
+          "origin": "generated-retouch",
+          "variant": "Duet fuller local brass crest using a crop of the wide render"
+        },
+        {
+          "candidate": "duet-low-chair-back-arc-words.png",
+          "sha256": "065e2725fbdb7cf56f4f3b543a7ba928b6778d9f5d9403379fce0d1a921596d8",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back crest 4",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "The chair and triangular figure layout hold at a somewhat wider trim."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "A smaller crest shine leaves more midtone, while cyan and red are hotter."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Strong lids and clean silhouette coexist with busy sleeve and braid detail."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "The narrow rim helps separate materials with fewer dark reflected shapes."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Title and seal stay strong, with tiny imprint and dense credits."
+            }
+          },
+          "quality": {
+            "score": 84,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 92,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Restore the tall proportions while tightening the opening between faces.",
+          "origin": "generated-retouch",
+          "variant": "Duet lowered chair back using the same words alone"
+        },
+        {
+          "candidate": "duet-low-crest-portrait-refit.png",
+          "sha256": "7ee63b4f2d8b836be40580b22d7701b490d665e2e8b90a937bd1b98076b6f4e7",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back crest 4",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Upright trim and the low curve preserve the diagonal composition, with extra white."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Clear masses of white, navy, pink and gold hold with stronger cyan."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Expressive lids and braids read, with finer trim linework."
+            },
+            "material": {
+              "score": 17,
+              "evidence": "A compact highlight and dark inset lip give the crest convincing relief."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Large serif, issue badge and stacked credits give a clear volume read."
+            }
+          },
+          "quality": {
+            "score": 87,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 93,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Group small hair and shoulder trim reflections into broader light and dark shapes.",
+          "origin": "generated-retouch",
+          "variant": "Duet narrow cover refit using the fuller crest from the wide words-only image"
+        },
+        {
+          "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+          "sha256": "0726225e9ddee74be85507d1d7dcde3f4e567126cd2eb2f85f74f39f2a53507f",
+          "references": [
+            "ref-18"
+          ],
+          "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+          "reviewer": "independent blind visual reviewer, Duet brass back crest 4",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "The high gold diagonal fills the opening behind the reclining face."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Broad orange-gold changes the balance with white, navy and pink."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "The silhouette holds, with a chair line competing with hair."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Angular diagonal highlights suggest flat painted gold."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Masthead and lower credits retain order, with a small imprint."
+            }
+          },
+          "quality": {
+            "score": 82,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 92,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Drop the edge below the seated jaw and restore a curved reflected rim.",
+          "origin": "generated-retouch",
+          "variant": "Duet foreground pale skin and shape, paint-and-crop"
+        }
+      ]
+    ]
+  },
+  "comparisons": {
+    "arc": {
+      "anchor": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "references": [
+        "ref-18"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, Duet brass back arc 1",
+        "independent blind visual reviewer, Duet brass back arc 2",
+        "independent blind visual reviewer, Duet brass back arc 3"
+      ],
+      "comparisons": [
+        {
+          "candidate": "duet-low-chair-back-arc-words.png",
+          "reviewed": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 84,
+            "median": 85,
+            "maximum": 86
+          },
+          "pairedStyleDifference": {
+            "minimum": 4,
+            "median": 6,
+            "maximum": 8
+          },
+          "quality": {
+            "minimum": 90,
+            "median": 91,
+            "maximum": 94
+          },
+          "type": {
+            "minimum": 95,
+            "median": 96,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back arc 1",
+              "anchorStyle": 81,
+              "style": 85,
+              "quality": 90,
+              "type": 95
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back arc 2",
+              "anchorStyle": 78,
+              "style": 84,
+              "quality": 94,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back arc 3",
+              "anchorStyle": 78,
+              "style": 86,
+              "quality": 91,
+              "type": 96
+            }
+          ]
+        },
+        {
+          "candidate": "duet-low-chair-back-arc-overlay.png",
+          "reviewed": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 82,
+            "median": 84,
+            "maximum": 84
+          },
+          "pairedStyleDifference": {
+            "minimum": 3,
+            "median": 4,
+            "maximum": 6
+          },
+          "quality": {
+            "minimum": 89,
+            "median": 89,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 95,
+            "median": 95,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back arc 1",
+              "anchorStyle": 81,
+              "style": 84,
+              "quality": 89,
+              "type": 95
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back arc 2",
+              "anchorStyle": 78,
+              "style": 82,
+              "quality": 92,
+              "type": 95
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back arc 3",
+              "anchorStyle": 78,
+              "style": 84,
+              "quality": 89,
+              "type": 96
+            }
+          ]
+        }
+      ]
+    },
+    "crest": {
+      "anchor": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "references": [
+        "ref-18"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, Duet brass back crest 1",
+        "independent blind visual reviewer, Duet brass back crest 2",
+        "independent blind visual reviewer, Duet brass back crest 3",
+        "independent blind visual reviewer, Duet brass back crest 4"
+      ],
+      "comparisons": [
+        {
+          "candidate": "duet-low-chair-back-arc-words.png",
+          "reviewed": 4,
+          "wins": 2,
+          "ties": 1,
+          "losses": 1,
+          "style": {
+            "minimum": 79,
+            "median": 81,
+            "maximum": 82
+          },
+          "pairedStyleDifference": {
+            "minimum": -1,
+            "median": 1.5,
+            "maximum": 3
+          },
+          "quality": {
+            "minimum": 84,
+            "median": 89,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 92,
+            "median": 94,
+            "maximum": 95
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 1",
+              "anchorStyle": 81,
+              "style": 81,
+              "quality": 90,
+              "type": 95
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 2",
+              "anchorStyle": 76,
+              "style": 79,
+              "quality": 88,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 3",
+              "anchorStyle": 83,
+              "style": 82,
+              "quality": 90,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 4",
+              "anchorStyle": 78,
+              "style": 81,
+              "quality": 84,
+              "type": 92
+            }
+          ]
+        },
+        {
+          "candidate": "duet-low-crest-portrait-refit.png",
+          "reviewed": 4,
+          "wins": 3,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 79,
+            "median": 82,
+            "maximum": 83
+          },
+          "pairedStyleDifference": {
+            "minimum": -1,
+            "median": 2,
+            "maximum": 5
+          },
+          "quality": {
+            "minimum": 87,
+            "median": 89,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 93,
+            "median": 94.5,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 1",
+              "anchorStyle": 81,
+              "style": 82,
+              "quality": 91,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 2",
+              "anchorStyle": 76,
+              "style": 79,
+              "quality": 89,
+              "type": 95
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 3",
+              "anchorStyle": 83,
+              "style": 82,
+              "quality": 89,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 4",
+              "anchorStyle": 78,
+              "style": 83,
+              "quality": 87,
+              "type": 93
+            }
+          ]
+        },
+        {
+          "candidate": "duet-crest-local-rounded-return.png",
+          "reviewed": 4,
+          "wins": 2,
+          "ties": 1,
+          "losses": 1,
+          "style": {
+            "minimum": 80,
+            "median": 81,
+            "maximum": 81
+          },
+          "pairedStyleDifference": {
+            "minimum": -3,
+            "median": 1.5,
+            "maximum": 5
+          },
+          "quality": {
+            "minimum": 85,
+            "median": 89,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 93,
+            "median": 95,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 1",
+              "anchorStyle": 81,
+              "style": 81,
+              "quality": 90,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 2",
+              "anchorStyle": 76,
+              "style": 81,
+              "quality": 90,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 3",
+              "anchorStyle": 83,
+              "style": 80,
+              "quality": 88,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 4",
+              "anchorStyle": 78,
+              "style": 81,
+              "quality": 85,
+              "type": 93
+            }
+          ]
+        }
+      ]
+    },
+    "crestAgainstWide": {
+      "anchor": "duet-low-chair-back-arc-words.png",
+      "references": [
+        "ref-18"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, Duet brass back crest 1",
+        "independent blind visual reviewer, Duet brass back crest 2",
+        "independent blind visual reviewer, Duet brass back crest 3",
+        "independent blind visual reviewer, Duet brass back crest 4"
+      ],
+      "comparisons": [
+        {
+          "candidate": "duet-low-crest-portrait-refit.png",
+          "reviewed": 4,
+          "wins": 2,
+          "ties": 2,
+          "losses": 0,
+          "style": {
+            "minimum": 79,
+            "median": 82,
+            "maximum": 83
+          },
+          "pairedStyleDifference": {
+            "minimum": 0,
+            "median": 0.5,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 87,
+            "median": 89,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 93,
+            "median": 94.5,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 1",
+              "anchorStyle": 81,
+              "style": 82,
+              "quality": 91,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 2",
+              "anchorStyle": 79,
+              "style": 79,
+              "quality": 89,
+              "type": 95
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 3",
+              "anchorStyle": 82,
+              "style": 82,
+              "quality": 89,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 4",
+              "anchorStyle": 81,
+              "style": 83,
+              "quality": 87,
+              "type": 93
+            }
+          ]
+        },
+        {
+          "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+          "reviewed": 4,
+          "wins": 1,
+          "ties": 1,
+          "losses": 2,
+          "style": {
+            "minimum": 76,
+            "median": 79.5,
+            "maximum": 83
+          },
+          "pairedStyleDifference": {
+            "minimum": -3,
+            "median": -1.5,
+            "maximum": 1
+          },
+          "quality": {
+            "minimum": 82,
+            "median": 86,
+            "maximum": 88
+          },
+          "type": {
+            "minimum": 92,
+            "median": 93.5,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 1",
+              "anchorStyle": 81,
+              "style": 81,
+              "quality": 88,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 2",
+              "anchorStyle": 79,
+              "style": 76,
+              "quality": 85,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 3",
+              "anchorStyle": 82,
+              "style": 83,
+              "quality": 87,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 4",
+              "anchorStyle": 81,
+              "style": 78,
+              "quality": 82,
+              "type": 92
+            }
+          ]
+        },
+        {
+          "candidate": "duet-crest-local-rounded-return.png",
+          "reviewed": 4,
+          "wins": 1,
+          "ties": 2,
+          "losses": 1,
+          "style": {
+            "minimum": 80,
+            "median": 81,
+            "maximum": 81
+          },
+          "pairedStyleDifference": {
+            "minimum": -2,
+            "median": 0,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 85,
+            "median": 89,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 93,
+            "median": 95,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 1",
+              "anchorStyle": 81,
+              "style": 81,
+              "quality": 90,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 2",
+              "anchorStyle": 79,
+              "style": 81,
+              "quality": 90,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 3",
+              "anchorStyle": 82,
+              "style": 80,
+              "quality": 88,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Duet brass back crest 4",
+              "anchorStyle": 81,
+              "style": 81,
+              "quality": 85,
+              "type": 93
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
