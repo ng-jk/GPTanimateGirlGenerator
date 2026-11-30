@@ -639,6 +639,45 @@ test('matched details compare different positions and produce one reference-rend
   assert.match(invalid.stderr, /unique label/);
 });
 
+test('matched polygons measure paint without counting surrounding paper or mask edges', async (t) => {
+  const folder = await directory(t);
+  const candidate = join(folder, 'render.png');
+  const reference = join(folder, 'source.png');
+  const spec = join(folder, 'regions.json');
+  const width = 160, height = 100;
+  const coat = await sharp({ create: { width: 80, height, channels: 3, background: '#204080' } }).png().toBuffer();
+  await sharp({ create: { width, height, channels: 3, background: '#ffffff' } })
+    .composite([{ input: coat, top: 0, left: 0 }]).png().toFile(candidate);
+  await sharp({ create: { width, height, channels: 3, background: '#000000' } })
+    .composite([{ input: coat, top: 0, left: 80 }]).png().toFile(reference);
+  const region = {
+    label: 'Blue fold',
+    candidate: [0, .25, .75, .5],
+    reference: [.25, .25, .75, .5],
+    candidatePolygon: [[.06, .12], [.55, .27], [.24, .86]],
+    referencePolygon: [[.4, .16], [.93, .31], [.67, .85]],
+  };
+  const save = (entry) => writeFile(spec, JSON.stringify({ regions: [entry] }));
+  await save(region);
+  const result = cli('regions', candidate, reference, spec);
+  assert.equal(result.status, 0, result.stderr);
+  const [pair] = JSON.parse(result.stdout).regions;
+  assert.deepEqual(pair.candidatePolygon, region.candidatePolygon);
+  assert.equal(pair.features.meanLuma.delta, 0);
+  assert.equal(pair.features.nearWhiteShare.observed, 0);
+  assert.equal(pair.features.strongEdgeShare.observed, 0);
+  assert.equal(pair.features.quietEdgeShare.observed, 1);
+  for (const { pixels, width: w, height: h, edgePairs } of Object.values(pair.samples)) {
+    assert.ok(pixels > 0 && pixels < w * h);
+    assert.ok(edgePairs > pixels);
+  }
+
+  await save({ ...region, candidatePolygon: undefined });
+  assert.match(cli('regions', candidate, reference, spec).stderr, /Supply both referencePolygon and candidatePolygon/);
+  await save({ ...region, candidatePolygon: [[.1, .1], [.2, .2], [.3, .3]] });
+  assert.match(cli('regions', candidate, reference, spec).stderr, /A candidate polygon needs a nonzero interior/);
+});
+
 test('blind review packs preserve opaque pixels, strip metadata and keep input filenames in a separate key', async (t) => {
   const folder = await directory(t);
   const reference = join(folder, 'reference.png');

@@ -33460,6 +33460,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Add a broken pink reflection along the lower fold beside the red trim, following the source’s curved highlight."
+    },
+    {
+      "candidate": "action-skirt-midtone-words.png",
+      "sha256": "3215260d624b9131fa09ba7a43abfac6d5bb4f5cbef092f3f0f6b132caab4ecd",
+      "origin": "generated-retouch",
+      "variant": "skirt base midtone, words",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, action midtone a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The leftward reach and looping chains echo the source, with a wider skirt sweep."
+        },
+        "values": {
+          "score": 14,
+          "evidence": "Slate-blue skirt panels mute the source’s navy-to-cyan contrast."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The skirt’s long, even curves simplify the source’s angular fold contours."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "Smooth skirt gradients lack the broken highlights visible on the jacket."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The oversized serif title and red volume badge preserve the hierarchy."
+        }
+      },
+      "quality": {
+        "score": 89,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Paint a deep navy trough below the upper fold and a broken cyan highlight across the rounded right panel."
+    },
+    {
+      "candidate": "action-skirt-midtone-crop.png",
+      "sha256": "fe4b0923db05d6989092139fab46ac0d8a45c92320566f91b20f4fac39b41092",
+      "origin": "generated-retouch",
+      "variant": "skirt base midtone, crop",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, action midtone a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The diagonal pose follows the source, with more white paper between the skirt and boot."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The navy fold shadow and violet accent help, though the right panel remains muted blue."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "Continuous, even skirt seams soften the source’s sharper changes in direction."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "The short violet streak follows the fold, but the surrounding paint stays softly blended."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The Japanese title, serif masthead, and volume badge maintain the source’s reading order."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Broaden the cyan highlight on the right turn and shape its edge into short, tapered brush marks."
     }
   ],
   "crossChecks": [
@@ -49752,6 +49844,50 @@
         "type": 98
       },
       "note": "Lift the large skirt plane near the red trim to turquoise and add a narrow pink reflection along its curved fold."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "action-midtone-a",
+      "scores": {
+        "style": 84,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Lift the lower front skirt panel toward teal and add an irregular violet reflection that tapers into the red binding."
+    },
+    {
+      "candidate": "action-skirt-midtone-crop.png",
+      "reference": "ref-08",
+      "group": "action-midtone-b",
+      "scores": {
+        "style": 83,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Deepen the skirt’s upper fold to navy and sharpen the cyan and violet strokes across the panel below it."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "action-midtone-b",
+      "scores": {
+        "style": 86,
+        "quality": 94,
+        "type": 97
+      },
+      "note": "Lift the lower-right skirt midtone with a broken cyan stroke and a short violet accent that follows the seam."
+    },
+    {
+      "candidate": "action-skirt-midtone-words.png",
+      "reference": "ref-08",
+      "group": "action-midtone-b",
+      "scores": {
+        "style": 81,
+        "quality": 91,
+        "type": 97
+      },
+      "note": "Add an irregular cyan reflection and a small violet brush accent across the right skirt panel."
     }
   ]
 }

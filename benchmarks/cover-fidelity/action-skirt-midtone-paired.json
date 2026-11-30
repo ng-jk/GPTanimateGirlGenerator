@@ -1,0 +1,380 @@
+{
+  "anchor": "action-hair-grouping-full.png",
+  "references": [
+    "ref-08"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, action midtone a",
+    "independent blind visual reviewer, action midtone b"
+  ],
+  "comparisons": [
+    {
+      "candidate": "action-skirt-midtone-words.png",
+      "reviewed": 2,
+      "wins": 0,
+      "ties": 0,
+      "losses": 2,
+      "style": {
+        "minimum": 79,
+        "median": 80,
+        "maximum": 81
+      },
+      "pairedStyleDifference": {
+        "minimum": -5,
+        "median": -5,
+        "maximum": -5
+      },
+      "quality": {
+        "minimum": 89,
+        "median": 90,
+        "maximum": 91
+      },
+      "type": {
+        "minimum": 96,
+        "median": 96.5,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, action midtone a",
+          "anchorStyle": 84,
+          "style": 79,
+          "quality": 89,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, action midtone b",
+          "anchorStyle": 86,
+          "style": 81,
+          "quality": 91,
+          "type": 97
+        }
+      ]
+    },
+    {
+      "candidate": "action-skirt-midtone-crop.png",
+      "reviewed": 2,
+      "wins": 0,
+      "ties": 0,
+      "losses": 2,
+      "style": {
+        "minimum": 82,
+        "median": 82.5,
+        "maximum": 83
+      },
+      "pairedStyleDifference": {
+        "minimum": -3,
+        "median": -2.5,
+        "maximum": -2
+      },
+      "quality": {
+        "minimum": 91,
+        "median": 91.5,
+        "maximum": 92
+      },
+      "type": {
+        "minimum": 96,
+        "median": 96.5,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, action midtone a",
+          "anchorStyle": 84,
+          "style": 82,
+          "quality": 91,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, action midtone b",
+          "anchorStyle": 86,
+          "style": 83,
+          "quality": 92,
+          "type": 97
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "action-midtone-a": [
+      {
+        "candidate": "action-skirt-midtone-words.png",
+        "sha256": "3215260d624b9131fa09ba7a43abfac6d5bb4f5cbef092f3f0f6b132caab4ecd",
+        "origin": "generated-retouch",
+        "variant": "skirt base midtone, words",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action midtone a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The leftward reach and looping chains echo the source, with a wider skirt sweep."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "Slate-blue skirt panels mute the source’s navy-to-cyan contrast."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The skirt’s long, even curves simplify the source’s angular fold contours."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Smooth skirt gradients lack the broken highlights visible on the jacket."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif title and red volume badge preserve the hierarchy."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Paint a deep navy trough below the upper fold and a broken cyan highlight across the rounded right panel."
+      },
+      {
+        "candidate": "action-skirt-midtone-crop.png",
+        "sha256": "fe4b0923db05d6989092139fab46ac0d8a45c92320566f91b20f4fac39b41092",
+        "origin": "generated-retouch",
+        "variant": "skirt base midtone, crop",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action midtone a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The diagonal pose follows the source, with more white paper between the skirt and boot."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The navy fold shadow and violet accent help, though the right panel remains muted blue."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Continuous, even skirt seams soften the source’s sharper changes in direction."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The short violet streak follows the fold, but the surrounding paint stays softly blended."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The Japanese title, serif masthead, and volume badge maintain the source’s reading order."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Broaden the cyan highlight on the right turn and shape its edge into short, tapered brush marks."
+      },
+      {
+        "candidate": "action-hair-grouping-full.png",
+        "sha256": "e3f5e3de356a2b62692ddb4ac63a80311632f1c898248978f2d6c976a1951f73",
+        "origin": "generated-retouch",
+        "variant": "hair grouping, full",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action midtone a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The crown overlaps the masthead as in the source, while the skirt projects farther left."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The navy trough and teal crest come close, though the front hem stays too dark."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The raised tip reads clearly, but its smooth curl differs from the source’s angular breaks."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The teal and violet bands follow the fabric turn with smoother edges than the source’s strokes."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The black masthead, red Japanese accent, and ringed badge read in the source’s order."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Lift the lower front skirt panel toward teal and add an irregular violet reflection that tapers into the red binding."
+      }
+    ],
+    "action-midtone-b": [
+      {
+        "candidate": "action-skirt-midtone-crop.png",
+        "sha256": "fe4b0923db05d6989092139fab46ac0d8a45c92320566f91b20f4fac39b41092",
+        "origin": "generated-retouch",
+        "variant": "skirt base midtone, crop",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action midtone b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The figure crosses the masthead and reaches left, with a broad skirt sweep and less visible midriff."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The lower skirt sits in slate blue, with muted cyan and a faint violet stroke near the hip."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The open palm and irises carry denser interior lines than the source."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The skirt uses smooth fold gradients, and the chain has sharp chrome reflections."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The Japanese title, oversized serif wordmark, round volume badge and stacked credits follow the source hierarchy."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Deepen the skirt’s upper fold to navy and sharpen the cyan and violet strokes across the panel below it."
+      },
+      {
+        "candidate": "action-hair-grouping-full.png",
+        "sha256": "e3f5e3de356a2b62692ddb4ac63a80311632f1c898248978f2d6c976a1951f73",
+        "origin": "generated-retouch",
+        "variant": "hair grouping, full",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action midtone b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The head overlaps the masthead and the arm exits left, while the wider skirt dominates the lower third."
+          },
+          "values": {
+            "score": 18,
+            "evidence": "Deep navy and a clear turquoise sweep bring the skirt close to the source, with heavier shadows at the lower hem."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The hair silhouette is close, with finer eye details and more palm creases."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "The cyan band follows the fold convincingly, while the cloth edge and chrome reflections are smoother and crisper."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif masthead, red volume disc and left-side credits match the source’s reading order."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Lift the lower-right skirt midtone with a broken cyan stroke and a short violet accent that follows the seam."
+      },
+      {
+        "candidate": "action-skirt-midtone-words.png",
+        "sha256": "3215260d624b9131fa09ba7a43abfac6d5bb4f5cbef092f3f0f6b132caab4ecd",
+        "origin": "generated-retouch",
+        "variant": "skirt base midtone, words",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action midtone b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The tilted head and reaching arm anchor the page, with the skirt extending farther left."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The outer skirt is broadly steel blue, with violet concentrated along the left fold and hem."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The skirt has long, even seam contours, while the eyes and hand contain fine, busy marks."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The large right skirt panel is smoothly blended and lacks the source’s broken reflective strokes."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The black-and-red Japanese title, large serif wordmark and ringed volume badge closely follow the source placement."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add an irregular cyan reflection and a small violet brush accent across the right skirt panel."
+      }
+    ]
+  }
+}

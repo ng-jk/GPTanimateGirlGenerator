@@ -1,0 +1,42 @@
+{
+  "method": "Use crop-local polygons to compare blue paint without surrounding paper. Test explicit base pigments with and without the previous finish crop.",
+  "origin": "generated-retouch",
+  "reference": "ref-08",
+  "anchor": "action-hair-grouping-full.png",
+  "sampling": "regions/action-skirt-paint-polygons.json",
+  "reviewRegions": "regions/action-skirt-turn.json",
+  "draft": "drafts/action-skirt-midtone.json",
+  "matrix": "drafts/action-skirt-midtone-matrix.json",
+  "cropSha256": "3f597789a4ae52777829e773b38892cb49f5f881436cf040bab3be1224955186",
+  "conditions": [
+    {
+      "candidate": "action-skirt-midtone-words.png",
+      "condition": "words",
+      "attachments": [
+        "action-hair-grouping-full.png"
+      ],
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nLift the base paint of two existing blue skirt faces while preserving their original sewn shapes.\n\nChange only these elements:\n- Keep exactly the existing skirt silhouette, waist, red trim, seams, folds, and lower lining. Repaint only the painted interiors of two existing surfaces. Replace the nearly black navy base over the central raised fold with a clearly brighter medium smoky blue-gray, approximately #385F84, covering most of that fold. Leave dark navy concentrated at the seam and tucked underside. Let the existing brief violet accent remain subordinate to the blue base.\n- On the lower front panel inside the red facing, paint a distinct medium blue-teal base, approximately #447596, covering most of that visible face. Keep a short irregular pink-lilac reflected mark within it and a narrow cool shadow next to the red trim. This is a lift in the cloth’s base colors across two broad painted planes. Keep highlights short, and leave the fold boundaries intact.\n\nPreserve these elements:\n- Keep the same adult face, freshly grouped navy and magenta locks, both reaching arms, entire upper jacket, chest, waist, both legs, boot and original editorial lettering. Preserve the pose and existing chain routes. Use clean white paper, the original crop and full 106:183 trim. Return the whole cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this entire original cover for the character, layout, hair, costume details and all editorial ink.\n\nKeep the image free of new fabric or hardware, new outline shapes, electric cyan shine, long mirror-like gradients, added text, borders.",
+      "changes": {
+        "added": [],
+        "removed": [],
+        "replaced": []
+      }
+    },
+    {
+      "candidate": "action-skirt-midtone-crop.png",
+      "condition": "crop",
+      "attachments": [
+        "action-hair-grouping-full.png",
+        "action-fold-pass-finish-reference.png"
+      ],
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nLift the base paint of two existing blue skirt faces while preserving their original sewn shapes.\n\nChange only these elements:\n- Keep exactly the existing skirt silhouette, waist, red trim, seams, folds, and lower lining. Repaint only the painted interiors of two existing surfaces. Replace the nearly black navy base over the central raised fold with a clearly brighter medium smoky blue-gray, approximately #385F84, covering most of that fold. Leave dark navy concentrated at the seam and tucked underside. Let the existing brief violet accent remain subordinate to the blue base.\n- On the lower front panel inside the red facing, paint a distinct medium blue-teal base, approximately #447596, covering most of that visible face. Keep a short irregular pink-lilac reflected mark within it and a narrow cool shadow next to the red trim. This is a lift in the cloth’s base colors across two broad painted planes. Keep highlights short, and leave the fold boundaries intact.\n\nPreserve these elements:\n- Keep the same adult face, freshly grouped navy and magenta locks, both reaching arms, entire upper jacket, chest, waist, both legs, boot and original editorial lettering. Preserve the pose and existing chain routes. Use clean white paper, the original crop and full 106:183 trim. Return the whole cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this entire original cover for the character, layout, hair, costume details and all editorial ink.\nImage 2 (finish): Use the crop for the curve of the blue cloth, the depth of the teal and navy planes, and the localized lavender light. Use the original cover for garment design, adult figure, editorial marks and exact composition.\n\nKeep the image free of new fabric or hardware, new outline shapes, electric cyan shine, long mirror-like gradients, added text, borders.",
+      "changes": {
+        "added": [
+          "detail"
+        ],
+        "removed": [],
+        "replaced": []
+      }
+    }
+  ]
+}

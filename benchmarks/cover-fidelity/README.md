@@ -897,6 +897,12 @@ Two edits shortened and raised the left skirt tip using the same finish crop. On
 
 A separate paint-only edit kept the existing hem and added shorter cyan and lilac marks. It beat the starting cover 83 to 80 in one matched review and tied it at 84 in the other. Its finish scores were 96 and 94. The median luminance of the painted right-turn region moved from 0.349 to 0.322, farther from the source's 0.428. Both reviewers still saw a dark lower skirt. All three renders held the exact target dimensions. The shortlist stays at 81.3 for style, and the ledger now holds 727 complete covers and 1,280 blind rechecks. [Blind comparisons](action-skirt-turn-paired.json) · [Current selection](reviews.json)
 
+## Measuring Action's skirt paint within each fold
+
+Two crop-local polygons sample the paint inside the raised front and lower folds. In the previous paint-only edit, the median luminance of the raised fold fell from 0.294 to 0.212. The lower fold fell from 0.184 to 0.161. Their source medians were 0.341 and 0.400. The sampled interiors excluded near-white paper. [Polygon recipe](regions/action-skirt-paint-polygons.json) · [Measurement report](action-skirt-midtone-measurements.json)
+
+Two new edits asked for medium blue bases across the existing folds, with and without the same source finish crop. Both raised the central plane to about 0.40, above the source's 0.341. On the lower fold the words-only edit reached 0.404 and the crop edit 0.349. The crop-assisted result scored 82 and 83 for style. The words-only edit scored 79 and 81. The starting cover scored 84 and 86 in the same reviews. Reviewers saw smoother blends and weaker transitions from navy to cyan. The shortlist remains at 81.3 with zero of ten at 100. The ledger holds 729 complete covers and 1,284 blind rechecks. [Exact prompts](action-skirt-midtone-experiments.json) · [Blind comparisons](action-skirt-midtone-paired.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

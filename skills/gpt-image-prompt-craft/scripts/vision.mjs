@@ -85,6 +85,29 @@ export async function detectEdgeBands(file) {
   return bands;
 }
 
+function validatePolygon(polygon, label) {
+  if (!Array.isArray(polygon) || polygon.length < 3 || !polygon.every((point) =>
+      Array.isArray(point) && point.length === 2 && point.every((n) => Number.isFinite(n) && n >= 0 && n <= 1))) {
+    throw new Error(label + ' needs at least three normalized [x,y] points.');
+  }
+  const doubledArea = polygon.reduce((sum, [x, y], index) => {
+    const [nextX, nextY] = polygon[(index + 1) % polygon.length];
+    return sum + x * nextY - y * nextX;
+  }, 0);
+  if (Math.abs(doubledArea) <= Number.EPSILON) throw new Error(label + ' needs a nonzero interior.');
+}
+
+function polygonMark(polygon, width, height) {
+  const points = polygon.map(([x, y]) => (x * width).toFixed(2) + ',' + (y * height).toFixed(2)).join(' ');
+  return '<polygon fill="#fff" points="' + points + '"/>';
+}
+
+function coverageSurface(width, height, shapes) {
+  const vector = '<svg xmlns="http://www.w3.org/2000/svg" width="' + width + '" height="' + height + '">' +
+    '<rect width="100%" height="100%" fill="#000"/>' + shapes + '</svg>';
+  return sharp(Buffer.from(vector), { limitInputPixels }).removeAlpha();
+}
+
 export async function createEditMask(target, regions = [], output, { polygons = [], guide = false } = {}) {
   if (!regions.length && !polygons.length) throw new Error('Give at least one edit region or polygon for the mask.');
   const targetPath = await realpath(target);
@@ -99,21 +122,10 @@ export async function createEditMask(target, regions = [], output, { polygons = 
     return '<rect x="' + left + '" y="' + top + '" width="' + boxWidth + '" height="' + boxHeight + '" fill="#fff"/>';
   });
   const shapes = polygons.map((polygon) => {
-    if (!Array.isArray(polygon) || polygon.length < 3 || !polygon.every((point) =>
-      Array.isArray(point) && point.length === 2 && point.every((n) => Number.isFinite(n) && n >= 0 && n <= 1))) {
-      throw new Error('An edit polygon needs at least three normalized [x,y] points.');
-    }
-    const doubledArea = polygon.reduce((sum, [x, y], index) => {
-      const [nextX, nextY] = polygon[(index + 1) % polygon.length];
-      return sum + x * nextY - y * nextX;
-    }, 0);
-    if (Math.abs(doubledArea) <= Number.EPSILON) throw new Error('An edit polygon needs a nonzero interior.');
-    const points = polygon.map(([x, y]) => (x * width).toFixed(2) + ',' + (y * height).toFixed(2)).join(' ');
-    return '<polygon fill="#fff" points="' + points + '"/>';
+    validatePolygon(polygon, 'An edit polygon');
+    return polygonMark(polygon, width, height);
   });
-  const vector = '<svg xmlns="http://www.w3.org/2000/svg" width="' + width + '" height="' + height + '">' +
-    '<rect width="100%" height="100%" fill="#000"/>' + rectangles.join('') + shapes.join('') + '</svg>';
-  const coverage = sharp(Buffer.from(vector), { limitInputPixels }).removeAlpha();
+  const coverage = coverageSurface(width, height, rectangles.join('') + shapes.join(''));
   let png;
   if (guide) {
     png = await coverage.png().toBuffer();
@@ -146,23 +158,25 @@ export async function inspect(file, region) {
   return inspectSource(file, await rawImage(file), region);
 }
 
-async function inspectSource(file, source, region) {
+async function inspectSource(file, source, region, polygon) {
   const box = region ? pixelBox(region, source.width, source.height) : null;
   let view = sharp(source.data, { raw: source });
   if (box) view = view.extract(box);
   const { data, info } = await view.resize({ width: 640, height: 640, fit: 'inside' }).raw().toBuffer({ resolveWithObject: true });
   const { width, height, channels } = info;
-  const count = width * height;
-  const luma = new Float32Array(count);
+  const included = polygon ?
+    await coverageSurface(width, height, polygonMark(polygon, width, height)).extractChannel(0).threshold(128).raw().toBuffer() : null;
+  const luma = new Float32Array(width * height);
   const histogram = new Uint32Array(256);
   const grid = zeroGrid();
   const gridCounts = zeroGrid();
   const bins = new Map();
-  let total = 0;
+  let total = 0, count = 0;
   let dark = 0, middle = 0, bright = 0, paper = 0, saturated = 0, satTotal = 0, blueMinusRed = 0;
   for (let y = 0; y < height; y++) {
     for (let x = 0; x < width; x++) {
       const index = y * width + x;
+      if (included && !included[index]) continue;
       const rgb = Array.from(data.subarray(index * channels, index * channels + 3));
       const [red, green, blue] = rgb;
       const max = Math.max(...rgb);
@@ -170,6 +184,7 @@ async function inspectSource(file, source, region) {
       const saturation = max ? (max - min) / max : 0;
       const value = (.2126 * red + .7152 * green + .0722 * blue) / 255;
       luma[index] = value;
+      count++;
       total += value;
       histogram[Math.round(value * 255)] += 1;
       satTotal += saturation;
@@ -192,6 +207,7 @@ async function inspectSource(file, source, region) {
       bins.set(code, bin);
     }
   }
+  if (!count) throw new Error('The sampling polygon must cover at least one pixel in its crop.');
   function quantile(q) {
     const target = Math.ceil(q * count);
     let found = 0;
@@ -207,10 +223,12 @@ async function inspectSource(file, source, region) {
   for (let y = 0; y < height; y++) {
     for (let x = 0; x < width; x++) {
       const index = y * width + x;
+      if (included && !included[index]) continue;
       const neighbors = [];
       if (x + 1 < width) neighbors.push(index + 1);
       if (y + 1 < height) neighbors.push(index + width);
       for (const next of neighbors) {
+        if (included && !included[next]) continue;
         edges += 1;
         const delta = Math.abs(luma[next] - luma[index]);
         if (delta > .1) strong += 1;
@@ -222,7 +240,7 @@ async function inspectSource(file, source, region) {
     file,
     source: { width: source.width, height: source.height },
     region: region ?? [0, 0, 1, 1],
-    sample: { width, height },
+    sample: { width, height, ...(polygon ? { pixels: count, edgePairs: edges } : {}) },
     measures: {
       meanLuma: pct(total, count),
       p10: quantile(.1),
@@ -318,6 +336,13 @@ function matchedRegions(spec, candidateCount) {
       !region.candidates.every(validBox)) {
       throw new Error('For blind review, use candidates instead of candidate and supply one normalized box per input candidate.');
     }
+    if (region.candidatePolygon !== undefined || region.referencePolygon !== undefined) {
+      if (region.candidates !== undefined || region.candidatePolygon === undefined || region.referencePolygon === undefined) {
+        throw new Error('Supply both referencePolygon and candidatePolygon with a single candidate box.');
+      }
+      validatePolygon(region.referencePolygon, 'A reference polygon');
+      validatePolygon(region.candidatePolygon, 'A candidate polygon');
+    }
     labels.add(label);
   }
   return regions;
@@ -328,11 +353,16 @@ export async function compareRegions(candidate, reference, spec, sheet) {
   const [candidateSource, referenceSource] = await Promise.all([rawImage(candidate), rawImage(reference)]);
   const pairs = [];
   for (const region of regions) {
-    const candidateReport = await inspectSource(candidate, candidateSource, region.candidate);
-    const referenceReport = await inspectSource(reference, referenceSource, region.reference);
+    const candidateReport = await inspectSource(candidate, candidateSource, region.candidate, region.candidatePolygon);
+    const referenceReport = await inspectSource(reference, referenceSource, region.reference, region.referencePolygon);
     const { features, hints } = compareMeasurements(candidateReport, [referenceReport]);
     pairs.push({
       label: region.label.trim(), candidate: region.candidate, reference: region.reference, features, hints,
+      ...(region.candidatePolygon ? {
+        candidatePolygon: region.candidatePolygon,
+        referencePolygon: region.referencePolygon,
+        samples: { candidate: candidateReport.sample, reference: referenceReport.sample },
+      } : {}),
     });
   }
   if (sheet) {

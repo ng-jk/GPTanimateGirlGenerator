@@ -64,6 +64,8 @@ Name the defect, the smallest area that demonstrates it, and which decision caus
 
 `probe` and `verify` sample oriented images in sRGB at 640 pixels on the long side. Alpha is viewed over white. Values are approximate displayed-image luma. Dark and midtone cutoffs are 0.15 and 0.75. Near-white tests both luma and chroma, and edge counts use adjacent samples. The 6×6 map visualizes position-wise brightness differences against the median across supplied references. Use `--region` for the candidate and repeat `--ref-region` once per reference when the matching detail lies elsewhere in the frame. These are diagnostics and cannot certify a style score.
 
+### Measure matched regions
+
 Use `regions` to repeat up to four named detail comparisons in one run. Give each pair separate normalized `[left, top, width, height]` boxes so the crops show comparable forms or materials. The optional sheet places the source on the left and the render on the right. Read shifts in luma, saturation and edge counts alongside the actual paint. A higher edge count can come from finer drawing, new ornament, or a crop whose margins cut through another detail.
 
 ```shell
@@ -71,6 +73,8 @@ node scripts/craft.mjs regions render.png reference.png examples/matched-regions
 ```
 
 Replace the boxes in the [matched region example](../examples/matched-regions.json) before using it. Reuse a candidate box across revisions only while the underlying drawing remains registered.
+
+For a curved or angled material, add both `referencePolygon` and `candidatePolygon` to the detail pair. Each is a list of at least three normalized `[x, y]` points within its own crop. The points `[[0.12,0.18],[0.81,0.24],[0.66,0.75],[0.29,0.88]]` trace a slanted panel. Inset the points from the material boundary to keep paper and neighboring shapes out of the sample. The report shows the selected pixel and edge counts. The contact sheet and blind pack keep the full rectangular crops so the reviewer can see the surrounding art.
 
 For a paint edit that changes warm rose to a cooler blue while keeping the geometry in place, inspect `meanBlueMinusRed` alongside luma. It averages the blue channel minus the red channel on a scale from −1 to 1. A positive value means more blue than red on average in that crop. Pale neutral areas dilute the reading. Compare the same material plane at a similar scale and confirm the shape of the reflection visually.
 
