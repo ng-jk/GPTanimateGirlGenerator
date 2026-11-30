@@ -891,6 +891,12 @@ Three Action edits used the same prompt for broader navy locks and shorter magen
 
 The full-detail edit scored 87 and 80 for style, compared with 80 and 73 for the outgoing cover in its two comparisons. Its finish scored 93 and 92. Both reviewers saw broader tapered locks with irregular brush marks, while the other edits produced smoother, more repeated highlight bands. The sampled edit scored 81 and 82. The words-only edit scored 80 and 75. The full-detail edit enters at its lower style score of 80. Its crown highlights are still broader than the source's in places, and the skirt remains darker and more expansive. The ten-cover average rises to 81.3. The ledger now holds 724 complete covers and 1,273 blind rechecks. [Blind comparisons](action-hair-grouping-paired.json) · [Current selection](reviews.json)
 
+## Narrowing Action's skirt and repainting the existing folds
+
+Two edits shortened and raised the left skirt tip using the same finish crop. One added a transparent proof of the desired cloth footprint and white pocket above the boot. The near-white share in the left pocket rose from 7.55% on the starting cover to 90.25% with the crop and 64.72% with the proof. The source measured 36.75% in that window. Both edits exposed too much paper there. In both blind comparisons the reviewers preferred the starting cover's separate angular folds over the newer rounded panels. The crop scored 78 and 79 for style, the proof scored 78 and 80, and the starting cover scored 84 and 85. One crop review also flagged a new tab below the hem. [Exact prompts and proof recipe](action-skirt-turn-experiments.json) · [Frame and local measurements](action-skirt-turn-measurements.json)
+
+A separate paint-only edit kept the existing hem and added shorter cyan and lilac marks. It beat the starting cover 83 to 80 in one matched review and tied it at 84 in the other. Its finish scores were 96 and 94. The median luminance of the painted right-turn region moved from 0.349 to 0.322, farther from the source's 0.428. Both reviewers still saw a dark lower skirt. All three renders held the exact target dimensions. The shortlist stays at 81.3 for style, and the ledger now holds 727 complete covers and 1,280 blind rechecks. [Blind comparisons](action-skirt-turn-paired.json) · [Current selection](reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

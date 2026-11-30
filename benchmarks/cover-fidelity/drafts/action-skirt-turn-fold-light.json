@@ -1,0 +1,45 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Lift the midtones on the existing skirt folds and break up the violet reflection.",
+  "focal": "The original angular layers remain legible under separate strokes of reflected light.",
+  "decisions": {
+    "moment": "Hold the existing original adult character and pose.",
+    "values": "Keep the painted planes and background separable.",
+    "light": "Use localized muted reflected light at existing bends.",
+    "space": "Use the existing cover geometry and target only the named folds.",
+    "color": "Keep the prior limited palette with locally adjusted folding color.",
+    "material": "Use broad and opaque paint at contact with restrained transition.",
+    "finish": "Keep the complete original printed cover and exact crop."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/action-hair-grouping-full.png",
+      "use": "Use this entire original cover for the character, layout, hair, costume details and all editorial ink."
+    },
+    {
+      "id": "detail",
+      "role": "finish",
+      "file": "../reference-inputs/action-fold-pass-finish-reference.png",
+      "use": "Use the crop for the curve of the blue cloth, the depth of the teal and navy planes, and the localized lavender light. Use the original cover for garment design, adult figure, editorial marks and exact composition."
+    }
+  ],
+  "change": [
+    "Keep the exact inked edges, tip, shape and width of all existing skirt folds. Repaint only the light inside those existing planes. Lift the muted blue-gray midtone directly inside the broad raised central fold. Let a short irregular cyan-gray brush patch follow that turn next to the unchanged charcoal crease. It should occupy at most one third of the width of that existing panel. Fade the remainder gently into the existing deep blue.",
+    "On the separate lower panel, break the long purple reflection into two short uneven muted lilac steps with navy between. Add one little slate-blue light at the rim of the tucked lining. Keep the current red facing and preserve all boundaries between layers. Avoid a continuous glow or stripe across the skirt."
+  ],
+  "preserve": [
+    "Keep the same adult face, freshly grouped navy and magenta locks, both reaching arms, entire upper jacket, chest, waist, both legs, boot and original editorial lettering. Preserve the pose and existing chain routes. Use clean white paper, the original crop and full 106:183 trim. Return the whole cover."
+  ],
+  "exclude": [
+    "new fabric or hardware",
+    "new outline shapes",
+    "added lettering",
+    "borders"
+  ]
+}

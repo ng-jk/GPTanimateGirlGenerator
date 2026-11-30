@@ -1,0 +1,52 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Narrow the existing lower skirt and paint its front turn in clearer cyan, cobalt and lavender planes.",
+  "focal": "The windward hem lifts and bends over a muted blue lining.",
+  "decisions": {
+    "moment": "Hold the existing original adult character and pose.",
+    "values": "Keep the painted planes and background separable.",
+    "light": "Use localized muted reflected light at existing bends.",
+    "space": "Use the existing cover geometry and target only the named folds.",
+    "color": "Keep the prior limited palette with locally adjusted folding color.",
+    "material": "Use broad and opaque paint at contact with restrained transition.",
+    "finish": "Keep the complete original printed cover and exact crop."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/action-hair-grouping-full.png",
+      "use": "Use this entire original cover for the character, layout, hair, costume details and all editorial ink."
+    },
+    {
+      "id": "detail",
+      "role": "finish",
+      "file": "../reference-inputs/action-fold-pass-finish-reference.png",
+      "use": "Use the crop for the curve of the blue cloth, the depth of the teal and navy planes, and the localized lavender light. Use the original cover for garment design, adult figure, editorial marks and exact composition."
+    },
+    {
+      "id": "shape",
+      "role": "layout",
+      "file": "../reference-inputs/action-skirt-turn-proof.png",
+      "use": "This flat transparent proof gives only the intended footprint of the outer skirt and lining. The small white shape marks a pocket where the old skirt is removed. Keep existing chain and boot details if they intersect anywhere. Use the full cover for their positions and the cloth crop for painted light."
+    }
+  ],
+  "change": [
+    "Rebuild just the lower skirt attached to the existing red waistband. Bring its leftmost swept tip from about 14 percent to about 25 percent of the page width, and raise the tip toward three quarters down the page. Let the top ridge approach horizontally before turning into the short angled tip. Replace the removed left cloth with the original white paper. Keep the original silver chain unobstructed and reveal a small white pocket above and to the right of the existing bent boot.",
+    "Keep the right waist, red facing and small round gold fastener. Follow the panel from the waist to a lower hem that curves back toward the red facing. Show a narrow wedge of pale blue-gray lining underneath the inner left turn. Paint two broad raised blue planes and a charcoal-navy crease. Let broken light shift from strong cobalt to subdued cyan on the forward fold, with one small lavender reflection and a brief warm pale light on the lifted edge. Preserve the exact existing thigh and returning boot."
+  ],
+  "preserve": [
+    "Keep the same adult face, freshly grouped navy and magenta locks, both reaching arms, entire upper jacket, chest, waist, both legs, boot and original editorial lettering. Preserve the pose and existing chain routes. Use clean white paper, the original crop and full 106:183 trim. Return the whole cover."
+  ],
+  "exclude": [
+    "new bands of fabric",
+    "new chain links",
+    "added lettering",
+    "outlines resembling guide marks",
+    "borders"
+  ]
+}

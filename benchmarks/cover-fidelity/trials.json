@@ -33322,6 +33322,144 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Reshape the outer hair into shorter, pointed tufts and interrupt the continuous crown sheen with dry-edged strokes."
+    },
+    {
+      "candidate": "action-skirt-turn-crop.png",
+      "sha256": "15158aacb164cd67ff563e4e8a114d1ee51a3b1fdb4d697c93bde9abdd37f633",
+      "origin": "generated-retouch",
+      "variant": "skirt turn, crop",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, action skirt a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The outstretched arm and diagonal chains frame a similar silhouette, though the boot sits farther left."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "Electric cobalt and bright cyan overpower the source’s muted teal and slate."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The skirt resolves into one long billow with fewer visible fold edges."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "The smooth violet streak and sharp hardware glints give the cloth a glossier finish."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The oversized serif title, Japanese masthead, and red volume badge preserve the hierarchy."
+        }
+      },
+      "quality": {
+        "score": 88,
+        "evidence": "Blind visual assessment of illustration finish in the full cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Break the bright skirt streak into narrow, irregular teal and violet highlights that follow two distinct folds."
+    },
+    {
+      "candidate": "action-skirt-turn-proof.png",
+      "sha256": "ea5c885ed2e528464ae3b2ac55bfc39aab7082a8049cb4d58c6856fbb3a7254b",
+      "origin": "generated-retouch",
+      "variant": "skirt turn, proof",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, action skirt a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The raised face, extended arm, chain diagonals, and bottom imprint follow the same cover arrangement."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The teal is close in hue, but it covers a wider area with fewer slate-blue transitions."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The lower skirt reads as a single rounded panel with little interior fold definition."
+        },
+        "material": {
+          "score": 12,
+          "evidence": "The broad cyan-to-navy blend and blurry lavender patch flatten the cloth surface."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The black serif title and red Japanese lettering carry the same strong top hierarchy."
+        }
+      },
+      "quality": {
+        "score": 85,
+        "evidence": "Blind visual assessment of illustration finish in the full cover."
+      },
+      "type": {
+        "score": 95,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Divide the rounded lower skirt into two overlapping planes with an inked fold edge and a narrow, broken highlight."
+    },
+    {
+      "candidate": "action-skirt-turn-fold-light.png",
+      "sha256": "398fd5f51556b676a9329c83684626e88d8025190a2c00e63aad9f61a8ce4bc9",
+      "origin": "generated-retouch",
+      "variant": "skirt turn, fold-light",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, action fold light a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The face overlaps the masthead and the arm reaches off the left edge, while the skirt fills more of the lower-left cover."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Cyan is stronger at the hip, while the lower skirt stays darker and cooler than the source."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The skirt seams read clearly, but the rounded hem has fewer angular breaks than the source."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "Short turquoise streaks add brush texture at the hip, while the broad lower panels remain smooth."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The serif masthead, Japanese title and volume badge retain the source hierarchy, with a slightly lower publisher mark."
+        }
+      },
+      "quality": {
+        "score": 96,
+        "evidence": "Blind visual assessment of illustration finish in the full cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Add a broken pink reflection along the lower fold beside the red trim, following the source’s curved highlight."
     }
   ],
   "crossChecks": [
@@ -49537,6 +49675,83 @@
         "type": 95
       },
       "note": "Merge the thin blue and magenta strands into fewer broad locks with quieter, broken highlights."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "action-skirt-a",
+      "scores": {
+        "style": 84,
+        "quality": 90,
+        "type": 96
+      },
+      "note": "Lift the skirt’s midtones with short blue-gray strokes along the central fold and a broken violet accent near the lower hem."
+    },
+    {
+      "candidate": "action-skirt-turn-proof.png",
+      "reference": "ref-08",
+      "group": "action-skirt-b",
+      "scores": {
+        "style": 80,
+        "quality": 92,
+        "type": 98
+      },
+      "note": "Redraw the left skirt hem as two overlapping angular folds with a visible turnback."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "action-skirt-b",
+      "scores": {
+        "style": 85,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Break the skirt’s long violet reflections into shorter strokes that follow each folded panel."
+    },
+    {
+      "candidate": "action-skirt-turn-crop.png",
+      "reference": "ref-08",
+      "group": "action-skirt-b",
+      "scores": {
+        "style": 79,
+        "quality": 93,
+        "type": 98
+      },
+      "note": "Repaint the bright skirt stripe as shorter, muted teal and violet reflections along the folds."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "action-fold-light-a",
+      "scores": {
+        "style": 80,
+        "quality": 96,
+        "type": 98
+      },
+      "note": "Break up the skirt’s long purple highlights into shorter cyan and pink strokes that follow the individual folds."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "action-fold-light-b",
+      "scores": {
+        "style": 84,
+        "quality": 93,
+        "type": 98
+      },
+      "note": "Break the long violet skirt ribbons into tapered strokes and sharpen the edges of the teal fold planes."
+    },
+    {
+      "candidate": "action-skirt-turn-fold-light.png",
+      "reference": "ref-08",
+      "group": "action-fold-light-b",
+      "scores": {
+        "style": 84,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Lift the large skirt plane near the red trim to turquoise and add a narrow pink reflection along its curved fold."
     }
   ]
 }
