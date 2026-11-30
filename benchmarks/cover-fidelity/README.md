@@ -1233,6 +1233,12 @@ Both edits used the same selected cover and two matching cloth crops. One added 
 
 Both renders held the source aspect ratio within 0.13%. They changed 4.10% and 4.16% of sampled pixels outside the hip window, respectively. In the sample just behind the cuff, both edits increased the blue cast, taking it farther from the source's muted teal. The ten-cover mean stays at 81.7, with zero covers at 100. The ledger holds 844 renders and 1,707 blind rechecks. [Frame, paint and drift measurements](profile-layered-hip-midtone-measurements.json) · [Selected reviews](reviews.json)
 
+## Comparing detailed crops and coarse color samples on Steel Warden
+
+Both GPT Image edits used the selected cover and the same prompt to refine the lower gold bracket, enamel and cloth. One reference board retained the detail of two source crops. The other reduced each tile to 14 × 14 color samples before enlarging it. The detail-board edit scored 70, 67 and 72 for style. The sampled-board edit scored 74, 70 and 74. The current cover scored 79, 79 and 81. Reviewers preferred the current cover's substantial gold bracket, cool inset and internal seams. The two new renders reduced the bracket to a narrow rim, and their finish scores ranged from 86 to 90. [Exact prompts and board recipes](warden-lower-value-plan-experiments.json) · [Blind comparisons](warden-lower-value-plan-paired.json)
+
+Both edits stayed within 0.07% of the source aspect ratio. The sampled board changed 2.12% of pixels outside the intended region, compared with 3.92% for the detail board. The gold and blue junction shifted farther from the source's warm-cool balance in both edits. The ten-cover style average remains 81.7, with zero covers at 100. The ledger holds 846 renders and 1,717 blind rechecks. [Frame, paint and drift measurements](warden-lower-value-plan-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

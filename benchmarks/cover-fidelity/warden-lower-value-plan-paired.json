@@ -1,0 +1,723 @@
+{
+  "anchor": "warden-matched-ink-and-materials-with-board.png",
+  "references": [
+    "ref-19"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, warden-lower-value-plan a",
+    "independent blind visual reviewer, warden-lower-value-plan b",
+    "independent blind visual reviewer, warden-lower-value-plan c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "warden-composition-rebuild-words.png",
+      "reviewed": 3,
+      "wins": 1,
+      "ties": 1,
+      "losses": 1,
+      "style": {
+        "minimum": 76,
+        "median": 80,
+        "maximum": 81
+      },
+      "pairedStyleDifference": {
+        "minimum": -3,
+        "median": 0,
+        "maximum": 1
+      },
+      "quality": {
+        "minimum": 92,
+        "median": 94,
+        "maximum": 94
+      },
+      "type": {
+        "minimum": 96,
+        "median": 96,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, warden-lower-value-plan a",
+          "anchorStyle": 79,
+          "style": 76,
+          "quality": 92,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, warden-lower-value-plan b",
+          "anchorStyle": 79,
+          "style": 80,
+          "quality": 94,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, warden-lower-value-plan c",
+          "anchorStyle": 81,
+          "style": 81,
+          "quality": 94,
+          "type": 97
+        }
+      ]
+    },
+    {
+      "candidate": "warden-lower-value-plan-sampled.png",
+      "reviewed": 3,
+      "wins": 0,
+      "ties": 0,
+      "losses": 3,
+      "style": {
+        "minimum": 70,
+        "median": 74,
+        "maximum": 74
+      },
+      "pairedStyleDifference": {
+        "minimum": -9,
+        "median": -7,
+        "maximum": -5
+      },
+      "quality": {
+        "minimum": 88,
+        "median": 89,
+        "maximum": 90
+      },
+      "type": {
+        "minimum": 95,
+        "median": 96,
+        "maximum": 96
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, warden-lower-value-plan a",
+          "anchorStyle": 79,
+          "style": 74,
+          "quality": 90,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, warden-lower-value-plan b",
+          "anchorStyle": 79,
+          "style": 70,
+          "quality": 88,
+          "type": 95
+        },
+        {
+          "reviewer": "independent blind visual reviewer, warden-lower-value-plan c",
+          "anchorStyle": 81,
+          "style": 74,
+          "quality": 89,
+          "type": 96
+        }
+      ]
+    },
+    {
+      "candidate": "warden-lower-value-plan-detail.png",
+      "reviewed": 3,
+      "wins": 0,
+      "ties": 0,
+      "losses": 3,
+      "style": {
+        "minimum": 67,
+        "median": 70,
+        "maximum": 72
+      },
+      "pairedStyleDifference": {
+        "minimum": -12,
+        "median": -9,
+        "maximum": -9
+      },
+      "quality": {
+        "minimum": 86,
+        "median": 87,
+        "maximum": 88
+      },
+      "type": {
+        "minimum": 95,
+        "median": 96,
+        "maximum": 96
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, warden-lower-value-plan a",
+          "anchorStyle": 79,
+          "style": 70,
+          "quality": 88,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, warden-lower-value-plan b",
+          "anchorStyle": 79,
+          "style": 67,
+          "quality": 86,
+          "type": 95
+        },
+        {
+          "reviewer": "independent blind visual reviewer, warden-lower-value-plan c",
+          "anchorStyle": 81,
+          "style": 72,
+          "quality": 87,
+          "type": 96
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "a": [
+      {
+        "candidate": "warden-composition-rebuild-words.png",
+        "sha256": "fe9799c3a80cf040d2cb2015ee59d3a7b58bb413cfa248864ab7160f0385eb37",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden whole illustration redraw, words",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, warden-lower-value-plan a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The sword sweep and full lower crop echo the source. The large forward guard takes weight from the face."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "Lavender and indigo dominate the lower half, with less cyan and yellow than the source."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "Fine, regular contours make the plate and cloth folds look tidier than the source's ink."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Broken metal highlights and broad folds come close, with unusually even bevel reflections."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The large serif masthead, Japanese line, credit stack and volume roundel establish a similar hierarchy."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Reduce the foreground guard so the face becomes the first read above the crossing blades."
+      },
+      {
+        "candidate": "warden-lower-value-plan-sampled.png",
+        "sha256": "a246688df79f8abca3d8428dfdc5b05791d69fbf40ca4a67f602baa21e80f23b",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden lower armor and cloth values, sampled",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, warden-lower-value-plan a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The face and crossing blades create the expected diagonal. The lower-right white wedge opens the silhouette."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The cool uniform and armor carry the palette, with gold reduced to narrow accents."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "Hair and lashes have clear ink definition, while the plate edge and seams are uniformly thin."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "A single broad shadow and fine parallel texture make the waist plate look evenly machined."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The masthead and lower-left print furniture strongly recall the source hierarchy."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the waist plate's broad shadow into a few irregular cool facets and vary the outer ink weight at the corners."
+      },
+      {
+        "candidate": "warden-matched-ink-and-materials-with-board.png",
+        "sha256": "9e7e7a31c73530e656258f28d5e4db47711f8f244e5f81c84ec2278345f251f8",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden eye contours and adjacent material reflections, with-board",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, warden-lower-value-plan a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The curved blade and broad gold bracket hold the lower diagonal together. A visible white wedge still lightens the right edge."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The brighter cyan plate and substantial yellow-gold areas come closest to the source's warm and cool balance."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The angular plate contours and stronger fold accents approach the source's ink, with smoother outer edges."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Streaked gold and localized blue facets bring variation to the armor, though some bevels stay evenly polished."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The Japanese heading, giant serif title, stacked credits and roundel read in the expected order."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add short, variable-weight interior ink strokes at the plate corners and its junction with the surrounding fabric."
+      },
+      {
+        "candidate": "warden-lower-value-plan-detail.png",
+        "sha256": "0d33827a858ad7ed5eec936d2f83188fcf607ace6b77898ebe228306cd6b57f9",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden lower armor and cloth values, detail",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, warden-lower-value-plan a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The upper pose reads clearly. The broad plain plate and open lower-right corner simplify the source's layered silhouette."
+          },
+          "values": {
+            "score": 13,
+            "evidence": "The plate and cloth stay largely periwinkle and navy, with sparse cyan and gold below the blade."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The face retains crisp ink, but the waist plate has few interior drawing marks and thin, regular edges."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "One hard shadow division and uniform fine texture dominate the smooth armor surface."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The overscale serif and compact credit and volume stack clearly signal the same cover type."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add a cyan reflected-light strip and a broken white highlight along the lower plate edge to give the armor a more articulated paint surface."
+      }
+    ],
+    "b": [
+      {
+        "candidate": "warden-lower-value-plan-sampled.png",
+        "sha256": "a246688df79f8abca3d8428dfdc5b05791d69fbf40ca4a67f602baa21e80f23b",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden lower armor and cloth values, sampled",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, warden-lower-value-plan b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The sword arc, forward lean, and head overlap read well, but the lower-right silhouette opens into white."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The pink, navy, crimson, and cyan relationships match, with softer midtones and a narrower gold accent."
+          },
+          "drawing": {
+            "score": 12,
+            "evidence": "The eyes and bangs have convincing definition, while the armor edges use more uniform contours."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "The sword has directional reflections, but the thigh plate reads as two broad, even value fields."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The large serif, bilingual title, credit block, and volume seal establish a clear hierarchy. The serif has a soft sheen."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the thigh plate's broad light field into two angular reflections and reinforce the principal seam with dark tapered ink."
+      },
+      {
+        "candidate": "warden-composition-rebuild-words.png",
+        "sha256": "fe9799c3a80cf040d2cb2015ee59d3a7b58bb413cfa248864ab7160f0385eb37",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden whole illustration redraw, words",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, warden-lower-value-plan b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The large foreshortened grip, crossing blades, and filled lower crop come closest to the source's page pressure."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Bright steel and fabric accents set off the dark navy, though cool lavender dominates the bottom."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The eye, grip, and layered armor have sharper articulation, with smoother contours than the source."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Gold, steel, and cloth have distinct directional highlights. The thigh plate's long white reflections are more continuous."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The layered display title, compact credits, and volume seal read clearly, with a subtle sheen across the oversized letters."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Interrupt the thigh plate's long white reflection with a short angular shadow and a darker tapered contour at the bevel."
+      },
+      {
+        "candidate": "warden-matched-ink-and-materials-with-board.png",
+        "sha256": "9e7e7a31c73530e656258f28d5e4db47711f8f244e5f81c84ec2278345f251f8",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden eye contours and adjacent material reflections, with-board",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, warden-lower-value-plan b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The gold frame gives the lower armor more weight, while the lower-right exterior still leaves an open wedge."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The stronger gold and icy blue restore the source's warm-cool contrast in the lower half."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The internal plate break adds structure, but the trim and long edges remain comparatively even."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The gold has directional streaks and sharp gleams. The silver plate has useful angular planes, with a softer central transition."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized serif and small volume and credit details read as a printed cover, with more letter sheen than the source."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Sharpen the plate's internal break into a short dark tapered seam and end it at a crisp white bevel highlight."
+      },
+      {
+        "candidate": "warden-lower-value-plan-detail.png",
+        "sha256": "0d33827a858ad7ed5eec936d2f83188fcf607ace6b77898ebe228306cd6b57f9",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden lower armor and cloth values, detail",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, warden-lower-value-plan b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 14,
+            "evidence": "The main figure and sword overlap are legible, while the lower silhouette is simple and surrounded by more white."
+          },
+          "values": {
+            "score": 13,
+            "evidence": "Cool blues and navy carry the lower cover, leaving the warm accent narrower and the plate more uniform."
+          },
+          "drawing": {
+            "score": 12,
+            "evidence": "The upper figure has fine articulation, but the large plate has little internal linework beyond the gem."
+          },
+          "material": {
+            "score": 11,
+            "evidence": "Two large plate facets and a thin edge gleam give the metal a smooth, low-detail finish."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title and stacked publishing marks hold the hierarchy, while the soft serif sheen weakens the flat printed effect."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Widen the gold shoulder of the thigh plate and add a compact hard-edged specular patch where it turns under the sword."
+      }
+    ],
+    "c": [
+      {
+        "candidate": "warden-lower-value-plan-detail.png",
+        "sha256": "0d33827a858ad7ed5eec936d2f83188fcf607ace6b77898ebe228306cd6b57f9",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden lower armor and cloth values, detail",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, warden-lower-value-plan c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The diagonal blade and forward thrust echo the source. The broad hip plate leaves a large white wedge at lower right."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "Pink, navy and ice blue align, with muted yellow and broad violet midtones."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "Even contours and dense hair strands soften the source’s selective dark accents."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "The hip plate has a broad blue face and slim gold rim. The source uses sharper color changes and more inked breaks."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif masthead, Japanese credits and volume roundel establish the source’s hierarchy."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Divide the hip plate into two or three separately outlined planes and carry a warm gold reflection across one."
+      },
+      {
+        "candidate": "warden-matched-ink-and-materials-with-board.png",
+        "sha256": "9e7e7a31c73530e656258f28d5e4db47711f8f244e5f81c84ec2278345f251f8",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden eye contours and adjacent material reflections, with-board",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, warden-lower-value-plan c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The blade and forward thrust are close, and the gold hip bracket adds mass beneath the crossing."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Yellow-gold, near-white steel and saturated cyan are close to the source’s local contrast."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The armor seam adds a structural contour. The hair and face use finer, more regular marks."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Bright gold streaks and cool blue facets distinguish the materials. Transitions across the large faces remain soft."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The layered masthead, compact credits and roundel read as a printed series cover."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add a tapering dark line where the gold bracket meets the blue plate, with a short dark break around the inset."
+      },
+      {
+        "candidate": "warden-composition-rebuild-words.png",
+        "sha256": "fe9799c3a80cf040d2cb2015ee59d3a7b58bb413cfa248864ab7160f0385eb37",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden whole illustration redraw, words",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, warden-lower-value-plan c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The full lower silhouette and steep blade crossing echo the source. The thrusting forearm and guard take up more space."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Bright white facets and warm gold approach the source’s contrast, with deep violet dominating the lower half."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Firm cloth ridges and a dark armor edge give structural lines more weight. The hair stays densely detailed."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Broad metallic flashes and fabric folds read clearly, with a more polished and faceted finish."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The figure overlaps the large type and leaves the credits and volume roundel legible."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Reduce the foreground forearm and sword guard to give the face and chest more of the cover."
+      },
+      {
+        "candidate": "warden-lower-value-plan-sampled.png",
+        "sha256": "a246688df79f8abca3d8428dfdc5b05791d69fbf40ca4a67f602baa21e80f23b",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden lower armor and cloth values, sampled",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, warden-lower-value-plan c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The blade and forward thrust are close, and the pendant fills part of the gap beside the hip plate."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Cyan and red restore saturation. The plate and skirt remain largely cool midtones."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The pendant adds a strong local contour. The plate edge and hair keep a fine, regular line weight."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Broad blue planes have a smooth sheen and a narrow gold rim."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The masthead, bylines, number and imprint follow the source’s print hierarchy."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Widen the gold rim into a reflective bracket with a bright yellow highlight and an inked join."
+      }
+    ]
+  }
+}

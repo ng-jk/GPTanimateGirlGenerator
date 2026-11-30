@@ -38842,6 +38842,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Feather the lower edge of the angular hip highlight into the neighboring teal so it reads as a fold."
+    },
+    {
+      "candidate": "warden-lower-value-plan-sampled.png",
+      "sha256": "a246688df79f8abca3d8428dfdc5b05791d69fbf40ca4a67f602baa21e80f23b",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden lower armor and cloth values, sampled",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, warden-lower-value-plan a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The face and crossing blades create the expected diagonal. The lower-right white wedge opens the silhouette."
+        },
+        "values": {
+          "score": 14,
+          "evidence": "The cool uniform and armor carry the palette, with gold reduced to narrow accents."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "Hair and lashes have clear ink definition, while the plate edge and seams are uniformly thin."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "A single broad shadow and fine parallel texture make the waist plate look evenly machined."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The masthead and lower-left print furniture strongly recall the source hierarchy."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Break the waist plate's broad shadow into a few irregular cool facets and vary the outer ink weight at the corners."
+    },
+    {
+      "candidate": "warden-lower-value-plan-detail.png",
+      "sha256": "0d33827a858ad7ed5eec936d2f83188fcf607ace6b77898ebe228306cd6b57f9",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden lower armor and cloth values, detail",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, warden-lower-value-plan a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 15,
+          "evidence": "The upper pose reads clearly. The broad plain plate and open lower-right corner simplify the source's layered silhouette."
+        },
+        "values": {
+          "score": 13,
+          "evidence": "The plate and cloth stay largely periwinkle and navy, with sparse cyan and gold below the blade."
+        },
+        "drawing": {
+          "score": 13,
+          "evidence": "The face retains crisp ink, but the waist plate has few interior drawing marks and thin, regular edges."
+        },
+        "material": {
+          "score": 12,
+          "evidence": "One hard shadow division and uniform fine texture dominate the smooth armor surface."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The overscale serif and compact credit and volume stack clearly signal the same cover type."
+        }
+      },
+      "quality": {
+        "score": 88,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Add a cyan reflected-light strip and a broken white highlight along the lower plate edge to give the armor a more articulated paint surface."
     }
   ],
   "crossChecks": [
@@ -59831,6 +59923,116 @@
         "type": 98
       },
       "note": "Replace the long continuous edge beneath the blue hip plane with two short tapered crease marks."
+    },
+    {
+      "candidate": "warden-composition-rebuild-words.png",
+      "reference": "ref-19",
+      "group": "warden-lower-value-plan-a",
+      "scores": {
+        "style": 76,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Reduce the foreground guard so the face becomes the first read above the crossing blades."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-with-board.png",
+      "reference": "ref-19",
+      "group": "warden-lower-value-plan-a",
+      "scores": {
+        "style": 79,
+        "quality": 93,
+        "type": 96
+      },
+      "note": "Add short, variable-weight interior ink strokes at the plate corners and its junction with the surrounding fabric."
+    },
+    {
+      "candidate": "warden-lower-value-plan-sampled.png",
+      "reference": "ref-19",
+      "group": "warden-lower-value-plan-b",
+      "scores": {
+        "style": 70,
+        "quality": 88,
+        "type": 95
+      },
+      "note": "Break the thigh plate's broad light field into two angular reflections and reinforce the principal seam with dark tapered ink."
+    },
+    {
+      "candidate": "warden-composition-rebuild-words.png",
+      "reference": "ref-19",
+      "group": "warden-lower-value-plan-b",
+      "scores": {
+        "style": 80,
+        "quality": 94,
+        "type": 96
+      },
+      "note": "Interrupt the thigh plate's long white reflection with a short angular shadow and a darker tapered contour at the bevel."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-with-board.png",
+      "reference": "ref-19",
+      "group": "warden-lower-value-plan-b",
+      "scores": {
+        "style": 79,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Sharpen the plate's internal break into a short dark tapered seam and end it at a crisp white bevel highlight."
+    },
+    {
+      "candidate": "warden-lower-value-plan-detail.png",
+      "reference": "ref-19",
+      "group": "warden-lower-value-plan-b",
+      "scores": {
+        "style": 67,
+        "quality": 86,
+        "type": 95
+      },
+      "note": "Widen the gold shoulder of the thigh plate and add a compact hard-edged specular patch where it turns under the sword."
+    },
+    {
+      "candidate": "warden-lower-value-plan-detail.png",
+      "reference": "ref-19",
+      "group": "warden-lower-value-plan-c",
+      "scores": {
+        "style": 72,
+        "quality": 87,
+        "type": 96
+      },
+      "note": "Divide the hip plate into two or three separately outlined planes and carry a warm gold reflection across one."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-with-board.png",
+      "reference": "ref-19",
+      "group": "warden-lower-value-plan-c",
+      "scores": {
+        "style": 81,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Add a tapering dark line where the gold bracket meets the blue plate, with a short dark break around the inset."
+    },
+    {
+      "candidate": "warden-composition-rebuild-words.png",
+      "reference": "ref-19",
+      "group": "warden-lower-value-plan-c",
+      "scores": {
+        "style": 81,
+        "quality": 94,
+        "type": 97
+      },
+      "note": "Reduce the foreground forearm and sword guard to give the face and chest more of the cover."
+    },
+    {
+      "candidate": "warden-lower-value-plan-sampled.png",
+      "reference": "ref-19",
+      "group": "warden-lower-value-plan-c",
+      "scores": {
+        "style": 74,
+        "quality": 89,
+        "type": 96
+      },
+      "note": "Widen the gold rim into a reflective bracket with a bright yellow highlight and an inked join."
     }
   ]
 }

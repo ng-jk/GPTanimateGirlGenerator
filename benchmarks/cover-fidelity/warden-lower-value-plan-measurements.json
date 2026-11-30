@@ -1,0 +1,659 @@
+{
+  "reference": "ref-19",
+  "sourceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+  "anchor": "warden-matched-ink-and-materials-with-board.png",
+  "anchorSha256": "9e7e7a31c73530e656258f28d5e4db47711f8f244e5f81c84ec2278345f251f8",
+  "anchorFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1648
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.0607,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "target": "warden-matched-ink-and-materials-with-board.png",
+  "targetSha256": "9e7e7a31c73530e656258f28d5e4db47711f8f244e5f81c84ec2278345f251f8",
+  "archive": "warden-composition-rebuild-words.png",
+  "archiveFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1649
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.1213,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "archiveSha256": "fe9799c3a80cf040d2cb2015ee59d3a7b58bb413cfa248864ab7160f0385eb37",
+  "sampling": "regions/warden-lower-value-plan.json",
+  "anchorPaint": [
+    {
+      "label": "Warm bracket and enamel junction",
+      "metrics": {
+        "p50": {
+          "render": 0.6902,
+          "source": 0.5922
+        },
+        "p90": {
+          "render": 0.8941,
+          "source": 0.9373
+        },
+        "meanLuma": {
+          "render": 0.6081,
+          "source": 0.5808
+        },
+        "brightShare": {
+          "render": 0.3055,
+          "source": 0.2952
+        },
+        "nearWhiteShare": {
+          "render": 0.0572,
+          "source": 0.0794
+        },
+        "meanSaturation": {
+          "render": 0.3806,
+          "source": 0.4236
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1558,
+          "source": 0.0749
+        },
+        "strongEdgeShare": {
+          "render": 0.0301,
+          "source": 0.0548
+        },
+        "quietEdgeShare": {
+          "render": 0.891,
+          "source": 0.8034
+        }
+      }
+    },
+    {
+      "label": "Lower cloth, armor and blade overlap",
+      "metrics": {
+        "p50": {
+          "render": 0.698,
+          "source": 0.6824
+        },
+        "p90": {
+          "render": 0.9922,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.63,
+          "source": 0.6395
+        },
+        "brightShare": {
+          "render": 0.371,
+          "source": 0.3917
+        },
+        "nearWhiteShare": {
+          "render": 0.1489,
+          "source": 0.175
+        },
+        "meanSaturation": {
+          "render": 0.3356,
+          "source": 0.3171
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1481,
+          "source": 0.081
+        },
+        "strongEdgeShare": {
+          "render": 0.054,
+          "source": 0.0827
+        },
+        "quietEdgeShare": {
+          "render": 0.8358,
+          "source": 0.7845
+        }
+      }
+    },
+    {
+      "label": "Face, shoulder and type in context",
+      "metrics": {
+        "p50": {
+          "render": 0.6039,
+          "source": 0.6314
+        },
+        "p90": {
+          "render": 0.9882,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.5669,
+          "source": 0.567
+        },
+        "brightShare": {
+          "render": 0.3642,
+          "source": 0.3782
+        },
+        "nearWhiteShare": {
+          "render": 0.1408,
+          "source": 0.1739
+        },
+        "meanSaturation": {
+          "render": 0.3039,
+          "source": 0.3021
+        },
+        "meanBlueMinusRed": {
+          "render": -0.0075,
+          "source": -0.0231
+        },
+        "strongEdgeShare": {
+          "render": 0.0949,
+          "source": 0.1151
+        },
+        "quietEdgeShare": {
+          "render": 0.7311,
+          "source": 0.7367
+        }
+      }
+    }
+  ],
+  "targetPaint": [
+    {
+      "label": "Warm bracket and enamel junction",
+      "metrics": {
+        "p50": {
+          "render": 0.6902,
+          "source": 0.5922
+        },
+        "p90": {
+          "render": 0.8941,
+          "source": 0.9373
+        },
+        "meanLuma": {
+          "render": 0.6081,
+          "source": 0.5808
+        },
+        "brightShare": {
+          "render": 0.3055,
+          "source": 0.2952
+        },
+        "nearWhiteShare": {
+          "render": 0.0572,
+          "source": 0.0794
+        },
+        "meanSaturation": {
+          "render": 0.3806,
+          "source": 0.4236
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1558,
+          "source": 0.0749
+        },
+        "strongEdgeShare": {
+          "render": 0.0301,
+          "source": 0.0548
+        },
+        "quietEdgeShare": {
+          "render": 0.891,
+          "source": 0.8034
+        }
+      }
+    },
+    {
+      "label": "Lower cloth, armor and blade overlap",
+      "metrics": {
+        "p50": {
+          "render": 0.698,
+          "source": 0.6824
+        },
+        "p90": {
+          "render": 0.9922,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.63,
+          "source": 0.6395
+        },
+        "brightShare": {
+          "render": 0.371,
+          "source": 0.3917
+        },
+        "nearWhiteShare": {
+          "render": 0.1489,
+          "source": 0.175
+        },
+        "meanSaturation": {
+          "render": 0.3356,
+          "source": 0.3171
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1481,
+          "source": 0.081
+        },
+        "strongEdgeShare": {
+          "render": 0.054,
+          "source": 0.0827
+        },
+        "quietEdgeShare": {
+          "render": 0.8358,
+          "source": 0.7845
+        }
+      }
+    },
+    {
+      "label": "Face, shoulder and type in context",
+      "metrics": {
+        "p50": {
+          "render": 0.6039,
+          "source": 0.6314
+        },
+        "p90": {
+          "render": 0.9882,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.5669,
+          "source": 0.567
+        },
+        "brightShare": {
+          "render": 0.3642,
+          "source": 0.3782
+        },
+        "nearWhiteShare": {
+          "render": 0.1408,
+          "source": 0.1739
+        },
+        "meanSaturation": {
+          "render": 0.3039,
+          "source": 0.3021
+        },
+        "meanBlueMinusRed": {
+          "render": -0.0075,
+          "source": -0.0231
+        },
+        "strongEdgeShare": {
+          "render": 0.0949,
+          "source": 0.1151
+        },
+        "quietEdgeShare": {
+          "render": 0.7311,
+          "source": 0.7367
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "warden-lower-value-plan-detail.png",
+      "condition": "detail",
+      "sha256": "0d33827a858ad7ed5eec936d2f83188fcf607ace6b77898ebe228306cd6b57f9",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Warm bracket and enamel junction",
+          "metrics": {
+            "p50": {
+              "render": 0.6627,
+              "source": 0.5922
+            },
+            "p90": {
+              "render": 0.9059,
+              "source": 0.9373
+            },
+            "meanLuma": {
+              "render": 0.6078,
+              "source": 0.5808
+            },
+            "brightShare": {
+              "render": 0.3806,
+              "source": 0.2952
+            },
+            "nearWhiteShare": {
+              "render": 0.0482,
+              "source": 0.0794
+            },
+            "meanSaturation": {
+              "render": 0.3392,
+              "source": 0.4236
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1898,
+              "source": 0.0749
+            },
+            "strongEdgeShare": {
+              "render": 0.0225,
+              "source": 0.0548
+            },
+            "quietEdgeShare": {
+              "render": 0.928,
+              "source": 0.8034
+            }
+          }
+        },
+        {
+          "label": "Lower cloth, armor and blade overlap",
+          "metrics": {
+            "p50": {
+              "render": 0.6627,
+              "source": 0.6824
+            },
+            "p90": {
+              "render": 0.9922,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.628,
+              "source": 0.6395
+            },
+            "brightShare": {
+              "render": 0.4074,
+              "source": 0.3917
+            },
+            "nearWhiteShare": {
+              "render": 0.1448,
+              "source": 0.175
+            },
+            "meanSaturation": {
+              "render": 0.3008,
+              "source": 0.3171
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1695,
+              "source": 0.081
+            },
+            "strongEdgeShare": {
+              "render": 0.0367,
+              "source": 0.0827
+            },
+            "quietEdgeShare": {
+              "render": 0.8896,
+              "source": 0.7845
+            }
+          }
+        },
+        {
+          "label": "Face, shoulder and type in context",
+          "metrics": {
+            "p50": {
+              "render": 0.6118,
+              "source": 0.6314
+            },
+            "p90": {
+              "render": 0.9922,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.5737,
+              "source": 0.567
+            },
+            "brightShare": {
+              "render": 0.3668,
+              "source": 0.3782
+            },
+            "nearWhiteShare": {
+              "render": 0.1454,
+              "source": 0.1739
+            },
+            "meanSaturation": {
+              "render": 0.2935,
+              "source": 0.3021
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0044,
+              "source": -0.0231
+            },
+            "strongEdgeShare": {
+              "render": 0.094,
+              "source": 0.1151
+            },
+            "quietEdgeShare": {
+              "render": 0.7308,
+              "source": 0.7367
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.188,
+          0.573,
+          0.812,
+          0.407
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 78862,
+          "meanChannelDelta": 0.1039,
+          "changedShare": 0.4347
+        },
+        "protected": {
+          "pixels": 157938,
+          "meanChannelDelta": 0.0192,
+          "changedShare": 0.0392
+        }
+      }
+    },
+    {
+      "candidate": "warden-lower-value-plan-sampled.png",
+      "condition": "sampled",
+      "sha256": "a246688df79f8abca3d8428dfdc5b05791d69fbf40ca4a67f602baa21e80f23b",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Warm bracket and enamel junction",
+          "metrics": {
+            "p50": {
+              "render": 0.6235,
+              "source": 0.5922
+            },
+            "p90": {
+              "render": 0.8941,
+              "source": 0.9373
+            },
+            "meanLuma": {
+              "render": 0.5843,
+              "source": 0.5808
+            },
+            "brightShare": {
+              "render": 0.3422,
+              "source": 0.2952
+            },
+            "nearWhiteShare": {
+              "render": 0.0554,
+              "source": 0.0794
+            },
+            "meanSaturation": {
+              "render": 0.3515,
+              "source": 0.4236
+            },
+            "meanBlueMinusRed": {
+              "render": 0.196,
+              "source": 0.0749
+            },
+            "strongEdgeShare": {
+              "render": 0.0257,
+              "source": 0.0548
+            },
+            "quietEdgeShare": {
+              "render": 0.915,
+              "source": 0.8034
+            }
+          }
+        },
+        {
+          "label": "Lower cloth, armor and blade overlap",
+          "metrics": {
+            "p50": {
+              "render": 0.6471,
+              "source": 0.6824
+            },
+            "p90": {
+              "render": 0.9922,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.6299,
+              "source": 0.6395
+            },
+            "brightShare": {
+              "render": 0.4325,
+              "source": 0.3917
+            },
+            "nearWhiteShare": {
+              "render": 0.1708,
+              "source": 0.175
+            },
+            "meanSaturation": {
+              "render": 0.3021,
+              "source": 0.3171
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1622,
+              "source": 0.081
+            },
+            "strongEdgeShare": {
+              "render": 0.0461,
+              "source": 0.0827
+            },
+            "quietEdgeShare": {
+              "render": 0.8623,
+              "source": 0.7845
+            }
+          }
+        },
+        {
+          "label": "Face, shoulder and type in context",
+          "metrics": {
+            "p50": {
+              "render": 0.6039,
+              "source": 0.6314
+            },
+            "p90": {
+              "render": 0.9882,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.5681,
+              "source": 0.567
+            },
+            "brightShare": {
+              "render": 0.3657,
+              "source": 0.3782
+            },
+            "nearWhiteShare": {
+              "render": 0.143,
+              "source": 0.1739
+            },
+            "meanSaturation": {
+              "render": 0.3,
+              "source": 0.3021
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0059,
+              "source": -0.0231
+            },
+            "strongEdgeShare": {
+              "render": 0.0947,
+              "source": 0.1151
+            },
+            "quietEdgeShare": {
+              "render": 0.7259,
+              "source": 0.7367
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.188,
+          0.573,
+          0.812,
+          0.407
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 78862,
+          "meanChannelDelta": 0.0957,
+          "changedShare": 0.456
+        },
+        "protected": {
+          "pixels": 157938,
+          "meanChannelDelta": 0.015,
+          "changedShare": 0.0212
+        }
+      }
+    }
+  ]
+}
