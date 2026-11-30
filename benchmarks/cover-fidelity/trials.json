@@ -36266,6 +36266,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Break the straight stocking silhouette with a foreshortened bend and bring one foreground link across it."
+    },
+    {
+      "candidate": "epee-metal-paint-boards-same-cover.png",
+      "sha256": "479d8595d236b678cf5165fdab58a07d1edbf33880d2a3c8aa772d220f191ff9",
+      "origin": "generated-retouch",
+      "variant": "Épée metal paint, same-cover",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "The arm, sword, and title overlap in the same order, with thicker chains filling more of the white space."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The violet uniform and pink hair preserve the palette. Bright cyan wedges alternate with dark indigo down the blade."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "The fine lashes and pointed locks echo the source, while the gaze is wider and the raised fingers have rounder silhouettes."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The tubular chains have uniform gradient shading and the blade reflections have hard, repeated boundaries."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The serif title, two-tone Japanese lettering, credit stack, and circular seal occupy corresponding positions, with more margin around the credits."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Replace the repeated blade wedges with an irregular, softly edged cyan-white reflection that narrows along the blade."
+    },
+    {
+      "candidate": "epee-metal-paint-boards-cross-cover.png",
+      "sha256": "a31b3f15ae84c489852b37245a0e2c6e97502117464bb73a12fa199e14a51b65",
+      "origin": "generated-retouch",
+      "variant": "Épée metal paint, cross-cover",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "The arm and sword keep the face central, with a wider guard and more prominent links near the credit column."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The hair and coat retain the pink-violet contrast. The upper glove turns lilac in shadow, and the blade is mostly indigo with pale blue bands."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "Sharp upper lashes and tapered locks carry the style, while the face is wider and the upper hand has fuller fingertips."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "Broken highlights on the teal chains and fine flecks on the gold guard bring the metal closer to the painted source."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The cropped serif title, red Japanese title segment, stacked credits, and numbered seal reproduce the hierarchy, with more margin at right."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Shift the raised glove’s underside from lilac to a concentrated cyan reflection that fades into the warm white cuff."
     }
   ],
   "crossChecks": [
@@ -54802,6 +54894,83 @@
         "type": 97
       },
       "note": "Redraw the two lower-left foreground links with slimmer cross-sections and narrower edge highlights."
+    },
+    {
+      "candidate": "epee-waist-lock-narrower-lock.png",
+      "reference": "ref-03",
+      "group": "a",
+      "scores": {
+        "style": 85,
+        "quality": 89,
+        "type": 98
+      },
+      "note": "Repaint the chain with narrower pale-green highlights and continuous dark teal shadows along the inside of each link."
+    },
+    {
+      "candidate": "epee-metal-paint-boards-same-cover.png",
+      "reference": "ref-03",
+      "group": "b",
+      "scores": {
+        "style": 77,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Replace the evenly spaced blade bands with a continuous off-center cyan reflection, a fine bright edge, and a few irregular changes in width."
+    },
+    {
+      "candidate": "epee-waist-lock-narrower-lock.png",
+      "reference": "ref-03",
+      "group": "b",
+      "scores": {
+        "style": 81,
+        "quality": 91,
+        "type": 97
+      },
+      "note": "Taper the jaw from cheek to chin and strengthen the upper eyelid ink to bring the face closer to the reference's sharper expression."
+    },
+    {
+      "candidate": "epee-metal-paint-boards-cross-cover.png",
+      "reference": "ref-03",
+      "group": "b",
+      "scores": {
+        "style": 78,
+        "quality": 91,
+        "type": 97
+      },
+      "note": "Redraw the blade highlights as a narrow, irregular cyan-white streak running along its edge, with softer transitions into the dark blue steel."
+    },
+    {
+      "candidate": "epee-metal-paint-boards-same-cover.png",
+      "reference": "ref-03",
+      "group": "c",
+      "scores": {
+        "style": 79,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Give the blade a broad, irregular cyan reflection with pale edges and a narrow warm glint under the guard."
+    },
+    {
+      "candidate": "epee-waist-lock-narrower-lock.png",
+      "reference": "ref-03",
+      "group": "c",
+      "scores": {
+        "style": 82,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Blend the chain's bright patches into a continuous, subdued teal-gray highlight."
+    },
+    {
+      "candidate": "epee-metal-paint-boards-cross-cover.png",
+      "reference": "ref-03",
+      "group": "c",
+      "scores": {
+        "style": 80,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Soften and interrupt the blade facets with a single uneven cyan-white reflection running down the metal."
     }
   ]
 }

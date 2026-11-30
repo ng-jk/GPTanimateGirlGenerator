@@ -1067,6 +1067,12 @@ Both edits used the same source crops and asked for a narrower returning boot, b
 
 In the lower-left sample containing both chain and paper, the share of bright pixels rose from 43.16% on the starting cover to 59.84% with boot paint alone and 62.92% with slimmer links. The source sample measured 62.95%. Reviewers saw smoother, cooler leather and more space between foreground shapes. They still saw a straighter leg and rounder cuff than the reference. The combined edit changed 1.75% of sampled pixels outside the planned window, compared with 1.71% for boot alone. The shortlist averages 82.1, with zero at 100. The ledger holds 788 renders and 1,484 blind rechecks. [Frame, paint and drift measurements](action-boot-satin-clearance-measurements.json)
 
+## Comparing same-cover and cross-cover metal references for Épée
+
+Both edits used identical directions for the upright blade, chain and gold fittings. The first attached three Épée details. The second used a blade and guard from Steel Warden and chain links from Action. The cross-cover edit scored 84, 78 and 80 for style, ahead of the same-cover edit's 83, 77 and 79 in all three groups. The selected cover scored 85, 81 and 82 and keeps its place. Both contenders cleared the finish and type minimums in all three reviews. [Exact prompts and both board recipes](epee-metal-paint-boards-experiments.json) · [Blind comparisons](epee-metal-paint-boards-paired.json)
+
+The cross-cover edit gave the links a cohesive teal-gray face and brief edge highlights. Both edits introduced hard diagonal facets across the blade, where the reference uses a continuous cyan-white reflection with softer transitions. The cross-cover edit changed 2.54% of sampled pixels outside the windows, compared with 3.33% for the same-cover edit. Both stayed within 0.07% of the reference aspect ratio. The ten-cover shortlist averages 82.1, with zero at 100. The ledger holds 790 renders and 1,491 blind rechecks. [Frame, paint and drift measurements](epee-metal-paint-boards-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

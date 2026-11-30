@@ -1,0 +1,23 @@
+{
+  "method": "Compare identical metal repaint instructions with blade, chain and gold crops from Épée or from two other covers. Both edit the selected Épée cover. Review the two results in three independent blind groups.",
+  "origin": "generated-retouch",
+  "reference": "ref-03",
+  "anchor": "epee-waist-lock-narrower-lock.png",
+  "target": "epee-waist-lock-narrower-lock.png",
+  "sampling": "regions/epee-metal-paint-boards.json",
+  "reviewRegions": "regions/epee-metal-paint-boards.json",
+  "draft": "drafts/epee-metal-paint-boards.json",
+  "matrix": "drafts/epee-metal-paint-boards-matrix.json",
+  "boards": {
+    "same-cover": {
+      "file": "epee-metal-paint-boards-same.png",
+      "recipe": "boards/epee-metal-paint-boards-same.json",
+      "sha256": "038c03871efbc4ef79329c0ea046d07e0bfb2dd833baa3fa51ac9e68c701f317"
+    },
+    "cross-cover": {
+      "file": "epee-metal-paint-boards-cross.png",
+      "recipe": "boards/epee-metal-paint-boards-cross.json",
+      "sha256": "8b41b706484cf05d68b1ccbfb527f34ae4ec11ea7a27496fc54db7ef5361370e"
+    }
+  }
+}

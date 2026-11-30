@@ -1,0 +1,47 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Repaint the upright sword, its gold fittings and the surrounding steel chain in a coherent illustrated manga-cover finish.",
+  "focal": "The eyes and hot pink hair lead. Use shorter painted accents on the nearby metal to support that contrast.",
+  "decisions": {
+    "moment": "Retain the original adult figure and gesture.",
+    "values": "Preserve the white field and comparable shape hierarchy.",
+    "light": "Two or three shaped reflections across the upright blade, shorter pale edges on the links, and warm reflected gold at fittings.",
+    "space": "Keep the established trim, exact type and protected silhouettes.",
+    "color": "Cream-rose over pink with a limited lavender-blue underside.",
+    "material": "Blue steel with distinct faces, cool rounded chain with clear inner rims, and ochre-gold fittings with short irregular pale highlights.",
+    "finish": "Return the full original unbordered printed cover."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/epee-waist-lock-narrower-lock.png",
+      "use": "Use the entire original generated cover as the first and only edit target. Keep its own character, prop design and lettering."
+    },
+    {
+      "id": "paint",
+      "role": "finish",
+      "file": "../reference-inputs/epee-metal-paint-boards-same.png",
+      "use": "Read these three material crops in order for the painted value transitions of steel blade, silver chain and antique gold. Apply the finish treatments to the existing shapes and scale of the edit target."
+    }
+  ],
+  "change": [
+    "Repaint the faces inside the existing upright sword outline. Keep its width, position, bevel and the overlap of both white gloves. Use a broad indigo face below the gripping hand. On the upper exposed face, paint a small olive-blue reflected area just below the gold guard and two interrupted cool blue and pale ice patches farther down. Turn each patch across the bevel as a broad shape with one firmer edge. Keep one thin cool edge and clear dark separation. Break the long silvery highlight into shorter painted planes.",
+    "Repaint only the steel links. Keep their exact routes, link count, open centers and overlaps. Give the curved midtones a continuous cool silver-gray face, a narrow dark teal inner contour and a pale edge that tapers before each junction. Remove the scattered chrome pinpoints and deep black reflection spots. Use short contact shadows where one link passes behind the next.",
+    "On the two existing gold fittings around the sword grips, keep the design, silhouette and ornament. Use warm ochre in shadow, a few connected pale-gold planes along the raised edges and at most a small cream glint on a high ridge. Keep the surrounding white gloves unchanged."
+  ],
+  "preserve": [
+    "Keep the exact original 477:824 full cover, character silhouette, eyes, hand shapes, all hair and the waist lock, blue-violet cloth, gold buttons and shoulder braid, printed masthead and Japanese credit text, red badge and corner imprint. Leave the white ground intact around the props. Return a complete portrait cover."
+  ],
+  "exclude": [
+    "new shapes or markings",
+    "mirror chrome grain",
+    "digital glow",
+    "lettering edits",
+    "border"
+  ]
+}

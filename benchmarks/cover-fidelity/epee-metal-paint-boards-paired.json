@@ -1,0 +1,535 @@
+{
+  "anchor": "epee-waist-lock-narrower-lock.png",
+  "references": [
+    "ref-03"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, a",
+    "independent blind visual reviewer, b",
+    "independent blind visual reviewer, c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "epee-metal-paint-boards-same-cover.png",
+      "reviewed": 3,
+      "wins": 0,
+      "ties": 0,
+      "losses": 3,
+      "style": {
+        "minimum": 77,
+        "median": 79,
+        "maximum": 83
+      },
+      "pairedStyleDifference": {
+        "minimum": -4,
+        "median": -3,
+        "maximum": -2
+      },
+      "quality": {
+        "minimum": 90,
+        "median": 90,
+        "maximum": 92
+      },
+      "type": {
+        "minimum": 97,
+        "median": 97,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, a",
+          "anchorStyle": 85,
+          "style": 83,
+          "quality": 90,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, b",
+          "anchorStyle": 81,
+          "style": 77,
+          "quality": 90,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, c",
+          "anchorStyle": 82,
+          "style": 79,
+          "quality": 92,
+          "type": 97
+        }
+      ]
+    },
+    {
+      "candidate": "epee-metal-paint-boards-cross-cover.png",
+      "reviewed": 3,
+      "wins": 0,
+      "ties": 0,
+      "losses": 3,
+      "style": {
+        "minimum": 78,
+        "median": 80,
+        "maximum": 84
+      },
+      "pairedStyleDifference": {
+        "minimum": -3,
+        "median": -2,
+        "maximum": -1
+      },
+      "quality": {
+        "minimum": 91,
+        "median": 91,
+        "maximum": 93
+      },
+      "type": {
+        "minimum": 97,
+        "median": 97,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, a",
+          "anchorStyle": 85,
+          "style": 84,
+          "quality": 91,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, b",
+          "anchorStyle": 81,
+          "style": 78,
+          "quality": 91,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, c",
+          "anchorStyle": 82,
+          "style": 80,
+          "quality": 93,
+          "type": 97
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "a": [
+      {
+        "candidate": "epee-waist-lock-narrower-lock.png",
+        "sha256": "01c3c9d1a5508b38587dbc6d7392f67e659154925927aa340290fdcd71d163b8",
+        "origin": "generated-retouch",
+        "variant": "Épée foreground waist lock, narrower-lock",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised arm and upright sword frame the face, while the larger guard takes up more of the open space beside the credits."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The cyan glove shadow and blue steel echo the source, though the blade lacks its broad white and turquoise reflection."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "Crisp lashes and tapered hair contours are close, while the eyes are wider and the bangs break into larger shapes."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The chain has mottled mirror highlights and the guard has a dark bronze rim, giving both more glare than the source."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversize serif title, Japanese title line, stacked credits, and numbered seal follow the source hierarchy. The credits sit fully inside the trim."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the chain with narrower pale-green highlights and continuous dark teal shadows along the inside of each link."
+      },
+      {
+        "candidate": "epee-metal-paint-boards-same-cover.png",
+        "sha256": "479d8595d236b678cf5165fdab58a07d1edbf33880d2a3c8aa772d220f191ff9",
+        "origin": "generated-retouch",
+        "variant": "Épée metal paint, same-cover",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The arm, sword, and title overlap in the same order, with thicker chains filling more of the white space."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The violet uniform and pink hair preserve the palette. Bright cyan wedges alternate with dark indigo down the blade."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The fine lashes and pointed locks echo the source, while the gaze is wider and the raised fingers have rounder silhouettes."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The tubular chains have uniform gradient shading and the blade reflections have hard, repeated boundaries."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The serif title, two-tone Japanese lettering, credit stack, and circular seal occupy corresponding positions, with more margin around the credits."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the repeated blade wedges with an irregular, softly edged cyan-white reflection that narrows along the blade."
+      },
+      {
+        "candidate": "epee-metal-paint-boards-cross-cover.png",
+        "sha256": "a31b3f15ae84c489852b37245a0e2c6e97502117464bb73a12fa199e14a51b65",
+        "origin": "generated-retouch",
+        "variant": "Épée metal paint, cross-cover",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The arm and sword keep the face central, with a wider guard and more prominent links near the credit column."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The hair and coat retain the pink-violet contrast. The upper glove turns lilac in shadow, and the blade is mostly indigo with pale blue bands."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "Sharp upper lashes and tapered locks carry the style, while the face is wider and the upper hand has fuller fingertips."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Broken highlights on the teal chains and fine flecks on the gold guard bring the metal closer to the painted source."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The cropped serif title, red Japanese title segment, stacked credits, and numbered seal reproduce the hierarchy, with more margin at right."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Shift the raised glove’s underside from lilac to a concentrated cyan reflection that fades into the warm white cuff."
+      }
+    ],
+    "b": [
+      {
+        "candidate": "epee-metal-paint-boards-same-cover.png",
+        "sha256": "479d8595d236b678cf5165fdab58a07d1edbf33880d2a3c8aa772d220f191ff9",
+        "origin": "generated-retouch",
+        "variant": "Épée metal paint, same-cover",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The raised arm, upright blade, and white space beside the face echo the reference. The figure fills more of the bottom edge."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The violet uniform and pink hair carry the palette, though the shadow range is bluer and the gold is more uniformly orange."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The eyes and glove are crisply inked. The jaw is rounder and the central fringe is broader."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Even diagonal bands flatten the blade, and the chain has smooth, uniform highlights."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized serif title, stacked credits, and red volume badge align well. The bottom imprint is smaller."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the evenly spaced blade bands with a continuous off-center cyan reflection, a fine bright edge, and a few irregular changes in width."
+      },
+      {
+        "candidate": "epee-waist-lock-narrower-lock.png",
+        "sha256": "01c3c9d1a5508b38587dbc6d7392f67e659154925927aa340290fdcd71d163b8",
+        "origin": "generated-retouch",
+        "variant": "Épée foreground waist lock, narrower-lock",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The arm frames the face and the blade divides the title and credits. The lower figure and fabric take up more of the page."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The cyan blade and blue glove shadows echo the reference. The chain reaches much brighter whites."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The eye tilt and pointed forelock are close. The lower face is broader and the upper eyelids carry less black ink."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The blade's long reflection and the guard's warm and cool shading are close. The chain's broken white glints read as polished chrome."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title overlaps the raised arm convincingly. The credits and badge preserve the reference's right-side hierarchy."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Taper the jaw from cheek to chin and strengthen the upper eyelid ink to bring the face closer to the reference's sharper expression."
+      },
+      {
+        "candidate": "epee-metal-paint-boards-cross-cover.png",
+        "sha256": "a31b3f15ae84c489852b37245a0e2c6e97502117464bb73a12fa199e14a51b65",
+        "origin": "generated-retouch",
+        "variant": "Épée metal paint, cross-cover",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The diagonal hair sweep, upright blade, and chain overlap reproduce the main depth cues. The lower silhouette is fuller."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "White ground and dark violet clothing preserve the broad contrast. The blade is dominated by flat navy and lavender-blue."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The glove silhouette and lashes are controlled. The smoother cheek contour and broad fringe soften the face."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The chain's tapered highlights are convincing, while the large angular blade facets and even amber guard read as separately rendered shapes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The black serif forms, Japanese credits, and volume badge establish the same order of attention. The imprint has less weight."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Redraw the blade highlights as a narrow, irregular cyan-white streak running along its edge, with softer transitions into the dark blue steel."
+      }
+    ],
+    "c": [
+      {
+        "candidate": "epee-metal-paint-boards-same-cover.png",
+        "sha256": "479d8595d236b678cf5165fdab58a07d1edbf33880d2a3c8aa772d220f191ff9",
+        "origin": "generated-retouch",
+        "variant": "Épée metal paint, same-cover",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The raised arm and vertical blade frame the face, with more white space around the silhouette."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The violet uniform and pink hair match the main palette, while the yellow highlights are weaker."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The jaw is rounder, the bangs sweep sideways, and the eyelid ink is finer."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The blade has evenly spaced diagonal bands, and the chain links have uniform gradients."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The oversized serif title, stacked credits, and volume badge follow the source hierarchy, with smaller, lighter credits."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Give the blade a broad, irregular cyan reflection with pale edges and a narrow warm glint under the guard."
+      },
+      {
+        "candidate": "epee-waist-lock-narrower-lock.png",
+        "sha256": "01c3c9d1a5508b38587dbc6d7392f67e659154925927aa340290fdcd71d163b8",
+        "origin": "generated-retouch",
+        "variant": "Épée foreground waist lock, narrower-lock",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The arm, sword, and crossing chain reproduce the main depth cues, with more exposed white around the silhouette."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The cool glove and cyan blade catch the source lighting, though the blade stays darker overall."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The eyes retain the sharp inward tilt, while the cheeks, jaw, and sweeping bangs are rounder."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The blade has a continuous sheen, but the chain reflections fragment into bright patches and the guard reads as dark bronze."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The serif masthead and red volume badge land in similar positions, with smaller credits and thinner rules."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Blend the chain's bright patches into a continuous, subdued teal-gray highlight."
+      },
+      {
+        "candidate": "epee-metal-paint-boards-cross-cover.png",
+        "sha256": "a31b3f15ae84c489852b37245a0e2c6e97502117464bb73a12fa199e14a51b65",
+        "origin": "generated-retouch",
+        "variant": "Épée metal paint, cross-cover",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The figure overlaps the title and chains in the same order, with a looser lower crop and more side whitespace."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The pink and violet masses track the source, while the blade is darker and the hair has fewer yellow accents."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The jaw tapers less sharply, the eyes have finer ink, and the central bang sweeps farther across the brow."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The chain has a cohesive muted metal finish, while the hard-edged blade facets and polished gold rim look more uniform than the source."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The masthead and badge echo the source scale and placement, while the credits and bottom imprint carry less visual weight."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Soften and interrupt the blade facets with a single uneven cyan-white reflection running down the metal."
+      }
+    ]
+  }
+}

@@ -1,0 +1,727 @@
+{
+  "reference": "ref-03",
+  "sourceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+  "anchor": "epee-waist-lock-narrower-lock.png",
+  "anchorSha256": "01c3c9d1a5508b38587dbc6d7392f67e659154925927aa340290fdcd71d163b8",
+  "anchorFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1648
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.0607,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "target": "epee-waist-lock-narrower-lock.png",
+  "targetSha256": "01c3c9d1a5508b38587dbc6d7392f67e659154925927aa340290fdcd71d163b8",
+  "sampling": "regions/epee-metal-paint-boards.json",
+  "anchorPaint": [
+    {
+      "label": "Blade between grips",
+      "metrics": {
+        "p50": {
+          "render": 0.5569,
+          "source": 0.9333
+        },
+        "p90": {
+          "render": 0.9961,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.5806,
+          "source": 0.7497
+        },
+        "brightShare": {
+          "render": 0.3982,
+          "source": 0.6202
+        },
+        "nearWhiteShare": {
+          "render": 0.34,
+          "source": 0.487
+        },
+        "meanSaturation": {
+          "render": 0.4207,
+          "source": 0.2473
+        },
+        "meanBlueMinusRed": {
+          "render": 0.2003,
+          "source": 0.1355
+        },
+        "strongEdgeShare": {
+          "render": 0.0659,
+          "source": 0.0394
+        },
+        "quietEdgeShare": {
+          "render": 0.8347,
+          "source": 0.8431
+        }
+      }
+    },
+    {
+      "label": "Silver links across white paper",
+      "metrics": {
+        "p50": {
+          "render": 0.9922,
+          "source": 0.9882
+        },
+        "p90": {
+          "render": 0.9961,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.8342,
+          "source": 0.8186
+        },
+        "brightShare": {
+          "render": 0.7489,
+          "source": 0.7249
+        },
+        "nearWhiteShare": {
+          "render": 0.6384,
+          "source": 0.555
+        },
+        "meanSaturation": {
+          "render": 0.1095,
+          "source": 0.08
+        },
+        "meanBlueMinusRed": {
+          "render": 0.047,
+          "source": 0.0288
+        },
+        "strongEdgeShare": {
+          "render": 0.0372,
+          "source": 0.0045
+        },
+        "quietEdgeShare": {
+          "render": 0.826,
+          "source": 0.8234
+        }
+      }
+    },
+    {
+      "label": "Gold guard above the exposed blade",
+      "metrics": {
+        "p50": {
+          "render": 0.5608,
+          "source": 0.4549
+        },
+        "p90": {
+          "render": 0.9961,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.5817,
+          "source": 0.527
+        },
+        "brightShare": {
+          "render": 0.4121,
+          "source": 0.3164
+        },
+        "nearWhiteShare": {
+          "render": 0.3488,
+          "source": 0.2329
+        },
+        "meanSaturation": {
+          "render": 0.3663,
+          "source": 0.4452
+        },
+        "meanBlueMinusRed": {
+          "render": -0.1545,
+          "source": -0.1364
+        },
+        "strongEdgeShare": {
+          "render": 0.0406,
+          "source": 0.008
+        },
+        "quietEdgeShare": {
+          "render": 0.7966,
+          "source": 0.8066
+        }
+      }
+    }
+  ],
+  "targetPaint": [
+    {
+      "label": "Blade between grips",
+      "metrics": {
+        "p50": {
+          "render": 0.5569,
+          "source": 0.9333
+        },
+        "p90": {
+          "render": 0.9961,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.5806,
+          "source": 0.7497
+        },
+        "brightShare": {
+          "render": 0.3982,
+          "source": 0.6202
+        },
+        "nearWhiteShare": {
+          "render": 0.34,
+          "source": 0.487
+        },
+        "meanSaturation": {
+          "render": 0.4207,
+          "source": 0.2473
+        },
+        "meanBlueMinusRed": {
+          "render": 0.2003,
+          "source": 0.1355
+        },
+        "strongEdgeShare": {
+          "render": 0.0659,
+          "source": 0.0394
+        },
+        "quietEdgeShare": {
+          "render": 0.8347,
+          "source": 0.8431
+        }
+      }
+    },
+    {
+      "label": "Silver links across white paper",
+      "metrics": {
+        "p50": {
+          "render": 0.9922,
+          "source": 0.9882
+        },
+        "p90": {
+          "render": 0.9961,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.8342,
+          "source": 0.8186
+        },
+        "brightShare": {
+          "render": 0.7489,
+          "source": 0.7249
+        },
+        "nearWhiteShare": {
+          "render": 0.6384,
+          "source": 0.555
+        },
+        "meanSaturation": {
+          "render": 0.1095,
+          "source": 0.08
+        },
+        "meanBlueMinusRed": {
+          "render": 0.047,
+          "source": 0.0288
+        },
+        "strongEdgeShare": {
+          "render": 0.0372,
+          "source": 0.0045
+        },
+        "quietEdgeShare": {
+          "render": 0.826,
+          "source": 0.8234
+        }
+      }
+    },
+    {
+      "label": "Gold guard above the exposed blade",
+      "metrics": {
+        "p50": {
+          "render": 0.5608,
+          "source": 0.4549
+        },
+        "p90": {
+          "render": 0.9961,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.5817,
+          "source": 0.527
+        },
+        "brightShare": {
+          "render": 0.4121,
+          "source": 0.3164
+        },
+        "nearWhiteShare": {
+          "render": 0.3488,
+          "source": 0.2329
+        },
+        "meanSaturation": {
+          "render": 0.3663,
+          "source": 0.4452
+        },
+        "meanBlueMinusRed": {
+          "render": -0.1545,
+          "source": -0.1364
+        },
+        "strongEdgeShare": {
+          "render": 0.0406,
+          "source": 0.008
+        },
+        "quietEdgeShare": {
+          "render": 0.7966,
+          "source": 0.8066
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "epee-metal-paint-boards-same-cover.png",
+      "condition": "same-cover",
+      "sha256": "479d8595d236b678cf5165fdab58a07d1edbf33880d2a3c8aa772d220f191ff9",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Blade between grips",
+          "metrics": {
+            "p50": {
+              "render": 0.5373,
+              "source": 0.9333
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.5643,
+              "source": 0.7497
+            },
+            "brightShare": {
+              "render": 0.4022,
+              "source": 0.6202
+            },
+            "nearWhiteShare": {
+              "render": 0.3467,
+              "source": 0.487
+            },
+            "meanSaturation": {
+              "render": 0.3794,
+              "source": 0.2473
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1472,
+              "source": 0.1355
+            },
+            "strongEdgeShare": {
+              "render": 0.0713,
+              "source": 0.0394
+            },
+            "quietEdgeShare": {
+              "render": 0.8346,
+              "source": 0.8431
+            }
+          }
+        },
+        {
+          "label": "Silver links across white paper",
+          "metrics": {
+            "p50": {
+              "render": 0.9882,
+              "source": 0.9882
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.8011,
+              "source": 0.8186
+            },
+            "brightShare": {
+              "render": 0.7141,
+              "source": 0.7249
+            },
+            "nearWhiteShare": {
+              "render": 0.6215,
+              "source": 0.555
+            },
+            "meanSaturation": {
+              "render": 0.1133,
+              "source": 0.08
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0403,
+              "source": 0.0288
+            },
+            "strongEdgeShare": {
+              "render": 0.0445,
+              "source": 0.0045
+            },
+            "quietEdgeShare": {
+              "render": 0.8145,
+              "source": 0.8234
+            }
+          }
+        },
+        {
+          "label": "Gold guard above the exposed blade",
+          "metrics": {
+            "p50": {
+              "render": 0.6039,
+              "source": 0.4549
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.6049,
+              "source": 0.527
+            },
+            "brightShare": {
+              "render": 0.4291,
+              "source": 0.3164
+            },
+            "nearWhiteShare": {
+              "render": 0.3292,
+              "source": 0.2329
+            },
+            "meanSaturation": {
+              "render": 0.5097,
+              "source": 0.4452
+            },
+            "meanBlueMinusRed": {
+              "render": -0.2861,
+              "source": -0.1364
+            },
+            "strongEdgeShare": {
+              "render": 0.0385,
+              "source": 0.008
+            },
+            "quietEdgeShare": {
+              "render": 0.7974,
+              "source": 0.8066
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.638,
+          0,
+          0.089,
+          1
+        ],
+        [
+          0.563,
+          0.191,
+          0.215,
+          0.071
+        ],
+        [
+          0.592,
+          0.528,
+          0.181,
+          0.078
+        ],
+        [
+          0,
+          0,
+          0.153,
+          0.106
+        ],
+        [
+          0,
+          0.224,
+          0.128,
+          0.304
+        ],
+        [
+          0,
+          0.804,
+          0.074,
+          0.137
+        ],
+        [
+          0.48,
+          0.477,
+          0.52,
+          0.109
+        ],
+        [
+          0.848,
+          0.601,
+          0.152,
+          0.201
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 58200,
+          "meanChannelDelta": 0.0764,
+          "changedShare": 0.3253
+        },
+        "protected": {
+          "pixels": 178600,
+          "meanChannelDelta": 0.0144,
+          "changedShare": 0.0333
+        }
+      }
+    },
+    {
+      "candidate": "epee-metal-paint-boards-cross-cover.png",
+      "condition": "cross-cover",
+      "sha256": "a31b3f15ae84c489852b37245a0e2c6e97502117464bb73a12fa199e14a51b65",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Blade between grips",
+          "metrics": {
+            "p50": {
+              "render": 0.5529,
+              "source": 0.9333
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.5672,
+              "source": 0.7497
+            },
+            "brightShare": {
+              "render": 0.3827,
+              "source": 0.6202
+            },
+            "nearWhiteShare": {
+              "render": 0.3092,
+              "source": 0.487
+            },
+            "meanSaturation": {
+              "render": 0.3646,
+              "source": 0.2473
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1606,
+              "source": 0.1355
+            },
+            "strongEdgeShare": {
+              "render": 0.0787,
+              "source": 0.0394
+            },
+            "quietEdgeShare": {
+              "render": 0.8311,
+              "source": 0.8431
+            }
+          }
+        },
+        {
+          "label": "Silver links across white paper",
+          "metrics": {
+            "p50": {
+              "render": 0.9922,
+              "source": 0.9882
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.8031,
+              "source": 0.8186
+            },
+            "brightShare": {
+              "render": 0.7112,
+              "source": 0.7249
+            },
+            "nearWhiteShare": {
+              "render": 0.6251,
+              "source": 0.555
+            },
+            "meanSaturation": {
+              "render": 0.0939,
+              "source": 0.08
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0298,
+              "source": 0.0288
+            },
+            "strongEdgeShare": {
+              "render": 0.0479,
+              "source": 0.0045
+            },
+            "quietEdgeShare": {
+              "render": 0.8305,
+              "source": 0.8234
+            }
+          }
+        },
+        {
+          "label": "Gold guard above the exposed blade",
+          "metrics": {
+            "p50": {
+              "render": 0.6902,
+              "source": 0.4549
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.6165,
+              "source": 0.527
+            },
+            "brightShare": {
+              "render": 0.4309,
+              "source": 0.3164
+            },
+            "nearWhiteShare": {
+              "render": 0.3171,
+              "source": 0.2329
+            },
+            "meanSaturation": {
+              "render": 0.4629,
+              "source": 0.4452
+            },
+            "meanBlueMinusRed": {
+              "render": -0.264,
+              "source": -0.1364
+            },
+            "strongEdgeShare": {
+              "render": 0.0487,
+              "source": 0.008
+            },
+            "quietEdgeShare": {
+              "render": 0.781,
+              "source": 0.8066
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.638,
+          0,
+          0.089,
+          1
+        ],
+        [
+          0.563,
+          0.191,
+          0.215,
+          0.071
+        ],
+        [
+          0.592,
+          0.528,
+          0.181,
+          0.078
+        ],
+        [
+          0,
+          0,
+          0.153,
+          0.106
+        ],
+        [
+          0,
+          0.224,
+          0.128,
+          0.304
+        ],
+        [
+          0,
+          0.804,
+          0.074,
+          0.137
+        ],
+        [
+          0.48,
+          0.477,
+          0.52,
+          0.109
+        ],
+        [
+          0.848,
+          0.601,
+          0.152,
+          0.201
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 58200,
+          "meanChannelDelta": 0.0726,
+          "changedShare": 0.2999
+        },
+        "protected": {
+          "pixels": 178600,
+          "meanChannelDelta": 0.0134,
+          "changedShare": 0.0254
+        }
+      }
+    }
+  ]
+}
