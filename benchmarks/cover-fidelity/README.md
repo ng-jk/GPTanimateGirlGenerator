@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **82.1/100** for style, with a range of **79–87/100** in their archived selection reviews. Those reviews put illustration at 91–95 and manga-cover type at 95–98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **82.1/100** for style, with a range of **79–87/100** in their archived selection reviews. Those reviews put illustration at 90–95 and manga-cover type at 95–98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -1006,6 +1006,12 @@ The combined edit changed 2.36% of sampled pixels outside the face window and he
 Both Steel Warden edits used the same source board and asked for a broader olive-gray reflection inside the existing foreground blade. The second added broken pale-blue and ivory reflections on the cutting face. The combined edit scored 79, 83 and 83 for style. The dark-plane edit scored 78, 83 and 83. The starting cover scored 74, 79 and 79. The combined edit's finish scores were 91, 94 and 93. Reviewers preferred the clearer dark-to-light split and still saw longer bright streaks and more saturated hair and cloth than in the reference. [Exact prompts and crop recipe](warden-blade-olive-plane-experiments.json) · [Blind comparisons](warden-blade-olive-plane-paired.json)
 
 The combined edit held the 954 × 1648 canvas and changed 2.19% of sampled pixels outside the planned windows. The rear blade tip moved just inside the right trim. The combined edit enters at its minimum style score of 79, raising the ten-cover average to 82.1. Zero covers meet 100 for style. The ledger holds 768 renders and 1,393 blind rechecks. [Frame and paint measurements](warden-blade-olive-plane-measurements.json) · [Updated selection](reviews.json)
+
+## Muting Steel Warden's pink hair and cobalt uniform
+
+The prompts shared a four-tile board. One requested dusty rose and lilac hair, and the other added slate-navy cloth. Both generations muted the uniform. The hair-only prompt also shifted the blue material under the sword, and 34.58% of sampled pixels outside the planned areas changed, compared with 9.44% for the explicit uniform edit. In a small blue-cloth sample, normalized blue minus red fell from 0.400 to 0.223 with the hair-only prompt and 0.190 with both instructions, against 0.202 in the source. [Exact prompts and board recipe](warden-muted-hair-uniform-experiments.json) · [Color and drift measurements](warden-muted-hair-uniform-measurements.json)
+
+The hair-only prompt scored 79, 82 and 81 for style and 90, 94 and 92 for finish. The two-change prompt scored 77, 85 and 79 for style with one finish score of 88. The prior shortlist cover scored 69, 73 and 68 in the same groups. Reviewers saw closer color relationships and still flagged the diffuse chest lighting. The render from the hair-only prompt enters at its minimum score of 79, keeping the ten-cover mean at 82.1. Zero covers meet 100 for style. This brought the ledger to 770 renders and 1,400 blind rechecks. [Blind comparisons](warden-muted-hair-uniform-paired.json)
 
 ## Run the benchmark
 

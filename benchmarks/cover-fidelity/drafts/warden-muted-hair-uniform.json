@@ -1,0 +1,45 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Retain the original drawing while bringing the hair and any named cloth into a quieter palette.",
+  "focal": "The original pink crown and deep blue shapes under the foreground sword.",
+  "decisions": {
+    "moment": "Preserve the original action and intent.",
+    "values": "Dark blue material and pale grouped hair paint with short directional marks.",
+    "light": "Retain the existing light direction and grouped reflections.",
+    "space": "Keep every layer and exact tall page trim.",
+    "color": "Muted dusty rose, cream, lilac and slate navy.",
+    "material": "Broad, ordered paint transitions with short irregular edges.",
+    "finish": "Protect the entire original print cover and the two sword reflections."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/warden-blade-olive-plane-dark-and-pale.png",
+      "use": "Use the complete generated cover as the sole edit target."
+    },
+    {
+      "id": "palette-board",
+      "role": "finish",
+      "file": "../reference-inputs/warden-muted-hair-uniform-board.png",
+      "use": "Use the upper crops for dusty rose, rose-lilac inked edges and irregular ivory hair light. Use the lower crops for broad navy and cool-violet cloth values only if the prompt asks for cloth. Keep the existing character, original lock shapes, folds, scene and printing from Image 1."
+    }
+  ],
+  "change": [
+    "Repaint the pink hair of the existing adult swordswoman in dusty rose and light lilac. Keep all the established lock shapes, the fine contours at the forehead, the blue feather, the long flying pink lengths and their exact overlap with the black or burgundy masthead. Mute the saturated hot magenta in the main locks and longer lengths. Use broad pale peach-ivory light across the crown, a restrained pink midtone, and a few dusty lilac seams where locks overlap. Keep a small irregular dry-brush break in the light along each of the two main forward locks. Let the shine vary between locks, preserve darker ink at the overlap and maintain the existing density of individual strands."
+  ],
+  "preserve": [
+    "Keep the original adult character and exact face, both white openings, rear glove, both swords, lower armor, sleeves and clothing silhouette. Preserve irises, all gold and cyan ornament, red trim, every printed character and the full 106:183 trim. Keep every other surface and all layer overlaps fixed. Return the whole cover."
+  ],
+  "exclude": [
+    "new hair strands",
+    "flattened hair paint",
+    "extra highlights around the forehead",
+    "new lettering",
+    "border"
+  ]
+}

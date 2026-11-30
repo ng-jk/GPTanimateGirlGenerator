@@ -35346,6 +35346,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Sharpen the blade facet boundary and paint a few fine cool-white reflection strokes along the curve."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair-and-uniform.png",
+      "sha256": "acd49e02e1d5f48dda87a0b71e2fb6888189954136dfdd9a677535bc8a3b25bb",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden muted palette, hair-and-uniform",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, muted wardrobe a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The raised sword and curved foreground blade recreate the diagonal sweep, while the wider pale blue hip plate narrows the lower-right white space."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "Cream highlights on dusty pink hair and muted navy cloth echo the reference, though bright blue folds create a busier lower-left field."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The red irises and thick upper lashes match the reference’s emphasis, while the longer eyes, tapered jaw, and fine flyaway strands make the face sharper."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "Fine parallel brush marks on the tunic and many small facets in the gold epaulettes give the fabric and metal more surface detail than the reference."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The cropped oversized serif title, Japanese line, left-side credits, and circled volume number closely echo the reference, with a more regular stacked credit block."
+        }
+      },
+      "quality": {
+        "score": 88,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Paint the tunic in broad blue-gray reflection shapes with crisp shadow transitions, reducing the fine parallel texture across the chest."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair.png",
+      "sha256": "e946328aeb12f14dd33db8dd4ed0de65b88b15258c9d7741a2ed3bd0991a0dba",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden muted palette, hair",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, muted wardrobe a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The blade overlaps the torso along a similar arc and the title sits behind the hair, while the large hip plate fills more of the lower-right silhouette."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The slate navy fabric and subdued pink hair keep a similar light-dark hierarchy, though the source has brighter ivory highlights on the hair and bodice."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "Strong black eyelid contours and red irises match the reference’s expression, while the eyes are narrower and the chin more pointed."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "Broad cloth folds and a clean white-blue blade read close to the reference, while the chest sheen is diffuse and the gold epaulettes are more finely faceted."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "Oversized cropped serif lettering and a red volume roundel match the hierarchy, with the credits arranged in a more rigid left column."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Replace the diffuse chest sheen with two broad, pale blue-gray specular shapes with defined edges, following the reference’s reflective bodice."
     }
   ],
   "crossChecks": [
@@ -52881,6 +52973,83 @@
         "type": 95
       },
       "note": "Break up the saber’s soft blue-to-white reflection with short, tapered cool-white strokes that follow the curve of the blade."
+    },
+    {
+      "candidate": "warden-blade-olive-plane-dark-and-pale.png",
+      "reference": "ref-19",
+      "group": "muted-wardrobe-a",
+      "scores": {
+        "style": 69,
+        "quality": 79,
+        "type": 95
+      },
+      "note": "Repaint the hair in muted rose and cream with a few broad highlight bands, removing the scattered near-white streaks."
+    },
+    {
+      "candidate": "warden-blade-olive-plane-dark-and-pale.png",
+      "reference": "ref-19",
+      "group": "muted-wardrobe-b",
+      "scores": {
+        "style": 73,
+        "quality": 87,
+        "type": 97
+      },
+      "note": "Repaint the hair and uniform with dusty rose and muted navy midtones, using broader cream and blue-gray highlight shapes in place of the neon streaks."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair.png",
+      "reference": "ref-19",
+      "group": "muted-wardrobe-b",
+      "scores": {
+        "style": 82,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Repaint the uniform with sharper steel-blue and warm-gray highlight planes, then simplify the gold buttons into flat lights and clear rim shadows."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair-and-uniform.png",
+      "reference": "ref-19",
+      "group": "muted-wardrobe-b",
+      "scores": {
+        "style": 85,
+        "quality": 95,
+        "type": 98
+      },
+      "note": "Give the lower eyelids and cheek-side hair edges more varied black line weight and firmer shadow breaks to match the source’s ink."
+    },
+    {
+      "candidate": "warden-blade-olive-plane-dark-and-pale.png",
+      "reference": "ref-19",
+      "group": "muted-wardrobe-c",
+      "scores": {
+        "style": 68,
+        "quality": 83,
+        "type": 94
+      },
+      "note": "Repaint the hair and uniform with pale dusty pink and deep slate blue, keeping the brightest values on the hair crest and blade."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair-and-uniform.png",
+      "reference": "ref-19",
+      "group": "muted-wardrobe-c",
+      "scores": {
+        "style": 79,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Group the chest lighting into two broad, hard-edged highlight shapes to match the source’s more angular cloth and armor rendering."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair.png",
+      "reference": "ref-19",
+      "group": "muted-wardrobe-c",
+      "scores": {
+        "style": 81,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Open the eye shapes vertically and strengthen the upper contour through the center of each eye to approach the source’s rounder, more heavily inked gaze."
     }
   ]
 }
