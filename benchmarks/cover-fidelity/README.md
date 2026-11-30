@@ -1055,6 +1055,12 @@ Both edits started from the chain reroute and used the same two paint crops. The
 
 Both edits kept the 954 × 1648 canvas. The braid-only edit changed 4.14% of sampled pixels outside the shared planned windows, compared with 8.08% for the combined edit. Reviewers saw stronger cloth depth in the braid-only version. They described the braid's highlights as too regular and the combined version's jacket as too dark, with too little teal and lilac reflected light. The ten-cover shortlist stays at 82.1, with zero at 100. The ledger holds 784 renders and 1,464 blind rechecks. [Frame, paint and drift measurements](action-collar-jacket-light-measurements.json)
 
+## Adding depth with Action's returning boot and foreground chain
+
+Both edits enlarged the cropped boot beneath the skirt and made the foreground chain turn behind it. The second attached a transparent guide for the overlap and the lit face of the boot. The words-only edit scored 80, 75, 77 and 73 for style. The guide scored 78, 74, 74 and 75. The selected cover scored 77 and 80 in its matched groups. The starting collar edit scored 70 and 74 in its matched groups. Both new versions received one finish score of 88. Reviewers saw a more readable returning limb with thicker links and boot highlights that occupied too much of the lower-left opening. [Exact prompts and guide recipe](action-returning-boot-depth-experiments.json) · [Four blind comparisons](action-returning-boot-depth-paired.json)
+
+The two 954 × 1649 renders stayed within 0.13% of the source aspect ratio. The words-only edit changed 1.24% of sampled pixels outside the lower-left edit window, compared with 2.16% for the guide. Both held the white pocket around the credits. The shortlist averages 82.1, with zero at 100. The ledger holds 786 renders and 1,474 blind rechecks. [Frame and drift measurements](action-returning-boot-depth-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

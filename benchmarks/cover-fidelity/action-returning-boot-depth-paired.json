@@ -1,0 +1,760 @@
+{
+  "archive": {
+    "anchor": "action-hair-grouping-full.png",
+    "references": [
+      "ref-08"
+    ],
+    "reviewers": [
+      "independent blind visual reviewer, archive a",
+      "independent blind visual reviewer, archive b"
+    ],
+    "comparisons": [
+      {
+        "candidate": "action-returning-boot-depth-with-plate.png",
+        "reviewed": 2,
+        "wins": 1,
+        "ties": 0,
+        "losses": 1,
+        "style": {
+          "minimum": 74,
+          "median": 76,
+          "maximum": 78
+        },
+        "pairedStyleDifference": {
+          "minimum": -6,
+          "median": -2.5,
+          "maximum": 1
+        },
+        "quality": {
+          "minimum": 88,
+          "median": 89.5,
+          "maximum": 91
+        },
+        "type": {
+          "minimum": 96,
+          "median": 97,
+          "maximum": 98
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, archive a",
+            "anchorStyle": 77,
+            "style": 78,
+            "quality": 91,
+            "type": 96
+          },
+          {
+            "reviewer": "independent blind visual reviewer, archive b",
+            "anchorStyle": 80,
+            "style": 74,
+            "quality": 88,
+            "type": 98
+          }
+        ]
+      },
+      {
+        "candidate": "action-returning-boot-depth-words.png",
+        "reviewed": 2,
+        "wins": 1,
+        "ties": 0,
+        "losses": 1,
+        "style": {
+          "minimum": 75,
+          "median": 77.5,
+          "maximum": 80
+        },
+        "pairedStyleDifference": {
+          "minimum": -5,
+          "median": -1,
+          "maximum": 3
+        },
+        "quality": {
+          "minimum": 88,
+          "median": 90.5,
+          "maximum": 93
+        },
+        "type": {
+          "minimum": 96,
+          "median": 97,
+          "maximum": 98
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, archive a",
+            "anchorStyle": 77,
+            "style": 80,
+            "quality": 93,
+            "type": 96
+          },
+          {
+            "reviewer": "independent blind visual reviewer, archive b",
+            "anchorStyle": 80,
+            "style": 75,
+            "quality": 88,
+            "type": 98
+          }
+        ]
+      }
+    ]
+  },
+  "immediate": {
+    "anchor": "action-collar-jacket-light-collar.png",
+    "references": [
+      "ref-08"
+    ],
+    "reviewers": [
+      "independent blind visual reviewer, target a",
+      "independent blind visual reviewer, target b"
+    ],
+    "comparisons": [
+      {
+        "candidate": "action-returning-boot-depth-with-plate.png",
+        "reviewed": 2,
+        "wins": 2,
+        "ties": 0,
+        "losses": 0,
+        "style": {
+          "minimum": 74,
+          "median": 74.5,
+          "maximum": 75
+        },
+        "pairedStyleDifference": {
+          "minimum": 1,
+          "median": 2.5,
+          "maximum": 4
+        },
+        "quality": {
+          "minimum": 91,
+          "median": 91.5,
+          "maximum": 92
+        },
+        "type": {
+          "minimum": 96,
+          "median": 97,
+          "maximum": 98
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, target a",
+            "anchorStyle": 70,
+            "style": 74,
+            "quality": 91,
+            "type": 98
+          },
+          {
+            "reviewer": "independent blind visual reviewer, target b",
+            "anchorStyle": 74,
+            "style": 75,
+            "quality": 92,
+            "type": 96
+          }
+        ]
+      },
+      {
+        "candidate": "action-returning-boot-depth-words.png",
+        "reviewed": 2,
+        "wins": 1,
+        "ties": 0,
+        "losses": 1,
+        "style": {
+          "minimum": 73,
+          "median": 75,
+          "maximum": 77
+        },
+        "pairedStyleDifference": {
+          "minimum": -1,
+          "median": 3,
+          "maximum": 7
+        },
+        "quality": {
+          "minimum": 93,
+          "median": 93,
+          "maximum": 93
+        },
+        "type": {
+          "minimum": 96,
+          "median": 97,
+          "maximum": 98
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, target a",
+            "anchorStyle": 70,
+            "style": 77,
+            "quality": 93,
+            "type": 98
+          },
+          {
+            "reviewer": "independent blind visual reviewer, target b",
+            "anchorStyle": 74,
+            "style": 73,
+            "quality": 93,
+            "type": 96
+          }
+        ]
+      }
+    ]
+  },
+  "reviews": {
+    "archive-a": [
+      {
+        "candidate": "action-returning-boot-depth-with-plate.png",
+        "sha256": "a03ceec1f8203556d015642038a9407bb7b9b9dfe86058168ebbaea4674b5856",
+        "origin": "generated-retouch",
+        "variant": "Action returning boot depth, with-plate",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The cropped reach and white title field align, though thin chains leave the middle-left shallower."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Cobalt and violet dominate the skirt where the source uses broader teal planes."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The large near iris and flat tongue shape simplify the source’s smaller eye and softly modeled smile."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Bright bands on the boot read as patent leather beside the source’s muted blue and lavender surfaces."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The badge, stacked credits, and imprint align closely, while the title stays just inside the trim."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the boot’s narrow white and electric-blue reflections with broad matte blue planes and a pale lavender cuff."
+      },
+      {
+        "candidate": "action-returning-boot-depth-words.png",
+        "sha256": "64eb4a45b2692c727ae59a5263aaebb8f500926ea0c95e4ac68872345d49b381",
+        "origin": "generated-retouch",
+        "variant": "Action returning boot depth, words",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The large foreground boot and links give the lower-left crop more depth, while the middle chain recedes to a fine line."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The navy shadows and bright cyan highlights create stronger contrast than the source’s more even teal modeling."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Heavy eyelash contours and a large, graphic mouth make the expression more emphatic than the source’s."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Repeated glossy bands across the gathered boot give it a polished leather finish."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The credit stack holds its white pocket, and the title, badge, and imprint follow the source’s hierarchy."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Paint the boot with fewer fold ridges, broad muted blue shading, and a distinct pale cuff."
+      },
+      {
+        "candidate": "action-hair-grouping-full.png",
+        "sha256": "e3f5e3de356a2b62692ddb4ac63a80311632f1c898248978f2d6c976a1951f73",
+        "origin": "generated-retouch",
+        "variant": "hair grouping, full",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The diagonal chain restores depth across the white field, though the tucked boot leaves a wider gap under the skirt."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Deep navy folds and sharp gold highlights make the lighting punchier than the source’s cooler, softer gradients."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Fine eyelid marks and lip highlights are closer to the source, while the overlapping hand contours are busier."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Hard white chain reflections and speckled shoulder gold look more mirror-polished than the source’s broad painted highlights."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The title and badge preserve the hierarchy, but the diagonal link crowds the lower credit."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Paint the chain with broad blue-gray bands and subdued white highlights, especially where it passes behind the credits."
+      }
+    ],
+    "archive-b": [
+      {
+        "candidate": "action-returning-boot-depth-words.png",
+        "sha256": "64eb4a45b2692c727ae59a5263aaebb8f500926ea0c95e4ac68872345d49b381",
+        "origin": "generated-retouch",
+        "variant": "Action returning boot depth, words",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The masthead and outstretched arm frame the face as in the source, but the enlarged lower-left boot dominates the foreground."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The blue and red palette is close, with softer pink skin shadows and broader violet reflections."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The eye, ear, and palm use heavier linework, and the open smile has a simpler interior."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The boot reads as glossy leather, with tight wrinkles and bright buckle highlights where the source uses broad painted planes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The cover preserves the oversized serif title, ringed volume number, stacked credits, and bottom imprint. The title edges are less cropped."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the boot with broad blue planes and a pale cuff, reducing the tight wrinkles and specular highlights."
+      },
+      {
+        "candidate": "action-returning-boot-depth-with-plate.png",
+        "sha256": "a03ceec1f8203556d015642038a9407bb7b9b9dfe86058168ebbaea4674b5856",
+        "origin": "generated-retouch",
+        "variant": "Action returning boot depth, with-plate",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The title and figure overlap cleanly, but the uninterrupted left chain and enlarged boot create a heavy lower-left column."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The bright magenta skirt edge and electric blue boot reflections compete with the face."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The face has a clean silhouette, but the heavy lashes and dark mouth outline are stronger than in the source."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The long, polished boot folds and oversized foreground links read more smoothly modeled than the source's painted details."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title, badge, credits, and imprint have the expected manga hierarchy. The serif lettering sits farther inside the trim."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the narrow electric-blue boot highlights with a few broad, muted blue-gray planes."
+      },
+      {
+        "candidate": "action-hair-grouping-full.png",
+        "sha256": "e3f5e3de356a2b62692ddb4ac63a80311632f1c898248978f2d6c976a1951f73",
+        "origin": "generated-retouch",
+        "variant": "hair grouping, full",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The small bent boot and looping chains restore more open space and depth, although one diagonal chain crowds the lower credit."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The warm rim light and firmer pink arm shadows come closer to the source, with brighter white glints on the collar."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The mouth highlights are closer, but clustered strokes around the eye and dense palm creases interrupt the clean contours."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The flatter skirt and warm collar strokes resemble the source's paint, while the chains are markedly more mirror-bright."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The masthead and volume badge read immediately, but the chain grazes the lower credit and competes with its silhouette."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Simplify the eye to a clean upper lash contour and a few distinct highlights, removing the broken marks around the lid."
+      }
+    ],
+    "target-a": [
+      {
+        "candidate": "action-returning-boot-depth-with-plate.png",
+        "sha256": "a03ceec1f8203556d015642038a9407bb7b9b9dfe86058168ebbaea4674b5856",
+        "origin": "generated-retouch",
+        "variant": "Action returning boot depth, with-plate",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The hand and title anchor the silhouette, while the enlarged boot and links crowd the lower-left opening."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The cyan, navy, and magenta palette tracks the reference, with brighter electric-blue reflections on the boot."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The fine outlines and red eyes read similarly, though the wide mouth and heavier upper lashes change the expression."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The boot and chain have smooth, hard specular bands where the reference uses softer, broken reflections."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The overlapping serif title, ringed numeral, and stacked credits follow the reference hierarchy, with the numeral slightly higher."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Soften and break up the boot’s long electric-blue highlights to give the leather the quieter finish of the reference."
+      },
+      {
+        "candidate": "action-collar-jacket-light-collar.png",
+        "sha256": "9498f0ebee48a203242980f999b29fe69a7089395228881254d8b02e16a91326",
+        "origin": "generated-retouch",
+        "variant": "Action collar and jacket light, collar",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 14,
+            "evidence": "The compact boot leaves more white space beneath the skirt, but the low horizontal chain weakens the diagonal flow."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The jacket retains the reference’s cyan-to-navy range, while the boot introduces isolated bright cyan and gold accents."
+          },
+          "drawing": {
+            "score": 12,
+            "evidence": "The face is cleanly inked, but the boot’s compressed ankle and squared toe make the foot hard to read."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "The boot’s reflections break into abrupt blue, white, and gold patches that obscure its volume."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The serif masthead, colored numeral, and credit stack read clearly, though the imprint sits close to the busy chain."
+          }
+        },
+        "quality": {
+          "score": 83,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Redraw the boot around a single readable ankle-to-toe silhouette and carry one continuous lighting direction over it."
+      },
+      {
+        "candidate": "action-returning-boot-depth-words.png",
+        "sha256": "64eb4a45b2692c727ae59a5263aaebb8f500926ea0c95e4ac68872345d49b381",
+        "origin": "generated-retouch",
+        "variant": "Action returning boot depth, words",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The boot tucks under the skirt on a clear diagonal, though the oversized left links consume more white space than the reference."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The dark blue cloth and peach skin fit the palette, with stronger violet and electric-blue reflections in the lower foreground."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The angled buckle follows the boot’s form, while the dense lash line and large mouth make the face more graphic."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The curved leather folds and beveled buckle read cleanly, but their crisp shine is stronger than the reference’s painted finish."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The overlapping black serif title, circular numeral, and compact credits establish the same hierarchy, with a bolder bottom imprint."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Reduce the intensity and edge sharpness of the highlights on the boot folds and gold buckle."
+      }
+    ],
+    "target-b": [
+      {
+        "candidate": "action-returning-boot-depth-with-plate.png",
+        "sha256": "a03ceec1f8203556d015642038a9407bb7b9b9dfe86058168ebbaea4674b5856",
+        "origin": "generated-retouch",
+        "variant": "Action returning boot depth, with-plate",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The title and upper silhouette read similarly. The diagonal boot and enlarged foreground links fill more of the lower-left opening."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Navy, cyan, pink, and red echo the reference, with deeper shadows and more saturated blue highlights."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The wide, sharply outlined smile and crisp lashes are more graphic than the reference’s softer facial inks."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The boot has tight specular streaks and sculpted wrinkles where the reference uses broad painted facets."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The serif title, ringed volume badge, and credit stack align closely. The creator lettering is squarer and more spread out."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the boot with broad blue-gray planes and a pale cuff accent, reducing the number and intensity of the specular streaks."
+      },
+      {
+        "candidate": "action-collar-jacket-light-collar.png",
+        "sha256": "9498f0ebee48a203242980f999b29fe69a7089395228881254d8b02e16a91326",
+        "origin": "generated-retouch",
+        "variant": "Action collar and jacket light, collar",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The tucked foot preserves more white space below the skirt, and the chain crosses behind it on a diagonal similar to the reference."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The cool cloth and warm skin follow the reference palette, though the cobalt and red are more saturated."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The small boot has a kinked sole contour and crowded strap edges. The face retains harder outlines than the reference."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "Fragmented yellow and cyan glints give the boot a harsher finish than the reference’s broad satin highlights."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title overlap and badge scale are close. The small publisher mark sits against a busier cluster of boot and chain detail."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Paint the tucked boot in three continuous value planes with one broad cuff highlight, replacing the scattered glints."
+      },
+      {
+        "candidate": "action-returning-boot-depth-words.png",
+        "sha256": "64eb4a45b2692c727ae59a5263aaebb8f500926ea0c95e4ac68872345d49b381",
+        "origin": "generated-retouch",
+        "variant": "Action returning boot depth, words",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The large upright boot and heavy links dominate the lower-left corner and compress the white space under the skirt."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The navy and red balance is close, but the boot’s near-black shadows and bright cobalt streaks widen the contrast."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The outer contours and facial features are consistently crisp. The reference varies line weight more along the cheek and clothing edges."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "The mirror-bright buckle and layered leather highlights are more polished than the reference’s simpler painted surfaces."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized serif title and compact imprint read clearly as volume typography. The creator credits have a more rigid stroke rhythm."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the boot’s electric-blue streaks and mirror-bright buckle accents with wider, softer blue-gray and muted gold highlights."
+      }
+    ]
+  }
+}

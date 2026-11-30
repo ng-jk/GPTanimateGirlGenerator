@@ -36082,6 +36082,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Break up the braid’s even shading with a few irregular pale-gold highlights that follow the lit ridges."
+    },
+    {
+      "candidate": "action-returning-boot-depth-with-plate.png",
+      "sha256": "a03ceec1f8203556d015642038a9407bb7b9b9dfe86058168ebbaea4674b5856",
+      "origin": "generated-retouch",
+      "variant": "Action returning boot depth, with-plate",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, archive a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The cropped reach and white title field align, though thin chains leave the middle-left shallower."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Cobalt and violet dominate the skirt where the source uses broader teal planes."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The large near iris and flat tongue shape simplify the source’s smaller eye and softly modeled smile."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "Bright bands on the boot read as patent leather beside the source’s muted blue and lavender surfaces."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The badge, stacked credits, and imprint align closely, while the title stays just inside the trim."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Replace the boot’s narrow white and electric-blue reflections with broad matte blue planes and a pale lavender cuff."
+    },
+    {
+      "candidate": "action-returning-boot-depth-words.png",
+      "sha256": "64eb4a45b2692c727ae59a5263aaebb8f500926ea0c95e4ac68872345d49b381",
+      "origin": "generated-retouch",
+      "variant": "Action returning boot depth, words",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, archive a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The large foreground boot and links give the lower-left crop more depth, while the middle chain recedes to a fine line."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The navy shadows and bright cyan highlights create stronger contrast than the source’s more even teal modeling."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "Heavy eyelash contours and a large, graphic mouth make the expression more emphatic than the source’s."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "Repeated glossy bands across the gathered boot give it a polished leather finish."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The credit stack holds its white pocket, and the title, badge, and imprint follow the source’s hierarchy."
+        }
+      },
+      "quality": {
+        "score": 93,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Paint the boot with fewer fold ridges, broad muted blue shading, and a distinct pale cuff."
     }
   ],
   "crossChecks": [
@@ -54398,6 +54490,116 @@
         "type": 96
       },
       "note": "Reduce the width of the skirt’s left flare so the lower silhouette leaves a white opening closer to the source."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "archive-a",
+      "scores": {
+        "style": 77,
+        "quality": 90,
+        "type": 94
+      },
+      "note": "Paint the chain with broad blue-gray bands and subdued white highlights, especially where it passes behind the credits."
+    },
+    {
+      "candidate": "action-returning-boot-depth-words.png",
+      "reference": "ref-08",
+      "group": "archive-b",
+      "scores": {
+        "style": 75,
+        "quality": 88,
+        "type": 98
+      },
+      "note": "Repaint the boot with broad blue planes and a pale cuff, reducing the tight wrinkles and specular highlights."
+    },
+    {
+      "candidate": "action-returning-boot-depth-with-plate.png",
+      "reference": "ref-08",
+      "group": "archive-b",
+      "scores": {
+        "style": 74,
+        "quality": 88,
+        "type": 98
+      },
+      "note": "Replace the narrow electric-blue boot highlights with a few broad, muted blue-gray planes."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "archive-b",
+      "scores": {
+        "style": 80,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Simplify the eye to a clean upper lash contour and a few distinct highlights, removing the broken marks around the lid."
+    },
+    {
+      "candidate": "action-returning-boot-depth-with-plate.png",
+      "reference": "ref-08",
+      "group": "target-a",
+      "scores": {
+        "style": 74,
+        "quality": 91,
+        "type": 98
+      },
+      "note": "Soften and break up the boot’s long electric-blue highlights to give the leather the quieter finish of the reference."
+    },
+    {
+      "candidate": "action-collar-jacket-light-collar.png",
+      "reference": "ref-08",
+      "group": "target-a",
+      "scores": {
+        "style": 70,
+        "quality": 83,
+        "type": 97
+      },
+      "note": "Redraw the boot around a single readable ankle-to-toe silhouette and carry one continuous lighting direction over it."
+    },
+    {
+      "candidate": "action-returning-boot-depth-words.png",
+      "reference": "ref-08",
+      "group": "target-a",
+      "scores": {
+        "style": 77,
+        "quality": 93,
+        "type": 98
+      },
+      "note": "Reduce the intensity and edge sharpness of the highlights on the boot folds and gold buckle."
+    },
+    {
+      "candidate": "action-returning-boot-depth-with-plate.png",
+      "reference": "ref-08",
+      "group": "target-b",
+      "scores": {
+        "style": 75,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Repaint the boot with broad blue-gray planes and a pale cuff accent, reducing the number and intensity of the specular streaks."
+    },
+    {
+      "candidate": "action-collar-jacket-light-collar.png",
+      "reference": "ref-08",
+      "group": "target-b",
+      "scores": {
+        "style": 74,
+        "quality": 86,
+        "type": 95
+      },
+      "note": "Paint the tucked boot in three continuous value planes with one broad cuff highlight, replacing the scattered glints."
+    },
+    {
+      "candidate": "action-returning-boot-depth-words.png",
+      "reference": "ref-08",
+      "group": "target-b",
+      "scores": {
+        "style": 73,
+        "quality": 93,
+        "type": 96
+      },
+      "note": "Replace the boot’s electric-blue streaks and mirror-bright buckle accents with wider, softer blue-gray and muted gold highlights."
     }
   ]
 }
