@@ -1,0 +1,18 @@
+{
+  "method": "Compare a flat-black masthead and compact imprint with and without a transparent placement plate. Both edit the selected Épée cover. Review both in three independent blind groups.",
+  "origin": "generated-retouch",
+  "reference": "ref-03",
+  "anchor": "epee-rear-hair-paint-planes-words.png",
+  "target": "epee-rear-hair-paint-planes-words.png",
+  "sampling": "regions/epee-masthead-and-imprint.json",
+  "reviewRegions": "regions/epee-masthead-and-imprint.json",
+  "draft": "drafts/epee-masthead-and-imprint.json",
+  "matrix": "drafts/epee-masthead-and-imprint-matrix.json",
+  "plate": {
+    "file": "epee-masthead-and-imprint-plate.png",
+    "recipe": "drafts/epee-masthead-and-imprint.json",
+    "fullSize": true,
+    "transparent": true,
+    "sha256": "27befc4d017e94a61285a47869e55f0ce1d0d252231539aafe76c3c830e61ccd"
+  }
+}

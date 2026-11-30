@@ -1,0 +1,491 @@
+{
+  "reference": "ref-03",
+  "sourceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+  "anchor": "epee-rear-hair-paint-planes-words.png",
+  "anchorSha256": "6484fb584e5ead67fd1c11ca22be628aaa2487c4c3a8a51348a81c73e5e8564c",
+  "anchorFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1649
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.1213,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "target": "epee-rear-hair-paint-planes-words.png",
+  "targetSha256": "6484fb584e5ead67fd1c11ca22be628aaa2487c4c3a8a51348a81c73e5e8564c",
+  "sampling": "regions/epee-masthead-and-imprint.json",
+  "anchorPaint": [
+    {
+      "label": "Black masthead and upper trim",
+      "metrics": {
+        "p50": {
+          "render": 0.8,
+          "source": 0.6824
+        },
+        "p90": {
+          "render": 0.9961,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.6026,
+          "source": 0.5666
+        },
+        "brightShare": {
+          "render": 0.5137,
+          "source": 0.4802
+        },
+        "nearWhiteShare": {
+          "render": 0.4445,
+          "source": 0.3804
+        },
+        "meanSaturation": {
+          "render": 0.2126,
+          "source": 0.3524
+        },
+        "meanBlueMinusRed": {
+          "render": 0.0037,
+          "source": -0.0116
+        },
+        "strongEdgeShare": {
+          "render": 0.0913,
+          "source": 0.1074
+        },
+        "quietEdgeShare": {
+          "render": 0.7903,
+          "source": 0.7703
+        }
+      }
+    },
+    {
+      "label": "Publisher imprint and rear hair",
+      "metrics": {
+        "p50": {
+          "render": 0.3059,
+          "source": 0.4
+        },
+        "p90": {
+          "render": 0.9922,
+          "source": 0.7333
+        },
+        "meanLuma": {
+          "render": 0.4393,
+          "source": 0.4369
+        },
+        "brightShare": {
+          "render": 0.2212,
+          "source": 0.0909
+        },
+        "nearWhiteShare": {
+          "render": 0.1879,
+          "source": 0.0092
+        },
+        "meanSaturation": {
+          "render": 0.4217,
+          "source": 0.4859
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1887,
+          "source": 0.2785
+        },
+        "strongEdgeShare": {
+          "render": 0.0557,
+          "source": 0.0368
+        },
+        "quietEdgeShare": {
+          "render": 0.844,
+          "source": 0.7788
+        }
+      }
+    }
+  ],
+  "targetPaint": [
+    {
+      "label": "Black masthead and upper trim",
+      "metrics": {
+        "p50": {
+          "render": 0.8,
+          "source": 0.6824
+        },
+        "p90": {
+          "render": 0.9961,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.6026,
+          "source": 0.5666
+        },
+        "brightShare": {
+          "render": 0.5137,
+          "source": 0.4802
+        },
+        "nearWhiteShare": {
+          "render": 0.4445,
+          "source": 0.3804
+        },
+        "meanSaturation": {
+          "render": 0.2126,
+          "source": 0.3524
+        },
+        "meanBlueMinusRed": {
+          "render": 0.0037,
+          "source": -0.0116
+        },
+        "strongEdgeShare": {
+          "render": 0.0913,
+          "source": 0.1074
+        },
+        "quietEdgeShare": {
+          "render": 0.7903,
+          "source": 0.7703
+        }
+      }
+    },
+    {
+      "label": "Publisher imprint and rear hair",
+      "metrics": {
+        "p50": {
+          "render": 0.3059,
+          "source": 0.4
+        },
+        "p90": {
+          "render": 0.9922,
+          "source": 0.7333
+        },
+        "meanLuma": {
+          "render": 0.4393,
+          "source": 0.4369
+        },
+        "brightShare": {
+          "render": 0.2212,
+          "source": 0.0909
+        },
+        "nearWhiteShare": {
+          "render": 0.1879,
+          "source": 0.0092
+        },
+        "meanSaturation": {
+          "render": 0.4217,
+          "source": 0.4859
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1887,
+          "source": 0.2785
+        },
+        "strongEdgeShare": {
+          "render": 0.0557,
+          "source": 0.0368
+        },
+        "quietEdgeShare": {
+          "render": 0.844,
+          "source": 0.7788
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "epee-masthead-and-imprint-words.png",
+      "condition": "words",
+      "sha256": "12a5543b422b5d998155286375466eacd06e49383112a9e9c1927805dc112972",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1649
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Black masthead and upper trim",
+          "metrics": {
+            "p50": {
+              "render": 0.6902,
+              "source": 0.6824
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.5639,
+              "source": 0.5666
+            },
+            "brightShare": {
+              "render": 0.4827,
+              "source": 0.4802
+            },
+            "nearWhiteShare": {
+              "render": 0.4134,
+              "source": 0.3804
+            },
+            "meanSaturation": {
+              "render": 0.2116,
+              "source": 0.3524
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0059,
+              "source": -0.0116
+            },
+            "strongEdgeShare": {
+              "render": 0.0899,
+              "source": 0.1074
+            },
+            "quietEdgeShare": {
+              "render": 0.7953,
+              "source": 0.7703
+            }
+          }
+        },
+        {
+          "label": "Publisher imprint and rear hair",
+          "metrics": {
+            "p50": {
+              "render": 0.3176,
+              "source": 0.4
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 0.7333
+            },
+            "meanLuma": {
+              "render": 0.4544,
+              "source": 0.4369
+            },
+            "brightShare": {
+              "render": 0.2496,
+              "source": 0.0909
+            },
+            "nearWhiteShare": {
+              "render": 0.1982,
+              "source": 0.0092
+            },
+            "meanSaturation": {
+              "render": 0.4033,
+              "source": 0.4859
+            },
+            "meanBlueMinusRed": {
+              "render": 0.18,
+              "source": 0.2785
+            },
+            "strongEdgeShare": {
+              "render": 0.0612,
+              "source": 0.0368
+            },
+            "quietEdgeShare": {
+              "render": 0.8324,
+              "source": 0.7788
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0,
+          0,
+          1,
+          0.238
+        ],
+        [
+          0.622,
+          0.936,
+          0.378,
+          0.063
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 62350,
+          "meanChannelDelta": 0.0586,
+          "changedShare": 0.1457
+        },
+        "protected": {
+          "pixels": 174450,
+          "meanChannelDelta": 0.0119,
+          "changedShare": 0.0105
+        }
+      }
+    },
+    {
+      "candidate": "epee-masthead-and-imprint-with-plate.png",
+      "condition": "with-plate",
+      "sha256": "012c825a0966d7864b416df9f0c1b430791d8290dd913cf89d1d2fecde8ef151",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1649
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": 0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Black masthead and upper trim",
+          "metrics": {
+            "p50": {
+              "render": 0.7843,
+              "source": 0.6824
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.5935,
+              "source": 0.5666
+            },
+            "brightShare": {
+              "render": 0.5109,
+              "source": 0.4802
+            },
+            "nearWhiteShare": {
+              "render": 0.448,
+              "source": 0.3804
+            },
+            "meanSaturation": {
+              "render": 0.1645,
+              "source": 0.3524
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0044,
+              "source": -0.0116
+            },
+            "strongEdgeShare": {
+              "render": 0.0875,
+              "source": 0.1074
+            },
+            "quietEdgeShare": {
+              "render": 0.7998,
+              "source": 0.7703
+            }
+          }
+        },
+        {
+          "label": "Publisher imprint and rear hair",
+          "metrics": {
+            "p50": {
+              "render": 0.302,
+              "source": 0.4
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 0.7333
+            },
+            "meanLuma": {
+              "render": 0.4399,
+              "source": 0.4369
+            },
+            "brightShare": {
+              "render": 0.2404,
+              "source": 0.0909
+            },
+            "nearWhiteShare": {
+              "render": 0.1911,
+              "source": 0.0092
+            },
+            "meanSaturation": {
+              "render": 0.4291,
+              "source": 0.4859
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1964,
+              "source": 0.2785
+            },
+            "strongEdgeShare": {
+              "render": 0.0645,
+              "source": 0.0368
+            },
+            "quietEdgeShare": {
+              "render": 0.847,
+              "source": 0.7788
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0,
+          0,
+          1,
+          0.238
+        ],
+        [
+          0.622,
+          0.936,
+          0.378,
+          0.063
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 62350,
+          "meanChannelDelta": 0.2919,
+          "changedShare": 0.4267
+        },
+        "protected": {
+          "pixels": 174450,
+          "meanChannelDelta": 0.0153,
+          "changedShare": 0.036
+        }
+      }
+    }
+  ]
+}

@@ -1103,6 +1103,12 @@ Both edits asked for dusty mauve on the upper lock and restrained blue-teal refl
 
 The words-only edit changed 3.28% of sampled pixels outside the planned hair window, compared with 5.50% for the crop-assisted edit. The crops also shifted the far sleeve's pale highlight toward violet. Both stayed within 0.13% of the source aspect ratio. The words-only version enters at its lowest observed score of 78. The ten-cover average moves from 81.5 to 81.2 because the outgoing 81 was recorded in an earlier review. Zero covers reach 100. The ledger holds 800 renders and 1,532 blind rechecks. [Frame, paint and drift measurements](epee-rear-hair-paint-planes-measurements.json) · [Updated selection](reviews.json)
 
+## Testing Épée's masthead and publisher imprint together
+
+Both edits asked for solid near-black masthead ink, wider side bleed and a condensed lower-right imprint. The second attached a transparent placement proof. Words alone scored 79, 81 and 82 for style. The proof scored 78, 82 and 80. The selected cover scored 81, 82 and 82 in the same groups. Both edits cleared the finish and cover-type minimums. Reviewers preferred the original footer's tracking and cropped red mark. They saw flatter black ink in the new mastheads, with the wider proof changing the shape of the first two letters. [Exact prompts and placement recipe](epee-masthead-and-imprint-experiments.json) · [Blind comparisons](epee-masthead-and-imprint-paired.json)
+
+The words-only edit changed 1.05% of sampled pixels outside the two print windows, compared with 3.60% for the proof. The original stays in the selection at a ten-cover average of 81.2, with zero at 100. The ledger holds 802 renders and 1,539 blind rechecks. [Frame and drift measurements](epee-masthead-and-imprint-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

@@ -36818,6 +36818,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Extend the thin warm rim to the exposed lower-right lock and interrupt its long brush bands with small, uneven pink and blue paint patches."
+    },
+    {
+      "candidate": "epee-masthead-and-imprint-words.png",
+      "sha256": "12a5543b422b5d998155286375466eacd06e49383112a9e9c1927805dc112972",
+      "origin": "generated-retouch",
+      "variant": "Épée masthead and imprint, words",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The raised arm and sword frame the face, while the bent knee occupies more of the lower cover."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The blue-violet shadows and cyan glove bounce match, but warmer highlights are scarce in the hair."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The eyes have finer lashes and the gripping fingers have heavier outlines."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The glove has faceted highlights and the sword guard has unusually sharp specular dots."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The oversized masthead and volume badge sit close to the reference positions, but the condensed imprint and red plus have a different rhythm."
+        }
+      },
+      "quality": {
+        "score": 94,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Soften the light-to-shadow transition across the glove knuckles into a continuous pink-to-cyan gradient."
+    },
+    {
+      "candidate": "epee-masthead-and-imprint-with-plate.png",
+      "sha256": "012c825a0966d7864b416df9f0c1b430791d8290dd913cf89d1d2fecde8ef151",
+      "origin": "generated-retouch",
+      "variant": "Épée masthead and imprint, with-plate",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The vertical blade and diagonally raised arm preserve the main silhouette, with less breathing room around the lower figure."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The saturated violet-cyan palette fits, though the face and front of the jacket stay more evenly lit."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The face retains the expressive eyes and smile, with sharper lashes and a heavier outer contour on the grip."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The glove folds and hair shine break into shorter planes, and the guard has pinpoint reflections."
+        },
+        "typography": {
+          "score": 16,
+          "evidence": "The distinct upright letters and condensed plus-sign imprint look more like a conventional logo lockup."
+        }
+      },
+      "quality": {
+        "score": 94,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Blend the stepped glove highlights into a broad reflection that warms at the top and cools beneath the thumb."
     }
   ],
   "crossChecks": [
@@ -55882,6 +55974,83 @@
         "type": 96
       },
       "note": "Redraw the central fringe into shorter angular wedges and narrow the lower cheek contour to bring the face silhouette closer to the reference."
+    },
+    {
+      "candidate": "epee-rear-hair-paint-planes-words.png",
+      "reference": "ref-03",
+      "group": "a",
+      "scores": {
+        "style": 81,
+        "quality": 94,
+        "type": 99
+      },
+      "note": "Replace the isolated white dots along the guard rim with a broad yellow-gold reflection."
+    },
+    {
+      "candidate": "epee-masthead-and-imprint-words.png",
+      "reference": "ref-03",
+      "group": "b",
+      "scores": {
+        "style": 81,
+        "quality": 92,
+        "type": 95
+      },
+      "note": "Use broader, smoother reflections on the glove and sword guard, with fewer isolated highlights."
+    },
+    {
+      "candidate": "epee-masthead-and-imprint-with-plate.png",
+      "reference": "ref-03",
+      "group": "b",
+      "scores": {
+        "style": 82,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Unify the gauntlet highlights into one broad light band that rolls into the cyan wrist shadow."
+    },
+    {
+      "candidate": "epee-rear-hair-paint-planes-words.png",
+      "reference": "ref-03",
+      "group": "b",
+      "scores": {
+        "style": 82,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Repaint the fringe with a continuous cream-pink highlight ribbon and fewer hard-edged patches."
+    },
+    {
+      "candidate": "epee-masthead-and-imprint-with-plate.png",
+      "reference": "ref-03",
+      "group": "c",
+      "scores": {
+        "style": 80,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Repaint the sword guard and buttons with broad yellow-gold planes and a few sharply placed glints."
+    },
+    {
+      "candidate": "epee-masthead-and-imprint-words.png",
+      "reference": "ref-03",
+      "group": "c",
+      "scores": {
+        "style": 82,
+        "quality": 92,
+        "type": 98
+      },
+      "note": "Simplify the grip crossings and guard ornament to a few clean shapes, retaining a narrow bright reflection on the rim."
+    },
+    {
+      "candidate": "epee-rear-hair-paint-planes-words.png",
+      "reference": "ref-03",
+      "group": "c",
+      "scores": {
+        "style": 82,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Consolidate the lower hair ribbons into clean pink, violet, and cyan highlight shapes with only a few fine strand lines."
     }
   ]
 }
