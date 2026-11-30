@@ -1405,6 +1405,16 @@ Steel Warden's stepped recess and ivory reflection scored 88, 87 and 81 for styl
 
 The shortlist mean rose from 82.8 to 83.4. The ledger holds 893 renders and 2,024 blind rechecks. The strict gate accepts zero covers at 100. [Drafts, exact prompts, blind reviews, and measurements](reach-sash-ink-and-warden-plate-reflection-study.json)
 
+## Separating Steel Warden’s fringe and print corrections
+
+The first two GPT Image edits consolidated fine fringe strokes into a few broad locks. The crop-guided version scored 83, 79 and 83 for style and won all three matched comparisons against the selected cover. Its finish ranged from 85 to 90. The words-only version scored 80, 83 and 79. Reviewers liked its staggered tips and found a dark seam and smooth inner fringe less like the painted source.
+
+Two follow-ups started from the crop-guided version. The narrower division edit shifted 6.99% of sampled pixels inside the planned window above the color-change threshold. The version with a transparent outline used stronger shape wording and shifted 21.23%. It formed a visibly separate smaller lock under the main sweep. It scored 80, 83 and 81 for style, winning all three comparisons against the selected cover and its direct input. Illustration finish was 90 in all three reviews. Cover recognition was 95, 89 and 94. The outline and wording changed together in this comparison.
+
+A final typography-only edit replaced the mottled masthead fill with charcoal ink and made the small red imprint mark readable. Typography gained three points out of 20 in all three matched reviews against its input. Manga-cover recognition went from 94, 86 and 89 to 98, 91 and 94. The print edit won all three style comparisons with scores of 85, 81 and 82. Finish scored 92, 88 and 91. The edit changed 1.86% of sampled pixels outside the planned print windows. The five variants kept the reference aspect ratio within 0.13%.
+
+None of the revisions cleared both finish and cover-type minimums across its review panel. The shortlist remains at 83.4 for style, with zero covers at 100. The ledger holds 898 renders and 2,049 blind rechecks. [Drafts, exact prompts, blind comparisons, and measurements](warden-fringe-and-print-ink-study.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

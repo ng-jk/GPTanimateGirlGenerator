@@ -1,0 +1,26 @@
+{
+  "mode": "edit",
+  "canvas": { "width": 954, "height": 1648 },
+  "brief": "Resolve the oversized middle forelock into two visibly staggered curved shapes.",
+  "focal": "Two distinct pink locks frame the existing red-eyed gaze, joined by the same broken ivory light.",
+  "decisions": {
+    "moment": "Keep the look and forward movement fixed.",
+    "values": "Broader blush on the upper lock, with a narrower shaded inner lock below and a pale reflection on both.",
+    "light": "Let the reflection continue across the two locks with a slight offset at the contact.",
+    "space": "Separate the locks in the marked curved corridor without entering the eye or face.",
+    "color": "Pink ivory, warm blush and a deep plum contact.",
+    "material": "A clean tapered ink edge and a short opaque cast shadow.",
+    "finish": "Keep the full printed page and remove the marker."
+  },
+  "references": [
+    { "id": "target", "role": "target", "file": "../reference-inputs/warden-fringe-lock-ink-crop.png", "use": "Edit this entire generated cover. The only change is inside the large pink forehead lock." },
+    { "id": "position", "role": "layout", "file": "../reference-inputs/warden-fringe-positioned-locks-outline.png", "use": "The narrow green outline on a clear layer locates the curved corridor for the new hair overlap. Interpret its centerline, not the shape of both edges. Remove all green and all annotation from the result." }
+  ],
+  "change": [
+    "Clearly separate the single broad blush sweep above the eye at image left into two adjoining curved locks. Follow the center of the marked corridor to give the larger upper lock a distinct plum overlap edge and a pointed lower-left tip. Create a smaller visible pink face directly beneath that edge. Its tip ends a short distance beside the larger one, still entirely inside the current pink shape. The new edge is a tapered hair contour, with enough dark plum at the overlap to distinguish the two shapes in close-up. Offset the pale reflection a little at the join, keeping the same broad ivory-pink light. Keep the outer forehead fringe shape, scalp part, crown, side hair, ornament, eyebrows, eyes and skin fixed. Leave the rest of the full cover untouched."
+  ],
+  "preserve": [
+    "Return the whole 477:824 image with the same face and body, all props, armor, all title and cover lettering, volume badge, imprint and trim contacts."
+  ],
+  "exclude": ["green markings", "two outlines following the guide", "drawn stripes on the forehead", "new fringe across the eye", "new lettering"]
+}

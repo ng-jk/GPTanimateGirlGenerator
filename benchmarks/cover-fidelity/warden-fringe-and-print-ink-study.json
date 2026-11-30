@@ -1,0 +1,3121 @@
+{
+  "reference": "ref-19",
+  "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+  "incumbent": "warden-front-plate-overlap-words.png",
+  "incumbentSha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+  "evidence": [
+    {
+      "candidate": "warden-fringe-lock-ink-crop.png",
+      "sha256": "51ae6b747dae490ab547207d94ce784c297739795d608abc3bb26d3b54d54c88",
+      "target": "warden-front-plate-overlap-words.png",
+      "targetSha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+      "origin": "generated-retouch",
+      "draft": "drafts/warden-fringe-lock-ink.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRedraw the front pink fringe as a few legible ink-defined locks.\n\nChange only these elements:\n- Redraw only the front pink locks which sweep between the crown part and the original brow. Consolidate the closely spaced fine marks into three main overlapping locks across the forehead. Keep the overall fringe edge including both outermost points, and leave the eyebrow and eyes where they are. Give each principal overlap one narrow plum-brown contour, firmer near the meeting point and quickly thinning into a short break toward its tip. The inner faces carry broad blush and rose paint, with one pale ivory-pink light crossing the upper faces in irregular unequal pieces, changing width at the overlaps. Leave broad quiet color between the overlaps and the light. Keep only one or two fine accents in the deepest turn. Retain the older pale crown, flying lengths, sideburns and blue ornament. Keep the eyes and gaze, skin, print and everything outside the fringe intact.\n\nPreserve these elements:\n- Return the full 477:824 cover. Preserve the character identity, facial expression, both gloves and swords, armor, entire flying hair outline, blue head ornament, both titles, credits, badge, imprint and trim.\n\nImage inputs in attachment order:\nImage 1 (target): Use this entire generated cover as the edit target. Hold the drawing and all print outside the frontal pink fringe.\nImage 2 (finish): Read the few ink boundaries where frontal locks actually overlap and the broad transparent-to-ivory turns. Preserve the character and the positions of all facial details in Image 1.\n\nKeep the image free of uniform strand lines, glitter points, a single straight light stripe, new locks crossing the pupils, new text or border.",
+      "attachments": [
+        "warden-front-plate-overlap-words.png",
+        "warden-fringe-lock-ink-finish.png"
+      ],
+      "finishReference": {
+        "file": "warden-fringe-lock-ink-finish.png",
+        "region": [
+          0.469,
+          0.115,
+          0.369,
+          0.185
+        ],
+        "sha256": "9b1acabe3d9c087d6ae04ed4e27f98d257a62c3bfc74dc356ca6f141a4498fca"
+      },
+      "regionRecipe": "regions/warden-fringe-lock-ink.json",
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 0.13,
+        "withinTolerance": true
+      },
+      "editRegions": [
+        [
+          0.411,
+          0.125,
+          0.48,
+          0.205
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 23496,
+          "meanChannelDelta": 0.0806,
+          "changedShare": 0.4497
+        },
+        "protected": {
+          "pixels": 213304,
+          "meanChannelDelta": 0.0162,
+          "changedShare": 0.0336
+        }
+      },
+      "paint": [
+        {
+          "label": "Fringe and ink overlaps",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6504,
+              "min": 0.6587,
+              "max": 0.6587,
+              "median": 0.6587,
+              "delta": -0.0083,
+              "outside": -0.0083
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0843,
+              "min": -0.0911,
+              "max": -0.0911,
+              "median": -0.0911,
+              "delta": 0.0068,
+              "outside": 0.0068
+            },
+            "nearWhiteShare": {
+              "observed": 0.0473,
+              "min": 0.1183,
+              "max": 0.1183,
+              "median": 0.1183,
+              "delta": -0.071,
+              "outside": -0.071
+            },
+            "darkShare": {
+              "observed": 0.0931,
+              "min": 0.1294,
+              "max": 0.1294,
+              "median": 0.1294,
+              "delta": -0.0363,
+              "outside": -0.0363
+            },
+            "strongEdgeShare": {
+              "observed": 0.0833,
+              "min": 0.0993,
+              "max": 0.0993,
+              "median": 0.0993,
+              "delta": -0.016,
+              "outside": -0.016
+            }
+          }
+        },
+        {
+          "label": "Eyes, brow and fringe boundary",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5928,
+              "min": 0.5948,
+              "max": 0.5948,
+              "median": 0.5948,
+              "delta": -0.002,
+              "outside": -0.002
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.1098,
+              "min": -0.1018,
+              "max": -0.1018,
+              "median": -0.1018,
+              "delta": -0.008,
+              "outside": -0.008
+            },
+            "nearWhiteShare": {
+              "observed": 0.0197,
+              "min": 0.036,
+              "max": 0.036,
+              "median": 0.036,
+              "delta": -0.0163,
+              "outside": -0.0163
+            },
+            "darkShare": {
+              "observed": 0.0589,
+              "min": 0.0524,
+              "max": 0.0524,
+              "median": 0.0524,
+              "delta": 0.0065,
+              "outside": 0.0065
+            },
+            "strongEdgeShare": {
+              "observed": 0.066,
+              "min": 0.0784,
+              "max": 0.0784,
+              "median": 0.0784,
+              "delta": -0.0124,
+              "outside": -0.0124
+            }
+          }
+        },
+        {
+          "label": "Crown, flying hair and masthead",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5973,
+              "min": 0.571,
+              "max": 0.571,
+              "median": 0.571,
+              "delta": 0.0263,
+              "outside": 0.0263
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.037,
+              "min": -0.0552,
+              "max": -0.0552,
+              "median": -0.0552,
+              "delta": 0.0182,
+              "outside": 0.0182
+            },
+            "nearWhiteShare": {
+              "observed": 0.1138,
+              "min": 0.1702,
+              "max": 0.1702,
+              "median": 0.1702,
+              "delta": -0.0564,
+              "outside": -0.0564
+            },
+            "darkShare": {
+              "observed": 0.1348,
+              "min": 0.2303,
+              "max": 0.2303,
+              "median": 0.2303,
+              "delta": -0.0955,
+              "outside": -0.0955
+            },
+            "strongEdgeShare": {
+              "observed": 0.1017,
+              "min": 0.1325,
+              "max": 0.1325,
+              "median": 0.1325,
+              "delta": -0.0308,
+              "outside": -0.0308
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "warden-fringe-lock-ink-words.png",
+      "sha256": "239a29b4dd359b5bbef34869cc88073f7f6afd4187c413a434913fab44420fe8",
+      "target": "warden-front-plate-overlap-words.png",
+      "targetSha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+      "origin": "generated-retouch",
+      "draft": "drafts/warden-fringe-lock-ink.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRedraw the front pink fringe as a few legible ink-defined locks.\n\nChange only these elements:\n- Redraw only the front pink locks which sweep between the crown part and the original brow. Consolidate the closely spaced fine marks into three main overlapping locks across the forehead. Keep the overall fringe edge including both outermost points, and leave the eyebrow and eyes where they are. Give each principal overlap one narrow plum-brown contour, firmer near the meeting point and quickly thinning into a short break toward its tip. The inner faces carry broad blush and rose paint, with one pale ivory-pink light crossing the upper faces in irregular unequal pieces, changing width at the overlaps. Leave broad quiet color between the overlaps and the light. Keep only one or two fine accents in the deepest turn. Retain the older pale crown, flying lengths, sideburns and blue ornament. Keep the eyes and gaze, skin, print and everything outside the fringe intact.\n\nPreserve these elements:\n- Return the full 477:824 cover. Preserve the character identity, facial expression, both gloves and swords, armor, entire flying hair outline, blue head ornament, both titles, credits, badge, imprint and trim.\n\nImage inputs in attachment order:\nImage 1 (target): Use this entire generated cover as the edit target. Hold the drawing and all print outside the frontal pink fringe.\n\nKeep the image free of uniform strand lines, glitter points, a single straight light stripe, new locks crossing the pupils, new text or border.",
+      "attachments": [
+        "warden-front-plate-overlap-words.png"
+      ],
+      "regionRecipe": "regions/warden-fringe-lock-ink.json",
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 0.13,
+        "withinTolerance": true
+      },
+      "editRegions": [
+        [
+          0.411,
+          0.125,
+          0.48,
+          0.205
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 23496,
+          "meanChannelDelta": 0.0633,
+          "changedShare": 0.3397
+        },
+        "protected": {
+          "pixels": 213304,
+          "meanChannelDelta": 0.0107,
+          "changedShare": 0.0116
+        }
+      },
+      "paint": [
+        {
+          "label": "Fringe and ink overlaps",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6277,
+              "min": 0.6587,
+              "max": 0.6587,
+              "median": 0.6587,
+              "delta": -0.031,
+              "outside": -0.031
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0917,
+              "min": -0.0911,
+              "max": -0.0911,
+              "median": -0.0911,
+              "delta": -0.0006,
+              "outside": -0.0006
+            },
+            "nearWhiteShare": {
+              "observed": 0.0479,
+              "min": 0.1183,
+              "max": 0.1183,
+              "median": 0.1183,
+              "delta": -0.0704,
+              "outside": -0.0704
+            },
+            "darkShare": {
+              "observed": 0.086,
+              "min": 0.1294,
+              "max": 0.1294,
+              "median": 0.1294,
+              "delta": -0.0434,
+              "outside": -0.0434
+            },
+            "strongEdgeShare": {
+              "observed": 0.0807,
+              "min": 0.0993,
+              "max": 0.0993,
+              "median": 0.0993,
+              "delta": -0.0186,
+              "outside": -0.0186
+            }
+          }
+        },
+        {
+          "label": "Eyes, brow and fringe boundary",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5966,
+              "min": 0.5948,
+              "max": 0.5948,
+              "median": 0.5948,
+              "delta": 0.0018,
+              "outside": 0.0018
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.1188,
+              "min": -0.1018,
+              "max": -0.1018,
+              "median": -0.1018,
+              "delta": -0.017,
+              "outside": -0.017
+            },
+            "nearWhiteShare": {
+              "observed": 0.0218,
+              "min": 0.036,
+              "max": 0.036,
+              "median": 0.036,
+              "delta": -0.0142,
+              "outside": -0.0142
+            },
+            "darkShare": {
+              "observed": 0.0495,
+              "min": 0.0524,
+              "max": 0.0524,
+              "median": 0.0524,
+              "delta": -0.0029,
+              "outside": -0.0029
+            },
+            "strongEdgeShare": {
+              "observed": 0.0614,
+              "min": 0.0784,
+              "max": 0.0784,
+              "median": 0.0784,
+              "delta": -0.017,
+              "outside": -0.017
+            }
+          }
+        },
+        {
+          "label": "Crown, flying hair and masthead",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5916,
+              "min": 0.571,
+              "max": 0.571,
+              "median": 0.571,
+              "delta": 0.0206,
+              "outside": 0.0206
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0393,
+              "min": -0.0552,
+              "max": -0.0552,
+              "median": -0.0552,
+              "delta": 0.0159,
+              "outside": 0.0159
+            },
+            "nearWhiteShare": {
+              "observed": 0.11,
+              "min": 0.1702,
+              "max": 0.1702,
+              "median": 0.1702,
+              "delta": -0.0602,
+              "outside": -0.0602
+            },
+            "darkShare": {
+              "observed": 0.1352,
+              "min": 0.2303,
+              "max": 0.2303,
+              "median": 0.2303,
+              "delta": -0.0951,
+              "outside": -0.0951
+            },
+            "strongEdgeShare": {
+              "observed": 0.1024,
+              "min": 0.1325,
+              "max": 0.1325,
+              "median": 0.1325,
+              "delta": -0.0301,
+              "outside": -0.0301
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "warden-fringe-tapered-division.png",
+      "sha256": "f22e77baa83478386d097161316d3202f7d78fa8c9a474ac2e6e7bd361f1d03e",
+      "target": "warden-fringe-lock-ink-crop.png",
+      "targetSha256": "51ae6b747dae490ab547207d94ce784c297739795d608abc3bb26d3b54d54c88",
+      "origin": "generated-retouch",
+      "draft": "drafts/warden-fringe-tapered-division.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nGive the widest pink forelock a single tapered overlap and a small break in its pale reflection.\n\nChange only these elements:\n- Inside the wide blush-pink sweep immediately above the eye on the left side of the image, add one fine plum contour that turns in the same direction as the hair and joins the existing lower lock edge near its pointed end. The upper strip overlaps a slightly narrower curved lock, with a short cool-pink cast shadow only at their meeting. Taper the contour to hairline weight as it enters the light. Let the ivory light continue optically across the two shapes, with a small offset and a narrow pink break where the faces turn. Hold the existing broad light, colors, smooth surfaces and precise outer hair silhouette. Preserve both eyebrows, pupils, eyelids, cheek and expression, the side hair and blue ornament. Leave every other region intact.\n\nPreserve these elements:\n- Return the entire 477:824 cover with its original pose, expression, both blades and gloves, armor, all existing lettering, volume badge, imprint, edge contacts and trim.\n\nImage inputs in attachment order:\nImage 1 (target): Use this entire generated cover as the edit target. Preserve the pink hair paint and whole page except for a single small internal overlap in the widest lock.\n\nKeep the image free of a second parallel division, a dark shadow band, thin streaks across the whole fringe, changed eye shapes, new print or border.",
+      "attachments": [
+        "warden-fringe-lock-ink-crop.png"
+      ],
+      "regionRecipe": "regions/warden-fringe-lock-ink.json",
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 0.13,
+        "withinTolerance": true
+      },
+      "editRegions": [
+        [
+          0.411,
+          0.125,
+          0.48,
+          0.205
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 23496,
+          "meanChannelDelta": 0.0278,
+          "changedShare": 0.0699
+        },
+        "protected": {
+          "pixels": 213304,
+          "meanChannelDelta": 0.011,
+          "changedShare": 0.0123
+        }
+      },
+      "paint": [
+        {
+          "label": "Fringe and ink overlaps",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6664,
+              "min": 0.6587,
+              "max": 0.6587,
+              "median": 0.6587,
+              "delta": 0.0077,
+              "outside": 0.0077
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0954,
+              "min": -0.0911,
+              "max": -0.0911,
+              "median": -0.0911,
+              "delta": -0.0043,
+              "outside": -0.0043
+            },
+            "nearWhiteShare": {
+              "observed": 0.0477,
+              "min": 0.1183,
+              "max": 0.1183,
+              "median": 0.1183,
+              "delta": -0.0706,
+              "outside": -0.0706
+            },
+            "darkShare": {
+              "observed": 0.0898,
+              "min": 0.1294,
+              "max": 0.1294,
+              "median": 0.1294,
+              "delta": -0.0396,
+              "outside": -0.0396
+            },
+            "strongEdgeShare": {
+              "observed": 0.079,
+              "min": 0.0993,
+              "max": 0.0993,
+              "median": 0.0993,
+              "delta": -0.0203,
+              "outside": -0.0203
+            }
+          }
+        },
+        {
+          "label": "Eyes, brow and fringe boundary",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6092,
+              "min": 0.5948,
+              "max": 0.5948,
+              "median": 0.5948,
+              "delta": 0.0144,
+              "outside": 0.0144
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.113,
+              "min": -0.1018,
+              "max": -0.1018,
+              "median": -0.1018,
+              "delta": -0.0112,
+              "outside": -0.0112
+            },
+            "nearWhiteShare": {
+              "observed": 0.0201,
+              "min": 0.036,
+              "max": 0.036,
+              "median": 0.036,
+              "delta": -0.0159,
+              "outside": -0.0159
+            },
+            "darkShare": {
+              "observed": 0.0519,
+              "min": 0.0524,
+              "max": 0.0524,
+              "median": 0.0524,
+              "delta": -0.0005,
+              "outside": -0.0005
+            },
+            "strongEdgeShare": {
+              "observed": 0.0626,
+              "min": 0.0784,
+              "max": 0.0784,
+              "median": 0.0784,
+              "delta": -0.0158,
+              "outside": -0.0158
+            }
+          }
+        },
+        {
+          "label": "Crown, flying hair and masthead",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6029,
+              "min": 0.571,
+              "max": 0.571,
+              "median": 0.571,
+              "delta": 0.0319,
+              "outside": 0.0319
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0409,
+              "min": -0.0552,
+              "max": -0.0552,
+              "median": -0.0552,
+              "delta": 0.0143,
+              "outside": 0.0143
+            },
+            "nearWhiteShare": {
+              "observed": 0.109,
+              "min": 0.1702,
+              "max": 0.1702,
+              "median": 0.1702,
+              "delta": -0.0612,
+              "outside": -0.0612
+            },
+            "darkShare": {
+              "observed": 0.1299,
+              "min": 0.2303,
+              "max": 0.2303,
+              "median": 0.2303,
+              "delta": -0.1004,
+              "outside": -0.1004
+            },
+            "strongEdgeShare": {
+              "observed": 0.0993,
+              "min": 0.1325,
+              "max": 0.1325,
+              "median": 0.1325,
+              "delta": -0.0332,
+              "outside": -0.0332
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "warden-fringe-positioned-locks.png",
+      "sha256": "724d5cfc5bea6553c1512b4a76b1d22c4c3ad962f366c44d18b228434bcb1818",
+      "target": "warden-fringe-lock-ink-crop.png",
+      "targetSha256": "51ae6b747dae490ab547207d94ce784c297739795d608abc3bb26d3b54d54c88",
+      "origin": "generated-retouch",
+      "draft": "drafts/warden-fringe-positioned-locks.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nResolve the oversized middle forelock into two visibly staggered curved shapes.\n\nChange only these elements:\n- Clearly separate the single broad blush sweep above the eye at image left into two adjoining curved locks. Follow the center of the marked corridor to give the larger upper lock a distinct plum overlap edge and a pointed lower-left tip. Create a smaller visible pink face directly beneath that edge. Its tip ends a short distance beside the larger one, still entirely inside the current pink shape. The new edge is a tapered hair contour, with enough dark plum at the overlap to distinguish the two shapes in close-up. Offset the pale reflection a little at the join, keeping the same broad ivory-pink light. Keep the outer forehead fringe shape, scalp part, crown, side hair, ornament, eyebrows, eyes and skin fixed. Leave the rest of the full cover untouched.\n\nPreserve these elements:\n- Return the whole 477:824 image with the same face and body, all props, armor, all title and cover lettering, volume badge, imprint and trim contacts.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this entire generated cover. The only change is inside the large pink forehead lock.\nImage 2 (layout): The narrow green outline on a clear layer locates the curved corridor for the new hair overlap. Interpret its centerline, not the shape of both edges. Remove all green and all annotation from the result.\n\nKeep the image free of green markings, two outlines following the guide, drawn stripes on the forehead, new fringe across the eye, new lettering.",
+      "attachments": [
+        "warden-fringe-lock-ink-crop.png",
+        "warden-fringe-positioned-locks-outline.png"
+      ],
+      "outlineReference": {
+        "file": "warden-fringe-positioned-locks-outline.png",
+        "recipe": "regions/warden-fringe-positioned-locks-polygon.json",
+        "polygon": [
+          [
+            0.51,
+            0.273
+          ],
+          [
+            0.548,
+            0.257
+          ],
+          [
+            0.596,
+            0.232
+          ],
+          [
+            0.668,
+            0.207
+          ],
+          [
+            0.749,
+            0.181
+          ],
+          [
+            0.673,
+            0.214
+          ],
+          [
+            0.6,
+            0.24
+          ],
+          [
+            0.552,
+            0.263
+          ]
+        ],
+        "color": "#00b45f",
+        "sha256": "75c51f4c9ea7872a31a739f2743ce68949eec2599b2e2228d490bb196816677b",
+        "transport": "Native Codex reference image"
+      },
+      "regionRecipe": "regions/warden-fringe-lock-ink.json",
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 0.13,
+        "withinTolerance": true
+      },
+      "editRegions": [
+        [
+          0.411,
+          0.125,
+          0.48,
+          0.205
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 23496,
+          "meanChannelDelta": 0.0522,
+          "changedShare": 0.2123
+        },
+        "protected": {
+          "pixels": 213304,
+          "meanChannelDelta": 0.0128,
+          "changedShare": 0.0174
+        }
+      },
+      "paint": [
+        {
+          "label": "Fringe and ink overlaps",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6516,
+              "min": 0.6587,
+              "max": 0.6587,
+              "median": 0.6587,
+              "delta": -0.0071,
+              "outside": -0.0071
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0856,
+              "min": -0.0911,
+              "max": -0.0911,
+              "median": -0.0911,
+              "delta": 0.0055,
+              "outside": 0.0055
+            },
+            "nearWhiteShare": {
+              "observed": 0.048,
+              "min": 0.1183,
+              "max": 0.1183,
+              "median": 0.1183,
+              "delta": -0.0703,
+              "outside": -0.0703
+            },
+            "darkShare": {
+              "observed": 0.0948,
+              "min": 0.1294,
+              "max": 0.1294,
+              "median": 0.1294,
+              "delta": -0.0346,
+              "outside": -0.0346
+            },
+            "strongEdgeShare": {
+              "observed": 0.0856,
+              "min": 0.0993,
+              "max": 0.0993,
+              "median": 0.0993,
+              "delta": -0.0137,
+              "outside": -0.0137
+            }
+          }
+        },
+        {
+          "label": "Eyes, brow and fringe boundary",
+          "features": {
+            "meanLuma": {
+              "observed": 0.601,
+              "min": 0.5948,
+              "max": 0.5948,
+              "median": 0.5948,
+              "delta": 0.0062,
+              "outside": 0.0062
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.1144,
+              "min": -0.1018,
+              "max": -0.1018,
+              "median": -0.1018,
+              "delta": -0.0126,
+              "outside": -0.0126
+            },
+            "nearWhiteShare": {
+              "observed": 0.0198,
+              "min": 0.036,
+              "max": 0.036,
+              "median": 0.036,
+              "delta": -0.0162,
+              "outside": -0.0162
+            },
+            "darkShare": {
+              "observed": 0.0597,
+              "min": 0.0524,
+              "max": 0.0524,
+              "median": 0.0524,
+              "delta": 0.0073,
+              "outside": 0.0073
+            },
+            "strongEdgeShare": {
+              "observed": 0.0631,
+              "min": 0.0784,
+              "max": 0.0784,
+              "median": 0.0784,
+              "delta": -0.0153,
+              "outside": -0.0153
+            }
+          }
+        },
+        {
+          "label": "Crown, flying hair and masthead",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5983,
+              "min": 0.571,
+              "max": 0.571,
+              "median": 0.571,
+              "delta": 0.0273,
+              "outside": 0.0273
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0351,
+              "min": -0.0552,
+              "max": -0.0552,
+              "median": -0.0552,
+              "delta": 0.0201,
+              "outside": 0.0201
+            },
+            "nearWhiteShare": {
+              "observed": 0.1117,
+              "min": 0.1702,
+              "max": 0.1702,
+              "median": 0.1702,
+              "delta": -0.0585,
+              "outside": -0.0585
+            },
+            "darkShare": {
+              "observed": 0.1321,
+              "min": 0.2303,
+              "max": 0.2303,
+              "median": 0.2303,
+              "delta": -0.0982,
+              "outside": -0.0982
+            },
+            "strongEdgeShare": {
+              "observed": 0.1051,
+              "min": 0.1325,
+              "max": 0.1325,
+              "median": 0.1325,
+              "delta": -0.0274,
+              "outside": -0.0274
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "warden-fringe-print-ink.png",
+      "sha256": "5ef53c9c9fe03435b3c33d25c86bf9efc1c92b58d675f8fc6d288e48f9cf7ef9",
+      "target": "warden-fringe-positioned-locks.png",
+      "targetSha256": "724d5cfc5bea6553c1512b4a76b1d22c4c3ad962f366c44d18b228434bcb1818",
+      "origin": "generated-retouch",
+      "draft": "drafts/warden-fringe-print-ink.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nGive the existing display masthead and tiny footer the dense ink and legibility of a printed manga volume.\n\nChange only these elements:\n- Inside the existing giant serif word at the top only, replace the cloudy orange-brown shine in its dark letter interiors with dense flat charcoal-black print. Where broad pink painted lengths visibly cross the two left letters, keep a single narrow deep burgundy tint at their existing crossings. Preserve the exact shapes and position of the serif, its paper cutouts and every point where the hair overlaps it. At the lower-left, preserve the exact lettering GATEWARD COMICS and the baseline. Enlarge its existing scarlet plus just enough for the arms to read clearly beside the tightly spaced letters. Use a solid crimson plus about one and a quarter times the cap height, with a tiny quiet pale separation from the blue art. Keep the illustration exactly the same everywhere, in particular the two tapered pink forelocks and their ivory highlights. Keep the upper Japanese text, credits and number disc unchanged.\n\nPreserve these elements:\n- Return the complete existing 477:824 portrait with no changes to the face and hair, pose, both gloves, sword placement, materials, armor, symbols, printed words or trim apart from the two print treatments above.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this complete generated cover, changing just the ink fills of the large serif and the red plus in the imprint.\n\nKeep the image free of extra text, a separate logo, new gradients inside the serif, moving the imprint, repainting hair, borders.",
+      "attachments": [
+        "warden-fringe-positioned-locks.png"
+      ],
+      "regionRecipe": "regions/warden-fringe-print-ink.json",
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 0.13,
+        "withinTolerance": true
+      },
+      "editRegions": [
+        [
+          0,
+          0,
+          1,
+          0.207
+        ],
+        [
+          0.009,
+          0.947,
+          0.369,
+          0.041
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 52909,
+          "meanChannelDelta": 0.0392,
+          "changedShare": 0.2079
+        },
+        "protected": {
+          "pixels": 183891,
+          "meanChannelDelta": 0.0126,
+          "changedShare": 0.0186
+        }
+      },
+      "paint": [
+        {
+          "label": "Masthead and ink overlap",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5883,
+              "min": 0.5464,
+              "max": 0.5464,
+              "median": 0.5464,
+              "delta": 0.0419,
+              "outside": 0.0419
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0107,
+              "min": -0.0505,
+              "max": -0.0505,
+              "median": -0.0505,
+              "delta": 0.0398,
+              "outside": 0.0398
+            },
+            "nearWhiteShare": {
+              "observed": 0.1294,
+              "min": 0.1718,
+              "max": 0.1718,
+              "median": 0.1718,
+              "delta": -0.0424,
+              "outside": -0.0424
+            },
+            "darkShare": {
+              "observed": 0.2825,
+              "min": 0.3103,
+              "max": 0.3103,
+              "median": 0.3103,
+              "delta": -0.0278,
+              "outside": -0.0278
+            },
+            "strongEdgeShare": {
+              "observed": 0.081,
+              "min": 0.1185,
+              "max": 0.1185,
+              "median": 0.1185,
+              "delta": -0.0375,
+              "outside": -0.0375
+            }
+          }
+        },
+        {
+          "label": "Lower-left imprint",
+          "features": {
+            "meanLuma": {
+              "observed": 0.4618,
+              "min": 0.6201,
+              "max": 0.6201,
+              "median": 0.6201,
+              "delta": -0.1583,
+              "outside": -0.1583
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.2747,
+              "min": 0.1905,
+              "max": 0.1905,
+              "median": 0.1905,
+              "delta": 0.0842,
+              "outside": 0.0842
+            },
+            "nearWhiteShare": {
+              "observed": 0.0016,
+              "min": 0.2349,
+              "max": 0.2349,
+              "median": 0.2349,
+              "delta": -0.2333,
+              "outside": -0.2333
+            },
+            "darkShare": {
+              "observed": 0.0722,
+              "min": 0.0855,
+              "max": 0.0855,
+              "median": 0.0855,
+              "delta": -0.0133,
+              "outside": -0.0133
+            },
+            "strongEdgeShare": {
+              "observed": 0.0439,
+              "min": 0.064,
+              "max": 0.064,
+              "median": 0.064,
+              "delta": -0.0201,
+              "outside": -0.0201
+            }
+          }
+        },
+        {
+          "label": "Fringe and face in context",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6254,
+              "min": 0.6078,
+              "max": 0.6078,
+              "median": 0.6078,
+              "delta": 0.0176,
+              "outside": 0.0176
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0483,
+              "min": -0.0665,
+              "max": -0.0665,
+              "median": -0.0665,
+              "delta": 0.0182,
+              "outside": 0.0182
+            },
+            "nearWhiteShare": {
+              "observed": 0.0632,
+              "min": 0.0923,
+              "max": 0.0923,
+              "median": 0.0923,
+              "delta": -0.0291,
+              "outside": -0.0291
+            },
+            "darkShare": {
+              "observed": 0.0762,
+              "min": 0.1107,
+              "max": 0.1107,
+              "median": 0.1107,
+              "delta": -0.0345,
+              "outside": -0.0345
+            },
+            "strongEdgeShare": {
+              "observed": 0.0791,
+              "min": 0.0866,
+              "max": 0.0866,
+              "median": 0.0866,
+              "delta": -0.0075,
+              "outside": -0.0075
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "fringe": {
+      "a": [
+        {
+          "candidate": "warden-front-plate-overlap-words.png",
+          "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden fringe-a",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Sword sweep and title overlap hold, with a lower face under a deeper masthead."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Lilac and peach marks split the fringe light."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Fine strands and bright edges compete with the lids."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Mottled hair and small metal and eye glints share a busy gloss."
+            },
+            "typography": {
+              "score": 16,
+              "evidence": "Serif, Japanese line and badge hold hierarchy, with softer tinted letters."
+            }
+          },
+          "quality": {
+            "score": 82,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 84,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Group narrow glints into two or three cream highlights bounded by the main locks.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+        },
+        {
+          "candidate": "warden-fringe-lock-ink-words.png",
+          "sha256": "239a29b4dd359b5bbef34869cc88073f7f6afd4187c413a434913fab44420fe8",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden fringe-a",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Centered face, left guard and sword arc lead the eye, with extra lower-right white."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Cream over rose restores a light mass and mauve sides stay dark."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Dark seam and reddish wedge make the big locks look stacked."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Smooth fringe meets textured side strands abruptly."
+            },
+            "typography": {
+              "score": 16,
+              "evidence": "Title and Japanese line read, with warm shading in the serif."
+            }
+          },
+          "quality": {
+            "score": 86,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 88,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Curve and taper the underside toward the brow and narrow its cast shadow.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden inked front locks with words alone"
+        },
+        {
+          "candidate": "warden-fringe-lock-ink-crop.png",
+          "sha256": "51ae6b747dae490ab547207d94ce784c297739795d608abc3bb26d3b54d54c88",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden fringe-a",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Face reads between masthead and blade, with a larger low-right white wedge."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Ivory, pink and darker lavender locks group the closest."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Tapering fringe clears lids, but the main lock is wider and less segmented."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Broad hair sheen reads, while irises and metal are glossier."
+            },
+            "typography": {
+              "score": 16,
+              "evidence": "Serif, Japanese line and red badge hold hierarchy, with a red title tint."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 90,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Split the wide front lock once and break its highlight at the tapered overlap.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden inked front locks with a source detail crop"
+        }
+      ],
+      "b": [
+        {
+          "candidate": "warden-fringe-lock-ink-crop.png",
+          "sha256": "51ae6b747dae490ab547207d94ce784c297739795d608abc3bb26d3b54d54c88",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden fringe-b",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Blade and masthead frame the face, with a larger foreground plate."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Navy and red are stronger and cream-white separation softer."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Dominant forelock reads as a single sweep."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Hair and skin share a glossy finish and softer edges."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Large serif and Japanese credits read, with a shinier title."
+            }
+          },
+          "quality": {
+            "score": 85,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 89,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Split the widest lock into two overlaps with a controlled dark edge.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden inked front locks with a source detail crop"
+        },
+        {
+          "candidate": "warden-fringe-lock-ink-words.png",
+          "sha256": "239a29b4dd359b5bbef34869cc88073f7f6afd4187c413a434913fab44420fe8",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden fringe-b",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Blade, shoulder and face preserve the reading order, with more front plate."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Plum shadow and cream-pink light separate the fringe."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Staggered tips and continuous overlap make the closest lock structure."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Highlights taper, with glossy face and gold glints."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Title, credits, disc and imprint hold hierarchy with a sheen in the serif."
+            }
+          },
+          "quality": {
+            "score": 88,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 91,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Give the main bang one clean broken cream band and reduce surrounding glints.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden inked front locks with words alone"
+        },
+        {
+          "candidate": "warden-front-plate-overlap-words.png",
+          "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden fringe-b",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Blade, face and title align while detailed fringe competes with the eyes."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Lavender and cream streaks split the pink mass."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Interior lines interrupt the forehead overlap."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Mottled glints look metallic in the hair."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Serif, Japanese line and volume badge carry the cover structure."
+            }
+          },
+          "quality": {
+            "score": 81,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 88,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Group the thin highlights into two or three planes and keep fine marks at tips.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+        }
+      ],
+      "c": [
+        {
+          "candidate": "warden-fringe-lock-ink-words.png",
+          "sha256": "239a29b4dd359b5bbef34869cc88073f7f6afd4187c413a434913fab44420fe8",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden fringe-c",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Sword and masthead frame the enlarged face above a more open corner."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Dusty mauve dulls the cream-to-pink contrast."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Rounded near-parallel bangs flatten the pointed fringe rhythm."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Torn highlight edge still sits on a smooth shadowed slab."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Serif and disc read, with softer letter fills and airier credits."
+            }
+          },
+          "quality": {
+            "score": 83,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 86,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Taper the darker center bang and give it a crisp cream break.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden inked front locks with words alone"
+        },
+        {
+          "candidate": "warden-front-plate-overlap-words.png",
+          "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden fringe-c",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Diagonal construction aligns, with darker fringe competing with the eyes."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Lilac-gray streaks weaken the cream crest."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Several tapered overlaps fit, with yellow and dark slivers at their edges."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Dense mottling makes the paint look scratched."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Masthead and credits read, with shinier fills and larger gaps."
+            }
+          },
+          "quality": {
+            "score": 78,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 88,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Give each lock one connected cream shape with a broken outer edge.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+        },
+        {
+          "candidate": "warden-fringe-lock-ink-crop.png",
+          "sha256": "51ae6b747dae490ab547207d94ce784c297739795d608abc3bb26d3b54d54c88",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden fringe-c",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Face, forearm and blade arc hold the action, with extra lower-right paper."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Cream over warm pink lands closest to the source."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Stronger pointed tips, while the main lock is wider."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Coherent lights separate, with glossier skin and softer edges."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Masthead and badge hold, with smoother title fills and airier credits."
+            }
+          },
+          "quality": {
+            "score": 88,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 90,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Divide the main sweep into tapered overlapping locks with an offset light.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden inked front locks with a source detail crop"
+        }
+      ]
+    },
+    "division": {
+      "a": [
+        {
+          "candidate": "warden-front-plate-overlap-words.png",
+          "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden division-a",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Large title, blade, credit stack and imprint align, with a larger guard and open corner."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Peach and lavender-gray flecks break the fringe."
+            },
+            "drawing": {
+              "score": 13,
+              "evidence": "Fragmented outlines and narrow glinting eyes differ from the source."
+            },
+            "material": {
+              "score": 11,
+              "evidence": "Granular hair and bright skin and gold reduce material separation."
+            },
+            "typography": {
+              "score": 16,
+              "evidence": "Title, Japanese line and medallion read, with a blended masthead fill."
+            }
+          },
+          "quality": {
+            "score": 77,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 92,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Group the fringe into a few inked locks with one broken cream shape each.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+        },
+        {
+          "candidate": "warden-fringe-positioned-locks.png",
+          "sha256": "724d5cfc5bea6553c1512b4a76b1d22c4c3ad962f366c44d18b228434bcb1818",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden division-a",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Blade and credit stack hold, with larger face and guard."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Cream, pink and lavender separate well over deeper navy."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Long inked contours hold up, with smaller pointed eyes."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Angular cream approaches opaque brush accents, with polished skin and gold."
+            },
+            "typography": {
+              "score": 16,
+              "evidence": "Serif, Japanese line and small print hold, with a smooth masthead tint."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Give the cheek a clear shadow boundary and one cool highlight.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden two staggered forelocks with a transparent placement outline"
+        },
+        {
+          "candidate": "warden-fringe-lock-ink-crop.png",
+          "sha256": "51ae6b747dae490ab547207d94ce784c297739795d608abc3bb26d3b54d54c88",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden division-a",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Diagonal movement and hierarchy match with a larger face and open corner."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Pink, navy and gold hold, with a softly blended fringe."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Main locks and eyes read, with thinner internal lines."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Fringe sheen spreads across the lock and gold has more glints."
+            },
+            "typography": {
+              "score": 16,
+              "evidence": "Serif, Japanese stack and imprint align, with a modeled title fill."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Break the forehead shine into cream marks bounded to individual locks.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden inked front locks with a source detail crop"
+        },
+        {
+          "candidate": "warden-fringe-tapered-division.png",
+          "sha256": "f22e77baa83478386d097161316d3202f7d78fa8c9a474ac2e6e7bd361f1d03e",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden division-a",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Diagonal sword and open lower-right white remain."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Saturated pink plane loses the alternating pale and dark masses."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Outer lock and eye shapes read, with less internal articulation."
+            },
+            "material": {
+              "score": 13,
+              "evidence": "Continuous hair and skin gradients make both surfaces read smoothly."
+            },
+            "typography": {
+              "score": 16,
+              "evidence": "Serif, Japanese line, credits and imprint hold, with tinted interiors."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Add two or three tapered internal ink strokes with shadows following the lines.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden narrow tapered division inside the broad forelock"
+        }
+      ],
+      "b": [
+        {
+          "candidate": "warden-fringe-positioned-locks.png",
+          "sha256": "724d5cfc5bea6553c1512b4a76b1d22c4c3ad962f366c44d18b228434bcb1818",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden division-b",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Sword sweep, arms and masthead align, with an enlarged face and white wedge."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Palette holds with stronger red, cyan and a broad cream streak."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Dark tapered fringe and lids fit, with more ribbonlike loops."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Cream brush shapes help, while steel, glove and navy look more reflective."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Cropped serif, Japanese title and number read, with red mottling and quiet imprint."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 89,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Break the central light into shorter irregular pale blocks with pink between them.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden two staggered forelocks with a transparent placement outline"
+        },
+        {
+          "candidate": "warden-front-plate-overlap-words.png",
+          "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden division-b",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Diagonal and masthead stacking hold, with a larger face and white corner."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Mauve hatching darkens the fringe while red trim and eyes stand out."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Dark and gold marks interrupt the contours near the brow."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Broken cream paint suggests brushwork but is dense across the bang."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Cropped serif and credits align, with shine in the masthead and smaller imprint."
+            }
+          },
+          "quality": {
+            "score": 80,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 88,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Clean the brow and confine the broken paint to a few distinct bands.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+        },
+        {
+          "candidate": "warden-fringe-lock-ink-crop.png",
+          "sha256": "51ae6b747dae490ab547207d94ce784c297739795d608abc3bb26d3b54d54c88",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden division-b",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Action, masthead and curled blade align, with larger head and corner."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Cream over rose and cool steel fit, with hotter trim."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Clear lock silhouettes and sharp eyes, with more loops and less pen ink."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Smooth gradients, eye glints and armor read shinier."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Serif, Japanese line, credits and roundel hold, with polished red tint."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 88,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Add intermittent tapered ink and harder brush edges to the cream light.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden inked front locks with a source detail crop"
+        },
+        {
+          "candidate": "warden-fringe-tapered-division.png",
+          "sha256": "f22e77baa83478386d097161316d3202f7d78fa8c9a474ac2e6e7bd361f1d03e",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden division-b",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Motion and type placement remain, with the same larger white wedge."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Dark and bright groups align, with large pink areas and hot accents."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Clean face and broad locks have less inner ink."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Broad pink planes and bright steel push the most polished look."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Main hierarchy reads, with red glow and quieter imprint."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 87,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Add a broken highlight boundary on the front locks and quiet the eye glints.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden narrow tapered division inside the broad forelock"
+        }
+      ],
+      "c": [
+        {
+          "candidate": "warden-fringe-tapered-division.png",
+          "sha256": "f22e77baa83478386d097161316d3202f7d78fa8c9a474ac2e6e7bd361f1d03e",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden division-c",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Left thrust, curved sword and masthead overlap hold, with larger face and open corner."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Pink, indigo and gold align, with more saturated cyan and red."
+            },
+            "drawing": {
+              "score": 14,
+              "evidence": "Long smooth fringe and narrow eyes differ from the segmented source."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Cream hair light works, while skin and gold have diffuse gloss and small glints."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Japanese line, serif, credits and disc read, with shiny letter interiors."
+            }
+          },
+          "quality": {
+            "score": 88,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 93,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Break the hair reflection into short cream blocks bounded by inked locks.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden narrow tapered division inside the broad forelock"
+        },
+        {
+          "candidate": "warden-fringe-positioned-locks.png",
+          "sha256": "724d5cfc5bea6553c1512b4a76b1d22c4c3ad962f366c44d18b228434bcb1818",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden division-c",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Blade diagonal and title overlap hold, with broad head and lower-right white."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Cream over dusty pink and navy is closest, with brighter red and cyan."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Tapered overlapping fringe fits and eyes keep extra sparkles."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Organized hair shading helps, while gold and cheeks stay glossy."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Hierarchy and occlusion work, with sheen in the display type."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Give each gold fitting two crisp shadow planes and one white accent.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden two staggered forelocks with a transparent placement outline"
+        },
+        {
+          "candidate": "warden-front-plate-overlap-words.png",
+          "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden division-c",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Blade and title overlap match, with a heavier blade and white wedge."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Pink and navy align, but the crown is darker and busier."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Pointed splits look inked, with stray edge marks crowding them."
+            },
+            "material": {
+              "score": 12,
+              "evidence": "Speckled streaks flatten the hair and metal and skin remain glossy."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Masthead, credits and issue marker hold, with conspicuous title gloss."
+            }
+          },
+          "quality": {
+            "score": 76,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 92,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Group the crown streaks into three broad cream and lavender highlights.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+        },
+        {
+          "candidate": "warden-fringe-lock-ink-crop.png",
+          "sha256": "51ae6b747dae490ab547207d94ce784c297739795d608abc3bb26d3b54d54c88",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden division-c",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Title overlap and blade work, with less blade-to-costume breathing room."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Cream, pink, navy and gold are legible, with more saturated steel."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Tapered locks and eyes read, with glossier eyes and broad central lock."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Hair banding reads, while skin and metal look airbrushed."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Print hierarchy holds, with gradient letter fills."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Replace the cheek gradient with a warm blush plane and a sharply edged cool shadow.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden inked front locks with a source detail crop"
+        }
+      ]
+    },
+    "print": {
+      "a": [
+        {
+          "candidate": "warden-fringe-positioned-locks.png",
+          "sha256": "724d5cfc5bea6553c1512b4a76b1d22c4c3ad962f366c44d18b228434bcb1818",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden print-a",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Sword and left credit stack echo the source, with larger lower-right white."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Pink, navy and gold recur, with stronger cyan and orange."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Sharp eyes and blade edges sit beside longer ribbon-like locks."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Smooth hair and cloth highlights are glossier."
+            },
+            "typography": {
+              "score": 16,
+              "evidence": "Serif and Japanese hierarchy hold, with a gradient title and thin plus."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Use flat burgundy and black ink in the masthead.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden two staggered forelocks with a transparent placement outline"
+        },
+        {
+          "candidate": "warden-front-plate-overlap-words.png",
+          "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden print-a",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Portrait, blade and left credits hold, with a more open corner."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Dusty lavender and peach weaken cream-to-pink contrast."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Short fringe marks interrupt lock shapes."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Small flecks make the hair mottled where the source uses bands."
+            },
+            "typography": {
+              "score": 16,
+              "evidence": "Serif scale works, with a gradient title and hairline plus."
+            }
+          },
+          "quality": {
+            "score": 87,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 93,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Merge the flecks into two or three broad cream bands with broken edges.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+        },
+        {
+          "candidate": "warden-fringe-print-ink.png",
+          "sha256": "5ef53c9c9fe03435b3c33d25c86bf9efc1c92b58d675f8fc6d288e48f9cf7ef9",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden print-a",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Portrait, masthead and sword align, with a more open lower right."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Flat black strengthens contrast, with less burgundy than the source."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Eyes and gesture are crisp, with smoother face and longer locks."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Metals read, while hair and sleeve highlights soften the ink edges."
+            },
+            "typography": {
+              "score": 19,
+              "evidence": "Dense serif, Japanese title and red plus provide strongest print impression."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 98,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Give the left part of the masthead a flat dark burgundy fill.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden dense masthead ink and a heavier imprint plus on the guided fringe"
+        }
+      ],
+      "b": [
+        {
+          "candidate": "warden-fringe-positioned-locks.png",
+          "sha256": "724d5cfc5bea6553c1512b4a76b1d22c4c3ad962f366c44d18b228434bcb1818",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden print-b",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Masthead and blade hold hierarchy, with larger head and white wedge."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Stronger violet and cyan, with less pale yellow at the foot."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Red eyes and fringe read, with larger head and longer locks."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Hair, gold, steel and cloth reflections are more uniform."
+            },
+            "typography": {
+              "score": 15,
+              "evidence": "Kicker and badge align, with hazy brown title and thin plus."
+            }
+          },
+          "quality": {
+            "score": 88,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 86,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Sharpen the title to solid ink and give the plus heavier rounded strokes.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden two staggered forelocks with a transparent placement outline"
+        },
+        {
+          "candidate": "warden-front-plate-overlap-words.png",
+          "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden print-b",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Face, sword and left credits align, with a tight face crop and open corner."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "White and navy balance, with muted gray-violet hair streaks."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Broken marks evoke ink and crowd the brow."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Short highlights become dense scratches while costume stays smooth."
+            },
+            "typography": {
+              "score": 15,
+              "evidence": "Kicker and badge read, with blurred title fill and underweight plus."
+            }
+          },
+          "quality": {
+            "score": 84,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 87,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Group the bang streaks into fewer tapered cream highlight shapes.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+        },
+        {
+          "candidate": "warden-fringe-print-ink.png",
+          "sha256": "5ef53c9c9fe03435b3c33d25c86bf9efc1c92b58d675f8fc6d288e48f9cf7ef9",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden print-b",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Title overlap and sword sweep align, with larger face and white wedge."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Pink, navy and gold fit, while cyan and violet run stronger."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Crisp eyes with longer wisps and finer face contours."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Blade and gold read, while hair and navy remain softly shaded."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Black display type and bold plus read as print, with close footer spacing and square tips."
+            }
+          },
+          "quality": {
+            "score": 88,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 91,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Use selected dark contours and broken highlight edges on folds and fringe.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden dense masthead ink and a heavier imprint plus on the guided fringe"
+        }
+      ],
+      "c": [
+        {
+          "candidate": "warden-fringe-positioned-locks.png",
+          "sha256": "724d5cfc5bea6553c1512b4a76b1d22c4c3ad962f366c44d18b228434bcb1818",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden print-c",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Title, lunge, blade and left stack hold, with a bigger white corner."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Matching pink, navy, brass and steel, with deeper shadows and warm title gradient."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Eyes and gesture read with smoother face and rounder armor."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Metal reflections differ, while hair and skin share broad gloss."
+            },
+            "typography": {
+              "score": 16,
+              "evidence": "Title and credits read, with a hairline footer plus."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 89,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Give the plus thicker saturated red strokes at its current position.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden two staggered forelocks with a transparent placement outline"
+        },
+        {
+          "candidate": "warden-fringe-print-ink.png",
+          "sha256": "5ef53c9c9fe03435b3c33d25c86bf9efc1c92b58d675f8fc6d288e48f9cf7ef9",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden print-c",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Title overlap and blade establish the reading order, with extra white at right."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Black title and pink hair separate, with deeper blue-violet shadows."
+            },
+            "drawing": {
+              "score": 15,
+              "evidence": "Eyes and brows are crisp, with softer hair and torso borders."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Brass reflects strongly, while the central hair light remains a wide smooth band."
+            },
+            "typography": {
+              "score": 19,
+              "evidence": "Near-black serif and full-weight red plus make the clearest print lockup."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Interrupt the bright hair band with shorter cream shapes following each lock.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden dense masthead ink and a heavier imprint plus on the guided fringe"
+        },
+        {
+          "candidate": "warden-front-plate-overlap-words.png",
+          "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+          "references": [
+            "ref-19"
+          ],
+          "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+          "reviewer": "independent blind visual reviewer, Steel Warden print-c",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Forward pose, blade and left credits hold, with a larger white wedge."
+            },
+            "values": {
+              "score": 15,
+              "evidence": "Lilac midtones weaken the cream and pink separation."
+            },
+            "drawing": {
+              "score": 13,
+              "evidence": "Doubled and broken lines by the brows interrupt the fringe."
+            },
+            "material": {
+              "score": 14,
+              "evidence": "Scattered strokes obscure the direction of the hair light."
+            },
+            "typography": {
+              "score": 16,
+              "evidence": "Strong Japanese title, with warm masthead and thin imprint plus."
+            }
+          },
+          "quality": {
+            "score": 84,
+            "evidence": "Blind visual assessment of full-cover illustration finish."
+          },
+          "type": {
+            "score": 87,
+            "evidence": "Blind visual assessment of printed manga cover recognition."
+          },
+          "nextCorrection": "Restore continuous fringe contours and use a few aligned highlights per lock.",
+          "origin": "generated-retouch",
+          "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+        }
+      ]
+    }
+  },
+  "comparisons": {
+    "fringe": {
+      "incumbent": {
+        "anchor": "warden-front-plate-overlap-words.png",
+        "references": [
+          "ref-19"
+        ],
+        "reviewers": [
+          "independent blind visual reviewer, Steel Warden fringe-a",
+          "independent blind visual reviewer, Steel Warden fringe-b",
+          "independent blind visual reviewer, Steel Warden fringe-c"
+        ],
+        "comparisons": [
+          {
+            "candidate": "warden-fringe-lock-ink-words.png",
+            "reviewed": 3,
+            "wins": 2,
+            "ties": 0,
+            "losses": 1,
+            "style": {
+              "minimum": 79,
+              "median": 80,
+              "maximum": 83
+            },
+            "pairedStyleDifference": {
+              "minimum": -1,
+              "median": 4,
+              "maximum": 5
+            },
+            "quality": {
+              "minimum": 83,
+              "median": 86,
+              "maximum": 88
+            },
+            "type": {
+              "minimum": 86,
+              "median": 88,
+              "maximum": 91
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden fringe-a",
+                "anchorStyle": 76,
+                "style": 80,
+                "quality": 86,
+                "type": 88
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden fringe-b",
+                "anchorStyle": 78,
+                "style": 83,
+                "quality": 88,
+                "type": 91
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden fringe-c",
+                "anchorStyle": 80,
+                "style": 79,
+                "quality": 83,
+                "type": 86
+              }
+            ]
+          },
+          {
+            "candidate": "warden-fringe-lock-ink-crop.png",
+            "reviewed": 3,
+            "wins": 3,
+            "ties": 0,
+            "losses": 0,
+            "style": {
+              "minimum": 79,
+              "median": 83,
+              "maximum": 83
+            },
+            "pairedStyleDifference": {
+              "minimum": 1,
+              "median": 3,
+              "maximum": 7
+            },
+            "quality": {
+              "minimum": 85,
+              "median": 88,
+              "maximum": 90
+            },
+            "type": {
+              "minimum": 89,
+              "median": 90,
+              "maximum": 90
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden fringe-a",
+                "anchorStyle": 76,
+                "style": 83,
+                "quality": 90,
+                "type": 90
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden fringe-b",
+                "anchorStyle": 78,
+                "style": 79,
+                "quality": 85,
+                "type": 89
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden fringe-c",
+                "anchorStyle": 80,
+                "style": 83,
+                "quality": 88,
+                "type": 90
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "division": {
+      "incumbent": {
+        "anchor": "warden-front-plate-overlap-words.png",
+        "references": [
+          "ref-19"
+        ],
+        "reviewers": [
+          "independent blind visual reviewer, Steel Warden division-a",
+          "independent blind visual reviewer, Steel Warden division-b",
+          "independent blind visual reviewer, Steel Warden division-c"
+        ],
+        "comparisons": [
+          {
+            "candidate": "warden-fringe-positioned-locks.png",
+            "reviewed": 3,
+            "wins": 3,
+            "ties": 0,
+            "losses": 0,
+            "style": {
+              "minimum": 80,
+              "median": 81,
+              "maximum": 83
+            },
+            "pairedStyleDifference": {
+              "minimum": 2,
+              "median": 4,
+              "maximum": 9
+            },
+            "quality": {
+              "minimum": 90,
+              "median": 90,
+              "maximum": 90
+            },
+            "type": {
+              "minimum": 89,
+              "median": 94,
+              "maximum": 95
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden division-a",
+                "anchorStyle": 71,
+                "style": 80,
+                "quality": 90,
+                "type": 95
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden division-b",
+                "anchorStyle": 81,
+                "style": 83,
+                "quality": 90,
+                "type": 89
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden division-c",
+                "anchorStyle": 77,
+                "style": 81,
+                "quality": 90,
+                "type": 94
+              }
+            ]
+          },
+          {
+            "candidate": "warden-fringe-lock-ink-crop.png",
+            "reviewed": 3,
+            "wins": 3,
+            "ties": 0,
+            "losses": 0,
+            "style": {
+              "minimum": 77,
+              "median": 80,
+              "maximum": 82
+            },
+            "pairedStyleDifference": {
+              "minimum": 1,
+              "median": 3,
+              "maximum": 6
+            },
+            "quality": {
+              "minimum": 89,
+              "median": 91,
+              "maximum": 92
+            },
+            "type": {
+              "minimum": 88,
+              "median": 94,
+              "maximum": 95
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden division-a",
+                "anchorStyle": 71,
+                "style": 77,
+                "quality": 91,
+                "type": 95
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden division-b",
+                "anchorStyle": 81,
+                "style": 82,
+                "quality": 92,
+                "type": 88
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden division-c",
+                "anchorStyle": 77,
+                "style": 80,
+                "quality": 89,
+                "type": 94
+              }
+            ]
+          },
+          {
+            "candidate": "warden-fringe-tapered-division.png",
+            "reviewed": 3,
+            "wins": 2,
+            "ties": 0,
+            "losses": 1,
+            "style": {
+              "minimum": 74,
+              "median": 78,
+              "maximum": 80
+            },
+            "pairedStyleDifference": {
+              "minimum": -1,
+              "median": 1,
+              "maximum": 3
+            },
+            "quality": {
+              "minimum": 88,
+              "median": 89,
+              "maximum": 91
+            },
+            "type": {
+              "minimum": 87,
+              "median": 93,
+              "maximum": 94
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden division-a",
+                "anchorStyle": 71,
+                "style": 74,
+                "quality": 89,
+                "type": 94
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden division-b",
+                "anchorStyle": 81,
+                "style": 80,
+                "quality": 91,
+                "type": 87
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden division-c",
+                "anchorStyle": 77,
+                "style": 78,
+                "quality": 88,
+                "type": 93
+              }
+            ]
+          }
+        ]
+      },
+      "direct": {
+        "anchor": "warden-fringe-lock-ink-crop.png",
+        "references": [
+          "ref-19"
+        ],
+        "reviewers": [
+          "independent blind visual reviewer, Steel Warden division-a",
+          "independent blind visual reviewer, Steel Warden division-b",
+          "independent blind visual reviewer, Steel Warden division-c"
+        ],
+        "comparisons": [
+          {
+            "candidate": "warden-front-plate-overlap-words.png",
+            "reviewed": 3,
+            "wins": 0,
+            "ties": 0,
+            "losses": 3,
+            "style": {
+              "minimum": 71,
+              "median": 77,
+              "maximum": 81
+            },
+            "pairedStyleDifference": {
+              "minimum": -6,
+              "median": -3,
+              "maximum": -1
+            },
+            "quality": {
+              "minimum": 76,
+              "median": 77,
+              "maximum": 80
+            },
+            "type": {
+              "minimum": 88,
+              "median": 92,
+              "maximum": 92
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden division-a",
+                "anchorStyle": 77,
+                "style": 71,
+                "quality": 77,
+                "type": 92
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden division-b",
+                "anchorStyle": 82,
+                "style": 81,
+                "quality": 80,
+                "type": 88
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden division-c",
+                "anchorStyle": 80,
+                "style": 77,
+                "quality": 76,
+                "type": 92
+              }
+            ]
+          },
+          {
+            "candidate": "warden-fringe-positioned-locks.png",
+            "reviewed": 3,
+            "wins": 3,
+            "ties": 0,
+            "losses": 0,
+            "style": {
+              "minimum": 80,
+              "median": 81,
+              "maximum": 83
+            },
+            "pairedStyleDifference": {
+              "minimum": 1,
+              "median": 1,
+              "maximum": 3
+            },
+            "quality": {
+              "minimum": 90,
+              "median": 90,
+              "maximum": 90
+            },
+            "type": {
+              "minimum": 89,
+              "median": 94,
+              "maximum": 95
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden division-a",
+                "anchorStyle": 77,
+                "style": 80,
+                "quality": 90,
+                "type": 95
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden division-b",
+                "anchorStyle": 82,
+                "style": 83,
+                "quality": 90,
+                "type": 89
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden division-c",
+                "anchorStyle": 80,
+                "style": 81,
+                "quality": 90,
+                "type": 94
+              }
+            ]
+          },
+          {
+            "candidate": "warden-fringe-tapered-division.png",
+            "reviewed": 3,
+            "wins": 0,
+            "ties": 0,
+            "losses": 3,
+            "style": {
+              "minimum": 74,
+              "median": 78,
+              "maximum": 80
+            },
+            "pairedStyleDifference": {
+              "minimum": -3,
+              "median": -2,
+              "maximum": -2
+            },
+            "quality": {
+              "minimum": 88,
+              "median": 89,
+              "maximum": 91
+            },
+            "type": {
+              "minimum": 87,
+              "median": 93,
+              "maximum": 94
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden division-a",
+                "anchorStyle": 77,
+                "style": 74,
+                "quality": 89,
+                "type": 94
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden division-b",
+                "anchorStyle": 82,
+                "style": 80,
+                "quality": 91,
+                "type": 87
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden division-c",
+                "anchorStyle": 80,
+                "style": 78,
+                "quality": 88,
+                "type": 93
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "print": {
+      "incumbent": {
+        "anchor": "warden-front-plate-overlap-words.png",
+        "references": [
+          "ref-19"
+        ],
+        "reviewers": [
+          "independent blind visual reviewer, Steel Warden print-a",
+          "independent blind visual reviewer, Steel Warden print-b",
+          "independent blind visual reviewer, Steel Warden print-c"
+        ],
+        "comparisons": [
+          {
+            "candidate": "warden-fringe-positioned-locks.png",
+            "reviewed": 3,
+            "wins": 2,
+            "ties": 0,
+            "losses": 1,
+            "style": {
+              "minimum": 78,
+              "median": 79,
+              "maximum": 82
+            },
+            "pairedStyleDifference": {
+              "minimum": -2,
+              "median": 3,
+              "maximum": 4
+            },
+            "quality": {
+              "minimum": 88,
+              "median": 91,
+              "maximum": 92
+            },
+            "type": {
+              "minimum": 86,
+              "median": 89,
+              "maximum": 94
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden print-a",
+                "anchorStyle": 79,
+                "style": 82,
+                "quality": 92,
+                "type": 94
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden print-b",
+                "anchorStyle": 80,
+                "style": 78,
+                "quality": 88,
+                "type": 86
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden print-c",
+                "anchorStyle": 75,
+                "style": 79,
+                "quality": 91,
+                "type": 89
+              }
+            ]
+          },
+          {
+            "candidate": "warden-fringe-print-ink.png",
+            "reviewed": 3,
+            "wins": 3,
+            "ties": 0,
+            "losses": 0,
+            "style": {
+              "minimum": 81,
+              "median": 82,
+              "maximum": 85
+            },
+            "pairedStyleDifference": {
+              "minimum": 1,
+              "median": 6,
+              "maximum": 7
+            },
+            "quality": {
+              "minimum": 88,
+              "median": 91,
+              "maximum": 92
+            },
+            "type": {
+              "minimum": 91,
+              "median": 94,
+              "maximum": 98
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden print-a",
+                "anchorStyle": 79,
+                "style": 85,
+                "quality": 92,
+                "type": 98
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden print-b",
+                "anchorStyle": 80,
+                "style": 81,
+                "quality": 88,
+                "type": 91
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden print-c",
+                "anchorStyle": 75,
+                "style": 82,
+                "quality": 91,
+                "type": 94
+              }
+            ]
+          }
+        ]
+      },
+      "direct": {
+        "anchor": "warden-fringe-positioned-locks.png",
+        "references": [
+          "ref-19"
+        ],
+        "reviewers": [
+          "independent blind visual reviewer, Steel Warden print-a",
+          "independent blind visual reviewer, Steel Warden print-b",
+          "independent blind visual reviewer, Steel Warden print-c"
+        ],
+        "comparisons": [
+          {
+            "candidate": "warden-front-plate-overlap-words.png",
+            "reviewed": 3,
+            "wins": 1,
+            "ties": 0,
+            "losses": 2,
+            "style": {
+              "minimum": 75,
+              "median": 79,
+              "maximum": 80
+            },
+            "pairedStyleDifference": {
+              "minimum": -4,
+              "median": -3,
+              "maximum": 2
+            },
+            "quality": {
+              "minimum": 84,
+              "median": 84,
+              "maximum": 87
+            },
+            "type": {
+              "minimum": 87,
+              "median": 87,
+              "maximum": 93
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden print-a",
+                "anchorStyle": 82,
+                "style": 79,
+                "quality": 87,
+                "type": 93
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden print-b",
+                "anchorStyle": 78,
+                "style": 80,
+                "quality": 84,
+                "type": 87
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden print-c",
+                "anchorStyle": 79,
+                "style": 75,
+                "quality": 84,
+                "type": 87
+              }
+            ]
+          },
+          {
+            "candidate": "warden-fringe-print-ink.png",
+            "reviewed": 3,
+            "wins": 3,
+            "ties": 0,
+            "losses": 0,
+            "style": {
+              "minimum": 81,
+              "median": 82,
+              "maximum": 85
+            },
+            "pairedStyleDifference": {
+              "minimum": 3,
+              "median": 3,
+              "maximum": 3
+            },
+            "quality": {
+              "minimum": 88,
+              "median": 91,
+              "maximum": 92
+            },
+            "type": {
+              "minimum": 91,
+              "median": 94,
+              "maximum": 98
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden print-a",
+                "anchorStyle": 82,
+                "style": 85,
+                "quality": 92,
+                "type": 98
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden print-b",
+                "anchorStyle": 78,
+                "style": 81,
+                "quality": 88,
+                "type": 91
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Steel Warden print-c",
+                "anchorStyle": 79,
+                "style": 82,
+                "quality": 91,
+                "type": 94
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

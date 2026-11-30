@@ -1,0 +1,26 @@
+{
+  "mode": "edit",
+  "canvas": { "width": 954, "height": 1648 },
+  "brief": "Redraw the front pink fringe as a few legible ink-defined locks.",
+  "focal": "The existing red-eyed gaze stays framed by a continuous pink fringe with a few clear layer overlaps.",
+  "decisions": {
+    "moment": "Hold the forward charge and the penetrating gaze.",
+    "values": "Use wide pale rose shapes, a narrow violet turn and a few dark contact strokes.",
+    "light": "Keep the pale light traveling diagonally over the lock faces, with short uneven breaks at their contacts.",
+    "space": "Keep the front fringe in the existing hair shape, above the original brow and between the side locks.",
+    "color": "Quiet blush pink, ivory with a hint of pink, and plum-brown ink.",
+    "material": "Broad manga hair shapes with selective tapered ink and opaque brushed light.",
+    "finish": "Return the complete existing printed cover."
+  },
+  "references": [
+    { "id": "target", "role": "target", "file": "../reference-inputs/warden-front-plate-overlap-words.png", "use": "Use this entire generated cover as the edit target. Hold the drawing and all print outside the frontal pink fringe." },
+    { "id": "ink", "role": "finish", "file": "../reference-inputs/warden-fringe-lock-ink-finish.png", "use": "Read the few ink boundaries where frontal locks actually overlap and the broad transparent-to-ivory turns. Preserve the character and the positions of all facial details in Image 1." }
+  ],
+  "change": [
+    "Redraw only the front pink locks which sweep between the crown part and the original brow. Consolidate the closely spaced fine marks into three main overlapping locks across the forehead. Keep the overall fringe edge including both outermost points, and leave the eyebrow and eyes where they are. Give each principal overlap one narrow plum-brown contour, firmer near the meeting point and quickly thinning into a short break toward its tip. The inner faces carry broad blush and rose paint, with one pale ivory-pink light crossing the upper faces in irregular unequal pieces, changing width at the overlaps. Leave broad quiet color between the overlaps and the light. Keep only one or two fine accents in the deepest turn. Retain the older pale crown, flying lengths, sideburns and blue ornament. Keep the eyes and gaze, skin, print and everything outside the fringe intact."
+  ],
+  "preserve": [
+    "Return the full 477:824 cover. Preserve the character identity, facial expression, both gloves and swords, armor, entire flying hair outline, blue head ornament, both titles, credits, badge, imprint and trim."
+  ],
+  "exclude": ["uniform strand lines", "glitter points", "a single straight light stripe", "new locks crossing the pupils", "new text or border"]
+}
