@@ -35990,6 +35990,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Narrow the near eye and taper its outer lash so the expression reads with the reference’s finer line weight."
+    },
+    {
+      "candidate": "action-collar-jacket-light-collar-and-jacket.png",
+      "sha256": "12548ee7df492e649ddce806daeb006ff353f8b8c001f477bd97108c2fc6e38c",
+      "origin": "generated-retouch",
+      "variant": "Action collar and jacket light, collar-and-jacket",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, archive a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The reaching pose and head-over-title overlap match the reference hierarchy, while the thin chains give the lower half less depth."
+        },
+        "values": {
+          "score": 14,
+          "evidence": "The vest stays dark navy across its broad folds, with little of the reference’s cyan and violet reflected light."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The clean lashes and open grin read clearly, but the face is rounder and the eye contours are heavier."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "Even grooves and soft shading make the gold shoulder braid look matte beside the reference’s bright, broken reflections."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The large serif title, ringed volume badge, and stacked credits are well placed, though the credits have more vertical space."
+        }
+      },
+      "quality": {
+        "score": 88,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Paint short, pale-gold highlights across the upper ridges of the shoulder braid, with deep amber shadows on the undersides."
+    },
+    {
+      "candidate": "action-collar-jacket-light-collar.png",
+      "sha256": "9498f0ebee48a203242980f999b29fe69a7089395228881254d8b02e16a91326",
+      "origin": "generated-retouch",
+      "variant": "Action collar and jacket light, collar",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, archive a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The figure and lettering retain a clear hierarchy, but the slender lower chains flatten the foreground."
+        },
+        "values": {
+          "score": 18,
+          "evidence": "Broad teal and violet reflections bring the blue folds close to the reference while preserving deep navy shadows."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The bold lashes and smooth, rounded open mouth simplify the reference’s more finely drawn expression."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "The vest catches colored reflections, while the gold braid has uniform grooves and subdued highlights."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The masthead, circular red numeral, and publisher mark reproduce the reference’s scale and reading order, with a looser credit stack."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Break up the braid’s even shading with a few irregular pale-gold highlights that follow the lit ridges."
     }
   ],
   "crossChecks": [
@@ -54196,6 +54288,116 @@
         "type": 97
       },
       "note": "Lower the brightness and saturation of the jacket's cyan highlights to bring the upper costume closer to the reference's blue-teal values."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "archive-a",
+      "scores": {
+        "style": 85,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Move the large diagonal links down and right so they frame the lower credit with a clear white margin."
+    },
+    {
+      "candidate": "action-collar-jacket-light-collar.png",
+      "reference": "ref-08",
+      "group": "archive-b",
+      "scores": {
+        "style": 79,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Paint broken pale-gold glints on the shoulder braid and deepen the shadows where strands overlap."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "archive-b",
+      "scores": {
+        "style": 85,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Break up the white streaks on the shoulder braid into smaller glints and preserve more gold between them."
+    },
+    {
+      "candidate": "action-collar-jacket-light-collar-and-jacket.png",
+      "reference": "ref-08",
+      "group": "archive-b",
+      "scores": {
+        "style": 74,
+        "quality": 88,
+        "type": 96
+      },
+      "note": "Add a broad cyan reflection and a smaller violet patch to the main jacket fold while retaining the deep navy creases."
+    },
+    {
+      "candidate": "action-collar-jacket-light-collar-and-jacket.png",
+      "reference": "ref-08",
+      "group": "target-a",
+      "scores": {
+        "style": 78,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Repaint the gold cords with grouped pale-yellow highlights and a few sharp ivory glints on their upper curves, keeping the ends in warm brown shadow."
+    },
+    {
+      "candidate": "action-collar-jacket-light-collar.png",
+      "reference": "ref-08",
+      "group": "target-a",
+      "scores": {
+        "style": 86,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Narrow the smile vertically and arc the upper teeth into a thinner strip so the grin reads closer to the reference at cover size."
+    },
+    {
+      "candidate": "action-chain-credit-clearance-words.png",
+      "reference": "ref-08",
+      "group": "target-a",
+      "scores": {
+        "style": 76,
+        "quality": 84,
+        "type": 97
+      },
+      "note": "Replace the scattered white flecks on the gold cords with a few contiguous pale-gold highlights that follow each curved segment."
+    },
+    {
+      "candidate": "action-collar-jacket-light-collar-and-jacket.png",
+      "reference": "ref-08",
+      "group": "target-b",
+      "scores": {
+        "style": 73,
+        "quality": 87,
+        "type": 96
+      },
+      "note": "Paint a broad teal highlight across the main jacket fold and soften a short violet reflection into its center."
+    },
+    {
+      "candidate": "action-chain-credit-clearance-words.png",
+      "reference": "ref-08",
+      "group": "target-b",
+      "scores": {
+        "style": 68,
+        "quality": 76,
+        "type": 96
+      },
+      "note": "Repaint the shoulder braid with broad ochre shadow planes and a few soft cream highlights, removing the scattered white glints and dark breaks."
+    },
+    {
+      "candidate": "action-collar-jacket-light-collar.png",
+      "reference": "ref-08",
+      "group": "target-b",
+      "scores": {
+        "style": 81,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Reduce the width of the skirt’s left flare so the lower silhouette leaves a white opening closer to the source."
     }
   ]
 }

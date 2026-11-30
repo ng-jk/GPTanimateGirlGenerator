@@ -1049,6 +1049,12 @@ Both edits asked for a narrow chain along the left trim and a separate arc below
 
 Both held the 954 × 1648 canvas. Words alone changed 1.08% of sampled pixels outside the planned windows, compared with 1.92% for the plate. Both finished below 90 in two of four reviews. Reviewers still saw strong cyan reflections, sharp gold glints and heavier facial contours than in the reference. The shortlist remains at 82.1, with zero at 100. The ledger holds 782 renders and 1,454 blind rechecks. [Frame, paint and drift measurements](action-chain-credit-clearance-measurements.json)
 
+## Balancing the gold braid and blue jacket on Action
+
+Both edits started from the chain reroute and used the same two paint crops. The first repainted only the shoulder braid. The second also muted the blue cloth highlights. The braid-only edit scored 84, 79, 86 and 81 for style, with finish scores of 92, 91, 93 and 91. The combined edit scored 77, 74, 78 and 73 for style, with finish scores of 88, 88, 90 and 87. The braid-only edit beat its immediate target twice. The shortlist cover scored 85 in both direct reviews and remains selected. [Exact prompts and crop recipe](action-collar-jacket-light-experiments.json) · [Four blind comparisons](action-collar-jacket-light-paired.json)
+
+Both edits kept the 954 × 1648 canvas. The braid-only edit changed 4.14% of sampled pixels outside the shared planned windows, compared with 8.08% for the combined edit. Reviewers saw stronger cloth depth in the braid-only version. They described the braid's highlights as too regular and the combined version's jacket as too dark, with too little teal and lilac reflected light. The ten-cover shortlist stays at 82.1, with zero at 100. The ledger holds 784 renders and 1,464 blind rechecks. [Frame, paint and drift measurements](action-collar-jacket-light-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
