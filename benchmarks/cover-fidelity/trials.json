@@ -38336,6 +38336,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Enlarge the near-white pink crown reflection above the broken yellow fringe glints."
+    },
+    {
+      "candidate": "action-matched-material-details-with-board.png",
+      "sha256": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
+      "origin": "generated-retouch",
+      "variant": "Action localized skin, satin, and steel retouch, with-board",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, action-matched-material-details a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The arm sweep and circular badge land similarly, with a taller skirt flare and lower crown."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "The peach and rose skin bands fit. The navy masses run darker and the cool gleams are muted."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The sparse palm creases suit the source. The hair separates into broad outlined ribbons."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "The coat has a soft sheen with less irregular color mixing across the teal fold."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The serif wordmark, Japanese title, badge and imprint establish the same reading order. A diagonal chain intersects the credits."
+        }
+      },
+      "quality": {
+        "score": 93,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Open up the main jacket fold into a broader slate-teal midtone with an uneven lilac reflection."
+    },
+    {
+      "candidate": "action-matched-material-details-words.png",
+      "sha256": "7c6fa13d3d1d220621b4f8014e913559ae991f83c73214a1471c5089d435dc12",
+      "origin": "generated-retouch",
+      "variant": "Action localized skin, satin, and steel retouch, words",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, action-matched-material-details a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The lean and arm sweep match the broad gesture. The extended skirt puts more weight into the bottom right."
+        },
+        "values": {
+          "score": 18,
+          "evidence": "The cream-to-rose arm shading and the navy, teal and lilac folds sit close to the source. The abdomen and jacket shadows stay darker."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The contours read clearly. The fingers and face carry more interior marks, and the hair breaks into wider locks."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "The soft violet and teal reflection follows the fabric fold. The chain catches more fragmented white glints."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The masthead and volume badge carry the hierarchy. The credit block sits closer to the foreground chain."
+        }
+      },
+      "quality": {
+        "score": 94,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Route the diagonal chain around the left credit block to restore uninterrupted white around the names."
     }
   ],
   "crossChecks": [
@@ -58753,6 +58845,116 @@
         "type": 97
       },
       "note": "Merge the fine bright streaks into three uneven highlight patches and leave broad dark-violet intervals between them."
+    },
+    {
+      "candidate": "action-fold-pass-combined.png",
+      "reference": "ref-08",
+      "group": "action-matched-material-details-a",
+      "scores": {
+        "style": 80,
+        "quality": 90,
+        "type": 96
+      },
+      "note": "Consolidate the thin crossing strands at the crown into a few defined locks with broad highlights."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "action-matched-material-details-a",
+      "scores": {
+        "style": 81,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Simplify the palm to a broad rose shadow, a cream edge light and two short creases."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "action-matched-material-details-b",
+      "scores": {
+        "style": 76,
+        "quality": 88,
+        "type": 94
+      },
+      "note": "Consolidate the palm and finger highlights into a broad rose shadow with a narrow warm rim."
+    },
+    {
+      "candidate": "action-fold-pass-combined.png",
+      "reference": "ref-08",
+      "group": "action-matched-material-details-b",
+      "scores": {
+        "style": 73,
+        "quality": 87,
+        "type": 94
+      },
+      "note": "Group the loose hair into fewer, broader inked locks and retain only a few edge flyaways."
+    },
+    {
+      "candidate": "action-matched-material-details-words.png",
+      "reference": "ref-08",
+      "group": "action-matched-material-details-b",
+      "scores": {
+        "style": 81,
+        "quality": 91,
+        "type": 95
+      },
+      "note": "Widen the cape’s teal reflected-light band and interrupt its soft edge with one clear fold plane."
+    },
+    {
+      "candidate": "action-matched-material-details-with-board.png",
+      "reference": "ref-08",
+      "group": "action-matched-material-details-b",
+      "scores": {
+        "style": 83,
+        "quality": 92,
+        "type": 95
+      },
+      "note": "Break the broad skirt hem into a forward flap and a narrower returning fold so the lower silhouette tapers around the leg."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "action-matched-material-details-c",
+      "scores": {
+        "style": 78,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Reduce the palm to two broad value planes with a few thin crease lines."
+    },
+    {
+      "candidate": "action-matched-material-details-words.png",
+      "reference": "ref-08",
+      "group": "action-matched-material-details-c",
+      "scores": {
+        "style": 81,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Give the underside of the central jacket flap a distinct, lighter teal plane with a firm fold edge."
+    },
+    {
+      "candidate": "action-fold-pass-combined.png",
+      "reference": "ref-08",
+      "group": "action-matched-material-details-c",
+      "scores": {
+        "style": 77,
+        "quality": 89,
+        "type": 96
+      },
+      "note": "Group the fine strands around the forehead and crown into three or four broader locks with broken highlight bands."
+    },
+    {
+      "candidate": "action-matched-material-details-with-board.png",
+      "reference": "ref-08",
+      "group": "action-matched-material-details-c",
+      "scores": {
+        "style": 84,
+        "quality": 93,
+        "type": 96
+      },
+      "note": "Sharpen the boundary between the lit teal plane and the dark underside of the central jacket fold."
     }
   ]
 }

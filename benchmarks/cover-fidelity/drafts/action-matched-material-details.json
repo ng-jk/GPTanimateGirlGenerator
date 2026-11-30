@@ -1,0 +1,47 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Retouch three small material transitions on the existing original Action manga volume cover and preserve the full cover design.",
+  "focal": "The adult character turning with an open smile, with the paint of the palm, blue jacket and chain supporting the main gesture.",
+  "decisions": {
+    "moment": "The existing adult character looks upward as one open palm reaches through the left edge.",
+    "values": "Keep the pale skin and white paper bright, the jacket folds deep blue, and the silver understated.",
+    "light": "Broad warm ivory turns to cool rose in skin. Teal and a trace of pale violet turn across blue cloth. Pale icy gray sits at the crown of a steel link.",
+    "space": "Preserve the angled turn, silhouette, foreground crop, strip of white paper, and exact title and credit overlap.",
+    "color": "Pale pink and cool rose for skin, teal and dusty lilac on indigo cloth, and a low-saturation green-blue reflection in silver.",
+    "material": "Smooth painted skin, satin cloth with a broad curved reflection, and polished pale-faced steel with narrow inner contact darks.",
+    "finish": "Retain the original drawing, broad color masses and clear printed lettering."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/action-hair-grouping-full.png",
+      "use": "Use this original generated cover as the complete edit target. It supplies all contours, surfaces, colors and wording."
+    },
+    {
+      "id": "finish",
+      "role": "finish",
+      "file": "../reference-inputs/action-matched-material-details-board.png",
+      "use": "Use the left crop for its smooth, connected rose skin shadow and thin creases. The middle crop shows the jacket light planes and softened colored reflections. The right crop shows a pale steel facing strip with thin teal-dark inner ink. Transfer these paint behaviors within Image 1 with its existing artwork and contour positions."
+    }
+  ],
+  "change": [
+    "Paint over the bright pinpoint glare in the existing open palm at the left edge using the surrounding smooth warm ivory and rosy pink colors. Keep one broad pale area connected to the lit forearm. Gather the lower palm and the finger bases into a continuous cool rose shadow that turns smoothly toward the light. Keep two short thin brown-rose creases that taper into this shadow. Maintain every visible finger and the exact arm silhouette, with the existing narrow light on the outer edge.",
+    "On the existing central navy jacket fold, keep the current silhouette and dark blue depth. Paint one gently rounded petrol-blue reflection inside the big light-facing diagonal fold, brightest where its plane opens and softly fading before the next dark fold. Keep a small dusty lilac reflection inside the blue. The neighboring navy remains deep and smooth. Preserve the visible cut edge, red trim, gold braid, smaller folds, and all skirt paint.",
+    "Below the credits, keep the precise route, width, contour and overlap order of the existing visible chain. Let its facing metal be pale gray-blue with one smooth facing reflection on each link, a dark teal-gray crease inside the crossing, and an occasional short ivory edge. Preserve the readable separation between links and the white paper between them. Leave the chains elsewhere and all other metal unchanged."
+  ],
+  "preserve": [
+    "Keep the identical tall 477:824 full trim, original adult face and gesture, hair shapes and light, red and teal costume, boot, chains, black flare masthead, exact Japanese title and credits, volume 1 ring, publisher imprint and white paper. Return one complete cover."
+  ],
+  "exclude": [
+    "orange skin",
+    "texture grain",
+    "paint beyond the named material areas",
+    "new lines on the title",
+    "border"
+  ]
+}
