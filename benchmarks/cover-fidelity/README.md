@@ -1415,6 +1415,14 @@ A final typography-only edit replaced the mottled masthead fill with charcoal in
 
 None of the revisions cleared both finish and cover-type minimums across its review panel. The shortlist remains at 83.4 for style, with zero covers at 100. The ledger holds 898 renders and 2,049 blind rechecks. [Drafts, exact prompts, blind comparisons, and measurements](warden-fringe-and-print-ink-study.json)
 
+## Coordinating Steel Warden’s paint and narrowing the lower-right opening
+
+Two edits retained the stronger black masthead and red imprint mark while repainting the hair, cheeks, navy cloth and foreground metals. They shared the same brief. One included a board of four source crops. Its style scores were 83, 84 and 80, with illustration finish at 92, 92 and 90. The words-only pass scored 80, 83 and 82 for style, with finish at 90, 90 and 92. Two reviewers preferred the board edit and noted clearer fringe and eyelid contours. The third found the steel too uniformly blue. Both passes changed about 10% of sampled pixels outside their planned edit boxes.
+
+Extending the blue backing toward the bottom trim reduced the near-white share in the matched corner crop from 65.42% to 49.81%. The reference measures 25.37% in that crop. Reviewers found the new continuous gold rim too uniform. A follow-up ended that rim at the upper overlap and added a small inked step. It scored 87, 86 and 86 for style and beat the selected cover in all three comparisons. Illustration finish scored 89, 90 and 88. Reviewers wanted a stronger shadow or a second blue plane inside the step. The two backing edits changed 1.75% and 1.54% of sampled pixels outside the planned window. Each of the four new variants held the reference aspect ratio within 0.13%.
+
+The words-only repaint’s finish fell to 86 on a later blind recheck. The board version lost one of its matched style comparisons. The existing selection stays, with a ten-cover style mean of 83.4 and zero at 100. The ledger holds 902 renders and 2,078 blind rechecks. [Drafts, reference board recipe, independent comparisons, and measurements](warden-coordinated-paint-and-backing-study.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

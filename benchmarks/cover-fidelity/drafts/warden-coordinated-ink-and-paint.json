@@ -1,0 +1,27 @@
+{
+  "mode": "edit",
+  "canvas": { "width": 954, "height": 1648 },
+  "brief": "Unify the ink and painted planes across four surfaces of the existing Steel Warden cover.",
+  "focal": "A cleanly inked gaze and pink fringe above a navy tunic and two distinct metals.",
+  "decisions": {
+    "moment": "Hold the forward thrust and exact pose.",
+    "values": "Group pink hair, blush skin, navy fabric and pale steel into distinct light, midtone and shadow shapes.",
+    "light": "Keep the same light direction, using broken brush edges in hair, softer transitions on skin, and firmer edges on metal.",
+    "space": "Keep all outlines, layer contacts, face placement and page trim fixed.",
+    "color": "Warm pink hair and skin, grayed blue satin, ivory-blue steel and ochre brass.",
+    "material": "Selective dark ink with distinct painted reflection shapes for each surface.",
+    "finish": "Preserve the revised black masthead, section credits, badge and bold red imprint mark."
+  },
+  "references": [
+    { "id": "target", "role": "target", "file": "../reference-inputs/warden-fringe-print-ink.png", "use": "Use this whole generated cover as the edit target. Preserve the composition, character, design, all lettering, and trim." },
+    { "id": "paint", "role": "finish", "file": "../reference-inputs/warden-coordinated-ink-and-paint-board.png", "use": "The top pair shows pink fringe and eye-to-cheek ink. The bottom pair shows the shorter satin light and distinct cream-blue steel with ochre brass. Apply each surface's paint behavior inside the existing forms of Image 1." }
+  ],
+  "change": [
+    "Keep the existing separated and tapered fringe locks. Inside them, stagger two or three broad opaque cream marks along the turn of the pink hair and stop each at the next dark overlap. Carry one narrow plum edge at the deepest overlap and keep broad clean pink between lights. Follow the same lock shapes and light direction. Keep the current gaze and eye shapes. On the cheek under the fringe, put one broad quiet peach face beside a small cooler blush half-tone with a softly angled edge. Keep just the small nose reflection and iris catches.",
+    "On the navy chest between the collar and red edging, shorten the diffuse light into a lightly grayed blue facing plane with one small pale reflection at the top and a softer lower turn into indigo. Keep the current chest folds, boundaries, red piping and gold fittings. Work on the front plate directly beneath the curved sword only. Distinguish a broad pale blue-white steel face from its blue side plane with one short directional brush break and one narrow dark recess. Where steel meets brass, use an ochre half-tone and a compact warm ivory glint. Keep the existing sword, steel edges, joints, symbols, brass shapes and cyan insets fixed. Keep the four surfaces recognizable as distinct materials."
+  ],
+  "preserve": [
+    "Return the full 477:824 cover with the original face, gaze, hair silhouette, pose, gloves, both swords, costume geometry and every element of the print. Hold the solid dark masthead, exact Japanese title and credits, issue number and red imprint mark. Preserve all white openings and edge contacts."
+  ],
+  "exclude": ["sparkling specks", "one glossy finish across different materials", "new props, marks or lettering", "changed crop or border"]
+}
