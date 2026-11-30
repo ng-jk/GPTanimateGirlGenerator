@@ -1,0 +1,760 @@
+{
+  "archive": {
+    "anchor": "epee-rear-hair-paint-planes-words.png",
+    "references": [
+      "ref-03"
+    ],
+    "reviewers": [
+      "independent blind visual reviewer, archive a",
+      "independent blind visual reviewer, archive b"
+    ],
+    "comparisons": [
+      {
+        "candidate": "epee-uniform-shadow-masses-chest-and-sleeve.png",
+        "reviewed": 2,
+        "wins": 1,
+        "ties": 0,
+        "losses": 1,
+        "style": {
+          "minimum": 79,
+          "median": 81,
+          "maximum": 83
+        },
+        "pairedStyleDifference": {
+          "minimum": -3,
+          "median": -1,
+          "maximum": 1
+        },
+        "quality": {
+          "minimum": 91,
+          "median": 92,
+          "maximum": 93
+        },
+        "type": {
+          "minimum": 97,
+          "median": 97.5,
+          "maximum": 98
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, archive a",
+            "anchorStyle": 82,
+            "style": 79,
+            "quality": 91,
+            "type": 98
+          },
+          {
+            "reviewer": "independent blind visual reviewer, archive b",
+            "anchorStyle": 82,
+            "style": 83,
+            "quality": 93,
+            "type": 97
+          }
+        ]
+      },
+      {
+        "candidate": "epee-uniform-shadow-masses-chest.png",
+        "reviewed": 2,
+        "wins": 0,
+        "ties": 1,
+        "losses": 1,
+        "style": {
+          "minimum": 80,
+          "median": 81,
+          "maximum": 82
+        },
+        "pairedStyleDifference": {
+          "minimum": -2,
+          "median": -1,
+          "maximum": 0
+        },
+        "quality": {
+          "minimum": 91,
+          "median": 92,
+          "maximum": 93
+        },
+        "type": {
+          "minimum": 97,
+          "median": 97.5,
+          "maximum": 98
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, archive a",
+            "anchorStyle": 82,
+            "style": 82,
+            "quality": 93,
+            "type": 98
+          },
+          {
+            "reviewer": "independent blind visual reviewer, archive b",
+            "anchorStyle": 82,
+            "style": 80,
+            "quality": 91,
+            "type": 97
+          }
+        ]
+      }
+    ]
+  },
+  "immediate": {
+    "anchor": "epee-black-ink-and-guard-ink-and-guard.png",
+    "references": [
+      "ref-03"
+    ],
+    "reviewers": [
+      "independent blind visual reviewer, target a",
+      "independent blind visual reviewer, target b"
+    ],
+    "comparisons": [
+      {
+        "candidate": "epee-uniform-shadow-masses-chest-and-sleeve.png",
+        "reviewed": 2,
+        "wins": 1,
+        "ties": 0,
+        "losses": 1,
+        "style": {
+          "minimum": 79,
+          "median": 81,
+          "maximum": 83
+        },
+        "pairedStyleDifference": {
+          "minimum": -1,
+          "median": 0.5,
+          "maximum": 2
+        },
+        "quality": {
+          "minimum": 91,
+          "median": 91.5,
+          "maximum": 92
+        },
+        "type": {
+          "minimum": 98,
+          "median": 98,
+          "maximum": 98
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, target a",
+            "anchorStyle": 80,
+            "style": 79,
+            "quality": 92,
+            "type": 98
+          },
+          {
+            "reviewer": "independent blind visual reviewer, target b",
+            "anchorStyle": 81,
+            "style": 83,
+            "quality": 91,
+            "type": 98
+          }
+        ]
+      },
+      {
+        "candidate": "epee-uniform-shadow-masses-chest.png",
+        "reviewed": 2,
+        "wins": 2,
+        "ties": 0,
+        "losses": 0,
+        "style": {
+          "minimum": 83,
+          "median": 83.5,
+          "maximum": 84
+        },
+        "pairedStyleDifference": {
+          "minimum": 3,
+          "median": 3,
+          "maximum": 3
+        },
+        "quality": {
+          "minimum": 92,
+          "median": 93,
+          "maximum": 94
+        },
+        "type": {
+          "minimum": 98,
+          "median": 98,
+          "maximum": 98
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, target a",
+            "anchorStyle": 80,
+            "style": 83,
+            "quality": 94,
+            "type": 98
+          },
+          {
+            "reviewer": "independent blind visual reviewer, target b",
+            "anchorStyle": 81,
+            "style": 84,
+            "quality": 92,
+            "type": 98
+          }
+        ]
+      }
+    ]
+  },
+  "reviews": {
+    "archive-a": [
+      {
+        "candidate": "epee-uniform-shadow-masses-chest-and-sleeve.png",
+        "sha256": "f948ee649078656c956d1737e0298989a65bf8cfc378ab98535cb7ced41f2418",
+        "origin": "generated-retouch",
+        "variant": "Épée uniform shadow masses, chest-and-sleeve",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, archive a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised sleeve and vertical blade frame the face, with a wider gap under the sword hand."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The violet cloth transitions softly into navy, while the reference uses stronger blue and magenta shifts across the torso."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The angular lashes and pink irises are close, with a broader face and rounder glove fingers."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The torso reads as a smooth gradient, and the guard has a narrower, brighter reflection than the reference."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The flat black serif title and stacked credits match the hierarchy, while the badge is redder."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Paint a tapered diagonal chest fold and a broken magenta transition into the navy shadow beneath it."
+      },
+      {
+        "candidate": "epee-uniform-shadow-masses-chest.png",
+        "sha256": "2cb2340fdc099da3b65535de5cdaeac7fb2b865fe699ab2982e3de96f6c24bd8",
+        "origin": "generated-retouch",
+        "variant": "Épée uniform shadow masses, chest",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, archive a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The head, blade and chain preserve the layered silhouette, with a larger knee crop and more open space around the guard."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Blue and pink planes on the raised sleeve echo the reference, while the chest retains a uniform lavender glow."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The narrow red eyes and swept fringe are close, with a broader jaw and heavier glove seams."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The elbow has angular painted folds, but the central cloth panel stays smooth and rounded."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The flat serif masthead, two-tone Japanese title and right-column credits follow the reference, with a redder volume badge."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add the tapered upper-chest crease and two shallow curved folds where the purple cloth turns into navy."
+      },
+      {
+        "candidate": "epee-rear-hair-paint-planes-words.png",
+        "sha256": "6484fb584e5ead67fd1c11ca22be628aaa2487c4c3a8a51348a81c73e5e8564c",
+        "origin": "generated-retouch",
+        "variant": "Épée rear hair paint planes, words",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, archive a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The arm and sword give the face a similar frame, with larger hair ribbons and a heavier foreground knee."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Cobalt and violet are closer across the uniform, while the piping stays brighter red in shadow."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The sharp eyes and tapered fringe are close, with a broader face and rounder fingertips."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The cloth has directional folds, while the guard is unusually glossy and orange beside the reference's simpler yellow-gold planes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title and credits occupy the expected positions, but a purple sheen breaks up the flat black masthead."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Simplify the sword guard into a few yellow-gold and olive planes with a restrained edge highlight."
+      }
+    ],
+    "archive-b": [
+      {
+        "candidate": "epee-uniform-shadow-masses-chest.png",
+        "sha256": "2cb2340fdc099da3b65535de5cdaeac7fb2b865fe699ab2982e3de96f6c24bd8",
+        "origin": "generated-retouch",
+        "variant": "Épée uniform shadow masses, chest",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, archive b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Raised arm, vertical blade, and right-hand white column reproduce the main hierarchy. The larger head and longer white strip beside it change the balance."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The pink-to-cyan glove light is close. The sleeve and bodice have flatter violet midtones and less warm rim light."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The narrow red eyes and smirk carry over. The jaw is wider and the glove fingers have heavier, more uniform contours."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The chest reads as one smooth gradient. The source breaks that surface with a tapered crease, violet shadow, and blue reflected light."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized black serif, red Japanese lettering, and circular number mark sit in the same hierarchy. The credits are smaller and more tightly stacked."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Paint a tapered diagonal fold into the upper bodice and carry a narrow band of cool reflected light below it."
+      },
+      {
+        "candidate": "epee-uniform-shadow-masses-chest-and-sleeve.png",
+        "sha256": "f948ee649078656c956d1737e0298989a65bf8cfc378ab98535cb7ced41f2418",
+        "origin": "generated-retouch",
+        "variant": "Épée uniform shadow masses, chest-and-sleeve",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, archive b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The arm frames the face and the blade divides the composition clearly. The larger face and broad front-facing guard take up more space than in the source."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The deep violet elbow shadow and pink edge light are close. The broad bodice midtone is more evenly lit."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The eye shape and expression are close. The wider chin and thick outlines around the glove fingers change the drawing character."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The sleeve folds have a convincing taper. The gold guard has a near-continuous white highlight where the source breaks the reflection into smaller warm patches."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The flat black masthead and red lettering read clearly behind the figure. The right-side credits and bottom imprint are smaller in proportion."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the continuous white rim on the sword guard into short yellow-gold glints with darker intervals."
+      },
+      {
+        "candidate": "epee-rear-hair-paint-planes-words.png",
+        "sha256": "6484fb584e5ead67fd1c11ca22be628aaa2487c4c3a8a51348a81c73e5e8564c",
+        "origin": "generated-retouch",
+        "variant": "Épée rear hair paint planes, words",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, archive b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The bent arm and blade restore the main silhouette, and the hair fans into the lower crop. The enlarged head and guard shift emphasis upward."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Blue-violet shadows and broken pink highlights bring back much of the source's color variation. The sleeve cyan and guard orange are stronger."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The slanted eyes and smirk are close. The wider jaw and even black finger contours show the same drawing differences as the other covers."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "The bodice has visible painted creases and changes of hue. The long blue-violet strokes across the lower chest are broader and more conspicuous."
+          },
+          "typography": {
+            "score": 15,
+            "evidence": "The masthead placement is close. Purple gloss and tonal bands make its letterforms read as shaded objects against the source's flat black."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Remove the violet gloss and tonal bands from the large serif masthead and render it in flat black."
+      }
+    ],
+    "target-a": [
+      {
+        "candidate": "epee-black-ink-and-guard-ink-and-guard.png",
+        "sha256": "6ce28fa5dc67534bdaa1f02b282283598ae7fd9b9e2faac94782b327b3a417c4",
+        "origin": "generated-retouch",
+        "variant": "Épée black masthead ink and sword guard, ink-and-guard",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, target a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised arm, upright sword, and sweeping hair reproduce the reference’s main overlaps."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Bright blue sleeve strokes compete with the pale glove and hair highlights."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Sharper jaw and eyelash contours make the face read more angularly."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Visible strokes echo the painted cloth, but several chest marks cut across the folds."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The cropped black title and circled numeral match the hierarchy, with a smaller imprint."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Deepen the raised sleeve to indigo and narrow its blue reflection to a strip along the outer edge."
+      },
+      {
+        "candidate": "epee-uniform-shadow-masses-chest-and-sleeve.png",
+        "sha256": "f948ee649078656c956d1737e0298989a65bf8cfc378ab98535cb7ced41f2418",
+        "origin": "generated-retouch",
+        "variant": "Épée uniform shadow masses, chest-and-sleeve",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, target a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The bent knee, raised arm, and chain preserve the reference’s foreground and background layering."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The dark sleeve anchors the figure, while pink light dominates highlights that mix pink and yellow in the reference."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The pointed chin, heavier lashes, and crisp finger outlines sharpen the drawing."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Broad gradients smooth away the directional paint and uneven color transitions on the chest and elbow."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The large serif title, stacked credits, and volume badge preserve the reference’s hierarchy."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break up the chest gradient with a few violet brush strokes that follow the main cloth folds."
+      },
+      {
+        "candidate": "epee-uniform-shadow-masses-chest.png",
+        "sha256": "2cb2340fdc099da3b65535de5cdaeac7fb2b865fe699ab2982e3de96f6c24bd8",
+        "origin": "generated-retouch",
+        "variant": "Épée uniform shadow masses, chest",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, target a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The sword and raised arm frame the face while preserving the open right-side space for credits."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The dark indigo sleeve and violet chest are close, though the hair carries fewer yellow reflections."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The face has a narrower jaw and the glove fingers have heavier outlines than the reference."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Directional marks remain on the elbow while the chest shading stays coherent around the folds."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized title and red volume circle follow the reference’s placement, with a smaller lower-right imprint."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Soften the lower jaw contour and round the chin slightly to bring the face closer to the reference."
+      }
+    ],
+    "target-b": [
+      {
+        "candidate": "epee-black-ink-and-guard-ink-and-guard.png",
+        "sha256": "6ce28fa5dc67534bdaa1f02b282283598ae7fd9b9e2faac94782b327b3a417c4",
+        "origin": "generated-retouch",
+        "variant": "Épée black masthead ink and sword guard, ink-and-guard",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, target b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised arm frames the face and the blade divides the figure from the white credits column, while the larger chain links crowd the edges."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Bright cobalt fills the raised sleeve's shadow and violet streaks weaken the reference's broad indigo shadow across the bodice."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The tapered lashes and smirk read close to the reference, while the glove fingers have heavier outlines and fuller knuckles."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Diagonal brush streaks cross the bodice lighting and make the red piping wobble around the buttons."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif title, Japanese credits, numbered seal and bottom imprint follow the reference's hierarchy, with more clearance around the credits."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the bodice as one broad violet light plane over indigo shadow, leaving a single short diagonal fold near the upper center."
+      },
+      {
+        "candidate": "epee-uniform-shadow-masses-chest-and-sleeve.png",
+        "sha256": "f948ee649078656c956d1737e0298989a65bf8cfc378ab98535cb7ced41f2418",
+        "origin": "generated-retouch",
+        "variant": "Épée uniform shadow masses, chest-and-sleeve",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, target b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The hatched silhouette of arm, hair and sword holds the central pose around a clear white credits column, with larger background links at the edges."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The deep indigo sleeve and violet bodice sit close to the reference, while the hair and cheek highlights lean pinker."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The eyes and smile retain the reference's sharp shapes, while uniformly dark finger outlines make the grip look heavier."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The sleeve and chest have long, smooth gradients that lose the reference's flatter highlight planes and short fold accents."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif title, stacked Japanese credits, circular number and lower-right imprint give the cover the same reading order."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the raised forearm's continuous gradient into a narrow pale rim, a flatter violet light plane and two tapered elbow folds."
+      },
+      {
+        "candidate": "epee-uniform-shadow-masses-chest.png",
+        "sha256": "2cb2340fdc099da3b65535de5cdaeac7fb2b865fe699ab2982e3de96f6c24bd8",
+        "origin": "generated-retouch",
+        "variant": "Épée uniform shadow masses, chest",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, target b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised arm, upright sword and sweep of pale hair establish the same depth order, while thicker chains occupy more of the background."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The dark sleeve and broad lilac chest light are close to the reference's value structure, with less yellow in the hair rim."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Tapered eye ink and pointed hair shapes echo the reference, while the rounder glove knuckles and sharply edged jaw shift the drawing style."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The elbow has distinct fold planes, but the smooth central chest loses the reference's small diagonal crease and broken lower shadow."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The large cropped serif lettering and right-hand credit stack anchor the cover, and the bright red volume seal reads clearly at thumbnail size."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add one short tapered diagonal crease in the upper bodice and let it dissolve into the dark lower shadow."
+      }
+    ]
+  }
+}

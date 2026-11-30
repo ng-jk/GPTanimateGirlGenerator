@@ -37002,6 +37002,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Replace the row of point highlights on the guard with a single uneven yellow-gold brushstroke across the front edge."
+    },
+    {
+      "candidate": "epee-uniform-shadow-masses-chest-and-sleeve.png",
+      "sha256": "f948ee649078656c956d1737e0298989a65bf8cfc378ab98535cb7ced41f2418",
+      "origin": "generated-retouch",
+      "variant": "Épée uniform shadow masses, chest-and-sleeve",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, archive a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "The raised sleeve and vertical blade frame the face, with a wider gap under the sword hand."
+        },
+        "values": {
+          "score": 14,
+          "evidence": "The violet cloth transitions softly into navy, while the reference uses stronger blue and magenta shifts across the torso."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The angular lashes and pink irises are close, with a broader face and rounder glove fingers."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "The torso reads as a smooth gradient, and the guard has a narrower, brighter reflection than the reference."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The flat black serif title and stacked credits match the hierarchy, while the badge is redder."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Paint a tapered diagonal chest fold and a broken magenta transition into the navy shadow beneath it."
+    },
+    {
+      "candidate": "epee-uniform-shadow-masses-chest.png",
+      "sha256": "2cb2340fdc099da3b65535de5cdaeac7fb2b865fe699ab2982e3de96f6c24bd8",
+      "origin": "generated-retouch",
+      "variant": "Épée uniform shadow masses, chest",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, archive a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "The head, blade and chain preserve the layered silhouette, with a larger knee crop and more open space around the guard."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Blue and pink planes on the raised sleeve echo the reference, while the chest retains a uniform lavender glow."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The narrow red eyes and swept fringe are close, with a broader jaw and heavier glove seams."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The elbow has angular painted folds, but the central cloth panel stays smooth and rounded."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The flat serif masthead, two-tone Japanese title and right-column credits follow the reference, with a redder volume badge."
+        }
+      },
+      "quality": {
+        "score": 93,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Add the tapered upper-chest crease and two shallow curved folds where the purple cloth turns into navy."
     }
   ],
   "crossChecks": [
@@ -56220,6 +56312,116 @@
         "type": 97
       },
       "note": "Flatten the guard’s recess and replace the bright orange edge and pinpoint reflections with a muted ochre rim and a few broad yellow highlights."
+    },
+    {
+      "candidate": "epee-rear-hair-paint-planes-words.png",
+      "reference": "ref-03",
+      "group": "archive-a",
+      "scores": {
+        "style": 82,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Simplify the sword guard into a few yellow-gold and olive planes with a restrained edge highlight."
+    },
+    {
+      "candidate": "epee-uniform-shadow-masses-chest.png",
+      "reference": "ref-03",
+      "group": "archive-b",
+      "scores": {
+        "style": 80,
+        "quality": 91,
+        "type": 97
+      },
+      "note": "Paint a tapered diagonal fold into the upper bodice and carry a narrow band of cool reflected light below it."
+    },
+    {
+      "candidate": "epee-uniform-shadow-masses-chest-and-sleeve.png",
+      "reference": "ref-03",
+      "group": "archive-b",
+      "scores": {
+        "style": 83,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Break the continuous white rim on the sword guard into short yellow-gold glints with darker intervals."
+    },
+    {
+      "candidate": "epee-rear-hair-paint-planes-words.png",
+      "reference": "ref-03",
+      "group": "archive-b",
+      "scores": {
+        "style": 82,
+        "quality": 90,
+        "type": 96
+      },
+      "note": "Remove the violet gloss and tonal bands from the large serif masthead and render it in flat black."
+    },
+    {
+      "candidate": "epee-black-ink-and-guard-ink-and-guard.png",
+      "reference": "ref-03",
+      "group": "target-a",
+      "scores": {
+        "style": 80,
+        "quality": 89,
+        "type": 98
+      },
+      "note": "Deepen the raised sleeve to indigo and narrow its blue reflection to a strip along the outer edge."
+    },
+    {
+      "candidate": "epee-uniform-shadow-masses-chest-and-sleeve.png",
+      "reference": "ref-03",
+      "group": "target-a",
+      "scores": {
+        "style": 79,
+        "quality": 92,
+        "type": 98
+      },
+      "note": "Break up the chest gradient with a few violet brush strokes that follow the main cloth folds."
+    },
+    {
+      "candidate": "epee-uniform-shadow-masses-chest.png",
+      "reference": "ref-03",
+      "group": "target-a",
+      "scores": {
+        "style": 83,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Soften the lower jaw contour and round the chin slightly to bring the face closer to the reference."
+    },
+    {
+      "candidate": "epee-black-ink-and-guard-ink-and-guard.png",
+      "reference": "ref-03",
+      "group": "target-b",
+      "scores": {
+        "style": 81,
+        "quality": 88,
+        "type": 98
+      },
+      "note": "Repaint the bodice as one broad violet light plane over indigo shadow, leaving a single short diagonal fold near the upper center."
+    },
+    {
+      "candidate": "epee-uniform-shadow-masses-chest-and-sleeve.png",
+      "reference": "ref-03",
+      "group": "target-b",
+      "scores": {
+        "style": 83,
+        "quality": 91,
+        "type": 98
+      },
+      "note": "Break the raised forearm's continuous gradient into a narrow pale rim, a flatter violet light plane and two tapered elbow folds."
+    },
+    {
+      "candidate": "epee-uniform-shadow-masses-chest.png",
+      "reference": "ref-03",
+      "group": "target-b",
+      "scores": {
+        "style": 84,
+        "quality": 92,
+        "type": 98
+      },
+      "note": "Add one short tapered diagonal crease in the upper bodice and let it dissolve into the dark lower shadow."
     }
   ]
 }

@@ -1,0 +1,491 @@
+{
+  "reference": "ref-03",
+  "sourceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+  "anchor": "epee-rear-hair-paint-planes-words.png",
+  "anchorSha256": "6484fb584e5ead67fd1c11ca22be628aaa2487c4c3a8a51348a81c73e5e8564c",
+  "anchorFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1649
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.1213,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "target": "epee-black-ink-and-guard-ink-and-guard.png",
+  "targetSha256": "6ce28fa5dc67534bdaa1f02b282283598ae7fd9b9e2faac94782b327b3a417c4",
+  "sampling": "regions/epee-uniform-shadow-masses.json",
+  "anchorPaint": [
+    {
+      "label": "Rounded light and shadow on coat front",
+      "metrics": {
+        "p50": {
+          "render": 0.2706,
+          "source": 0.2157
+        },
+        "p90": {
+          "render": 0.5255,
+          "source": 0.4941
+        },
+        "meanLuma": {
+          "render": 0.3194,
+          "source": 0.2696
+        },
+        "brightShare": {
+          "render": 0.0322,
+          "source": 0.0375
+        },
+        "nearWhiteShare": {
+          "render": 0.0053,
+          "source": 0.0025
+        },
+        "meanSaturation": {
+          "render": 0.6607,
+          "source": 0.6695
+        },
+        "meanBlueMinusRed": {
+          "render": 0.0323,
+          "source": 0.0123
+        },
+        "strongEdgeShare": {
+          "render": 0.0191,
+          "source": 0.0037
+        },
+        "quietEdgeShare": {
+          "render": 0.9083,
+          "source": 0.9391
+        }
+      }
+    },
+    {
+      "label": "Raised sleeve bend and shaded inside",
+      "metrics": {
+        "p50": {
+          "render": 0.2667,
+          "source": 0.2275
+        },
+        "p90": {
+          "render": 0.7529,
+          "source": 0.6667
+        },
+        "meanLuma": {
+          "render": 0.3641,
+          "source": 0.3059
+        },
+        "brightShare": {
+          "render": 0.1026,
+          "source": 0.0772
+        },
+        "nearWhiteShare": {
+          "render": 0.0251,
+          "source": 0.0178
+        },
+        "meanSaturation": {
+          "render": 0.5672,
+          "source": 0.5874
+        },
+        "meanBlueMinusRed": {
+          "render": 0.205,
+          "source": 0.1143
+        },
+        "strongEdgeShare": {
+          "render": 0.0186,
+          "source": 0.006
+        },
+        "quietEdgeShare": {
+          "render": 0.8927,
+          "source": 0.9149
+        }
+      }
+    }
+  ],
+  "targetPaint": [
+    {
+      "label": "Rounded light and shadow on coat front",
+      "metrics": {
+        "p50": {
+          "render": 0.2863,
+          "source": 0.2157
+        },
+        "p90": {
+          "render": 0.5333,
+          "source": 0.4941
+        },
+        "meanLuma": {
+          "render": 0.3302,
+          "source": 0.2696
+        },
+        "brightShare": {
+          "render": 0.0307,
+          "source": 0.0375
+        },
+        "nearWhiteShare": {
+          "render": 0.0055,
+          "source": 0.0025
+        },
+        "meanSaturation": {
+          "render": 0.6422,
+          "source": 0.6695
+        },
+        "meanBlueMinusRed": {
+          "render": 0.0294,
+          "source": 0.0123
+        },
+        "strongEdgeShare": {
+          "render": 0.0191,
+          "source": 0.0037
+        },
+        "quietEdgeShare": {
+          "render": 0.9066,
+          "source": 0.9391
+        }
+      }
+    },
+    {
+      "label": "Raised sleeve bend and shaded inside",
+      "metrics": {
+        "p50": {
+          "render": 0.2745,
+          "source": 0.2275
+        },
+        "p90": {
+          "render": 0.749,
+          "source": 0.6667
+        },
+        "meanLuma": {
+          "render": 0.3705,
+          "source": 0.3059
+        },
+        "brightShare": {
+          "render": 0.0993,
+          "source": 0.0772
+        },
+        "nearWhiteShare": {
+          "render": 0.0247,
+          "source": 0.0178
+        },
+        "meanSaturation": {
+          "render": 0.557,
+          "source": 0.5874
+        },
+        "meanBlueMinusRed": {
+          "render": 0.2098,
+          "source": 0.1143
+        },
+        "strongEdgeShare": {
+          "render": 0.0181,
+          "source": 0.006
+        },
+        "quietEdgeShare": {
+          "render": 0.8928,
+          "source": 0.9149
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "epee-uniform-shadow-masses-chest.png",
+      "condition": "chest",
+      "sha256": "2cb2340fdc099da3b65535de5cdaeac7fb2b865fe699ab2982e3de96f6c24bd8",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1649
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": 0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Rounded light and shadow on coat front",
+          "metrics": {
+            "p50": {
+              "render": 0.2706,
+              "source": 0.2157
+            },
+            "p90": {
+              "render": 0.5373,
+              "source": 0.4941
+            },
+            "meanLuma": {
+              "render": 0.3211,
+              "source": 0.2696
+            },
+            "brightShare": {
+              "render": 0.0354,
+              "source": 0.0375
+            },
+            "nearWhiteShare": {
+              "render": 0.0061,
+              "source": 0.0025
+            },
+            "meanSaturation": {
+              "render": 0.6238,
+              "source": 0.6695
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0523,
+              "source": 0.0123
+            },
+            "strongEdgeShare": {
+              "render": 0.0222,
+              "source": 0.0037
+            },
+            "quietEdgeShare": {
+              "render": 0.8972,
+              "source": 0.9391
+            }
+          }
+        },
+        {
+          "label": "Raised sleeve bend and shaded inside",
+          "metrics": {
+            "p50": {
+              "render": 0.2431,
+              "source": 0.2275
+            },
+            "p90": {
+              "render": 0.7569,
+              "source": 0.6667
+            },
+            "meanLuma": {
+              "render": 0.3413,
+              "source": 0.3059
+            },
+            "brightShare": {
+              "render": 0.1055,
+              "source": 0.0772
+            },
+            "nearWhiteShare": {
+              "render": 0.0251,
+              "source": 0.0178
+            },
+            "meanSaturation": {
+              "render": 0.5525,
+              "source": 0.5874
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1632,
+              "source": 0.1143
+            },
+            "strongEdgeShare": {
+              "render": 0.0195,
+              "source": 0.006
+            },
+            "quietEdgeShare": {
+              "render": 0.8906,
+              "source": 0.9149
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.123,
+          0.136,
+          0.339,
+          0.438
+        ],
+        [
+          0.245,
+          0.538,
+          0.421,
+          0.308
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 64548,
+          "meanChannelDelta": 0.0602,
+          "changedShare": 0.4432
+        },
+        "protected": {
+          "pixels": 172252,
+          "meanChannelDelta": 0.0167,
+          "changedShare": 0.0425
+        }
+      }
+    },
+    {
+      "candidate": "epee-uniform-shadow-masses-chest-and-sleeve.png",
+      "condition": "chest-and-sleeve",
+      "sha256": "f948ee649078656c956d1737e0298989a65bf8cfc378ab98535cb7ced41f2418",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1649
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Rounded light and shadow on coat front",
+          "metrics": {
+            "p50": {
+              "render": 0.2745,
+              "source": 0.2157
+            },
+            "p90": {
+              "render": 0.5216,
+              "source": 0.4941
+            },
+            "meanLuma": {
+              "render": 0.3145,
+              "source": 0.2696
+            },
+            "brightShare": {
+              "render": 0.0315,
+              "source": 0.0375
+            },
+            "nearWhiteShare": {
+              "render": 0.0051,
+              "source": 0.0025
+            },
+            "meanSaturation": {
+              "render": 0.6263,
+              "source": 0.6695
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0309,
+              "source": 0.0123
+            },
+            "strongEdgeShare": {
+              "render": 0.0201,
+              "source": 0.0037
+            },
+            "quietEdgeShare": {
+              "render": 0.9007,
+              "source": 0.9391
+            }
+          }
+        },
+        {
+          "label": "Raised sleeve bend and shaded inside",
+          "metrics": {
+            "p50": {
+              "render": 0.2392,
+              "source": 0.2275
+            },
+            "p90": {
+              "render": 0.7294,
+              "source": 0.6667
+            },
+            "meanLuma": {
+              "render": 0.312,
+              "source": 0.3059
+            },
+            "brightShare": {
+              "render": 0.0913,
+              "source": 0.0772
+            },
+            "nearWhiteShare": {
+              "render": 0.0247,
+              "source": 0.0178
+            },
+            "meanSaturation": {
+              "render": 0.5668,
+              "source": 0.5874
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1053,
+              "source": 0.1143
+            },
+            "strongEdgeShare": {
+              "render": 0.0175,
+              "source": 0.006
+            },
+            "quietEdgeShare": {
+              "render": 0.9007,
+              "source": 0.9149
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.123,
+          0.136,
+          0.339,
+          0.438
+        ],
+        [
+          0.245,
+          0.538,
+          0.421,
+          0.308
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 64548,
+          "meanChannelDelta": 0.0826,
+          "changedShare": 0.546
+        },
+        "protected": {
+          "pixels": 172252,
+          "meanChannelDelta": 0.0199,
+          "changedShare": 0.0861
+        }
+      }
+    }
+  ]
+}

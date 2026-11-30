@@ -1115,6 +1115,12 @@ Both edits neutralized the original masthead ink while preserving its shapes and
 
 Both stayed within 0.13% of the source ratio. The combined edit changed 1.81% of sampled pixels outside the planned windows, compared with 1.72% for ink alone. Each received one finish score below 90. The ten-cover shortlist averages 81.2, with zero at 100. The ledger holds 804 renders and 1,546 blind rechecks. [Frame, paint and drift measurements](epee-black-ink-and-guard-measurements.json)
 
+## Rebalancing Épée's violet uniform shadows
+
+Both edits used the same cloth crops and replaced the bright chest streaks with a broad dusty mauve light over indigo shade. The second also muted the raised sleeve. The chest-only edit scored 82, 80, 83 and 84 for style. It beat the immediate target twice at 83 to 80 and 84 to 81. The combined edit scored 79, 83, 79 and 83. Both cleared the finish and type thresholds in all four reviews. The selected cover scored 82 in both matched groups. Reviewers found the new shadow structure closer, with chest folds that were too smooth and an especially even sleeve gradient in the combined edit. [Exact prompts and crop recipe](epee-uniform-shadow-masses-experiments.json) · [Four blind comparisons](epee-uniform-shadow-masses-paired.json)
+
+Both renders stayed within 0.13% of the source ratio. Outside the two planned cloth windows, 4.25% of sampled pixels changed in the chest-only edit and 8.61% in the combined edit. The ten-cover shortlist averages 81.2, with zero at 100. The ledger holds 806 renders and 1,556 blind rechecks. [Frame, paint and drift measurements](epee-uniform-shadow-masses-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
