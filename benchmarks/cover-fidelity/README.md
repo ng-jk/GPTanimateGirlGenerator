@@ -1535,6 +1535,16 @@ The first panel favored the lower curve for clearing the seated face. The second
 
 The ten-cover shortlist still averages 83.7 for style, with zero at 100. The ledger contains 938 renders and 2,295 blind rechecks. [Exact prompts, crop coordinates, blind reviews and measurements](duet-chair-back-arc-and-portrait-study.json)
 
+## Comparing two shallower curves in Duet's brass backrest
+
+Both renders used the same tall portrait input and transparent location guide. The wording matrix requested a smaller or larger lift at the lowest point of the chair's central dip. Four independent reviewers saw both revisions, the direct input and the selected cover. Each candidate occupied every letter position once.
+
+The smaller lift scored 82, 84, 89 and 85 for style, winning three of four matched comparisons with the selection. Its finish scored 87, 87, 90 and 87. The larger lift scored 84, 83, 85 and 82 for style and 88, 86, 87 and 84 for finish. It won three comparisons and tied the fourth against the selection. The direct input beat the larger lift in three comparisons and the smaller lift in two. Reviewers saw a rounded crest and more convincing brass on the direct input, and one preferred the smaller lift and another scored it equally in their matched comparisons.
+
+In the narrow central crop, near-white coverage was 84.95% on the tall direct input, 83.49% after the smaller lift and 75.93% after the larger lift. The selected cover measured 33.73% and the source 15.16% in their matched crop positions. The region includes figure overlap as well as the chair edge. Reviewers found the slightly flatter chair legible but saw an overly continuous dark stripe in the higher version. The smaller edit changed 3.00% of outside samples and the larger 4.69%. Both stayed within 0.13% of the source aspect ratio, with the larger edit at the exact 954 × 1648 draft size.
+
+The shortlist remains at 83.7 for style, with zero at 100. The ledger contains 940 renders and 2,309 blind rechecks. [Wording matrix, exact prompts and blind reviews](duet-shallower-brass-saddle-study.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

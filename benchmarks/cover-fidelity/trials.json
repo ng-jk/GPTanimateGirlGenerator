@@ -43234,6 +43234,100 @@
       "nextCorrection": "Divide the broad glint into a thin irregular highlight and small reflected spots.",
       "origin": "generated-retouch",
       "variant": "Duet fuller local brass crest using a crop of the wide render"
+    },
+    {
+      "candidate": "duet-shallower-brass-saddle-medium.png",
+      "sha256": "67fd3b4e9bb79dce04ebd86279484e90d1dd5194339571a4e828ce7f0e6baef9",
+      "references": [
+        "ref-18"
+      ],
+      "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+      "reviewer": "independent blind visual reviewer, Duet brass saddle 1",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The higher, flatter curve makes the center more compact, with more open paper than the source."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Black, red and gold retain their hierarchy with brighter blue on the book."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "Face pairing and tilted hand read with angular fingers and fine costume edges."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "A crisp lip and shadow define the brass, while the ochre below the lip stays even."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "Masthead, Japanese line, roundel and imprint convey a coherent print grid."
+        }
+      },
+      "quality": {
+        "score": 88,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
+      },
+      "type": {
+        "score": 94,
+        "evidence": "Blind recognition as a printed manga cover."
+      },
+      "nextCorrection": "Add a broken brown-violet reflection below the lip.",
+      "origin": "generated-retouch",
+      "variant": "Duet medium lift of the brass saddle using the common location overlay"
+    },
+    {
+      "candidate": "duet-shallower-brass-saddle-mild.png",
+      "sha256": "c5249a112a5b30fe7e13660f2dd809840552895fd6619f4f9defc11c940ee720",
+      "references": [
+        "ref-18"
+      ],
+      "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+      "reviewer": "independent blind visual reviewer, Duet brass saddle 1",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The deeper sag extends the white opening."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Dominant white and black, red and gold, remain legible."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "Edges and costume detail stay busier than the source."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "A soft under-rim transition makes the brass look coated."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "Masthead, volume badge and stacked credits carry the cover."
+        }
+      },
+      "quality": {
+        "score": 87,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
+      },
+      "type": {
+        "score": 94,
+        "evidence": "Blind recognition as a printed manga cover."
+      },
+      "nextCorrection": "Put a thin interrupted white glint along the rolled edge.",
+      "origin": "generated-retouch",
+      "variant": "Duet mild lift of the brass saddle using the common location overlay"
     }
   ],
   "crossChecks": [
@@ -70691,6 +70785,160 @@
         "type": 92
       },
       "note": "Drop the edge below the seated jaw and restore a curved reflected rim."
+    },
+    {
+      "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "reference": "ref-18",
+      "group": "duet-shallower-brass-saddle-1",
+      "scores": {
+        "style": 84,
+        "quality": 87,
+        "type": 94
+      },
+      "note": "Break the gold sweep with a short near-white glint around the left turn."
+    },
+    {
+      "candidate": "duet-low-crest-portrait-refit.png",
+      "reference": "ref-18",
+      "group": "duet-shallower-brass-saddle-1",
+      "scores": {
+        "style": 82,
+        "quality": 88,
+        "type": 94
+      },
+      "note": "Lift the low point slightly to tighten the overlap between figures."
+    },
+    {
+      "candidate": "duet-shallower-brass-saddle-mild.png",
+      "reference": "ref-18",
+      "group": "duet-shallower-brass-saddle-2",
+      "scores": {
+        "style": 84,
+        "quality": 87,
+        "type": 94
+      },
+      "note": "Add a fine dark contour and short broken highlight at the crest."
+    },
+    {
+      "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "reference": "ref-18",
+      "group": "duet-shallower-brass-saddle-2",
+      "scores": {
+        "style": 79,
+        "quality": 83,
+        "type": 91
+      },
+      "note": "Lower the back into a shallow dip and concentrate reflections around its left rise."
+    },
+    {
+      "candidate": "duet-low-crest-portrait-refit.png",
+      "reference": "ref-18",
+      "group": "duet-shallower-brass-saddle-2",
+      "scores": {
+        "style": 87,
+        "quality": 89,
+        "type": 95
+      },
+      "note": "Interrupt the center highlight with a white glint and a muted violet reflection."
+    },
+    {
+      "candidate": "duet-shallower-brass-saddle-medium.png",
+      "reference": "ref-18",
+      "group": "duet-shallower-brass-saddle-2",
+      "scores": {
+        "style": 83,
+        "quality": 86,
+        "type": 93
+      },
+      "note": "Taper the under-rim shadow into reflected gold across the middle."
+    },
+    {
+      "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "reference": "ref-18",
+      "group": "duet-shallower-brass-saddle-3",
+      "scores": {
+        "style": 79,
+        "quality": 83,
+        "type": 89
+      },
+      "note": "Lower the center, keeping a small brass rise behind the book."
+    },
+    {
+      "candidate": "duet-low-crest-portrait-refit.png",
+      "reference": "ref-18",
+      "group": "duet-shallower-brass-saddle-3",
+      "scores": {
+        "style": 87,
+        "quality": 88,
+        "type": 93
+      },
+      "note": "Raise the dip modestly and soften the curve between crest and center."
+    },
+    {
+      "candidate": "duet-shallower-brass-saddle-medium.png",
+      "reference": "ref-18",
+      "group": "duet-shallower-brass-saddle-3",
+      "scores": {
+        "style": 85,
+        "quality": 87,
+        "type": 93
+      },
+      "note": "Break the dark underside with warm reflection and a small cream highlight."
+    },
+    {
+      "candidate": "duet-shallower-brass-saddle-mild.png",
+      "reference": "ref-18",
+      "group": "duet-shallower-brass-saddle-3",
+      "scores": {
+        "style": 89,
+        "quality": 90,
+        "type": 94
+      },
+      "note": "Split the crest highlight into two unequal glints."
+    },
+    {
+      "candidate": "duet-low-crest-portrait-refit.png",
+      "reference": "ref-18",
+      "group": "duet-shallower-brass-saddle-4",
+      "scores": {
+        "style": 86,
+        "quality": 88,
+        "type": 94
+      },
+      "note": "Add a short cool-brown reflection under the left crest."
+    },
+    {
+      "candidate": "duet-shallower-brass-saddle-medium.png",
+      "reference": "ref-18",
+      "group": "duet-shallower-brass-saddle-4",
+      "scores": {
+        "style": 82,
+        "quality": 84,
+        "type": 92
+      },
+      "note": "Bow the middle down and taper the dark stripe."
+    },
+    {
+      "candidate": "duet-shallower-brass-saddle-mild.png",
+      "reference": "ref-18",
+      "group": "duet-shallower-brass-saddle-4",
+      "scores": {
+        "style": 85,
+        "quality": 87,
+        "type": 94
+      },
+      "note": "Sharpen the reflected edge across the center-right rim."
+    },
+    {
+      "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "reference": "ref-18",
+      "group": "duet-shallower-brass-saddle-4",
+      "scores": {
+        "style": 79,
+        "quality": 84,
+        "type": 91
+      },
+      "note": "Lower the back into a saddle with white around the seated head."
     }
   ]
 }

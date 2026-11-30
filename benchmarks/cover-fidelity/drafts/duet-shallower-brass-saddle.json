@@ -1,0 +1,45 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Reduce the depth of the brass backrest dip while maintaining the two figures' clean silhouettes.",
+  "focal": "A rounded brass crest over the book carries the eye into a shallower seat curve and the two figures remain distinct.",
+  "decisions": {
+    "moment": "Keep the two adult officers' existing opposing glances and poses.",
+    "values": "Keep the broad white field, slightly reducing it only beneath the gap between the figures. Use quiet ochre, chestnut and a localized pale catch.",
+    "light": "Keep the small original glint on the left bulge. The new middle gold has a lower contrast soft turn.",
+    "space": "Alter only the depth of the existing brass dip in the center between the book top and the seated shoulder. The seated jaw and cheek remain framed by white.",
+    "color": "Keep existing warm gold, brown shadow, pink skin and dark navy.",
+    "material": "Polished brass with a lightly drawn rim, short specular accents and a soft middle turn.",
+    "finish": "Preserve the full tall printed cover, all character outlines, lettering and lower chair."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/duet-low-crest-portrait-refit.png",
+      "use": "Edit and return this entire tall generated cover. Keep the artwork and lettering exactly except for the depth of the shallow brass dip."
+    },
+    {
+      "id": "window",
+      "role": "layout",
+      "file": "../reference-inputs/duet-shallower-brass-saddle-overlay.png",
+      "use": "The line on this transparent overlay marks the central area where the top brass contour can move. Use only the approximate location and preserve the exact trim. Remove the outline in the returned art."
+    }
+  ],
+  "change": [
+    "Edit only the upper edge of the brass back between the blue book and the seated hair. Keep the top of the rounded roll directly over the book, keep the left and right contacts, and retain the short cream reflection where it turns. Use the current muted brass and a dark brown underside at the rolled edge. Keep both faces, arms, hair outlines and the book exact. Raise the LOWEST part of the large U-shaped dip slightly, by about one half of the book spine thickness, so the upper edge makes a broader shallow bowl. At the point below the standing chin, the gold dips once and comes back up gradually. Retain most of the existing white space beside the seated cheek. Vary the slim brown line along the shallow center so it lightens where the curve flattens and disappears in the last stretch."
+  ],
+  "preserve": [
+    "Return the entire borderless original 954 × 1648 portrait or exactly 477 parts wide by 824 tall. Keep both faces and bodies, eye lines, hand and book, the left brass crest and its small cream-light form, chair arms, leg overlap and all printing."
+  ],
+  "exclude": [
+    "unbroken diagonal gold wall",
+    "gold behind the cheek",
+    "high flat rail",
+    "new type",
+    "any guide marks"
+  ]
+}
