@@ -1,0 +1,535 @@
+{
+  "anchor": "rings-material-continuity-one.png",
+  "references": [
+    "ref-17"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, rings-cyan-crown-midtone-lift a",
+    "independent blind visual reviewer, rings-cyan-crown-midtone-lift b",
+    "independent blind visual reviewer, rings-cyan-crown-midtone-lift c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "rings-cyan-crown-midtone-lift.png",
+      "reviewed": 3,
+      "wins": 2,
+      "ties": 0,
+      "losses": 1,
+      "style": {
+        "minimum": 74,
+        "median": 76,
+        "maximum": 77
+      },
+      "pairedStyleDifference": {
+        "minimum": -4,
+        "median": 2,
+        "maximum": 5
+      },
+      "quality": {
+        "minimum": 87,
+        "median": 90,
+        "maximum": 94
+      },
+      "type": {
+        "minimum": 95,
+        "median": 96,
+        "maximum": 96
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, rings-cyan-crown-midtone-lift a",
+          "anchorStyle": 81,
+          "style": 77,
+          "quality": 90,
+          "type": 95
+        },
+        {
+          "reviewer": "independent blind visual reviewer, rings-cyan-crown-midtone-lift b",
+          "anchorStyle": 69,
+          "style": 74,
+          "quality": 94,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, rings-cyan-crown-midtone-lift c",
+          "anchorStyle": 74,
+          "style": 76,
+          "quality": 87,
+          "type": 96
+        }
+      ]
+    },
+    {
+      "candidate": "rings-short-pink-hair-reflections.png",
+      "reviewed": 3,
+      "wins": 0,
+      "ties": 1,
+      "losses": 2,
+      "style": {
+        "minimum": 69,
+        "median": 73,
+        "maximum": 75
+      },
+      "pairedStyleDifference": {
+        "minimum": -6,
+        "median": -1,
+        "maximum": 0
+      },
+      "quality": {
+        "minimum": 87,
+        "median": 90,
+        "maximum": 93
+      },
+      "type": {
+        "minimum": 95,
+        "median": 96,
+        "maximum": 96
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, rings-cyan-crown-midtone-lift a",
+          "anchorStyle": 81,
+          "style": 75,
+          "quality": 90,
+          "type": 95
+        },
+        {
+          "reviewer": "independent blind visual reviewer, rings-cyan-crown-midtone-lift b",
+          "anchorStyle": 69,
+          "style": 69,
+          "quality": 93,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, rings-cyan-crown-midtone-lift c",
+          "anchorStyle": 74,
+          "style": 73,
+          "quality": 87,
+          "type": 96
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "a": [
+      {
+        "candidate": "rings-cyan-crown-midtone-lift.png",
+        "sha256": "886baa4dee733877533c6201cb9d1383740aa345b56cfd9fad673d3d0238c9b5",
+        "origin": "generated-retouch",
+        "variant": "Rings higher pale cyan hair midtones while preserving separated pink-white reflections",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-cyan-crown-midtone-lift a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The gloves and pink orb frame the head convincingly. The torso cuts across the cover at a steeper angle."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The cyan midtones are close to the reference. The crown stays more evenly blue."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The bangs have finer strand lines and lighter contours. The eyes carry more white starbursts."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Many short specular streaks make the hair look more uniformly glossy."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The masthead, Japanese line, and volume badge read clearly. The lower-right imprint is small."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Merge the short crown streaks into a broader near-white highlight with a pale pink edge."
+      },
+      {
+        "candidate": "rings-material-continuity-one.png",
+        "sha256": "43ebde7451d7d97b3a43d517e3261d2ce3af956c07124d90fb0f630b6fe0ef66",
+        "origin": "generated-retouch",
+        "variant": "material continuity, one",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-cyan-crown-midtone-lift a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The gloves, orb, and chains give the figure a similar sense of motion. The body sits on a steeper diagonal."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The pale crown and shaded roots give the hair a similar value range. The half-tones lean lavender."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The larger, clearly separated locks are close to the reference. The eye sparkle is more elaborate."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The broad crown reflection captures the glossy hair, though its edges are smoother and more continuous."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title and badge establish a clear volume hierarchy. The lower-right imprint carries less weight."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Shift the lavender half-tones on the crown toward icy cyan while retaining the pale pink reflection."
+      },
+      {
+        "candidate": "rings-short-pink-hair-reflections.png",
+        "sha256": "f19f8e825b966824a1726549a2e8dfb4329bb819f80cb41d788b7bd1d606a517",
+        "origin": "generated-retouch",
+        "variant": "Rings blue crown with divided pale pink and blue reflections",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-cyan-crown-midtone-lift a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The raised hands and orb occupy the expected positions. The diagonal torso takes up more of the lower field."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The hair is predominantly deep blue, with pale light concentrated in smaller patches."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The strand tips are sharply articulated. The dense lashes and eye reflections draw more attention."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The narrow pink flashes give the bangs a harder sheen than the reference's wide pearly reflection."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The serif masthead and round badge dominate appropriately. The lower-right imprint is small."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Lift the crown and upper bangs from deep blue to pale blue and widen the pearly reflection across them."
+      }
+    ],
+    "b": [
+      {
+        "candidate": "rings-short-pink-hair-reflections.png",
+        "sha256": "f19f8e825b966824a1726549a2e8dfb4329bb819f80cb41d788b7bd1d606a517",
+        "origin": "generated-retouch",
+        "variant": "Rings blue crown with divided pale pink and blue reflections",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-cyan-crown-midtone-lift b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The raised hands and diagonal figure echo the source, with a wider torso silhouette."
+          },
+          "values": {
+            "score": 12,
+            "evidence": "Deep slate-blue hair and red facial bounce make the head darker and warmer."
+          },
+          "drawing": {
+            "score": 12,
+            "evidence": "The eyes have more intricate, luminous marks and the curls have softer edges."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "Fine directional streaks replace the source’s broad, broken highlight shapes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized serif and circular badge read clearly, while the lower credits are smaller."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the narrow hair streaks with a broken white-pink highlight band across the crown and fringe."
+      },
+      {
+        "candidate": "rings-cyan-crown-midtone-lift.png",
+        "sha256": "886baa4dee733877533c6201cb9d1383740aa345b56cfd9fad673d3d0238c9b5",
+        "origin": "generated-retouch",
+        "variant": "Rings higher pale cyan hair midtones while preserving separated pink-white reflections",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-cyan-crown-midtone-lift b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The hand-to-orb silhouette and diagonal pose carry over, with a larger foreground leg."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The light cyan crown is close, though the face carries stronger coral light."
+          },
+          "drawing": {
+            "score": 12,
+            "evidence": "Black lashes hold the focal point, with extra iris detail and less distinct interior hair lines."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The pink highlights have the right hue but break into many narrow streaks."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The layered serif and badge closely match the hierarchy, with quieter lower-right credits."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Group the crown and fringe highlights into fewer broad white-pink shapes with irregular edges."
+      },
+      {
+        "candidate": "rings-material-continuity-one.png",
+        "sha256": "43ebde7451d7d97b3a43d517e3261d2ce3af956c07124d90fb0f630b6fe0ef66",
+        "origin": "generated-retouch",
+        "variant": "material continuity, one",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-cyan-crown-midtone-lift b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The raised-hand arrangement and orb read similarly, with more open space around the chain."
+          },
+          "values": {
+            "score": 13,
+            "evidence": "Lavender-pink dominates the fringe, shifting it away from the source’s cyan-white balance."
+          },
+          "drawing": {
+            "score": 12,
+            "evidence": "The main locks read cleanly, while the iris rings and thin strands add more detail."
+          },
+          "material": {
+            "score": 11,
+            "evidence": "The broad pearlescent gradients smooth over the source’s sharp highlight steps."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The large black serif and volume badge fit the source, with smaller credit and imprint type."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break up the lavender sheen with hard-edged white and cyan patches that follow the individual locks."
+      }
+    ],
+    "c": [
+      {
+        "candidate": "rings-cyan-crown-midtone-lift.png",
+        "sha256": "886baa4dee733877533c6201cb9d1383740aa345b56cfd9fad673d3d0238c9b5",
+        "origin": "generated-retouch",
+        "variant": "Rings higher pale cyan hair midtones while preserving separated pink-white reflections",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-cyan-crown-midtone-lift c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The raised arms and diagonal pose carry the reference’s energy, with a broader lower silhouette."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The light cyan hair comes closest, though the face and orb push pinks into red."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The eyelashes read clearly, while the many fine strands crowd the larger hair shapes."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Hair and fabric use smoother gradients and sharper gloss than the reference’s broken color patches."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif title, red badge, and lower-right credits establish a similar hierarchy."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Consolidate the fringe highlights into a few irregular pale cyan and white patches."
+      },
+      {
+        "candidate": "rings-short-pink-hair-reflections.png",
+        "sha256": "f19f8e825b966824a1726549a2e8dfb4329bb819f80cb41d788b7bd1d606a517",
+        "origin": "generated-retouch",
+        "variant": "Rings blue crown with divided pale pink and blue reflections",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-cyan-crown-midtone-lift c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The diagonal figure and raised hands read clearly, with more space around the lower pose."
+          },
+          "values": {
+            "score": 13,
+            "evidence": "The hair falls into deep navy, making the upper half heavier than the printed reference."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "Fine strand lines and dense lower lashes make the face busier than the reference."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Small bright glints sit on soft blue gradients, giving the hair a more polished sheen."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The dominant serif title, circular badge, and compact credit block read immediately."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Lift the hair’s navy midtones to a clearer medium cyan."
+      },
+      {
+        "candidate": "rings-material-continuity-one.png",
+        "sha256": "43ebde7451d7d97b3a43d517e3261d2ce3af956c07124d90fb0f630b6fe0ef66",
+        "origin": "generated-retouch",
+        "variant": "material continuity, one",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-cyan-crown-midtone-lift c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The raised hands and suspended orb frame the face, while the extended legs widen the lower silhouette."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The crown carries enough light, but a large lavender-pink mass shifts the palette away from cyan."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The broad fringe locks read cleanly, though the upper fringe has a heavier interior boundary."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "The broad, smooth sheen gives the hair a satin finish where the reference uses broken highlights."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The title overlap, circular volume marker, and lower-right credits follow the reference’s reading order."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the continuous lavender sheen across the crown and fringe into pale blue-white patches."
+      }
+    ]
+  }
+}

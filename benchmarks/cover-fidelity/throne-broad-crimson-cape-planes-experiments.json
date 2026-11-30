@@ -1,0 +1,24 @@
+{
+  "method": "Repaint both cape halves on the selected cover. Compare the retouch, its input and an earlier exact-trim refit.",
+  "origin": "generated-retouch",
+  "reference": "ref-14",
+  "anchor": "throne-figure-contact-guide.png",
+  "target": "throne-figure-contact-guide.png",
+  "archive": "throne-existing-cover-ratio-fit.png",
+  "candidate": "throne-broad-crimson-cape-planes.png",
+  "sampling": "regions/throne-broad-crimson-cape-planes.json",
+  "reviewRegions": "regions/throne-broad-crimson-cape-planes.json",
+  "draft": "drafts/throne-broad-crimson-cape-planes.json",
+  "targetSha256": "1a13c9cf3033ad139ee16fbcf66b7253830b94eb315e6ec6b6ef178b324f1658",
+  "archiveSha256": "e8fde63da38d40ad534ea6c84d7780ce6605d0db52658c19a4e58afa11fbb5e7",
+  "board": {
+    "file": "throne-broad-crimson-cape-planes-board.png",
+    "recipe": "boards/throne-broad-crimson-cape-planes.json",
+    "sha256": "56a545bfb63e3fe1087050b928d82340326ce5c5ee6d7de7328983800bbbccfc"
+  },
+  "attachments": [
+    "throne-figure-contact-guide.png",
+    "throne-broad-crimson-cape-planes-board.png"
+  ],
+  "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nQuiet the small bright streaks on the red cape into a few broad colored fold planes.\n\nChange only these elements:\n- Repaint only the scarlet cape fabric, using a few broad irregular warm crimson planes below the shoulder emblems and above the wrists. Replace the dense sharp pink zigzags with shorter, more subdued rose-scarlet edge accents and broader warm red midtones. Keep the deepest burgundy only inside the major tucked folds. Give the main plume on each side one medium red facing plane and one smaller soft light over a tapered dark fold. Hold the satin depth and exact original silhouette. Preserve both gold shoulders, face, gloves and their inward angles, knee shadows, chair, every printed mark, and the complete page.\n\nPreserve these elements:\n- Return the full 477:824 matched portrait trim. Keep the cape silhouette and folds in their original locations, both hands, face, knees, clothing and chair, existing title, volume badge, right credits and bottom imprint. Only the red cape paint changes.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this full original generated artwork in place. Retain its character identities, print design, and everything outside the named change.\nImage 2 (finish): The left and right cape close-ups show medium crimson planes, soft turns and a few short pale red edges under gold epaulettes. Borrow that paint hierarchy inside the original cape silhouette. The figure, fit and print remain as Image 1.\n\nKeep the image free of neon pink strips, flat single red, new folds or contour, altered gloves, new print or border."
+}

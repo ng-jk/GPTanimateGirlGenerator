@@ -1,0 +1,45 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Lift the crown of the existing blue hair toward lighter cyan while retaining separated paint marks.",
+  "focal": "The original airborne figure, pale icy-blue crown and short pink-white fringe highlights.",
+  "decisions": {
+    "moment": "Preserve the original adult pose and action.",
+    "values": "The upper crown reads in light cyan midtones with short near-white marks and dark blue separation only at overlapping roots.",
+    "light": "Diffuse cool cyan light on the middle of each lock and short warm tinted reflections near its turn.",
+    "space": "All blue hair curls, existing crown bobs, orbiting ornament, face, and masthead contacts remain exact.",
+    "color": "Light powder cyan, cool mid-blue, pale pink and near-white.",
+    "material": "Broader cyan planes carry short, uneven painted reflections with tapered tips.",
+    "finish": "Preserve the complete original editorial and paint system."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/rings-short-pink-hair-reflections.png",
+      "use": "Edit this full original generated artwork in place. Retain its character identities, print design, and everything outside the named change."
+    },
+    {
+      "id": "detail",
+      "role": "finish",
+      "file": "../reference-inputs/rings-cyan-crown-midtone-lift-board.png",
+      "use": "These crops show the pale value of the larger blue hair planes and how the broken white and pink reflections sit above them. Use the material cues within the existing hair shapes only."
+    }
+  ],
+  "change": [
+    "Only on the blue crown and forward bangs, lift the middle value of the large dark blue hair planes to pale cornflower cyan. The raised value should cover most of the top and upper right of the existing crown, not just the narrow shine marks. The deepest blue stays in short overlaps between major locks. Keep the small existing separated pink and cool-white marks, but open the lightest one into a short broader ice-blue paint shape across the upper turn. Use short tapered strand lines to break the lower boundary of this light shape. Preserve exact fringe outline, curls, hair accessories, orb, face, gloves, suit, chain, lettering and all art beyond the crown."
+  ],
+  "preserve": [
+    "Keep the original complete 477:824 volume cover, every composition element and editorial position, the face and pose, and original colors outside the current blue crown and fringe."
+  ],
+  "exclude": [
+    "dark navy crown midtone",
+    "unbroken pink gloss",
+    "white sparkles",
+    "moved features",
+    "new art or border"
+  ]
+}

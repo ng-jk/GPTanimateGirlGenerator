@@ -1317,6 +1317,16 @@ GPT Image refit the complete selected cover from 941 × 1672 to 954 × 1648 usin
 
 The earlier render joins the shortlist at its lowest matched score of 79. The outgoing score of 83 was from older reviewers, so the recorded mean falls from 82.2 to 81.8 despite three direct wins. All ten selected renders now match the reference ratios within 0.13%. Zero reach 100 for style. The ledger holds 862 renders and 1,842 blind rechecks. [Updated selection](reviews.json)
 
+## Raising the cyan crown midtones on Rings
+
+GPT Image raised the blue midtones of the shorter-reflection version while keeping the separated pink strokes. The repaint scored 77, 74 and 76 for style, compared with 81, 69 and 74 for the selected cover. Finish scored 90, 94 and 87. Reviewers found the cyan closer and the light strokes too fine and numerous. Crown-crop luminance rose from 0.589 on the immediate input to 0.683, versus 0.698 in the reference. The edit stayed within 0.13% of the source aspect ratio and changed 1.72% of sampled pixels outside the hair window. [Prompt and crops](rings-cyan-crown-midtone-lift-experiments.json) · [Blind comparisons](rings-cyan-crown-midtone-lift-paired.json) · [Measurements](rings-cyan-crown-midtone-lift-measurements.json)
+
+## Repainting both halves of Throne's crimson cape
+
+The crop-guided repaint grouped the sharp pink creases into broader crimson planes. It scored 81, 81 and 76 for style, against 79, 73 and 79 for the selected cover. Finish scored 93, 95 and 87. Reviewers preferred the quieter crimson and found the cape needed narrow warm highlights on the larger folds. The left crop's mean blue-minus-red moved from −0.326 to −0.232, close to −0.232 in the reference, while mean luminance fell from 0.301 to 0.286 against 0.365 in the source. The render held the aspect ratio within 0.07% and changed 7.07% of sampled pixels outside the planned cape windows. [Prompt and crops](throne-broad-crimson-cape-planes-experiments.json) · [Blind comparisons](throne-broad-crimson-cape-planes-paired.json) · [Measurements](throne-broad-crimson-cape-planes-measurements.json)
+
+The shortlist remains at 81.8 for recorded style, with zero at 100. The ledger holds 864 renders and 1,858 blind rechecks. [Current selection](reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

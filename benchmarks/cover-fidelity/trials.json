@@ -39670,6 +39670,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Angle the forearms inward so the gloved fingers settle beside the crossed knee."
+    },
+    {
+      "candidate": "rings-cyan-crown-midtone-lift.png",
+      "sha256": "886baa4dee733877533c6201cb9d1383740aa345b56cfd9fad673d3d0238c9b5",
+      "origin": "generated-retouch",
+      "variant": "Rings higher pale cyan hair midtones while preserving separated pink-white reflections",
+      "references": [
+        "ref-17"
+      ],
+      "reviewer": "independent blind visual reviewer, rings-cyan-crown-midtone-lift a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The gloves and pink orb frame the head convincingly. The torso cuts across the cover at a steeper angle."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The cyan midtones are close to the reference. The crown stays more evenly blue."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "The bangs have finer strand lines and lighter contours. The eyes carry more white starbursts."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "Many short specular streaks make the hair look more uniformly glossy."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The masthead, Japanese line, and volume badge read clearly. The lower-right imprint is small."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 95,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Merge the short crown streaks into a broader near-white highlight with a pale pink edge."
+    },
+    {
+      "candidate": "throne-broad-crimson-cape-planes.png",
+      "sha256": "97883b091368364f53284f6863324e21fc8eaa10064a637b6920c0657a2f9a91",
+      "origin": "generated-retouch",
+      "variant": "Throne broad warm crimson cape surfaces with quieter red edges",
+      "references": [
+        "ref-14"
+      ],
+      "reviewer": "independent blind visual reviewer, throne-broad-crimson-cape-planes a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The throne framing, shoulder spread, and crossed-leg pose are close. The foreground leg occupies a larger share of the cover."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "The dark red cape fields are closest in value. The shoulder folds lack the reference's brighter red and pink accents."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "The silhouette is clean. Several inside fold boundaries are softer and carry less dark ink."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "The broad red planes give the cape weight. Its soft reflections read more matte than the reference."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The masthead, number badge, and credits form a clear hierarchy. The bottom imprint carries less visual weight."
+        }
+      },
+      "quality": {
+        "score": 93,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 95,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Add a thin, broken pink-red reflection to the upper shoulder fold on each side while keeping the dark red planes."
     }
   ],
   "crossChecks": [
@@ -62144,6 +62236,182 @@
         "type": 97
       },
       "note": "Ease the foreground knee down and slightly reduce its scale to restore more space for the chest and the arms of the throne."
+    },
+    {
+      "candidate": "rings-material-continuity-one.png",
+      "reference": "ref-17",
+      "group": "rings-cyan-crown-midtone-lift-a",
+      "scores": {
+        "style": 81,
+        "quality": 92,
+        "type": 95
+      },
+      "note": "Shift the lavender half-tones on the crown toward icy cyan while retaining the pale pink reflection."
+    },
+    {
+      "candidate": "rings-short-pink-hair-reflections.png",
+      "reference": "ref-17",
+      "group": "rings-cyan-crown-midtone-lift-a",
+      "scores": {
+        "style": 75,
+        "quality": 90,
+        "type": 95
+      },
+      "note": "Lift the crown and upper bangs from deep blue to pale blue and widen the pearly reflection across them."
+    },
+    {
+      "candidate": "rings-short-pink-hair-reflections.png",
+      "reference": "ref-17",
+      "group": "rings-cyan-crown-midtone-lift-b",
+      "scores": {
+        "style": 69,
+        "quality": 93,
+        "type": 96
+      },
+      "note": "Replace the narrow hair streaks with a broken white-pink highlight band across the crown and fringe."
+    },
+    {
+      "candidate": "rings-cyan-crown-midtone-lift.png",
+      "reference": "ref-17",
+      "group": "rings-cyan-crown-midtone-lift-b",
+      "scores": {
+        "style": 74,
+        "quality": 94,
+        "type": 96
+      },
+      "note": "Group the crown and fringe highlights into fewer broad white-pink shapes with irregular edges."
+    },
+    {
+      "candidate": "rings-material-continuity-one.png",
+      "reference": "ref-17",
+      "group": "rings-cyan-crown-midtone-lift-b",
+      "scores": {
+        "style": 69,
+        "quality": 94,
+        "type": 96
+      },
+      "note": "Break up the lavender sheen with hard-edged white and cyan patches that follow the individual locks."
+    },
+    {
+      "candidate": "rings-cyan-crown-midtone-lift.png",
+      "reference": "ref-17",
+      "group": "rings-cyan-crown-midtone-lift-c",
+      "scores": {
+        "style": 76,
+        "quality": 87,
+        "type": 96
+      },
+      "note": "Consolidate the fringe highlights into a few irregular pale cyan and white patches."
+    },
+    {
+      "candidate": "rings-short-pink-hair-reflections.png",
+      "reference": "ref-17",
+      "group": "rings-cyan-crown-midtone-lift-c",
+      "scores": {
+        "style": 73,
+        "quality": 87,
+        "type": 96
+      },
+      "note": "Lift the hair’s navy midtones to a clearer medium cyan."
+    },
+    {
+      "candidate": "rings-material-continuity-one.png",
+      "reference": "ref-17",
+      "group": "rings-cyan-crown-midtone-lift-c",
+      "scores": {
+        "style": 74,
+        "quality": 88,
+        "type": 96
+      },
+      "note": "Break the continuous lavender sheen across the crown and fringe into pale blue-white patches."
+    },
+    {
+      "candidate": "throne-figure-contact-guide.png",
+      "reference": "ref-14",
+      "group": "throne-broad-crimson-cape-planes-a",
+      "scores": {
+        "style": 79,
+        "quality": 92,
+        "type": 95
+      },
+      "note": "Reduce the cape's brightest scarlet areas and retain a few narrow pink-red highlights on the shoulder folds."
+    },
+    {
+      "candidate": "throne-existing-cover-ratio-fit.png",
+      "reference": "ref-14",
+      "group": "throne-broad-crimson-cape-planes-a",
+      "scores": {
+        "style": 79,
+        "quality": 91,
+        "type": 95
+      },
+      "note": "Shorten the visible fingers and bring them closer together where each hand falls over the chair arm."
+    },
+    {
+      "candidate": "throne-existing-cover-ratio-fit.png",
+      "reference": "ref-14",
+      "group": "throne-broad-crimson-cape-planes-b",
+      "scores": {
+        "style": 72,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Broaden the cape highlights and lower their saturation on the outer shoulder folds."
+    },
+    {
+      "candidate": "throne-figure-contact-guide.png",
+      "reference": "ref-14",
+      "group": "throne-broad-crimson-cape-planes-b",
+      "scores": {
+        "style": 73,
+        "quality": 93,
+        "type": 96
+      },
+      "note": "Repaint the largest cape crests as wider, slightly muted red planes with short pink glints."
+    },
+    {
+      "candidate": "throne-broad-crimson-cape-planes.png",
+      "reference": "ref-14",
+      "group": "throne-broad-crimson-cape-planes-b",
+      "scores": {
+        "style": 81,
+        "quality": 95,
+        "type": 96
+      },
+      "note": "Add short, bounded pink-red highlights where the upper cape folds turn into the light."
+    },
+    {
+      "candidate": "throne-figure-contact-guide.png",
+      "reference": "ref-14",
+      "group": "throne-broad-crimson-cape-planes-c",
+      "scores": {
+        "style": 79,
+        "quality": 88,
+        "type": 97
+      },
+      "note": "Narrow the brightest cape streaks into a few warm red highlights along the main folds."
+    },
+    {
+      "candidate": "throne-existing-cover-ratio-fit.png",
+      "reference": "ref-14",
+      "group": "throne-broad-crimson-cape-planes-c",
+      "scores": {
+        "style": 78,
+        "quality": 86,
+        "type": 97
+      },
+      "note": "Simplify each glove cuff to one clean contour and one angular blue shadow."
+    },
+    {
+      "candidate": "throne-broad-crimson-cape-planes.png",
+      "reference": "ref-14",
+      "group": "throne-broad-crimson-cape-planes-c",
+      "scores": {
+        "style": 76,
+        "quality": 87,
+        "type": 97
+      },
+      "note": "Add narrow warm red highlights to the main folds radiating from each shoulder."
     }
   ]
 }

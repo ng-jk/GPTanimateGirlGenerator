@@ -1,0 +1,438 @@
+{
+  "reference": "ref-17",
+  "sourceSha256": "e67fbdd649b3ca829b14580a34972cb00696481eacf078932e6ed2423ba4bb6b",
+  "candidate": "rings-cyan-crown-midtone-lift.png",
+  "sha256": "886baa4dee733877533c6201cb9d1383740aa345b56cfd9fad673d3d0238c9b5",
+  "anchor": "rings-material-continuity-one.png",
+  "target": "rings-short-pink-hair-reflections.png",
+  "priorDigests": {
+    "rings-material-continuity-one.png": "43ebde7451d7d97b3a43d517e3261d2ce3af956c07124d90fb0f630b6fe0ef66",
+    "rings-short-pink-hair-reflections.png": "f19f8e825b966824a1726549a2e8dfb4329bb819f80cb41d788b7bd1d606a517"
+  },
+  "frames": {
+    "rings-material-continuity-one.png": {
+      "design": {
+        "width": 1060,
+        "height": 1830
+      },
+      "actual": {
+        "width": 954,
+        "height": 1648
+      },
+      "exactPixels": false,
+      "aspectChangePercent": -0.0607,
+      "tolerancePercent": 2,
+      "withinTolerance": true
+    },
+    "rings-short-pink-hair-reflections.png": {
+      "design": {
+        "width": 1060,
+        "height": 1830
+      },
+      "actual": {
+        "width": 954,
+        "height": 1648
+      },
+      "exactPixels": false,
+      "aspectChangePercent": -0.0607,
+      "tolerancePercent": 2,
+      "withinTolerance": true
+    },
+    "rings-cyan-crown-midtone-lift.png": {
+      "design": {
+        "width": 1060,
+        "height": 1830
+      },
+      "actual": {
+        "width": 954,
+        "height": 1649
+      },
+      "exactPixels": false,
+      "aspectChangePercent": -0.1213,
+      "tolerancePercent": 2,
+      "withinTolerance": true
+    }
+  },
+  "targetFrame": {
+    "design": {
+      "width": 954,
+      "height": 1648
+    },
+    "actual": {
+      "width": 954,
+      "height": 1649
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.0606,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "edgeBands": [],
+  "sampling": "regions/rings-cyan-crown-midtone-lift.json",
+  "paint": {
+    "rings-material-continuity-one.png": [
+      {
+        "label": "Pale highlights across blue crown",
+        "metrics": {
+          "p50": {
+            "render": 0.6549,
+            "source": 0.7686
+          },
+          "p90": {
+            "render": 0.9922,
+            "source": 1
+          },
+          "meanLuma": {
+            "render": 0.6388,
+            "source": 0.6982
+          },
+          "brightShare": {
+            "render": 0.4055,
+            "source": 0.5219
+          },
+          "nearWhiteShare": {
+            "render": 0.1592,
+            "source": 0.179
+          },
+          "meanSaturation": {
+            "render": 0.3275,
+            "source": 0.2734
+          },
+          "meanBlueMinusRed": {
+            "render": 0.1153,
+            "source": 0.1292
+          },
+          "strongEdgeShare": {
+            "render": 0.0525,
+            "source": 0.0755
+          }
+        }
+      },
+      {
+        "label": "Right fringe and distinct strands",
+        "metrics": {
+          "p50": {
+            "render": 0.7137,
+            "source": 0.7765
+          },
+          "p90": {
+            "render": 0.9686,
+            "source": 0.9529
+          },
+          "meanLuma": {
+            "render": 0.6776,
+            "source": 0.7151
+          },
+          "brightShare": {
+            "render": 0.4567,
+            "source": 0.5386
+          },
+          "nearWhiteShare": {
+            "render": 0.115,
+            "source": 0.1156
+          },
+          "meanSaturation": {
+            "render": 0.3087,
+            "source": 0.291
+          },
+          "meanBlueMinusRed": {
+            "render": 0.0933,
+            "source": 0.147
+          },
+          "strongEdgeShare": {
+            "render": 0.0322,
+            "source": 0.0443
+          }
+        }
+      },
+      {
+        "label": "Orb, face and gloves in context",
+        "metrics": {
+          "p50": {
+            "render": 0.5882,
+            "source": 0.6667
+          },
+          "p90": {
+            "render": 0.9961,
+            "source": 1
+          },
+          "meanLuma": {
+            "render": 0.5748,
+            "source": 0.6125
+          },
+          "brightShare": {
+            "render": 0.401,
+            "source": 0.4388
+          },
+          "nearWhiteShare": {
+            "render": 0.2385,
+            "source": 0.238
+          },
+          "meanSaturation": {
+            "render": 0.2919,
+            "source": 0.2382
+          },
+          "meanBlueMinusRed": {
+            "render": 0.0366,
+            "source": 0.0477
+          },
+          "strongEdgeShare": {
+            "render": 0.0679,
+            "source": 0.0839
+          }
+        }
+      }
+    ],
+    "rings-short-pink-hair-reflections.png": [
+      {
+        "label": "Pale highlights across blue crown",
+        "metrics": {
+          "p50": {
+            "render": 0.5412,
+            "source": 0.7686
+          },
+          "p90": {
+            "render": 0.9922,
+            "source": 1
+          },
+          "meanLuma": {
+            "render": 0.5885,
+            "source": 0.6982
+          },
+          "brightShare": {
+            "render": 0.3198,
+            "source": 0.5219
+          },
+          "nearWhiteShare": {
+            "render": 0.1398,
+            "source": 0.179
+          },
+          "meanSaturation": {
+            "render": 0.3702,
+            "source": 0.2734
+          },
+          "meanBlueMinusRed": {
+            "render": 0.144,
+            "source": 0.1292
+          },
+          "strongEdgeShare": {
+            "render": 0.0524,
+            "source": 0.0755
+          }
+        }
+      },
+      {
+        "label": "Right fringe and distinct strands",
+        "metrics": {
+          "p50": {
+            "render": 0.5725,
+            "source": 0.7765
+          },
+          "p90": {
+            "render": 0.9451,
+            "source": 0.9529
+          },
+          "meanLuma": {
+            "render": 0.6146,
+            "source": 0.7151
+          },
+          "brightShare": {
+            "render": 0.3444,
+            "source": 0.5386
+          },
+          "nearWhiteShare": {
+            "render": 0.094,
+            "source": 0.1156
+          },
+          "meanSaturation": {
+            "render": 0.3683,
+            "source": 0.291
+          },
+          "meanBlueMinusRed": {
+            "render": 0.1387,
+            "source": 0.147
+          },
+          "strongEdgeShare": {
+            "render": 0.0326,
+            "source": 0.0443
+          }
+        }
+      },
+      {
+        "label": "Orb, face and gloves in context",
+        "metrics": {
+          "p50": {
+            "render": 0.5294,
+            "source": 0.6667
+          },
+          "p90": {
+            "render": 0.9961,
+            "source": 1
+          },
+          "meanLuma": {
+            "render": 0.5596,
+            "source": 0.6125
+          },
+          "brightShare": {
+            "render": 0.3735,
+            "source": 0.4388
+          },
+          "nearWhiteShare": {
+            "render": 0.2334,
+            "source": 0.238
+          },
+          "meanSaturation": {
+            "render": 0.3011,
+            "source": 0.2382
+          },
+          "meanBlueMinusRed": {
+            "render": 0.044,
+            "source": 0.0477
+          },
+          "strongEdgeShare": {
+            "render": 0.0683,
+            "source": 0.0839
+          }
+        }
+      }
+    ],
+    "rings-cyan-crown-midtone-lift.png": [
+      {
+        "label": "Pale highlights across blue crown",
+        "metrics": {
+          "p50": {
+            "render": 0.7373,
+            "source": 0.7686
+          },
+          "p90": {
+            "render": 0.9922,
+            "source": 1
+          },
+          "meanLuma": {
+            "render": 0.6829,
+            "source": 0.6982
+          },
+          "brightShare": {
+            "render": 0.4798,
+            "source": 0.5219
+          },
+          "nearWhiteShare": {
+            "render": 0.1359,
+            "source": 0.179
+          },
+          "meanSaturation": {
+            "render": 0.3372,
+            "source": 0.2734
+          },
+          "meanBlueMinusRed": {
+            "render": 0.16,
+            "source": 0.1292
+          },
+          "strongEdgeShare": {
+            "render": 0.0562,
+            "source": 0.0755
+          }
+        }
+      },
+      {
+        "label": "Right fringe and distinct strands",
+        "metrics": {
+          "p50": {
+            "render": 0.7647,
+            "source": 0.7765
+          },
+          "p90": {
+            "render": 0.9529,
+            "source": 0.9529
+          },
+          "meanLuma": {
+            "render": 0.7224,
+            "source": 0.7151
+          },
+          "brightShare": {
+            "render": 0.5352,
+            "source": 0.5386
+          },
+          "nearWhiteShare": {
+            "render": 0.0873,
+            "source": 0.1156
+          },
+          "meanSaturation": {
+            "render": 0.3275,
+            "source": 0.291
+          },
+          "meanBlueMinusRed": {
+            "render": 0.1534,
+            "source": 0.147
+          },
+          "strongEdgeShare": {
+            "render": 0.0343,
+            "source": 0.0443
+          }
+        }
+      },
+      {
+        "label": "Orb, face and gloves in context",
+        "metrics": {
+          "p50": {
+            "render": 0.6431,
+            "source": 0.6667
+          },
+          "p90": {
+            "render": 0.9961,
+            "source": 1
+          },
+          "meanLuma": {
+            "render": 0.5934,
+            "source": 0.6125
+          },
+          "brightShare": {
+            "render": 0.4233,
+            "source": 0.4388
+          },
+          "nearWhiteShare": {
+            "render": 0.2322,
+            "source": 0.238
+          },
+          "meanSaturation": {
+            "render": 0.2861,
+            "source": 0.2382
+          },
+          "meanBlueMinusRed": {
+            "render": 0.0492,
+            "source": 0.0477
+          },
+          "strongEdgeShare": {
+            "render": 0.0711,
+            "source": 0.0839
+          }
+        }
+      }
+    ]
+  },
+  "editRegions": [
+    [
+      0.193,
+      0.184,
+      0.653,
+      0.268
+    ]
+  ],
+  "drift": {
+    "sample": {
+      "width": 370,
+      "height": 640,
+      "channelThreshold": 24
+    },
+    "edit": {
+      "pixels": 42039,
+      "meanChannelDelta": 0.0798,
+      "changedShare": 0.3994
+    },
+    "protected": {
+      "pixels": 194761,
+      "meanChannelDelta": 0.0113,
+      "changedShare": 0.0172
+    }
+  }
+}
