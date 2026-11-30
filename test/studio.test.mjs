@@ -148,7 +148,7 @@ test('Prompt Craft renders compiled edit roles in upload order and sends the fit
   assert.equal(calls.length, 3);
 });
 
-test('Prompt Craft validates a browser edit mask before sending it with the target', async (t) => {
+test('Prompt Craft validates browser edit guides before sending them with the target', async (t) => {
   const skill = new URL('../skills/gpt-image-prompt-craft/', import.meta.url);
   const require = createRequire(new URL('package.json', skill));
   let sharp;
@@ -156,7 +156,7 @@ test('Prompt Craft validates a browser edit mask before sending it with the targ
     sharp = require('sharp');
   } catch (error) {
     if (error.code !== 'MODULE_NOT_FOUND') throw error;
-    return t.skip('Install the optional Prompt Craft raster tools to exercise masked rendering.');
+    return t.skip('Install the optional Prompt Craft raster tools to exercise edit guides.');
   }
   const fixture = (width, alpha) => sharp({
     create: { width, height: 2, channels: 4, background: { r: 0, g: 0, b: 0, alpha } },
@@ -196,4 +196,28 @@ test('Prompt Craft validates a browser edit mask before sending it with the targ
   assert.equal(file.name, 'mask.png');
   assert.equal(file.type, 'image/png');
   assert.deepEqual(Buffer.from(await file.arrayBuffer()), mask);
+
+  const pixels = Buffer.alloc(16);
+  pixels.set([230, 20, 50, 255]);
+  const overlay = await sharp(pixels, { raw: { width: 2, height: 2, channels: 4 } }).png().toBuffer();
+  const markup = upload(overlay);
+  const markedOptions = { ...options, uploads: [upload(jpegTarget, 'jpeg'), upload(target)] };
+  await assert.rejects(renderCraft({ ...options, mask: upload(mask), markup }, provider), /either an edit mask or a markup overlay/);
+  await assert.rejects(renderCraft({ draft: generation, markup }, provider), /requires an edit draft/);
+  await assert.rejects(renderCraft({ ...markedOptions, quality: 'high', markup }, { ...provider, imageModel: 'gpt-image-2' }), /Markup requires/);
+  await assert.rejects(renderCraft({ ...markedOptions, markup: upload(smallMask) }, provider), /dimensions/);
+  await assert.rejects(renderCraft({ ...markedOptions, markup: upload(mask) }, provider), /Include visible markup/);
+  await assert.rejects(renderCraft({ ...markedOptions, markup: upload(target) }, provider), /Include visible markup/);
+  assert.equal(calls.length, 1);
+
+  assert.deepEqual(await renderCraft({ ...markedOptions, markup }, provider), target);
+  assert.equal(calls.length, 2);
+  const marked = calls[1];
+  assert.equal(marked.url, 'https://api.openai.com/v1/images/edits');
+  assert.deepEqual(marked.body.getAll('image[]').map(file => file.type), ['image/jpeg', 'image/png']);
+  assert.equal(marked.body.has('mask'), false);
+  const annotation = marked.body.get('markup');
+  assert.equal(annotation.name, 'markup.png');
+  assert.equal(annotation.type, 'image/png');
+  assert.deepEqual(Buffer.from(await annotation.arrayBuffer()), overlay);
 });

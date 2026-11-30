@@ -2,14 +2,14 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { parseArgs } from 'node:util';
 import { dirname, resolve } from 'node:path';
-import { applyCorrection, compile, lint, validBox } from './core.mjs';
+import { applyCorrection, compile, lint, supportsEditMarkup, validBox } from './core.mjs';
 import { compileExperiment } from './experiment.mjs';
 import { compareBlindReviews, evaluate, evaluateBatch } from './review.mjs';
 
 const usage = `GPT Image Prompt Craft
 
   craft lint DRAFT
-  craft compile DRAFT [--target chatgpt|codex|api] [--compact-edit] [--without-reference ID]... [--out FILE] [--model ID] [--quality high] [--fit-canvas] [--mask FILE.png]
+  craft compile DRAFT [--target chatgpt|codex|api] [--compact-edit] [--without-reference ID]... [--out FILE] [--model ID] [--quality high] [--fit-canvas] [--mask FILE.png | --markup FILE.png]
   craft experiment DRAFT MATRIX.json [--target chatgpt|codex|api] [--compact-edit] [--model ID] [--quality high] [--fit-canvas] [--out FILE.json]
   craft layout DRAFT --out FILE.png [--overlay REFERENCE]
   craft plate DRAFT --out FILE.png [--full-size] [--transparent]
@@ -45,6 +45,7 @@ const options = {
   tolerance: { type: 'string' },
   'check-bleed': { type: 'boolean' },
   mask: { type: 'string' },
+  markup: { type: 'string' },
   overlay: { type: 'string' },
   region: { type: 'string' },
   'ref-region': { type: 'string', multiple: true },
@@ -60,7 +61,7 @@ const options = {
 
 const spec = {
   lint: { paths: 1, options: [] },
-  compile: { paths: 1, options: ['target', 'out', 'model', 'quality', 'compact-edit', 'without-reference', 'fit-canvas', 'mask'] },
+  compile: { paths: 1, options: ['target', 'out', 'model', 'quality', 'compact-edit', 'without-reference', 'fit-canvas', 'mask', 'markup'] },
   experiment: { paths: 2, options: ['target', 'out', 'model', 'quality', 'compact-edit', 'fit-canvas'] },
   layout: { paths: 1, options: ['out', 'overlay'], out: true },
   plate: { paths: 1, options: ['out', 'full-size', 'transparent'], out: true },
@@ -112,13 +113,13 @@ function compileSettings(values) {
   } };
 }
 
-function formatCompilation(product, target, attachmentPaths, mask) {
+function formatCompilation(product, target, attachmentPaths, guide) {
   if (target === 'chatgpt') return product.prompt;
   if (target === 'codex') {
     return { prompt: product.prompt, ...(attachmentPaths.length ? { referenced_image_paths: attachmentPaths } : {}) };
   }
   const files = product.request.files.map((file, i) => ({ ...file, file: attachmentPaths[i] }));
-  if (mask) files.push({ field: 'mask', file: mask });
+  if (guide) files.push(guide);
   return { ...product.request, files };
 }
 
@@ -142,8 +143,11 @@ async function main() {
     case 'compile': {
       const { target, settings } = compileSettings(values);
       const draft = await load(first);
-      if (values.mask !== undefined && (target !== 'api' || draft.mode !== 'edit')) {
-        throw new Error('An edit mask requires an edit draft and --target api.');
+      if (values.mask !== undefined && values.markup !== undefined) throw new Error('Use either --mask or --markup for an edit.');
+      const field = values.mask !== undefined ? 'mask' : 'markup';
+      const guideFile = values[field];
+      if (guideFile !== undefined && (target !== 'api' || draft.mode !== 'edit')) {
+        throw new Error('An edit ' + field + ' requires an edit draft and --target api.');
       }
       const product = compile(draft, {
         ...settings,
@@ -151,14 +155,20 @@ async function main() {
       });
       const base = dirname(resolve(first));
       const attachmentPaths = product.references.map(({ file }) => resolve(base, file));
-      if (values.mask !== undefined) {
-        if (values.out && [resolve(values.mask), ...attachmentPaths].includes(resolve(values.out))) {
+      let guide;
+      if (guideFile !== undefined) {
+        if (field === 'markup' && !supportsEditMarkup(product.request.fields.model)) {
+          throw new Error('Markup requires a GPT Image 2.5 or 2.6 Sunburst or Flare model.');
+        }
+        guide = { field, file: resolve(guideFile) };
+        if (values.out && [guide.file, ...attachmentPaths].includes(resolve(values.out))) {
           throw new Error('Use a different path for the compiled manifest and its image files.');
         }
-        const { checkEditMask } = await import('./vision.mjs');
-        await checkEditMask(attachmentPaths[0], values.mask);
+        const { checkEditMask, checkEditMarkup } = await import('./vision.mjs');
+        const check = field === 'mask' ? checkEditMask : checkEditMarkup;
+        await check(attachmentPaths[0], guide.file);
       }
-      return emit(formatCompilation(product, target, attachmentPaths, values.mask && resolve(values.mask)), values.out);
+      return emit(formatCompilation(product, target, attachmentPaths, guide), values.out);
     }
     case 'experiment': {
       const { target, settings } = compileSettings(values);

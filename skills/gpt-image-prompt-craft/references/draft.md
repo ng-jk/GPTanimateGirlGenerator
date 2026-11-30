@@ -44,6 +44,16 @@ The optional `--guide` output is opaque, with white over the requested edit area
 
 Use the manifest in your Image API client and send each listed file as multipart data. GPT Image uses the mask as editing guidance. Compare the result with the target to verify preserved artwork. If you also fit the output canvas, the mask dimensions still follow the input image. [OpenAI Image API edit reference](https://developers.openai.com/api/reference/resources/images/methods/edit)
 
+## Guide a local API edit with markup
+
+Use markup when a circle, line, or sketch can locate a change more precisely than prose. Keep the original image as the first attachment. Draw the annotations on a separate transparent PNG with the same dimensions as that image after orientation. State what each mark locates and describe the surrounding details the model should preserve. Use GPT Image 2.5 or 2.6 Sunburst or Flare and send one edit guide per request. [OpenAI markup guide](https://developers.openai.com/api/docs/guides/image-generation#guide-an-edit-with-markup)
+
+```shell
+node scripts/craft.mjs compile edit-draft.json --target api --model gpt-image-2.6-flare --markup sleeve-overlay.png --out sleeve-request.json
+```
+
+The manifest adds the overlay under `markup`. The first image and any subsequent reference images retain their attachment order. The CLI checks the overlay's alpha channel, image dimensions, and file size before writing the manifest.
+
 ## Reference-led reverse engineering
 
 1. Identify actual artwork bounds before measuring. Exclude status bars, watermarks, player controls and unrelated attachments from references. Keep an intact private source copy if needed.

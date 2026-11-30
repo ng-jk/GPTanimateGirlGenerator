@@ -20,6 +20,8 @@ To render the current draft in the workspace, set `OPENAI_API_KEY` on the local 
 
 For masked edits, install the raster tools with `npm --prefix skills/gpt-image-prompt-craft ci`, then select the PNG target followed by an optional PNG mask under 4 MB. The mask must match the target's dimensions. Fully transparent pixels mark the area for GPT Image to edit. Restart the server with a supported Sunburst or Flare model in `OPENAI_IMAGE_MODEL` to select `xhigh` or `max` quality. [Edit masks](https://developers.openai.com/api/docs/guides/image-generation#edit-an-image-using-a-mask) · [Model quality options](https://developers.openai.com/api/docs/guides/image-generation#size-and-quality-options)
 
+On GPT Image 2.5 and 2.6 Sunburst or Flare, choose **Markup overlay** in the render panel to point out a contour, fold, or placement. Upload a transparent PNG up to 4 MiB with visible marks and the same oriented dimensions as the target. The render sends the overlay in the Image API's `markup` field. Use one guide per edit. [Markup-guided edits](https://developers.openai.com/api/docs/guides/image-generation#guide-an-edit-with-markup)
+
 ### Command line
 
 Run these from the skill folder.

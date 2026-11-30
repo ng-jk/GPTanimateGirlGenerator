@@ -333,6 +333,37 @@ test('edit masks keep the target dimensions and mark exact edit boxes in the API
   assert.match(cli('compile', draftPath, '--target', 'api', '--mask', invalid).stderr, /fully transparent pixels/);
 });
 
+test('API manifests retain a separate markup overlay and validate its oriented dimensions', async (t) => {
+  const folder = await directory(t);
+  const draftPath = join(folder, 'draft.json');
+  const target = join(folder, 'target.jpg');
+  const markup = join(folder, 'overlay.png');
+  const draft = await load(example('local-cover-edit'));
+  draft.references[0].file = 'target.jpg';
+  await writeFile(draftPath, JSON.stringify(draft));
+  await sharp({ create: { width: 4, height: 8, channels: 3, background: '#193045' } })
+    .withMetadata({ orientation: 6 }).jpeg().toFile(target);
+  const pixels = Buffer.alloc(8 * 4 * 4);
+  pixels.set([220, 20, 100, 180]);
+  await sharp(pixels, { raw: { width: 8, height: 4, channels: 4 } }).png().toFile(markup);
+  const options = ['compile', draftPath, '--target', 'api', '--model', 'gpt-image-2.5-flare-2026-09-08', '--markup', markup];
+  const built = cli(...options);
+  assert.equal(built.status, 0, built.stderr);
+  const { endpoint, files } = JSON.parse(built.stdout);
+  assert.equal(endpoint, '/v1/images/edits');
+  assert.deepEqual(files, [
+    { field: 'image[]', file: target },
+    { field: 'image[]', file: join(folder, draft.references[1].file) },
+    { field: 'markup', file: markup },
+  ]);
+  assert.match(cli(...options, '--mask', markup).stderr, /either --mask or --markup/);
+  assert.match(cli('compile', draftPath, '--target', 'api', '--markup', markup).stderr, /Markup requires/);
+  await sharp({ create: { width: 4, height: 8, channels: 4, background: '#00000000' } }).png().toFile(markup);
+  assert.match(cli(...options).stderr, /oriented pixel dimensions/);
+  await sharp({ create: { width: 8, height: 4, channels: 4, background: '#00000000' } }).png().toFile(markup);
+  assert.match(cli(...options).stderr, /Include visible markup/);
+});
+
 test('polygon guides and alpha masks preserve the requested shape at target resolution', async (t) => {
   const folder = await directory(t);
   const target = join(folder, 'base.png');

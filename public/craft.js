@@ -1,4 +1,4 @@
-import { apiQualities, applyCorrection, compile, referenceRoles, slots } from '/craft-compiler/core.mjs';
+import { apiQualities, applyCorrection, compile, referenceRoles, slots, supportsEditMarkup } from '/craft-compiler/core.mjs';
 import { compileExperiment } from '/craft-compiler/experiment.mjs';
 
 const $ = (id) => document.getElementById(id);
@@ -12,7 +12,7 @@ let jsonEdited = false;
 let experiment;
 let renderConfig;
 let renderInputs;
-let maskTargetKey;
+let guideTargetKey;
 let rendering = false;
 let renderUrl;
 
@@ -236,9 +236,21 @@ function updateRenderButton() {
     missing || rendering;
 }
 
-function clearMask() {
+function clearGuide() {
   $('render-mask').value = '';
   $('remove-mask').hidden = true;
+}
+
+function updateGuideType() {
+  const canUseMarkup = supportsEditMarkup(renderConfig?.imageModel);
+  $('render-guide-options').hidden = !canUseMarkup;
+  if (!canUseMarkup) $('render-guide-kind').value = 'mask';
+  const markup = $('render-guide-kind').value === 'markup';
+  $('render-guide-label').textContent = markup ? 'Markup overlay (optional)' : 'Edit mask (optional)';
+  $('render-mask-hint').textContent = markup
+    ? 'Choose the target first. Upload a PNG up to 4 MiB with the same dimensions and visible marks on a transparent background.'
+    : 'Choose the PNG target first. Use a PNG mask under 4 MB with the same dimensions. Fully transparent pixels mark the edit area.';
+  $('remove-mask').textContent = markup ? 'Remove overlay' : 'Remove mask';
 }
 
 function prepareRender(references) {
@@ -247,9 +259,10 @@ function prepareRender(references) {
   const previous = new Map([...container.children].map(row => [row.dataset.key, row]));
   const target = references[0]?.role === 'target' ? references[0] : undefined;
   const targetKey = target && JSON.stringify([target.id, target.file]);
-  if (targetKey !== maskTargetKey) clearMask();
-  maskTargetKey = targetKey;
+  if (targetKey !== guideTargetKey) clearGuide();
+  guideTargetKey = targetKey;
   $('render-mask-panel').hidden = !target;
+  updateGuideType();
   container.replaceChildren(...references.map(({ id, file, role }, index) => {
     const key = JSON.stringify([id, file]);
     const row = previous.get(key) ?? document.createElement('div');
@@ -294,24 +307,26 @@ async function renderImage() {
   const { quality, fitCanvas, compactEdit } = compileSettings(input, $('target').value);
   const withoutReference = $('omit').value || undefined;
   const files = [...$('render-files').querySelectorAll('input')].map(field => field.files[0]);
-  const maskFile = maskTargetKey && $('render-mask').files[0];
+  const guideKind = $('render-guide-kind').value;
+  const guideFile = guideTargetKey && $('render-mask').files[0];
   const status = $('render-status');
   status.removeAttribute('data-error');
   status.textContent = 'Rendering the submitted draft…';
   rendering = true;
   updateRenderButton();
   try {
-    if (maskFile && (maskFile.type !== 'image/png' || maskFile.size >= 4_000_000)) {
-      throw new Error('Choose a PNG edit mask smaller than 4 MB.');
+    if (guideFile && (guideFile.type !== 'image/png' ||
+        (guideKind === 'mask' ? guideFile.size >= 4_000_000 : guideFile.size > 4 * 1024 * 1024))) {
+      throw new Error(guideKind === 'mask' ? 'Choose a PNG edit mask smaller than 4 MB.' : 'Choose a PNG markup overlay up to 4 MiB.');
     }
-    const [uploads, mask] = await Promise.all([
+    const [uploads, guide] = await Promise.all([
       Promise.all(files.map(readUpload)),
-      maskFile ? readUpload(maskFile) : undefined,
+      guideFile ? readUpload(guideFile) : undefined,
     ]);
     const response = await fetch('/api/craft/render', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ draft: input, quality, fitCanvas, compactEdit, withoutReference, uploads, mask }),
+      body: JSON.stringify({ draft: input, quality, fitCanvas, compactEdit, withoutReference, uploads, [guideKind]: guide }),
     });
     if (!response.ok) {
       const failure = await response.json().catch(() => ({}));
@@ -535,13 +550,17 @@ $('save-output').addEventListener('click', () => {
     plain ? 'text/plain' : 'application/json');
 });
 $('render-files').addEventListener('change', event => {
-  if (maskTargetKey && event.target.id === 'render-input-1') clearMask();
+  if (guideTargetKey && event.target.id === 'render-input-1') clearGuide();
   updateRenderButton();
+});
+$('render-guide-kind').addEventListener('change', () => {
+  clearGuide();
+  updateGuideType();
 });
 $('render-mask').addEventListener('change', () => {
   $('remove-mask').hidden = !$('render-mask').files.length;
 });
-$('remove-mask').addEventListener('click', clearMask);
+$('remove-mask').addEventListener('click', clearGuide);
 $('render-button').addEventListener('click', renderImage);
 $('render-jump').addEventListener('click', () => {
   const panel = $('render-panel');

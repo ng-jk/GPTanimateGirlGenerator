@@ -127,8 +127,12 @@
           <p id="render-access" class="hint">Checking API access…</p>
           <div id="render-files"></div>
           <div id="render-mask-panel" hidden>
+            <div class="field" id="render-guide-options" hidden>
+              <label for="render-guide-kind">Guide format</label>
+              <select id="render-guide-kind"><option value="mask">Edit mask</option><option value="markup">Markup overlay</option></select>
+            </div>
             <div class="field">
-              <label for="render-mask">Edit mask (optional)</label>
+              <label for="render-mask" id="render-guide-label">Edit mask (optional)</label>
               <input type="file" id="render-mask" accept="image/png" aria-describedby="render-mask-hint">
               <p class="hint" id="render-mask-hint">Choose the PNG target first. Use a PNG mask under 4 MB with the same dimensions. Fully transparent pixels mark the edit area.</p>
             </div>

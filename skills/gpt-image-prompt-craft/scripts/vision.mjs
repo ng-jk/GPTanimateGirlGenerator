@@ -155,6 +155,23 @@ export async function checkEditMask(target, file) {
   if (channels.at(-1).min !== 0) throw new Error('The edit mask needs fully transparent pixels in the edit area.');
 }
 
+export async function checkEditMarkup(target, file) {
+  const size = Buffer.isBuffer(file) ? file.length : (await stat(file)).size;
+  if (size > 50_000_000) throw new Error('The markup overlay must be at most 50 MB.');
+  const image = sharp(file, { limitInputPixels });
+  const [targetSize, metadata] = await Promise.all([orientedSize(target), image.metadata()]);
+  if (metadata.format !== 'png' || !metadata.hasAlpha || (metadata.pages ?? 1) !== 1) {
+    throw new Error('Use a single PNG markup overlay with an alpha channel.');
+  }
+  const { width, height } = metadata.autoOrient;
+  if (width !== targetSize.width || height !== targetSize.height) {
+    throw new Error('The markup overlay must match the target’s oriented pixel dimensions.');
+  }
+  if (width * height > 16_777_216) throw new Error('The markup overlay and target must each contain at most 16,777,216 pixels.');
+  const { channels, isOpaque } = await image.stats();
+  if (isOpaque || channels.at(-1).max === 0) throw new Error('Include visible markup on a transparent background.');
+}
+
 export async function inspect(file, region) {
   return inspectSource(file, await rawImage(file), region);
 }

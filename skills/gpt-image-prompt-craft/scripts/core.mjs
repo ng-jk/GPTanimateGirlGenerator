@@ -238,9 +238,14 @@ function trimInstruction({ width, height }) {
   return `Return the entire image at ${width / divisor} parts wide by ${height / divisor} parts tall.`;
 }
 
+const isSunburstOrFlare = (model) => /^gpt-image-2\.[56]-(?:sunburst|flare)(?:-\d{4}-\d{2}-\d{2})?$/.test(model);
+
+export function supportsEditMarkup(model) {
+  return isSunburstOrFlare(model);
+}
+
 export function apiQualities(model = 'gpt-image-2') {
-  const higher = /^gpt-image-2\.[56]-(?:sunburst|flare)(?:-\d{4}-\d{2}-\d{2})?$/.test(model);
-  return ['low', 'medium', 'high', ...(higher ? ['xhigh', 'max'] : []), 'auto'];
+  return ['low', 'medium', 'high', ...(isSunburstOrFlare(model) ? ['xhigh', 'max'] : []), 'auto'];
 }
 
 export function compile(draft, { model = 'gpt-image-2', quality = 'high', withoutReference, fitCanvas = false, compactEdit = false } = {}) {
