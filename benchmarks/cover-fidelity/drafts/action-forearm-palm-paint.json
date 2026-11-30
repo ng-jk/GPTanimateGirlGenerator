@@ -1,0 +1,44 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Connect the reaching arm’s skin planes through a soft rose transition and short inked contact edges.",
+  "focal": "The existing arm and open hand crossing the chains at the left trim.",
+  "decisions": {
+    "moment": "Keep the original adult character and energetic reaching gesture.",
+    "values": "Large pale shapes with one rose underside and a few dark contacts.",
+    "light": "Soft light from above and a short darker contact under the sleeve.",
+    "space": "Keep all foreground hand overlaps, trim crossings and limb anatomy.",
+    "color": "Pale warm pink, muted rose and cool mauve in recessed areas.",
+    "material": "A few opaque matte skin shapes with tapered creases.",
+    "finish": "Preserve the full original printed cover and all other material."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/action-expression-ink-with-board.png",
+      "use": "Use this full cover as the sole edit target."
+    },
+    {
+      "id": "skin-board",
+      "role": "finish",
+      "file": "../reference-inputs/action-forearm-palm-paint-board.png",
+      "use": "Use these crops for the broad skin light, soft rose shadow, shorter crease strokes and firm edges at the cuff. Keep the reach, exact hand anatomy, jacket and print from Image 1."
+    }
+  ],
+  "change": [
+    "Repaint only the skin within the existing front arm extending from the striped sleeve toward the viewer’s left. Keep the exact arm outline, angle, wrist, all fingers, pose and sleeve rim. Keep a broad pale peach-ivory light along the upper turn. Let the existing rose shadow fall along the underside, with a firm short contact edge at the sleeve and a soft transition through the middle of the long arm. Let the height and softness of that boundary vary across the curve. Taper the shadow into slightly deeper muted rose near the wrist. Keep this single broad color shape and one small local reflection. Preserve the other arm, the background and the chain crossings exactly."
+  ],
+  "preserve": [
+    "Keep the original adult face, revised eyes and smile, hair, torso, back arm, hands and other details outside the requested skin paint. Keep the boots, skirt, sleeves, chains, badge, exact lettering and original full-bleed trim. Return the complete cover."
+  ],
+  "exclude": [
+    "extra fingers",
+    "more knuckle shine",
+    "added text",
+    "border"
+  ]
+}

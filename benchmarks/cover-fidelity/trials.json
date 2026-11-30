@@ -35622,6 +35622,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Redraw the nearer eye with a visible dark pupil, varied iris tones, and irregular catchlights so it carries the livelier expression of the reference."
+    },
+    {
+      "candidate": "action-forearm-palm-paint-forearm-and-palm.png",
+      "sha256": "5587031f91207b2361f5141cafafefc1064d9a974c4544ca3ded8529569108e9",
+      "origin": "generated-retouch",
+      "variant": "Action forearm and palm paint, forearm-and-palm",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, archive a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The title, face, reaching arm and volume badge establish a similar hierarchy. The skirt sweeps farther left, and the chain crosses the lower white space on a steeper diagonal."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The navy, magenta and red accents are close. The forearm blends gradually from cream to rose, where the source keeps a firmer shadow boundary."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "The near eye has a heavy, continuous black contour. The smile opens wider and has a simpler lower edge than the smaller rounded smile in the source."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "The palm uses broad, smooth shading and subdued creases. The source gives it flatter pink planes and a thin warm rim."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The oversized black serif title, red Japanese accent and circular volume badge closely follow the source hierarchy. The two author names sit in a narrower stack."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Redraw the smile as a smaller, rounder opening with a thin pale lower rim and a less uniform black contour."
+    },
+    {
+      "candidate": "action-forearm-palm-paint-forearm.png",
+      "sha256": "b1dac3ee3888af838dbd7a84b9e036ddda23fd7f9f38fe4d633aa136382e2070",
+      "origin": "generated-retouch",
+      "variant": "Action forearm and palm paint, forearm",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, archive a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The head, arm and volume badge occupy comparable zones against white. The flared skirt extends farther left, and the lower chain runs on a stronger diagonal."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The blue and magenta remain close to the source palette. The forearm has a softer rose shadow transition and a distinct white gleam near the wrist."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "The near eye has a thick black outline and regularly spaced round catchlights. The source varies the lash weight and uses less regular reflections."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The sculpted finger pads, glossy knuckles and soft forearm sheen give the hand more volume and surface shine than the source's broad painted planes."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The black serif masthead, red Japanese lettering and outlined number badge anchor the cover in the same places. The author block is narrower and more vertically stacked."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Simplify the near eye with a tapered lash line and an irregular grouping of smaller catchlights."
     }
   ],
   "crossChecks": [
@@ -53388,6 +53480,116 @@
         "type": 98
       },
       "note": "Soften the long forearm shadow boundary through its central span and retain crisp edges at the wrist and sleeve."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "archive-a",
+      "scores": {
+        "style": 77,
+        "quality": 87,
+        "type": 97
+      },
+      "note": "Redraw the near eye with one tapered upper lash, a clean lower edge and two grouped catchlights inside the iris."
+    },
+    {
+      "candidate": "action-forearm-palm-paint-forearm-and-palm.png",
+      "reference": "ref-08",
+      "group": "archive-b",
+      "scores": {
+        "style": 78,
+        "quality": 88,
+        "type": 96
+      },
+      "note": "Give the forearm a broad pale highlight and a clearer transition into the rose underside shadow."
+    },
+    {
+      "candidate": "action-forearm-palm-paint-forearm.png",
+      "reference": "ref-08",
+      "group": "archive-b",
+      "scores": {
+        "style": 75,
+        "quality": 87,
+        "type": 96
+      },
+      "note": "Simplify the palm and finger pads into larger flat planes with fewer creases."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "archive-b",
+      "scores": {
+        "style": 72,
+        "quality": 83,
+        "type": 96
+      },
+      "note": "Replace the scattered white glints on the face and hand with a few broader, muted highlight shapes."
+    },
+    {
+      "candidate": "action-forearm-palm-paint-forearm.png",
+      "reference": "ref-08",
+      "group": "target-a",
+      "scores": {
+        "style": 74,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Reduce the palm’s sculpted pads and knuckles to one broad rose shadow with a few thin crease marks."
+    },
+    {
+      "candidate": "action-expression-ink-with-board.png",
+      "reference": "ref-08",
+      "group": "target-a",
+      "scores": {
+        "style": 76,
+        "quality": 88,
+        "type": 97
+      },
+      "note": "Paint a narrow soft transition along the forearm shadow and carry the same broad rose value through the palm, reducing the isolated glints at the wrist."
+    },
+    {
+      "candidate": "action-forearm-palm-paint-forearm-and-palm.png",
+      "reference": "ref-08",
+      "group": "target-a",
+      "scores": {
+        "style": 80,
+        "quality": 91,
+        "type": 97
+      },
+      "note": "Shift the head up and to the right and crop more of the spread palm at the left edge to recover the reference’s silhouette and open space."
+    },
+    {
+      "candidate": "action-forearm-palm-paint-forearm-and-palm.png",
+      "reference": "ref-08",
+      "group": "target-b",
+      "scores": {
+        "style": 80,
+        "quality": 92,
+        "type": 98
+      },
+      "note": "Re-ink the eyes with finer lash tips and small, irregular catchlights."
+    },
+    {
+      "candidate": "action-expression-ink-with-board.png",
+      "reference": "ref-08",
+      "group": "target-b",
+      "scores": {
+        "style": 79,
+        "quality": 91,
+        "type": 98
+      },
+      "note": "Simplify the palm into one broad rose shadow with a few tapered crease marks."
+    },
+    {
+      "candidate": "action-forearm-palm-paint-forearm.png",
+      "reference": "ref-08",
+      "group": "target-b",
+      "scores": {
+        "style": 76,
+        "quality": 92,
+        "type": 98
+      },
+      "note": "Repaint the reaching arm with a broad pale light plane above a single rose shadow and a thin warm rim."
     }
   ]
 }

@@ -1,0 +1,760 @@
+{
+  "archive": {
+    "anchor": "action-hair-grouping-full.png",
+    "references": [
+      "ref-08"
+    ],
+    "reviewers": [
+      "independent blind visual reviewer, archive a",
+      "independent blind visual reviewer, archive b"
+    ],
+    "comparisons": [
+      {
+        "candidate": "action-forearm-palm-paint-forearm-and-palm.png",
+        "reviewed": 2,
+        "wins": 2,
+        "ties": 0,
+        "losses": 0,
+        "style": {
+          "minimum": 78,
+          "median": 78.5,
+          "maximum": 79
+        },
+        "pairedStyleDifference": {
+          "minimum": 2,
+          "median": 4,
+          "maximum": 6
+        },
+        "quality": {
+          "minimum": 88,
+          "median": 90,
+          "maximum": 92
+        },
+        "type": {
+          "minimum": 96,
+          "median": 96.5,
+          "maximum": 97
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, archive a",
+            "anchorStyle": 77,
+            "style": 79,
+            "quality": 92,
+            "type": 97
+          },
+          {
+            "reviewer": "independent blind visual reviewer, archive b",
+            "anchorStyle": 72,
+            "style": 78,
+            "quality": 88,
+            "type": 96
+          }
+        ]
+      },
+      {
+        "candidate": "action-forearm-palm-paint-forearm.png",
+        "reviewed": 2,
+        "wins": 1,
+        "ties": 0,
+        "losses": 1,
+        "style": {
+          "minimum": 75,
+          "median": 75.5,
+          "maximum": 76
+        },
+        "pairedStyleDifference": {
+          "minimum": -1,
+          "median": 1,
+          "maximum": 3
+        },
+        "quality": {
+          "minimum": 87,
+          "median": 89,
+          "maximum": 91
+        },
+        "type": {
+          "minimum": 96,
+          "median": 96.5,
+          "maximum": 97
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, archive a",
+            "anchorStyle": 77,
+            "style": 76,
+            "quality": 91,
+            "type": 97
+          },
+          {
+            "reviewer": "independent blind visual reviewer, archive b",
+            "anchorStyle": 72,
+            "style": 75,
+            "quality": 87,
+            "type": 96
+          }
+        ]
+      }
+    ]
+  },
+  "immediate": {
+    "anchor": "action-expression-ink-with-board.png",
+    "references": [
+      "ref-08"
+    ],
+    "reviewers": [
+      "independent blind visual reviewer, target a",
+      "independent blind visual reviewer, target b"
+    ],
+    "comparisons": [
+      {
+        "candidate": "action-forearm-palm-paint-forearm.png",
+        "reviewed": 2,
+        "wins": 0,
+        "ties": 0,
+        "losses": 2,
+        "style": {
+          "minimum": 74,
+          "median": 75,
+          "maximum": 76
+        },
+        "pairedStyleDifference": {
+          "minimum": -3,
+          "median": -2.5,
+          "maximum": -2
+        },
+        "quality": {
+          "minimum": 90,
+          "median": 91,
+          "maximum": 92
+        },
+        "type": {
+          "minimum": 97,
+          "median": 97.5,
+          "maximum": 98
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, target a",
+            "anchorStyle": 76,
+            "style": 74,
+            "quality": 90,
+            "type": 97
+          },
+          {
+            "reviewer": "independent blind visual reviewer, target b",
+            "anchorStyle": 79,
+            "style": 76,
+            "quality": 92,
+            "type": 98
+          }
+        ]
+      },
+      {
+        "candidate": "action-forearm-palm-paint-forearm-and-palm.png",
+        "reviewed": 2,
+        "wins": 2,
+        "ties": 0,
+        "losses": 0,
+        "style": {
+          "minimum": 80,
+          "median": 80,
+          "maximum": 80
+        },
+        "pairedStyleDifference": {
+          "minimum": 1,
+          "median": 2.5,
+          "maximum": 4
+        },
+        "quality": {
+          "minimum": 91,
+          "median": 91.5,
+          "maximum": 92
+        },
+        "type": {
+          "minimum": 97,
+          "median": 97.5,
+          "maximum": 98
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, target a",
+            "anchorStyle": 76,
+            "style": 80,
+            "quality": 91,
+            "type": 97
+          },
+          {
+            "reviewer": "independent blind visual reviewer, target b",
+            "anchorStyle": 79,
+            "style": 80,
+            "quality": 92,
+            "type": 98
+          }
+        ]
+      }
+    ]
+  },
+  "reviews": {
+    "archive-a": [
+      {
+        "candidate": "action-forearm-palm-paint-forearm-and-palm.png",
+        "sha256": "5587031f91207b2361f5141cafafefc1064d9a974c4544ca3ded8529569108e9",
+        "origin": "generated-retouch",
+        "variant": "Action forearm and palm paint, forearm-and-palm",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The title, face, reaching arm and volume badge establish a similar hierarchy. The skirt sweeps farther left, and the chain crosses the lower white space on a steeper diagonal."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The navy, magenta and red accents are close. The forearm blends gradually from cream to rose, where the source keeps a firmer shadow boundary."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The near eye has a heavy, continuous black contour. The smile opens wider and has a simpler lower edge than the smaller rounded smile in the source."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The palm uses broad, smooth shading and subdued creases. The source gives it flatter pink planes and a thin warm rim."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized black serif title, red Japanese accent and circular volume badge closely follow the source hierarchy. The two author names sit in a narrower stack."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Redraw the smile as a smaller, rounder opening with a thin pale lower rim and a less uniform black contour."
+      },
+      {
+        "candidate": "action-hair-grouping-full.png",
+        "sha256": "e3f5e3de356a2b62692ddb4ac63a80311632f1c898248978f2d6c976a1951f73",
+        "origin": "generated-retouch",
+        "variant": "hair grouping, full",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The face overlaps the title and the outstretched arm leads off the left edge. The broader skirt and diagonal chain give the lower half a different silhouette."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The forearm has a crisp peach-to-rose break and a warm upper rim close to the source. The face and palm carry much brighter pinpoint highlights."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The near eye has several intersecting black strokes, and the smile shows segmented teeth. The source uses a clearer lash silhouette and a continuous upper tooth band."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Numerous bright streaks and glints give the palm and cheek a glossy surface. The source models those areas with larger, flatter color shapes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The giant serif title, Japanese subtitle, outlined volume badge and lower-left imprint read as a coherent manga cover. The credits are packed closer together."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Redraw the near eye with one tapered upper lash, a clean lower edge and two grouped catchlights inside the iris."
+      },
+      {
+        "candidate": "action-forearm-palm-paint-forearm.png",
+        "sha256": "b1dac3ee3888af838dbd7a84b9e036ddda23fd7f9f38fe4d633aa136382e2070",
+        "origin": "generated-retouch",
+        "variant": "Action forearm and palm paint, forearm",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The head, arm and volume badge occupy comparable zones against white. The flared skirt extends farther left, and the lower chain runs on a stronger diagonal."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The blue and magenta remain close to the source palette. The forearm has a softer rose shadow transition and a distinct white gleam near the wrist."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The near eye has a thick black outline and regularly spaced round catchlights. The source varies the lash weight and uses less regular reflections."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The sculpted finger pads, glossy knuckles and soft forearm sheen give the hand more volume and surface shine than the source's broad painted planes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The black serif masthead, red Japanese lettering and outlined number badge anchor the cover in the same places. The author block is narrower and more vertically stacked."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Simplify the near eye with a tapered lash line and an irregular grouping of smaller catchlights."
+      }
+    ],
+    "archive-b": [
+      {
+        "candidate": "action-forearm-palm-paint-forearm-and-palm.png",
+        "sha256": "5587031f91207b2361f5141cafafefc1064d9a974c4544ca3ded8529569108e9",
+        "origin": "generated-retouch",
+        "variant": "Action forearm and palm paint, forearm-and-palm",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The reaching arm and sweeping skirt preserve the diagonal silhouette. A heavy chain crosses the middle, where the source leaves more white around the waist."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The navy, magenta, and red palette is close. The forearm fades gradually from peach to rose, while the source has a more distinct shadow band."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The eyes have thick, even black rims and the smile has a flat red tongue. The source uses more variable contours and a curved light edge around the tongue."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The blue cloth has broad painted reflections, and the open palm uses sparse creases and restrained highlights, both close to the source."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized black serif title, red Japanese accent, and circular volume badge establish the same hierarchy. The credits and publisher mark are smaller relative to the cover."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Give the forearm a broad pale highlight and a clearer transition into the rose underside shadow."
+      },
+      {
+        "candidate": "action-forearm-palm-paint-forearm.png",
+        "sha256": "b1dac3ee3888af838dbd7a84b9e036ddda23fd7f9f38fe4d633aa136382e2070",
+        "origin": "generated-retouch",
+        "variant": "Action forearm and palm paint, forearm",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The arm and skirt carry the same diagonal sweep, with more overlapping chain links in the lower-left white space."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The costume repeats the source palette, but a bright oval reflection at the wrist interrupts the broad forearm light."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The open palm is drawn with rounded finger pads and deeper creases. The source hand has flatter planes and a simpler silhouette."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Specular spots and rounded shading give the palm and knuckles a glossier finish than the flatter paint on the source hand."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The black serif title, red Japanese accent, and red volume disc match the source hierarchy. The lower-left lettering is more compact."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Simplify the palm and finger pads into larger flat planes with fewer creases."
+      },
+      {
+        "candidate": "action-hair-grouping-full.png",
+        "sha256": "e3f5e3de356a2b62692ddb4ac63a80311632f1c898248978f2d6c976a1951f73",
+        "origin": "generated-retouch",
+        "variant": "hair grouping, full",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The same diagonal hero pose fills the page, while the thicker chain makes the mid-left background busier."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The forearm has a broad light-to-rose break similar to the source, with warmer, brighter highlights across the fingers and face."
+          },
+          "drawing": {
+            "score": 12,
+            "evidence": "Multiple overlapping contours crowd the near eye, and the segmented upper teeth make the smile busier than the source's simpler ink shapes."
+          },
+          "material": {
+            "score": 11,
+            "evidence": "Small white glints accumulate around the eyelids, lips, palm, and joints. The source uses larger, more muted painted highlights in these areas."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The black serif masthead, red Japanese accent, and circular number badge reproduce the source hierarchy, with smaller credit and publisher lettering."
+          }
+        },
+        "quality": {
+          "score": 83,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the scattered white glints on the face and hand with a few broader, muted highlight shapes."
+      }
+    ],
+    "target-a": [
+      {
+        "candidate": "action-forearm-palm-paint-forearm.png",
+        "sha256": "b1dac3ee3888af838dbd7a84b9e036ddda23fd7f9f38fe4d633aa136382e2070",
+        "origin": "generated-retouch",
+        "variant": "Action forearm and palm paint, forearm",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The oversized masthead and sweeping chains frame the figure convincingly, though the head sits farther left and the open palm occupies more of the left edge."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The blue and magenta palette matches well. The arm has a muted mauve gradient and a pinpoint white glint where the reference uses a broad pale highlight and a saturated rose underside."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The palm has deeply modeled pads and knuckles. The reference uses a flatter hand silhouette with fewer creases, and its iris highlights vary more in shape and color."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Glossy palm highlights and mirror-bright chain links give the surfaces a slicker finish than the reference’s broad painted highlights."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The high-contrast serif masthead, black-and-red Japanese line, round volume badge, stacked credits, and bottom imprint closely match the reference hierarchy."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Reduce the palm’s sculpted pads and knuckles to one broad rose shadow with a few thin crease marks."
+      },
+      {
+        "candidate": "action-expression-ink-with-board.png",
+        "sha256": "623ca53fbf36aa3f4b8c29faa7fccee6b7a96463539cccd1a2b68ce188e4e25e",
+        "origin": "generated-retouch",
+        "variant": "Action expression ink, with-board",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The figure, chain loops, and white gaps read clearly. The head shifts left and the flared skirt fills more of the lower center than in the reference."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The forearm restores a broad pink underside, but its nearly straight shadow break is harder and more uniform than the reference’s feathered transition."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The palm retains rounded, articulated pads, and the near eye uses large round catchlights where the reference mixes smaller and elongated marks."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The forearm reads as flat color planes while the adjacent palm retains small glossy accents, creating a sharper change in finish than the reference shows across the wrist."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The large black serif letters, red Japanese accent, volume badge, and bottom imprint give the cover a closely matched print hierarchy."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Paint a narrow soft transition along the forearm shadow and carry the same broad rose value through the palm, reducing the isolated glints at the wrist."
+      },
+      {
+        "candidate": "action-forearm-palm-paint-forearm-and-palm.png",
+        "sha256": "5587031f91207b2361f5141cafafefc1064d9a974c4544ca3ded8529569108e9",
+        "origin": "generated-retouch",
+        "variant": "Action forearm and palm paint, forearm-and-palm",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The title overlap, upturned face, and chains form a similar diagonal, though the head is farther left and the spread palm fills more of the left margin."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The rose arm shadow and pale highlight sit close to the reference palette. The light rolls around the arm more evenly than the reference’s broad light-over-shadow division."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The flatter palm and sparse crease lines approach the reference drawing, while the heavier eye outline and round white catchlights remain visibly different."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The reduced palm gloss brings the skin closer to the reference’s painted finish. The links still have sharper white reflections and darker cores."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The serif masthead and two-color Japanese title anchor the top, with the badge and imprint in familiar positions. The masthead starts slightly higher."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Shift the head up and to the right and crop more of the spread palm at the left edge to recover the reference’s silhouette and open space."
+      }
+    ],
+    "target-b": [
+      {
+        "candidate": "action-forearm-palm-paint-forearm-and-palm.png",
+        "sha256": "5587031f91207b2361f5141cafafefc1064d9a974c4544ca3ded8529569108e9",
+        "origin": "generated-retouch",
+        "variant": "Action forearm and palm paint, forearm-and-palm",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The reaching arm overlaps the chain and the hair interrupts the masthead, as in the source. The skirt sweeps much farther left."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The navy and magenta palette matches closely. The forearm has the source’s broad pink shadow, with a softer edge and no warm rim."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The palm uses relatively spare crease lines. The eyes have heavier upper ink and more regular round catchlights than the source."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The brushed hair and blue cloth feel close. The chain has bright, continuous reflections where the source uses narrower highlights."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif masthead, black-and-red Japanese line, and round volume badge establish the same hierarchy. The creator credits sit lower."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Re-ink the eyes with finer lash tips and small, irregular catchlights."
+      },
+      {
+        "candidate": "action-expression-ink-with-board.png",
+        "sha256": "623ca53fbf36aa3f4b8c29faa7fccee6b7a96463539cccd1a2b68ce188e4e25e",
+        "origin": "generated-retouch",
+        "variant": "Action expression ink, with-board",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The figure crosses the masthead and leaves a similar white field. The broad skirt and diagonal chain fill more of the lower left."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The wide pale forearm plane and pink underside echo the source. Their boundary is sharper and straighter."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The palm has pronounced pads and more internal creases than the source. The eye contours and outer lashes are also heavier."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Hard glints on the palm and chain add a glossy finish. The source renders the palm with larger, quieter planes."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The large serif letters and red badge sit in the expected places. The lower-left imprint is smaller than the source’s."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Simplify the palm into one broad rose shadow with a few tapered crease marks."
+      },
+      {
+        "candidate": "action-forearm-palm-paint-forearm.png",
+        "sha256": "b1dac3ee3888af838dbd7a84b9e036ddda23fd7f9f38fe4d633aa136382e2070",
+        "origin": "generated-retouch",
+        "variant": "Action forearm and palm paint, forearm",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The upper-left reach, tipped head, and chain overlap echo the source. The skirt occupies more of the lower-left white space."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The cool blue fabric and warm pink skin match the palette. A small bright forearm glint interrupts the source’s broader light band."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The palm has strongly modeled lobes, and the round eye highlights and bold lashes give the face a more graphic finish."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Blended skin shading and pinpoint glints make the arm look glossy. The source uses a broad light plane, a distinct rose underside, and a warm edge."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The black serif masthead and red volume seal have similar visual weight. The creator stack sits closer to the skirt."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the reaching arm with a broad pale light plane above a single rose shadow and a thin warm rim."
+      }
+    ]
+  }
+}

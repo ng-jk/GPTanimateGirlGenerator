@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **82.1/100** for style, with a range of **79–87/100** in their archived selection reviews. Those reviews put illustration at 90–95 and manga-cover type at 95–98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **82.1/100** for style, with a range of **79–87/100** in their archived selection reviews. Those reviews put illustration at 90–95 and manga-cover type at 95–98. Action's later comparisons put the archived cover's finish below 90. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -1024,6 +1024,12 @@ The words-only edit changed 2.87% of sampled pixels outside the planned area, co
 Both requests asked for softer skin paint, one tapered upper lash contour and a simpler open smile. The second added two reference close-ups. The crop-assisted edit scored 81, 81 and 84 for style, compared with 79, 83 and 80 for words alone and 81, 79 and 83 for the shortlist cover. Its finish scores were 92, 89 and 91. The words-only edit simplified the iris reflections into nearly circular marks. The crops restored more iris variation, but the long forearm shadow developed a harder edge and the mouth stayed flatter than in the reference. [Exact prompts and crop recipe](action-expression-ink-experiments.json) · [Blind comparisons](action-expression-ink-paired.json)
 
 Both edits kept the 954 × 1648 canvas. The crop-assisted edit changed 2.18% of sampled pixels outside the planned face area, compared with 6.12% for words alone. Neither edit met the finish minimum in every review. The shortlist remained at 82.1, with zero at 100. This brought the ledger to 774 renders and 1,414 blind rechecks. [Frame and paint measurements](action-expression-ink-measurements.json)
+
+## Sharing a softer rose shadow across Action's forearm and palm
+
+Both edits started from the crop-assisted expression cover. The prompts shared the same skin crops and forearm instructions. One added broader paint shapes and fewer palm creases. The combined edit scored 79 and 78 against the shortlist cover's 77 and 72, and 80 and 80 against the expression cover's 76 and 79. It beat the forearm-only edit in all four groups. The combined edit's finish scores of 92, 88, 91 and 92 kept it out of the shortlist. The previously selected cover scored 87 and 83 for finish in these paired rechecks. [Exact prompts and crop recipe](action-forearm-palm-paint-experiments.json) · [Four blind comparisons](action-forearm-palm-paint-paired.json)
+
+The combined edit reduced palm gloss and changed 1.27% of sampled pixels outside the planned window. The forearm-only edit changed 1.68% outside that window. Both held the full 954 × 1648 canvas. Reviewers found that the combined edit softened the long transition more than the reference does and still left heavy eye contours and bright chain reflections. The shortlist retains its recorded 82.1 average, with zero at 100. The ledger holds 776 renders and 1,424 blind rechecks. [Frame and paint measurements](action-forearm-palm-paint-measurements.json)
 
 ## Run the benchmark
 
