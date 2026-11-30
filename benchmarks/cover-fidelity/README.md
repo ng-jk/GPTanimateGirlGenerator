@@ -1227,6 +1227,12 @@ The edit used two matching cloth crops and condensed the existing hip light into
 
 The render held the source aspect ratio within 0.13%, and 6.98% of sampled pixels outside the hip window changed above threshold. Bright coverage in the hip sample stayed at about 12% in both covers, compared with 18.27% in the source. The shortlist remains at 81.7 for style, with zero at 100. The ledger holds 842 renders and 1,697 blind rechecks. [Frame, paint and drift measurements](profile-hip-fold-edged-light-measurements.json)
 
+## Testing broader hip folds on Profile Runner
+
+Both edits used the same selected cover and two matching cloth crops. One added a transparent guide for two blue planes beside the cuff. The crop-only edit scored 76, 73 and 75 for style. With the guide it scored 79, 76 and 74. The selected cover scored 81, 80 and 80 in the same reviews. Reviewers described the larger crop-only highlight as glossy. The guide gave the highlight a sharper corner and introduced a long edge that read as a garment seam. Each new edit received a finish score of 89 in one review. [Exact prompts and attachments](profile-layered-hip-midtone-experiments.json) · [Blind comparisons](profile-layered-hip-midtone-paired.json)
+
+Both renders held the source aspect ratio within 0.13%. They changed 4.10% and 4.16% of sampled pixels outside the hip window, respectively. In the sample just behind the cuff, both edits increased the blue cast, taking it farther from the source's muted teal. The ten-cover mean stays at 81.7, with zero covers at 100. The ledger holds 844 renders and 1,707 blind rechecks. [Frame, paint and drift measurements](profile-layered-hip-midtone-measurements.json) · [Selected reviews](reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

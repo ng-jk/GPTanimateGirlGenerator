@@ -38750,6 +38750,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Add one broad, angular blue midtone to the upper hip, with a crisp break just behind the cuff and a softer edge toward the thigh."
+    },
+    {
+      "candidate": "profile-layered-hip-midtone-crops.png",
+      "sha256": "4a6a90602509aa00a78e1d903193b8541b99d2dfb8393e904bf9f80e664a64b8",
+      "origin": "generated-retouch",
+      "variant": "Profile Runner layered hip midtone, crops",
+      "references": [
+        "ref-15"
+      ],
+      "reviewer": "independent blind visual reviewer, profile-layered-hip-midtone a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The tilted figure follows the source’s diagonal, with a wider fan of open hair loops."
+        },
+        "values": {
+          "score": 14,
+          "evidence": "The broad blue hip highlight is brighter and cooler than the source’s muted teal folds."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "The glove outline and sweeping hip crease have cleaner, more uniform edges than the source."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "The smooth hip gradient reads as glossy beside the source’s layered fabric shading."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The oversized serif masthead, red Japanese title, and volume badge establish the same hierarchy. The imprint feels lighter."
+        }
+      },
+      "quality": {
+        "score": 94,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Shrink and mute the blue hip highlight into two short, irregular fold planes beside the cuff."
+    },
+    {
+      "candidate": "profile-layered-hip-midtone-crops-and-plate.png",
+      "sha256": "e20ede2c5034e65c7521a4c0f750a602cbe3be421cdfc37e3d43d6e75f26f05d",
+      "origin": "generated-retouch",
+      "variant": "Profile Runner layered hip midtone, crops-and-plate",
+      "references": [
+        "ref-15"
+      ],
+      "reviewer": "independent blind visual reviewer, profile-layered-hip-midtone a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The shoulder, waist, and trailing hair carry the same diagonal, with more space between the hair locks."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The angular blue lift at the hip echoes the source’s value break at a stronger intensity."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The hard corner in the hip line reads as a garment seam. The source’s curved crease tapers into the fabric."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The angular highlight gives the fabric structure, though the large continuous surface still looks slick."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The masthead overlap and compact credit stack closely match the source’s hierarchy. The footer remains finer."
+        }
+      },
+      "quality": {
+        "score": 94,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Feather the lower edge of the angular hip highlight into the neighboring teal so it reads as a fold."
     }
   ],
   "crossChecks": [
@@ -59629,6 +59721,116 @@
         "type": 97
       },
       "note": "Widen the blue accent upward from the cuff into a faceted midtone across the upper hip, with a softer secondary plane toward the outer contour."
+    },
+    {
+      "candidate": "profile-hip-fold-edged-light.png",
+      "reference": "ref-15",
+      "group": "profile-layered-hip-midtone-a",
+      "scores": {
+        "style": 79,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Extend the small blue wedge into a subdued midtone plane that tapers across the hip."
+    },
+    {
+      "candidate": "profile-fold-pass-combined.png",
+      "reference": "ref-15",
+      "group": "profile-layered-hip-midtone-a",
+      "scores": {
+        "style": 81,
+        "quality": 95,
+        "type": 97
+      },
+      "note": "Break the continuous blue hip sheen into two low-contrast fold planes with short, uneven edges."
+    },
+    {
+      "candidate": "profile-hip-fold-edged-light.png",
+      "reference": "ref-15",
+      "group": "profile-layered-hip-midtone-b",
+      "scores": {
+        "style": 76,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Place a restrained, angular blue midtone immediately beside the cuff and split its upper edge with two short fabric creases."
+    },
+    {
+      "candidate": "profile-fold-pass-combined.png",
+      "reference": "ref-15",
+      "group": "profile-layered-hip-midtone-b",
+      "scores": {
+        "style": 80,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Give the cuff-adjacent highlight a smaller angular shoulder and break its upper edge with two short dark folds."
+    },
+    {
+      "candidate": "profile-layered-hip-midtone-crops.png",
+      "reference": "ref-15",
+      "group": "profile-layered-hip-midtone-b",
+      "scores": {
+        "style": 73,
+        "quality": 89,
+        "type": 97
+      },
+      "note": "Trim the blue area to the inner half of its current width and soften the dark lower arc into a tapered cloth crease."
+    },
+    {
+      "candidate": "profile-layered-hip-midtone-crops-and-plate.png",
+      "reference": "ref-15",
+      "group": "profile-layered-hip-midtone-b",
+      "scores": {
+        "style": 76,
+        "quality": 89,
+        "type": 97
+      },
+      "note": "Interrupt the straight diagonal boundary near its midpoint and let the upper end dissolve into two smaller stepped folds."
+    },
+    {
+      "candidate": "profile-layered-hip-midtone-crops.png",
+      "reference": "ref-15",
+      "group": "profile-layered-hip-midtone-c",
+      "scores": {
+        "style": 75,
+        "quality": 91,
+        "type": 98
+      },
+      "note": "Break the rounded hip highlight into two smaller angular teal folds and taper the dark crease beneath them."
+    },
+    {
+      "candidate": "profile-hip-fold-edged-light.png",
+      "reference": "ref-15",
+      "group": "profile-layered-hip-midtone-c",
+      "scores": {
+        "style": 78,
+        "quality": 93,
+        "type": 98
+      },
+      "note": "Add two restrained, angular teal midtone facets between the glove and hip crease."
+    },
+    {
+      "candidate": "profile-fold-pass-combined.png",
+      "reference": "ref-15",
+      "group": "profile-layered-hip-midtone-c",
+      "scores": {
+        "style": 80,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Give the short teal fold directly behind the cuff a sharper angular upper edge while preserving the current midtone balance."
+    },
+    {
+      "candidate": "profile-layered-hip-midtone-crops-and-plate.png",
+      "reference": "ref-15",
+      "group": "profile-layered-hip-midtone-c",
+      "scores": {
+        "style": 74,
+        "quality": 90,
+        "type": 98
+      },
+      "note": "Replace the long continuous edge beneath the blue hip plane with two short tapered crease marks."
     }
   ]
 }

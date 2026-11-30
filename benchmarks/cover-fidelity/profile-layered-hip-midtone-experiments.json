@@ -1,0 +1,58 @@
+{
+  "method": "Compare two edits to broaden the blue reflected folds at the hip. Both use the same selected cover and two matching cloth crops. One adds a full-size transparent guide for the two new paint planes. Each blind pack also includes the current cover and the smaller angled-fold edit.",
+  "origin": "generated-retouch",
+  "reference": "ref-15",
+  "anchor": "profile-fold-pass-combined.png",
+  "target": "profile-fold-pass-combined.png",
+  "sampling": "regions/profile-layered-hip-midtone.json",
+  "reviewRegions": "regions/profile-layered-hip-midtone.json",
+  "draft": "drafts/profile-layered-hip-midtone.json",
+  "matrix": "drafts/profile-layered-hip-midtone-matrix.json",
+  "archive": "profile-hip-fold-edged-light.png",
+  "archiveSha256": "78cf85f5ed6c88c9520d1b7cae62818aa24cd3b6a51a1f7d1c74a7219f4aebbc",
+  "board": {
+    "file": "profile-hip-fold-edged-light-board.png",
+    "recipe": "boards/profile-hip-fold-edged-light.json",
+    "sha256": "18bc6639f6b470d306a9af4f7dd59a3bf5b08229087e3c6f49d631f2fd9b2862"
+  },
+  "plate": {
+    "file": "profile-layered-hip-midtone-plate.png",
+    "recipe": "drafts/profile-layered-hip-midtone.json",
+    "fullSize": true,
+    "transparent": true,
+    "sha256": "c116ef4d25137df29336d4db400ea622fc4f2bbc811f108907bfd15c07bb973f"
+  },
+  "conditions": [
+    {
+      "candidate": "profile-layered-hip-midtone-crops.png",
+      "condition": "crops",
+      "attachments": [
+        "profile-fold-pass-combined.png",
+        "profile-hip-fold-edged-light-board.png"
+      ],
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRepaint the existing Profile Runner hip fold with two broad, visibly layered blue planes.\n\nChange only these elements:\n- Inside the existing dark hip panel beside the red cuff, repaint the broad upper diagonal fold as a visible medium slate-blue light plane larger than the cuff. Its shape begins where the cloth emerges from behind the cuff and reaches inward across the upper hip. Give its short upper edge two angled changes of direction and a firmer edge where one fold overlaps. Let the lower part roll softly into a separate, darker petrol-blue plane beneath it, with a thin tapered navy seam between the two planes near the glove. Fade the lower edge into the existing deep blue-green cloth. The upper blue shape remains wide at thumbnail size. Keep the outer hip shape, glove overlap, cuff, waist seam and rear sleeve unchanged.\n\nPreserve these elements:\n- Retain the full 477:824 portrait cover, exact original adult character, hair color and locks, face, pose, jacket sleeve and stripe, pink inset, cuffs, hands, book at the right trim, white paper, exact masthead, Japanese text, volume 4 and imprint.\n\nImage inputs in attachment order:\nImage 1 (target): This whole generated cover is the one image to retouch. Preserve all areas outside the single hip panel.\nImage 2 (finish): Use the left crop for its compact angular light that stops at a dark fold. The right crop shows how opaque blue and navy step into one another. Apply only that paint treatment to the existing hip contour and original folds of Image 1.\n\nComposition from back to front. Positions are approximate shares of the full canvas from its upper-left corner.\nsecondary-plane — left 41.4%, top 79%, width 13.4%, height 6.7%. Darker muted blue turn under the lit fold. Its outer edge dissolves into the surrounding deep cloth.\nbroad-lit-fold — left 33.5%, top 73.3%, width 18.1%, height 9.3%. Wide angled intermediate-blue cloth plane starting just behind the cuff and ending low in the darker fabric.\n\nKeep the image free of bright cyan streak, grain, changed silhouette, border, new lettering.",
+      "changes": {
+        "added": [],
+        "removed": [],
+        "replaced": []
+      }
+    },
+    {
+      "candidate": "profile-layered-hip-midtone-crops-and-plate.png",
+      "condition": "crops-and-plate",
+      "attachments": [
+        "profile-fold-pass-combined.png",
+        "profile-hip-fold-edged-light-board.png",
+        "profile-layered-hip-midtone-plate.png"
+      ],
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRepaint the existing Profile Runner hip fold with two broad, visibly layered blue planes.\n\nChange only these elements:\n- Inside the existing dark hip panel beside the red cuff, repaint the broad upper diagonal fold as a visible medium slate-blue light plane larger than the cuff. Its shape begins where the cloth emerges from behind the cuff and reaches inward across the upper hip. Give its short upper edge two angled changes of direction and a firmer edge where one fold overlaps. Let the lower part roll softly into a separate, darker petrol-blue plane beneath it, with a thin tapered navy seam between the two planes near the glove. Fade the lower edge into the existing deep blue-green cloth. The upper blue shape remains wide at thumbnail size. Keep the outer hip shape, glove overlap, cuff, waist seam and rear sleeve unchanged.\n\nPreserve these elements:\n- Retain the full 477:824 portrait cover, exact original adult character, hair color and locks, face, pose, jacket sleeve and stripe, pink inset, cuffs, hands, book at the right trim, white paper, exact masthead, Japanese text, volume 4 and imprint.\n\nImage inputs in attachment order:\nImage 1 (target): This whole generated cover is the one image to retouch. Preserve all areas outside the single hip panel.\nImage 2 (finish): Use the left crop for its compact angular light that stops at a dark fold. The right crop shows how opaque blue and navy step into one another. Apply only that paint treatment to the existing hip contour and original folds of Image 1.\nImage 3 (layout): This transparent two-shape map locates the broad blue light and its darker cloth return. Read it for their width, angle and overlap. Paint shaped cloth with a firm upper edge and a soft lower turn, using Image 2 for the surface finish and Image 1 as the artwork.\n\nComposition from back to front. Positions are approximate shares of the full canvas from its upper-left corner.\nsecondary-plane — left 41.4%, top 79%, width 13.4%, height 6.7%. Darker muted blue turn under the lit fold. Its outer edge dissolves into the surrounding deep cloth.\nbroad-lit-fold — left 33.5%, top 73.3%, width 18.1%, height 9.3%. Wide angled intermediate-blue cloth plane starting just behind the cuff and ending low in the darker fabric.\n\nKeep the image free of bright cyan streak, grain, changed silhouette, border, new lettering.",
+      "changes": {
+        "added": [
+          "planes"
+        ],
+        "removed": [],
+        "replaced": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,659 @@
+{
+  "reference": "ref-15",
+  "sourceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+  "anchor": "profile-fold-pass-combined.png",
+  "anchorSha256": "4e5a0a8ae0e54dbeb608a012bd3e5802abc956895d172db3022112d6f0c83e13",
+  "anchorFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1648
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.0607,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "target": "profile-fold-pass-combined.png",
+  "targetSha256": "4e5a0a8ae0e54dbeb608a012bd3e5802abc956895d172db3022112d6f0c83e13",
+  "archive": "profile-hip-fold-edged-light.png",
+  "archiveFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1649
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.1213,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "archiveSha256": "78cf85f5ed6c88c9520d1b7cae62818aa24cd3b6a51a1f7d1c74a7219f4aebbc",
+  "sampling": "regions/profile-layered-hip-midtone.json",
+  "anchorPaint": [
+    {
+      "label": "Broad reflected light behind the cuff",
+      "metrics": {
+        "p50": {
+          "render": 0.1647,
+          "source": 0.1882
+        },
+        "p90": {
+          "render": 0.2314,
+          "source": 0.3255
+        },
+        "meanLuma": {
+          "render": 0.1717,
+          "source": 0.2272
+        },
+        "brightShare": {
+          "render": 0.0001,
+          "source": 0.0142
+        },
+        "nearWhiteShare": {
+          "render": 0,
+          "source": 0.0079
+        },
+        "meanSaturation": {
+          "render": 0.8982,
+          "source": 0.7418
+        },
+        "meanBlueMinusRed": {
+          "render": 0.2391,
+          "source": 0.2165
+        },
+        "strongEdgeShare": {
+          "render": 0.0012,
+          "source": 0.0034
+        },
+        "quietEdgeShare": {
+          "render": 0.9893,
+          "source": 0.9755
+        }
+      }
+    },
+    {
+      "label": "Hip contour and existing glove overlap",
+      "metrics": {
+        "p50": {
+          "render": 0.1922,
+          "source": 0.2157
+        },
+        "p90": {
+          "render": 0.9922,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.3873,
+          "source": 0.3844
+        },
+        "brightShare": {
+          "render": 0.2343,
+          "source": 0.1992
+        },
+        "nearWhiteShare": {
+          "render": 0.1355,
+          "source": 0.1269
+        },
+        "meanSaturation": {
+          "render": 0.6387,
+          "source": 0.5782
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1622,
+          "source": 0.1752
+        },
+        "strongEdgeShare": {
+          "render": 0.0187,
+          "source": 0.0142
+        },
+        "quietEdgeShare": {
+          "render": 0.9358,
+          "source": 0.9334
+        }
+      }
+    },
+    {
+      "label": "Face and masthead in context",
+      "metrics": {
+        "p50": {
+          "render": 0.5216,
+          "source": 0.4863
+        },
+        "p90": {
+          "render": 0.9922,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.5076,
+          "source": 0.5042
+        },
+        "brightShare": {
+          "render": 0.3278,
+          "source": 0.3084
+        },
+        "nearWhiteShare": {
+          "render": 0.2025,
+          "source": 0.1679
+        },
+        "meanSaturation": {
+          "render": 0.2561,
+          "source": 0.2497
+        },
+        "meanBlueMinusRed": {
+          "render": 0.0037,
+          "source": -0.0139
+        },
+        "strongEdgeShare": {
+          "render": 0.085,
+          "source": 0.0779
+        },
+        "quietEdgeShare": {
+          "render": 0.7747,
+          "source": 0.7727
+        }
+      }
+    }
+  ],
+  "targetPaint": [
+    {
+      "label": "Broad reflected light behind the cuff",
+      "metrics": {
+        "p50": {
+          "render": 0.1647,
+          "source": 0.1882
+        },
+        "p90": {
+          "render": 0.2314,
+          "source": 0.3255
+        },
+        "meanLuma": {
+          "render": 0.1717,
+          "source": 0.2272
+        },
+        "brightShare": {
+          "render": 0.0001,
+          "source": 0.0142
+        },
+        "nearWhiteShare": {
+          "render": 0,
+          "source": 0.0079
+        },
+        "meanSaturation": {
+          "render": 0.8982,
+          "source": 0.7418
+        },
+        "meanBlueMinusRed": {
+          "render": 0.2391,
+          "source": 0.2165
+        },
+        "strongEdgeShare": {
+          "render": 0.0012,
+          "source": 0.0034
+        },
+        "quietEdgeShare": {
+          "render": 0.9893,
+          "source": 0.9755
+        }
+      }
+    },
+    {
+      "label": "Hip contour and existing glove overlap",
+      "metrics": {
+        "p50": {
+          "render": 0.1922,
+          "source": 0.2157
+        },
+        "p90": {
+          "render": 0.9922,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.3873,
+          "source": 0.3844
+        },
+        "brightShare": {
+          "render": 0.2343,
+          "source": 0.1992
+        },
+        "nearWhiteShare": {
+          "render": 0.1355,
+          "source": 0.1269
+        },
+        "meanSaturation": {
+          "render": 0.6387,
+          "source": 0.5782
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1622,
+          "source": 0.1752
+        },
+        "strongEdgeShare": {
+          "render": 0.0187,
+          "source": 0.0142
+        },
+        "quietEdgeShare": {
+          "render": 0.9358,
+          "source": 0.9334
+        }
+      }
+    },
+    {
+      "label": "Face and masthead in context",
+      "metrics": {
+        "p50": {
+          "render": 0.5216,
+          "source": 0.4863
+        },
+        "p90": {
+          "render": 0.9922,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.5076,
+          "source": 0.5042
+        },
+        "brightShare": {
+          "render": 0.3278,
+          "source": 0.3084
+        },
+        "nearWhiteShare": {
+          "render": 0.2025,
+          "source": 0.1679
+        },
+        "meanSaturation": {
+          "render": 0.2561,
+          "source": 0.2497
+        },
+        "meanBlueMinusRed": {
+          "render": 0.0037,
+          "source": -0.0139
+        },
+        "strongEdgeShare": {
+          "render": 0.085,
+          "source": 0.0779
+        },
+        "quietEdgeShare": {
+          "render": 0.7747,
+          "source": 0.7727
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "profile-layered-hip-midtone-crops.png",
+      "condition": "crops",
+      "sha256": "4a6a90602509aa00a78e1d903193b8541b99d2dfb8393e904bf9f80e664a64b8",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0606,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Broad reflected light behind the cuff",
+          "metrics": {
+            "p50": {
+              "render": 0.2039,
+              "source": 0.1882
+            },
+            "p90": {
+              "render": 0.3804,
+              "source": 0.3255
+            },
+            "meanLuma": {
+              "render": 0.241,
+              "source": 0.2272
+            },
+            "brightShare": {
+              "render": 0.0002,
+              "source": 0.0142
+            },
+            "nearWhiteShare": {
+              "render": 0,
+              "source": 0.0079
+            },
+            "meanSaturation": {
+              "render": 0.7728,
+              "source": 0.7418
+            },
+            "meanBlueMinusRed": {
+              "render": 0.2695,
+              "source": 0.2165
+            },
+            "strongEdgeShare": {
+              "render": 0.0014,
+              "source": 0.0034
+            },
+            "quietEdgeShare": {
+              "render": 0.9821,
+              "source": 0.9755
+            }
+          }
+        },
+        {
+          "label": "Hip contour and existing glove overlap",
+          "metrics": {
+            "p50": {
+              "render": 0.2314,
+              "source": 0.2157
+            },
+            "p90": {
+              "render": 0.9922,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.4195,
+              "source": 0.3844
+            },
+            "brightShare": {
+              "render": 0.2441,
+              "source": 0.1992
+            },
+            "nearWhiteShare": {
+              "render": 0.1415,
+              "source": 0.1269
+            },
+            "meanSaturation": {
+              "render": 0.5918,
+              "source": 0.5782
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1788,
+              "source": 0.1752
+            },
+            "strongEdgeShare": {
+              "render": 0.0192,
+              "source": 0.0142
+            },
+            "quietEdgeShare": {
+              "render": 0.9341,
+              "source": 0.9334
+            }
+          }
+        },
+        {
+          "label": "Face and masthead in context",
+          "metrics": {
+            "p50": {
+              "render": 0.5451,
+              "source": 0.4863
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.519,
+              "source": 0.5042
+            },
+            "brightShare": {
+              "render": 0.3411,
+              "source": 0.3084
+            },
+            "nearWhiteShare": {
+              "render": 0.2044,
+              "source": 0.1679
+            },
+            "meanSaturation": {
+              "render": 0.2583,
+              "source": 0.2497
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0073,
+              "source": -0.0139
+            },
+            "strongEdgeShare": {
+              "render": 0.0851,
+              "source": 0.0779
+            },
+            "quietEdgeShare": {
+              "render": 0.7696,
+              "source": 0.7727
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.285,
+          0.693,
+          0.3,
+          0.196
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 14112,
+          "meanChannelDelta": 0.072,
+          "changedShare": 0.3622
+        },
+        "protected": {
+          "pixels": 222688,
+          "meanChannelDelta": 0.0177,
+          "changedShare": 0.041
+        }
+      }
+    },
+    {
+      "candidate": "profile-layered-hip-midtone-crops-and-plate.png",
+      "condition": "crops-and-plate",
+      "sha256": "e20ede2c5034e65c7521a4c0f750a602cbe3be421cdfc37e3d43d6e75f26f05d",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Broad reflected light behind the cuff",
+          "metrics": {
+            "p50": {
+              "render": 0.1843,
+              "source": 0.1882
+            },
+            "p90": {
+              "render": 0.4039,
+              "source": 0.3255
+            },
+            "meanLuma": {
+              "render": 0.2197,
+              "source": 0.2272
+            },
+            "brightShare": {
+              "render": 0.0001,
+              "source": 0.0142
+            },
+            "nearWhiteShare": {
+              "render": 0,
+              "source": 0.0079
+            },
+            "meanSaturation": {
+              "render": 0.8251,
+              "source": 0.7418
+            },
+            "meanBlueMinusRed": {
+              "render": 0.2609,
+              "source": 0.2165
+            },
+            "strongEdgeShare": {
+              "render": 0.0017,
+              "source": 0.0034
+            },
+            "quietEdgeShare": {
+              "render": 0.9811,
+              "source": 0.9755
+            }
+          }
+        },
+        {
+          "label": "Hip contour and existing glove overlap",
+          "metrics": {
+            "p50": {
+              "render": 0.2,
+              "source": 0.2157
+            },
+            "p90": {
+              "render": 0.9922,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.4057,
+              "source": 0.3844
+            },
+            "brightShare": {
+              "render": 0.2366,
+              "source": 0.1992
+            },
+            "nearWhiteShare": {
+              "render": 0.1368,
+              "source": 0.1269
+            },
+            "meanSaturation": {
+              "render": 0.6154,
+              "source": 0.5782
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1704,
+              "source": 0.1752
+            },
+            "strongEdgeShare": {
+              "render": 0.0199,
+              "source": 0.0142
+            },
+            "quietEdgeShare": {
+              "render": 0.9319,
+              "source": 0.9334
+            }
+          }
+        },
+        {
+          "label": "Face and masthead in context",
+          "metrics": {
+            "p50": {
+              "render": 0.5333,
+              "source": 0.4863
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.5133,
+              "source": 0.5042
+            },
+            "brightShare": {
+              "render": 0.3334,
+              "source": 0.3084
+            },
+            "nearWhiteShare": {
+              "render": 0.2044,
+              "source": 0.1679
+            },
+            "meanSaturation": {
+              "render": 0.2556,
+              "source": 0.2497
+            },
+            "meanBlueMinusRed": {
+              "render": 0.004,
+              "source": -0.0139
+            },
+            "strongEdgeShare": {
+              "render": 0.0859,
+              "source": 0.0779
+            },
+            "quietEdgeShare": {
+              "render": 0.7713,
+              "source": 0.7727
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.285,
+          0.693,
+          0.3,
+          0.196
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 14112,
+          "meanChannelDelta": 0.0561,
+          "changedShare": 0.2873
+        },
+        "protected": {
+          "pixels": 222688,
+          "meanChannelDelta": 0.0147,
+          "changedShare": 0.0416
+        }
+      }
+    }
+  ]
+}
