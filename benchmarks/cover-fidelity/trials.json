@@ -36450,6 +36450,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Repaint the underside of the raised glove with a saturated cyan band around the wrist and thumb, blending it into the pink-white top plane."
+    },
+    {
+      "candidate": "epee-lower-face-ink-words.png",
+      "sha256": "254dca8a1ddc958306052cc2202728927bd832b1ab93a4a5f5f55ac5e18d29d6",
+      "origin": "generated-retouch",
+      "variant": "Épée lower face and eyelid ink, words",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "The raised arm and blade frame the face, but the larger head and rear hair fan fill more of the cover."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Deep violet shadows and vivid cyan steel match the palette, while the cheek lacks the reference’s warm yellow rim."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "The upper lids sit lower over the irises, creating a narrower gaze, and the black lash lines are heavier."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "Faceted hair highlights carry over, while tiny gold reflections and smooth chain gradients make the hardware glossier."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The giant serif title, stacked credits, and footer retain the hierarchy, while the darker red badge shifts the brightest accent."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 99,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Open the eyes vertically by lowering the lower lids, especially on the image-left eye, while keeping the angled upper lids."
+    },
+    {
+      "candidate": "epee-lower-face-ink-with-board.png",
+      "sha256": "0ff2ce9935c6ddcd067a4f20ee60dd72e43580460332689e1aab879a7f5d77bd",
+      "origin": "generated-retouch",
+      "variant": "Épée lower face and eyelid ink, with-board",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "The arm, blade, and chain preserve the foreground and background overlap, while the wider hair fan leaves less white near the lower right."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "Pink and cyan carry the lighting, with much less yellow along the cheek and fingers and a brighter blue rear hair mass."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "The upturned outer corners and compact smirk come closest to the reference, though the lashes are bolder and more continuous."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "Broad brush planes shape the sleeve, but the sword guard and chain have more small, evenly spaced reflections."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The Japanese title and black serif backdrop keep their scale and placement, with a darker volume badge and a slightly heavier footer."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 99,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Add a narrow lemon-yellow rim along the lit cheek, adjacent inner hair, and upper fingertips."
     }
   ],
   "crossChecks": [
@@ -55173,6 +55265,83 @@
         "type": 98
       },
       "note": "Shorten the chin-to-eye distance and move the mouth up with the chin to bring the face proportions closer to the reference."
+    },
+    {
+      "candidate": "epee-blade-reflection-flow-blade-and-glove.png",
+      "reference": "ref-03",
+      "group": "a",
+      "scores": {
+        "style": 83,
+        "quality": 91,
+        "type": 99
+      },
+      "note": "Sharpen the outer lid corners and flatten the lowest part of each lower lid to reduce the rounded gaze."
+    },
+    {
+      "candidate": "epee-lower-face-ink-words.png",
+      "reference": "ref-03",
+      "group": "b",
+      "scores": {
+        "style": 81,
+        "quality": 93,
+        "type": 98
+      },
+      "note": "Open the eyes slightly and steepen the upper-lid angles toward the center."
+    },
+    {
+      "candidate": "epee-blade-reflection-flow-blade-and-glove.png",
+      "reference": "ref-03",
+      "group": "b",
+      "scores": {
+        "style": 84,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Paint the sword guard as a simpler gold disk with broader highlight shapes."
+    },
+    {
+      "candidate": "epee-lower-face-ink-with-board.png",
+      "reference": "ref-03",
+      "group": "b",
+      "scores": {
+        "style": 83,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Broaden the reflections on the gold buttons and reduce the narrow white edge glints."
+    },
+    {
+      "candidate": "epee-lower-face-ink-words.png",
+      "reference": "ref-03",
+      "group": "c",
+      "scores": {
+        "style": 80,
+        "quality": 88,
+        "type": 99
+      },
+      "note": "Open both eye apertures by lowering the lower contours and replace the continuous lower lash line with sparse dark marks."
+    },
+    {
+      "candidate": "epee-lower-face-ink-with-board.png",
+      "reference": "ref-03",
+      "group": "c",
+      "scores": {
+        "style": 82,
+        "quality": 90,
+        "type": 99
+      },
+      "note": "Paint the raised glove with a single broad cyan underside and a clean white upper plane, reducing the small pink facets."
+    },
+    {
+      "candidate": "epee-blade-reflection-flow-blade-and-glove.png",
+      "reference": "ref-03",
+      "group": "c",
+      "scores": {
+        "style": 83,
+        "quality": 89,
+        "type": 99
+      },
+      "note": "Simplify the sword guard into a broad warm-gold top plane and a dark olive underside, reserving the brightest accents for the rim."
     }
   ]
 }

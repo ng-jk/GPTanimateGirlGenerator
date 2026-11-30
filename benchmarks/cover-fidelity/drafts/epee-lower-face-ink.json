@@ -1,0 +1,46 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Make the original character’s confident expression more compact and sharpen the ink at the upper lids.",
+  "focal": "Their raised pink-red eyes and small crooked smile, held in the existing silhouette.",
+  "decisions": {
+    "moment": "A confident, watchful look with two tapered eyelids and a small asymmetrical smile.",
+    "values": "Preserve the white field and comparable shape hierarchy.",
+    "light": "Waxing and waning light along a single cyan blade reflection with indigo at the bevel.",
+    "space": "Keep the established trim, exact type and protected silhouettes.",
+    "color": "Cream-rose over pink with a limited lavender-blue underside.",
+    "material": "Blue steel with distinct faces, cool rounded chain with clear inner rims, and ochre-gold fittings with short irregular pale highlights.",
+    "finish": "Weighted plum-black upper eyelids, fine lower ink, compact angular jaw and restrained rose shadows."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/epee-blade-reflection-flow-blade-and-glove.png",
+      "use": "Only edit this original generated cover. Its original character identity, hair, pose and lettering govern the result."
+    },
+    {
+      "id": "ink",
+      "role": "finish",
+      "file": "../reference-inputs/epee-lower-face-ink-board.png",
+      "use": "The crops show wedge-like upper ink, a compact jaw outline and economical mouth line. Use those drawing traits on the existing original face. Keep its color, gaze direction and identity."
+    }
+  ],
+  "change": [
+    "Shorten only the lower face slightly, moving the chin and smile upward by about one percent of the page height at most. Keep the cheekbones, nose, ears, gaze and forehead at their existing positions. Bring each lower jaw line into one short tapered angular turn, and retain a small pointed chin. Keep the neck naturally attached inside the original collar. Draw the same quiet, asymmetric smirk as one slim curved plum line, with a small warm rose plane below and very restrained pale light near one corner.",
+    "Draw a cleaner tapered wedge on each upper eyelid, with a firm dark outer tip and a quick taper toward the nose. Keep the same eye centers and outer corners. Reduce the vertical opening and visible height of the crimson irises a little. Keep one large pale pink reflection and one small warm accent per iris. Leave only a few small separated marks along the lower rim. Preserve the original warm pink paint and gentle plum shadow on the nose and cheeks."
+  ],
+  "preserve": [
+    "Keep the exact full 477:824 portrait crop, complete original upper arm and glove, cyan blade reflection and guard, chains and their painted finish, every existing hair lock, neck collar and jewels, costume and silhouette, masthead and printed copy, badge, imprint and white ground. Keep the same adult character and confident expression. Restrict changes to the face. Return the full cover."
+  ],
+  "exclude": [
+    "large visible teeth",
+    "new hair",
+    "face tilt",
+    "new lettering",
+    "border"
+  ]
+}

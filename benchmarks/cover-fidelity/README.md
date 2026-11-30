@@ -1079,6 +1079,12 @@ Both edits started from the cross-cover metal repaint. They used the same two li
 
 The combined version kept the 954 × 1648 canvas and changed 2.83% of sampled pixels outside the two shared windows. The blade-only version measured 1.36% outside those windows. Reviewers described a broader painted reflection and a cooler glove. They also saw a longer lower face and rounder upper eyelids than in the reference. The combined version enters the selection at its lowest score of 84. The outgoing cover's archived 87 came from an earlier review, so the recorded ten-cover average moves from 82.1 to 81.8 despite the direct wins. Zero covers reach 100. The ledger holds 792 renders and 1,501 blind rechecks. [Frame, paint and drift measurements](epee-blade-reflection-flow-measurements.json) · [Updated selection](reviews.json)
 
+## Tightening Épée's jaw and eyelid ink
+
+Both edits shortened the lower face, simplified the smile and tapered the upper eyelids. The second attached source crops. The crop-assisted edit scored 84, 83 and 82 for style and 92, 94 and 90 for finish. The words-only edit scored 82, 81 and 80 for style, with one finish score of 88. The selected cover scored 83, 84 and 83 for style in the same groups. Reviewers saw a more compact smirk with the crops. They also saw heavier lids, narrower eyes and less warm reflected light around the face. [Exact prompts and crop recipe](epee-lower-face-ink-experiments.json) · [Blind comparisons](epee-lower-face-ink-paired.json)
+
+The crop-assisted edit changed 1.41% of sampled pixels outside the face window, compared with 13.33% for words alone. Both stayed within 0.13% of the source aspect ratio. The crop-assisted face won one of three comparisons against the selection. The ten-cover average is 81.8, with zero at 100. The ledger holds 794 renders and 1,508 blind rechecks. [Frame, paint and drift measurements](epee-lower-face-ink-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

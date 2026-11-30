@@ -1,0 +1,535 @@
+{
+  "anchor": "epee-blade-reflection-flow-blade-and-glove.png",
+  "references": [
+    "ref-03"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, a",
+    "independent blind visual reviewer, b",
+    "independent blind visual reviewer, c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "epee-lower-face-ink-words.png",
+      "reviewed": 3,
+      "wins": 0,
+      "ties": 0,
+      "losses": 3,
+      "style": {
+        "minimum": 80,
+        "median": 81,
+        "maximum": 82
+      },
+      "pairedStyleDifference": {
+        "minimum": -3,
+        "median": -3,
+        "maximum": -1
+      },
+      "quality": {
+        "minimum": 88,
+        "median": 90,
+        "maximum": 93
+      },
+      "type": {
+        "minimum": 98,
+        "median": 99,
+        "maximum": 99
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, a",
+          "anchorStyle": 83,
+          "style": 82,
+          "quality": 90,
+          "type": 99
+        },
+        {
+          "reviewer": "independent blind visual reviewer, b",
+          "anchorStyle": 84,
+          "style": 81,
+          "quality": 93,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, c",
+          "anchorStyle": 83,
+          "style": 80,
+          "quality": 88,
+          "type": 99
+        }
+      ]
+    },
+    {
+      "candidate": "epee-lower-face-ink-with-board.png",
+      "reviewed": 3,
+      "wins": 1,
+      "ties": 0,
+      "losses": 2,
+      "style": {
+        "minimum": 82,
+        "median": 83,
+        "maximum": 84
+      },
+      "pairedStyleDifference": {
+        "minimum": -1,
+        "median": -1,
+        "maximum": 1
+      },
+      "quality": {
+        "minimum": 90,
+        "median": 92,
+        "maximum": 94
+      },
+      "type": {
+        "minimum": 98,
+        "median": 99,
+        "maximum": 99
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, a",
+          "anchorStyle": 83,
+          "style": 84,
+          "quality": 92,
+          "type": 99
+        },
+        {
+          "reviewer": "independent blind visual reviewer, b",
+          "anchorStyle": 84,
+          "style": 83,
+          "quality": 94,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, c",
+          "anchorStyle": 83,
+          "style": 82,
+          "quality": 90,
+          "type": 99
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "a": [
+      {
+        "candidate": "epee-lower-face-ink-words.png",
+        "sha256": "254dca8a1ddc958306052cc2202728927bd832b1ab93a4a5f5f55ac5e18d29d6",
+        "origin": "generated-retouch",
+        "variant": "Épée lower face and eyelid ink, words",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised arm and blade frame the face, but the larger head and rear hair fan fill more of the cover."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Deep violet shadows and vivid cyan steel match the palette, while the cheek lacks the reference’s warm yellow rim."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The upper lids sit lower over the irises, creating a narrower gaze, and the black lash lines are heavier."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Faceted hair highlights carry over, while tiny gold reflections and smooth chain gradients make the hardware glossier."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The giant serif title, stacked credits, and footer retain the hierarchy, while the darker red badge shifts the brightest accent."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 99,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Open the eyes vertically by lowering the lower lids, especially on the image-left eye, while keeping the angled upper lids."
+      },
+      {
+        "candidate": "epee-lower-face-ink-with-board.png",
+        "sha256": "0ff2ce9935c6ddcd067a4f20ee60dd72e43580460332689e1aab879a7f5d77bd",
+        "origin": "generated-retouch",
+        "variant": "Épée lower face and eyelid ink, with-board",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The arm, blade, and chain preserve the foreground and background overlap, while the wider hair fan leaves less white near the lower right."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Pink and cyan carry the lighting, with much less yellow along the cheek and fingers and a brighter blue rear hair mass."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The upturned outer corners and compact smirk come closest to the reference, though the lashes are bolder and more continuous."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Broad brush planes shape the sleeve, but the sword guard and chain have more small, evenly spaced reflections."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The Japanese title and black serif backdrop keep their scale and placement, with a darker volume badge and a slightly heavier footer."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 99,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add a narrow lemon-yellow rim along the lit cheek, adjacent inner hair, and upper fingertips."
+      },
+      {
+        "candidate": "epee-blade-reflection-flow-blade-and-glove.png",
+        "sha256": "f43d35e0dd705381ba0331bc85769d1e09c40c96b9bd3f4944be96258a1afc30",
+        "origin": "generated-retouch",
+        "variant": "Épée blade reflection flow, blade-and-glove",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The silhouette keeps the arm-over-head arch and strong vertical blade, while the enlarged knee and hair fill more of the bottom edge."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Indigo shadows and pink hair highlights are close, but the face is brighter and warmer pink across the cheeks."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The irises are more exposed and the lower lids rounder, with a longer chin and a very fine mouth line."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "the angular pink patches in the fringe echo the reference, while the guard and chain read as more polished metal."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The edge-cropped serif lettering, right-aligned credits, and lower-right imprint work together, though the badge is deeper red."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 99,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Sharpen the outer lid corners and flatten the lowest part of each lower lid to reduce the rounded gaze."
+      }
+    ],
+    "b": [
+      {
+        "candidate": "epee-lower-face-ink-words.png",
+        "sha256": "254dca8a1ddc958306052cc2202728927bd832b1ab93a4a5f5f55ac5e18d29d6",
+        "origin": "generated-retouch",
+        "variant": "Épée lower face and eyelid ink, words",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised arm and blade frame the face, with clear white space for the credits."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Indigo shadows and pink highlights match the palette, while the face and inner hair carry less yellow reflected light."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The narrow eye openings and long black upper lashes give the gaze a flatter angle than the source."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The glove folds read clearly, while the jeweled guard and bright beveled buttons add finer ornament than the source."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif title and right-side credit stack establish a similar hierarchy, with more letterforms fully visible."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Open the eyes slightly and steepen the upper-lid angles toward the center."
+      },
+      {
+        "candidate": "epee-blade-reflection-flow-blade-and-glove.png",
+        "sha256": "f43d35e0dd705381ba0331bc85769d1e09c40c96b9bd3f4944be96258a1afc30",
+        "origin": "generated-retouch",
+        "variant": "Épée blade reflection flow, blade-and-glove",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The bent arm, upright sword, and crossing chain preserve the frame around the face, while the blue hair fills more of the lower right."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The violet and cyan shadows are close, with a pale jaw highlight where the source has a warmer yellow edge."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The fuller eye openings and small curved smile are close to the source, while the upper lash strokes extend farther outward."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The polished gold guard, bright rim glints, and small central jewel give the metal a more ornate finish."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The red Japanese title, stacked credits, and round volume mark sit in comparable positions, with more space around the credits."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Paint the sword guard as a simpler gold disk with broader highlight shapes."
+      },
+      {
+        "candidate": "epee-lower-face-ink-with-board.png",
+        "sha256": "0ff2ce9935c6ddcd067a4f20ee60dd72e43580460332689e1aab879a7f5d77bd",
+        "origin": "generated-retouch",
+        "variant": "Épée lower face and eyelid ink, with-board",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The arm, blade, and chains create a similar overlap, while the front lock of hair sweeps farther across the knee."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Deep blue-violet fabric and pink hair establish a close palette, with a stronger pink flush across the cheek and lower eyelids."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The angled gaze and small asymmetric smile are close, while solid black upper lashes make the eyes read heavier."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The hair catches broad pink highlights, while the gold fittings carry narrower, sharper reflections than the source."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The cropped black serif title and white-on-red volume number read clearly, while the longer lower imprint occupies more width."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Broaden the reflections on the gold buttons and reduce the narrow white edge glints."
+      }
+    ],
+    "c": [
+      {
+        "candidate": "epee-lower-face-ink-words.png",
+        "sha256": "254dca8a1ddc958306052cc2202728927bd832b1ab93a4a5f5f55ac5e18d29d6",
+        "origin": "generated-retouch",
+        "variant": "Épée lower face and eyelid ink, words",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised arm and vertical blade frame the face and leave a clear column for the credits. The hand and sword guard sit lower than in the reference."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The navy, pink, and cyan palette is close, with paler gloves and less yellow rim light around the face."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The low upper lids pinch the eyes into narrow slits, and the lower lashes form a continuous pink line where the reference uses sparse marks."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The wrapped grip and glossy guard carry finer detail than the reference’s broader painted reflections."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif wordmark, red Japanese title, stacked credits, and round volume badge preserve the reference’s hierarchy."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 99,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Open both eye apertures by lowering the lower contours and replace the continuous lower lash line with sparse dark marks."
+      },
+      {
+        "candidate": "epee-lower-face-ink-with-board.png",
+        "sha256": "0ff2ce9935c6ddcd067a4f20ee60dd72e43580460332689e1aab879a7f5d77bd",
+        "origin": "generated-retouch",
+        "variant": "Épée lower face and eyelid ink, with-board",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The diagonal sleeve, central face, and upright sword preserve the spatial hierarchy. The larger guard presses farther into the white space above the credits."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Deep violet shadows and a bright cyan blade carry the palette, while the cheek and glove midtones shift toward warm pink."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The slanted gaze and small smirk read close to the reference. The upper lashes are heavier, and the lower lash row is denser."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The glove uses several small pink modeling patches where the reference gives the cuff and palm two broad, clean value masses."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The partially occluded serif title and two-tier credit stack closely match the reference’s placement and scale."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 99,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Paint the raised glove with a single broad cyan underside and a clean white upper plane, reducing the small pink facets."
+      },
+      {
+        "candidate": "epee-blade-reflection-flow-blade-and-glove.png",
+        "sha256": "f43d35e0dd705381ba0331bc85769d1e09c40c96b9bd3f4944be96258a1afc30",
+        "origin": "generated-retouch",
+        "variant": "Épée blade reflection flow, blade-and-glove",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The sleeve and blade still bracket the face, with the chain receding behind the figure and clear white space around the badge."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The cream-pink hair highlights and indigo shadows are close. The reference has a stronger yellow-green edge along the jaw and inner hair."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The more open eye shapes approach the reference’s proportions, while the enlarged catchlights and pointed lower lashes make the gaze glossier."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The sword guard’s bright pinpoints and hard orange facets make it more mirrorlike than the reference’s broad gold and olive reflections."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The dominant black serif, compact Japanese credits, colored volume badge, and bottom imprint give a convincing printed cover hierarchy."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 99,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Simplify the sword guard into a broad warm-gold top plane and a dark olive underside, reserving the brightest accents for the rim."
+      }
+    ]
+  }
+}
