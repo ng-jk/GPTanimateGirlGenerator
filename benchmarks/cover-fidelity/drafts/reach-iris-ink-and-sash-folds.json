@@ -1,0 +1,26 @@
+{
+  "mode": "edit",
+  "canvas": { "width": 954, "height": 1648 },
+  "brief": "Quiet the bright marks in the red irises on the existing Reaching Cartographer cover while preserving its painted drawing.",
+  "focal": "The existing forward hand and alert tilted face, with dark lashes and a few discrete eye catches.",
+  "decisions": {
+    "moment": "Hold the forward reach, raised rear wrist and existing expression.",
+    "values": "Cluster light inside the irises and keep the dark upper lash junction visible.",
+    "light": "Give each eye a small uneven white catchlight with a separate dimmer white pin, and keep the red from glowing outside the lash line.",
+    "space": "Hold every limb, texture group and eye contour within the existing printed cover.",
+    "color": "Muted wine red along the upper iris, clear rose-red in its middle and a narrow warm pink lower turn.",
+    "material": "A softly shaded painted iris, a few irregular ink strokes, and soft value turns around a few sharply drawn joints.",
+    "finish": "Preserve the original poster-scale masthead, credit hierarchy, badge, paper and trim."
+  },
+  "references": [
+    { "id": "target", "role": "target", "file": "../reference-inputs/reach-teal-sash-midtones.png", "use": "Edit this whole generated manga cover. Keep the face placement, eye perspective and all parts not named in the change." },
+    { "id": "eye-paint", "role": "finish", "file": "../reference-inputs/reach-iris-ink-and-sash-folds-eye.png", "use": "Use the source for the relative scale of black ink, pink iris paint and compact white catchlights only. Keep the form, perspective and expression of the original face in Image 1." }
+  ],
+  "change": [
+    "Inside the two existing eye openings, keep the same iris diameter, gaze, lid geometry and expression. Remove the thin white polygon and multiple pale ticks ringing each pupil. Hold the deep cherry iris and paint it in three joined turns, burgundy in the upper part under the lash, clear rose in the middle and a short desaturated pink lower crescent. Continue the dark upper lash into the existing tapered corners and reduce the bright coral sheen that interrupts it. Place two separated uneven catches inside the iris, one short irregular ivory spot near the pupil edge and a smaller pale point above or to the side. Let individual thin lash tips, a soft warm lower edge and a little iris texture survive. Keep the white of the eye smooth and softly shaded in the original direction. Preserve the nose, face contours, hair, skin, hands, cuffs and printed cover."
+  ],
+  "preserve": [
+    "Return the whole existing 477:824 page. Keep the exact original pose, facial features, proportions, major outlines, every trim contact, title lettering, volume badge, creator credits and imprint. Keep the existing turquoise sash silhouette, hue and knot placement."
+  ],
+  "exclude": ["new words or badge", "white geometric iris rings", "flat vector eyes", "bigger pupils", "new highlights on the face", "long new textile lines"]
+}

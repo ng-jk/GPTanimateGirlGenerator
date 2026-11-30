@@ -1,0 +1,27 @@
+{
+  "mode": "edit",
+  "canvas": { "width": 954, "height": 1648 },
+  "brief": "Restore the angled white paper opening under the reaching hand and give the imprint a clean printed edge.",
+  "focal": "The strong foreground hand projects off the page, with a blue garment diagonal narrowing away from the left edge in its wake.",
+  "decisions": {
+    "moment": "Hold the original reach, tilt, and weight of the cobalt skirt.",
+    "values": "A continuous white paper wedge separates the lower skirt from the outer left trim.",
+    "light": "The new blue garment edge catches a small muted cool reflection adjacent to the paper.",
+    "space": "Set the blue edge under the hand and angle it down to reach the bottom at one-eighth of the page width from the left.",
+    "color": "Clean editorial white paper, cobalt cloth, a light slate-blue rim, and existing neutral ink.",
+    "material": "The edge has a tapered ink contour and a quiet painted turn on the fabric.",
+    "finish": "Hold the imprint and all other printing, remove only the soft airbrushed strip behind the imprint."
+  },
+  "references": [
+    { "id": "target", "role": "target", "file": "../reference-inputs/reach-iris-ink-and-sash-folds-iris.png", "use": "Use this complete original generated cover. Keep the same head, hands, chain, sash, cobalt outfit, and page lettering. Work only on the lower-left opening." },
+    { "id": "paper-space", "role": "finish", "file": "../reference-inputs/reach-lower-left-paper-wedge-finish.png", "use": "Read the white paper against the blue diagonal under the hand. Use the depth and size of this untouched white region as a qualitative guide. Preserve Image 1's original chain and garment design." }
+  ],
+  "change": [
+    "Below the existing left chain and reaching hand, pull only the lower-left edge of the blue skirt inward. Start the new contour at the current edge just below the thumb. Continue it as a long strong diagonal downhill toward the lower-left, touching the BOTTOM edge about one-eighth of the page width from the left. Leave the LEFT edge entirely clean white below the old chain. Make the white field run uninterrupted from the outer edge up to the new diagonal contour. Keep the existing cobalt cloth and its folded red accent to the right of that new edge. Give the new fabric edge one thin weighted ink contour and one broad restrained turn of cool blue, joined to the existing blue folds. Preserve the previous steel chain and both hands exactly, and do not add chain or ornaments.",
+    "Keep the exact existing bottom-left publisher words and position. Let the opening's clean white paper show behind the first letters, and allow the right part of the imprint to sit directly on the blue cloth with a very thin light print edge as needed for legibility. Remove the broad indistinct airbrushed white strip behind the imprint. Leave each letter black, solid and clearly readable. Hold all other lettering and marks."
+  ],
+  "preserve": [
+    "Return the whole original 477:824 cover. Preserve the eye paint and catches, the hand pose, cuffs, chains, face, costume and strap design, all page positions and every printed word. Change only the lower-left garment silhouette and the paper immediately touching the imprint."
+  ],
+  "exclude": ["new plus symbol", "new text", "whole-page reframe", "soft white halo on the skirt", "moved hands", "changed expression"]
+}

@@ -1,0 +1,2687 @@
+{
+  "reference": "ref-13",
+  "sourceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+  "anchor": "reach-teal-sash-midtones.png",
+  "anchorSha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+  "matrix": "drafts/reach-iris-ink-and-sash-folds-matrix.json",
+  "regions": [
+    {
+      "label": "White opening, chain and imprint",
+      "reference": [
+        0,
+        0.743,
+        0.482,
+        0.256
+      ],
+      "candidate": [
+        0,
+        0.737,
+        0.482,
+        0.262
+      ]
+    },
+    {
+      "label": "Iris and lash treatment",
+      "reference": [
+        0.343,
+        0.262,
+        0.32,
+        0.131
+      ],
+      "candidate": [
+        0.322,
+        0.289,
+        0.33,
+        0.107
+      ]
+    },
+    {
+      "label": "Sash knot and tail folds",
+      "reference": [
+        0.413,
+        0.69,
+        0.584,
+        0.248
+      ],
+      "candidate": [
+        0.372,
+        0.692,
+        0.625,
+        0.269
+      ]
+    },
+    {
+      "label": "Focal figure and editorial hierarchy",
+      "reference": [
+        0,
+        0.035,
+        0.997,
+        0.714
+      ],
+      "candidate": [
+        0,
+        0.033,
+        0.997,
+        0.714
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "candidate": "reach-iris-ink-and-sash-folds-iris.png",
+      "sha256": "b0bbb76355523ced6e20b4eb2f67e4253b8bd00309beb385e99b7c8f586ed103",
+      "target": "reach-teal-sash-midtones.png",
+      "targetSha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+      "origin": "generated-retouch",
+      "draft": "drafts/reach-iris-ink-and-sash-folds.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nQuiet the bright marks in the red irises on the existing Reaching Cartographer cover while preserving its painted drawing.\n\nChange only these elements:\n- Inside the two existing eye openings, keep the same iris diameter, gaze, lid geometry and expression. Remove the thin white polygon and multiple pale ticks ringing each pupil. Hold the deep cherry iris and paint it in three joined turns, burgundy in the upper part under the lash, clear rose in the middle and a short desaturated pink lower crescent. Continue the dark upper lash into the existing tapered corners and reduce the bright coral sheen that interrupts it. Place two separated uneven catches inside the iris, one short irregular ivory spot near the pupil edge and a smaller pale point above or to the side. Let individual thin lash tips, a soft warm lower edge and a little iris texture survive. Keep the white of the eye smooth and softly shaded in the original direction. Preserve the nose, face contours, hair, skin, hands, cuffs and printed cover.\n\nPreserve these elements:\n- Return the whole existing 477:824 page. Keep the exact original pose, facial features, proportions, major outlines, every trim contact, title lettering, volume badge, creator credits and imprint. Keep the existing turquoise sash silhouette, hue and knot placement.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this whole generated manga cover. Keep the face placement, eye perspective and all parts not named in the change.\nImage 2 (finish): Use the source for the relative scale of black ink, pink iris paint and compact white catchlights only. Keep the form, perspective and expression of the original face in Image 1.\n\nKeep the image free of new words or badge, white geometric iris rings, flat vector eyes, bigger pupils, new highlights on the face, long new textile lines.",
+      "attachments": [
+        "reach-teal-sash-midtones.png",
+        "reach-iris-ink-and-sash-folds-eye.png"
+      ],
+      "changes": {
+        "added": [],
+        "removed": [],
+        "replaced": []
+      },
+      "referenceCrop": {
+        "file": "reach-iris-ink-and-sash-folds-eye.png",
+        "region": [
+          0.34,
+          0.258,
+          0.312,
+          0.127
+        ],
+        "sha256": "1e944ed1e363e38499fcbeac25c270a6891b8ab405804741049c47f9a334c9fe"
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "editRegions": [
+        [
+          0.322,
+          0.289,
+          0.33,
+          0.107
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 8610,
+          "meanChannelDelta": 0.0368,
+          "changedShare": 0.1419
+        },
+        "protected": {
+          "pixels": 228190,
+          "meanChannelDelta": 0.0097,
+          "changedShare": 0.0047
+        }
+      },
+      "paint": [
+        {
+          "label": "White opening, chain and imprint",
+          "features": {
+            "meanLuma": {
+              "observed": 0.4753,
+              "min": 0.6612,
+              "max": 0.6612,
+              "median": 0.6612,
+              "delta": -0.1859,
+              "outside": -0.1859
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.1786,
+              "min": 0.0391,
+              "max": 0.0391,
+              "median": 0.0391,
+              "delta": 0.1395,
+              "outside": 0.1395
+            },
+            "nearWhiteShare": {
+              "observed": 0.1618,
+              "min": 0.3828,
+              "max": 0.3828,
+              "median": 0.3828,
+              "delta": -0.221,
+              "outside": -0.221
+            },
+            "strongEdgeShare": {
+              "observed": 0.0251,
+              "min": 0.0361,
+              "max": 0.0361,
+              "median": 0.0361,
+              "delta": -0.011,
+              "outside": -0.011
+            }
+          }
+        },
+        {
+          "label": "Iris and lash treatment",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5966,
+              "min": 0.7193,
+              "max": 0.7193,
+              "median": 0.7193,
+              "delta": -0.1227,
+              "outside": -0.1227
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.3198,
+              "min": -0.1411,
+              "max": -0.1411,
+              "median": -0.1411,
+              "delta": -0.1787,
+              "outside": -0.1787
+            },
+            "nearWhiteShare": {
+              "observed": 0.0089,
+              "min": 0.1414,
+              "max": 0.1414,
+              "median": 0.1414,
+              "delta": -0.1325,
+              "outside": -0.1325
+            },
+            "strongEdgeShare": {
+              "observed": 0.0322,
+              "min": 0.0213,
+              "max": 0.0213,
+              "median": 0.0213,
+              "delta": 0.0109,
+              "outside": 0.0109
+            }
+          }
+        },
+        {
+          "label": "Sash knot and tail folds",
+          "features": {
+            "meanLuma": {
+              "observed": 0.384,
+              "min": 0.3493,
+              "max": 0.3493,
+              "median": 0.3493,
+              "delta": 0.0347,
+              "outside": 0.0347
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.3366,
+              "min": 0.2137,
+              "max": 0.2137,
+              "median": 0.2137,
+              "delta": 0.1229,
+              "outside": 0.1229
+            },
+            "nearWhiteShare": {
+              "observed": 0.072,
+              "min": 0.0457,
+              "max": 0.0457,
+              "median": 0.0457,
+              "delta": 0.0263,
+              "outside": 0.0263
+            },
+            "strongEdgeShare": {
+              "observed": 0.0333,
+              "min": 0.0246,
+              "max": 0.0246,
+              "median": 0.0246,
+              "delta": 0.0087,
+              "outside": 0.0087
+            }
+          }
+        },
+        {
+          "label": "Focal figure and editorial hierarchy",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6327,
+              "min": 0.6166,
+              "max": 0.6166,
+              "median": 0.6166,
+              "delta": 0.0161,
+              "outside": 0.0161
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0953,
+              "min": -0.055,
+              "max": -0.055,
+              "median": -0.055,
+              "delta": -0.0403,
+              "outside": -0.0403
+            },
+            "nearWhiteShare": {
+              "observed": 0.3289,
+              "min": 0.2814,
+              "max": 0.2814,
+              "median": 0.2814,
+              "delta": 0.0475,
+              "outside": 0.0475
+            },
+            "strongEdgeShare": {
+              "observed": 0.0993,
+              "min": 0.1233,
+              "max": 0.1233,
+              "median": 0.1233,
+              "delta": -0.024,
+              "outside": -0.024
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "reach-iris-ink-and-sash-folds-iris-and-folds.png",
+      "sha256": "aefc23eb9cbb6ed936cfd0075b2e1d67ccf54d047f81e6fcad1f0a10e264d33c",
+      "target": "reach-teal-sash-midtones.png",
+      "targetSha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+      "origin": "generated-retouch",
+      "draft": "drafts/reach-iris-ink-and-sash-folds.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nQuiet the bright marks in the red irises on the existing Reaching Cartographer cover while preserving its painted drawing.\n\nChange only these elements:\n- Inside the two existing eye openings, keep the same iris diameter, gaze, lid geometry and expression. Remove the thin white polygon and multiple pale ticks ringing each pupil. Hold the deep cherry iris and paint it in three joined turns, burgundy in the upper part under the lash, clear rose in the middle and a short desaturated pink lower crescent. Continue the dark upper lash into the existing tapered corners and reduce the bright coral sheen that interrupts it. Place two separated uneven catches inside the iris, one short irregular ivory spot near the pupil edge and a smaller pale point above or to the side. Let individual thin lash tips, a soft warm lower edge and a little iris texture survive. Keep the white of the eye smooth and softly shaded in the original direction. Preserve the nose, face contours, hair, skin, hands, cuffs and printed cover.\n- On the existing turquoise cloth knot and its two outgoing ends, keep every outer edge, value and color. Within the knot, ink two short dusty-petrol lines that meet the tightest edge of the overlapping loop. Begin each as a small dark triangular fold at the contact. Let one follow the upper ribbon's existing angle and lightly disappear before its first turn, and let the other taper down the front ribbon and end well before the bottom trim. Keep a small cool-turquoise facing plane alongside each near the knot and soften the tone into the broad cloth. The result should have two readable fold changes rather than more textile texture across the entire sash.\n\nPreserve these elements:\n- Return the whole existing 477:824 page. Keep the exact original pose, facial features, proportions, major outlines, every trim contact, title lettering, volume badge, creator credits and imprint. Keep the existing turquoise sash silhouette, hue and knot placement.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this whole generated manga cover. Keep the face placement, eye perspective and all parts not named in the change.\nImage 2 (finish): Use the source for the relative scale of black ink, pink iris paint and compact white catchlights only. Keep the form, perspective and expression of the original face in Image 1.\n\nKeep the image free of new words or badge, white geometric iris rings, flat vector eyes, bigger pupils, new highlights on the face, long new textile lines.",
+      "attachments": [
+        "reach-teal-sash-midtones.png",
+        "reach-iris-ink-and-sash-folds-eye.png"
+      ],
+      "changes": {
+        "added": [],
+        "removed": [],
+        "replaced": [],
+        "instructions": {
+          "before": [
+            "Inside the two existing eye openings, keep the same iris diameter, gaze, lid geometry and expression. Remove the thin white polygon and multiple pale ticks ringing each pupil. Hold the deep cherry iris and paint it in three joined turns, burgundy in the upper part under the lash, clear rose in the middle and a short desaturated pink lower crescent. Continue the dark upper lash into the existing tapered corners and reduce the bright coral sheen that interrupts it. Place two separated uneven catches inside the iris, one short irregular ivory spot near the pupil edge and a smaller pale point above or to the side. Let individual thin lash tips, a soft warm lower edge and a little iris texture survive. Keep the white of the eye smooth and softly shaded in the original direction. Preserve the nose, face contours, hair, skin, hands, cuffs and printed cover."
+          ],
+          "after": [
+            "Inside the two existing eye openings, keep the same iris diameter, gaze, lid geometry and expression. Remove the thin white polygon and multiple pale ticks ringing each pupil. Hold the deep cherry iris and paint it in three joined turns, burgundy in the upper part under the lash, clear rose in the middle and a short desaturated pink lower crescent. Continue the dark upper lash into the existing tapered corners and reduce the bright coral sheen that interrupts it. Place two separated uneven catches inside the iris, one short irregular ivory spot near the pupil edge and a smaller pale point above or to the side. Let individual thin lash tips, a soft warm lower edge and a little iris texture survive. Keep the white of the eye smooth and softly shaded in the original direction. Preserve the nose, face contours, hair, skin, hands, cuffs and printed cover.",
+            "On the existing turquoise cloth knot and its two outgoing ends, keep every outer edge, value and color. Within the knot, ink two short dusty-petrol lines that meet the tightest edge of the overlapping loop. Begin each as a small dark triangular fold at the contact. Let one follow the upper ribbon's existing angle and lightly disappear before its first turn, and let the other taper down the front ribbon and end well before the bottom trim. Keep a small cool-turquoise facing plane alongside each near the knot and soften the tone into the broad cloth. The result should have two readable fold changes rather than more textile texture across the entire sash."
+          ]
+        }
+      },
+      "referenceCrop": {
+        "file": "reach-iris-ink-and-sash-folds-eye.png",
+        "region": [
+          0.34,
+          0.258,
+          0.312,
+          0.127
+        ],
+        "sha256": "1e944ed1e363e38499fcbeac25c270a6891b8ab405804741049c47f9a334c9fe"
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "editRegions": [
+        [
+          0.322,
+          0.289,
+          0.33,
+          0.107
+        ],
+        [
+          0.372,
+          0.692,
+          0.625,
+          0.269
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 48978,
+          "meanChannelDelta": 0.0225,
+          "changedShare": 0.0716
+        },
+        "protected": {
+          "pixels": 187822,
+          "meanChannelDelta": 0.0103,
+          "changedShare": 0.0107
+        }
+      },
+      "paint": [
+        {
+          "label": "White opening, chain and imprint",
+          "features": {
+            "meanLuma": {
+              "observed": 0.4785,
+              "min": 0.6612,
+              "max": 0.6612,
+              "median": 0.6612,
+              "delta": -0.1827,
+              "outside": -0.1827
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.1874,
+              "min": 0.0391,
+              "max": 0.0391,
+              "median": 0.0391,
+              "delta": 0.1483,
+              "outside": 0.1483
+            },
+            "nearWhiteShare": {
+              "observed": 0.163,
+              "min": 0.3828,
+              "max": 0.3828,
+              "median": 0.3828,
+              "delta": -0.2198,
+              "outside": -0.2198
+            },
+            "strongEdgeShare": {
+              "observed": 0.0248,
+              "min": 0.0361,
+              "max": 0.0361,
+              "median": 0.0361,
+              "delta": -0.0113,
+              "outside": -0.0113
+            }
+          }
+        },
+        {
+          "label": "Iris and lash treatment",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5883,
+              "min": 0.7193,
+              "max": 0.7193,
+              "median": 0.7193,
+              "delta": -0.131,
+              "outside": -0.131
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.3125,
+              "min": -0.1411,
+              "max": -0.1411,
+              "median": -0.1411,
+              "delta": -0.1714,
+              "outside": -0.1714
+            },
+            "nearWhiteShare": {
+              "observed": 0.009,
+              "min": 0.1414,
+              "max": 0.1414,
+              "median": 0.1414,
+              "delta": -0.1324,
+              "outside": -0.1324
+            },
+            "strongEdgeShare": {
+              "observed": 0.0313,
+              "min": 0.0213,
+              "max": 0.0213,
+              "median": 0.0213,
+              "delta": 0.01,
+              "outside": 0.01
+            }
+          }
+        },
+        {
+          "label": "Sash knot and tail folds",
+          "features": {
+            "meanLuma": {
+              "observed": 0.3868,
+              "min": 0.3493,
+              "max": 0.3493,
+              "median": 0.3493,
+              "delta": 0.0375,
+              "outside": 0.0375
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.3467,
+              "min": 0.2137,
+              "max": 0.2137,
+              "median": 0.2137,
+              "delta": 0.133,
+              "outside": 0.133
+            },
+            "nearWhiteShare": {
+              "observed": 0.073,
+              "min": 0.0457,
+              "max": 0.0457,
+              "median": 0.0457,
+              "delta": 0.0273,
+              "outside": 0.0273
+            },
+            "strongEdgeShare": {
+              "observed": 0.0288,
+              "min": 0.0246,
+              "max": 0.0246,
+              "median": 0.0246,
+              "delta": 0.0042,
+              "outside": 0.0042
+            }
+          }
+        },
+        {
+          "label": "Focal figure and editorial hierarchy",
+          "features": {
+            "meanLuma": {
+              "observed": 0.634,
+              "min": 0.6166,
+              "max": 0.6166,
+              "median": 0.6166,
+              "delta": 0.0174,
+              "outside": 0.0174
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0909,
+              "min": -0.055,
+              "max": -0.055,
+              "median": -0.055,
+              "delta": -0.0359,
+              "outside": -0.0359
+            },
+            "nearWhiteShare": {
+              "observed": 0.3332,
+              "min": 0.2814,
+              "max": 0.2814,
+              "median": 0.2814,
+              "delta": 0.0518,
+              "outside": 0.0518
+            },
+            "strongEdgeShare": {
+              "observed": 0.0983,
+              "min": 0.1233,
+              "max": 0.1233,
+              "median": 0.1233,
+              "delta": -0.025,
+              "outside": -0.025
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "reach-lower-left-paper-wedge.png",
+      "sha256": "d11d70a480199717ba4ab0720b80f64152b2186fc383efed3f5d383304c37e30",
+      "target": "reach-iris-ink-and-sash-folds-iris.png",
+      "targetSha256": "b0bbb76355523ced6e20b4eb2f67e4253b8bd00309beb385e99b7c8f586ed103",
+      "origin": "generated-retouch",
+      "draft": "drafts/reach-lower-left-paper-wedge.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRestore the angled white paper opening under the reaching hand and give the imprint a clean printed edge.\n\nChange only these elements:\n- Below the existing left chain and reaching hand, pull only the lower-left edge of the blue skirt inward. Start the new contour at the current edge just below the thumb. Continue it as a long strong diagonal downhill toward the lower-left, touching the BOTTOM edge about one-eighth of the page width from the left. Leave the LEFT edge entirely clean white below the old chain. Make the white field run uninterrupted from the outer edge up to the new diagonal contour. Keep the existing cobalt cloth and its folded red accent to the right of that new edge. Give the new fabric edge one thin weighted ink contour and one broad restrained turn of cool blue, joined to the existing blue folds. Preserve the previous steel chain and both hands exactly, and do not add chain or ornaments.\n- Keep the exact existing bottom-left publisher words and position. Let the opening's clean white paper show behind the first letters, and allow the right part of the imprint to sit directly on the blue cloth with a very thin light print edge as needed for legibility. Remove the broad indistinct airbrushed white strip behind the imprint. Leave each letter black, solid and clearly readable. Hold all other lettering and marks.\n\nPreserve these elements:\n- Return the whole original 477:824 cover. Preserve the eye paint and catches, the hand pose, cuffs, chains, face, costume and strap design, all page positions and every printed word. Change only the lower-left garment silhouette and the paper immediately touching the imprint.\n\nImage inputs in attachment order:\nImage 1 (target): Use this complete original generated cover. Keep the same head, hands, chain, sash, cobalt outfit, and page lettering. Work only on the lower-left opening.\nImage 2 (finish): Read the white paper against the blue diagonal under the hand. Use the depth and size of this untouched white region as a qualitative guide. Preserve Image 1's original chain and garment design.\n\nKeep the image free of new plus symbol, new text, whole-page reframe, soft white halo on the skirt, moved hands, changed expression.",
+      "attachments": [
+        "reach-iris-ink-and-sash-folds-iris.png",
+        "reach-lower-left-paper-wedge-finish.png"
+      ],
+      "referenceCrop": {
+        "file": "reach-lower-left-paper-wedge-finish.png",
+        "region": [
+          0,
+          0.754,
+          0.52,
+          0.196
+        ],
+        "sha256": "e26fce5e402590df2e81697a73b021e409fd6eba1f52887789cd4a4bd4460fa8"
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "editRegions": [
+        [
+          0,
+          0.737,
+          0.482,
+          0.263
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 30251,
+          "meanChannelDelta": 0.1653,
+          "changedShare": 0.3338
+        },
+        "protected": {
+          "pixels": 206549,
+          "meanChannelDelta": 0.0111,
+          "changedShare": 0.0115
+        }
+      },
+      "paint": [
+        {
+          "label": "White opening, chain and imprint",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5904,
+              "min": 0.6612,
+              "max": 0.6612,
+              "median": 0.6612,
+              "delta": -0.0708,
+              "outside": -0.0708
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.126,
+              "min": 0.0391,
+              "max": 0.0391,
+              "median": 0.0391,
+              "delta": 0.0869,
+              "outside": 0.0869
+            },
+            "nearWhiteShare": {
+              "observed": 0.3292,
+              "min": 0.3828,
+              "max": 0.3828,
+              "median": 0.3828,
+              "delta": -0.0536,
+              "outside": -0.0536
+            },
+            "strongEdgeShare": {
+              "observed": 0.0247,
+              "min": 0.0361,
+              "max": 0.0361,
+              "median": 0.0361,
+              "delta": -0.0114,
+              "outside": -0.0114
+            }
+          }
+        },
+        {
+          "label": "Iris and lash treatment",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6028,
+              "min": 0.7193,
+              "max": 0.7193,
+              "median": 0.7193,
+              "delta": -0.1165,
+              "outside": -0.1165
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.3179,
+              "min": -0.1411,
+              "max": -0.1411,
+              "median": -0.1411,
+              "delta": -0.1768,
+              "outside": -0.1768
+            },
+            "nearWhiteShare": {
+              "observed": 0.0099,
+              "min": 0.1414,
+              "max": 0.1414,
+              "median": 0.1414,
+              "delta": -0.1315,
+              "outside": -0.1315
+            },
+            "strongEdgeShare": {
+              "observed": 0.0334,
+              "min": 0.0213,
+              "max": 0.0213,
+              "median": 0.0213,
+              "delta": 0.0121,
+              "outside": 0.0121
+            }
+          }
+        },
+        {
+          "label": "Sash knot and tail folds",
+          "features": {
+            "meanLuma": {
+              "observed": 0.3902,
+              "min": 0.3493,
+              "max": 0.3493,
+              "median": 0.3493,
+              "delta": 0.0409,
+              "outside": 0.0409
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.353,
+              "min": 0.2137,
+              "max": 0.2137,
+              "median": 0.2137,
+              "delta": 0.1393,
+              "outside": 0.1393
+            },
+            "nearWhiteShare": {
+              "observed": 0.072,
+              "min": 0.0457,
+              "max": 0.0457,
+              "median": 0.0457,
+              "delta": 0.0263,
+              "outside": 0.0263
+            },
+            "strongEdgeShare": {
+              "observed": 0.0341,
+              "min": 0.0246,
+              "max": 0.0246,
+              "median": 0.0246,
+              "delta": 0.0095,
+              "outside": 0.0095
+            }
+          }
+        },
+        {
+          "label": "Focal figure and editorial hierarchy",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6364,
+              "min": 0.6166,
+              "max": 0.6166,
+              "median": 0.6166,
+              "delta": 0.0198,
+              "outside": 0.0198
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.094,
+              "min": -0.055,
+              "max": -0.055,
+              "median": -0.055,
+              "delta": -0.039,
+              "outside": -0.039
+            },
+            "nearWhiteShare": {
+              "observed": 0.3346,
+              "min": 0.2814,
+              "max": 0.2814,
+              "median": 0.2814,
+              "delta": 0.0532,
+              "outside": 0.0532
+            },
+            "strongEdgeShare": {
+              "observed": 0.1017,
+              "min": 0.1233,
+              "max": 0.1233,
+              "median": 0.1233,
+              "delta": -0.0216,
+              "outside": -0.0216
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "reach-paper-wedge-chain-return.png",
+      "sha256": "c80cbb24cfe5167c66b8cf1e84a61f9738530090341be0bb885ca31f5ab455a5",
+      "target": "reach-lower-left-paper-wedge.png",
+      "targetSha256": "d11d70a480199717ba4ab0720b80f64152b2186fc383efed3f5d383304c37e30",
+      "origin": "generated-retouch",
+      "draft": "drafts/reach-paper-wedge-chain-return.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRestore the short chain return through the new lower-left white paper opening.\n\nChange only these elements:\n- In the blank lower-left white area under the palm, bring one short blue-gray steel chain in from the existing left page trim around four fifths of the full page height. Let the first visible oval sit partly beyond the left edge. Draw two more interlocking ovals along a gently dipping near-horizontal arc, with the last visible link slipping behind the cobalt skirt just below the thumb. Match the scale, steel-blue material and drawing of the existing chain above the palm. Give each link one firm dark outer edge, a short pale upper reflection and a muted blue-green inner shadow. Let the white and stray blue reflected light remain visible between links. Leave generous clean white paper below the chain and do not touch the existing lower-left imprint or skirt diagonal.\n\nPreserve these elements:\n- Return the entire 477:824 page. Keep the existing upper chain, hands, iris drawing, fingers and thumb, costume edge, sash, face, title, all lettering, badge, print placement and white paper area. Add only the few connected links in the open wedge.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this full generated cover. Keep the open white wedge and clean publisher lettering. Add only the short chain return below the palm.\nImage 2 (finish): Use only the route and steel paint of the short horizontal chain through white paper. Use the existing links in Image 1 as the design for the continuation.\n\nKeep the image free of extra chain segments, neon blue reflections, new type, larger wrist, new background, moved clothing.",
+      "attachments": [
+        "reach-lower-left-paper-wedge.png",
+        "reach-paper-wedge-chain-return-finish.png"
+      ],
+      "referenceCrop": {
+        "file": "reach-paper-wedge-chain-return-finish.png",
+        "region": [
+          0,
+          0.779,
+          0.321,
+          0.096
+        ],
+        "sha256": "ddea6e41663d60dd552dfd01911cc874d3e19cf8e5ce6f55198380a70690de20"
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "editRegions": [
+        [
+          0,
+          0.788,
+          0.333,
+          0.104
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 8308,
+          "meanChannelDelta": 0.1223,
+          "changedShare": 0.2508
+        },
+        "protected": {
+          "pixels": 228492,
+          "meanChannelDelta": 0.0109,
+          "changedShare": 0.0143
+        }
+      },
+      "paint": [
+        {
+          "label": "White opening, chain and imprint",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5603,
+              "min": 0.6612,
+              "max": 0.6612,
+              "median": 0.6612,
+              "delta": -0.1009,
+              "outside": -0.1009
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.1399,
+              "min": 0.0391,
+              "max": 0.0391,
+              "median": 0.0391,
+              "delta": 0.1008,
+              "outside": 0.1008
+            },
+            "nearWhiteShare": {
+              "observed": 0.2758,
+              "min": 0.3828,
+              "max": 0.3828,
+              "median": 0.3828,
+              "delta": -0.107,
+              "outside": -0.107
+            },
+            "strongEdgeShare": {
+              "observed": 0.0376,
+              "min": 0.0361,
+              "max": 0.0361,
+              "median": 0.0361,
+              "delta": 0.0015,
+              "outside": 0.0015
+            }
+          }
+        },
+        {
+          "label": "Iris and lash treatment",
+          "features": {
+            "meanLuma": {
+              "observed": 0.599,
+              "min": 0.7193,
+              "max": 0.7193,
+              "median": 0.7193,
+              "delta": -0.1203,
+              "outside": -0.1203
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.3303,
+              "min": -0.1411,
+              "max": -0.1411,
+              "median": -0.1411,
+              "delta": -0.1892,
+              "outside": -0.1892
+            },
+            "nearWhiteShare": {
+              "observed": 0.0103,
+              "min": 0.1414,
+              "max": 0.1414,
+              "median": 0.1414,
+              "delta": -0.1311,
+              "outside": -0.1311
+            },
+            "strongEdgeShare": {
+              "observed": 0.0343,
+              "min": 0.0213,
+              "max": 0.0213,
+              "median": 0.0213,
+              "delta": 0.013,
+              "outside": 0.013
+            }
+          }
+        },
+        {
+          "label": "Sash knot and tail folds",
+          "features": {
+            "meanLuma": {
+              "observed": 0.387,
+              "min": 0.3493,
+              "max": 0.3493,
+              "median": 0.3493,
+              "delta": 0.0377,
+              "outside": 0.0377
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.3664,
+              "min": 0.2137,
+              "max": 0.2137,
+              "median": 0.2137,
+              "delta": 0.1527,
+              "outside": 0.1527
+            },
+            "nearWhiteShare": {
+              "observed": 0.0721,
+              "min": 0.0457,
+              "max": 0.0457,
+              "median": 0.0457,
+              "delta": 0.0264,
+              "outside": 0.0264
+            },
+            "strongEdgeShare": {
+              "observed": 0.034,
+              "min": 0.0246,
+              "max": 0.0246,
+              "median": 0.0246,
+              "delta": 0.0094,
+              "outside": 0.0094
+            }
+          }
+        },
+        {
+          "label": "Focal figure and editorial hierarchy",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6335,
+              "min": 0.6166,
+              "max": 0.6166,
+              "median": 0.6166,
+              "delta": 0.0169,
+              "outside": 0.0169
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0955,
+              "min": -0.055,
+              "max": -0.055,
+              "median": -0.055,
+              "delta": -0.0405,
+              "outside": -0.0405
+            },
+            "nearWhiteShare": {
+              "observed": 0.3328,
+              "min": 0.2814,
+              "max": 0.2814,
+              "median": 0.2814,
+              "delta": 0.0514,
+              "outside": 0.0514
+            },
+            "strongEdgeShare": {
+              "observed": 0.1026,
+              "min": 0.1233,
+              "max": 0.1233,
+              "median": 0.1233,
+              "delta": -0.0207,
+              "outside": -0.0207
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "comparisons": {
+    "irises": {
+      "anchor": "reach-teal-sash-midtones.png",
+      "references": [
+        "ref-13"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, Reach iris, paper and chain reach-a",
+        "independent blind visual reviewer, Reach iris, paper and chain reach-b",
+        "independent blind visual reviewer, Reach iris, paper and chain reach-c"
+      ],
+      "comparisons": [
+        {
+          "candidate": "reach-iris-ink-and-sash-folds-iris.png",
+          "reviewed": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 82,
+            "median": 83,
+            "maximum": 84
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 1,
+            "maximum": 3
+          },
+          "quality": {
+            "minimum": 86,
+            "median": 88,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 94,
+            "median": 94,
+            "maximum": 94
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain reach-a",
+              "anchorStyle": 81,
+              "style": 82,
+              "quality": 88,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain reach-b",
+              "anchorStyle": 81,
+              "style": 84,
+              "quality": 90,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain reach-c",
+              "anchorStyle": 82,
+              "style": 83,
+              "quality": 86,
+              "type": 94
+            }
+          ]
+        },
+        {
+          "candidate": "reach-iris-ink-and-sash-folds-iris-and-folds.png",
+          "reviewed": 3,
+          "wins": 1,
+          "ties": 2,
+          "losses": 0,
+          "style": {
+            "minimum": 81,
+            "median": 82,
+            "maximum": 83
+          },
+          "pairedStyleDifference": {
+            "minimum": 0,
+            "median": 0,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 87,
+            "median": 89,
+            "maximum": 89
+          },
+          "type": {
+            "minimum": 94,
+            "median": 94,
+            "maximum": 94
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain reach-a",
+              "anchorStyle": 81,
+              "style": 81,
+              "quality": 89,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain reach-b",
+              "anchorStyle": 81,
+              "style": 83,
+              "quality": 89,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain reach-c",
+              "anchorStyle": 82,
+              "style": 82,
+              "quality": 87,
+              "type": 94
+            }
+          ]
+        }
+      ]
+    },
+    "paper": {
+      "anchor": "reach-teal-sash-midtones.png",
+      "references": [
+        "ref-13"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, Reach iris, paper and chain paper-a",
+        "independent blind visual reviewer, Reach iris, paper and chain paper-b",
+        "independent blind visual reviewer, Reach iris, paper and chain paper-c"
+      ],
+      "comparisons": [
+        {
+          "candidate": "reach-iris-ink-and-sash-folds-iris.png",
+          "reviewed": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 81,
+            "median": 82,
+            "maximum": 82
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 2,
+            "maximum": 3
+          },
+          "quality": {
+            "minimum": 84,
+            "median": 84,
+            "maximum": 88
+          },
+          "type": {
+            "minimum": 90,
+            "median": 91,
+            "maximum": 93
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain paper-a",
+              "anchorStyle": 80,
+              "style": 81,
+              "quality": 84,
+              "type": 90
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain paper-b",
+              "anchorStyle": 80,
+              "style": 82,
+              "quality": 84,
+              "type": 91
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain paper-c",
+              "anchorStyle": 79,
+              "style": 82,
+              "quality": 88,
+              "type": 93
+            }
+          ]
+        },
+        {
+          "candidate": "reach-lower-left-paper-wedge.png",
+          "reviewed": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 82,
+            "median": 83,
+            "maximum": 85
+          },
+          "pairedStyleDifference": {
+            "minimum": 2,
+            "median": 3,
+            "maximum": 6
+          },
+          "quality": {
+            "minimum": 86,
+            "median": 87,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 93,
+            "median": 93,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain paper-a",
+              "anchorStyle": 80,
+              "style": 83,
+              "quality": 87,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain paper-b",
+              "anchorStyle": 80,
+              "style": 82,
+              "quality": 86,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain paper-c",
+              "anchorStyle": 79,
+              "style": 85,
+              "quality": 90,
+              "type": 96
+            }
+          ]
+        }
+      ]
+    },
+    "chain": {
+      "anchor": "reach-teal-sash-midtones.png",
+      "references": [
+        "ref-13"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, Reach iris, paper and chain chain-a",
+        "independent blind visual reviewer, Reach iris, paper and chain chain-b",
+        "independent blind visual reviewer, Reach iris, paper and chain chain-c"
+      ],
+      "comparisons": [
+        {
+          "candidate": "reach-lower-left-paper-wedge.png",
+          "reviewed": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 79,
+            "median": 80,
+            "maximum": 83
+          },
+          "pairedStyleDifference": {
+            "minimum": 2,
+            "median": 3,
+            "maximum": 3
+          },
+          "quality": {
+            "minimum": 84,
+            "median": 85,
+            "maximum": 88
+          },
+          "type": {
+            "minimum": 89,
+            "median": 91,
+            "maximum": 92
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain chain-a",
+              "anchorStyle": 80,
+              "style": 83,
+              "quality": 88,
+              "type": 92
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain chain-b",
+              "anchorStyle": 76,
+              "style": 79,
+              "quality": 85,
+              "type": 91
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain chain-c",
+              "anchorStyle": 78,
+              "style": 80,
+              "quality": 84,
+              "type": 89
+            }
+          ]
+        },
+        {
+          "candidate": "reach-paper-wedge-chain-return.png",
+          "reviewed": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 80,
+            "median": 81,
+            "maximum": 85
+          },
+          "pairedStyleDifference": {
+            "minimum": 3,
+            "median": 4,
+            "maximum": 5
+          },
+          "quality": {
+            "minimum": 84,
+            "median": 86,
+            "maximum": 89
+          },
+          "type": {
+            "minimum": 90,
+            "median": 92,
+            "maximum": 93
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain chain-a",
+              "anchorStyle": 80,
+              "style": 85,
+              "quality": 89,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain chain-b",
+              "anchorStyle": 76,
+              "style": 80,
+              "quality": 86,
+              "type": 92
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain chain-c",
+              "anchorStyle": 78,
+              "style": 81,
+              "quality": 84,
+              "type": 90
+            }
+          ]
+        }
+      ]
+    },
+    "chainFromPaper": {
+      "anchor": "reach-lower-left-paper-wedge.png",
+      "references": [
+        "ref-13"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, Reach iris, paper and chain chain-a",
+        "independent blind visual reviewer, Reach iris, paper and chain chain-b",
+        "independent blind visual reviewer, Reach iris, paper and chain chain-c"
+      ],
+      "comparisons": [
+        {
+          "candidate": "reach-teal-sash-midtones.png",
+          "reviewed": 3,
+          "wins": 0,
+          "ties": 0,
+          "losses": 3,
+          "style": {
+            "minimum": 76,
+            "median": 78,
+            "maximum": 80
+          },
+          "pairedStyleDifference": {
+            "minimum": -3,
+            "median": -3,
+            "maximum": -2
+          },
+          "quality": {
+            "minimum": 76,
+            "median": 77,
+            "maximum": 82
+          },
+          "type": {
+            "minimum": 84,
+            "median": 86,
+            "maximum": 89
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain chain-a",
+              "anchorStyle": 83,
+              "style": 80,
+              "quality": 82,
+              "type": 86
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain chain-b",
+              "anchorStyle": 79,
+              "style": 76,
+              "quality": 77,
+              "type": 89
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain chain-c",
+              "anchorStyle": 80,
+              "style": 78,
+              "quality": 76,
+              "type": 84
+            }
+          ]
+        },
+        {
+          "candidate": "reach-paper-wedge-chain-return.png",
+          "reviewed": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 80,
+            "median": 81,
+            "maximum": 85
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 1,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 84,
+            "median": 86,
+            "maximum": 89
+          },
+          "type": {
+            "minimum": 90,
+            "median": 92,
+            "maximum": 93
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain chain-a",
+              "anchorStyle": 83,
+              "style": 85,
+              "quality": 89,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain chain-b",
+              "anchorStyle": 79,
+              "style": 80,
+              "quality": 86,
+              "type": 92
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach iris, paper and chain chain-c",
+              "anchorStyle": 80,
+              "style": 81,
+              "quality": 84,
+              "type": 90
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "reviews": {
+    "reach-a": [
+      {
+        "candidate": "reach-iris-ink-and-sash-folds-iris.png",
+        "sha256": "b0bbb76355523ced6e20b4eb2f67e4253b8bd00309beb385e99b7c8f586ed103",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain reach-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Title overlap and credit stack hold, with more skirt in the lower left."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The white and navy hierarchy holds, with warmer coral and skin."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The reach is convincing, with thicker hand lines and longer lashes."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Fine sash line helps while blue folds and gold use strongly polished bands."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The typography reads, with a more inset title and diffuse imprint halo."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Redraw each iris with one large rounded upper catchlight and a smaller lower dot.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer continuous iris contours with compact highlights"
+      },
+      {
+        "candidate": "reach-iris-ink-and-sash-folds-iris-and-folds.png",
+        "sha256": "aefc23eb9cbb6ed936cfd0075b2e1d67ccf54d047f81e6fcad1f0a10e264d33c",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain reach-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Foreground scale and credits follow the source, with less white beside the skirt."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Navy and white hold, with stronger warm coral midtones."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Crisp pupils read cleanly, with denser angular lashes."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Smooth bands and broader highlights lose narrow sash strokes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title and seal hierarchy hold with a softened imprint floor."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Keep contained round catches and restore the fine directional strokes on the sash.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer continuous iris contours and narrow folds on the sash"
+      },
+      {
+        "candidate": "reach-teal-sash-midtones.png",
+        "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain reach-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The stacked hierarchy holds, with more air around the upper right."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Bright red eye accents raise local contrast beyond the source."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Broken rings and crossing glints interrupt the iris edges."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Some sash lines remain, with varnished cloth and cuff reflections."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The serif and credit hierarchy holds, with an inset title and diffuse imprint."
+          }
+        },
+        "quality": {
+          "score": 84,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Restore continuous iris contours and put the catchlights inside them.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer medium turquoise folds and quieter weave"
+      }
+    ],
+    "reach-b": [
+      {
+        "candidate": "reach-iris-ink-and-sash-folds-iris-and-folds.png",
+        "sha256": "aefc23eb9cbb6ed936cfd0075b2e1d67ccf54d047f81e6fcad1f0a10e264d33c",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain reach-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Figure and title overlap and right credits match, with a wider head and skirt."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Black and white support navy, with hotter coral and skin."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Broad lashes and stippled irises differ from bold graphic iris marks."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Metal and broad folds are slicker than source striations."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The hierarchy is close, with fully readable title and a smaller imprint."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add discrete unequal oval catchlights and keep the pupil continuous.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer continuous iris contours and narrow folds on the sash"
+      },
+      {
+        "candidate": "reach-teal-sash-midtones.png",
+        "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain reach-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The hierarchy holds with a wider face and less white at the foot."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Global contrasts match, with concentrated red-white eye glare."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Broken iris and lid edges interrupt construction."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Hard white streaks look layered over the eyes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Serif, credit stack and roundel read, with a simpler rim and smaller imprint."
+          }
+        },
+        "quality": {
+          "score": 79,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Remove crossing eye reflections and simplify each iris to two rounded shapes of light.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer medium turquoise folds and quieter weave"
+      },
+      {
+        "candidate": "reach-iris-ink-and-sash-folds-iris.png",
+        "sha256": "b0bbb76355523ced6e20b4eb2f67e4253b8bd00309beb385e99b7c8f586ed103",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain reach-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Layering holds with a larger palm and more skirt at the foot."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Cool blue and teal hold against white, with more uniform peach."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Clean irises and thicker lashes sustain the drawing."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Smooth iris modeling is closer, while the sash retains broad bands."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Hierarchy is convincing with less bleed and a smaller imprint."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add two or three unequal cream catchlights with a continuous dark pupil.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer continuous iris contours with compact highlights"
+      }
+    ],
+    "reach-c": [
+      {
+        "candidate": "reach-teal-sash-midtones.png",
+        "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain reach-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The layout stack holds with a lower face and larger hand."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Electric blues and hotter pinks are stronger."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Eye glare breaks iris and lid contours."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Gold reads well, but broad blue sash bands lack fine folds."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The serif and roundel hold with less bleed and a hazy imprint."
+          }
+        },
+        "quality": {
+          "score": 81,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Keep eye catchlights as compact round shapes inside clean ink contours.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer medium turquoise folds and quieter weave"
+      },
+      {
+        "candidate": "reach-iris-ink-and-sash-folds-iris.png",
+        "sha256": "b0bbb76355523ced6e20b4eb2f67e4253b8bd00309beb385e99b7c8f586ed103",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain reach-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The layout stack holds with a larger foreground hand."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Peach and deep blue have stronger contrast than source."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Clean lids and irises have fewer bright round glints."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Broad sash bands have less surface distinction than source."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title and badge read, with the imprint too close to the trim."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add a pair of thin tapering fold lines flowing from the sash knot.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer continuous iris contours with compact highlights"
+      },
+      {
+        "candidate": "reach-iris-ink-and-sash-folds-iris-and-folds.png",
+        "sha256": "aefc23eb9cbb6ed936cfd0075b2e1d67ccf54d047f81e6fcad1f0a10e264d33c",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain reach-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The layout stack holds with added skirt mass."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Red eyes and dark blue are stronger."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Defined pupils sharpen the eyes, with heavier lashes."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Smooth highlights obscure long sash creases."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Uneven rules and a hazy footer differ under a similar hierarchy."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Narrow the highlight along a pair of tapering sash folds.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer continuous iris contours and narrow folds on the sash"
+      }
+    ],
+    "paper-a": [
+      {
+        "candidate": "reach-iris-ink-and-sash-folds-iris.png",
+        "sha256": "b0bbb76355523ced6e20b4eb2f67e4253b8bd00309beb385e99b7c8f586ed103",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain paper-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The skirt crowds the lower-left white wedge."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Palette relationships hold with hotter coral and flatter peach."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Heavier hand contours and upper lashes depart."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Smooth bands replace fine cloth ridges."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The serif and credits are clear, with a diffuse strip under the imprint."
+          }
+        },
+        "quality": {
+          "score": 84,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 90,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Restore a clean diagonal skirt edge where the white wedge begins.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer continuous iris contours with compact highlights"
+      },
+      {
+        "candidate": "reach-lower-left-paper-wedge.png",
+        "sha256": "d11d70a480199717ba4ab0720b80f64152b2186fc383efed3f5d383304c37e30",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain paper-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The diagonal hem restores the opening, with less chain detail."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Cobalt shadows are deeper and midtones warmer."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Clear eye shapes have heavier lashes and hand contours."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The sash remains broad and satin smooth."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The imprint crosses a crisp edge with a small halo and an inset title."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Continue thin tapered lines around the sash knot and through its folds.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer diagonal blue skirt with a clean lower-left white paper opening"
+      },
+      {
+        "candidate": "reach-teal-sash-midtones.png",
+        "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain paper-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The overall hierarchy holds, with a crowded lower-left corner."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Sharp red-white eye contrast exceeds the source."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Doubled iris and lid contours obscure the gaze."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Sash bands are smooth and glints are streaky."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title and roundel read with a diffuse imprint ground."
+          }
+        },
+        "quality": {
+          "score": 79,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 89,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Use a single continuous iris edge and a pair of defined catchlights.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer medium turquoise folds and quieter weave"
+      }
+    ],
+    "paper-b": [
+      {
+        "candidate": "reach-lower-left-paper-wedge.png",
+        "sha256": "d11d70a480199717ba4ab0720b80f64152b2186fc383efed3f5d383304c37e30",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain paper-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The layout holds with a wider empty wedge under the hand."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Warmer skin, vivid pink and deep cobalt depart from paler source light."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Broad fringe and lash fans and round fingertips differ from finer contours."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Gold glints are faceted and sash bands smooth."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title and badge read with an inset masthead and outlined imprint."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Restore a mostly horizontal steel chain through the lower-left opening.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer diagonal blue skirt with a clean lower-left white paper opening"
+      },
+      {
+        "candidate": "reach-teal-sash-midtones.png",
+        "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain paper-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "Chain anchors the left edge, but the skirt spreads farther left."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "White and navy hold while strong pale eye highlights jump from the face."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Intersecting pupil and lid marks obscure simple round catches."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Glassy eye flashes and broad gradient bands depart from narrow source strokes."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The imprint floats on a broad feathered clearing."
+          }
+        },
+        "quality": {
+          "score": 80,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 89,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Redraw two rounded catches per eye and keep the lids continuous.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer medium turquoise folds and quieter weave"
+      },
+      {
+        "candidate": "reach-iris-ink-and-sash-folds-iris.png",
+        "sha256": "b0bbb76355523ced6e20b4eb2f67e4253b8bd00309beb385e99b7c8f586ed103",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain paper-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The chain gives an edge rhythm, with a wider lower silhouette."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Dark and light masses align; peach face and vivid coral skew warm."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Clean irises and eyelids have heavier outlines and broad bangs."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Cuffs and sash have broader polished faces with fewer cloth grooves."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "Title, badge and credits signal print, with a diffuse imprint fade."
+          }
+        },
+        "quality": {
+          "score": 84,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 91,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Carry the skirt cleanly to trim with a letter-local halo.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer continuous iris contours with compact highlights"
+      }
+    ],
+    "paper-c": [
+      {
+        "candidate": "reach-iris-ink-and-sash-folds-iris.png",
+        "sha256": "b0bbb76355523ced6e20b4eb2f67e4253b8bd00309beb385e99b7c8f586ed103",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain paper-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Pose and credits align with a wider lower-left skirt."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Warmer flatter face and a white wash lighten the foot."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Clean eyelids and irises have heavier contours and smaller catches."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Polished gold and broad smooth sash bands depart from fine strokes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The hierarchy holds, with a broad halo behind the imprint."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Restore a defined diagonal opening and narrow the halo.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer continuous iris contours with compact highlights"
+      },
+      {
+        "candidate": "reach-teal-sash-midtones.png",
+        "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain paper-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The silhouette and credits align, with the skirt filling the corner."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Warm face, dark skirt and abrupt white peaks at the eyes shift values."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "Broken arcs interrupt iris and lash silhouettes."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Glazed eye glints and wide sheen bands depart from the source."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The credits and badge read clearly, but the imprint wash softens the edge."
+          }
+        },
+        "quality": {
+          "score": 80,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 90,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace crossing eye lines with two rounded catches within each iris.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer medium turquoise folds and quieter weave"
+      },
+      {
+        "candidate": "reach-lower-left-paper-wedge.png",
+        "sha256": "d11d70a480199717ba4ab0720b80f64152b2186fc383efed3f5d383304c37e30",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain paper-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "A diagonal skirt edge restores the lower-left opening."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The white wedge restores balance, with warmer hair and skin."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Coherent facial contours have smaller catches and thicker hand contour."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Gold is glossier with fewer fine sash folds."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "A tight imprint halo crosses the clean edge; title is inset."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Give each iris two rounded catches while retaining clean lash and pupil contours.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer diagonal blue skirt with a clean lower-left white paper opening"
+      }
+    ],
+    "chain-a": [
+      {
+        "candidate": "reach-lower-left-paper-wedge.png",
+        "sha256": "d11d70a480199717ba4ab0720b80f64152b2186fc383efed3f5d383304c37e30",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain chain-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The layout holds, with the lower-left chain run missing."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The white and navy masses hold with deeper palm shadow."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Finger outlines and upper lashes are heavier."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Broad blended bands replace fine angular sash folds."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title and credits follow hierarchy, with an inset masthead and low imprint."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 92,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add a shallow arc of steel links disappearing behind the skirt below the thumb.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer diagonal blue skirt with a clean lower-left white paper opening"
+      },
+      {
+        "candidate": "reach-teal-sash-midtones.png",
+        "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain chain-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The skirt crowds the lower-left wedge with a diagonal chain stub."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "A quick white fade crosses into the blue skirt above the imprint."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Doubled iris contours and jagged strokes interfere with drawing."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The chain is electric blue and sash bands are broad."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The hierarchy reads, with the imprint on a diffuse white patch."
+          }
+        },
+        "quality": {
+          "score": 82,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 86,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Restore a continuous iris border and two contained grouped catchlights.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer medium turquoise folds and quieter weave"
+      },
+      {
+        "candidate": "reach-paper-wedge-chain-return.png",
+        "sha256": "c80cbb24cfe5167c66b8cf1e84a61f9738530090341be0bb885ca31f5ab455a5",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain chain-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The steel chain bridges the white wedge while the masthead still sits inside trim."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Key contrast is similar with brighter cobalt and heavier palm shadow."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Contour weight is heavier at the fingers and lash strokes sharper."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "The silver links have alternating planes and the sash remains smoother."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title and credits read clearly, with a low imprint."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Round the iris glints and strengthen the red reflection below.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer shallow steel chain crossing the new lower-left opening"
+      }
+    ],
+    "chain-b": [
+      {
+        "candidate": "reach-paper-wedge-chain-return.png",
+        "sha256": "c80cbb24cfe5167c66b8cf1e84a61f9738530090341be0bb885ca31f5ab455a5",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain chain-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "A shallow chain arc tracks source rhythm below the wrist."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Scarlet hair and cobalt and fuchsia read denser."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Foreshortening holds, with thicker lashes and darker red irises."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Broad soft sash folds lack fine crease lines."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The cover hierarchy holds with a strong right title margin."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 92,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Lighten the lower iris and add one dominant round catch and small dot.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer shallow steel chain crossing the new lower-left opening"
+      },
+      {
+        "candidate": "reach-teal-sash-midtones.png",
+        "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain chain-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The skirt fills the white wedge while the chain meets the palm on a steep diagonal."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "White and black hold but gray haze softens the foot."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "Jagged marks cross the iris boundaries."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The chain is bright blue and the skirt fades into the imprint."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The credits and badge read with a cloudy imprint backing."
+          }
+        },
+        "quality": {
+          "score": 77,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 89,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the irises and lids with continuous contours and contained catches.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer medium turquoise folds and quieter weave"
+      },
+      {
+        "candidate": "reach-lower-left-paper-wedge.png",
+        "sha256": "d11d70a480199717ba4ab0720b80f64152b2186fc383efed3f5d383304c37e30",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain chain-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "A broad empty white wedge loses the lower chain rhythm."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Dark blue and pink make a harder split against paper."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Stable eyelids hold with narrower irises and heavier lines."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Broad turquoise planes and blue skirt folds are smoother."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The black-red title and credit hierarchy carry the print with a low imprint."
+          }
+        },
+        "quality": {
+          "score": 85,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 91,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Return a short steel chain from the left under the palm and behind the skirt.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer diagonal blue skirt with a clean lower-left white paper opening"
+      }
+    ],
+    "chain-c": [
+      {
+        "candidate": "reach-paper-wedge-chain-return.png",
+        "sha256": "c80cbb24cfe5167c66b8cf1e84a61f9738530090341be0bb885ca31f5ab455a5",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain chain-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Hand, lower chain and right credits follow the rhythm with an inset title."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Cobalt shadows and coral are more saturated."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Eye and hand contours are larger and heavier."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Smooth teal bands omit the narrow source striations."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The hierarchy holds, with smaller credits and a low imprint."
+          }
+        },
+        "quality": {
+          "score": 84,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 90,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add thin sash folds and restrained broken highlights along the contour.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer shallow steel chain crossing the new lower-left opening"
+      },
+      {
+        "candidate": "reach-teal-sash-midtones.png",
+        "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain chain-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "Flared cloth and a diagonal chain crowd the white opening."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The lower-left skirt fades behind the imprint instead of holding a clean boundary."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Busy rings and heavy lashes obscure source eye construction."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Electric-blue links and fragmented eye shine look harder."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The hierarchy reads with a smaller imprint on a soft wash."
+          }
+        },
+        "quality": {
+          "score": 76,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 84,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Rebuild each iris with two rounded catchlights and remove crossing white rings.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer medium turquoise folds and quieter weave"
+      },
+      {
+        "candidate": "reach-lower-left-paper-wedge.png",
+        "sha256": "d11d70a480199717ba4ab0720b80f64152b2186fc383efed3f5d383304c37e30",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach iris, paper and chain chain-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The lower-left white wedge is conspicuously empty without the chain."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Broad cobalt shadows and pink seams are stronger."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "A heavy hand contour and long hair alter the silhouette."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Large smooth bands omit crisp source folds."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The dominant serif and badge carry the hierarchy with a lower imprint."
+          }
+        },
+        "quality": {
+          "score": 84,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 89,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add one near-horizontal run of gray-teal chain behind the wrist.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer diagonal blue skirt with a clean lower-left white paper opening"
+      }
+    ]
+  }
+}

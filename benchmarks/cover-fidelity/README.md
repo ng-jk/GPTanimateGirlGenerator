@@ -1363,6 +1363,14 @@ The first two edits replaced the segmented iris reflections and condensed the si
 
 A third edit started from the same cover. It kept the round eyes, confined their light to small uneven catchlights and placed the tapered hair behind distinct oval shoulder pads. Three fresh blind reviewers scored it 86, 85 and 86 for style, 91, 92 and 92 for finish, and 95, 96 and 95 for cover type. It beat the previous selection by four or five style points in each matched review. The version stays within 0.13% of the source aspect ratio and changed 4.87% of sampled pixels outside the planned close-up windows. Reviewers found the pads too flat and the pale crown light too concentrated. The revision enters the shortlist at its lowest style score of 85. The ten-cover mean is 82.7, with zero at 100. The ledger holds 875 renders and 1,919 blind rechecks. [Drafts, crops, measurements and resolved reviews](rings-eye-ink-and-shoulder-layers-study.json)
 
+## Opening the lower-left paper on Reaching Cartographer
+
+Two edits simplified the fragmented iris highlights. One also changed two sash folds. The eye-only version won all three matched style comparisons with scores of 82, 84 and 83. Its finish scores were 88, 90 and 86. The sash variant scored 81, 83 and 82 for style. Reviewers preferred the readable iris contours, while several still wanted larger, rounded catchlights.
+
+A cut along the lower-left cobalt skirt reopened the white wedge under the hand and tightened the imprint halo. It scored 83, 82 and 85 for style in a fresh comparison, with finish scores of 87, 86 and 90. GPT Image removed the short chain from that corner. A follow-up restored a mostly horizontal run of steel links. It beat the previous selection and its immediate input in all three matched style reviews. Style scored 85, 80 and 81, finish scored 89, 86 and 84, and cover type scored 93, 92 and 90. Reviewers pointed to heavier eye and hand contours and broad smooth sash shading.
+
+Near-white pixels in the sampled lower-left area rose from 16.18% on the eye-only edit to 32.92% with the new skirt edge. Restoring the chain brought the share to 27.58%, compared with 38.28% in the reference. The chain edit changed 1.43% of sampled pixels outside its planned window. All four renders stayed within 0.13% of the reference aspect ratio. The shortlist still averages 82.7 for style, with zero at 100. The ledger holds 879 renders and 1,942 blind rechecks. [Prompts, crops, measurements and resolved reviews](reach-iris-paper-and-chain-study.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
