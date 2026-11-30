@@ -35530,6 +35530,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Split the large upper-tunic reflection into two or three smaller shapes that follow the folds, with a mix of crisp and feathered edges."
+    },
+    {
+      "candidate": "action-expression-ink-with-board.png",
+      "sha256": "623ca53fbf36aa3f4b8c29faa7fccee6b7a96463539cccd1a2b68ce188e4e25e",
+      "origin": "generated-retouch",
+      "variant": "Action expression ink, with-board",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, expression ink a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The reaching arm, windblown hair, and chain create a similar sweep across the white ground. The wider skirt dominates more of the lower half."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The navy, magenta, and gold sit close to the reference palette. The forearm shadow has a flatter edge, and the face stays more uniformly peach."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The tapered black lashes and upturned smile are close. The eyes have rounder, more uniformly outlined irises, and the forward palm has denser anatomical lines."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "Jagged lavender bands capture the painted hair sheen. The chain and palm have sharper, more continuous polished highlights."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The oversized black serif title, red Japanese accent, round volume badge, stacked credits, and small imprint follow the reference hierarchy. The masthead sits slightly higher."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Shape the larger iris into uneven burgundy, pink, and warm amber areas, using asymmetrical catchlights to bring it closer to the reference."
+    },
+    {
+      "candidate": "action-expression-ink-words.png",
+      "sha256": "a046f5f1ed48b65c715ca4166a44f77e02e75f14bd001c2c745c3782a8aed46d",
+      "origin": "generated-retouch",
+      "variant": "Action expression ink, words",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, expression ink a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The black masthead and leftward reach give the figure a similar silhouette. The wider skirt and looping chain occupy more of the lower white space."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The gradual pink shadow on the forearm is close to the reference. The cheeks and mouth use quieter, more uniform colors."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "The upper lash tapers cleanly. The large iris reads as a broad red shape with two circles, and the simplified mouth loses some of the reference smile's dimensionality."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "The hair keeps the broad broken lavender paint strokes. The bright metal edges and detailed palm compete with the restrained face."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The serif masthead, Japanese heading, bright circular badge, and bottom imprint make the same hierarchy readily legible. The credit stack is slightly lower."
+        }
+      },
+      "quality": {
+        "score": 89,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Redraw the nearer eye with a visible dark pupil, varied iris tones, and irregular catchlights so it carries the livelier expression of the reference."
     }
   ],
   "crossChecks": [
@@ -53219,6 +53311,83 @@
         "type": 98
       },
       "note": "Replace the broad violet chest streaks with a compact pale reflection over the raised fold and a deep navy shadow directly below it."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "expression-ink-a",
+      "scores": {
+        "style": 81,
+        "quality": 89,
+        "type": 98
+      },
+      "note": "Consolidate the facial highlights into a few coherent eye catchlights and one soft nose highlight, removing the scattered streaks around the lashes and lips."
+    },
+    {
+      "candidate": "action-expression-ink-with-board.png",
+      "reference": "ref-08",
+      "group": "expression-ink-b",
+      "scores": {
+        "style": 81,
+        "quality": 89,
+        "type": 97
+      },
+      "note": "Repaint the forearm shadow as a feathered rose band and simplify the palm to a few flat shaded planes."
+    },
+    {
+      "candidate": "action-expression-ink-words.png",
+      "reference": "ref-08",
+      "group": "expression-ink-b",
+      "scores": {
+        "style": 83,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Rebuild the near iris with a dark pupil, irregular red and pink facets, and highlights of varied sizes."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "expression-ink-b",
+      "scores": {
+        "style": 79,
+        "quality": 84,
+        "type": 96
+      },
+      "note": "Replace the cheek and lip reflection streaks with broad pink planes and retain one small highlight on the nose."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "expression-ink-c",
+      "scores": {
+        "style": 83,
+        "quality": 89,
+        "type": 98
+      },
+      "note": "Simplify the eye rendering to one tapered upper lash contour and a few broad iris reflections."
+    },
+    {
+      "candidate": "action-expression-ink-words.png",
+      "reference": "ref-08",
+      "group": "expression-ink-c",
+      "scores": {
+        "style": 80,
+        "quality": 87,
+        "type": 98
+      },
+      "note": "Break up the iris reflections into asymmetrical patches of different sizes to recover the source’s more expressive eye drawing."
+    },
+    {
+      "candidate": "action-expression-ink-with-board.png",
+      "reference": "ref-08",
+      "group": "expression-ink-c",
+      "scores": {
+        "style": 84,
+        "quality": 91,
+        "type": 98
+      },
+      "note": "Soften the long forearm shadow boundary through its central span and retain crisp edges at the wrist and sleeve."
     }
   ]
 }
