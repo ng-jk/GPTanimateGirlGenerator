@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.9/100** for style, with a range of **77–86/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. The latest Tide replacement beat the outgoing cover in all three matched style reviews and scored 92–93 for finish. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **82.2/100** for style, with a range of **77–86/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. The latest Leap replacement beat the outgoing cover in all three matched style reviews and scored 92–94 for finish. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -1296,6 +1296,16 @@ GPT Image enlarged the links at the left trim and along the return above the ski
 The edit kept the older render's angled knee and blue cuff and repainted the knee in cooler, lighter tones. It scored 84, 85 and 84 for style against 81, 84 and 78 for the selected cover and 82, 83 and 83 for its starting image. Illustration finish was 92, 93 and 93 and cover type was 98, 98 and 99. Reviewers preferred the knee silhouette and muted light. They noted the remaining broad smooth gradient and asked for smaller distinct reflection shapes. [Prompt and crop recipe](tide-archived-angled-knee-paint-experiments.json) · [Blind comparisons](tide-archived-angled-knee-paint-paired.json)
 
 In the piping and pale-blue turn crop, mean luminance rose from 0.428 to 0.526, against 0.529 in the reference. The render held the reference ratio within 0.07% and changed 2.60% of sampled pixels outside the planned window. It enters the shortlist at its lowest style score of 84, raising the ten-cover average from 81.8 to 81.9. Zero covers reach 100. The ledger holds 858 renders and 1,810 blind rechecks. [Measurements](tide-archived-angled-knee-paint-measurements.json) · [Updated selection](reviews.json)
+
+## Grouping the palm paint on Action's heavier-chain version
+
+GPT Image grouped the palm shading into broader pink and ivory paint while leaving the heavier left chain and waist return in place. The edit scored 78, 78 and 79 for style, against 84, 83 and 85 for the selected cover and 76, 79 and 76 for its starting image. Finish scored 90, 89 and 88. Reviewers saw a quieter palm with too soft a transition at the wrist and too few tapered crease marks. The repaint held the reference aspect ratio within 0.07% and changed 1.76% of sampled pixels outside the planned window. [Prompt and crops](action-chain-version-palm-shadow-experiments.json) · [Blind comparisons](action-chain-version-palm-shadow-paired.json) · [Measurements](action-chain-version-palm-shadow-measurements.json)
+
+## Breaking up Leap's fringe and bun highlights
+
+GPT Image used two matching crops to turn broad glossy hair reflections into short separated blue and lavender marks on the existing teal locks. It scored 86, 87 and 86 for style against 82, 83 and 84 for the starting cover. Illustration finish scored 94, 94 and 92 and cover type scored 98, 99 and 95. Reviewers saw more distinct painted reflections and flagged the dense bright detail on the glove and face. The edit held the source aspect ratio within 0.13% and changed 3.08% of sampled pixels outside the planned window. It enters the shortlist at 86. [Prompt and crops](leap-broken-fringe-and-bun-light-experiments.json) · [Blind comparisons](leap-broken-fringe-and-bun-light-paired.json) · [Measurements](leap-broken-fringe-and-bun-light-measurements.json)
+
+The ten-cover average rises from 81.9 to 82.2, with zero covers at 100. The ledger holds 860 renders and 1,826 blind rechecks. [Updated selection](reviews.json)
 
 ## Run the benchmark
 

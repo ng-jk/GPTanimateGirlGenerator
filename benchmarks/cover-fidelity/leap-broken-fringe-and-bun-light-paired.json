@@ -1,0 +1,535 @@
+{
+  "anchor": "leap-material-study-teal-locks.png",
+  "references": [
+    "ref-21"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, leap-broken-fringe-and-bun-light a",
+    "independent blind visual reviewer, leap-broken-fringe-and-bun-light b",
+    "independent blind visual reviewer, leap-broken-fringe-and-bun-light c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "leap-broken-fringe-and-bun-light.png",
+      "reviewed": 3,
+      "wins": 3,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 86,
+        "median": 86,
+        "maximum": 87
+      },
+      "pairedStyleDifference": {
+        "minimum": 2,
+        "median": 4,
+        "maximum": 4
+      },
+      "quality": {
+        "minimum": 92,
+        "median": 94,
+        "maximum": 94
+      },
+      "type": {
+        "minimum": 95,
+        "median": 98,
+        "maximum": 99
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, leap-broken-fringe-and-bun-light a",
+          "anchorStyle": 82,
+          "style": 86,
+          "quality": 94,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, leap-broken-fringe-and-bun-light b",
+          "anchorStyle": 83,
+          "style": 87,
+          "quality": 94,
+          "type": 99
+        },
+        {
+          "reviewer": "independent blind visual reviewer, leap-broken-fringe-and-bun-light c",
+          "anchorStyle": 84,
+          "style": 86,
+          "quality": 92,
+          "type": 95
+        }
+      ]
+    },
+    {
+      "candidate": "leap-printed-apron-glove-planes.png",
+      "reviewed": 3,
+      "wins": 0,
+      "ties": 0,
+      "losses": 3,
+      "style": {
+        "minimum": 72,
+        "median": 73,
+        "maximum": 74
+      },
+      "pairedStyleDifference": {
+        "minimum": -12,
+        "median": -9,
+        "maximum": -9
+      },
+      "quality": {
+        "minimum": 87,
+        "median": 90,
+        "maximum": 91
+      },
+      "type": {
+        "minimum": 92,
+        "median": 94,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, leap-broken-fringe-and-bun-light a",
+          "anchorStyle": 82,
+          "style": 73,
+          "quality": 90,
+          "type": 94
+        },
+        {
+          "reviewer": "independent blind visual reviewer, leap-broken-fringe-and-bun-light b",
+          "anchorStyle": 83,
+          "style": 74,
+          "quality": 91,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, leap-broken-fringe-and-bun-light c",
+          "anchorStyle": 84,
+          "style": 72,
+          "quality": 87,
+          "type": 92
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "a": [
+      {
+        "candidate": "leap-material-study-teal-locks.png",
+        "sha256": "557f7cd2b2234e14b19a6a8f198482a781430075d3442ffb53f0f3414bcf1d5a",
+        "origin": "generated-retouch",
+        "variant": "shared material study, reviewer-directed local paint repair",
+        "references": [
+          "ref-21"
+        ],
+        "reviewer": "independent blind visual reviewer, leap-broken-fringe-and-bun-light a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised arm, foreshortened glove, and outsized skirt give the cover a similar silhouette and page fill."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The deep blue and red blocks fit, while the hair highlights are muted and the face is warmer and shinier."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The facial outlines are emphatic, with extra accents at the eyes and mouth."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The hair reflections form soft bands, while the skin and glove show numerous small glossy facets."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The overlapping masthead, left badge, and outlined right credits reproduce the hierarchy clearly."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the broad pink hair reflection into a few irregular pale pink and teal highlight patches."
+      },
+      {
+        "candidate": "leap-broken-fringe-and-bun-light.png",
+        "sha256": "6462c513b00fee8e18177e745d55d0f465a1466229b3cb54f023c7624d545d36",
+        "origin": "generated-retouch",
+        "variant": "Leap compact blue and lavender hair highlights on existing teal locks",
+        "references": [
+          "ref-21"
+        ],
+        "reviewer": "independent blind visual reviewer, leap-broken-fringe-and-bun-light a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised sleeve and thrust glove anchor the same diagonal, with strong skirt mass at the foot of the cover."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Cool blue-violet catches improve the teal hair, though the face still has many small bright highlights."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Segmented hair shading and heavy lashes are clear, with more small facial marks than the reference."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Broken hair catches and broad blue fabric planes are close, while the skin retains a glassier finish."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized covered title and strongly outlined credits retain the reference’s order at thumbnail size."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Remove the small white highlights around the eyes and nose, keeping just a broad blush plane and the strongest eye catches."
+      },
+      {
+        "candidate": "leap-printed-apron-glove-planes.png",
+        "sha256": "2516ddc5b059ee5aaaa951d34c1870c3e846a1d25edf35c62537d5570d848530",
+        "origin": "generated-retouch",
+        "variant": "glove plane comparison",
+        "references": [
+          "ref-21"
+        ],
+        "reviewer": "independent blind visual reviewer, leap-broken-fringe-and-bun-light a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 14,
+            "evidence": "The smaller face and longer upper body open a large white gap above the skirt, weakening the compact diagonal."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The teal and cobalt colors are recognizable, while white and violet glints dominate the figure."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "Fine strands, contours, and internal accents make the figure read more delicately than the source."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Repeated sharp specular glints make hair and uniform look similarly glossy."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The masthead and badge are clear, but the smaller creator credits recede into the skirt."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Enlarge the head, upper body, and pointing glove together so the upper figure fills more of the central white field."
+      }
+    ],
+    "b": [
+      {
+        "candidate": "leap-printed-apron-glove-planes.png",
+        "sha256": "2516ddc5b059ee5aaaa951d34c1870c3e846a1d25edf35c62537d5570d848530",
+        "origin": "generated-retouch",
+        "variant": "glove plane comparison",
+        "references": [
+          "ref-21"
+        ],
+        "reviewer": "independent blind visual reviewer, leap-broken-fringe-and-bun-light b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 13,
+            "evidence": "The raised arm and pointing hand preserve the gesture. The narrow waist and dome-shaped skirt change the foreshortened silhouette."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The reference's teal hair, deep blue cloth, and red trim are present. Bright blue and pink highlights travel farther across the figure."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The face and glove have clear contours. Fine looping strands and small facial accents increase line density."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Broken hair highlights echo the reference. The sleeve and bodice have a stronger lacquer-like gloss."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The oversized black serif and number badge establish the same hierarchy. The credits read smaller and lower."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Bring the forward glove closer and angle the skirt folds outward from the hip to strengthen the leap's foreshortening."
+      },
+      {
+        "candidate": "leap-material-study-teal-locks.png",
+        "sha256": "557f7cd2b2234e14b19a6a8f198482a781430075d3442ffb53f0f3414bcf1d5a",
+        "origin": "generated-retouch",
+        "variant": "shared material study, reviewer-directed local paint repair",
+        "references": [
+          "ref-21"
+        ],
+        "reviewer": "independent blind visual reviewer, leap-broken-fringe-and-bun-light b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The larger head, thrust-forward glove, and lifted skirt folds reproduce the reference's depth and page fill."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The low-value navy mass and bright red trim are close. The hair stays darker and the glove shifts toward periwinkle."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The overlapping face and glove shapes read clearly. The eyes and ear carry more small accents."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The cloth folds have convincing weight. The hair reflections are smooth continuous ribbons where the reference breaks into short strokes."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The masthead overlap, badge placement, and credits track the reference closely. The badge has a thicker metallic rim."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 99,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the continuous highlight on the front fringe into shorter, irregular cool highlights."
+      },
+      {
+        "candidate": "leap-broken-fringe-and-bun-light.png",
+        "sha256": "6462c513b00fee8e18177e745d55d0f465a1466229b3cb54f023c7624d545d36",
+        "origin": "generated-retouch",
+        "variant": "Leap compact blue and lavender hair highlights on existing teal locks",
+        "references": [
+          "ref-21"
+        ],
+        "reviewer": "independent blind visual reviewer, leap-broken-fringe-and-bun-light b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The pointing glove, raised arm, and sideways skirt flare produce a close silhouette. The hair loops cluster more tightly around the head."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The dark teal hair and blue uniform are close. The lavender accents run cooler than the reference's pale pink and cyan highlights."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "Jagged fringe highlights and strong contours help the locks read individually. The eyes and face retain denser small marks."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "The broken paint edges on the fringe are close. Glove highlights are brighter and more violet across the knuckles."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The masthead, number disc, and outlined credits have a close reading order and scale. The title is set farther in from the edges."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 99,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Shift the forward glove highlights from lavender to pale cyan and reduce the brightest knuckle accents."
+      }
+    ],
+    "c": [
+      {
+        "candidate": "leap-printed-apron-glove-planes.png",
+        "sha256": "2516ddc5b059ee5aaaa951d34c1870c3e846a1d25edf35c62537d5570d848530",
+        "origin": "generated-retouch",
+        "variant": "glove plane comparison",
+        "references": [
+          "ref-21"
+        ],
+        "reviewer": "independent blind visual reviewer, leap-broken-fringe-and-bun-light c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 13,
+            "evidence": "The pointing arm rises steeply and the centered bell-shaped skirt reduces the reference’s sideways sweep."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Pale blue and lavender hair reflections are present, with higher overall highlight contrast."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "Fine flyaways and detailed facial marks produce a busier face and hair silhouette."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Sharp streaks across the hair and sleeves make the surfaces look more uniformly glossy."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The masthead and volume roundel read clearly, while the credits are small against the skirt."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 92,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Lower the pointing forearm to a near-horizontal angle and flare the skirt toward the right edge."
+      },
+      {
+        "candidate": "leap-broken-fringe-and-bun-light.png",
+        "sha256": "6462c513b00fee8e18177e745d55d0f465a1466229b3cb54f023c7624d545d36",
+        "origin": "generated-retouch",
+        "variant": "Leap compact blue and lavender hair highlights on existing teal locks",
+        "references": [
+          "ref-21"
+        ],
+        "reviewer": "independent blind visual reviewer, leap-broken-fringe-and-bun-light c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The bent pointing arm, upright sleeve, and broad off-center skirt echo the reference’s leap."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Deep navy and warm gold register well, with darker hair and more localized lavender reflections."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The hand silhouette reads clearly, while iris detail and facial sparkle marks are more intricate than the source."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Broken lavender hair reflections are close, though the glove has denser, harder fold highlights."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The large serif, stacked credits, and bottom imprint read together, with a shinier gold roundel."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Simplify the glove to a few broad blue-gray planes and reserve bright highlights for the main folds."
+      },
+      {
+        "candidate": "leap-material-study-teal-locks.png",
+        "sha256": "557f7cd2b2234e14b19a6a8f198482a781430075d3442ffb53f0f3414bcf1d5a",
+        "origin": "generated-retouch",
+        "variant": "shared material study, reviewer-directed local paint repair",
+        "references": [
+          "ref-21"
+        ],
+        "reviewer": "independent blind visual reviewer, leap-broken-fringe-and-bun-light c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised sleeve, forward hand, and wide skirt keep the printed reference’s main silhouette."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The dark teal hair and rich blue cloth stay in range, with a smoother pink sheen near the top."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The bold hair and glove outlines read well, though the eyes and cheek still carry extra sparkle detail."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The hair reads as broad polished ribbons and the glove has numerous sharp highlights."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The black title and right-side credit stack are well placed, with more metallic contrast in the volume badge."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the smooth fringe sheen into irregular cool white and lavender strokes."
+      }
+    ]
+  }
+}

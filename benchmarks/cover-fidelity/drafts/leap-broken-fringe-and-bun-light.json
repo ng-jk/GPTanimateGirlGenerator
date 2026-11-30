@@ -1,0 +1,46 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Break the long glossy highlights on the original Leap cover into short blue and lavender paint shapes.",
+  "focal": "The original lively eyes and raised arm, with dark teal hair and a few discontinuous highlights.",
+  "decisions": {
+    "moment": "Keep the exact same original gesture and print composition.",
+    "values": "Maintain dark teal shadow as the largest hair mass and reserve mid-light for a few compact reflections.",
+    "light": "Short irregular pastel blue and lavender facets across the crown, separated by solid teal at strand boundaries.",
+    "space": "Keep all original long lock outlines, fringe, bun, hair silhouette, and overlaps with raised sleeve and masthead.",
+    "color": "Dark teal, indigo and quiet cobalt, with isolated pale lavender and ice-blue glints.",
+    "material": "Short broad painted chips with some softer shoulders, supported by tapered dark separation.",
+    "finish": "Keep the full original tall printed cover, all artwork outside the local adjustment and every letter."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/leap-material-study-teal-locks.png",
+      "use": "Edit this full original generated artwork in place. Retain its character identities, print design, and everything outside the named change."
+    },
+    {
+      "id": "detail",
+      "role": "finish",
+      "file": "../reference-inputs/leap-broken-fringe-and-bun-light-board.png",
+      "use": "These crops show broken pale blue-lavender shapes catching on broad dark teal locks. Use their separation, color and brief irregular edges inside the existing strands of Image 1."
+    }
+  ],
+  "change": [
+    "Inside the dark teal hair only, keep the same fringe outline, curled locks and visible bun. Break the long continuous purple reflected bands into three or four uneven short blue-lavender paint shapes. Use an ice-blue turn over the lit part of the fringe, two shorter lavender chips further down, and a small pale blue wedge on the upper bun. Leave intentional deep teal spaces between them at the existing strand boundaries. Soften where each shape fades across a lock, with a sharper stop at an overlap. Keep the rest of the hair mostly deep teal. Preserve exact forehead, eyes, face, neck, arms, existing ink contours, hair movement, masthead overlap, all other colors and print."
+  ],
+  "preserve": [
+    "Keep the entire original 477:824 portrait, face, expression, glove, body, skirt, equipment, exact lettering and cover lines. Change paint on the existing fringe and bun only."
+  ],
+  "exclude": [
+    "single continuous glossy band",
+    "electric lines",
+    "white sparkle dots",
+    "new flyaways",
+    "changed face or print",
+    "border"
+  ]
+}

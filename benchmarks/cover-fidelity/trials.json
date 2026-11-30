@@ -39486,6 +39486,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Break the broad foreground stocking highlight into a short cyan edge light and two softer patches that follow the bend."
+    },
+    {
+      "candidate": "action-chain-version-palm-shadow.png",
+      "sha256": "8db77d1ed62737c5e28cb31657ddcd9cfd75a0caf2601b579c97b1910b236256",
+      "origin": "generated-retouch",
+      "variant": "Action medium-chain version with connected pale and rose palm paint",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, action-chain-version-palm-shadow a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The reaching arm and jacket flare carry the pose, while the slim waist chain leaves the lower left open."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The teal and magenta accents track the reference, but the forearm has a softer pink transition."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The hand has sparse interior lines and the hair breaks into many small angular locks."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "The skirt sheen is smoother and more continuous than the reference’s broken highlights."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The oversized serif title, red badge, and stacked credits establish the hierarchy, though the title sits slightly high."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Shape the underside of the forearm into a firmer rose shadow band with a narrow warm rim."
+    },
+    {
+      "candidate": "leap-broken-fringe-and-bun-light.png",
+      "sha256": "6462c513b00fee8e18177e745d55d0f465a1466229b3cb54f023c7624d545d36",
+      "origin": "generated-retouch",
+      "variant": "Leap compact blue and lavender hair highlights on existing teal locks",
+      "references": [
+        "ref-21"
+      ],
+      "reviewer": "independent blind visual reviewer, leap-broken-fringe-and-bun-light a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "The raised sleeve and thrust glove anchor the same diagonal, with strong skirt mass at the foot of the cover."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Cool blue-violet catches improve the teal hair, though the face still has many small bright highlights."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "Segmented hair shading and heavy lashes are clear, with more small facial marks than the reference."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "Broken hair catches and broad blue fabric planes are close, while the skin retains a glassier finish."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The oversized covered title and strongly outlined credits retain the reference’s order at thumbnail size."
+        }
+      },
+      "quality": {
+        "score": 94,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Remove the small white highlights around the eyes and nose, keeping just a broad blush plane and the strongest eye catches."
     }
   ],
   "crossChecks": [
@@ -61608,6 +61700,182 @@
         "type": 99
       },
       "note": "Raise the stocking midtones and shape its blue highlight into a broader, irregular reflection."
+    },
+    {
+      "candidate": "action-matched-material-details-with-board.png",
+      "reference": "ref-08",
+      "group": "action-chain-version-palm-shadow-a",
+      "scores": {
+        "style": 84,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Shift the large diagonal chain down so clear paper surrounds both creator names."
+    },
+    {
+      "candidate": "action-archived-collar-chain-weight.png",
+      "reference": "ref-08",
+      "group": "action-chain-version-palm-shadow-a",
+      "scores": {
+        "style": 76,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Replace the long white forearm streak with a broad pale plane and a thin warm edge."
+    },
+    {
+      "candidate": "action-archived-collar-chain-weight.png",
+      "reference": "ref-08",
+      "group": "action-chain-version-palm-shadow-b",
+      "scores": {
+        "style": 79,
+        "quality": 91,
+        "type": 98
+      },
+      "note": "Replace the narrow white forearm streak with one broad pale plane and reduce the finger-joint accents."
+    },
+    {
+      "candidate": "action-chain-version-palm-shadow.png",
+      "reference": "ref-08",
+      "group": "action-chain-version-palm-shadow-b",
+      "scores": {
+        "style": 78,
+        "quality": 89,
+        "type": 98
+      },
+      "note": "Add two restrained angular palm creases and carry the lower shadow edge through the wrist."
+    },
+    {
+      "candidate": "action-matched-material-details-with-board.png",
+      "reference": "ref-08",
+      "group": "action-chain-version-palm-shadow-b",
+      "scores": {
+        "style": 83,
+        "quality": 93,
+        "type": 98
+      },
+      "note": "Move the large diagonal chain away from the credit stack so more white space frames the names."
+    },
+    {
+      "candidate": "action-archived-collar-chain-weight.png",
+      "reference": "ref-08",
+      "group": "action-chain-version-palm-shadow-c",
+      "scores": {
+        "style": 76,
+        "quality": 88,
+        "type": 94
+      },
+      "note": "Give the forearm a firmer rose shadow band with a narrow warm rim."
+    },
+    {
+      "candidate": "action-matched-material-details-with-board.png",
+      "reference": "ref-08",
+      "group": "action-chain-version-palm-shadow-c",
+      "scores": {
+        "style": 85,
+        "quality": 91,
+        "type": 94
+      },
+      "note": "Reduce the scale of the diagonal chain links and move them below the credit stack."
+    },
+    {
+      "candidate": "action-chain-version-palm-shadow.png",
+      "reference": "ref-08",
+      "group": "action-chain-version-palm-shadow-c",
+      "scores": {
+        "style": 79,
+        "quality": 88,
+        "type": 94
+      },
+      "note": "Add a short, tapered crease and a defined shadow edge at the heel of the palm."
+    },
+    {
+      "candidate": "leap-material-study-teal-locks.png",
+      "reference": "ref-21",
+      "group": "leap-broken-fringe-and-bun-light-a",
+      "scores": {
+        "style": 82,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Break the broad pink hair reflection into a few irregular pale pink and teal highlight patches."
+    },
+    {
+      "candidate": "leap-printed-apron-glove-planes.png",
+      "reference": "ref-21",
+      "group": "leap-broken-fringe-and-bun-light-a",
+      "scores": {
+        "style": 73,
+        "quality": 90,
+        "type": 94
+      },
+      "note": "Enlarge the head, upper body, and pointing glove together so the upper figure fills more of the central white field."
+    },
+    {
+      "candidate": "leap-printed-apron-glove-planes.png",
+      "reference": "ref-21",
+      "group": "leap-broken-fringe-and-bun-light-b",
+      "scores": {
+        "style": 74,
+        "quality": 91,
+        "type": 97
+      },
+      "note": "Bring the forward glove closer and angle the skirt folds outward from the hip to strengthen the leap's foreshortening."
+    },
+    {
+      "candidate": "leap-material-study-teal-locks.png",
+      "reference": "ref-21",
+      "group": "leap-broken-fringe-and-bun-light-b",
+      "scores": {
+        "style": 83,
+        "quality": 92,
+        "type": 99
+      },
+      "note": "Break the continuous highlight on the front fringe into shorter, irregular cool highlights."
+    },
+    {
+      "candidate": "leap-broken-fringe-and-bun-light.png",
+      "reference": "ref-21",
+      "group": "leap-broken-fringe-and-bun-light-b",
+      "scores": {
+        "style": 87,
+        "quality": 94,
+        "type": 99
+      },
+      "note": "Shift the forward glove highlights from lavender to pale cyan and reduce the brightest knuckle accents."
+    },
+    {
+      "candidate": "leap-printed-apron-glove-planes.png",
+      "reference": "ref-21",
+      "group": "leap-broken-fringe-and-bun-light-c",
+      "scores": {
+        "style": 72,
+        "quality": 87,
+        "type": 92
+      },
+      "note": "Lower the pointing forearm to a near-horizontal angle and flare the skirt toward the right edge."
+    },
+    {
+      "candidate": "leap-broken-fringe-and-bun-light.png",
+      "reference": "ref-21",
+      "group": "leap-broken-fringe-and-bun-light-c",
+      "scores": {
+        "style": 86,
+        "quality": 92,
+        "type": 95
+      },
+      "note": "Simplify the glove to a few broad blue-gray planes and reserve bright highlights for the main folds."
+    },
+    {
+      "candidate": "leap-material-study-teal-locks.png",
+      "reference": "ref-21",
+      "group": "leap-broken-fringe-and-bun-light-c",
+      "scores": {
+        "style": 84,
+        "quality": 91,
+        "type": 95
+      },
+      "note": "Break the smooth fringe sheen into irregular cool white and lavender strokes."
     }
   ]
 }

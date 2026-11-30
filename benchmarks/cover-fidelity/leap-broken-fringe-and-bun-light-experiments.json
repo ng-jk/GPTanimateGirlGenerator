@@ -1,0 +1,24 @@
+{
+  "method": "Break the broad hair reflections with two matching finish crops. Compare the selected cover, the edit and an earlier apron-and-glove version.",
+  "origin": "generated-retouch",
+  "reference": "ref-21",
+  "anchor": "leap-material-study-teal-locks.png",
+  "target": "leap-material-study-teal-locks.png",
+  "archive": "leap-printed-apron-glove-planes.png",
+  "candidate": "leap-broken-fringe-and-bun-light.png",
+  "sampling": "regions/leap-broken-fringe-and-bun-light.json",
+  "reviewRegions": "regions/leap-broken-fringe-and-bun-light.json",
+  "draft": "drafts/leap-broken-fringe-and-bun-light.json",
+  "targetSha256": "557f7cd2b2234e14b19a6a8f198482a781430075d3442ffb53f0f3414bcf1d5a",
+  "archiveSha256": "2516ddc5b059ee5aaaa951d34c1870c3e846a1d25edf35c62537d5570d848530",
+  "board": {
+    "file": "leap-broken-fringe-and-bun-light-board.png",
+    "recipe": "boards/leap-broken-fringe-and-bun-light.json",
+    "sha256": "ef5e085b7bfbf4f6171f240f565b497e3e02f7a815e38520dc6a9c7870119d7d"
+  },
+  "attachments": [
+    "leap-material-study-teal-locks.png",
+    "leap-broken-fringe-and-bun-light-board.png"
+  ],
+  "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nBreak the long glossy highlights on the original Leap cover into short blue and lavender paint shapes.\n\nChange only these elements:\n- Inside the dark teal hair only, keep the same fringe outline, curled locks and visible bun. Break the long continuous purple reflected bands into three or four uneven short blue-lavender paint shapes. Use an ice-blue turn over the lit part of the fringe, two shorter lavender chips further down, and a small pale blue wedge on the upper bun. Leave intentional deep teal spaces between them at the existing strand boundaries. Soften where each shape fades across a lock, with a sharper stop at an overlap. Keep the rest of the hair mostly deep teal. Preserve exact forehead, eyes, face, neck, arms, existing ink contours, hair movement, masthead overlap, all other colors and print.\n\nPreserve these elements:\n- Keep the entire original 477:824 portrait, face, expression, glove, body, skirt, equipment, exact lettering and cover lines. Change paint on the existing fringe and bun only.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this full original generated artwork in place. Retain its character identities, print design, and everything outside the named change.\nImage 2 (finish): These crops show broken pale blue-lavender shapes catching on broad dark teal locks. Use their separation, color and brief irregular edges inside the existing strands of Image 1.\n\nKeep the image free of single continuous glossy band, electric lines, white sparkle dots, new flyaways, changed face or print, border."
+}
