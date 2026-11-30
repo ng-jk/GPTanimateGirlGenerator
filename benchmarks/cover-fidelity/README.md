@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **82.7/100** for style, with a range of **79–86/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. All ten renders are within 0.13% of their reference aspect ratios. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **82.8/100** for style, with a range of **79–86/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 93–98. All ten renders are within 0.13% of their reference aspect ratios. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -1378,6 +1378,12 @@ Both initial edits kept the restored chain and white opening. They thinned the i
 A follow-up added a small light and two finger-base creases. All three reviewers scored it 82 for style and preferred it to its hand-only input. Finish ranged from 87 to 90. A final placement guide put a narrower light beside the web. It scored 84, 84 and 82 for style and 87, 89 and 82 for finish. Two reviewers preferred the broader light in the preceding version. The page-size guide edit altered 4.07% of sampled pixels outside its planned window, compared with 0.92% on the light-and-creases pass. All four variants held the source aspect ratio within 0.13%.
 
 The ten-cover mean is 82.7, with zero at 100. The ledger holds 883 renders and 1,968 blind rechecks. [Drafts, placement guide recipe, measurements and blind scores](reach-palm-paint-and-placement-study.json)
+
+## Raising the broad midtones on Throne's cape
+
+GPT Image opened the dark outer folds toward warm crimson while preserving the figure, gloves and chair. Mean luminance in the left and right cape samples rose from 0.260 and 0.254 to 0.299 and 0.302. The respective source samples measure 0.344 and 0.323. The edit held the reference aspect ratio within 0.07% and changed 2.76% of sampled pixels outside the planned cape windows.
+
+Three fresh blind reviewers scored the edit 85, 84 and 84 for style, 93, 90 and 90 for finish, and 94, 93 and 95 for cover type. They preferred the broader warm red and found the new pink reflections too continuous along some ridges. The edit beat the selected cover in all three matched comparisons. It enters the shortlist at its lowest style score of 84. The ten-cover mean is 82.8, with zero at 100. The ledger holds 884 renders and 1,976 blind rechecks. [Prompt, reference board, measurements and matched reviews](throne-cape-open-vermilion-planes-study.json)
 
 ## Run the benchmark
 

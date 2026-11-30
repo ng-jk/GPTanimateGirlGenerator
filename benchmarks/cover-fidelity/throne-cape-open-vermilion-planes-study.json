@@ -1,0 +1,1013 @@
+{
+  "reference": "ref-14",
+  "sourceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+  "anchor": "throne-cape-bounded-warm-reflections.png",
+  "archive": "throne-broad-crimson-cape-planes.png",
+  "candidate": "throne-cape-open-vermilion-planes.png",
+  "sha256": "8abc5c8848ff604a879e663522caa8e319e3384341183e280c8f0f45e850caec",
+  "priorDigests": {
+    "throne-cape-bounded-warm-reflections.png": "66371641490a186db8d8e96c597a377b1620a3164ba47ecae1b2d0a6babb93cf",
+    "throne-broad-crimson-cape-planes.png": "97883b091368364f53284f6863324e21fc8eaa10064a637b6920c0657a2f9a91"
+  },
+  "origin": "generated-retouch",
+  "draft": "drafts/throne-cape-open-vermilion-planes.json",
+  "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRaise the middle value of the original crimson cape on both sides of the seated figure.\n\nChange only these elements:\n- Edit the red cape only. On each side of the original cover, bring the broad outer fold faces toward a warmer, clearly lit crimson midtone. Open up each facing plane with opaque red between the existing ridge and the next dark edge. Keep approximately the large middle portion of each surface in that warm red, allowing a much smaller maroon shaded channel to hug the deepest overlap and the outside turn. Work mainly from the gold shoulders down to the white glove cuffs, with a short, soft reflected change on the cape immediately below each cuff. Keep the current red fold direction and every exact contour. Leave the current short warm glints in place. Integrate each existing glint into its surrounding lit red with a short dusty rose transition. The whole cape should read as warm red satin in broad painted faces, with rich small dark accents and only local gloss.\n\nPreserve these elements:\n- Return the entire original 477:824 portrait. Preserve the original face, expression, pose, gloves, knee, chair, background, uniform, hardware, side trim, all typography and imprint. Keep the exact original cape edges and contacts.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this full original cover. Preserve the entire figure, red cape edges, shoulder pieces, gloves, dark knees, chair and type. Keep existing cape contours and short highlights.\nImage 2 (finish): Read the relative coverage of broad warm medium red, narrow dark recesses, and short pale red reflections on the cape. Apply those three values within the original folds of Image 1.\n\nKeep the image free of flat uniform scarlet everywhere, new bright pink stripes, orange cloth, changed uniform, new type, new seam outlines.",
+  "attachments": [
+    "throne-cape-bounded-warm-reflections.png",
+    "throne-cape-open-vermilion-planes-board.png"
+  ],
+  "board": {
+    "file": "throne-cape-open-vermilion-planes-board.png",
+    "recipe": "boards/throne-cape-open-vermilion-planes.json",
+    "sha256": "44954b8634a26f4b39dbbe601923fbcae7b212e8e8cbd5f14f10ce1e04110046"
+  },
+  "regions": [
+    {
+      "label": "Left outward cape planes",
+      "reference": [
+        0,
+        0.364,
+        0.358,
+        0.271
+      ],
+      "candidate": [
+        0,
+        0.344,
+        0.369,
+        0.287
+      ]
+    },
+    {
+      "label": "Right outward cape planes",
+      "reference": [
+        0.657,
+        0.364,
+        0.343,
+        0.271
+      ],
+      "candidate": [
+        0.64,
+        0.344,
+        0.36,
+        0.287
+      ]
+    },
+    {
+      "label": "Cape transition near gloves",
+      "reference": [
+        0,
+        0.545,
+        1,
+        0.226
+      ],
+      "candidate": [
+        0,
+        0.56,
+        1,
+        0.23
+      ]
+    }
+  ],
+  "frame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1648
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.0607,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "editRegions": [
+    [
+      0,
+      0.351,
+      0.393,
+      0.279
+    ],
+    [
+      0.607,
+      0.351,
+      0.393,
+      0.279
+    ],
+    [
+      0.129,
+      0.675,
+      0.197,
+      0.205
+    ],
+    [
+      0.719,
+      0.675,
+      0.155,
+      0.132
+    ]
+  ],
+  "drift": {
+    "sample": {
+      "width": 370,
+      "height": 640,
+      "channelThreshold": 24
+    },
+    "edit": {
+      "pixels": 67258,
+      "meanChannelDelta": 0.0555,
+      "changedShare": 0.4713
+    },
+    "protected": {
+      "pixels": 169542,
+      "meanChannelDelta": 0.0139,
+      "changedShare": 0.0276
+    }
+  },
+  "paint": {
+    "throne-cape-bounded-warm-reflections.png": [
+      {
+        "label": "Left outward cape planes",
+        "features": {
+          "meanLuma": {
+            "observed": 0.2599,
+            "min": 0.3444,
+            "max": 0.3444,
+            "median": 0.3444,
+            "delta": -0.0845,
+            "outside": -0.0845
+          },
+          "meanBlueMinusRed": {
+            "observed": -0.2601,
+            "min": -0.263,
+            "max": -0.263,
+            "median": -0.263,
+            "delta": 0.0029,
+            "outside": 0.0029
+          },
+          "meanSaturation": {
+            "observed": 0.6978,
+            "min": 0.6091,
+            "max": 0.6091,
+            "median": 0.6091,
+            "delta": 0.0887,
+            "outside": 0.0887
+          },
+          "brightShare": {
+            "observed": 0.1035,
+            "min": 0.1374,
+            "max": 0.1374,
+            "median": 0.1374,
+            "delta": -0.0339,
+            "outside": -0.0339
+          }
+        }
+      },
+      {
+        "label": "Right outward cape planes",
+        "features": {
+          "meanLuma": {
+            "observed": 0.2544,
+            "min": 0.3228,
+            "max": 0.3228,
+            "median": 0.3228,
+            "delta": -0.0684,
+            "outside": -0.0684
+          },
+          "meanBlueMinusRed": {
+            "observed": -0.2488,
+            "min": -0.315,
+            "max": -0.315,
+            "median": -0.315,
+            "delta": 0.0662,
+            "outside": 0.0662
+          },
+          "meanSaturation": {
+            "observed": 0.7,
+            "min": 0.6505,
+            "max": 0.6505,
+            "median": 0.6505,
+            "delta": 0.0495,
+            "outside": 0.0495
+          },
+          "brightShare": {
+            "observed": 0.102,
+            "min": 0.0953,
+            "max": 0.0953,
+            "median": 0.0953,
+            "delta": 0.0067,
+            "outside": 0.0067
+          }
+        }
+      },
+      {
+        "label": "Cape transition near gloves",
+        "features": {
+          "meanLuma": {
+            "observed": 0.3649,
+            "min": 0.3809,
+            "max": 0.3809,
+            "median": 0.3809,
+            "delta": -0.016,
+            "outside": -0.016
+          },
+          "meanBlueMinusRed": {
+            "observed": 0.0481,
+            "min": -0.0132,
+            "max": -0.0132,
+            "median": -0.0132,
+            "delta": 0.0613,
+            "outside": 0.0613
+          },
+          "meanSaturation": {
+            "observed": 0.5219,
+            "min": 0.4183,
+            "max": 0.4183,
+            "median": 0.4183,
+            "delta": 0.1036,
+            "outside": 0.1036
+          },
+          "brightShare": {
+            "observed": 0.1205,
+            "min": 0.1305,
+            "max": 0.1305,
+            "median": 0.1305,
+            "delta": -0.01,
+            "outside": -0.01
+          }
+        }
+      }
+    ],
+    "throne-broad-crimson-cape-planes.png": [
+      {
+        "label": "Left outward cape planes",
+        "features": {
+          "meanLuma": {
+            "observed": 0.2703,
+            "min": 0.3444,
+            "max": 0.3444,
+            "median": 0.3444,
+            "delta": -0.0741,
+            "outside": -0.0741
+          },
+          "meanBlueMinusRed": {
+            "observed": -0.2754,
+            "min": -0.263,
+            "max": -0.263,
+            "median": -0.263,
+            "delta": -0.0124,
+            "outside": -0.0124
+          },
+          "meanSaturation": {
+            "observed": 0.6898,
+            "min": 0.6091,
+            "max": 0.6091,
+            "median": 0.6091,
+            "delta": 0.0807,
+            "outside": 0.0807
+          },
+          "brightShare": {
+            "observed": 0.1043,
+            "min": 0.1374,
+            "max": 0.1374,
+            "median": 0.1374,
+            "delta": -0.0331,
+            "outside": -0.0331
+          }
+        }
+      },
+      {
+        "label": "Right outward cape planes",
+        "features": {
+          "meanLuma": {
+            "observed": 0.2701,
+            "min": 0.3228,
+            "max": 0.3228,
+            "median": 0.3228,
+            "delta": -0.0527,
+            "outside": -0.0527
+          },
+          "meanBlueMinusRed": {
+            "observed": -0.2704,
+            "min": -0.315,
+            "max": -0.315,
+            "median": -0.315,
+            "delta": 0.0446,
+            "outside": 0.0446
+          },
+          "meanSaturation": {
+            "observed": 0.6899,
+            "min": 0.6505,
+            "max": 0.6505,
+            "median": 0.6505,
+            "delta": 0.0394,
+            "outside": 0.0394
+          },
+          "brightShare": {
+            "observed": 0.1045,
+            "min": 0.0953,
+            "max": 0.0953,
+            "median": 0.0953,
+            "delta": 0.0092,
+            "outside": 0.0092
+          }
+        }
+      },
+      {
+        "label": "Cape transition near gloves",
+        "features": {
+          "meanLuma": {
+            "observed": 0.364,
+            "min": 0.3809,
+            "max": 0.3809,
+            "median": 0.3809,
+            "delta": -0.0169,
+            "outside": -0.0169
+          },
+          "meanBlueMinusRed": {
+            "observed": 0.041,
+            "min": -0.0132,
+            "max": -0.0132,
+            "median": -0.0132,
+            "delta": 0.0542,
+            "outside": 0.0542
+          },
+          "meanSaturation": {
+            "observed": 0.5109,
+            "min": 0.4183,
+            "max": 0.4183,
+            "median": 0.4183,
+            "delta": 0.0926,
+            "outside": 0.0926
+          },
+          "brightShare": {
+            "observed": 0.1211,
+            "min": 0.1305,
+            "max": 0.1305,
+            "median": 0.1305,
+            "delta": -0.0094,
+            "outside": -0.0094
+          }
+        }
+      }
+    ],
+    "throne-cape-open-vermilion-planes.png": [
+      {
+        "label": "Left outward cape planes",
+        "features": {
+          "meanLuma": {
+            "observed": 0.2994,
+            "min": 0.3444,
+            "max": 0.3444,
+            "median": 0.3444,
+            "delta": -0.045,
+            "outside": -0.045
+          },
+          "meanBlueMinusRed": {
+            "observed": -0.3712,
+            "min": -0.263,
+            "max": -0.263,
+            "median": -0.263,
+            "delta": -0.1082,
+            "outside": -0.1082
+          },
+          "meanSaturation": {
+            "observed": 0.7111,
+            "min": 0.6091,
+            "max": 0.6091,
+            "median": 0.6091,
+            "delta": 0.102,
+            "outside": 0.102
+          },
+          "brightShare": {
+            "observed": 0.1022,
+            "min": 0.1374,
+            "max": 0.1374,
+            "median": 0.1374,
+            "delta": -0.0352,
+            "outside": -0.0352
+          }
+        }
+      },
+      {
+        "label": "Right outward cape planes",
+        "features": {
+          "meanLuma": {
+            "observed": 0.3023,
+            "min": 0.3228,
+            "max": 0.3228,
+            "median": 0.3228,
+            "delta": -0.0205,
+            "outside": -0.0205
+          },
+          "meanBlueMinusRed": {
+            "observed": -0.3719,
+            "min": -0.315,
+            "max": -0.315,
+            "median": -0.315,
+            "delta": -0.0569,
+            "outside": -0.0569
+          },
+          "meanSaturation": {
+            "observed": 0.7101,
+            "min": 0.6505,
+            "max": 0.6505,
+            "median": 0.6505,
+            "delta": 0.0596,
+            "outside": 0.0596
+          },
+          "brightShare": {
+            "observed": 0.1018,
+            "min": 0.0953,
+            "max": 0.0953,
+            "median": 0.0953,
+            "delta": 0.0065,
+            "outside": 0.0065
+          }
+        }
+      },
+      {
+        "label": "Cape transition near gloves",
+        "features": {
+          "meanLuma": {
+            "observed": 0.3809,
+            "min": 0.3809,
+            "max": 0.3809,
+            "median": 0.3809,
+            "delta": 0,
+            "outside": 0
+          },
+          "meanBlueMinusRed": {
+            "observed": 0.0147,
+            "min": -0.0132,
+            "max": -0.0132,
+            "median": -0.0132,
+            "delta": 0.0279,
+            "outside": 0.0279
+          },
+          "meanSaturation": {
+            "observed": 0.5286,
+            "min": 0.4183,
+            "max": 0.4183,
+            "median": 0.4183,
+            "delta": 0.1103,
+            "outside": 0.1103
+          },
+          "brightShare": {
+            "observed": 0.1245,
+            "min": 0.1305,
+            "max": 0.1305,
+            "median": 0.1305,
+            "delta": -0.006,
+            "outside": -0.006
+          }
+        }
+      }
+    ]
+  },
+  "comparison": {
+    "anchor": "throne-cape-bounded-warm-reflections.png",
+    "references": [
+      "ref-14"
+    ],
+    "reviewers": [
+      "independent blind visual reviewer, Throne vermilion cape a",
+      "independent blind visual reviewer, Throne vermilion cape b",
+      "independent blind visual reviewer, Throne vermilion cape c"
+    ],
+    "comparisons": [
+      {
+        "candidate": "throne-cape-open-vermilion-planes.png",
+        "reviewed": 3,
+        "wins": 3,
+        "ties": 0,
+        "losses": 0,
+        "style": {
+          "minimum": 84,
+          "median": 84,
+          "maximum": 85
+        },
+        "pairedStyleDifference": {
+          "minimum": 2,
+          "median": 2,
+          "maximum": 3
+        },
+        "quality": {
+          "minimum": 90,
+          "median": 90,
+          "maximum": 93
+        },
+        "type": {
+          "minimum": 93,
+          "median": 94,
+          "maximum": 95
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, Throne vermilion cape a",
+            "anchorStyle": 83,
+            "style": 85,
+            "quality": 93,
+            "type": 94
+          },
+          {
+            "reviewer": "independent blind visual reviewer, Throne vermilion cape b",
+            "anchorStyle": 81,
+            "style": 84,
+            "quality": 90,
+            "type": 93
+          },
+          {
+            "reviewer": "independent blind visual reviewer, Throne vermilion cape c",
+            "anchorStyle": 82,
+            "style": 84,
+            "quality": 90,
+            "type": 95
+          }
+        ]
+      },
+      {
+        "candidate": "throne-broad-crimson-cape-planes.png",
+        "reviewed": 3,
+        "wins": 0,
+        "ties": 0,
+        "losses": 3,
+        "style": {
+          "minimum": 80,
+          "median": 80,
+          "maximum": 81
+        },
+        "pairedStyleDifference": {
+          "minimum": -2,
+          "median": -2,
+          "maximum": -1
+        },
+        "quality": {
+          "minimum": 86,
+          "median": 87,
+          "maximum": 89
+        },
+        "type": {
+          "minimum": 93,
+          "median": 94,
+          "maximum": 95
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, Throne vermilion cape a",
+            "anchorStyle": 83,
+            "style": 81,
+            "quality": 89,
+            "type": 94
+          },
+          {
+            "reviewer": "independent blind visual reviewer, Throne vermilion cape b",
+            "anchorStyle": 81,
+            "style": 80,
+            "quality": 86,
+            "type": 93
+          },
+          {
+            "reviewer": "independent blind visual reviewer, Throne vermilion cape c",
+            "anchorStyle": 82,
+            "style": 80,
+            "quality": 87,
+            "type": 95
+          }
+        ]
+      }
+    ]
+  },
+  "reviews": {
+    "a": [
+      {
+        "candidate": "throne-cape-bounded-warm-reflections.png",
+        "sha256": "66371641490a186db8d8e96c597a377b1620a3164ba47ecae1b2d0a6babb93cf",
+        "references": [
+          "ref-14"
+        ],
+        "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+        "reviewer": "independent blind visual reviewer, Throne vermilion cape a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The seated silhouette and title overlap hold, with a higher title and broader thigh."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Burgundy closes down the cape, with warmer face and lighter trousers."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Finer face and hair marks and different glove folds depart."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "A few convincing glints sit among darker outer folds."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Title, badge and credits are clear with a white imprint plate."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish across the full cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add a short pale-pink crest to the upper outside shoulder fold.",
+        "origin": "generated-retouch",
+        "variant": "Throne controlled warm cape reflections on broad crimson fold planes"
+      },
+      {
+        "candidate": "throne-cape-open-vermilion-planes.png",
+        "sha256": "8abc5c8848ff604a879e663522caa8e319e3384341183e280c8f0f45e850caec",
+        "references": [
+          "ref-14"
+        ],
+        "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+        "reviewer": "independent blind visual reviewer, Throne vermilion cape a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The seated silhouette and title overlap hold, with a higher title and broader thigh."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Scarlet and maroon are closest, with broader lit red and more blue on the knee."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Sharpened face contours, fine hair and glove geometry still differ."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Curved satin glints are clear, with bright reflections following more of the folds."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The strong black masthead and editorial order hold with a white imprint plate."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish across the full cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break and shorten the long bright right mid-cape ridge.",
+        "origin": "generated-retouch",
+        "variant": "Throne broad warm vermilion cape midtones with shorter dark fold troughs"
+      },
+      {
+        "candidate": "throne-broad-crimson-cape-planes.png",
+        "sha256": "97883b091368364f53284f6863324e21fc8eaa10064a637b6920c0657a2f9a91",
+        "references": [
+          "ref-14"
+        ],
+        "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+        "reviewer": "independent blind visual reviewer, Throne vermilion cape a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The seated silhouette holds, with a high title and broad foreground thigh."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Subdued maroon compresses the upper lit folds."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Finer face and hair marks depart from the simpler drawing."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Broad flat red bands read more matte than the source."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Black serif, red heading and credits read well with a strong title halo."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish across the full cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Taper the upper-left cape band into a bright narrow crest.",
+        "origin": "generated-retouch",
+        "variant": "Throne broad warm crimson cape surfaces with quieter red edges"
+      }
+    ],
+    "b": [
+      {
+        "candidate": "throne-cape-bounded-warm-reflections.png",
+        "sha256": "66371641490a186db8d8e96c597a377b1620a3164ba47ecae1b2d0a6babb93cf",
+        "references": [
+          "ref-14"
+        ],
+        "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+        "reviewer": "independent blind visual reviewer, Throne vermilion cape b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The central figure and print hierarchy align with a larger cape and higher title."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Wine red is too dark across the shoulder folds."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Fine hair and longer glove fingers give a more intricate drawing."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Select ridges read as satin while the main folds remain dark."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Black serif and two-color title read with a white-banner imprint."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish across the full cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Lift the broad wine-red planes to crimson while preserving thin pink ridges.",
+        "origin": "generated-retouch",
+        "variant": "Throne controlled warm cape reflections on broad crimson fold planes"
+      },
+      {
+        "candidate": "throne-cape-open-vermilion-planes.png",
+        "sha256": "8abc5c8848ff604a879e663522caa8e319e3384341183e280c8f0f45e850caec",
+        "references": [
+          "ref-14"
+        ],
+        "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+        "reviewer": "independent blind visual reviewer, Throne vermilion cape b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The central figure and print hierarchy align with a larger cape and higher title."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Red, navy and white groupings are closer at thumbnail scale."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Fine hair, long fingers and more faceted shading still depart."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Pink satin sheen is closer but spreads along the left diagonal."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The giant black serif and stacked credits follow the source, with a white imprint band."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish across the full cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Contract the left diagonal reflection to the middle of the crest.",
+        "origin": "generated-retouch",
+        "variant": "Throne broad warm vermilion cape midtones with shorter dark fold troughs"
+      },
+      {
+        "candidate": "throne-broad-crimson-cape-planes.png",
+        "sha256": "97883b091368364f53284f6863324e21fc8eaa10064a637b6920c0657a2f9a91",
+        "references": [
+          "ref-14"
+        ],
+        "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+        "reviewer": "independent blind visual reviewer, Throne vermilion cape b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The seated pose and print hierarchy align, with heavier cape and a higher title."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Subdued red reads darker from a distance."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Fine hair and elaborate costume lines are busier."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Broad angular accents read stiffer and more matte."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The titles and credits align with a white banner at the foot."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish across the full cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the flat upper-right stripe with a narrow tapered crest.",
+        "origin": "generated-retouch",
+        "variant": "Throne broad warm crimson cape surfaces with quieter red edges"
+      }
+    ],
+    "c": [
+      {
+        "candidate": "throne-cape-bounded-warm-reflections.png",
+        "sha256": "66371641490a186db8d8e96c597a377b1620a3164ba47ecae1b2d0a6babb93cf",
+        "references": [
+          "ref-14"
+        ],
+        "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+        "reviewer": "independent blind visual reviewer, Throne vermilion cape c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The throne and crossed legs hold, with title and badge too high."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Deep burgundy covers more shoulder area."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Swept hair and angular face and ornate badges depart from graphic source shapes."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Short glints read as satin over large dark gradients."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title and badge align with a white-tab imprint."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish across the full cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Lift the wide shoulder planes to mid-scarlet, preserving dark troughs.",
+        "origin": "generated-retouch",
+        "variant": "Throne controlled warm cape reflections on broad crimson fold planes"
+      },
+      {
+        "candidate": "throne-broad-crimson-cape-planes.png",
+        "sha256": "97883b091368364f53284f6863324e21fc8eaa10064a637b6920c0657a2f9a91",
+        "references": [
+          "ref-14"
+        ],
+        "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+        "reviewer": "independent blind visual reviewer, Throne vermilion cape c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The overall arrangement holds with more air above the side page marks."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Subdued middle reds flatten the upper shoulders."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Fine hair strands, warmer face planes and softer gloves differ."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Wide matte facets have too little pink crest reflection."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Black serif and print hierarchy hold with a shallower wordmark and white tab."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish across the full cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add a narrow tapering pink reflection on each upper shoulder crest.",
+        "origin": "generated-retouch",
+        "variant": "Throne broad warm crimson cape surfaces with quieter red edges"
+      },
+      {
+        "candidate": "throne-cape-open-vermilion-planes.png",
+        "sha256": "8abc5c8848ff604a879e663522caa8e319e3384341183e280c8f0f45e850caec",
+        "references": [
+          "ref-14"
+        ],
+        "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+        "reviewer": "independent blind visual reviewer, Throne vermilion cape c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Portrait and throne align, with the title and credits higher."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Scarlet restores the overall balance, with brighter pink shoulders and bluer knee."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The pose holds with finely swept hair and ornate gold details."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Glossy red tracks the source, with rounder and more continuous light."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Black serif, Japanese title and numbered medallion read with a white-tab imprint."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish across the full cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break long pink crests on both sides into angular short highlights.",
+        "origin": "generated-retouch",
+        "variant": "Throne broad warm vermilion cape midtones with shorter dark fold troughs"
+      }
+    ]
+  }
+}

@@ -40649,6 +40649,53 @@
       "nextCorrection": "Add a short tapered crease at the root of each upright finger.",
       "origin": "generated-retouch",
       "variant": "Reaching Cartographer narrow web reflection placed with a page-size guide"
+    },
+    {
+      "candidate": "throne-cape-open-vermilion-planes.png",
+      "sha256": "8abc5c8848ff604a879e663522caa8e319e3384341183e280c8f0f45e850caec",
+      "references": [
+        "ref-14"
+      ],
+      "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+      "reviewer": "independent blind visual reviewer, Throne vermilion cape a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "The seated silhouette and title overlap hold, with a higher title and broader thigh."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Scarlet and maroon are closest, with broader lit red and more blue on the knee."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "Sharpened face contours, fine hair and glove geometry still differ."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "Curved satin glints are clear, with bright reflections following more of the folds."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The strong black masthead and editorial order hold with a white imprint plate."
+        }
+      },
+      "quality": {
+        "score": 93,
+        "evidence": "Blind visual assessment of illustration finish across the full cover."
+      },
+      "type": {
+        "score": 94,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Break and shorten the long bright right mid-cape ridge.",
+      "origin": "generated-retouch",
+      "variant": "Throne broad warm vermilion cape midtones with shorter dark fold troughs"
     }
   ],
   "crossChecks": [
@@ -64509,6 +64556,94 @@
         "type": 87
       },
       "note": "Reduce busy eye highlights and give the imprint a clean edge."
+    },
+    {
+      "candidate": "throne-cape-bounded-warm-reflections.png",
+      "reference": "ref-14",
+      "group": "throne-cape-open-vermilion-planes-a",
+      "scores": {
+        "style": 83,
+        "quality": 91,
+        "type": 94
+      },
+      "note": "Add a short pale-pink crest to the upper outside shoulder fold."
+    },
+    {
+      "candidate": "throne-broad-crimson-cape-planes.png",
+      "reference": "ref-14",
+      "group": "throne-cape-open-vermilion-planes-a",
+      "scores": {
+        "style": 81,
+        "quality": 89,
+        "type": 94
+      },
+      "note": "Taper the upper-left cape band into a bright narrow crest."
+    },
+    {
+      "candidate": "throne-cape-bounded-warm-reflections.png",
+      "reference": "ref-14",
+      "group": "throne-cape-open-vermilion-planes-b",
+      "scores": {
+        "style": 81,
+        "quality": 88,
+        "type": 93
+      },
+      "note": "Lift the broad wine-red planes to crimson while preserving thin pink ridges."
+    },
+    {
+      "candidate": "throne-cape-open-vermilion-planes.png",
+      "reference": "ref-14",
+      "group": "throne-cape-open-vermilion-planes-b",
+      "scores": {
+        "style": 84,
+        "quality": 90,
+        "type": 93
+      },
+      "note": "Contract the left diagonal reflection to the middle of the crest."
+    },
+    {
+      "candidate": "throne-broad-crimson-cape-planes.png",
+      "reference": "ref-14",
+      "group": "throne-cape-open-vermilion-planes-b",
+      "scores": {
+        "style": 80,
+        "quality": 86,
+        "type": 93
+      },
+      "note": "Replace the flat upper-right stripe with a narrow tapered crest."
+    },
+    {
+      "candidate": "throne-cape-bounded-warm-reflections.png",
+      "reference": "ref-14",
+      "group": "throne-cape-open-vermilion-planes-c",
+      "scores": {
+        "style": 82,
+        "quality": 89,
+        "type": 95
+      },
+      "note": "Lift the wide shoulder planes to mid-scarlet, preserving dark troughs."
+    },
+    {
+      "candidate": "throne-broad-crimson-cape-planes.png",
+      "reference": "ref-14",
+      "group": "throne-cape-open-vermilion-planes-c",
+      "scores": {
+        "style": 80,
+        "quality": 87,
+        "type": 95
+      },
+      "note": "Add a narrow tapering pink reflection on each upper shoulder crest."
+    },
+    {
+      "candidate": "throne-cape-open-vermilion-planes.png",
+      "reference": "ref-14",
+      "group": "throne-cape-open-vermilion-planes-c",
+      "scores": {
+        "style": 84,
+        "quality": 90,
+        "type": 95
+      },
+      "note": "Break long pink crests on both sides into angular short highlights."
     }
   ]
 }
