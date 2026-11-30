@@ -1,0 +1,535 @@
+{
+  "anchor": "action-hair-grouping-full.png",
+  "references": [
+    "ref-08"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, a",
+    "independent blind visual reviewer, b",
+    "independent blind visual reviewer, c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "action-ink-paint-edge-hierarchy-repaint.png",
+      "reviewed": 3,
+      "wins": 0,
+      "ties": 0,
+      "losses": 3,
+      "style": {
+        "minimum": 68,
+        "median": 69,
+        "maximum": 69
+      },
+      "pairedStyleDifference": {
+        "minimum": -14,
+        "median": -13,
+        "maximum": -12
+      },
+      "quality": {
+        "minimum": 67,
+        "median": 73,
+        "maximum": 74
+      },
+      "type": {
+        "minimum": 86,
+        "median": 88,
+        "maximum": 88
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, a",
+          "anchorStyle": 82,
+          "style": 68,
+          "quality": 73,
+          "type": 88
+        },
+        {
+          "reviewer": "independent blind visual reviewer, b",
+          "anchorStyle": 81,
+          "style": 69,
+          "quality": 67,
+          "type": 86
+        },
+        {
+          "reviewer": "independent blind visual reviewer, c",
+          "anchorStyle": 82,
+          "style": 69,
+          "quality": 74,
+          "type": 88
+        }
+      ]
+    },
+    {
+      "candidate": "action-ink-paint-edge-hierarchy-edge-hierarchy.png",
+      "reviewed": 3,
+      "wins": 0,
+      "ties": 0,
+      "losses": 3,
+      "style": {
+        "minimum": 68,
+        "median": 72,
+        "maximum": 73
+      },
+      "pairedStyleDifference": {
+        "minimum": -14,
+        "median": -9,
+        "maximum": -9
+      },
+      "quality": {
+        "minimum": 72,
+        "median": 73,
+        "maximum": 78
+      },
+      "type": {
+        "minimum": 86,
+        "median": 88,
+        "maximum": 88
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, a",
+          "anchorStyle": 82,
+          "style": 73,
+          "quality": 78,
+          "type": 88
+        },
+        {
+          "reviewer": "independent blind visual reviewer, b",
+          "anchorStyle": 81,
+          "style": 72,
+          "quality": 72,
+          "type": 86
+        },
+        {
+          "reviewer": "independent blind visual reviewer, c",
+          "anchorStyle": 82,
+          "style": 68,
+          "quality": 73,
+          "type": 88
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "a": [
+      {
+        "candidate": "action-ink-paint-edge-hierarchy-repaint.png",
+        "sha256": "44a9546b43541fb8a5c556e7b8e6d3c306357d12ceaf3efe643757f9b0522043",
+        "origin": "generated-retouch",
+        "variant": "Action illustration edge treatment, repaint",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The sweeping hair, reaching arm and chain frame echo the source. The larger flared hem changes the lower silhouette."
+          },
+          "values": {
+            "score": 11,
+            "evidence": "Peach skin and dusty slate cloth flatten the source’s contrast between cool pink and luminous cyan."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "Crisp black edges fit. Finer cheek and palm marks and smaller eye highlights change the drawing rhythm."
+          },
+          "material": {
+            "score": 10,
+            "evidence": "Visible fibers give the skin and cloth a matte finish. The source has smoother skin and soft satin reflections."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized serif, Japanese line and round badge establish a similar hierarchy. The wordmark sits inside the page edges and the imprint is smaller."
+          }
+        },
+        "quality": {
+          "score": 73,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 88,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the grainy skin finish with broad, cool pink shadow planes and a soft ivory highlight on the forearm and cheek."
+      },
+      {
+        "candidate": "action-ink-paint-edge-hierarchy-edge-hierarchy.png",
+        "sha256": "b4484e499561282f81b83c3acfa573a7507a77737eedde711736235ab97b77ef",
+        "origin": "generated-retouch",
+        "variant": "Action illustration edge treatment, edge-hierarchy",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The head, reaching arm and chain follow the source’s placement. The skirt fans farther left and dominates the lower half."
+          },
+          "values": {
+            "score": 13,
+            "evidence": "The cheek and sleeve have clear light and shadow planes. The orange skin and subdued cloth shift the palette warmer."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Bold lashes and simple catchlights approach the source. The two thick red palm curves stand out from the surrounding linework."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "The cloth folds read clearly. Abrupt ends on the violet and teal patches make the highlights look brushed on."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The serif headline, red Japanese accent and badge are well ordered. The headline stays within the trim and the imprint reads very small."
+          }
+        },
+        "quality": {
+          "score": 78,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 88,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Blend the hard-ended teal and violet skirt patches into broader satin highlights that follow the folds."
+      },
+      {
+        "candidate": "action-hair-grouping-full.png",
+        "sha256": "e3f5e3de356a2b62692ddb4ac63a80311632f1c898248978f2d6c976a1951f73",
+        "origin": "generated-retouch",
+        "variant": "hair grouping, full",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The diagonal figure and chain frame are close, with a broader skirt and a larger white wedge between the limbs."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Cool rose skin, near-black navy and cyan-lit cloth recover the source’s contrast. Some reds and golds peak brighter."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Broad contours and sleeve edges fit. Extra fine lines around the eyes and palm crowd the drawing."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Smooth satin folds and cool steel are close to the source. The facial shine and sharp gold glints are stronger."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The wordmark, stacked credits and volume badge fit the manga cover hierarchy. The headline remains fully inset and the imprint is smaller."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 88,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Reduce the tiny white flecks around the eyes, lips and palm while retaining the broader nose and cheek highlights."
+      }
+    ],
+    "b": [
+      {
+        "candidate": "action-ink-paint-edge-hierarchy-repaint.png",
+        "sha256": "44a9546b43541fb8a5c556e7b8e6d3c306357d12ceaf3efe643757f9b0522043",
+        "origin": "generated-retouch",
+        "variant": "Action illustration edge treatment, repaint",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The extended arm, swept hair, and chains echo the source. The torso reads broader and the skirt swings farther left."
+          },
+          "values": {
+            "score": 12,
+            "evidence": "Peach skin and subdued slate blues flatten the contrast between pale pink light and saturated teal in the source."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The lashes and fold edges are legible, but the jaw and forearm carry heavier, more even outlines."
+          },
+          "material": {
+            "score": 10,
+            "evidence": "Fine grain covers both skin and cloth. The source uses smooth skin shadows and broader, softened cloth highlights."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The large serif masthead, red subtitle accent, and ringed badge sit in the expected order. The masthead leaves more white at the side edges."
+          }
+        },
+        "quality": {
+          "score": 67,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 86,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the forearm grain with a broad cream highlight and one clean rose shadow."
+      },
+      {
+        "candidate": "action-ink-paint-edge-hierarchy-edge-hierarchy.png",
+        "sha256": "b4484e499561282f81b83c3acfa573a7507a77737eedde711736235ab97b77ef",
+        "origin": "generated-retouch",
+        "variant": "Action illustration edge treatment, edge-hierarchy",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The hair and chain sweep track the source, while the broader torso and low, leftward skirt flare shift the balance."
+          },
+          "values": {
+            "score": 13,
+            "evidence": "Deeper navy and brighter red move toward the source. The skin remains orange and the blue highlights muted."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The eye silhouettes and fold contours read clearly. The two red palm creases are bolder than the source's subtle hand marks."
+          },
+          "material": {
+            "score": 11,
+            "evidence": "The larger skirt highlight shapes follow the folds, but grain and dry edges give the fabric a matte finish."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The masthead, volume badge, and stacked credits preserve the hierarchy. The masthead is less tightly cropped at the page edges."
+          }
+        },
+        "quality": {
+          "score": 72,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 86,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Blend the broad skirt highlights into the adjacent navy and strengthen their cyan centers."
+      },
+      {
+        "candidate": "action-hair-grouping-full.png",
+        "sha256": "e3f5e3de356a2b62692ddb4ac63a80311632f1c898248978f2d6c976a1951f73",
+        "origin": "generated-retouch",
+        "variant": "hair grouping, full",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The hand, hair, and chains establish the same diagonal gesture. The wider jacket and leftward skirt arc still alter the silhouette."
+          },
+          "values": {
+            "score": 18,
+            "evidence": "Cream-pink skin, rose shadows, cyan-blue folds, and bright red trim come close to the source. Some highlights are brighter and harder."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The garment contours are clean. Doubled lines around the near eye and palm make those areas busier than the source."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Smooth skin shading and blended teal-violet cloth reflections follow the source. Small white shine marks make the palm and face look wetter."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The black serif wordmark and red volume marker establish a similar printed hierarchy. The title leaves more space at the side edges."
+          }
+        },
+        "quality": {
+          "score": 84,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 86,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Reduce the palm's bright pinpoints and dark internal lines to a few soft creases within one broad pink shadow."
+      }
+    ],
+    "c": [
+      {
+        "candidate": "action-ink-paint-edge-hierarchy-edge-hierarchy.png",
+        "sha256": "b4484e499561282f81b83c3acfa573a7507a77737eedde711736235ab97b77ef",
+        "origin": "generated-retouch",
+        "variant": "Action illustration edge treatment, edge-hierarchy",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The oversized masthead and diagonal pose read similarly, though the fanned hair and wide skirt make the silhouette broader."
+          },
+          "values": {
+            "score": 12,
+            "evidence": "Peach skin and muted navy miss the source’s pink shadows and bright cyan reflections."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The outer contours are close, while two bright palm creases and the bead-like eye highlights simplify the interior drawing."
+          },
+          "material": {
+            "score": 10,
+            "evidence": "Visible brush grain gives skin and cloth a matte finish. The source’s cloth has smooth, colored reflections."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The Didone masthead, red volume roundel and stacked credits establish a similar hierarchy. The credits and imprint carry less weight."
+          }
+        },
+        "quality": {
+          "score": 73,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 88,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Paint a continuous cyan-to-violet reflection along the main skirt fold and soften its edges into the navy."
+      },
+      {
+        "candidate": "action-hair-grouping-full.png",
+        "sha256": "e3f5e3de356a2b62692ddb4ac63a80311632f1c898248978f2d6c976a1951f73",
+        "origin": "generated-retouch",
+        "variant": "hair grouping, full",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The upper title overlap and extended arm match the placement. The skirt flares wider and fills more of the lower cover."
+          },
+          "values": {
+            "score": 18,
+            "evidence": "Rose shadows, pale skin highlights and saturated cyan on navy are close. The jacket blue is more intense than the source."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The face and arm have recognizable contour weighting, while the palm and lower eyelid carry extra small marks."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "The cloth has the closest smooth iridescence. The palm, lips and gold braid have more pinpoint shine than the source."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The masthead, volume roundel and stacked credits have similar relative prominence. The bottom imprint is narrower."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 88,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Simplify the palm to a broad pale plane and rose shadow, retaining only the main crease and one small highlight."
+      },
+      {
+        "candidate": "action-ink-paint-edge-hierarchy-repaint.png",
+        "sha256": "44a9546b43541fb8a5c556e7b8e6d3c306357d12ceaf3efe643757f9b0522043",
+        "origin": "generated-retouch",
+        "variant": "Action illustration edge treatment, repaint",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The title overlap and diagonal arm echo the source. The wider hair fan and low skirt sweep expand the silhouette."
+          },
+          "values": {
+            "score": 12,
+            "evidence": "Warm orange midtones and subdued teal leave less separation between highlights and shadows than in the source."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The palm creases taper more naturally than in A, but the eye and jaw contours still read heavier than the source."
+          },
+          "material": {
+            "score": 10,
+            "evidence": "Fine grain remains visible across both the skin and cloth. The skirt’s lavender and teal reflections break into brushy patches."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The large serif title and red volume mark carry the layout. The small credits sit closer to the chain and the imprint has less presence."
+          }
+        },
+        "quality": {
+          "score": 74,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 88,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the warm grainy rendering across the forearm with a smooth pale-pink top plane and a wider, continuous rose shadow underneath."
+      }
+    ]
+  }
+}

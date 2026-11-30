@@ -1157,6 +1157,12 @@ Both edits reduced the head, rebuilt the overlapping blades and redrew the layer
 
 Both redraws stayed within 0.13% of the source aspect ratio. In the lower armor and paper sample, bright pixels covered 39.52% of the source, 40.12% of the selected cover, 28.34% of the text-only redraw and 18.03% of the guided redraw. The ten-cover average holds at 81.4, with zero at 100. The ledger holds 818 renders and 1,601 blind rechecks. [Frame, paint and drift measurements](warden-composition-rebuild-measurements.json)
 
+## Comparing ink and paint edges on Action
+
+Both edits repainted the face, forearm, hand, cloth and metal on the same generated cover. The second added instructions for short ink at occlusions, hard steps on metal and a softer turn inside skin and cloth. The baseline repaint scored 68, 69 and 69 for style. The edge instructions scored 73, 72 and 68. The selected cover scored 82, 81 and 82 in the same groups and kept its place. Both repaints lost the smooth rose shadows and teal cloth reflections. The reviewers saw grain across both skin and fabric and favored the selected cover's smoother modeling. The new finish scores ranged from 67 to 78 and cover-type scores from 86 to 88. The selected cover also scored below 90 for finish and type in these rechecks. [Exact prompts](action-ink-paint-edge-hierarchy-experiments.json) · [Blind comparisons](action-ink-paint-edge-hierarchy-paired.json)
+
+Both repaints stayed within 0.07% of the source ratio. The average blue-minus-red difference in the sampled palm and forearm was −0.132 for the source, −0.144 for the selected cover, −0.242 for the baseline repaint and −0.219 with the edge instructions. The ten-cover shortlist's recorded style average holds at 81.4, with zero at 100. The ledger holds 820 renders and 1,608 blind rechecks. [Frame, paint and drift measurements](action-ink-paint-edge-hierarchy-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

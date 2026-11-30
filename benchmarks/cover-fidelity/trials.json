@@ -37646,6 +37646,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Repaint the large lower-right cloth fold in broad, uneven blue planes with distinct shadow edges."
+    },
+    {
+      "candidate": "action-ink-paint-edge-hierarchy-repaint.png",
+      "sha256": "44a9546b43541fb8a5c556e7b8e6d3c306357d12ceaf3efe643757f9b0522043",
+      "origin": "generated-retouch",
+      "variant": "Action illustration edge treatment, repaint",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The sweeping hair, reaching arm and chain frame echo the source. The larger flared hem changes the lower silhouette."
+        },
+        "values": {
+          "score": 11,
+          "evidence": "Peach skin and dusty slate cloth flatten the source’s contrast between cool pink and luminous cyan."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "Crisp black edges fit. Finer cheek and palm marks and smaller eye highlights change the drawing rhythm."
+        },
+        "material": {
+          "score": 10,
+          "evidence": "Visible fibers give the skin and cloth a matte finish. The source has smoother skin and soft satin reflections."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The oversized serif, Japanese line and round badge establish a similar hierarchy. The wordmark sits inside the page edges and the imprint is smaller."
+        }
+      },
+      "quality": {
+        "score": 73,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 88,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Replace the grainy skin finish with broad, cool pink shadow planes and a soft ivory highlight on the forearm and cheek."
+    },
+    {
+      "candidate": "action-ink-paint-edge-hierarchy-edge-hierarchy.png",
+      "sha256": "b4484e499561282f81b83c3acfa573a7507a77737eedde711736235ab97b77ef",
+      "origin": "generated-retouch",
+      "variant": "Action illustration edge treatment, edge-hierarchy",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The head, reaching arm and chain follow the source’s placement. The skirt fans farther left and dominates the lower half."
+        },
+        "values": {
+          "score": 13,
+          "evidence": "The cheek and sleeve have clear light and shadow planes. The orange skin and subdued cloth shift the palette warmer."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "Bold lashes and simple catchlights approach the source. The two thick red palm curves stand out from the surrounding linework."
+        },
+        "material": {
+          "score": 12,
+          "evidence": "The cloth folds read clearly. Abrupt ends on the violet and teal patches make the highlights look brushed on."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The serif headline, red Japanese accent and badge are well ordered. The headline stays within the trim and the imprint reads very small."
+        }
+      },
+      "quality": {
+        "score": 78,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 88,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Blend the hard-ended teal and violet skirt patches into broader satin highlights that follow the folds."
     }
   ],
   "crossChecks": [
@@ -57469,6 +57561,83 @@
         "type": 96
       },
       "note": "Pull the upper edge of the right-hand fabric bank down to reopen the white wedge beside the secondary blade."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "a",
+      "scores": {
+        "style": 82,
+        "quality": 88,
+        "type": 88
+      },
+      "note": "Reduce the tiny white flecks around the eyes, lips and palm while retaining the broader nose and cheek highlights."
+    },
+    {
+      "candidate": "action-ink-paint-edge-hierarchy-repaint.png",
+      "reference": "ref-08",
+      "group": "b",
+      "scores": {
+        "style": 69,
+        "quality": 67,
+        "type": 86
+      },
+      "note": "Replace the forearm grain with a broad cream highlight and one clean rose shadow."
+    },
+    {
+      "candidate": "action-ink-paint-edge-hierarchy-edge-hierarchy.png",
+      "reference": "ref-08",
+      "group": "b",
+      "scores": {
+        "style": 72,
+        "quality": 72,
+        "type": 86
+      },
+      "note": "Blend the broad skirt highlights into the adjacent navy and strengthen their cyan centers."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "b",
+      "scores": {
+        "style": 81,
+        "quality": 84,
+        "type": 86
+      },
+      "note": "Reduce the palm's bright pinpoints and dark internal lines to a few soft creases within one broad pink shadow."
+    },
+    {
+      "candidate": "action-ink-paint-edge-hierarchy-edge-hierarchy.png",
+      "reference": "ref-08",
+      "group": "c",
+      "scores": {
+        "style": 68,
+        "quality": 73,
+        "type": 88
+      },
+      "note": "Paint a continuous cyan-to-violet reflection along the main skirt fold and soften its edges into the navy."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "c",
+      "scores": {
+        "style": 82,
+        "quality": 89,
+        "type": 88
+      },
+      "note": "Simplify the palm to a broad pale plane and rose shadow, retaining only the main crease and one small highlight."
+    },
+    {
+      "candidate": "action-ink-paint-edge-hierarchy-repaint.png",
+      "reference": "ref-08",
+      "group": "c",
+      "scores": {
+        "style": 69,
+        "quality": 74,
+        "type": 88
+      },
+      "note": "Replace the warm grainy rendering across the forearm with a smooth pale-pink top plane and a wider, continuous rose shadow underneath."
     }
   ]
 }
