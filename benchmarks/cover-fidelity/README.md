@@ -1431,6 +1431,16 @@ A narrower follow-up used an eye crop from the words-only render to show compact
 
 The selected ten covers still average 83.4 for style, with zero at 100. There are 905 color renders and 2,099 blind rechecks in the ledger. The monochrome drawing is recorded alongside the comparison as a preparatory input. [Drafts, exact prompts, matched reviews, and measurements](warden-construction-guided-finish-study.json)
 
+## Refining Duet’s seat contact and Tide’s stocking crease
+
+Duet’s crop-guided seat correction scored 82, 84 and 85 for style. Two reviewers preferred the selected cover’s firmer contact. A shorter follow-up kept the skin paint and placed one inked edge and seat fold. It scored 89, 83 and 84 for style, with finish at 94, 90 and 88. Two reviewers preferred it to the selected cover. The third found the contact line too soft. The shorter edit changed 1.66% of sampled pixels outside its planned window.
+
+Tide’s three-reflection repaint scored 83, 87 and 85 for style. In the first round, all three reviewers preferred the selected cover’s broader cyan light. The crease-only follow-up kept that light and scored 91, 86 and 85 for style against 91, 87 and 85 for the selected cover. Its finish scores were 94, 90 and 88. Only 4.31% of sampled pixels within the planned window changed above the threshold. The new fold was too subtle to read consistently.
+
+All four variants were within 0.13% of the source aspect ratio. Neither cover’s selection changes. The ten-cover average is 83.4 with zero at 100. The ledger contains 909 renders and 2,125 blind rechecks. [Drafts, exact prompts, blind reviews, and measurements](duet-seat-and-tide-knee-contours-study.json)
+
+The two first-round pairs each happened to place their new render first in all three review folders. Future panels can generate every folder in one call with `blind --packs 3`, which rotates candidate positions across reviewers. The scores above are from the original blind folders.
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

@@ -1,0 +1,26 @@
+{
+  "mode": "edit",
+  "canvas": { "width": 954, "height": 1648 },
+  "brief": "Break the continuous light across the blue foreground stocking into reflections that follow the bent knee.",
+  "focal": "The raised blue knee retains its broad curve with a short cool edge light and two offset paint shapes.",
+  "decisions": {
+    "moment": "Keep the same pose, raised knee and chain arrangement.",
+    "values": "Two softer blue reflections sit inside the existing broad steel-blue midtone.",
+    "light": "Hold a narrow cyan edge and shorter lighter patches around the bend.",
+    "space": "Work only on the stocking below the red-bound cuff, holding the full silhouette.",
+    "color": "Quiet steel blue, muted cyan and cool indigo shadows.",
+    "material": "Distinct, softly turning cloth planes with a small pen-weight fold.",
+    "finish": "Preserve the complete original printed cover."
+  },
+  "references": [
+    { "id": "target", "role": "target", "file": "../reference-inputs/tide-archived-angled-knee-paint.png", "use": "Use this whole generated cover as the edit target. Keep the exact knee shape, cuff, character and lettering." },
+    { "id": "paint", "role": "finish", "file": "../reference-inputs/tide-knee-broken-reflections-finish.png", "use": "Use the cloth detail for the scale of the short blue lights and how they turn into shadow. Use the leg contours and material color already present in Image 1." }
+  ],
+  "change": [
+    "On the raised blue stocking to the right of the angled red binding, separate the existing smooth light band into three reflections that follow the bend. Keep one short muted cyan accent at the upper-right turn of the knee. Just below it, paint a broader steel-blue patch on the inward-facing part of the knee, ending it with a softly angled break into the middle blue. Put a smaller soft blue reflection lower and farther right along the turn, with a narrow stretch of dark mid-blue between the two soft faces. Add one fine tapered blue crease where the lower face turns away. Keep a broad quiet indigo base on the leg and retain the current lightness, crop, red edging, gold tab and every pose and shape. Leave all other paint and type intact."
+  ],
+  "preserve": [
+    "Return the entire 477:824 cover. Keep the face, hair, chains, glove, arm and belt, folded stocking and cuff silhouette, upper outfit, paper, title and credits, issue badge and imprint exactly in place."
+  ],
+  "exclude": ["bright streaks running through the entire stocking", "repeated fabric grain", "new seam or fold across the cuff", "moved knee", "new text or border"]
+}

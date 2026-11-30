@@ -1,0 +1,25 @@
+{
+  "mode": "edit",
+  "canvas": { "width": 954, "height": 1648 },
+  "brief": "Draw one tapered tension crease beneath the blue stocking's existing cyan light.",
+  "focal": "The foreground knee retains its broad bright cyan turn with a single short drawn fold.",
+  "decisions": {
+    "moment": "Hold the original raised knee and pose.",
+    "values": "Keep the existing steel-blue midtone and blue-black cuff contact.",
+    "light": "Leave the existing broad cyan light exactly as painted.",
+    "space": "Add one crease just below the cyan highlight and within the stocking's existing outline.",
+    "color": "Existing cyan and cobalt with one restrained indigo mark.",
+    "material": "One tapered dark fold on the existing softly painted cloth.",
+    "finish": "Keep the entire printed cover and the figure drawing unchanged."
+  },
+  "references": [
+    { "id": "target", "role": "target", "file": "../reference-inputs/tide-archived-angled-knee-paint.png", "use": "Edit this full generated cover. Preserve the current stocking, skin, cuff and all art beyond a single short internal crease." }
+  ],
+  "change": [
+    "In the lower right blue stocking only, just below the bright cyan arc on the knee, place one restrained indigo crease. Curve it obliquely down and left with the turn of the existing knee. Start it slightly firmer at the fold and taper it into the existing mid-blue within a short distance. Put a tiny dark blue plane directly into its inner bend. Keep the original broad cyan sweep, the cuff shadow, and all surrounding polished blue paint intact. Keep the crease shorter than half the existing cyan accent. Do not redraw any external edge, cloth band, piping or highlight."
+  ],
+  "preserve": [
+    "Return the complete 477:824 cover with the original face, hair, pose, gloved hand, chain, uniform and gold fixtures, stocking silhouette and every light beyond the crease, plus the original title, badge, credits and imprint."
+  ],
+  "exclude": ["additional light marks", "an added border along the cuff", "new fabric grain", "new text, logo or trim"]
+}
