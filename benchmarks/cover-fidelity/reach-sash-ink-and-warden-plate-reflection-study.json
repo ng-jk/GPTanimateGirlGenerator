@@ -1,0 +1,1948 @@
+{
+  "batches": {
+    "reach": {
+      "reference": "ref-13",
+      "sourceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+      "evidence": {
+        "candidate": "reach-sash-running-ink.png",
+        "sha256": "d5acccd7385a8c6feeb31879216acf23fbfa32035c86a20aacf933a1c939e98f",
+        "target": "reach-teal-sash-midtones.png",
+        "targetSha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+        "origin": "generated-retouch",
+        "draft": "drafts/reach-sash-running-ink.json",
+        "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nDraw fine running fold ink through the existing turquoise sash.\n\nChange only these elements:\n- Within the turquoise sash alone, draw two narrow, interrupted deep-petrol tension lines that carry the cloth into the existing knot. Start one on the held waist wrap just before the knot, arc it gently with the wrap, then lose it as the light crosses the existing upper teal face. Start the other just below the knot on the lower right-hand tail and follow its bend down and right for about one third of the tail, ending in a very fine taper. At each start, let a small adjacent muted turquoise face give the line the weight of a crease. Allow the two slim marks to vary slightly in thickness. Preserve the broad blue and turquoise shapes, the existing knot and the silhouette of both tails. Leave the pink foreground hand, uniform, cuffs, face and hair as they are.\n\nPreserve these elements:\n- Return the entire first image at 477:824. Keep the body pose, hand and thumb, typography and credits, volume disk, paper, all chains, all other coloring and every contact with the trim.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this full generated cover. Keep its drawing, crop and layout, with a small sash ink correction.\nImage 2 (finish): Use this sash detail for the ratio of fine drawn folds to large painted faces. Follow the contours of Image 1.\n\nKeep the image free of a stripe replacing a fold line, parallel repeated seams, neon accents, extra cloth tails, new letters or border.",
+        "attachments": [
+          "reach-teal-sash-midtones.png",
+          "reach-sash-running-ink-finish.png"
+        ],
+        "finishReference": {
+          "file": "reach-sash-running-ink-finish.png",
+          "region": [
+            0.402,
+            0.693,
+            0.598,
+            0.247
+          ],
+          "sha256": "581c5e49d9b26c77ca9ce729e95b7a7d0d7ddadeef77d092c6a7eee2e68b86fd"
+        },
+        "regionRecipe": "regions/reach-sash-running-ink.json",
+        "frame": {
+          "design": {
+            "width": 1060,
+            "height": 1830
+          },
+          "actual": {
+            "width": 954,
+            "height": 1648
+          },
+          "exactPixels": false,
+          "aspectChangePercent": -0.0607,
+          "tolerancePercent": 0.13,
+          "withinTolerance": true
+        },
+        "editRegions": [
+          [
+            0.365,
+            0.687,
+            0.635,
+            0.313
+          ]
+        ],
+        "drift": {
+          "sample": {
+            "width": 370,
+            "height": 640,
+            "channelThreshold": 24
+          },
+          "edit": {
+            "pixels": 47235,
+            "meanChannelDelta": 0.0264,
+            "changedShare": 0.1086
+          },
+          "protected": {
+            "pixels": 189565,
+            "meanChannelDelta": 0.0093,
+            "changedShare": 0.0097
+          }
+        },
+        "paint": [
+          {
+            "label": "Waist wrap and tension lines",
+            "features": {
+              "meanLuma": {
+                "observed": 0.4566,
+                "min": 0.4303,
+                "max": 0.4303,
+                "median": 0.4303,
+                "delta": 0.0263,
+                "outside": 0.0263
+              },
+              "meanBlueMinusRed": {
+                "observed": 0.3143,
+                "min": 0.2835,
+                "max": 0.2835,
+                "median": 0.2835,
+                "delta": 0.0308,
+                "outside": 0.0308
+              },
+              "nearWhiteShare": {
+                "observed": 0.1214,
+                "min": 0.0997,
+                "max": 0.0997,
+                "median": 0.0997,
+                "delta": 0.0217,
+                "outside": 0.0217
+              },
+              "strongEdgeShare": {
+                "observed": 0.0535,
+                "min": 0.0421,
+                "max": 0.0421,
+                "median": 0.0421,
+                "delta": 0.0114,
+                "outside": 0.0114
+              }
+            }
+          },
+          {
+            "label": "Knot and tapered tails",
+            "features": {
+              "meanLuma": {
+                "observed": 0.4444,
+                "min": 0.3946,
+                "max": 0.3946,
+                "median": 0.3946,
+                "delta": 0.0498,
+                "outside": 0.0498
+              },
+              "meanBlueMinusRed": {
+                "observed": 0.291,
+                "min": 0.2639,
+                "max": 0.2639,
+                "median": 0.2639,
+                "delta": 0.0271,
+                "outside": 0.0271
+              },
+              "nearWhiteShare": {
+                "observed": 0.1301,
+                "min": 0.1087,
+                "max": 0.1087,
+                "median": 0.1087,
+                "delta": 0.0214,
+                "outside": 0.0214
+              },
+              "strongEdgeShare": {
+                "observed": 0.0387,
+                "min": 0.0201,
+                "max": 0.0201,
+                "median": 0.0201,
+                "delta": 0.0186,
+                "outside": 0.0186
+              }
+            }
+          },
+          {
+            "label": "Face, hand and cover hierarchy",
+            "features": {
+              "meanLuma": {
+                "observed": 0.6447,
+                "min": 0.628,
+                "max": 0.628,
+                "median": 0.628,
+                "delta": 0.0167,
+                "outside": 0.0167
+              },
+              "meanBlueMinusRed": {
+                "observed": -0.0938,
+                "min": -0.0719,
+                "max": -0.0719,
+                "median": -0.0719,
+                "delta": -0.0219,
+                "outside": -0.0219
+              },
+              "nearWhiteShare": {
+                "observed": 0.3473,
+                "min": 0.3042,
+                "max": 0.3042,
+                "median": 0.3042,
+                "delta": 0.0431,
+                "outside": 0.0431
+              },
+              "strongEdgeShare": {
+                "observed": 0.1043,
+                "min": 0.1214,
+                "max": 0.1214,
+                "median": 0.1214,
+                "delta": -0.0171,
+                "outside": -0.0171
+              }
+            }
+          }
+        ]
+      },
+      "reviews": {
+        "a": [
+          {
+            "candidate": "reach-sash-running-ink.png",
+            "sha256": "d5acccd7385a8c6feeb31879216acf23fbfa32035c86a20aacf933a1c939e98f",
+            "references": [
+              "ref-13"
+            ],
+            "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+            "reviewer": "independent blind visual reviewer, reach-sash-running-ink a",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "Oversized serif behind the hair, near hand at left and right credits align. Skirt and sash sweep farther below."
+              },
+              "values": {
+                "score": 17,
+                "evidence": "White, navy, cyan and red separate clearly. Coral hair and gold are hotter."
+              },
+              "drawing": {
+                "score": 17,
+                "evidence": "Foreshortening and tapering hair contours read clearly. Lash and iris detail is crowded."
+              },
+              "material": {
+                "score": 18,
+                "evidence": "Elongated sash creases describe tension through the knot, with some soft brush marks."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Black-and-red header and volume hierarchy read. The imprint is smaller."
+              }
+            },
+            "quality": {
+              "score": 91,
+              "evidence": "Independent visual assessment of illustration finish in the whole cover."
+            },
+            "type": {
+              "score": 94,
+              "evidence": "Independent visual assessment of recognition as a printed manga cover."
+            },
+            "nextCorrection": "Turn a few soft striations into deliberate dark fold contours through the knot and tail.",
+            "origin": "generated-retouch",
+            "variant": "Reaching Cartographer restrained narrow ink through the existing sash"
+          },
+          {
+            "candidate": "reach-teal-sash-midtones.png",
+            "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+            "references": [
+              "ref-13"
+            ],
+            "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+            "reviewer": "independent blind visual reviewer, reach-sash-running-ink a",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "Masthead, reaching hand and right credit stack keep a similar visual stagger."
+              },
+              "values": {
+                "score": 17,
+                "evidence": "The principal color blocks align. Cyan areas are large and the hair color is hotter."
+              },
+              "drawing": {
+                "score": 17,
+                "evidence": "Crisp silhouettes and foreshortening hold. The eyes are densely ornamented."
+              },
+              "material": {
+                "score": 16,
+                "evidence": "A wide smooth turquoise highlight loses the finer drawn folds and makes the cloth read as ribbon."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Title and volume system read clearly. Imprint has less weight."
+              }
+            },
+            "quality": {
+              "score": 90,
+              "evidence": "Independent visual assessment of illustration finish in the whole cover."
+            },
+            "type": {
+              "score": 94,
+              "evidence": "Independent visual assessment of recognition as a printed manga cover."
+            },
+            "nextCorrection": "Break the long cyan highlight with tapered dark creases out of the knot and along the tail.",
+            "origin": "generated-retouch",
+            "variant": "Reaching Cartographer medium turquoise folds and quieter weave"
+          }
+        ],
+        "b": [
+          {
+            "candidate": "reach-teal-sash-midtones.png",
+            "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+            "references": [
+              "ref-13"
+            ],
+            "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+            "reviewer": "independent blind visual reviewer, reach-sash-running-ink b",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "Black display title, foreshortened hand and right credit stack align. Skirt mass is wider."
+              },
+              "values": {
+                "score": 17,
+                "evidence": "Navy, red and cyan against white match. Skin and hair are warmer."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "Eyes and hand read clearly, with broader hair and finger shapes."
+              },
+              "material": {
+                "score": 15,
+                "evidence": "Smooth sash gradients leave few lengthwise creases across knot and tail."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Serif, black-red Japanese line, credits and badge read. Bottom imprint is tiny."
+              }
+            },
+            "quality": {
+              "score": 89,
+              "evidence": "Independent visual assessment of illustration finish in the whole cover."
+            },
+            "type": {
+              "score": 92,
+              "evidence": "Independent visual assessment of recognition as a printed manga cover."
+            },
+            "nextCorrection": "Add two or three tapered fold marks through the knot and along the tail.",
+            "origin": "generated-retouch",
+            "variant": "Reaching Cartographer medium turquoise folds and quieter weave"
+          },
+          {
+            "candidate": "reach-sash-running-ink.png",
+            "sha256": "d5acccd7385a8c6feeb31879216acf23fbfa32035c86a20aacf933a1c939e98f",
+            "references": [
+              "ref-13"
+            ],
+            "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+            "reviewer": "independent blind visual reviewer, reach-sash-running-ink b",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "Focal hierarchy tracks, with a larger foreground hand and heavier skirt."
+              },
+              "values": {
+                "score": 17,
+                "evidence": "Red and cyan hold against navy. Brighter cyan and warm skin and hair shift the palette."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "Face, hand and silhouette retain chunkier shaping than the source."
+              },
+              "material": {
+                "score": 18,
+                "evidence": "Marks run along the wrap and turn through the knot and tail, giving cloth more tension."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Large serif, small Japanese header, credits and volume lockup hold."
+              }
+            },
+            "quality": {
+              "score": 91,
+              "evidence": "Independent visual assessment of illustration finish in the whole cover."
+            },
+            "type": {
+              "score": 92,
+              "evidence": "Independent visual assessment of recognition as a printed manga cover."
+            },
+            "nextCorrection": "Space the faint tail streaks around main fold ridges and taper their ends.",
+            "origin": "generated-retouch",
+            "variant": "Reaching Cartographer restrained narrow ink through the existing sash"
+          }
+        ],
+        "c": [
+          {
+            "candidate": "reach-sash-running-ink.png",
+            "sha256": "d5acccd7385a8c6feeb31879216acf23fbfa32035c86a20aacf933a1c939e98f",
+            "references": [
+              "ref-13"
+            ],
+            "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+            "reviewer": "independent blind visual reviewer, reach-sash-running-ink c",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "Masthead, foreground hand, right credits and roundel align, with larger hand and skirt masses."
+              },
+              "values": {
+                "score": 17,
+                "evidence": "White, coral, navy, cyan and gold recur. Coral is hotter and navy deeper."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "Hair and eye detail are denser. Near thumb and palm are stiffer."
+              },
+              "material": {
+                "score": 17,
+                "evidence": "Narrow sash strokes continue through knot and tails. Brass is glossier."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Serif title, red accent and credit stack hold. Bottom imprint is undersized."
+              }
+            },
+            "quality": {
+              "score": 91,
+              "evidence": "Independent visual assessment of illustration finish in the whole cover."
+            },
+            "type": {
+              "score": 94,
+              "evidence": "Independent visual assessment of recognition as a printed manga cover."
+            },
+            "nextCorrection": "Sharpen the knot into distinct fold planes and reduce the finest streaks.",
+            "origin": "generated-retouch",
+            "variant": "Reaching Cartographer restrained narrow ink through the existing sash"
+          },
+          {
+            "candidate": "reach-teal-sash-midtones.png",
+            "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+            "references": [
+              "ref-13"
+            ],
+            "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+            "reviewer": "independent blind visual reviewer, reach-sash-running-ink c",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "Overlapping title and left reach remain clear. Lower silhouette is heavier."
+              },
+              "values": {
+                "score": 17,
+                "evidence": "Strong white, navy and cyan separation with warmer pink and orange accents."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "Well-defined cuff and fingers. Eyes and hair have more intricate edges."
+              },
+              "material": {
+                "score": 15,
+                "evidence": "Smooth teal bands omit the source’s narrow continuous fold striations."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Title, credits and blue roundel read immediately. Imprint is smaller."
+              }
+            },
+            "quality": {
+              "score": 91,
+              "evidence": "Independent visual assessment of illustration finish in the whole cover."
+            },
+            "type": {
+              "score": 94,
+              "evidence": "Independent visual assessment of recognition as a printed manga cover."
+            },
+            "nextCorrection": "Add narrow fold-aligned strokes from the wrapped sash through the knot to the tail.",
+            "origin": "generated-retouch",
+            "variant": "Reaching Cartographer medium turquoise folds and quieter weave"
+          }
+        ]
+      },
+      "comparisons": {
+        "anchor": "reach-teal-sash-midtones.png",
+        "references": [
+          "ref-13"
+        ],
+        "reviewers": [
+          "independent blind visual reviewer, reach-sash-running-ink a",
+          "independent blind visual reviewer, reach-sash-running-ink b",
+          "independent blind visual reviewer, reach-sash-running-ink c"
+        ],
+        "comparisons": [
+          {
+            "candidate": "reach-sash-running-ink.png",
+            "reviewed": 3,
+            "wins": 3,
+            "ties": 0,
+            "losses": 0,
+            "style": {
+              "minimum": 85,
+              "median": 86,
+              "maximum": 88
+            },
+            "pairedStyleDifference": {
+              "minimum": 2,
+              "median": 2,
+              "maximum": 3
+            },
+            "quality": {
+              "minimum": 91,
+              "median": 91,
+              "maximum": 91
+            },
+            "type": {
+              "minimum": 92,
+              "median": 94,
+              "maximum": 94
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, reach-sash-running-ink a",
+                "anchorStyle": 86,
+                "style": 88,
+                "quality": 91,
+                "type": 94
+              },
+              {
+                "reviewer": "independent blind visual reviewer, reach-sash-running-ink b",
+                "anchorStyle": 83,
+                "style": 86,
+                "quality": 91,
+                "type": 92
+              },
+              {
+                "reviewer": "independent blind visual reviewer, reach-sash-running-ink c",
+                "anchorStyle": 83,
+                "style": 85,
+                "quality": 91,
+                "type": 94
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "warden": {
+      "reference": "ref-19",
+      "sourceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+      "evidence": {
+        "candidate": "warden-stepped-inset-and-ivory.png",
+        "sha256": "2bb468395839449565f832e0f522b1e0836684b42268002d885c30823789b7fd",
+        "target": "warden-front-plate-overlap-words.png",
+        "targetSha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+        "origin": "generated-retouch",
+        "draft": "drafts/warden-stepped-inset-and-ivory.json",
+        "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nPaint a stepped recessed joint and broad ivory light on the lower front armor.\n\nChange only these elements:\n- Below the broad curved foreground blade, adjust the internal joint just to the right of the small cyan diamond. Turn the long shallow bow of that seam into two firm short slopes with one small offset step where it passes the diamond. Start the recess just under the blade, let the dark ink thicken briefly at the step, and taper it into the existing blue lower point. Keep a narrow muted periwinkle vertical turning plane on the right of the joint. On the large face to its right, group the diffuse highlight into one broad opaque cool-ivory upper plane with a slightly broken paint edge, followed by a blue-gray middle turn. Restrict any bright bevel reflection to a short section at the step. Preserve the armor perimeter, existing cyan diamond, blade, black gap below the panel, and ochre behind the right edge. Keep the outer border and all other areas unchanged.\n\nPreserve these elements:\n- Return the full 477:824 page with the current face, hair, hands, both swords, clothes, fittings, masthead, credits, number, imprint and the entire white lower-right opening.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this full generated cover inside the pale front armor only. Keep all other artwork, blade outlines and printing.\nImage 2 (finish): Use the cropped pale plate's width of ivory paint, muted blue side plane and dark recessed joint as paint guidance. Preserve the existing diamond and design of Image 1.\n\nKeep the image free of uniform streaks across the plate, neon outlines, extra jewels or bolts, moved armor rim, new text or border.",
+        "attachments": [
+          "warden-front-plate-overlap-words.png",
+          "warden-stepped-inset-and-ivory-finish.png"
+        ],
+        "finishReference": {
+          "file": "warden-stepped-inset-and-ivory-finish.png",
+          "region": [
+            0.45,
+            0.66,
+            0.53,
+            0.305
+          ],
+          "sha256": "50ba7caddb9eec2a5907e5260df847001739444f5d49609ad331bebb6fae4ac9"
+        },
+        "regionRecipe": "regions/warden-stepped-inset-and-ivory.json",
+        "frame": {
+          "design": {
+            "width": 1060,
+            "height": 1830
+          },
+          "actual": {
+            "width": 954,
+            "height": 1648
+          },
+          "exactPixels": false,
+          "aspectChangePercent": -0.0607,
+          "tolerancePercent": 0.13,
+          "withinTolerance": true
+        },
+        "editRegions": [
+          [
+            0.42,
+            0.687,
+            0.557,
+            0.229
+          ]
+        ],
+        "drift": {
+          "sample": {
+            "width": 370,
+            "height": 640,
+            "channelThreshold": 24
+          },
+          "edit": {
+            "pixels": 30636,
+            "meanChannelDelta": 0.0384,
+            "changedShare": 0.1641
+          },
+          "protected": {
+            "pixels": 206164,
+            "meanChannelDelta": 0.0148,
+            "changedShare": 0.0271
+          }
+        },
+        "paint": [
+          {
+            "label": "Front plate and recessed joint",
+            "features": {
+              "meanLuma": {
+                "observed": 0.7391,
+                "min": 0.6945,
+                "max": 0.6945,
+                "median": 0.6945,
+                "delta": 0.0446,
+                "outside": 0.0446
+              },
+              "meanBlueMinusRed": {
+                "observed": 0.0992,
+                "min": 0.1191,
+                "max": 0.1191,
+                "median": 0.1191,
+                "delta": -0.0199,
+                "outside": -0.0199
+              },
+              "nearWhiteShare": {
+                "observed": 0.1975,
+                "min": 0.2272,
+                "max": 0.2272,
+                "median": 0.2272,
+                "delta": -0.0297,
+                "outside": -0.0297
+              },
+              "strongEdgeShare": {
+                "observed": 0.0331,
+                "min": 0.044,
+                "max": 0.044,
+                "median": 0.044,
+                "delta": -0.0109,
+                "outside": -0.0109
+              }
+            }
+          },
+          {
+            "label": "Sword overlap and lower trim",
+            "features": {
+              "meanLuma": {
+                "observed": 0.6875,
+                "min": 0.6729,
+                "max": 0.6729,
+                "median": 0.6729,
+                "delta": 0.0146,
+                "outside": 0.0146
+              },
+              "meanBlueMinusRed": {
+                "observed": 0.1273,
+                "min": 0.1048,
+                "max": 0.1048,
+                "median": 0.1048,
+                "delta": 0.0225,
+                "outside": 0.0225
+              },
+              "nearWhiteShare": {
+                "observed": 0.1955,
+                "min": 0.2301,
+                "max": 0.2301,
+                "median": 0.2301,
+                "delta": -0.0346,
+                "outside": -0.0346
+              },
+              "strongEdgeShare": {
+                "observed": 0.0398,
+                "min": 0.0731,
+                "max": 0.0731,
+                "median": 0.0731,
+                "delta": -0.0333,
+                "outside": -0.0333
+              }
+            }
+          },
+          {
+            "label": "Face and masthead in context",
+            "features": {
+              "meanLuma": {
+                "observed": 0.6143,
+                "min": 0.6058,
+                "max": 0.6058,
+                "median": 0.6058,
+                "delta": 0.0085,
+                "outside": 0.0085
+              },
+              "meanBlueMinusRed": {
+                "observed": -0.023,
+                "min": -0.0567,
+                "max": -0.0567,
+                "median": -0.0567,
+                "delta": 0.0337,
+                "outside": 0.0337
+              },
+              "nearWhiteShare": {
+                "observed": 0.1429,
+                "min": 0.2,
+                "max": 0.2,
+                "median": 0.2,
+                "delta": -0.0571,
+                "outside": -0.0571
+              },
+              "strongEdgeShare": {
+                "observed": 0.0976,
+                "min": 0.1128,
+                "max": 0.1128,
+                "median": 0.1128,
+                "delta": -0.0152,
+                "outside": -0.0152
+              }
+            }
+          }
+        ]
+      },
+      "reviews": {
+        "a": [
+          {
+            "candidate": "warden-front-plate-overlap-words.png",
+            "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+            "references": [
+              "ref-19"
+            ],
+            "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+            "reviewer": "independent blind visual reviewer, warden-stepped-inset-and-ivory a",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "Blade bisects the portrait and left credits occupy open paper. The lower-right white wedge is larger."
+              },
+              "values": {
+                "score": 17,
+                "evidence": "Pink, navy, blue-white and gold align. Light steel is softer and gold warmer."
+              },
+              "drawing": {
+                "score": 17,
+                "evidence": "Gaze and blade arc are strong. Strands are busier and plate geometry simpler."
+              },
+              "material": {
+                "score": 16,
+                "evidence": "Edge reflections and blue shadows read as metal, but the two silver faces have similar cloudy highlights."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Black-red header, giant serif and red disk read. Imprint is small."
+              }
+            },
+            "quality": {
+              "score": 90,
+              "evidence": "Independent visual assessment of illustration finish in the whole cover."
+            },
+            "type": {
+              "score": 93,
+              "evidence": "Independent visual assessment of recognition as a printed manga cover."
+            },
+            "nextCorrection": "Shape a broader reflected light to the right bevel and keep the left face cool.",
+            "origin": "generated-retouch",
+            "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+          },
+          {
+            "candidate": "warden-stepped-inset-and-ivory.png",
+            "sha256": "2bb468395839449565f832e0f522b1e0836684b42268002d885c30823789b7fd",
+            "references": [
+              "ref-19"
+            ],
+            "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+            "reviewer": "independent blind visual reviewer, warden-stepped-inset-and-ivory a",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "Vigorous blade diagonal and left credits align, with extra lower-right paper."
+              },
+              "values": {
+                "score": 18,
+                "evidence": "The bright right steel face restores the separation between pale steel and blue shadow."
+              },
+              "drawing": {
+                "score": 17,
+                "evidence": "Figure and blade silhouettes hold, with fine extra hair and eye detail and reduced plate decoration."
+              },
+              "material": {
+                "score": 17,
+                "evidence": "Directional light and plane separation improve. The warm patch has a serrated transition."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Masthead, red seal and compact credits read. Imprint has less weight."
+              }
+            },
+            "quality": {
+              "score": 91,
+              "evidence": "Independent visual assessment of illustration finish in the whole cover."
+            },
+            "type": {
+              "score": 93,
+              "evidence": "Independent visual assessment of recognition as a printed manga cover."
+            },
+            "nextCorrection": "Cool the pale patch and smooth its sawtooth margin while keeping it broad.",
+            "origin": "generated-retouch",
+            "variant": "Steel Warden stepped front inset and broad ivory plate reflection"
+          }
+        ],
+        "b": [
+          {
+            "candidate": "warden-front-plate-overlap-words.png",
+            "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+            "references": [
+              "ref-19"
+            ],
+            "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+            "reviewer": "independent blind visual reviewer, warden-stepped-inset-and-ivory b",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "Title, stare, curved blade and left credits align. The lower-right white wedge reduces density."
+              },
+              "values": {
+                "score": 17,
+                "evidence": "Lavender, steel blue, gold and red occupy similar roles. Base is darker and gold warmer."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "Thick hair groups and a simplified armor emblem differ from the source’s ink and markings."
+              },
+              "material": {
+                "score": 16,
+                "evidence": "Blade and gold bevel read as metal. The large steel face has diffuse light with weak plane breaks."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Large serif, Japanese line, grouped credits and badge read, with smaller and lower credits."
+              }
+            },
+            "quality": {
+              "score": 91,
+              "evidence": "Independent visual assessment of illustration finish in the whole cover."
+            },
+            "type": {
+              "score": 93,
+              "evidence": "Independent visual assessment of recognition as a printed manga cover."
+            },
+            "nextCorrection": "Give the right face a hard-edged pale reflection that turns at the central seam.",
+            "origin": "generated-retouch",
+            "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+          },
+          {
+            "candidate": "warden-stepped-inset-and-ivory.png",
+            "sha256": "2bb468395839449565f832e0f522b1e0836684b42268002d885c30823789b7fd",
+            "references": [
+              "ref-19"
+            ],
+            "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+            "reviewer": "independent blind visual reviewer, warden-stepped-inset-and-ivory b",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "Blade, face and type stay aligned, with extra lower-right paper."
+              },
+              "values": {
+                "score": 18,
+                "evidence": "Brighter cream reflection distinguishes cool shadow. Gold is still orange."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "Stare and blade stay clear, with chunkier hair and simplified armor marking."
+              },
+              "material": {
+                "score": 18,
+                "evidence": "Pale reflection and dark upper edge clarify the plate. The lower edge is visibly scalloped."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Display serif, Japanese line, left credits and circular seal read well."
+              }
+            },
+            "quality": {
+              "score": 91,
+              "evidence": "Independent visual assessment of illustration finish in the whole cover."
+            },
+            "type": {
+              "score": 93,
+              "evidence": "Independent visual assessment of recognition as a printed manga cover."
+            },
+            "nextCorrection": "Align the highlight’s lower boundary with a cleaner angled edge that follows the plate.",
+            "origin": "generated-retouch",
+            "variant": "Steel Warden stepped front inset and broad ivory plate reflection"
+          }
+        ],
+        "c": [
+          {
+            "candidate": "warden-stepped-inset-and-ivory.png",
+            "sha256": "2bb468395839449565f832e0f522b1e0836684b42268002d885c30823789b7fd",
+            "references": [
+              "ref-19"
+            ],
+            "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+            "reviewer": "independent blind visual reviewer, warden-stepped-inset-and-ivory c",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "Saber sweep, high head and left credit stack align. Right plate is bulkier and roundel lower."
+              },
+              "values": {
+                "score": 16,
+                "evidence": "Lilac, steel and navy recur. The cream reflection is unusually warm."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "Blade and angular plates read clearly. Hair is busier and the lower face smaller."
+              },
+              "material": {
+                "score": 15,
+                "evidence": "Panel has contrast but ragged highlight edge and fine grain soften the polished metal."
+              },
+              "typography": {
+                "score": 17,
+                "evidence": "Japanese line, serif, credits and roundel provide hierarchy. Source serif has a flatter black."
+              }
+            },
+            "quality": {
+              "score": 90,
+              "evidence": "Independent visual assessment of illustration finish in the whole cover."
+            },
+            "type": {
+              "score": 92,
+              "evidence": "Independent visual assessment of recognition as a printed manga cover."
+            },
+            "nextCorrection": "Cool and straighten the right highlight to follow one clear plate plane.",
+            "origin": "generated-retouch",
+            "variant": "Steel Warden stepped front inset and broad ivory plate reflection"
+          },
+          {
+            "candidate": "warden-front-plate-overlap-words.png",
+            "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+            "references": [
+              "ref-19"
+            ],
+            "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+            "reviewer": "independent blind visual reviewer, warden-stepped-inset-and-ivory c",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "Saber sweep and lower-left cover furniture align. Front-right plate is enlarged."
+              },
+              "values": {
+                "score": 17,
+                "evidence": "Cool blue-white reflection is close to source. Gold is more orange."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "Diagonal weapon, tapered eye and plate silhouette hold, with finer hair subdivision."
+              },
+              "material": {
+                "score": 17,
+                "evidence": "Bright seam and cool smooth reflection clarify rigid metal. Fine grain remains."
+              },
+              "typography": {
+                "score": 17,
+                "evidence": "Masthead, Japanese line and roundel read. Large serif interiors are warmer."
+              }
+            },
+            "quality": {
+              "score": 92,
+              "evidence": "Independent visual assessment of illustration finish in the whole cover."
+            },
+            "type": {
+              "score": 92,
+              "evidence": "Independent visual assessment of recognition as a printed manga cover."
+            },
+            "nextCorrection": "Reduce fine grain and concentrate a clean pale reflection near the upper edge.",
+            "origin": "generated-retouch",
+            "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+          }
+        ]
+      },
+      "comparisons": {
+        "anchor": "warden-front-plate-overlap-words.png",
+        "references": [
+          "ref-19"
+        ],
+        "reviewers": [
+          "independent blind visual reviewer, warden-stepped-inset-and-ivory a",
+          "independent blind visual reviewer, warden-stepped-inset-and-ivory b",
+          "independent blind visual reviewer, warden-stepped-inset-and-ivory c"
+        ],
+        "comparisons": [
+          {
+            "candidate": "warden-stepped-inset-and-ivory.png",
+            "reviewed": 3,
+            "wins": 2,
+            "ties": 0,
+            "losses": 1,
+            "style": {
+              "minimum": 81,
+              "median": 87,
+              "maximum": 88
+            },
+            "pairedStyleDifference": {
+              "minimum": -3,
+              "median": 2,
+              "maximum": 3
+            },
+            "quality": {
+              "minimum": 90,
+              "median": 91,
+              "maximum": 91
+            },
+            "type": {
+              "minimum": 92,
+              "median": 93,
+              "maximum": 93
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, warden-stepped-inset-and-ivory a",
+                "anchorStyle": 86,
+                "style": 88,
+                "quality": 91,
+                "type": 93
+              },
+              {
+                "reviewer": "independent blind visual reviewer, warden-stepped-inset-and-ivory b",
+                "anchorStyle": 84,
+                "style": 87,
+                "quality": 91,
+                "type": 93
+              },
+              {
+                "reviewer": "independent blind visual reviewer, warden-stepped-inset-and-ivory c",
+                "anchorStyle": 84,
+                "style": 81,
+                "quality": 90,
+                "type": 92
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "cool": {
+      "reference": "ref-19",
+      "sourceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+      "evidence": {
+        "candidate": "warden-cool-planar-reflection.png",
+        "sha256": "4ec674135e55496717fce72b10f19a8450e8b8a17756f91a1fee646980c93e59",
+        "target": "warden-stepped-inset-and-ivory.png",
+        "targetSha256": "2bb468395839449565f832e0f522b1e0836684b42268002d885c30823789b7fd",
+        "origin": "generated-retouch",
+        "draft": "drafts/warden-cool-planar-reflection.json",
+        "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nCool the pale reflected plane on the right-hand front armor and align it with the existing plate.\n\nChange only these elements:\n- On the pale lower-right steel face beneath the large curved blade, keep the footprint of the current broad reflected light and repaint it a cool, nearly neutral blue-white. Follow the plate's diagonal geometry with a single clean, gently angled lower boundary. Let a very short soft silver-blue transition follow that edge on the plate's dark side. Keep a large readable pale shape, with quieter periwinkle paint beneath it. Remove the repeated serrations along the edge and soften the fine grain inside this face. Keep the existing small recessed step beside the cyan diamond, the blade, the left face, the diamond, outer plate rim, gold fittings and white paper opening exactly in place. Hold all other art, print and trim.\n\nPreserve these elements:\n- Return the complete 477:824 cover. Keep the face, pose, hands, hair, clothes, both blades, titles, credits, volume disc, imprint and every page edge.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this full generated cover. Repaint only the warm pale patch and its immediate turning color on the foreground plate.\n\nKeep the image free of yellow cast, sawtooth highlight edge, strong machine texture, moved plate seam, added symbols or lettering.",
+        "attachments": [
+          "warden-stepped-inset-and-ivory.png"
+        ],
+        "regionRecipe": "regions/warden-stepped-inset-and-ivory.json",
+        "frame": {
+          "design": {
+            "width": 1060,
+            "height": 1830
+          },
+          "actual": {
+            "width": 954,
+            "height": 1648
+          },
+          "exactPixels": false,
+          "aspectChangePercent": -0.0607,
+          "tolerancePercent": 0.13,
+          "withinTolerance": true
+        },
+        "editRegions": [
+          [
+            0.626,
+            0.702,
+            0.34,
+            0.176
+          ]
+        ],
+        "drift": {
+          "sample": {
+            "width": 370,
+            "height": 640,
+            "channelThreshold": 24
+          },
+          "edit": {
+            "pixels": 14351,
+            "meanChannelDelta": 0.0434,
+            "changedShare": 0.2369
+          },
+          "protected": {
+            "pixels": 222449,
+            "meanChannelDelta": 0.0145,
+            "changedShare": 0.0311
+          }
+        },
+        "paint": [
+          {
+            "label": "Front plate and recessed joint",
+            "features": {
+              "meanLuma": {
+                "observed": 0.7336,
+                "min": 0.6945,
+                "max": 0.6945,
+                "median": 0.6945,
+                "delta": 0.0391,
+                "outside": 0.0391
+              },
+              "meanBlueMinusRed": {
+                "observed": 0.1469,
+                "min": 0.1191,
+                "max": 0.1191,
+                "median": 0.1191,
+                "delta": 0.0278,
+                "outside": 0.0278
+              },
+              "nearWhiteShare": {
+                "observed": 0.1683,
+                "min": 0.2272,
+                "max": 0.2272,
+                "median": 0.2272,
+                "delta": -0.0589,
+                "outside": -0.0589
+              },
+              "strongEdgeShare": {
+                "observed": 0.033,
+                "min": 0.044,
+                "max": 0.044,
+                "median": 0.044,
+                "delta": -0.011,
+                "outside": -0.011
+              }
+            }
+          },
+          {
+            "label": "Sword overlap and lower trim",
+            "features": {
+              "meanLuma": {
+                "observed": 0.683,
+                "min": 0.6729,
+                "max": 0.6729,
+                "median": 0.6729,
+                "delta": 0.0101,
+                "outside": 0.0101
+              },
+              "meanBlueMinusRed": {
+                "observed": 0.16,
+                "min": 0.1048,
+                "max": 0.1048,
+                "median": 0.1048,
+                "delta": 0.0552,
+                "outside": 0.0552
+              },
+              "nearWhiteShare": {
+                "observed": 0.1752,
+                "min": 0.2301,
+                "max": 0.2301,
+                "median": 0.2301,
+                "delta": -0.0549,
+                "outside": -0.0549
+              },
+              "strongEdgeShare": {
+                "observed": 0.04,
+                "min": 0.0731,
+                "max": 0.0731,
+                "median": 0.0731,
+                "delta": -0.0331,
+                "outside": -0.0331
+              }
+            }
+          },
+          {
+            "label": "Face and masthead in context",
+            "features": {
+              "meanLuma": {
+                "observed": 0.612,
+                "min": 0.6058,
+                "max": 0.6058,
+                "median": 0.6058,
+                "delta": 0.0062,
+                "outside": 0.0062
+              },
+              "meanBlueMinusRed": {
+                "observed": -0.0198,
+                "min": -0.0567,
+                "max": -0.0567,
+                "median": -0.0567,
+                "delta": 0.0369,
+                "outside": 0.0369
+              },
+              "nearWhiteShare": {
+                "observed": 0.143,
+                "min": 0.2,
+                "max": 0.2,
+                "median": 0.2,
+                "delta": -0.057,
+                "outside": -0.057
+              },
+              "strongEdgeShare": {
+                "observed": 0.0981,
+                "min": 0.1128,
+                "max": 0.1128,
+                "median": 0.1128,
+                "delta": -0.0147,
+                "outside": -0.0147
+              }
+            }
+          }
+        ]
+      },
+      "reviews": {
+        "a": [
+          {
+            "candidate": "warden-stepped-inset-and-ivory.png",
+            "sha256": "2bb468395839449565f832e0f522b1e0836684b42268002d885c30823789b7fd",
+            "references": [
+              "ref-19"
+            ],
+            "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+            "reviewer": "independent blind visual reviewer, warden-cool-planar-reflection a",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "High face and blade sweep preserve hierarchy. The lower-right white opening is larger."
+              },
+              "values": {
+                "score": 16,
+                "evidence": "The cream band warms the silver plate toward the gold frame."
+              },
+              "drawing": {
+                "score": 17,
+                "evidence": "Eye and blade drawing read, with finer, busier hair strokes."
+              },
+              "material": {
+                "score": 16,
+                "evidence": "The jagged highlight edge reads as a separate patch of paint."
+              },
+              "typography": {
+                "score": 17,
+                "evidence": "Serif, credits and seal align. The publisher mark has less weight."
+              }
+            },
+            "quality": {
+              "score": 86,
+              "evidence": "Independent visual assessment of illustration finish in the whole cover."
+            },
+            "type": {
+              "score": 91,
+              "evidence": "Independent visual assessment of recognition as a printed manga cover."
+            },
+            "nextCorrection": "Cool the lower plate highlight to near-white and taper the broken diagonal edge.",
+            "origin": "generated-retouch",
+            "variant": "Steel Warden stepped front inset and broad ivory plate reflection"
+          },
+          {
+            "candidate": "warden-front-plate-overlap-words.png",
+            "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+            "references": [
+              "ref-19"
+            ],
+            "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+            "reviewer": "independent blind visual reviewer, warden-cool-planar-reflection a",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "Title and blade frame the face. The lower-right crop leaves more blank space."
+              },
+              "values": {
+                "score": 18,
+                "evidence": "Cool steel and warm highlights keep the silver and gold separate."
+              },
+              "drawing": {
+                "score": 17,
+                "evidence": "Pose and crossed blades are convincing. Fringe and glove use finer contour weight."
+              },
+              "material": {
+                "score": 18,
+                "evidence": "Fine directional marks and a continuous white-to-blue turn tie the facets together."
+              },
+              "typography": {
+                "score": 17,
+                "evidence": "Japanese title, Roman serif and credits read. The footer plus is faint."
+              }
+            },
+            "quality": {
+              "score": 91,
+              "evidence": "Independent visual assessment of illustration finish in the whole cover."
+            },
+            "type": {
+              "score": 93,
+              "evidence": "Independent visual assessment of recognition as a printed manga cover."
+            },
+            "nextCorrection": "Add selective contour weight at the outer fringe and forward glove.",
+            "origin": "generated-retouch",
+            "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+          },
+          {
+            "candidate": "warden-cool-planar-reflection.png",
+            "sha256": "4ec674135e55496717fce72b10f19a8450e8b8a17756f91a1fee646980c93e59",
+            "references": [
+              "ref-19"
+            ],
+            "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+            "reviewer": "independent blind visual reviewer, warden-cool-planar-reflection a",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "The main diagonal carries the pose above a simpler foreground mass."
+              },
+              "values": {
+                "score": 17,
+                "evidence": "Cool lavender-blue fits. The low-contrast band flattens the lower-right value structure."
+              },
+              "drawing": {
+                "score": 17,
+                "evidence": "Eyes and silhouette hold. Foreground plate has less graphic articulation."
+              },
+              "material": {
+                "score": 15,
+                "evidence": "The uniform diagonal transition looks smooth beside the worked blade."
+              },
+              "typography": {
+                "score": 17,
+                "evidence": "Title and credits read as a cover. Footer plus has less presence."
+              }
+            },
+            "quality": {
+              "score": 85,
+              "evidence": "Independent visual assessment of illustration finish in the whole cover."
+            },
+            "type": {
+              "score": 91,
+              "evidence": "Independent visual assessment of recognition as a printed manga cover."
+            },
+            "nextCorrection": "Give the shadow edge a specular turn with a few strokes following the facet.",
+            "origin": "generated-retouch",
+            "variant": "Steel Warden blue-white planar reflection below the curved sword"
+          }
+        ],
+        "b": [
+          {
+            "candidate": "warden-stepped-inset-and-ivory.png",
+            "sha256": "2bb468395839449565f832e0f522b1e0836684b42268002d885c30823789b7fd",
+            "references": [
+              "ref-19"
+            ],
+            "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+            "reviewer": "independent blind visual reviewer, warden-cool-planar-reflection b",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 16,
+                "evidence": "Blade diagonal and title overlap align. Head and armor weigh more to the right."
+              },
+              "values": {
+                "score": 16,
+                "evidence": "Violet hair, navy and red align, while the ivory armor highlight runs warm."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "Attack pose and foreshortened blade read. Hair linework is thinner and busier."
+              },
+              "material": {
+                "score": 15,
+                "evidence": "Brushed metal is plausible. A scalloped highlight edge interrupts it."
+              },
+              "typography": {
+                "score": 17,
+                "evidence": "Oversized serif, red Japanese accent, volume seal and imprint give a clear hierarchy."
+              }
+            },
+            "quality": {
+              "score": 89,
+              "evidence": "Independent visual assessment of illustration finish in the whole cover."
+            },
+            "type": {
+              "score": 91,
+              "evidence": "Independent visual assessment of recognition as a printed manga cover."
+            },
+            "nextCorrection": "Replace scalloped ivory with a cool near-white reflection bounded by one clean shadow break.",
+            "origin": "generated-retouch",
+            "variant": "Steel Warden stepped front inset and broad ivory plate reflection"
+          },
+          {
+            "candidate": "warden-front-plate-overlap-words.png",
+            "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+            "references": [
+              "ref-19"
+            ],
+            "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+            "reviewer": "independent blind visual reviewer, warden-cool-planar-reflection b",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 16,
+                "evidence": "Sword sweep carries the eye. Broad armor leaves less room for the layered costume."
+              },
+              "values": {
+                "score": 15,
+                "evidence": "Navy and red accents hold. Diffuse blue midtones flatten two silver faces."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "Anatomy and blade silhouette hold. More hair strands are segmented."
+              },
+              "material": {
+                "score": 14,
+                "evidence": "Repeated fine streaks unify the silver faces and reduce contrast between their reflections."
+              },
+              "typography": {
+                "score": 17,
+                "evidence": "Japanese title reads over a clear band. Hair obscures much of the serif."
+              }
+            },
+            "quality": {
+              "score": 86,
+              "evidence": "Independent visual assessment of illustration finish in the whole cover."
+            },
+            "type": {
+              "score": 90,
+              "evidence": "Independent visual assessment of recognition as a printed manga cover."
+            },
+            "nextCorrection": "Restore a narrow bevel and give each plate a distinct hard-edged reflection.",
+            "origin": "generated-retouch",
+            "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+          },
+          {
+            "candidate": "warden-cool-planar-reflection.png",
+            "sha256": "4ec674135e55496717fce72b10f19a8450e8b8a17756f91a1fee646980c93e59",
+            "references": [
+              "ref-19"
+            ],
+            "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+            "reviewer": "independent blind visual reviewer, warden-cool-planar-reflection b",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 16,
+                "evidence": "Head, sword arc and credits stay readable. The plate puts more weight lower right."
+              },
+              "values": {
+                "score": 17,
+                "evidence": "Cool pale silver separates convincingly from saturated navy and gold."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "Angular armor stays clear and flyaway strands soften the hair contour."
+              },
+              "material": {
+                "score": 17,
+                "evidence": "Firm contours and broad two-tone reflection follow the source’s graphic plate lighting."
+              },
+              "typography": {
+                "score": 17,
+                "evidence": "Title and volume mark establish a recognizable print hierarchy."
+              }
+            },
+            "quality": {
+              "score": 91,
+              "evidence": "Independent visual assessment of illustration finish in the whole cover."
+            },
+            "type": {
+              "score": 92,
+              "evidence": "Independent visual assessment of recognition as a printed manga cover."
+            },
+            "nextCorrection": "Group fine forehead strands into larger ink-defined locks with crisp highlights.",
+            "origin": "generated-retouch",
+            "variant": "Steel Warden blue-white planar reflection below the curved sword"
+          }
+        ],
+        "c": [
+          {
+            "candidate": "warden-cool-planar-reflection.png",
+            "sha256": "4ec674135e55496717fce72b10f19a8450e8b8a17756f91a1fee646980c93e59",
+            "references": [
+              "ref-19"
+            ],
+            "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+            "reviewer": "independent blind visual reviewer, warden-cool-planar-reflection c",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "Title overlap and sword diagonal read quickly. The lower-right white opening is larger."
+              },
+              "values": {
+                "score": 15,
+                "evidence": "Pale-blue armor lacks the source’s near-white light against blue shadows."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "Gesture is forceful but finer hair strokes weaken the contour hierarchy."
+              },
+              "material": {
+                "score": 14,
+                "evidence": "Broad smooth ramps make the plate feel molded."
+              },
+              "typography": {
+                "score": 17,
+                "evidence": "Large serif and Japanese line establish hierarchy. The footer is faint."
+              }
+            },
+            "quality": {
+              "score": 84,
+              "evidence": "Independent visual assessment of illustration finish in the whole cover."
+            },
+            "type": {
+              "score": 87,
+              "evidence": "Independent visual assessment of recognition as a printed manga cover."
+            },
+            "nextCorrection": "Paint a broken near-white facet on the lower-right plate and preserve its blue underside.",
+            "origin": "generated-retouch",
+            "variant": "Steel Warden blue-white planar reflection below the curved sword"
+          },
+          {
+            "candidate": "warden-front-plate-overlap-words.png",
+            "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+            "references": [
+              "ref-19"
+            ],
+            "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+            "reviewer": "independent blind visual reviewer, warden-cool-planar-reflection c",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "Credits and roundel balance the blade curve, with a heavier foreground overlap."
+              },
+              "values": {
+                "score": 16,
+                "evidence": "Bright silver lifts the lower half. Navy and violet still outweigh the source’s white."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "Pose and curved blade hold together. Hair and fittings are busier."
+              },
+              "material": {
+                "score": 17,
+                "evidence": "Fine diagonal brushing and edge glints create a convincing metal finish."
+              },
+              "typography": {
+                "score": 17,
+                "evidence": "Serif and Japanese line read immediately. Footer lacks weight."
+              }
+            },
+            "quality": {
+              "score": 89,
+              "evidence": "Independent visual assessment of illustration finish in the whole cover."
+            },
+            "type": {
+              "score": 89,
+              "evidence": "Independent visual assessment of recognition as a printed manga cover."
+            },
+            "nextCorrection": "Gather the diffuse plate highlights into a stronger plane-aligned reflection.",
+            "origin": "generated-retouch",
+            "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+          },
+          {
+            "candidate": "warden-stepped-inset-and-ivory.png",
+            "sha256": "2bb468395839449565f832e0f522b1e0836684b42268002d885c30823789b7fd",
+            "references": [
+              "ref-19"
+            ],
+            "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+            "reviewer": "independent blind visual reviewer, warden-cool-planar-reflection c",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "Face and title overlap strongly. Lower silhouette leaves more exposed paper."
+              },
+              "values": {
+                "score": 17,
+                "evidence": "Ivory-to-blue split comes closest to the source’s bright steel."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "Gesture is clear. Major separating contours are less bold."
+              },
+              "material": {
+                "score": 16,
+                "evidence": "Fine strokes suggest metal grain. The cream reflection has a ragged boundary."
+              },
+              "typography": {
+                "score": 17,
+                "evidence": "Title and badge read at cover size. The footer is light."
+              }
+            },
+            "quality": {
+              "score": 88,
+              "evidence": "Independent visual assessment of illustration finish in the whole cover."
+            },
+            "type": {
+              "score": 89,
+              "evidence": "Independent visual assessment of recognition as a printed manga cover."
+            },
+            "nextCorrection": "Align the cream reflection with the plate using one crisp oblique edge.",
+            "origin": "generated-retouch",
+            "variant": "Steel Warden stepped front inset and broad ivory plate reflection"
+          }
+        ]
+      },
+      "comparisons": {
+        "anchor": "warden-front-plate-overlap-words.png",
+        "references": [
+          "ref-19"
+        ],
+        "reviewers": [
+          "independent blind visual reviewer, warden-cool-planar-reflection a",
+          "independent blind visual reviewer, warden-cool-planar-reflection b",
+          "independent blind visual reviewer, warden-cool-planar-reflection c"
+        ],
+        "comparisons": [
+          {
+            "candidate": "warden-stepped-inset-and-ivory.png",
+            "reviewed": 3,
+            "wins": 1,
+            "ties": 1,
+            "losses": 1,
+            "style": {
+              "minimum": 80,
+              "median": 83,
+              "maximum": 84
+            },
+            "pairedStyleDifference": {
+              "minimum": -4,
+              "median": 0,
+              "maximum": 2
+            },
+            "quality": {
+              "minimum": 86,
+              "median": 88,
+              "maximum": 89
+            },
+            "type": {
+              "minimum": 89,
+              "median": 91,
+              "maximum": 91
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, warden-cool-planar-reflection a",
+                "anchorStyle": 88,
+                "style": 84,
+                "quality": 86,
+                "type": 91
+              },
+              {
+                "reviewer": "independent blind visual reviewer, warden-cool-planar-reflection b",
+                "anchorStyle": 78,
+                "style": 80,
+                "quality": 89,
+                "type": 91
+              },
+              {
+                "reviewer": "independent blind visual reviewer, warden-cool-planar-reflection c",
+                "anchorStyle": 83,
+                "style": 83,
+                "quality": 88,
+                "type": 89
+              }
+            ]
+          },
+          {
+            "candidate": "warden-cool-planar-reflection.png",
+            "reviewed": 3,
+            "wins": 1,
+            "ties": 0,
+            "losses": 2,
+            "style": {
+              "minimum": 79,
+              "median": 83,
+              "maximum": 84
+            },
+            "pairedStyleDifference": {
+              "minimum": -4,
+              "median": -4,
+              "maximum": 5
+            },
+            "quality": {
+              "minimum": 84,
+              "median": 85,
+              "maximum": 91
+            },
+            "type": {
+              "minimum": 87,
+              "median": 91,
+              "maximum": 92
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, warden-cool-planar-reflection a",
+                "anchorStyle": 88,
+                "style": 84,
+                "quality": 85,
+                "type": 91
+              },
+              {
+                "reviewer": "independent blind visual reviewer, warden-cool-planar-reflection b",
+                "anchorStyle": 78,
+                "style": 83,
+                "quality": 91,
+                "type": 92
+              },
+              {
+                "reviewer": "independent blind visual reviewer, warden-cool-planar-reflection c",
+                "anchorStyle": 83,
+                "style": 79,
+                "quality": 84,
+                "type": 87
+              }
+            ]
+          }
+        ]
+      },
+      "direct": {
+        "anchor": "warden-stepped-inset-and-ivory.png",
+        "references": [
+          "ref-19"
+        ],
+        "reviewers": [
+          "independent blind visual reviewer, warden-cool-planar-reflection a",
+          "independent blind visual reviewer, warden-cool-planar-reflection b",
+          "independent blind visual reviewer, warden-cool-planar-reflection c"
+        ],
+        "comparisons": [
+          {
+            "candidate": "warden-front-plate-overlap-words.png",
+            "reviewed": 3,
+            "wins": 1,
+            "ties": 1,
+            "losses": 1,
+            "style": {
+              "minimum": 78,
+              "median": 83,
+              "maximum": 88
+            },
+            "pairedStyleDifference": {
+              "minimum": -2,
+              "median": 0,
+              "maximum": 4
+            },
+            "quality": {
+              "minimum": 86,
+              "median": 89,
+              "maximum": 91
+            },
+            "type": {
+              "minimum": 89,
+              "median": 90,
+              "maximum": 93
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, warden-cool-planar-reflection a",
+                "anchorStyle": 84,
+                "style": 88,
+                "quality": 91,
+                "type": 93
+              },
+              {
+                "reviewer": "independent blind visual reviewer, warden-cool-planar-reflection b",
+                "anchorStyle": 80,
+                "style": 78,
+                "quality": 86,
+                "type": 90
+              },
+              {
+                "reviewer": "independent blind visual reviewer, warden-cool-planar-reflection c",
+                "anchorStyle": 83,
+                "style": 83,
+                "quality": 89,
+                "type": 89
+              }
+            ]
+          },
+          {
+            "candidate": "warden-cool-planar-reflection.png",
+            "reviewed": 3,
+            "wins": 1,
+            "ties": 1,
+            "losses": 1,
+            "style": {
+              "minimum": 79,
+              "median": 83,
+              "maximum": 84
+            },
+            "pairedStyleDifference": {
+              "minimum": -4,
+              "median": 0,
+              "maximum": 3
+            },
+            "quality": {
+              "minimum": 84,
+              "median": 85,
+              "maximum": 91
+            },
+            "type": {
+              "minimum": 87,
+              "median": 91,
+              "maximum": 92
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, warden-cool-planar-reflection a",
+                "anchorStyle": 84,
+                "style": 84,
+                "quality": 85,
+                "type": 91
+              },
+              {
+                "reviewer": "independent blind visual reviewer, warden-cool-planar-reflection b",
+                "anchorStyle": 80,
+                "style": 83,
+                "quality": 91,
+                "type": 92
+              },
+              {
+                "reviewer": "independent blind visual reviewer, warden-cool-planar-reflection c",
+                "anchorStyle": 83,
+                "style": 79,
+                "quality": 84,
+                "type": 87
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "selections": [
+    {
+      "anchor": "reach-teal-sash-midtones.png",
+      "selected": {
+        "candidate": "reach-sash-running-ink.png",
+        "sha256": "d5acccd7385a8c6feeb31879216acf23fbfa32035c86a20aacf933a1c939e98f",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, reach-sash-running-ink c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Masthead, foreground hand, right credits and roundel align, with larger hand and skirt masses."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "White, coral, navy, cyan and gold recur. Coral is hotter and navy deeper."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Hair and eye detail are denser. Near thumb and palm are stiffer."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Narrow sash strokes continue through knot and tails. Brass is glossier."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "Serif title, red accent and credit stack hold. Bottom imprint is undersized."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Independent visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Independent visual assessment of recognition as a printed manga cover."
+        },
+        "nextCorrection": "Sharpen the knot into distinct fold planes and reduce the finest streaks.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer restrained narrow ink through the existing sash"
+      }
+    }
+  ]
+}

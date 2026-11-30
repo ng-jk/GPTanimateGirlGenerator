@@ -1,0 +1,26 @@
+{
+  "mode": "edit",
+  "canvas": { "width": 954, "height": 1648 },
+  "brief": "Draw fine running fold ink through the existing turquoise sash.",
+  "focal": "The existing reaching palm leads to a waist wrap that visibly pulls into the knot.",
+  "decisions": {
+    "moment": "Keep the original reach and taut cloth.",
+    "values": "Mid-turquoise upper faces turn into deep petrol at the knot and the underside.",
+    "light": "Retain the existing short reflections around the wrap.",
+    "space": "Run the crease ink inside the current sash edges and under the knot overlap.",
+    "color": "Keep the existing turquoise and use local dark blue-green for the crease ink.",
+    "material": "Tapered irregular brush ink on painted cloth.",
+    "finish": "Preserve the current full printed cover."
+  },
+  "references": [
+    { "id": "target", "role": "target", "file": "../reference-inputs/reach-teal-sash-midtones.png", "use": "Edit this full generated cover. Keep its drawing, crop and layout, with a small sash ink correction." },
+    { "id": "fold-ink", "role": "finish", "file": "../reference-inputs/reach-sash-running-ink-finish.png", "use": "Use this sash detail for the ratio of fine drawn folds to large painted faces. Follow the contours of Image 1." }
+  ],
+  "change": [
+    "Within the turquoise sash alone, draw two narrow, interrupted deep-petrol tension lines that carry the cloth into the existing knot. Start one on the held waist wrap just before the knot, arc it gently with the wrap, then lose it as the light crosses the existing upper teal face. Start the other just below the knot on the lower right-hand tail and follow its bend down and right for about one third of the tail, ending in a very fine taper. At each start, let a small adjacent muted turquoise face give the line the weight of a crease. Allow the two slim marks to vary slightly in thickness. Preserve the broad blue and turquoise shapes, the existing knot and the silhouette of both tails. Leave the pink foreground hand, uniform, cuffs, face and hair as they are."
+  ],
+  "preserve": [
+    "Return the entire first image at 477:824. Keep the body pose, hand and thumb, typography and credits, volume disk, paper, all chains, all other coloring and every contact with the trim."
+  ],
+  "exclude": ["a stripe replacing a fold line", "parallel repeated seams", "neon accents", "extra cloth tails", "new letters or border"]
+}

@@ -1,0 +1,26 @@
+{
+  "mode": "edit",
+  "canvas": { "width": 954, "height": 1648 },
+  "brief": "Paint a stepped recessed joint and broad ivory light on the lower front armor.",
+  "focal": "The broad cool plate directly below the curved sword overlaps a smaller cobalt-side piece.",
+  "decisions": {
+    "moment": "Hold the original sword thrust and blade overlap.",
+    "values": "A broad broken ivory face turns into desaturated blue beside a compact dark recess.",
+    "light": "The upper reflection breaks at the joint and fades into a quieter middle plane.",
+    "space": "Keep the overlap inside the lower metal and below the curved blade.",
+    "color": "Ivory, low-saturation periwinkle, deep blue and the existing cyan diamond.",
+    "material": "An enamel plate with a firmly drawn recess, painted turn and sparse short scratches.",
+    "finish": "Keep the original full printed cover."
+  },
+  "references": [
+    { "id": "target", "role": "target", "file": "../reference-inputs/warden-front-plate-overlap-words.png", "use": "Edit this full generated cover inside the pale front armor only. Keep all other artwork, blade outlines and printing." },
+    { "id": "plane", "role": "finish", "file": "../reference-inputs/warden-stepped-inset-and-ivory-finish.png", "use": "Use the cropped pale plate's width of ivory paint, muted blue side plane and dark recessed joint as paint guidance. Preserve the existing diamond and design of Image 1." }
+  ],
+  "change": [
+    "Below the broad curved foreground blade, adjust the internal joint just to the right of the small cyan diamond. Turn the long shallow bow of that seam into two firm short slopes with one small offset step where it passes the diamond. Start the recess just under the blade, let the dark ink thicken briefly at the step, and taper it into the existing blue lower point. Keep a narrow muted periwinkle vertical turning plane on the right of the joint. On the large face to its right, group the diffuse highlight into one broad opaque cool-ivory upper plane with a slightly broken paint edge, followed by a blue-gray middle turn. Restrict any bright bevel reflection to a short section at the step. Preserve the armor perimeter, existing cyan diamond, blade, black gap below the panel, and ochre behind the right edge. Keep the outer border and all other areas unchanged."
+  ],
+  "preserve": [
+    "Return the full 477:824 page with the current face, hair, hands, both swords, clothes, fittings, masthead, credits, number, imprint and the entire white lower-right opening."
+  ],
+  "exclude": ["uniform streaks across the plate", "neon outlines", "extra jewels or bolts", "moved armor rim", "new text or border"]
+}

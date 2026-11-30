@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **82.8/100** for style, with a range of **79–86/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 93–98. All ten renders are within 0.13% of their reference aspect ratios. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **83.4/100** for style, with a range of **79–86/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 93–98. All ten renders are within 0.13% of their reference aspect ratios. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -1396,6 +1396,14 @@ Across nine reviewers, the eye-only version won eight matched style comparisons 
 ## Locating Profile Runner’s cuff-side cloth with an outline
 
 Both edits used the same muted teal cloth directions and source crop. One added a transparent polygon outline as an extra reference in Codex. The outline edit scored 83, 85 and 82 for style versus 79, 83 and 77 without it. The selected cover scored 84, 86 and 81 in those same reviews and stays in the shortlist. Reviewers found the outline edit’s cloth plane easier to read, with a broad highlight that still reads too bright or glossy. The outline edit changed 8.03% of protected-area samples above the color-change threshold, compared with 2.07% for the unguided edit. The batch now has 890 renders and 2,006 blind rechecks. The shortlist mean remains 82.8, with zero at 100. [Draft](drafts/profile-muted-hip-markup.json) · [Exact prompts, matched reviews, and measurements](profile-muted-hip-markup-study.json)
+
+## Inking Reaching Cartographer’s sash and repainting Steel Warden’s front plate
+
+Reaching Cartographer's sash now has narrow creases running from the waist around the knot and into the tail. Three fresh blind reviewers scored it 88, 86 and 85 for style, against 86, 83 and 83 for the existing cover. Finish scored 91 in all three reviews and cover type scored 94, 92 and 94. Reviewers preferred the clearer cloth tension and found some of the fine tail streaks too closely spaced. The revision enters the shortlist at its lowest style score of 85. It changed 0.97% of sampled pixels outside the planned edit region.
+
+Steel Warden's stepped recess and ivory reflection scored 88, 87 and 81 for style. Two reviewers preferred the more distinct plate face and the third found the warm, irregular reflection less like the source. The follow-up cooled and straightened that reflection but reduced the near-white share in the matched plate crop from 19.75% to 16.83%, against 22.72% in the source. Three fresh reviewers scored it 84, 83 and 79 for style, 85, 91 and 84 for finish, and 91, 92 and 87 for cover type. Steel Warden retains its current selection. All three renders held the reference aspect ratio within 0.07%.
+
+The shortlist mean rose from 82.8 to 83.4. The ledger holds 893 renders and 2,024 blind rechecks. The strict gate accepts zero covers at 100. [Drafts, exact prompts, blind reviews, and measurements](reach-sash-ink-and-warden-plate-reflection-study.json)
 
 ## Run the benchmark
 
