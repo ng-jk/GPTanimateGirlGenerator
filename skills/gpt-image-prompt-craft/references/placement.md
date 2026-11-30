@@ -73,3 +73,17 @@ node scripts/craft.mjs frame examples/placement-cover.json render.png --toleranc
 `frame` reports the oriented render size, signed change in width-to-height ratio, and whether the ratio is within the requested percentage. The default tolerance is 2%. Use 0 for an exact ratio. Read `exactPixels` when the output must also match the design resolution. A ratio mismatch exits 2 so a local workflow can send the render back for another attempt. Review the page and subject proportions visually after checking the ratio.
 
 For full-bleed artwork, add `--check-bleed`. Look at `edgeBands` for straight near-white or near-black strips that run the length of a side and end at a visible change into the art. Each finding includes the side, thickness in pixels, and percentage of that dimension. A finding exits 2 even if the paper ratio matches. Inspect each flagged edge before revising the prompt. The check covers near-neutral strips and can also flag intentional borders.
+
+## Refit an existing portrait
+
+Use the wider or narrower render as the edit target and set the intended canvas in the draft. State the exact width-to-height ratio in the requested edit as well. Say which dimension or content you want to keep fixed, where printed elements must fit, and which drawings must continue to the trim. An optional second image with the right proportions can guide the margins. Give that attachment the `layout` role and limit its authority to the paper shape. Test the same edit without it when it could shift the subject or lettering.
+
+Copy the [portrait refit example](../examples/portrait-refit.json) and replace the image paths and ratio with those for your cover.
+
+```shell
+node scripts/craft.mjs compile examples/portrait-refit.json --target codex --compact-edit
+node scripts/craft.mjs compile examples/portrait-refit.json --target codex --compact-edit --without-reference format
+node scripts/craft.mjs frame examples/portrait-refit.json refitted.png --check-bleed
+```
+
+A refit can recover the paper shape while changing a reflection or moving print near the trim. Inspect the image at cover size and check every edge contact and small wordmark. When the input and output have different aspect ratios, use matched detail regions in each image for visual comparison.
