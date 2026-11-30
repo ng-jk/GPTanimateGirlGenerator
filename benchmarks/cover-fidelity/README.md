@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **82.1/100** for style, with a range of **79–87/100** in their archived selection reviews. Those reviews put illustration at 90–95 and manga-cover type at 95–98. Action's later comparisons put the archived cover's finish below 90. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.8/100** for style, with a range of **79–84/100** in their recorded selection reviews. Those reviews put illustration at 90–95 and manga-cover type at 95–98. Later comparisons put the selected Action cover's finish below 90. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -1072,6 +1072,12 @@ In the lower-left sample containing both chain and paper, the share of bright pi
 Both edits used identical directions for the upright blade, chain and gold fittings. The first attached three Épée details. The second used a blade and guard from Steel Warden and chain links from Action. The cross-cover edit scored 84, 78 and 80 for style, ahead of the same-cover edit's 83, 77 and 79 in all three groups. The selected cover scored 85, 81 and 82 and keeps its place. Both contenders cleared the finish and type minimums in all three reviews. [Exact prompts and both board recipes](epee-metal-paint-boards-experiments.json) · [Blind comparisons](epee-metal-paint-boards-paired.json)
 
 The cross-cover edit gave the links a cohesive teal-gray face and brief edge highlights. Both edits introduced hard diagonal facets across the blade, where the reference uses a continuous cyan-white reflection with softer transitions. The cross-cover edit changed 2.54% of sampled pixels outside the windows, compared with 3.33% for the same-cover edit. Both stayed within 0.07% of the reference aspect ratio. The ten-cover shortlist averages 82.1, with zero at 100. The ledger holds 790 renders and 1,491 blind rechecks. [Frame, paint and drift measurements](epee-metal-paint-boards-measurements.json)
+
+## Reconnecting the cyan reflection on Épée's blade and glove
+
+Both edits started from the cross-cover metal repaint. They used the same two light crops and asked for one irregular cyan reflection along the upright blade. The combined edit also brought back reflected cyan in the raised glove. It scored 86 and 86 against the selected cover's 83 and 79, then 87 and 84 against the immediate target's 82 and 79. The blade-only edit scored 85, 82, 86 and 82. The combined edit cleared all four finish and type reviews with 93–95 for finish and 98 for cover type. [Exact prompts and crop recipe](epee-blade-reflection-flow-experiments.json) · [Four blind comparisons](epee-blade-reflection-flow-paired.json)
+
+The combined version kept the 954 × 1648 canvas and changed 2.83% of sampled pixels outside the two shared windows. The blade-only version measured 1.36% outside those windows. Reviewers described a broader painted reflection and a cooler glove. They also saw a longer lower face and rounder upper eyelids than in the reference. The combined version enters the selection at its lowest score of 84. The outgoing cover's archived 87 came from an earlier review, so the recorded ten-cover average moves from 82.1 to 81.8 despite the direct wins. Zero covers reach 100. The ledger holds 792 renders and 1,501 blind rechecks. [Frame, paint and drift measurements](epee-blade-reflection-flow-measurements.json) · [Updated selection](reviews.json)
 
 ## Run the benchmark
 

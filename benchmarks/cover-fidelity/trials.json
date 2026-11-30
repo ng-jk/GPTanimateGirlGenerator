@@ -36358,6 +36358,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Shift the raised glove’s underside from lilac to a concentrated cyan reflection that fades into the warm white cuff."
+    },
+    {
+      "candidate": "epee-blade-reflection-flow-blade-and-glove.png",
+      "sha256": "f43d35e0dd705381ba0331bc85769d1e09c40c96b9bd3f4944be96258a1afc30",
+      "origin": "generated-retouch",
+      "variant": "Épée blade reflection flow, blade-and-glove",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, archive a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "The raised arm frames the face against the masthead, and the blade and chains divide the white space. The lower-right blue sweep forms a broader mass."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Violet shadows and pink-white highlights track the source closely, though the raised glove has a less saturated cyan underside."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The eye line and smirk are close. The longer jaw, smoother fringe contours, and evenly inked glove outlines make the drawing feel cleaner."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "The blade has a flowing cyan reflection and the chains retain subdued green-gray metal. The gold fittings have stronger beveled highlights."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The oversized serif title, red Japanese lettering, right-side credits, and round volume marker reproduce the hierarchy. The imprint glow is heavier."
+        }
+      },
+      "quality": {
+        "score": 93,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Shorten the chin slightly and taper the lower eyelid and cheek contours so the face reads closer to the source’s compact, angular drawing."
+    },
+    {
+      "candidate": "epee-blade-reflection-flow-blade.png",
+      "sha256": "57539e52d6c19b1ce928297ec0a889871b55192aa783c90cecd1c34c5437354d",
+      "origin": "generated-retouch",
+      "variant": "Épée blade reflection flow, blade",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, archive a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "The arm, face, and blade retain the same visual hierarchy. The knee and lower-right blue sweep produce a broader foreground shape."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The blade carries the source’s bright cyan family, but the raised glove shifts from white and pink into lavender where the source turns cyan."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The bangs frame the eyes sharply, while the lower face is longer and the glove contours have a more uniform weight."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "The chain’s muted green-gray shading is close. The blade’s repeated reflection curves are more regular than the source’s broad, uneven highlight."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The oversized serif, red Japanese title, stacked credits, and badge align well with the source’s hierarchy. The imprint has a more obvious glow."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Repaint the underside of the raised glove with a saturated cyan band around the wrist and thumb, blending it into the pink-white top plane."
     }
   ],
   "crossChecks": [
@@ -54971,6 +55063,116 @@
         "type": 97
       },
       "note": "Soften and interrupt the blade facets with a single uneven cyan-white reflection running down the metal."
+    },
+    {
+      "candidate": "epee-waist-lock-narrower-lock.png",
+      "reference": "ref-03",
+      "group": "archive-a",
+      "scores": {
+        "style": 83,
+        "quality": 90,
+        "type": 98
+      },
+      "note": "Repaint the exposed chain links in muted green-gray with continuous dark contours and one soft light band per link."
+    },
+    {
+      "candidate": "epee-blade-reflection-flow-blade.png",
+      "reference": "ref-03",
+      "group": "archive-b",
+      "scores": {
+        "style": 82,
+        "quality": 91,
+        "type": 98
+      },
+      "note": "Shift the raised glove’s underside from lavender to saturated cyan, concentrating the color around the wrist and palm."
+    },
+    {
+      "candidate": "epee-blade-reflection-flow-blade-and-glove.png",
+      "reference": "ref-03",
+      "group": "archive-b",
+      "scores": {
+        "style": 86,
+        "quality": 93,
+        "type": 98
+      },
+      "note": "Redraw the upper eyelids as sharper tapering wedges and shorten the fine lower lashes."
+    },
+    {
+      "candidate": "epee-waist-lock-narrower-lock.png",
+      "reference": "ref-03",
+      "group": "archive-b",
+      "scores": {
+        "style": 79,
+        "quality": 88,
+        "type": 98
+      },
+      "note": "Repaint the chain with a continuous dark teal contour and one broad, subdued highlight per link."
+    },
+    {
+      "candidate": "epee-blade-reflection-flow-blade-and-glove.png",
+      "reference": "ref-03",
+      "group": "target-a",
+      "scores": {
+        "style": 87,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Narrow the irises and redraw the upper lids as sharper wedges."
+    },
+    {
+      "candidate": "epee-metal-paint-boards-cross-cover.png",
+      "reference": "ref-03",
+      "group": "target-a",
+      "scores": {
+        "style": 82,
+        "quality": 91,
+        "type": 98
+      },
+      "note": "Repaint the blade with an irregular cyan-white reflection that fades into the navy edge."
+    },
+    {
+      "candidate": "epee-blade-reflection-flow-blade.png",
+      "reference": "ref-03",
+      "group": "target-a",
+      "scores": {
+        "style": 86,
+        "quality": 93,
+        "type": 98
+      },
+      "note": "Tighten the upper eyelid angles and reduce the visible iris area."
+    },
+    {
+      "candidate": "epee-metal-paint-boards-cross-cover.png",
+      "reference": "ref-03",
+      "group": "target-b",
+      "scores": {
+        "style": 79,
+        "quality": 93,
+        "type": 98
+      },
+      "note": "Paint a continuous, tapered cyan-white reflection down the exposed blade, retaining a narrow dark edge."
+    },
+    {
+      "candidate": "epee-blade-reflection-flow-blade-and-glove.png",
+      "reference": "ref-03",
+      "group": "target-b",
+      "scores": {
+        "style": 84,
+        "quality": 95,
+        "type": 98
+      },
+      "note": "Shorten the lower face by bringing the chin and mouth slightly closer to the eyes while preserving the angular jaw."
+    },
+    {
+      "candidate": "epee-blade-reflection-flow-blade.png",
+      "reference": "ref-03",
+      "group": "target-b",
+      "scores": {
+        "style": 82,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Shorten the chin-to-eye distance and move the mouth up with the chin to bring the face proportions closer to the reference."
     }
   ]
 }
