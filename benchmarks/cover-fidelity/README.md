@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.5/100** for style, with a range of **79–83/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. Later comparisons put the selected Action cover's finish below 90. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.2/100** for style, with a range of **78–83/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. Later comparisons put the selected Action cover's finish below 90. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -1096,6 +1096,12 @@ The combined edit returned at 954 × 1649, within 0.13% of the source aspect rat
 Both edits split the broad lower-right hair fan into three angled locks. The second attached a transparent placement plate. The plate edit scored 81, 82 and 81 for style against the outgoing cover's 78, 75 and 78. Words alone scored 79, 83 and 79. Reviewers gave the plate edit 92–93 for finish and favored it in two of three comparisons against words alone. The diagonal gaps reveal the chain and create a stronger overlap. The wider imprint now crosses a white gap. Reviewers still saw too little muted cyan in the lower locks. [Exact prompts and placement recipe](epee-rear-hair-separation-experiments.json) · [Blind comparisons](epee-rear-hair-separation-paired.json)
 
 Both edits stayed within 0.13% of the source aspect ratio. Outside the lower hair window, 2.46% of sampled pixels changed with the plate and 2.14% with words alone. The plate edit enters at its lowest style score of 81. The ten-cover average is 81.5, with zero at 100. The ledger holds 798 renders and 1,525 blind rechecks. [Frame, paint and drift measurements](epee-rear-hair-separation-measurements.json) · [Updated selection](reviews.json)
+
+## Repainting the separated rear locks on Épée
+
+Both edits asked for dusty mauve on the upper lock and restrained blue-teal reflections on the lower locks. The second attached two source crops. Words alone scored 86, 78 and 81 for style, with 94, 91 and 91 for finish. The crop-assisted edit scored 84, 80 and 80, with 92, 92 and 90 for finish. Both beat the outgoing cover's 82, 75 and 75 in the same groups. Words alone led the crop-assisted edit in two of three comparisons. Reviewers saw a warmer edge and quieter dominant colors, with smoother cyan bands than the source. [Exact prompts and crop recipe](epee-rear-hair-paint-planes-experiments.json) · [Blind comparisons](epee-rear-hair-paint-planes-paired.json)
+
+The words-only edit changed 3.28% of sampled pixels outside the planned hair window, compared with 5.50% for the crop-assisted edit. The crops also shifted the far sleeve's pale highlight toward violet. Both stayed within 0.13% of the source aspect ratio. The words-only version enters at its lowest observed score of 78. The ten-cover average moves from 81.5 to 81.2 because the outgoing 81 was recorded in an earlier review. Zero covers reach 100. The ledger holds 800 renders and 1,532 blind rechecks. [Frame, paint and drift measurements](epee-rear-hair-paint-planes-measurements.json) · [Updated selection](reviews.json)
 
 ## Run the benchmark
 

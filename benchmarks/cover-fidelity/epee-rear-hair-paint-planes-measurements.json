@@ -1,0 +1,479 @@
+{
+  "reference": "ref-03",
+  "sourceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+  "anchor": "epee-rear-hair-separation-with-plate.png",
+  "anchorSha256": "a3ae74af343328439875398f112eb31e03b9ac613953d15a249c3f398e37b006",
+  "anchorFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1649
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.1213,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "target": "epee-rear-hair-separation-with-plate.png",
+  "targetSha256": "a3ae74af343328439875398f112eb31e03b9ac613953d15a249c3f398e37b006",
+  "sampling": "regions/epee-rear-hair-paint-planes.json",
+  "anchorPaint": [
+    {
+      "label": "Mauve plane of the top lock",
+      "metrics": {
+        "p50": {
+          "render": 0.4157,
+          "source": 0.498
+        },
+        "p90": {
+          "render": 0.9922,
+          "source": 0.9961
+        },
+        "meanLuma": {
+          "render": 0.5032,
+          "source": 0.577
+        },
+        "brightShare": {
+          "render": 0.1947,
+          "source": 0.2279
+        },
+        "nearWhiteShare": {
+          "render": 0.1417,
+          "source": 0.1657
+        },
+        "meanSaturation": {
+          "render": 0.4607,
+          "source": 0.3017
+        },
+        "meanBlueMinusRed": {
+          "render": 0.2117,
+          "source": 0.0522
+        },
+        "strongEdgeShare": {
+          "render": 0.0147,
+          "source": 0.0009
+        },
+        "quietEdgeShare": {
+          "render": 0.9041,
+          "source": 0.9249
+        }
+      }
+    },
+    {
+      "label": "Blue-reflected middle and lower locks",
+      "metrics": {
+        "p50": {
+          "render": 0.2745,
+          "source": 0.4549
+        },
+        "p90": {
+          "render": 0.4,
+          "source": 0.698
+        },
+        "meanLuma": {
+          "render": 0.2977,
+          "source": 0.4908
+        },
+        "brightShare": {
+          "render": 0.0285,
+          "source": 0.0884
+        },
+        "nearWhiteShare": {
+          "render": 0.027,
+          "source": 0.0269
+        },
+        "meanSaturation": {
+          "render": 0.6621,
+          "source": 0.3819
+        },
+        "meanBlueMinusRed": {
+          "render": 0.3953,
+          "source": 0.1943
+        },
+        "strongEdgeShare": {
+          "render": 0.005,
+          "source": 0.0012
+        },
+        "quietEdgeShare": {
+          "render": 0.9668,
+          "source": 0.9194
+        }
+      }
+    }
+  ],
+  "targetPaint": [
+    {
+      "label": "Mauve plane of the top lock",
+      "metrics": {
+        "p50": {
+          "render": 0.4157,
+          "source": 0.498
+        },
+        "p90": {
+          "render": 0.9922,
+          "source": 0.9961
+        },
+        "meanLuma": {
+          "render": 0.5032,
+          "source": 0.577
+        },
+        "brightShare": {
+          "render": 0.1947,
+          "source": 0.2279
+        },
+        "nearWhiteShare": {
+          "render": 0.1417,
+          "source": 0.1657
+        },
+        "meanSaturation": {
+          "render": 0.4607,
+          "source": 0.3017
+        },
+        "meanBlueMinusRed": {
+          "render": 0.2117,
+          "source": 0.0522
+        },
+        "strongEdgeShare": {
+          "render": 0.0147,
+          "source": 0.0009
+        },
+        "quietEdgeShare": {
+          "render": 0.9041,
+          "source": 0.9249
+        }
+      }
+    },
+    {
+      "label": "Blue-reflected middle and lower locks",
+      "metrics": {
+        "p50": {
+          "render": 0.2745,
+          "source": 0.4549
+        },
+        "p90": {
+          "render": 0.4,
+          "source": 0.698
+        },
+        "meanLuma": {
+          "render": 0.2977,
+          "source": 0.4908
+        },
+        "brightShare": {
+          "render": 0.0285,
+          "source": 0.0884
+        },
+        "nearWhiteShare": {
+          "render": 0.027,
+          "source": 0.0269
+        },
+        "meanSaturation": {
+          "render": 0.6621,
+          "source": 0.3819
+        },
+        "meanBlueMinusRed": {
+          "render": 0.3953,
+          "source": 0.1943
+        },
+        "strongEdgeShare": {
+          "render": 0.005,
+          "source": 0.0012
+        },
+        "quietEdgeShare": {
+          "render": 0.9668,
+          "source": 0.9194
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "epee-rear-hair-paint-planes-words.png",
+      "condition": "words",
+      "sha256": "6484fb584e5ead67fd1c11ca22be628aaa2487c4c3a8a51348a81c73e5e8564c",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1649
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Mauve plane of the top lock",
+          "metrics": {
+            "p50": {
+              "render": 0.4039,
+              "source": 0.498
+            },
+            "p90": {
+              "render": 0.9922,
+              "source": 0.9961
+            },
+            "meanLuma": {
+              "render": 0.4838,
+              "source": 0.577
+            },
+            "brightShare": {
+              "render": 0.1668,
+              "source": 0.2279
+            },
+            "nearWhiteShare": {
+              "render": 0.1435,
+              "source": 0.1657
+            },
+            "meanSaturation": {
+              "render": 0.417,
+              "source": 0.3017
+            },
+            "meanBlueMinusRed": {
+              "render": 0.15,
+              "source": 0.0522
+            },
+            "strongEdgeShare": {
+              "render": 0.0181,
+              "source": 0.0009
+            },
+            "quietEdgeShare": {
+              "render": 0.9102,
+              "source": 0.9249
+            }
+          }
+        },
+        {
+          "label": "Blue-reflected middle and lower locks",
+          "metrics": {
+            "p50": {
+              "render": 0.2471,
+              "source": 0.4549
+            },
+            "p90": {
+              "render": 0.3922,
+              "source": 0.698
+            },
+            "meanLuma": {
+              "render": 0.2761,
+              "source": 0.4908
+            },
+            "brightShare": {
+              "render": 0.029,
+              "source": 0.0884
+            },
+            "nearWhiteShare": {
+              "render": 0.0275,
+              "source": 0.0269
+            },
+            "meanSaturation": {
+              "render": 0.595,
+              "source": 0.3819
+            },
+            "meanBlueMinusRed": {
+              "render": 0.2657,
+              "source": 0.1943
+            },
+            "strongEdgeShare": {
+              "render": 0.0048,
+              "source": 0.0012
+            },
+            "quietEdgeShare": {
+              "render": 0.973,
+              "source": 0.9194
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.537,
+          0.703,
+          0.463,
+          0.297
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 32852,
+          "meanChannelDelta": 0.0683,
+          "changedShare": 0.5711
+        },
+        "protected": {
+          "pixels": 203948,
+          "meanChannelDelta": 0.0154,
+          "changedShare": 0.0328
+        }
+      }
+    },
+    {
+      "candidate": "epee-rear-hair-paint-planes-with-board.png",
+      "condition": "with-board",
+      "sha256": "2f6b44fcbc578de84cbc228c0a721ba046c28a94c0a299138f5d32bea0dae0fd",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1649
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Mauve plane of the top lock",
+          "metrics": {
+            "p50": {
+              "render": 0.4549,
+              "source": 0.498
+            },
+            "p90": {
+              "render": 0.9922,
+              "source": 0.9961
+            },
+            "meanLuma": {
+              "render": 0.5052,
+              "source": 0.577
+            },
+            "brightShare": {
+              "render": 0.1591,
+              "source": 0.2279
+            },
+            "nearWhiteShare": {
+              "render": 0.1416,
+              "source": 0.1657
+            },
+            "meanSaturation": {
+              "render": 0.4087,
+              "source": 0.3017
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1452,
+              "source": 0.0522
+            },
+            "strongEdgeShare": {
+              "render": 0.0199,
+              "source": 0.0009
+            },
+            "quietEdgeShare": {
+              "render": 0.9103,
+              "source": 0.9249
+            }
+          }
+        },
+        {
+          "label": "Blue-reflected middle and lower locks",
+          "metrics": {
+            "p50": {
+              "render": 0.3333,
+              "source": 0.4549
+            },
+            "p90": {
+              "render": 0.4588,
+              "source": 0.698
+            },
+            "meanLuma": {
+              "render": 0.3511,
+              "source": 0.4908
+            },
+            "brightShare": {
+              "render": 0.0283,
+              "source": 0.0884
+            },
+            "nearWhiteShare": {
+              "render": 0.0267,
+              "source": 0.0269
+            },
+            "meanSaturation": {
+              "render": 0.5518,
+              "source": 0.3819
+            },
+            "meanBlueMinusRed": {
+              "render": 0.2991,
+              "source": 0.1943
+            },
+            "strongEdgeShare": {
+              "render": 0.006,
+              "source": 0.0012
+            },
+            "quietEdgeShare": {
+              "render": 0.9696,
+              "source": 0.9194
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.537,
+          0.703,
+          0.463,
+          0.297
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 32852,
+          "meanChannelDelta": 0.0664,
+          "changedShare": 0.5412
+        },
+        "protected": {
+          "pixels": 203948,
+          "meanChannelDelta": 0.0203,
+          "changedShare": 0.055
+        }
+      }
+    }
+  ]
+}
