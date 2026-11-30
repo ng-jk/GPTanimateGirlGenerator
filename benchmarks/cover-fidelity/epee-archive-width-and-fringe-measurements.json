@@ -1,0 +1,789 @@
+{
+  "reference": "ref-03",
+  "sourceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+  "anchor": "epee-tapered-cloth-fold-with-plate.png",
+  "anchorSha256": "7a197051c2344da53635b20bbf9834f93b849b600927a74b1b3471a2830d6046",
+  "anchorFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1648
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.0607,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "target": "epee-fringe-facets-facets-only.png",
+  "targetSha256": "7f638451d653db976ec49127e0afaa035d3dc8546402ab01d4a027fa181222c5",
+  "targetSourceFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 938,
+      "height": 1677
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -3.4361,
+    "tolerancePercent": 2,
+    "withinTolerance": false
+  },
+  "sampling": "regions/epee-archive-width-and-fringe.json",
+  "anchorPaint": [
+    {
+      "label": "Fringe paint and narrow eye opening",
+      "metrics": {
+        "p50": {
+          "render": 0.698,
+          "source": 0.6275
+        },
+        "p90": {
+          "render": 0.9922,
+          "source": 0.9725
+        },
+        "meanLuma": {
+          "render": 0.6346,
+          "source": 0.6219
+        },
+        "brightShare": {
+          "render": 0.4413,
+          "source": 0.4084
+        },
+        "nearWhiteShare": {
+          "render": 0.186,
+          "source": 0.0998
+        },
+        "meanSaturation": {
+          "render": 0.3074,
+          "source": 0.318
+        },
+        "meanBlueMinusRed": {
+          "render": -0.0147,
+          "source": -0.0333
+        },
+        "strongEdgeShare": {
+          "render": 0.0688,
+          "source": 0.036
+        },
+        "quietEdgeShare": {
+          "render": 0.7748,
+          "source": 0.7533
+        }
+      }
+    },
+    {
+      "label": "Central fringe tips and cheek",
+      "metrics": {
+        "p50": {
+          "render": 0.7137,
+          "source": 0.6039
+        },
+        "p90": {
+          "render": 0.9843,
+          "source": 0.9333
+        },
+        "meanLuma": {
+          "render": 0.6544,
+          "source": 0.6116
+        },
+        "brightShare": {
+          "render": 0.4497,
+          "source": 0.3608
+        },
+        "nearWhiteShare": {
+          "render": 0.124,
+          "source": 0.0542
+        },
+        "meanSaturation": {
+          "render": 0.3014,
+          "source": 0.3152
+        },
+        "meanBlueMinusRed": {
+          "render": -0.0752,
+          "source": -0.0584
+        },
+        "strongEdgeShare": {
+          "render": 0.0662,
+          "source": 0.0244
+        },
+        "quietEdgeShare": {
+          "render": 0.7684,
+          "source": 0.7571
+        }
+      }
+    },
+    {
+      "label": "Masthead, blade, and credit column",
+      "metrics": {
+        "p50": {
+          "render": 0.9843,
+          "source": 0.9412
+        },
+        "p90": {
+          "render": 0.9961,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.7258,
+          "source": 0.6984
+        },
+        "brightShare": {
+          "render": 0.6546,
+          "source": 0.6007
+        },
+        "nearWhiteShare": {
+          "render": 0.5704,
+          "source": 0.4852
+        },
+        "meanSaturation": {
+          "render": 0.1573,
+          "source": 0.2523
+        },
+        "meanBlueMinusRed": {
+          "render": -0.0216,
+          "source": -0.0233
+        },
+        "strongEdgeShare": {
+          "render": 0.0932,
+          "source": 0.1103
+        },
+        "quietEdgeShare": {
+          "render": 0.7975,
+          "source": 0.7498
+        }
+      }
+    },
+    {
+      "label": "Lower hair, knee, and imprint",
+      "metrics": {
+        "p50": {
+          "render": 0.2667,
+          "source": 0.3255
+        },
+        "p90": {
+          "render": 0.8784,
+          "source": 0.7922
+        },
+        "meanLuma": {
+          "render": 0.3637,
+          "source": 0.3501
+        },
+        "brightShare": {
+          "render": 0.1312,
+          "source": 0.1176
+        },
+        "nearWhiteShare": {
+          "render": 0.0723,
+          "source": 0.0351
+        },
+        "meanSaturation": {
+          "render": 0.5175,
+          "source": 0.5756
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1274,
+          "source": 0.1525
+        },
+        "strongEdgeShare": {
+          "render": 0.0687,
+          "source": 0.058
+        },
+        "quietEdgeShare": {
+          "render": 0.7807,
+          "source": 0.7672
+        }
+      }
+    }
+  ],
+  "targetPaint": [
+    {
+      "label": "Fringe paint and narrow eye opening",
+      "metrics": {
+        "p50": {
+          "render": 0.6784,
+          "source": 0.6275
+        },
+        "p90": {
+          "render": 0.9922,
+          "source": 0.9725
+        },
+        "meanLuma": {
+          "render": 0.6283,
+          "source": 0.6219
+        },
+        "brightShare": {
+          "render": 0.4281,
+          "source": 0.4084
+        },
+        "nearWhiteShare": {
+          "render": 0.1635,
+          "source": 0.0998
+        },
+        "meanSaturation": {
+          "render": 0.3315,
+          "source": 0.318
+        },
+        "meanBlueMinusRed": {
+          "render": -0.0078,
+          "source": -0.0333
+        },
+        "strongEdgeShare": {
+          "render": 0.0706,
+          "source": 0.036
+        },
+        "quietEdgeShare": {
+          "render": 0.7747,
+          "source": 0.7533
+        }
+      }
+    },
+    {
+      "label": "Central fringe tips and cheek",
+      "metrics": {
+        "p50": {
+          "render": 0.7255,
+          "source": 0.6039
+        },
+        "p90": {
+          "render": 0.9333,
+          "source": 0.9333
+        },
+        "meanLuma": {
+          "render": 0.6634,
+          "source": 0.6116
+        },
+        "brightShare": {
+          "render": 0.464,
+          "source": 0.3608
+        },
+        "nearWhiteShare": {
+          "render": 0.0933,
+          "source": 0.0542
+        },
+        "meanSaturation": {
+          "render": 0.299,
+          "source": 0.3152
+        },
+        "meanBlueMinusRed": {
+          "render": -0.046,
+          "source": -0.0584
+        },
+        "strongEdgeShare": {
+          "render": 0.0677,
+          "source": 0.0244
+        },
+        "quietEdgeShare": {
+          "render": 0.7801,
+          "source": 0.7571
+        }
+      }
+    },
+    {
+      "label": "Masthead, blade, and credit column",
+      "metrics": {
+        "p50": {
+          "render": 0.9843,
+          "source": 0.9412
+        },
+        "p90": {
+          "render": 0.9961,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.7131,
+          "source": 0.6984
+        },
+        "brightShare": {
+          "render": 0.6314,
+          "source": 0.6007
+        },
+        "nearWhiteShare": {
+          "render": 0.5553,
+          "source": 0.4852
+        },
+        "meanSaturation": {
+          "render": 0.2039,
+          "source": 0.2523
+        },
+        "meanBlueMinusRed": {
+          "render": -0.0037,
+          "source": -0.0233
+        },
+        "strongEdgeShare": {
+          "render": 0.0968,
+          "source": 0.1103
+        },
+        "quietEdgeShare": {
+          "render": 0.7887,
+          "source": 0.7498
+        }
+      }
+    },
+    {
+      "label": "Lower hair, knee, and imprint",
+      "metrics": {
+        "p50": {
+          "render": 0.3176,
+          "source": 0.3255
+        },
+        "p90": {
+          "render": 0.8078,
+          "source": 0.7922
+        },
+        "meanLuma": {
+          "render": 0.3655,
+          "source": 0.3501
+        },
+        "brightShare": {
+          "render": 0.123,
+          "source": 0.1176
+        },
+        "nearWhiteShare": {
+          "render": 0.0545,
+          "source": 0.0351
+        },
+        "meanSaturation": {
+          "render": 0.6089,
+          "source": 0.5756
+        },
+        "meanBlueMinusRed": {
+          "render": 0.2182,
+          "source": 0.1525
+        },
+        "strongEdgeShare": {
+          "render": 0.059,
+          "source": 0.058
+        },
+        "quietEdgeShare": {
+          "render": 0.8083,
+          "source": 0.7672
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "epee-archive-width-and-fringe-widen.png",
+      "condition": "widen",
+      "sha256": "41412562afcb53aeba7c64a7f24484c67f4d9549703474cc8bf9054f0f552f8b",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 989,
+          "height": 1591
+        },
+        "exactPixels": false,
+        "aspectChangePercent": 7.3177,
+        "tolerancePercent": 2,
+        "withinTolerance": false
+      },
+      "targetFrame": {
+        "design": {
+          "width": 938,
+          "height": 1677
+        },
+        "actual": {
+          "width": 989,
+          "height": 1591
+        },
+        "exactPixels": false,
+        "aspectChangePercent": 11.1364,
+        "tolerancePercent": 2,
+        "withinTolerance": false
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Fringe paint and narrow eye opening",
+          "metrics": {
+            "p50": {
+              "render": 0.6471,
+              "source": 0.6275
+            },
+            "p90": {
+              "render": 0.9922,
+              "source": 0.9725
+            },
+            "meanLuma": {
+              "render": 0.6081,
+              "source": 0.6219
+            },
+            "brightShare": {
+              "render": 0.4158,
+              "source": 0.4084
+            },
+            "nearWhiteShare": {
+              "render": 0.1721,
+              "source": 0.0998
+            },
+            "meanSaturation": {
+              "render": 0.357,
+              "source": 0.318
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0002,
+              "source": -0.0333
+            },
+            "strongEdgeShare": {
+              "render": 0.068,
+              "source": 0.036
+            },
+            "quietEdgeShare": {
+              "render": 0.779,
+              "source": 0.7533
+            }
+          }
+        },
+        {
+          "label": "Central fringe tips and cheek",
+          "metrics": {
+            "p50": {
+              "render": 0.7176,
+              "source": 0.6039
+            },
+            "p90": {
+              "render": 0.9647,
+              "source": 0.9333
+            },
+            "meanLuma": {
+              "render": 0.6467,
+              "source": 0.6116
+            },
+            "brightShare": {
+              "render": 0.4509,
+              "source": 0.3608
+            },
+            "nearWhiteShare": {
+              "render": 0.1081,
+              "source": 0.0542
+            },
+            "meanSaturation": {
+              "render": 0.3158,
+              "source": 0.3152
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0328,
+              "source": -0.0584
+            },
+            "strongEdgeShare": {
+              "render": 0.074,
+              "source": 0.0244
+            },
+            "quietEdgeShare": {
+              "render": 0.7708,
+              "source": 0.7571
+            }
+          }
+        },
+        {
+          "label": "Masthead, blade, and credit column",
+          "metrics": {
+            "p50": {
+              "render": 0.9882,
+              "source": 0.9412
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.7285,
+              "source": 0.6984
+            },
+            "brightShare": {
+              "render": 0.6557,
+              "source": 0.6007
+            },
+            "nearWhiteShare": {
+              "render": 0.5916,
+              "source": 0.4852
+            },
+            "meanSaturation": {
+              "render": 0.1878,
+              "source": 0.2523
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0051,
+              "source": -0.0233
+            },
+            "strongEdgeShare": {
+              "render": 0.0879,
+              "source": 0.1103
+            },
+            "quietEdgeShare": {
+              "render": 0.8044,
+              "source": 0.7498
+            }
+          }
+        },
+        {
+          "label": "Lower hair, knee, and imprint",
+          "metrics": {
+            "p50": {
+              "render": 0.3176,
+              "source": 0.3255
+            },
+            "p90": {
+              "render": 0.8353,
+              "source": 0.7922
+            },
+            "meanLuma": {
+              "render": 0.3736,
+              "source": 0.3501
+            },
+            "brightShare": {
+              "render": 0.1323,
+              "source": 0.1176
+            },
+            "nearWhiteShare": {
+              "render": 0.0615,
+              "source": 0.0351
+            },
+            "meanSaturation": {
+              "render": 0.6081,
+              "source": 0.5756
+            },
+            "meanBlueMinusRed": {
+              "render": 0.2173,
+              "source": 0.1525
+            },
+            "strongEdgeShare": {
+              "render": 0.0662,
+              "source": 0.058
+            },
+            "quietEdgeShare": {
+              "render": 0.7912,
+              "source": 0.7672
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.24,
+          0.27,
+          0.36,
+          0.17
+        ]
+      ],
+      "drift": null
+    },
+    {
+      "candidate": "epee-archive-width-and-fringe-extend.png",
+      "condition": "extend",
+      "sha256": "631bffa0e96edf93eff23b831355a04d2cc558057d61772d01b046275e6e2c34",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 989,
+          "height": 1591
+        },
+        "exactPixels": false,
+        "aspectChangePercent": 7.3177,
+        "tolerancePercent": 2,
+        "withinTolerance": false
+      },
+      "targetFrame": {
+        "design": {
+          "width": 938,
+          "height": 1677
+        },
+        "actual": {
+          "width": 989,
+          "height": 1591
+        },
+        "exactPixels": false,
+        "aspectChangePercent": 11.1364,
+        "tolerancePercent": 2,
+        "withinTolerance": false
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Fringe paint and narrow eye opening",
+          "metrics": {
+            "p50": {
+              "render": 0.6392,
+              "source": 0.6275
+            },
+            "p90": {
+              "render": 0.9922,
+              "source": 0.9725
+            },
+            "meanLuma": {
+              "render": 0.5993,
+              "source": 0.6219
+            },
+            "brightShare": {
+              "render": 0.4044,
+              "source": 0.4084
+            },
+            "nearWhiteShare": {
+              "render": 0.1629,
+              "source": 0.0998
+            },
+            "meanSaturation": {
+              "render": 0.3626,
+              "source": 0.318
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0105,
+              "source": -0.0333
+            },
+            "strongEdgeShare": {
+              "render": 0.0675,
+              "source": 0.036
+            },
+            "quietEdgeShare": {
+              "render": 0.7874,
+              "source": 0.7533
+            }
+          }
+        },
+        {
+          "label": "Central fringe tips and cheek",
+          "metrics": {
+            "p50": {
+              "render": 0.7255,
+              "source": 0.6039
+            },
+            "p90": {
+              "render": 0.9843,
+              "source": 0.9333
+            },
+            "meanLuma": {
+              "render": 0.6529,
+              "source": 0.6116
+            },
+            "brightShare": {
+              "render": 0.4663,
+              "source": 0.3608
+            },
+            "nearWhiteShare": {
+              "render": 0.1253,
+              "source": 0.0542
+            },
+            "meanSaturation": {
+              "render": 0.3077,
+              "source": 0.3152
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0436,
+              "source": -0.0584
+            },
+            "strongEdgeShare": {
+              "render": 0.078,
+              "source": 0.0244
+            },
+            "quietEdgeShare": {
+              "render": 0.7681,
+              "source": 0.7571
+            }
+          }
+        },
+        {
+          "label": "Masthead, blade, and credit column",
+          "metrics": {
+            "p50": {
+              "render": 0.9922,
+              "source": 0.9412
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.7492,
+              "source": 0.6984
+            },
+            "brightShare": {
+              "render": 0.6792,
+              "source": 0.6007
+            },
+            "nearWhiteShare": {
+              "render": 0.6188,
+              "source": 0.4852
+            },
+            "meanSaturation": {
+              "render": 0.1682,
+              "source": 0.2523
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0041,
+              "source": -0.0233
+            },
+            "strongEdgeShare": {
+              "render": 0.084,
+              "source": 0.1103
+            },
+            "quietEdgeShare": {
+              "render": 0.8149,
+              "source": 0.7498
+            }
+          }
+        },
+        {
+          "label": "Lower hair, knee, and imprint",
+          "metrics": {
+            "p50": {
+              "render": 0.3373,
+              "source": 0.3255
+            },
+            "p90": {
+              "render": 0.9255,
+              "source": 0.7922
+            },
+            "meanLuma": {
+              "render": 0.4053,
+              "source": 0.3501
+            },
+            "brightShare": {
+              "render": 0.1642,
+              "source": 0.1176
+            },
+            "nearWhiteShare": {
+              "render": 0.0918,
+              "source": 0.0351
+            },
+            "meanSaturation": {
+              "render": 0.5733,
+              "source": 0.5756
+            },
+            "meanBlueMinusRed": {
+              "render": 0.2122,
+              "source": 0.1525
+            },
+            "strongEdgeShare": {
+              "render": 0.0698,
+              "source": 0.058
+            },
+            "quietEdgeShare": {
+              "render": 0.7913,
+              "source": 0.7672
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.24,
+          0.27,
+          0.36,
+          0.17
+        ]
+      ],
+      "drift": null
+    }
+  ]
+}

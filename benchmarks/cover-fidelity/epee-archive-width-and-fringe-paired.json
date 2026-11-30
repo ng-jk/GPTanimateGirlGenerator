@@ -1,0 +1,723 @@
+{
+  "anchor": "epee-tapered-cloth-fold-with-plate.png",
+  "references": [
+    "ref-03"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, epee-archive-width-and-fringe a",
+    "independent blind visual reviewer, epee-archive-width-and-fringe b",
+    "independent blind visual reviewer, epee-archive-width-and-fringe c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "epee-fringe-facets-facets-only.png",
+      "reviewed": 3,
+      "wins": 0,
+      "ties": 0,
+      "losses": 3,
+      "style": {
+        "minimum": 78,
+        "median": 81,
+        "maximum": 82
+      },
+      "pairedStyleDifference": {
+        "minimum": -10,
+        "median": -8,
+        "maximum": -8
+      },
+      "quality": {
+        "minimum": 92,
+        "median": 92,
+        "maximum": 94
+      },
+      "type": {
+        "minimum": 97,
+        "median": 97,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, epee-archive-width-and-fringe a",
+          "anchorStyle": 89,
+          "style": 81,
+          "quality": 92,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, epee-archive-width-and-fringe b",
+          "anchorStyle": 86,
+          "style": 78,
+          "quality": 92,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, epee-archive-width-and-fringe c",
+          "anchorStyle": 92,
+          "style": 82,
+          "quality": 94,
+          "type": 97
+        }
+      ]
+    },
+    {
+      "candidate": "epee-archive-width-and-fringe-widen.png",
+      "reviewed": 3,
+      "wins": 0,
+      "ties": 0,
+      "losses": 3,
+      "style": {
+        "minimum": 78,
+        "median": 80,
+        "maximum": 81
+      },
+      "pairedStyleDifference": {
+        "minimum": -11,
+        "median": -9,
+        "maximum": -8
+      },
+      "quality": {
+        "minimum": 92,
+        "median": 93,
+        "maximum": 94
+      },
+      "type": {
+        "minimum": 96,
+        "median": 97,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, epee-archive-width-and-fringe a",
+          "anchorStyle": 89,
+          "style": 80,
+          "quality": 92,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, epee-archive-width-and-fringe b",
+          "anchorStyle": 86,
+          "style": 78,
+          "quality": 93,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, epee-archive-width-and-fringe c",
+          "anchorStyle": 92,
+          "style": 81,
+          "quality": 94,
+          "type": 97
+        }
+      ]
+    },
+    {
+      "candidate": "epee-archive-width-and-fringe-extend.png",
+      "reviewed": 3,
+      "wins": 0,
+      "ties": 0,
+      "losses": 3,
+      "style": {
+        "minimum": 77,
+        "median": 78,
+        "maximum": 80
+      },
+      "pairedStyleDifference": {
+        "minimum": -12,
+        "median": -11,
+        "maximum": -9
+      },
+      "quality": {
+        "minimum": 92,
+        "median": 93,
+        "maximum": 94
+      },
+      "type": {
+        "minimum": 95,
+        "median": 96,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, epee-archive-width-and-fringe a",
+          "anchorStyle": 89,
+          "style": 78,
+          "quality": 92,
+          "type": 95
+        },
+        {
+          "reviewer": "independent blind visual reviewer, epee-archive-width-and-fringe b",
+          "anchorStyle": 86,
+          "style": 77,
+          "quality": 93,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, epee-archive-width-and-fringe c",
+          "anchorStyle": 92,
+          "style": 80,
+          "quality": 94,
+          "type": 96
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "a": [
+      {
+        "candidate": "epee-fringe-facets-facets-only.png",
+        "sha256": "7f638451d653db976ec49127e0afaa035d3dc8546402ab01d4a027fa181222c5",
+        "origin": "generated-retouch",
+        "variant": "Épée fringe facets, facets-only",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee-archive-width-and-fringe a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The raised arm, vertical blade, and cropped knee anchor a compact cover. The foreground hair widens across the waist."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Indigo, pink, and cyan track the source. Brighter scarlet piping and softer cheek shading shift the contrast."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The face has a broader cheek and smoother jaw, with more uniform contours on the hair and glove."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Glossy hair and a clean blade glint read clearly. The source breaks those reflections into smaller, linked color patches."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif title, stacked credits, volume seal, and lower imprint form a clear print hierarchy. The title ends inside the right edge."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Taper the foreground hair lock across the waist into a narrower diagonal with two fine trailing strands."
+      },
+      {
+        "candidate": "epee-tapered-cloth-fold-with-plate.png",
+        "sha256": "7a197051c2344da53635b20bbf9834f93b849b600927a74b1b3471a2830d6046",
+        "origin": "generated-retouch",
+        "variant": "Épée tapered cloth fold, with-plate",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee-archive-width-and-fringe a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The slim diagonal hair lock, raised elbow, vertical blade, and right-edge crop come closest to the source silhouette."
+          },
+          "values": {
+            "score": 18,
+            "evidence": "Lavender and cyan reflections sit against deep blue cloth. The face runs warmer and the volume seal runs redder."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The angular fringe and smaller facial shapes approach the source. Several lash and strand edges lose definition."
+          },
+          "material": {
+            "score": 18,
+            "evidence": "Broken pink and cream hair highlights and the irregular cyan blade reflection echo the source. The glove has several abrupt patch boundaries."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The black serif title, compact credits, round number, and small imprint have similar visual weight and order."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Redraw the two upper eyelid contours as continuous tapered strokes while keeping the irregular color marks in the irises."
+      },
+      {
+        "candidate": "epee-archive-width-and-fringe-widen.png",
+        "sha256": "41412562afcb53aeba7c64a7f24484c67f4d9549703474cc8bf9054f0f552f8b",
+        "origin": "generated-retouch",
+        "variant": "Épée archive trim refit and fringe edit, widen",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee-archive-width-and-fringe a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The arm and sword form the expected frame. The wider cover and broad lower hair sweep soften the source's vertical compression."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The pink and blue palette carries over, with stronger scarlet seams and a more even pink fill on the face."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The lashes and strands are crisp. The rounded lower cheek and long smooth contours reduce the angularity seen in the source."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Large folds and hair ribbons retain smooth value ramps. The source uses shorter, more abrupt changes in hue and value."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The serif title, compact credits, volume seal, and imprint read immediately. The right side has extra breathing room."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the continuous cream band across the bangs into staggered pink, cream, and yellow facets that follow individual strands."
+      },
+      {
+        "candidate": "epee-archive-width-and-fringe-extend.png",
+        "sha256": "631bffa0e96edf93eff23b831355a04d2cc558057d61772d01b046275e6e2c34",
+        "origin": "generated-retouch",
+        "variant": "Épée archive trim refit and fringe edit, extend",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee-archive-width-and-fringe a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The same vertical blade and raised forearm anchor the figure. The full lower-right hair curve leaves a white margin and weakens the source's edge crop."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Cool blues and violet shadows remain prominent, with stronger scarlet seams and smoother warm highlights."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Clean outlines and symmetrical eye details give the face a polished finish. The source uses more angular shapes and varied line weight."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The hair, metal, and cloth are distinct. Their broad, continuous reflections give them a more uniform gloss."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The masthead and credit stack read as manga publishing elements. The inset title and imprint leave more open space toward the right edge."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Extend the trailing lower-right hair through the trim so the blue and violet mass meets the page edge."
+      }
+    ],
+    "b": [
+      {
+        "candidate": "epee-fringe-facets-facets-only.png",
+        "sha256": "7f638451d653db976ec49127e0afaa035d3dc8546402ab01d4a027fa181222c5",
+        "origin": "generated-retouch",
+        "variant": "Épée fringe facets, facets-only",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee-archive-width-and-fringe b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The arm, sword and raised knee set up the same silhouette, with a much broader lock sweeping across the waist."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The pink highlights and indigo shadows are close. The coat carries more violet midtone and the hair has fewer yellow accents."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The tapered lashes and small smile fit the source. The jaw and outer strands have cleaner, more continuous outlines."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The hair highlight reads as a smooth ribbon. The source breaks it into smaller color patches and thin strand marks."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif title, credit stack and circular badge read in the same order. The volume badge is darker than the source."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Narrow the front lock at the waist and carry a fine pale-pink edge into its pointed tip."
+      },
+      {
+        "candidate": "epee-archive-width-and-fringe-extend.png",
+        "sha256": "631bffa0e96edf93eff23b831355a04d2cc558057d61772d01b046275e6e2c34",
+        "origin": "generated-retouch",
+        "variant": "Épée archive trim refit and fringe edit, extend",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee-archive-width-and-fringe b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The sword and arm guide the eye similarly. The rear hair forms a rounded outline with a white gap at the lower right."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The purple, blue and pink range is close, with a brighter coat midtone and a more even blue blade."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Heavy upper lashes and short lower marks echo the source. The face and hair contours are more uniform."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The broad blended sheen joins the front lock into one ribbon. The source uses more distinct streaks and changes in edge sharpness."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The title and credits overlap the illustration convincingly. The bottom imprint sits farther in from the right edge."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Extend the rear hair to the right trim and taper its lower edge into the bottom crop."
+      },
+      {
+        "candidate": "epee-tapered-cloth-fold-with-plate.png",
+        "sha256": "7a197051c2344da53635b20bbf9834f93b849b600927a74b1b3471a2830d6046",
+        "origin": "generated-retouch",
+        "variant": "Épée tapered cloth fold, with-plate",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee-archive-width-and-fringe b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The narrow diagonal lock and cropped rear hair give the lower half a silhouette close to the source."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Deep indigo cloth and bright cyan blade reflections recover much of the source contrast. The face is warmer and the hair has less yellow."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The angular strands and tapered eyes are close, though several eyelid and cheek marks cut sharply into the surrounding paint."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Broken highlight shapes and broad blue reflections suit the source. The smallest chips around the eyes and fingers look irregular."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The black title fills the upper field, with the credits and badge occupying the right column. The badge runs redder than the source."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Clean the tiny white chips along both upper eyelids while preserving the tapered black lash lines."
+      },
+      {
+        "candidate": "epee-archive-width-and-fringe-widen.png",
+        "sha256": "41412562afcb53aeba7c64a7f24484c67f4d9549703474cc8bf9054f0f552f8b",
+        "origin": "generated-retouch",
+        "variant": "Épée archive trim refit and fringe edit, widen",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee-archive-width-and-fringe b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The tight crop supports the arm and sword framing. The front lock is broad, and the rear hair spreads into a rounded fan."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The pink and indigo anchors fit, with brighter violet folds and less of the source's sharp yellow light in the hair."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The eye and mouth shapes sit close to the source. Smooth, continuous contours give the overall drawing a more polished edge."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The hair and coat use long gradients, and the blade reads as an even blue band with a repeated narrow gleam."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The large serif display, red title accent and stacked credits establish a convincing printed hierarchy. The bottom imprint lands close to the trim."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the long blue blade gradient into two or three broader cyan and pale reflection patches with tapered transitions."
+      }
+    ],
+    "c": [
+      {
+        "candidate": "epee-archive-width-and-fringe-widen.png",
+        "sha256": "41412562afcb53aeba7c64a7f24484c67f4d9549703474cc8bf9054f0f552f8b",
+        "origin": "generated-retouch",
+        "variant": "Épée archive trim refit and fringe edit, widen",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee-archive-width-and-fringe c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The raised arm and upright sword anchor the cover. The broad lower-right hair mass makes the silhouette wider than the source."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The purple, pink and cyan palette is close. The face is more uniformly bright and the warm accents are smaller."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The face and hair have clean, consistent contours. The source varies line weight more around the fringe and eyes."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The hair and cloth highlights follow smooth ribbons. The source breaks them into smaller, irregular patches."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif title, stacked credits and circular badge read immediately. The title has more room at the right trim."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the continuous highlight across the bangs into staggered pink, cream and violet facets."
+      },
+      {
+        "candidate": "epee-archive-width-and-fringe-extend.png",
+        "sha256": "631bffa0e96edf93eff23b831355a04d2cc558057d61772d01b046275e6e2c34",
+        "origin": "generated-retouch",
+        "variant": "Épée archive trim refit and fringe edit, extend",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee-archive-width-and-fringe c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The raised arm and sword establish the pose. The rounded hair silhouette leaves a conspicuous white gap at the lower-right trim."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The palette matches broadly. The sleeve and facial shadows have softer value transitions than the source."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The lash and fringe contours are precise and uniform. The source uses more variation in stroke weight and taper."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The rear hair reads as a broad glossy sheet. The source resolves it into overlapping, individually lit locks."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The title, credits and badge establish the same reading order. The imprint sits over a more isolated lower corner."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Carry two tapered rear hair locks through the lower-right trim to close the white gap."
+      },
+      {
+        "candidate": "epee-tapered-cloth-fold-with-plate.png",
+        "sha256": "7a197051c2344da53635b20bbf9834f93b849b600927a74b1b3471a2830d6046",
+        "origin": "generated-retouch",
+        "variant": "Épée tapered cloth fold, with-plate",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee-archive-width-and-fringe c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 19,
+            "evidence": "The narrow crop, bent elbow and tapered hair produce the closest silhouette to the source."
+          },
+          "values": {
+            "score": 18,
+            "evidence": "Deep purple cloth, broken pale hair highlights and a bright cyan blade capture the source’s value contrast. The cheeks skew more coral."
+          },
+          "drawing": {
+            "score": 18,
+            "evidence": "The varied fringe contours and angular eyes are close. A few contours around the lower lashes and raised glove are ragged."
+          },
+          "material": {
+            "score": 18,
+            "evidence": "The layered hair highlights and irregular blade reflections are close. Some small highlights around the eyes merge with the linework."
+          },
+          "typography": {
+            "score": 19,
+            "evidence": "The masthead fills the trim closely, and the stacked credits, badge and spaced publisher line make a convincing volume cover."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Clean the stray marks along the lower lash lines so the iris highlights and individual lash strokes stay legible."
+      },
+      {
+        "candidate": "epee-fringe-facets-facets-only.png",
+        "sha256": "7f638451d653db976ec49127e0afaa035d3dc8546402ab01d4a027fa181222c5",
+        "origin": "generated-retouch",
+        "variant": "Épée fringe facets, facets-only",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee-archive-width-and-fringe c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The tighter trim gives the pose more vertical emphasis. The lower hair still forms a broad sweep through the right side."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The navy and magenta balance is close. The rear hair runs more evenly blue and the face has less warm-cool variation."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The lids and fringe have exceptionally clean contours. The source has thicker lash roots and more tapered strand ends."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Silky shading across the hair and cloth reads clearly. Broad gradients soften the material transitions visible in the source."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The masthead, credits and badge are well placed. The publisher wordmark has less tracking than the source."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Split the broad blue rear hair sweep into two overlapping locks with distinct violet and cyan value bands."
+      }
+    ]
+  }
+}

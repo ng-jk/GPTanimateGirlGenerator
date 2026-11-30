@@ -1,0 +1,39 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Make a precision ink retouch on the existing original Épée cover at the identical full-page trim.",
+  "focal": "The same narrow red gaze within the original faceted pink hair.",
+  "decisions": {
+    "moment": "Keep the exact original adult expression and raised sword pose.",
+    "values": "Preserve the bright small iris accents and pale skin against the deliberately uneven dark lash ink.",
+    "light": "Retain printed bright light in the eye paint and the existing clear violet shadows.",
+    "space": "Keep both eyes in their existing locations and maintain all figure contours and trim contacts.",
+    "color": "Retain red iris, ivory catchlight, warm rose and plum black.",
+    "material": "A continuous pressure-sensitive lash stroke with a short anchored dark root and thin tip.",
+    "finish": "Preserve every part of the full printed page outside the requested contacts."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/epee-tapered-cloth-fold-with-plate.png",
+      "use": "This already generated image is the exact complete original painting to retouch. Use the same draw, print, and placement everywhere else."
+    }
+  ],
+  "change": [
+    "Retouch only the ink marks inside and directly adjacent to the two eyes. Join each black upper eyelid into one continuous tapered stroke along its exact current slant and outer tip, and keep the uneven width that makes the gaze expressive. Absorb the tiny pink and white interruptions at the root of the lashes into their nearest existing paint plane. Below each iris, keep a few deliberately spaced fine brown-violet lower lash dots along the curved edge. Keep the current iris size and color, two compact ivory highlight chips in each iris, the iris reflections distinct from the lash ink, and the current angle and width of both eye openings. Leave the bangs, brows, cheek, lip and jaw as they are."
+  ],
+  "preserve": [
+    "Return one full image at the same 477:824 aspect ratio and existing 954 by 1648 trim. Maintain exact character identity, eye slants, expression, hair paint and silhouette, upright sword, dipped elbow, indigo hip and violet chest, chain paths, and all printed lettering including badge 2 and lower imprint."
+  ],
+  "exclude": [
+    "new linework away from named contacts",
+    "rim or border",
+    "new text",
+    "different crop",
+    "different expression"
+  ]
+}

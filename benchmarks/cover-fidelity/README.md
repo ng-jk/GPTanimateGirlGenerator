@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.4/100** for style, with a range of **79–83/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. Later comparisons put the selected Action cover's finish below 90. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.4/100** for style, with a range of **79–83/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. Later Action comparisons scored the selected cover below 90 for both finish and type. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -1168,6 +1168,16 @@ Both repaints stayed within 0.07% of the source ratio. The average blue-minus-re
 Three edits repainted the same champagne hair. One used words alone. The others attached four matching crops from an earlier GPT Image cover, shown in color or grayscale. The color version scored 73, 77 and 70 for style. The grayscale version scored 73, 75 and 72. Words alone scored 71, 73 and 72. The current cover scored 80, 79 and 75 in the same groups and stays selected. All board-assisted grades met the finish and type minimums. Reviewers favored the existing fine ink in the bangs and irregular highlights on the outer locks. The repaints replaced them with broad, continuous light bands. [Exact prompts and board recipes](profile-archive-hair-shape-transfer-experiments.json) · [Blind comparisons](profile-archive-hair-shape-transfer-paired.json)
 
 All three held the aspect ratio within 0.13% of the source. The sampled share of pixels changed outside the three hair windows was 1.09% for words alone, 1.62% for the color board and 2.41% for the grayscale board. The ten-cover shortlist averages 81.4 for recorded style, with zero at 100. The ledger holds 823 renders and 1,617 blind rechecks. [Frame, paint and drift measurements](profile-archive-hair-shape-transfer-measurements.json)
+
+## Refitting a high-scoring older Épée cover
+
+Both edits started from the narrow fringe repaint that had scored 89 and 90 in earlier reviews. Each asked for the same staggered fringe tips. One requested proportional horizontal widening and the other asked for new artwork only at the side edges. In the new blind packs, the older cover scored 81, 78 and 82 for style. Widening scored 80, 78 and 81. Side extension scored 78, 77 and 80. Both returned 7.32% wider than the reference ratio. The selected cover led at 89, 86 and 92, with finish at 87, 88 and 90. Reviewers preferred its narrower hair silhouette and irregular cyan blade reflections and flagged the uneven lash and glove contours. [Exact prompts](epee-archive-width-and-fringe-experiments.json) · [Blind comparisons](epee-archive-width-and-fringe-paired.json) · [Frame and paint measurements](epee-archive-width-and-fringe-measurements.json)
+
+## Cleaning Épée's eyelids and raised glove
+
+Two edits retained the selected cover's framing and retouched the tapered upper lids and small lower-lash marks. The second also cleaned the raised glove's contacts with the wrapped sword hilt. It scored 86, 80 and 86 for style, 94, 92 and 96 for finish, and 98, 97 and 98 for cover type. In the same reviews, the preceding selection scored 82, 77 and 85 for style. The eyes-only edit scored 83, 78 and 86. Reviewers saw clearer finger contours and smoother glove paint in the combined edit. Its upper lashes remain heavier and the warm yellow hair reflections sparser than the source. [Exact prompts](epee-clean-lash-contacts-experiments.json) · [Blind comparisons](epee-clean-lash-contacts-paired.json)
+
+Both edits held the source aspect ratio within 0.13%. The sampled area outside the two windows showed 0.92% changed pixels for eyes only and 5.83% for the combined retouch. The combined edit enters the shortlist at its lowest blind style score of 80. The recorded ten-cover average remains 81.4, with zero at 100. The ledger holds 827 renders and 1,634 blind rechecks. [Frame, paint and drift measurements](epee-clean-lash-contacts-measurements.json) · [Updated selection](reviews.json)
 
 ## Run the benchmark
 
