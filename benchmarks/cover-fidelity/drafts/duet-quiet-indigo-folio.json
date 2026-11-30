@@ -1,0 +1,45 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Quiet the blue book's ornament so the hand and facing expressions keep the emphasis.",
+  "focal": "The held book reads as a dark indigo surface with one subdued gilt mark inside the original outline and fingers.",
+  "decisions": {
+    "moment": "Hold the two adult officers' existing opposing eyelines and their hands.",
+    "values": "Near-black indigo across most of the face and a single quiet medium-blue patch near the lower turn. Confine light gold to narrow strokes.",
+    "light": "Keep the main light on the faces and the brass crest and reduce the small contrasting marks on the specified foreground details.",
+    "space": "Repaint only the visible cover panel and small outer edge of the book. Every finger retains its existing contour.",
+    "color": "Muted ink-blue, warm olive brass and dim cool slate. Preserve ivory and pink in the hand and dark brown on the cover edges.",
+    "material": "Opaque clothbound cover with a few directional dry strokes and restrained gilt, defined by contact shadows around the current fingertips.",
+    "finish": "Keep the full original print artwork, raised left brass crest, low saddle, typography, full-width trim, and both characters."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/duet-low-crest-portrait-refit.png",
+      "use": "Edit and return this entire original generated printed cover, preserving all features outside the named detail."
+    },
+    {
+      "id": "window",
+      "role": "layout",
+      "file": "../reference-inputs/duet-quiet-indigo-folio-overlay.png",
+      "use": "This transparent outline indicates the local edit region. Preserve the underlying outlines and use no annotation in the finished art."
+    }
+  ],
+  "change": [
+    "Repaint only the in-facing book cover under the existing fingers. Let the current bright teal and tiny cyan flecks settle into a cool near-black indigo plane with a smaller muted blue face near the existing fore edge. Simplify the tiny gold chart to a single worn circular seal with two shorter broken arcs. Keep a narrow aged gold corner line along just two sides. The gilt stays dim, with one compact reflection just beside the upper thumb contact. Preserve the exact cover silhouette, bearing of the held book, pink fingers and their contact shadows, the pages, and the gold chair curve behind it. Keep this one deep non-glossy color block subordinate to both faces."
+  ],
+  "preserve": [
+    "Return the original 954 × 1648 portrait, or exactly 477 parts wide by 824 tall. Keep both faces, eyes, hair, hands, knee pose, book silhouette, low chair shape and light, fabric silhouettes, badge, title, credits and imprint."
+  ],
+  "exclude": [
+    "changed lettering",
+    "new prop",
+    "new outlines around the edit window",
+    "glowing cyan flecks",
+    "new side margins"
+  ]
+}

@@ -1545,6 +1545,16 @@ In the narrow central crop, near-white coverage was 84.95% on the tall direct in
 
 The shortlist remains at 83.7 for style, with zero at 100. The ledger contains 940 renders and 2,309 blind rechecks. [Wording matrix, exact prompts and blind reviews](duet-shallower-brass-saddle-study.json)
 
+## Separating Duet's book and uniform reflections
+
+Two GPT Image edits kept the correctly sized low chair back and the same figures. One repainted the saturated blue and gold book as a matte indigo cover with a small gilt seal. The other repainted the seated officer's fringe and three fasteners in broader ivory and gold shapes. Each won all four matched style comparisons against both the tall input and the selected cover. The folio edit scored 79, 85, 84 and 84 for style. The trim edit scored 81, 86, 85 and 83. Each had three finish scores of at least 90 in that panel.
+
+A follow-up used a crop of the dark folio to repaint the book in the trim variant. Four fresh blind reviewers preferred the combination to each single edit and to the selected cover. It scored 83, 86, 83 and 83 for style, 90, 91, 87 and 86 for finish, and 95, 95, 90 and 92 for printed-cover recognition. Reviewers found that the quieter book kept attention on the figures and that the larger gold and silver shapes made the materials easier to distinguish. They still saw finer, busier hair and fringe than in the source.
+
+All three renders returned the exact 954 × 1648 draft canvas. In the book-and-hand crop, the strong-edge share dropped from 7.64% on the tall input to 5.02% in the folio edit and 5.07% in the combined edit, near the reference crop's 4.92%. The combined edit changed 3.43% of sampled pixels outside its paint polygon. The grip polygon includes portions of the edited cover between the fingers, so its color changes do not isolate finger contour movement.
+
+The two sub-90 finish scores kept the combined edit out of the shortlist. The ten selected covers average 83.7 for style, with zero at 100. The ledger contains 943 renders and 2,338 blind rechecks. [Exact prompts, crop coordinates, measurements and two rotated review panels](duet-quiet-folio-and-trim-study.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
