@@ -1351,12 +1351,18 @@ Two GPT Image edits started from the same cyan-seam trial and separated the fron
 
 Both edits stayed within 0.07% of the reference aspect ratio. The crop changed 1.03% of sampled pixels outside the planned window and the words-only edit changed 1.49%. The front armor sample in the selected revision is 17.66% near-white, compared with 24.45% in the source. The larger uninterrupted white opening below the plate and the glossy torso modeling remain visible differences. The words-only revision enters the shortlist at its lowest style review of 79. The ten-cover mean is now 82.1, with zero at 100. The ledger holds 870 renders and 1,897 blind rechecks. [Draft, exact prompts, measurements and matched reviews](warden-front-plate-overlap-study.json) · [Updated shortlist](reviews.json)
 
+## Separating Rings' lower costume layers
+
+Both GPT Image variants shortened the long violet reflections on the legs. The second added two pale pink underlayers where the charcoal hem meets the red straps and a short cool heel plane. Three fresh reviewers preferred the second variant in each matched style comparison. It scored 81, 78 and 77 for style, 88, 91 and 87 for finish, and 87, 87 and 82 for cover type. The paint-only scores were 78, 74 and 76 for style. Its navy paint removed too much reflected pink from the chest in two reviews. The original still has a tighter silhouette under the right sleeve, flatter pale bands, and larger, less ornate contours in the face.
+
+The paint-only version changed 3.17% of sampled pixels outside the planned windows. The version with pale underlayers changed 1.46% and stayed within 0.07% of the source aspect ratio. Both missed the finish and cover-type minimums in the new review round. The shortlist stays at 82.1 for style, with zero at 100. The ledger holds 872 renders and 1,904 blind rechecks. [Matched prompts, measurements and resolved reviews](rings-lower-plane-separation-study.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
 2. Adapt the [study drafts](drafts) or the [general cover example](../../skills/gpt-image-prompt-craft/examples/manga-cover.json). Compile and render with GPT Image.
 3. Use `board` to assemble source crops, `plate` to make a placement attachment, and `verify` or `regions` to locate differences. Use `blind` to prepare an anonymous comparison for an independent reviewer. [Review protocol](../../skills/gpt-image-prompt-craft/references/review.md)
-4. Record each review and make one targeted correction. Include the current cover in repeated blind packs and use `paired` to compare each variant and its control under the same reviewer. Supply a batch with `requested: 10`, `originPolicy: "new-artwork"` and one review per selected image to check the set against the acceptance gate.
+4. Use `unblind` to verify the source and candidate digests and resolve each blind review. Include the current cover in repeated blind packs and use `paired` to compare each variant and its control under the same reviewer. Supply a batch with `requested: 10`, `originPolicy: "new-artwork"` and one review per selected image to check the set against the acceptance gate.
 
 From the repository root:
 

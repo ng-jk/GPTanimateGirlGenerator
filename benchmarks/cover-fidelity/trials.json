@@ -40038,6 +40038,100 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Elongate the cyan inset into a recessed inlay following the plate contour."
+    },
+    {
+      "candidate": "rings-lower-plane-separation-paint.png",
+      "sha256": "0807cf26a8e82386a114160dc86d9606ff98c72c2fa7a52e0728b9b657427a4f",
+      "references": [
+        "ref-17"
+      ],
+      "referenceSha256": "e67fbdd649b3ca829b14580a34972cb00696481eacf078932e6ed2423ba4bb6b",
+      "reviewer": "independent blind visual reviewer, Rings lower planes a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The larger white triangle remains and straps merge with the dark silhouette."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The chest and stockings read as continuous blue navy with less mauve."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "Circular hair coils and detailed red eye rims read more ornamented."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "Quieter stockings read clearly; the glossy pink heel lacks a broad blue panel."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "Masthead and badge keep their place, with padded credits."
+        }
+      },
+      "quality": {
+        "score": 88,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
+      },
+      "type": {
+        "score": 82,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Add a broad restrained mauve plane between the gold chest buttons.",
+      "origin": "generated-retouch",
+      "variant": "Rings lower costume paint breakup with the original dark joins"
+    },
+    {
+      "candidate": "rings-lower-plane-separation-paint-and-joins.png",
+      "sha256": "ed6eda7b4e302c47d4397f1f9191210b94a9988152a0775ca498b3b1fad42c5f",
+      "references": [
+        "ref-17"
+      ],
+      "referenceSha256": "e67fbdd649b3ca829b14580a34972cb00696481eacf078932e6ed2423ba4bb6b",
+      "reviewer": "independent blind visual reviewer, Rings lower planes a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "Pale garter and boot breaks restore rhythm, while the right leg projects farther."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Navy, subdued pink and blue accents align best, though the pale bands are narrower."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "Thick coils and fine eye decoration differ from the flatter source locks and bolder eye structure."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "The pale bands look ridged and glossy beside broad opaque reference paint."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The title and badge are convincing, with a more inset and even credit block."
+        }
+      },
+      "quality": {
+        "score": 88,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
+      },
+      "type": {
+        "score": 87,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Widen both pale bands with one softly pink edge and remove the ridged gloss.",
+      "origin": "generated-retouch",
+      "variant": "Rings lower costume paint breakup with separated pale underlayers and blue heel"
     }
   ],
   "crossChecks": [
@@ -63117,6 +63211,83 @@
         "type": 98
       },
       "note": "Turn the thin seam below the diamond into a raised edge with a darker side face."
+    },
+    {
+      "candidate": "rings-cyan-crown-midtone-lift.png",
+      "reference": "ref-17",
+      "group": "rings-lower-plane-separation-a",
+      "scores": {
+        "style": 78,
+        "quality": 86,
+        "type": 83
+      },
+      "note": "Break the thigh sheen into two small muted mauve planes."
+    },
+    {
+      "candidate": "rings-lower-plane-separation-paint.png",
+      "reference": "ref-17",
+      "group": "rings-lower-plane-separation-b",
+      "scores": {
+        "style": 74,
+        "quality": 89,
+        "type": 82
+      },
+      "note": "Break the chest gradient into two or three stepped mauve planes across the red trim."
+    },
+    {
+      "candidate": "rings-cyan-crown-midtone-lift.png",
+      "reference": "ref-17",
+      "group": "rings-lower-plane-separation-b",
+      "scores": {
+        "style": 77,
+        "quality": 90,
+        "type": 85
+      },
+      "note": "Shorten the long violet streak to two dimmer angular patches."
+    },
+    {
+      "candidate": "rings-lower-plane-separation-paint-and-joins.png",
+      "reference": "ref-17",
+      "group": "rings-lower-plane-separation-b",
+      "scores": {
+        "style": 78,
+        "quality": 91,
+        "type": 87
+      },
+      "note": "Widen the pale bands above the buckles and finish them matte with pink-blue shadow edges."
+    },
+    {
+      "candidate": "rings-lower-plane-separation-paint-and-joins.png",
+      "reference": "ref-17",
+      "group": "rings-lower-plane-separation-c",
+      "scores": {
+        "style": 77,
+        "quality": 87,
+        "type": 82
+      },
+      "note": "Broaden the pale bands above both buckles into matte shapes with clear edges."
+    },
+    {
+      "candidate": "rings-lower-plane-separation-paint.png",
+      "reference": "ref-17",
+      "group": "rings-lower-plane-separation-c",
+      "scores": {
+        "style": 76,
+        "quality": 88,
+        "type": 81
+      },
+      "note": "Turn the right boot to show a broad blue outsole with an inset seam."
+    },
+    {
+      "candidate": "rings-cyan-crown-midtone-lift.png",
+      "reference": "ref-17",
+      "group": "rings-lower-plane-separation-c",
+      "scores": {
+        "style": 75,
+        "quality": 86,
+        "type": 80
+      },
+      "note": "Break the thigh sheen into short desaturated lilac patches stopping at fold edges."
     }
   ]
 }

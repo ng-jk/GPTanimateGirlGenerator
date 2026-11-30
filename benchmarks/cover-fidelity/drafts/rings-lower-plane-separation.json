@@ -1,0 +1,25 @@
+{
+  "mode": "edit",
+  "canvas": { "width": 954, "height": 1648 },
+  "brief": "Restore the dark costume's lower value rhythm on this original manga cover, holding the existing action pose and print.",
+  "focal": "The lifted hands, cyan crown and face remain the focal read while the lower red piping separates several smaller cool and warm paint shapes.",
+  "decisions": {
+    "moment": "Keep the existing airborne tuck, with the same knees, heels and gloves.",
+    "values": "Use fine dark contacts, broad slate-blue facing planes and small dusty pink reflected marks.",
+    "light": "Let an off-frame pink light turn in short patches on dark cloth, with stronger pale blue only on the light armor.",
+    "space": "Keep the lower body silhouette and all white paper openings, chains and title contacts.",
+    "color": "Blue charcoal, slate, short dusty rose reflections, solid warm-red edges and modest yellow gold.",
+    "material": "Quiet opaque paint, firmer clothing boundaries and sparse tapered folds.",
+    "finish": "Leave the title, credits, volume seal, imprint and printed trim in place."
+  },
+  "references": [
+    { "id": "target", "role": "target", "file": "../reference-inputs/rings-cyan-crown-midtone-lift.png", "use": "Edit this complete generated cover. Keep its character, proportions, original silhouette and typography. Work only on the lower costume." }
+  ],
+  "change": [
+    "Only below the red waistband and inside the existing leg silhouettes, quiet the long purple sheen to opaque slate-charcoal. On the large diagonal foreground leg, replace its long lavender band with two separate muted rose highlights: one broad shallow patch immediately below the existing buckle that stops before the knee, and one smaller dim patch on the lower bend. Separate these with uninterrupted dark blue paint. Make the left return leg show a shorter slate-blue outside plane with a tapered dark separation at the bent knee. Give the existing right boot one short pale steel-blue heel plane with a creamy narrow rim, leaving its dark upper and toe shape in place. Keep the placement and width of all trim, buckle and hem edges. Use soft paint turns inside these separated marks and short ink flares at the existing construction points."
+  ],
+  "preserve": [
+    "Return the full original portrait at 477:824. Preserve the same pose, feet, legs, garment coverage, paper openings, torso and its markings, both wrists and open gloves, face and crown, orb and glow, wording, numbers, and all chain routes. Paint changes stop at the red waistband and the silhouette."
+  ],
+  "exclude": ["long shiny ribbons", "neon leg highlights", "new buckles", "extra equipment", "reframing", "new lettering"]
+}
