@@ -1497,6 +1497,14 @@ The polygon drift check isolated the narrow joint from the overall edit area. Ag
 
 The revision missed the 90 finish cutoff in two reviews. The ten-cover shortlist averages 83.6 for style, with zero at 100. The ledger contains 927 renders and 2,231 blind rechecks. [Exact prompt, protected polygon, independent reviews and measurements](warden-moderated-turn-and-joint-study.json)
 
+## Staggering Steel Warden's lower-right armor
+
+Two GPT Image edits extended the metal behind the pale plate into the large white wedge. They used the same wording, with and without a transparent location guide. The words-only version made two offset returns with a short gold underside. It scored 83, 79, 84 and 81 for style. It beat its direct input in all four blind comparisons and the selected cover in three. Finish scored 87, 89, 91 and 88. The guided version scored 83, 77, 81 and 78 for style. Reviewers found that its long bright rim read as a continuous rail. They preferred the words-only version's separate pieces and found its blue more dominant and its bevels more regular than the source's.
+
+In the matched corner crop, near-white coverage fell from 50.73% in the direct input to 36.36% in the words-only revision and 43.38% in the guided revision. The source measured 25.37% and the selected cover measured 65.22%. The protected front-plate polygon changed in 1.03% of samples for the words-only edit and 7.31% for the guided edit. Outside the planned corner polygon, the corresponding changes were 1.82% and 2.44%. Both renders returned 954 × 1649 and stayed within 0.13% of the source ratio.
+
+The words-only revision missed the 90 finish threshold in three reviews. The ten-cover shortlist still averages 83.6 for style, with zero at 100. The ledger contains 929 renders and 2,245 blind rechecks. [Exact prompts, local measurements and four rotated blind reviews](warden-interleaved-corner-study.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

@@ -42717,6 +42717,100 @@
       "nextCorrection": "Taper the seam below the gem and fade its brush streaks into the shadow.",
       "origin": "generated-retouch",
       "variant": "Steel Warden moderated right steel turn with a location guide inset from the joint"
+    },
+    {
+      "candidate": "warden-interleaved-corner-armor-words.png",
+      "sha256": "de6f704b25692357225a9df83f4a891def2b06cbb43114f752b8cc0d8c02779d",
+      "references": [
+        "ref-19"
+      ],
+      "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+      "reviewer": "independent blind visual reviewer, Steel Warden corner returns 1",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The sword and masthead hold, with more staggered weight in the corner."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Navy, cyan, pink and broad cream hair light fit the value masses."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "Two stepped plates and a blue-and-gold return show the closest layered construction."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "Metal strokes are finer and denser than in the source."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The black masthead and aligned credits read clearly with less plum interaction."
+        }
+      },
+      "quality": {
+        "score": 87,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
+      },
+      "type": {
+        "score": 94,
+        "evidence": "Blind recognition as a printed manga cover."
+      },
+      "nextCorrection": "Consolidate the lower surfaces into larger shadow and highlight shapes.",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden staggered corner plates using the same wording alone"
+    },
+    {
+      "candidate": "warden-interleaved-corner-armor-overlay.png",
+      "sha256": "aba446a63e76cc37b4bb688711a2fa51ee318681a59788d6fbd581f6442fd0cb",
+      "references": [
+        "ref-19"
+      ],
+      "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+      "reviewer": "independent blind visual reviewer, Steel Warden corner returns 1",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The source's crossed diagonals and left publication hierarchy hold, around a long lower rim."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "The corner stays cool, with clearly opposed gold and icy blue planes."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "Nested tiers read, but the pale outer rim is unusually continuous."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "Edge light and shadow separate the metal planes clearly."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The black title and clean credit order hold."
+        }
+      },
+      "quality": {
+        "score": 88,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
+      },
+      "type": {
+        "score": 94,
+        "evidence": "Blind recognition as a printed manga cover."
+      },
+      "nextCorrection": "Shorten the bright rim into two offset sections and expose a thin white break.",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden staggered corner plates with a transparent position guide"
     }
   ],
   "crossChecks": [
@@ -69470,6 +69564,160 @@
         "type": 93
       },
       "note": "Raise a localized wide highlight on the right face and preserve the blue edge and dark join."
+    },
+    {
+      "candidate": "warden-front-plate-overlap-words.png",
+      "reference": "ref-19",
+      "group": "warden-interleaved-corner-armor-1",
+      "scores": {
+        "style": 76,
+        "quality": 79,
+        "type": 91
+      },
+      "note": "Add a separately outlined overlapping tab to interrupt the straight corner contour."
+    },
+    {
+      "candidate": "warden-backing-seams.png",
+      "reference": "ref-19",
+      "group": "warden-interleaved-corner-armor-1",
+      "scores": {
+        "style": 79,
+        "quality": 83,
+        "type": 93
+      },
+      "note": "Extend the interior seam to the silhouette as an overlapping flap with a visible return."
+    },
+    {
+      "candidate": "warden-interleaved-corner-armor-words.png",
+      "reference": "ref-19",
+      "group": "warden-interleaved-corner-armor-2",
+      "scores": {
+        "style": 79,
+        "quality": 89,
+        "type": 96
+      },
+      "note": "Break another corner edge with an outlined projecting gold or sky-blue plate."
+    },
+    {
+      "candidate": "warden-backing-seams.png",
+      "reference": "ref-19",
+      "group": "warden-interleaved-corner-armor-2",
+      "scores": {
+        "style": 75,
+        "quality": 87,
+        "type": 95
+      },
+      "note": "Connect the small notch to a clearly separate plate with shadow below."
+    },
+    {
+      "candidate": "warden-interleaved-corner-armor-overlay.png",
+      "reference": "ref-19",
+      "group": "warden-interleaved-corner-armor-2",
+      "scores": {
+        "style": 77,
+        "quality": 88,
+        "type": 96
+      },
+      "note": "Split the long rim into short bevels tied to independent overlaps."
+    },
+    {
+      "candidate": "warden-front-plate-overlap-words.png",
+      "reference": "ref-19",
+      "group": "warden-interleaved-corner-armor-2",
+      "scores": {
+        "style": 77,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Interrupt the lower-right perimeter with overlapping plates and retain the value differentiation."
+    },
+    {
+      "candidate": "warden-backing-seams.png",
+      "reference": "ref-19",
+      "group": "warden-interleaved-corner-armor-3",
+      "scores": {
+        "style": 78,
+        "quality": 84,
+        "type": 90
+      },
+      "note": "Give the lower-right armor two or three overlapping plate ends."
+    },
+    {
+      "candidate": "warden-interleaved-corner-armor-overlay.png",
+      "reference": "ref-19",
+      "group": "warden-interleaved-corner-armor-3",
+      "scores": {
+        "style": 81,
+        "quality": 88,
+        "type": 91
+      },
+      "note": "Break the border into short reflections with dark joins."
+    },
+    {
+      "candidate": "warden-front-plate-overlap-words.png",
+      "reference": "ref-19",
+      "group": "warden-interleaved-corner-armor-3",
+      "scores": {
+        "style": 81,
+        "quality": 85,
+        "type": 89
+      },
+      "note": "Group crown reflections into fewer shapes with dark contours between locks."
+    },
+    {
+      "candidate": "warden-interleaved-corner-armor-words.png",
+      "reference": "ref-19",
+      "group": "warden-interleaved-corner-armor-3",
+      "scores": {
+        "style": 84,
+        "quality": 91,
+        "type": 92
+      },
+      "note": "Vary dark line weight at the corner joins and taper bevel glints into shadow."
+    },
+    {
+      "candidate": "warden-interleaved-corner-armor-overlay.png",
+      "reference": "ref-19",
+      "group": "warden-interleaved-corner-armor-4",
+      "scores": {
+        "style": 78,
+        "quality": 86,
+        "type": 90
+      },
+      "note": "Interrupt the outer rim with a separately outlined armor tip."
+    },
+    {
+      "candidate": "warden-front-plate-overlap-words.png",
+      "reference": "ref-19",
+      "group": "warden-interleaved-corner-armor-4",
+      "scores": {
+        "style": 82,
+        "quality": 84,
+        "type": 92
+      },
+      "note": "Simplify fine fringe marks into tapered contours and broad highlights."
+    },
+    {
+      "candidate": "warden-interleaved-corner-armor-words.png",
+      "reference": "ref-19",
+      "group": "warden-interleaved-corner-armor-4",
+      "scores": {
+        "style": 81,
+        "quality": 88,
+        "type": 91
+      },
+      "note": "Add a small hard-edged pale gold reflection below the silver plate."
+    },
+    {
+      "candidate": "warden-backing-seams.png",
+      "reference": "ref-19",
+      "group": "warden-interleaved-corner-armor-4",
+      "scores": {
+        "style": 78,
+        "quality": 84,
+        "type": 90
+      },
+      "note": "Turn the notch into a projecting lower plate with a distinct overlapping edge."
     }
   ]
 }
