@@ -1,4 +1,4 @@
-import { applyCorrection, compile, referenceRoles, slots } from '/craft-compiler/core.mjs';
+import { apiQualities, applyCorrection, compile, referenceRoles, slots } from '/craft-compiler/core.mjs';
 import { compileExperiment } from '/craft-compiler/experiment.mjs';
 
 const $ = (id) => document.getElementById(id);
@@ -12,6 +12,7 @@ let jsonEdited = false;
 let experiment;
 let renderConfig;
 let renderInputs;
+let maskTargetKey;
 let rendering = false;
 let renderUrl;
 
@@ -53,6 +54,7 @@ function clearOutput() {
   $('save-output').disabled = true;
   $('attachment-panel').hidden = true;
   $('warnings').hidden = true;
+  $('render-mask-panel').hidden = true;
   renderInputs = undefined;
   updateRenderButton();
 }
@@ -234,10 +236,20 @@ function updateRenderButton() {
     missing || rendering;
 }
 
+function clearMask() {
+  $('render-mask').value = '';
+  $('remove-mask').hidden = true;
+}
+
 function prepareRender(references) {
   renderInputs = references;
   const container = $('render-files');
   const previous = new Map([...container.children].map(row => [row.dataset.key, row]));
+  const target = references[0]?.role === 'target' ? references[0] : undefined;
+  const targetKey = target && JSON.stringify([target.id, target.file]);
+  if (targetKey !== maskTargetKey) clearMask();
+  maskTargetKey = targetKey;
+  $('render-mask-panel').hidden = !target;
   container.replaceChildren(...references.map(({ id, file, role }, index) => {
     const key = JSON.stringify([id, file]);
     const row = previous.get(key) ?? document.createElement('div');
@@ -282,17 +294,24 @@ async function renderImage() {
   const { quality, fitCanvas, compactEdit } = compileSettings(input, $('target').value);
   const withoutReference = $('omit').value || undefined;
   const files = [...$('render-files').querySelectorAll('input')].map(field => field.files[0]);
+  const maskFile = maskTargetKey && $('render-mask').files[0];
   const status = $('render-status');
   status.removeAttribute('data-error');
   status.textContent = 'Rendering the submitted draft…';
   rendering = true;
   updateRenderButton();
   try {
-    const uploads = await Promise.all(files.map(readUpload));
+    if (maskFile && (maskFile.type !== 'image/png' || maskFile.size >= 4_000_000)) {
+      throw new Error('Choose a PNG edit mask smaller than 4 MB.');
+    }
+    const [uploads, mask] = await Promise.all([
+      Promise.all(files.map(readUpload)),
+      maskFile ? readUpload(maskFile) : undefined,
+    ]);
     const response = await fetch('/api/craft/render', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ draft: input, quality, fitCanvas, compactEdit, withoutReference, uploads }),
+      body: JSON.stringify({ draft: input, quality, fitCanvas, compactEdit, withoutReference, uploads, mask }),
     });
     if (!response.ok) {
       const failure = await response.json().catch(() => ({}));
@@ -321,6 +340,10 @@ async function loadRenderConfig() {
     const response = await fetch('/api/craft/config');
     if (!response.ok) throw new Error('Could not check render access.');
     renderConfig = await response.json();
+    const quality = $('quality');
+    const previous = quality.value;
+    quality.replaceChildren(...apiQualities(renderConfig.imageModel).map(value => new Option(value, value)));
+    quality.value = [...quality.options].some(option => option.value === previous) ? previous : 'high';
     if (renderInputs) compileDraft();
   } catch {
     $('render-access').textContent = 'Render access could not be checked. Reload the page to try again.';
@@ -511,7 +534,14 @@ $('save-output').addEventListener('click', () => {
   download(plain ? 'gpt-image-prompt.txt' : 'gpt-image-' + compiledFormat + '.json', $('compiled').value,
     plain ? 'text/plain' : 'application/json');
 });
-$('render-files').addEventListener('change', updateRenderButton);
+$('render-files').addEventListener('change', event => {
+  if (maskTargetKey && event.target.id === 'render-input-1') clearMask();
+  updateRenderButton();
+});
+$('render-mask').addEventListener('change', () => {
+  $('remove-mask').hidden = !$('render-mask').files.length;
+});
+$('remove-mask').addEventListener('click', clearMask);
 $('render-button').addEventListener('click', renderImage);
 $('render-jump').addEventListener('click', () => {
   const panel = $('render-panel');

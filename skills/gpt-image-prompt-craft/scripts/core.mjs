@@ -238,14 +238,19 @@ function trimInstruction({ width, height }) {
   return `Return the entire image at ${width / divisor} parts wide by ${height / divisor} parts tall.`;
 }
 
+export function apiQualities(model = 'gpt-image-2') {
+  const higher = /^gpt-image-2\.[56]-(?:sunburst|flare)(?:-\d{4}-\d{2}-\d{2})?$/.test(model);
+  return ['low', 'medium', 'high', ...(higher ? ['xhigh', 'max'] : []), 'auto'];
+}
+
 export function compile(draft, { model = 'gpt-image-2', quality = 'high', withoutReference, fitCanvas = false, compactEdit = false } = {}) {
   const issues = lint(draft);
   if (issues.some(({ level }) => level === 'error')) {
     throw new Error(issues.filter(({ level }) => level === 'error').map(({ path, message }) => path + ': ' + message).join('\n'));
   }
-  if (!hasText(model) || !['low', 'medium', 'high', 'auto'].includes(quality)) {
-    throw new Error('Use a GPT Image model and quality low, medium, high or auto.');
-  }
+  if (!hasText(model)) throw new Error('Specify a GPT Image model.');
+  const qualities = apiQualities(model);
+  if (!qualities.includes(quality)) throw new Error('Quality for ' + model + ' must be one of ' + qualities.join(', ') + '.');
   if (compactEdit && draft.mode !== 'edit') throw new Error('A compact edit prompt requires an edit draft.');
   const customCanvas = model.startsWith('gpt-image-2');
   if (fitCanvas && !customCanvas) throw new Error('Canvas fitting requires a GPT Image 2 model.');

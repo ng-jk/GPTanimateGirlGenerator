@@ -141,7 +141,8 @@ export async function createEditMask(target, regions = [], output, { polygons = 
 }
 
 export async function checkEditMask(target, file) {
-  if ((await stat(file)).size >= 4_000_000) throw new Error('The edit mask must be smaller than 4 MB.');
+  const size = Buffer.isBuffer(file) ? file.length : (await stat(file)).size;
+  if (size >= 4_000_000) throw new Error('The edit mask must be smaller than 4 MB.');
   const image = sharp(file, { limitInputPixels });
   const [targetSize, metadata] = await Promise.all([orientedSize(target), image.metadata()]);
   if (metadata.format !== 'png' || !metadata.hasAlpha || (metadata.pages ?? 1) !== 1) {

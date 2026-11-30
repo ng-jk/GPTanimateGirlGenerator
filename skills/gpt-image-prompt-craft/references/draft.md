@@ -94,6 +94,12 @@ node scripts/craft.mjs compile examples/local-cover-edit.json --target codex --c
 
 Set the example's image paths before running GPT Image. If size is the main concern, run `frame` after rendering and measure drift against the target when the proportions agree. When compiling for the Image API with `--fit-canvas`, the prompt uses the fitted ratio and the request carries the fitted pixel size. [Local edit draft](../examples/local-cover-edit.json) · [Trim checks](placement.md#check-the-paper-shape)
 
+For an API comparison at a higher quality setting, compile with a supported Sunburst or Flare model. The manifest records both the model and quality. [Model quality options](https://developers.openai.com/api/docs/guides/image-generation#size-and-quality-options)
+
+```shell
+node scripts/craft.mjs compile examples/local-cover-edit.json --target api --model gpt-image-2.6-sunburst --quality max --fit-canvas
+```
+
 ## Keeping a face through a pose edit
 
 Start with the full generated artwork as the first image and sole `target`. State the new face location, scale, gaze and relationship to nearby shapes in `change`. Put the distinguishing facial features that should carry through in `preserve`.

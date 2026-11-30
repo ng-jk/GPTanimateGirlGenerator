@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdtemp, readFile, rm } from 'node:fs/promises';
+import { createRequire } from 'node:module';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { makeJobs } from '../lib/jobs.mjs';
@@ -145,4 +146,54 @@ test('Prompt Craft renders compiled edit roles in upload order and sends the fit
   assert.equal(calls[2].url, 'https://api.openai.com/v1/images/generations');
   assert.equal(JSON.parse(calls[2].options.body).quality, 'low');
   assert.equal(calls.length, 3);
+});
+
+test('Prompt Craft validates a browser edit mask before sending it with the target', async (t) => {
+  const skill = new URL('../skills/gpt-image-prompt-craft/', import.meta.url);
+  const require = createRequire(new URL('package.json', skill));
+  let sharp;
+  try {
+    sharp = require('sharp');
+  } catch (error) {
+    if (error.code !== 'MODULE_NOT_FOUND') throw error;
+    return t.skip('Install the optional Prompt Craft raster tools to exercise masked rendering.');
+  }
+  const fixture = (width, alpha) => sharp({
+    create: { width, height: 2, channels: 4, background: { r: 0, g: 0, b: 0, alpha } },
+  });
+  const [target, mask, smallMask, jpegTarget] = await Promise.all([
+    fixture(2, 1).png().toBuffer(), fixture(2, 0).png().toBuffer(),
+    fixture(1, 0).png().toBuffer(), fixture(2, 1).jpeg().toBuffer(),
+  ]);
+  const upload = (bytes, type = 'png') => 'data:image/' + type + ';base64,' + bytes.toString('base64');
+  const draft = JSON.parse(await readFile(new URL('examples/local-cover-edit.json', skill), 'utf8'));
+  const generation = JSON.parse(await readFile(new URL('examples/two-panel.json', skill), 'utf8'));
+  const calls = [];
+  const provider = makeOpenAI({
+    apiKey: 'fixture',
+    imageModel: 'gpt-image-2.6-sunburst',
+    async fetcher(url, { body }) {
+      calls.push({ url, body });
+      return new Response(JSON.stringify({ data: [{ b64_json: target.toString('base64') }] }));
+    },
+  });
+  const options = { draft, quality: 'max', uploads: [upload(target), upload(jpegTarget, 'jpeg')] };
+  await assert.rejects(renderCraft({ draft: generation, mask: upload(mask) }, provider), /requires an edit draft/);
+  await assert.rejects(renderCraft({ ...options, mask: upload(smallMask) }, provider), /oriented pixel dimensions/);
+  await assert.rejects(renderCraft({ ...options, mask: upload(target) }, provider), /fully transparent pixels/);
+  await assert.rejects(renderCraft({ ...options, mask: upload(jpegTarget, 'jpeg') }, provider), /Choose a PNG edit mask/);
+  await assert.rejects(renderCraft({ ...options, uploads: [upload(jpegTarget, 'jpeg'), upload(target)], mask: upload(mask) }, provider), /needs a PNG target/);
+  assert.equal(calls.length, 0);
+
+  assert.deepEqual(await renderCraft({ ...options, mask: upload(mask) }, provider), target);
+  assert.equal(calls.length, 1);
+  const { url, body } = calls[0];
+  assert.equal(url, 'https://api.openai.com/v1/images/edits');
+  assert.equal(body.get('quality'), 'max');
+  assert.equal(body.get('model'), 'gpt-image-2.6-sunburst');
+  assert.deepEqual(body.getAll('image[]').map(file => file.type), ['image/png', 'image/jpeg']);
+  const file = body.get('mask');
+  assert.equal(file.name, 'mask.png');
+  assert.equal(file.type, 'image/png');
+  assert.deepEqual(Buffer.from(await file.arrayBuffer()), mask);
 });

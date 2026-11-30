@@ -274,6 +274,20 @@ test('compact editing prioritizes trim and change while retaining attachments an
   assert.throws(() => compile(generation, { compactEdit: true }), /requires an edit draft/);
 });
 
+test('the CLI allows higher quality only on supported GPT Image models', () => {
+  const draft = fileURLToPath(example('local-cover-edit'));
+  for (const [model, quality] of [['gpt-image-2.5-flare', 'xhigh'], ['gpt-image-2.6-sunburst', 'max']]) {
+    const result = cli('compile', draft, '--target', 'api', '--model', model, '--quality', quality);
+    assert.equal(result.status, 0, result.stderr);
+    const { fields } = JSON.parse(result.stdout);
+    assert.equal(fields.model, model);
+    assert.equal(fields.quality, quality);
+  }
+  const result = cli('compile', draft, '--target', 'api', '--model', 'gpt-image-2', '--quality', 'max');
+  assert.notEqual(result.status, 0);
+  assert.match(result.stderr, /Quality for gpt-image-2 must be one of low, medium, high, auto/);
+});
+
 test('edit masks keep the target dimensions and mark exact edit boxes in the API manifest', async (t) => {
   const folder = await directory(t);
   const draftPath = join(folder, 'draft.json');

@@ -126,6 +126,14 @@
           <p class="hint">Choose Image API manifest to set quality or fit the canvas. Pick a local image for each attachment before rendering.</p>
           <p id="render-access" class="hint">Checking API access…</p>
           <div id="render-files"></div>
+          <div id="render-mask-panel" hidden>
+            <div class="field">
+              <label for="render-mask">Edit mask (optional)</label>
+              <input type="file" id="render-mask" accept="image/png" aria-describedby="render-mask-hint">
+              <p class="hint" id="render-mask-hint">Choose the PNG target first. Use a PNG mask under 4 MB with the same dimensions. Fully transparent pixels mark the edit area.</p>
+            </div>
+            <button class="button secondary" type="button" id="remove-mask" hidden>Remove mask</button>
+          </div>
           <div class="actions">
             <button class="button primary" type="button" id="render-button" disabled>Render image</button>
             <a class="button secondary" id="render-download" download="gpt-image-render.png" hidden>Download PNG</a>
