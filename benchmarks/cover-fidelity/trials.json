@@ -38198,6 +38198,144 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Split the side-lock reflection into uneven warm patches with a narrow blue-violet band between them."
+    },
+    {
+      "candidate": "epee-source-sibling-paint-language-words.png",
+      "sha256": "c16ac157690dd1dbbfe7d4b3f36ee8f0418e1e61c2c0f5d7570e5e48fc77bf3d",
+      "origin": "generated-retouch",
+      "variant": "Épée paint treatment with matching or sibling cover crops, words",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, epee-source-sibling-paint-language a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The sword and raised arm set up a close frame around the face. The foreground knee takes up more space."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The warmer fingertips and cyan glove shadow are close. The fringe reflection reads peach where the source has near-white pink and yellow."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The pointed locks and lashes match the drawing style. The upper eyelids carry heavier black wedges."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "The broken hair reflections are closer to the source. The changes in color still fall in a fairly continuous band."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The masthead and volume marker read at the right scales. The letterforms have more breathing room at the cover edges."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Cool and lighten the upper half of the peach fringe reflection to near-white pink, keeping selected yellow flecks on its lower edge."
+    },
+    {
+      "candidate": "epee-source-sibling-paint-language-sibling.png",
+      "sha256": "473f9daf2f164271b43fc85ecb828c8495e33011d332bf0ff693746f62d7b845",
+      "origin": "generated-retouch",
+      "variant": "Épée paint treatment with matching or sibling cover crops, sibling",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, epee-source-sibling-paint-language a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The head, raised forearm, and sword sit in a close arrangement. The lower pose is broader."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The fringe catches a bright highlight, with more magenta and less yellow than the source."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The sharply tapered locks fit the drawing style. The thicker upper lash edges stand out."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "Fine parallel streaks dominate the fringe gloss. The source uses larger, uneven patches."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The crowded masthead, small credit stack, and round numeral are close. The title is more fully contained."
+        }
+      },
+      "quality": {
+        "score": 93,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Replace the parallel bright fringe streaks with two or three broad reflection patches with irregular edges."
+    },
+    {
+      "candidate": "epee-source-sibling-paint-language-same.png",
+      "sha256": "2e14a45367fdd0e50460ffed8845bed63b1c8d9ab3570f603a3c8f121253dad7",
+      "origin": "generated-retouch",
+      "variant": "Épée paint treatment with matching or sibling cover crops, same",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, epee-source-sibling-paint-language a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The raised arm and sword create the same frame around the face. The bent knee is more prominent."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Yellow glints and cool cheek bounce come closest. The upper glove still reads more violet than the source."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The angular locks and red eyes fit the source. The black upper-lash wedges are heavier."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "The broken pink and yellow shine is close. The broad near-white crown reflection is smaller than in the source."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The masthead, credit stack, and numeral badge establish a close hierarchy. The title meets the trim less aggressively."
+        }
+      },
+      "quality": {
+        "score": 94,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Enlarge the near-white pink crown reflection above the broken yellow fringe glints."
     }
   ],
   "crossChecks": [
@@ -58516,6 +58654,105 @@
         "type": 98
       },
       "note": "Break the broad pink fringe highlights into smaller cream-yellow and blue-violet reflections that follow individual locks."
+    },
+    {
+      "candidate": "epee-clean-lash-contacts-eyes-and-glove.png",
+      "reference": "ref-03",
+      "group": "epee-source-sibling-paint-language-a",
+      "scores": {
+        "style": 79,
+        "quality": 90,
+        "type": 96
+      },
+      "note": "Break the lower edge of the broad pale fringe reflection into a few irregular warm-yellow shapes."
+    },
+    {
+      "candidate": "epee-source-sibling-paint-language-sibling.png",
+      "reference": "ref-03",
+      "group": "epee-source-sibling-paint-language-b",
+      "scores": {
+        "style": 81,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Merge the bang highlight into a broad pink band with a few separated buttery-yellow flecks."
+    },
+    {
+      "candidate": "epee-source-sibling-paint-language-words.png",
+      "reference": "ref-03",
+      "group": "epee-source-sibling-paint-language-b",
+      "scores": {
+        "style": 83,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Cool the upper fingertips toward cream-white and broaden the cyan reflection under the thumb."
+    },
+    {
+      "candidate": "epee-clean-lash-contacts-eyes-and-glove.png",
+      "reference": "ref-03",
+      "group": "epee-source-sibling-paint-language-b",
+      "scores": {
+        "style": 83,
+        "quality": 91,
+        "type": 97
+      },
+      "note": "Give the pink band an irregular lower edge and add a few distinct yellow glints."
+    },
+    {
+      "candidate": "epee-source-sibling-paint-language-same.png",
+      "reference": "ref-03",
+      "group": "epee-source-sibling-paint-language-b",
+      "scores": {
+        "style": 85,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Widen the bright pink band over the forehead and place distinct yellow flecks along its lower edge."
+    },
+    {
+      "candidate": "epee-source-sibling-paint-language-same.png",
+      "reference": "ref-03",
+      "group": "epee-source-sibling-paint-language-c",
+      "scores": {
+        "style": 82,
+        "quality": 94,
+        "type": 97
+      },
+      "note": "Break the fringe highlight into a broad pale-pink shape and isolated lemon chips, with deeper blue-violet gaps between them."
+    },
+    {
+      "candidate": "epee-clean-lash-contacts-eyes-and-glove.png",
+      "reference": "ref-03",
+      "group": "epee-source-sibling-paint-language-c",
+      "scores": {
+        "style": 80,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Cut two saturated violet gaps into the broad fringe highlight and add small lemon-yellow chips at their edges."
+    },
+    {
+      "candidate": "epee-source-sibling-paint-language-words.png",
+      "reference": "ref-03",
+      "group": "epee-source-sibling-paint-language-c",
+      "scores": {
+        "style": 83,
+        "quality": 94,
+        "type": 97
+      },
+      "note": "Add a narrow lemon reflection to the inner cheek-side lock and interrupt it with a short deep-violet patch."
+    },
+    {
+      "candidate": "epee-source-sibling-paint-language-sibling.png",
+      "reference": "ref-03",
+      "group": "epee-source-sibling-paint-language-c",
+      "scores": {
+        "style": 80,
+        "quality": 94,
+        "type": 97
+      },
+      "note": "Merge the fine bright streaks into three uneven highlight patches and leave broad dark-violet intervals between them."
     }
   ]
 }

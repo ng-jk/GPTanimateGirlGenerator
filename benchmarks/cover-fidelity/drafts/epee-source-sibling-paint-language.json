@@ -1,0 +1,47 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Repaint a few ink and paint transitions on the existing original Épée cover like a published, traditionally inked manga illustration with digital color.",
+  "focal": "The original eyes, pink-and-violet forelock, and hand on the raised hilt.",
+  "decisions": {
+    "moment": "Maintain the original adult swordswoman and her exact pose and expression.",
+    "values": "Concentrate the darkest ink at overlapping parts and keep the current broad white-to-indigo division.",
+    "light": "Small broken ivory marks, pale cool bounce across glove and cheek, and a few shorter strokes at the hair shadow.",
+    "space": "Keep every original contour, tilt, overlap, and trim contact intact.",
+    "color": "Pearl pink and muted lavender, restrained pale straw, cream with cool blue reflections, and the original iris red.",
+    "material": "Varied short ink, brief opaque paint breaks in hair, and broad silky glove paint with light on the ridges.",
+    "finish": "Hold all type, trim and paper as supplied in the first image."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/epee-clean-lash-contacts-eyes-and-glove.png",
+      "use": "This is the original generated artwork to edit. Preserve its exact page hierarchy, drawn features, hand silhouettes, pose and colors."
+    },
+    {
+      "id": "technique",
+      "role": "finish",
+      "file": "../reference-inputs/epee-source-sibling-paint-language-same.png",
+      "use": "Read the three tiles left to right as ways to paint a short color break inside a lock, taper ink where light meets shadow, and soften the leading light on white cloth. Use this mark-making only. Draw the marks onto Image 1 at its existing angles and locations, with its own outlines and print."
+    }
+  ],
+  "change": [
+    "Repaint the patch of light in the existing pink and lavender bangs above the eyes. Keep the current ink edges and use a few short broken opaque pink-white and pale yellow marks at the existing change from light to violet. Paint an irregular diagonal arrangement, with small violet divisions of unequal width that follow the existing lock turns. Retain most of the original pink and lavender, and keep the original dark crown turn. Pull an occasional pale warm mark into the existing blade-side lock and let it fade in lavender.",
+    "Keep the iris, eye outline, cheek shape and expression. Vary the width of the upper lash inside its current footprint, darkest at each outer corner, with a thin plum taper toward the nose and a soft rose half-tone against it. Keep the lower dots scarce and faint. Replace only the sharp cheek highlights nearest the blade with a small smooth cool bounce under the existing rosy plane.",
+    "On the raised glove preserve all finger contours and the blue-violet shadow wedge. Let surface light run across each rounded finger as a short smooth warm-white plane with a pale rose turn, plus one cooler transition at the hilt. Keep the small dark ink only at finger-to-hilt overlaps. Keep every finger shape. The printed design and all the rest of the illustration use the same art as Image 1."
+  ],
+  "preserve": [
+    "Keep the original 477:824 aspect ratio and exact tall portrait framing, all typography and volume 2, the sword and both grips, head and body pose, the whole hair silhouette, all outer ink, foreground sweep, clothes and badge. Return one whole cover."
+  ],
+  "exclude": [
+    "detached flecks outside hair",
+    "a continuous yellow stripe",
+    "outline glow",
+    "new lettering",
+    "border"
+  ]
+}

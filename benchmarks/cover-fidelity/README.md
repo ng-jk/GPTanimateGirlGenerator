@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.4/100** for style, with a range of **79–83/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. Later Action comparisons scored the selected cover below 90 for both finish and type. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.6/100** for style, with a range of **79–83/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. Later Action comparisons scored the selected cover below 90 for both finish and type. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -1190,6 +1190,12 @@ All three stayed within 0.13% of the reference aspect ratio. Outside the same th
 Three fresh reviewers scored shuffled packs containing an exact copy of the archive reference, another volume cover from the same series, and the selected GPT Image Épée. The exact copy scored 100 for style in all three reviews. The other volume scored 78–80 overall, 18–19 out of 20 for drawing, and 17–18 for materials. Reviewers gave its different pose and crossed-sword layout 10–11 for composition. The generated cover scored 83–86 overall, 16 for drawing and 15–16 for materials. Its new finish scores were 92–94 and type scores were 98–99. The comparison shows how much the aggregate reflects the match to a particular cover composition. It also isolates ink and paint gaps in the generated art. [Blind review controls and all scores](epee-blind-review-controls.json)
 
 The ten-cover shortlist still averages 81.4 across its recorded selection reviews, with zero generated covers at 100. The benchmark keeps its existing rubric and counts only the generated cover's rechecks from these packs. The ledger holds 830 renders and 1,646 blind rechecks. [Selection](reviews.json) · [Trial ledger](trials.json)
+
+## Comparing matching-cover and sibling-cover paint examples on Épée
+
+Three edits used one prompt for the fringe, lashes, cheek and upper glove. Optional boards held the same three subjects from the matching reference or the other volume in the calibration. Both boards were finish references for the same generated edit target. The matching board scored 84, 85 and 82 for style, with illustration at 94, 93 and 94 and type at 96, 97 and 97. The sibling board scored 79, 81 and 80. Words alone scored 82, 83 and 83. The previous selection scored 79, 83 and 80 in the same groups. [Exact prompts and board recipes](epee-source-sibling-paint-language-experiments.json) · [Blind comparisons](epee-source-sibling-paint-language-paired.json)
+
+Reviewers saw more distinct yellow and pink hair reflections with the matching board, plus cooler light on the cheek. The crown still has less of the reference's broad near-white highlight, and the glove has more violet. The matching-board edit changed 8.15% of sampled pixels outside the four windows. Words alone changed 3.52% and the sibling board changed 15.75%. All three stayed within 0.13% of the source ratio. The matching-board edit enters the shortlist at its lowest blind style score of 82. The ten-cover average rises to 81.6, with zero at 100. The ledger holds 833 renders and 1,655 blind rechecks. [Frame, paint and drift measurements](epee-source-sibling-paint-language-measurements.json) · [Updated selection](reviews.json)
 
 ## Run the benchmark
 
