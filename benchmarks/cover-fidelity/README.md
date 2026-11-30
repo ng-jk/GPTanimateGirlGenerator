@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.5/100** for style, with a range of **73–87/100** in their archived selection reviews. Those reviews put illustration at 90–95 and manga-cover type at 95–98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.5/100** for style, with a range of **73–87/100** in their archived selection reviews. Those reviews put illustration at 92–95 and manga-cover type at 95–98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -988,6 +988,12 @@ The tab edit replaces the archived cover at its lower observed style score of 73
 The two requests kept the same wording. One added close-ups of the reference cuff, glove and neighboring paper. The crop-assisted cover scored 80, 73 and 76 for style, with the words-only cover at 75, 68 and 74 and the shortlist cover at 72, 62 and 71 in the same groups. Reviewers saw a clearly attached white glove, a gold loop and a distinct pale panel behind the torso. The crop-assisted cover scored 94, 87 and 92 for finish, so it stayed out of the shortlist. [Prompts and crop recipe](warden-far-glove-experiments.json) · [Three blind comparisons](warden-far-glove-paired.json)
 
 Near-white coverage in the sampled upper pocket rose from 13.19% to 91.80% with the crops, compared with 86.57% using words alone and 100% in the source. The crop-assisted edit changed 2.79% of sampled pixels outside the planned window. Reviewers still flagged the smooth lower armor paint. The shortlist remained at 81.5 with zero at 100. This brought the ledger to 762 renders and 1,369 blind rechecks. [Frame, paint and drift measurements](warden-far-glove-measurements.json)
+
+## Painting separate light shapes on Steel Warden's plate
+
+Both edits kept the restored glove and repainted the steel faces under the front sword. The second used a transparent map for the broad white reflection, deep blue-violet turn and short cool accent. The words-only edit scored 80 and 73 for style against the shortlist cover's 75 and 66, then 79 and 77 against the starting glove cover's 75 and 75. It led the guided edit in three groups and tied it in one. Its finish scores were 92, 92, 93 and 90, and its cover-type scores ranged from 95 to 97. [Exact prompts and guide](warden-plate-light-shapes-experiments.json) · [Four blind comparisons](warden-plate-light-shapes-paired.json)
+
+Both edits kept the 954 × 1648 canvas. The words-only edit changed 2.49% of sampled pixels outside the planned window, compared with 4.28% for the guide. Reviewers identified two isolated cyan accents on the guided cover. On the words-only cover they still saw a large pale patch, a regular bevel and heavier eyelid ink than in the source. The words-only edit replaces the prior shortlist cover at 73, its lowest review score, keeping the ten-cover mean at 81.5. Zero covers meet 100 for style. The ledger holds 764 renders and 1,379 blind rechecks. [Frame and paint measurements](warden-plate-light-shapes-measurements.json) · [Updated selection](reviews.json)
 
 ## Run the benchmark
 

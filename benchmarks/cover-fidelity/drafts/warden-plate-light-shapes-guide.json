@@ -1,0 +1,170 @@
+{
+  "mode": "generate",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Light and shadow patches under the existing front sword.",
+  "focal": "A broad white-blue patch and a darker violet plane above the gold tab, below the unchanged sword.",
+  "decisions": {
+    "moment": "Hold the charging pose and concentrated look exactly.",
+    "values": "One near-white plane, one cool midtone and one clear violet compound turn.",
+    "light": "One soft high light source, short transitions at skin and main lock turns.",
+    "space": "Keep the existing sword and armor silhouette except for any named underside tab.",
+    "color": "Pale rose, muted periwinkle, crimson iris and ivory reflection.",
+    "material": "Hand-painted steel with short opaque strokes inside inked edges.",
+    "finish": "Keep the original trim, printed lettering and the entire original scene."
+  },
+  "layout": [
+    {
+      "id": "pale-light-patch",
+      "kind": "object",
+      "box": [
+        0.465,
+        0.724,
+        0.15499999999999997,
+        0.09199999999999997
+      ],
+      "z": 0,
+      "description": "pale light patch",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#F3F5FA",
+        "points": [
+          [
+            0,
+            0.15217391304347844
+          ],
+          [
+            0.4000000000000001,
+            0.1956521739130437
+          ],
+          [
+            0.7483870967741932,
+            0
+          ],
+          [
+            1,
+            0.18478260869565238
+          ],
+          [
+            0.9354838709677419,
+            0.5108695652173919
+          ],
+          [
+            0.6193548387096778,
+            0.7826086956521748
+          ],
+          [
+            0.5354838709677422,
+            1
+          ],
+          [
+            0.2580645161290322,
+            0.9456521739130446
+          ],
+          [
+            0.14193548387096755,
+            0.6630434782608704
+          ]
+        ]
+      }
+    },
+    {
+      "id": "violet-turn-beside-inset",
+      "kind": "object",
+      "box": [
+        0.678,
+        0.744,
+        0.16999999999999993,
+        0.138
+      ],
+      "z": 1,
+      "description": "violet turn beside inset",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#6978A6",
+        "points": [
+          [
+            0.4529411764705882,
+            0
+          ],
+          [
+            0.8176470588235292,
+            0.06521739130434788
+          ],
+          [
+            1,
+            0.11594202898550734
+          ],
+          [
+            0.6647058823529414,
+            0.45652173913043514
+          ],
+          [
+            0.48823529411764705,
+            0.7101449275362316
+          ],
+          [
+            0.11176470588235243,
+            1
+          ],
+          [
+            0,
+            0.898550724637681
+          ],
+          [
+            0.18823529411764664,
+            0.6449275362318838
+          ],
+          [
+            0.017647058823529436,
+            0.5507246376811591
+          ],
+          [
+            0.2588235294117644,
+            0.3333333333333336
+          ]
+        ]
+      }
+    },
+    {
+      "id": "short-blue-reflection",
+      "kind": "object",
+      "box": [
+        0.759,
+        0.763,
+        0.05599999999999994,
+        0.04200000000000004
+      ],
+      "z": 2,
+      "description": "short blue reflection",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#94B6D9",
+        "points": [
+          [
+            0.2321428571428576,
+            0
+          ],
+          [
+            1,
+            0.16666666666666666
+          ],
+          [
+            0.5714285714285725,
+            0.6666666666666666
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0.16071428571428603,
+            0.5238095238095238
+          ]
+        ]
+      }
+    }
+  ]
+}
