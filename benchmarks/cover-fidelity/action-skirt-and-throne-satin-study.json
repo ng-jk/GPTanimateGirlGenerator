@@ -1,0 +1,2137 @@
+{
+  "studies": {
+    "action": {
+      "reference": "ref-08",
+      "referenceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+      "anchor": "action-matched-material-details-with-board.png",
+      "anchorSha256": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
+      "controlPaint": [
+        {
+          "label": "Upper and lower skirt planes",
+          "features": {
+            "meanLuma": {
+              "observed": 0.4754,
+              "min": 0.4556,
+              "max": 0.4556,
+              "median": 0.4556,
+              "delta": 0.0198,
+              "outside": 0.0198
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0902,
+              "min": 0.1484,
+              "max": 0.1484,
+              "median": 0.1484,
+              "delta": -0.0582,
+              "outside": -0.0582
+            },
+            "nearWhiteShare": {
+              "observed": 0.1896,
+              "min": 0.1026,
+              "max": 0.1026,
+              "median": 0.1026,
+              "delta": 0.087,
+              "outside": 0.087
+            },
+            "strongEdgeShare": {
+              "observed": 0.0571,
+              "min": 0.0462,
+              "max": 0.0462,
+              "median": 0.0462,
+              "delta": 0.0109,
+              "outside": 0.0109
+            }
+          }
+        },
+        {
+          "label": "Returning boot and white pocket",
+          "features": {
+            "meanLuma": {
+              "observed": 0.4709,
+              "min": 0.5515,
+              "max": 0.5515,
+              "median": 0.5515,
+              "delta": -0.0806,
+              "outside": -0.0806
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.1217,
+              "min": 0.168,
+              "max": 0.168,
+              "median": 0.168,
+              "delta": -0.0463,
+              "outside": -0.0463
+            },
+            "nearWhiteShare": {
+              "observed": 0.2863,
+              "min": 0.1875,
+              "max": 0.1875,
+              "median": 0.1875,
+              "delta": 0.0988,
+              "outside": 0.0988
+            },
+            "strongEdgeShare": {
+              "observed": 0.0625,
+              "min": 0.0482,
+              "max": 0.0482,
+              "median": 0.0482,
+              "delta": 0.0143,
+              "outside": 0.0143
+            }
+          }
+        },
+        {
+          "label": "Chest and cuff context",
+          "features": {
+            "meanLuma": {
+              "observed": 0.4738,
+              "min": 0.52,
+              "max": 0.52,
+              "median": 0.52,
+              "delta": -0.0462,
+              "outside": -0.0462
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0398,
+              "min": 0.0704,
+              "max": 0.0704,
+              "median": 0.0704,
+              "delta": -0.0306,
+              "outside": -0.0306
+            },
+            "nearWhiteShare": {
+              "observed": 0.1559,
+              "min": 0.1521,
+              "max": 0.1521,
+              "median": 0.1521,
+              "delta": 0.0038,
+              "outside": 0.0038
+            },
+            "strongEdgeShare": {
+              "observed": 0.0757,
+              "min": 0.0457,
+              "max": 0.0457,
+              "median": 0.0457,
+              "delta": 0.03,
+              "outside": 0.03
+            }
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "candidate": "action-skirt-two-plane-turn-board.png",
+          "sha256": "2f830cf082b46c9d64a3c2bdd475ec71551d56198547e5c8db9e62828aab20f9",
+          "target": "action-matched-material-details-with-board.png",
+          "targetSha256": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
+          "origin": "generated-retouch",
+          "draft": "drafts/action-skirt-two-plane-turn.json",
+          "boardRecipe": "boards/action-skirt-two-plane-turn.json",
+          "regions": "regions/action-skirt-two-plane-turn.json",
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nClarify the two overlapping skirt folds on the original Action cover and restore the blue and violet differences between them.\n\nChange only these elements:\n- Repaint only the blue pleated skirt below the red belt and above the cropped boot. Use the large dark upper pleat as a narrow wedge, clearly separated from a lighter blue plane below it. Inside the lighter plane make a broad blue value step that bends once toward the right and dissolves into a cool slate-blue roll. Add two short distinct orchid marks within the middle blue, with the shorter one near the bound red edge and a clear area of plain blue between them. Bring the existing folded-under lining on the left up a little toward muted blue ivory. The shadow immediately under the overlapping pleat stays tight, indigo, and tapered. Preserve all existing corners and the irregular edge; wrap the paint around the shape already drawn.\n\nPreserve these elements:\n- Return the entire exact 477:824 portrait. Preserve the existing cut and hem endpoints, boot, belt and red binding, position of the character and crop, full chain route, face, jacket, titles, credits, badge, and imprint.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this generated cover in place. Retain the original design and all areas outside the planned edit.\nImage 2 (finish): Study the proportions and edges of the broad opaque blue face, the narrow navy contact shadow and the short displaced violet cast. The source crop comes from a different illustration. Keep the first image's clothing design and silhouette.\n\nKeep the image free of continuous purple stripe, new seams, added panels, flat solid cyan, comb-like pleats, changed print.",
+          "attachments": [
+            "action-matched-material-details-with-board.png",
+            "action-skirt-two-plane-turn-board.png"
+          ],
+          "attachmentDigests": {
+            "action-matched-material-details-with-board.png": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
+            "action-skirt-two-plane-turn-board.png": "42b345e4667bc7200c35130adca1c2d4dd829ea77c22732b9b78ad5b461df472"
+          },
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 0.13,
+            "withinTolerance": true
+          },
+          "targetFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "draftFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 0.13,
+            "withinTolerance": true
+          },
+          "editRegions": [
+            [
+              0.135,
+              0.628,
+              0.855,
+              0.318
+            ]
+          ],
+          "drift": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 65190,
+              "meanChannelDelta": 0.0671,
+              "changedShare": 0.3477
+            },
+            "protected": {
+              "pixels": 171610,
+              "meanChannelDelta": 0.0129,
+              "changedShare": 0.0196
+            }
+          },
+          "paint": [
+            {
+              "label": "Upper and lower skirt planes",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.5226,
+                  "min": 0.4556,
+                  "max": 0.4556,
+                  "median": 0.4556,
+                  "delta": 0.067,
+                  "outside": 0.067
+                },
+                "meanBlueMinusRed": {
+                  "observed": 0.1252,
+                  "min": 0.1484,
+                  "max": 0.1484,
+                  "median": 0.1484,
+                  "delta": -0.0232,
+                  "outside": -0.0232
+                },
+                "nearWhiteShare": {
+                  "observed": 0.1866,
+                  "min": 0.1026,
+                  "max": 0.1026,
+                  "median": 0.1026,
+                  "delta": 0.084,
+                  "outside": 0.084
+                },
+                "strongEdgeShare": {
+                  "observed": 0.0592,
+                  "min": 0.0462,
+                  "max": 0.0462,
+                  "median": 0.0462,
+                  "delta": 0.013,
+                  "outside": 0.013
+                }
+              }
+            },
+            {
+              "label": "Returning boot and white pocket",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.5265,
+                  "min": 0.5515,
+                  "max": 0.5515,
+                  "median": 0.5515,
+                  "delta": -0.025,
+                  "outside": -0.025
+                },
+                "meanBlueMinusRed": {
+                  "observed": 0.1588,
+                  "min": 0.168,
+                  "max": 0.168,
+                  "median": 0.168,
+                  "delta": -0.0092,
+                  "outside": -0.0092
+                },
+                "nearWhiteShare": {
+                  "observed": 0.2783,
+                  "min": 0.1875,
+                  "max": 0.1875,
+                  "median": 0.1875,
+                  "delta": 0.0908,
+                  "outside": 0.0908
+                },
+                "strongEdgeShare": {
+                  "observed": 0.0667,
+                  "min": 0.0482,
+                  "max": 0.0482,
+                  "median": 0.0482,
+                  "delta": 0.0185,
+                  "outside": 0.0185
+                }
+              }
+            },
+            {
+              "label": "Chest and cuff context",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.4806,
+                  "min": 0.52,
+                  "max": 0.52,
+                  "median": 0.52,
+                  "delta": -0.0394,
+                  "outside": -0.0394
+                },
+                "meanBlueMinusRed": {
+                  "observed": 0.0459,
+                  "min": 0.0704,
+                  "max": 0.0704,
+                  "median": 0.0704,
+                  "delta": -0.0245,
+                  "outside": -0.0245
+                },
+                "nearWhiteShare": {
+                  "observed": 0.1561,
+                  "min": 0.1521,
+                  "max": 0.1521,
+                  "median": 0.1521,
+                  "delta": 0.004,
+                  "outside": 0.004
+                },
+                "strongEdgeShare": {
+                  "observed": 0.0762,
+                  "min": 0.0457,
+                  "max": 0.0457,
+                  "median": 0.0457,
+                  "delta": 0.0305,
+                  "outside": 0.0305
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "action-skirt-two-plane-turn-words.png",
+          "sha256": "815d9ce8fe2e09517bde91f8bb53e74190552234ea9d252b2c47c661fd073520",
+          "target": "action-matched-material-details-with-board.png",
+          "targetSha256": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
+          "origin": "generated-retouch",
+          "draft": "drafts/action-skirt-two-plane-turn.json",
+          "regions": "regions/action-skirt-two-plane-turn.json",
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nClarify the two overlapping skirt folds on the original Action cover and restore the blue and violet differences between them.\n\nChange only these elements:\n- Repaint only the blue pleated skirt below the red belt and above the cropped boot. Use the large dark upper pleat as a narrow wedge, clearly separated from a lighter blue plane below it. Inside the lighter plane make a broad blue value step that bends once toward the right and dissolves into a cool slate-blue roll. Add two short distinct orchid marks within the middle blue, with the shorter one near the bound red edge and a clear area of plain blue between them. Bring the existing folded-under lining on the left up a little toward muted blue ivory. The shadow immediately under the overlapping pleat stays tight, indigo, and tapered. Preserve all existing corners and the irregular edge; wrap the paint around the shape already drawn.\n\nPreserve these elements:\n- Return the entire exact 477:824 portrait. Preserve the existing cut and hem endpoints, boot, belt and red binding, position of the character and crop, full chain route, face, jacket, titles, credits, badge, and imprint.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this generated cover in place. Retain the original design and all areas outside the planned edit.\n\nKeep the image free of continuous purple stripe, new seams, added panels, flat solid cyan, comb-like pleats, changed print.",
+          "attachments": [
+            "action-matched-material-details-with-board.png"
+          ],
+          "attachmentDigests": {
+            "action-matched-material-details-with-board.png": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b"
+          },
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 0.13,
+            "withinTolerance": true
+          },
+          "targetFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0606,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "draftFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0606,
+            "tolerancePercent": 0.13,
+            "withinTolerance": true
+          },
+          "editRegions": [
+            [
+              0.135,
+              0.628,
+              0.855,
+              0.318
+            ]
+          ],
+          "drift": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 65190,
+              "meanChannelDelta": 0.0666,
+              "changedShare": 0.3816
+            },
+            "protected": {
+              "pixels": 171610,
+              "meanChannelDelta": 0.0106,
+              "changedShare": 0.0124
+            }
+          },
+          "paint": [
+            {
+              "label": "Upper and lower skirt planes",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.5198,
+                  "min": 0.4556,
+                  "max": 0.4556,
+                  "median": 0.4556,
+                  "delta": 0.0642,
+                  "outside": 0.0642
+                },
+                "meanBlueMinusRed": {
+                  "observed": 0.1423,
+                  "min": 0.1484,
+                  "max": 0.1484,
+                  "median": 0.1484,
+                  "delta": -0.0061,
+                  "outside": -0.0061
+                },
+                "nearWhiteShare": {
+                  "observed": 0.1879,
+                  "min": 0.1026,
+                  "max": 0.1026,
+                  "median": 0.1026,
+                  "delta": 0.0853,
+                  "outside": 0.0853
+                },
+                "strongEdgeShare": {
+                  "observed": 0.0578,
+                  "min": 0.0462,
+                  "max": 0.0462,
+                  "median": 0.0462,
+                  "delta": 0.0116,
+                  "outside": 0.0116
+                }
+              }
+            },
+            {
+              "label": "Returning boot and white pocket",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.5103,
+                  "min": 0.5515,
+                  "max": 0.5515,
+                  "median": 0.5515,
+                  "delta": -0.0412,
+                  "outside": -0.0412
+                },
+                "meanBlueMinusRed": {
+                  "observed": 0.1614,
+                  "min": 0.168,
+                  "max": 0.168,
+                  "median": 0.168,
+                  "delta": -0.0066,
+                  "outside": -0.0066
+                },
+                "nearWhiteShare": {
+                  "observed": 0.284,
+                  "min": 0.1875,
+                  "max": 0.1875,
+                  "median": 0.1875,
+                  "delta": 0.0965,
+                  "outside": 0.0965
+                },
+                "strongEdgeShare": {
+                  "observed": 0.0644,
+                  "min": 0.0482,
+                  "max": 0.0482,
+                  "median": 0.0482,
+                  "delta": 0.0162,
+                  "outside": 0.0162
+                }
+              }
+            },
+            {
+              "label": "Chest and cuff context",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.4755,
+                  "min": 0.52,
+                  "max": 0.52,
+                  "median": 0.52,
+                  "delta": -0.0445,
+                  "outside": -0.0445
+                },
+                "meanBlueMinusRed": {
+                  "observed": 0.0411,
+                  "min": 0.0704,
+                  "max": 0.0704,
+                  "median": 0.0704,
+                  "delta": -0.0293,
+                  "outside": -0.0293
+                },
+                "nearWhiteShare": {
+                  "observed": 0.1537,
+                  "min": 0.1521,
+                  "max": 0.1521,
+                  "median": 0.1521,
+                  "delta": 0.0016,
+                  "outside": 0.0016
+                },
+                "strongEdgeShare": {
+                  "observed": 0.0763,
+                  "min": 0.0457,
+                  "max": 0.0457,
+                  "median": 0.0457,
+                  "delta": 0.0306,
+                  "outside": 0.0306
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "reviews": [
+        [
+          {
+            "candidate": "action-skirt-two-plane-turn-board.png",
+            "sha256": "2f830cf082b46c9d64a3c2bdd475ec71551d56198547e5c8db9e62828aab20f9",
+            "references": [
+              "ref-08"
+            ],
+            "referenceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+            "reviewer": "independent blind visual reviewer, Action two-plane skirt repaint 1",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "The diagonal figure and chains carry the layout, with a larger skirt and more empty space at right."
+              },
+              "values": {
+                "score": 18,
+                "evidence": "Cool cyan lining and pink glints are close to the source, while the skirt face is bluer."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "The curled flip reads clearly but adjacent folds converge into one broad face."
+              },
+              "material": {
+                "score": 17,
+                "evidence": "The pale underside and warm rolled lip separate cloth surfaces, while the principal sheen is diffuse."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Oversized serif, Japanese credits, volume seal and imprint sustain the hierarchy."
+              }
+            },
+            "quality": {
+              "score": 89,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 94,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Sharpen the diagonal break between the two skirt planes where it leaves the waistband.",
+            "origin": "generated-retouch",
+            "variant": "Action two-plane skirt repaint with source paint crops"
+          },
+          {
+            "candidate": "action-matched-material-details-with-board.png",
+            "sha256": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
+            "references": [
+              "ref-08"
+            ],
+            "referenceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+            "reviewer": "independent blind visual reviewer, Action two-plane skirt repaint 1",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "Figure and chain diagonals match the source rhythm, though the skirt dominates more."
+              },
+              "values": {
+                "score": 18,
+                "evidence": "Dark navy against a teal turn is closest on the outer cloth, while the lining is too violet."
+              },
+              "drawing": {
+                "score": 18,
+                "evidence": "The waist-to-hem fold arc makes two distinct surfaces."
+              },
+              "material": {
+                "score": 18,
+                "evidence": "Cyan shading and reflected magenta hug the turn, although shadow occupies more cloth than in the source."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "The headline, credits, seal and imprint hierarchy is clear."
+              }
+            },
+            "quality": {
+              "score": 92,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 94,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Shift the violet lining to pale blue-cyan while retaining the dark folded rim.",
+            "origin": "generated-retouch",
+            "variant": "Action localized skin, satin, and steel retouch, with-board"
+          },
+          {
+            "candidate": "action-skirt-two-plane-turn-words.png",
+            "sha256": "815d9ce8fe2e09517bde91f8bb53e74190552234ea9d252b2c47c661fd073520",
+            "references": [
+              "ref-08"
+            ],
+            "referenceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+            "reviewer": "independent blind visual reviewer, Action two-plane skirt repaint 1",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "The strong diagonal remains, with a larger skirt and white space at right."
+              },
+              "values": {
+                "score": 16,
+                "evidence": "Cobalt and violet depart from the source teal and pale cyan."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "Clean outline and curl read, but the broad face leaves the second fold less defined."
+              },
+              "material": {
+                "score": 16,
+                "evidence": "Detached violet glints skim a uniformly blended field."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "The serif and Japanese copy hierarchy and badge hold."
+              }
+            },
+            "quality": {
+              "score": 89,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 93,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Add a turquoise-facing plane separated by a firm diagonal fold edge and carry a short glint along that edge.",
+            "origin": "generated-retouch",
+            "variant": "Action two-plane skirt repaint using the identical written repaint without source crops"
+          }
+        ],
+        [
+          {
+            "candidate": "action-matched-material-details-with-board.png",
+            "sha256": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
+            "references": [
+              "ref-08"
+            ],
+            "referenceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+            "reviewer": "independent blind visual reviewer, Action two-plane skirt repaint 2",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "Repeats the bust-to-lower-right sweep and chain frame."
+              },
+              "values": {
+                "score": 17,
+                "evidence": "Cyan and violet are present but the skirt reads mostly navy."
+              },
+              "drawing": {
+                "score": 17,
+                "evidence": "The long return seam explains the fold but over-articulates the lower panel."
+              },
+              "material": {
+                "score": 16,
+                "evidence": "Blurred violet and dark lining mute the satin turn."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Masthead, badge, credits and imprint form the right hierarchy, with extra side clearance around the masthead."
+              }
+            },
+            "quality": {
+              "score": 91,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 96,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Widen and lighten the cyan-facing panel and tint its exposed reverse pale blue.",
+            "origin": "generated-retouch",
+            "variant": "Action localized skin, satin, and steel retouch, with-board"
+          },
+          {
+            "candidate": "action-skirt-two-plane-turn-words.png",
+            "sha256": "815d9ce8fe2e09517bde91f8bb53e74190552234ea9d252b2c47c661fd073520",
+            "references": [
+              "ref-08"
+            ],
+            "referenceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+            "reviewer": "independent blind visual reviewer, Action two-plane skirt repaint 2",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "The diagonal, white field and chain placement hold."
+              },
+              "values": {
+                "score": 16,
+                "evidence": "Royal blue and hot-pink streaks dominate the cooler teal range."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "The upper flap outlines the turn but few internal edges articulate it."
+              },
+              "material": {
+                "score": 15,
+                "evidence": "Small pink gloss marks float over a broad airbrushed face."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "The cover type hierarchy is intact."
+              }
+            },
+            "quality": {
+              "score": 89,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 96,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Shape the blue highlight into a broad teal plane with one crisp boundary at the fold.",
+            "origin": "generated-retouch",
+            "variant": "Action two-plane skirt repaint using the identical written repaint without source crops"
+          },
+          {
+            "candidate": "action-skirt-two-plane-turn-board.png",
+            "sha256": "2f830cf082b46c9d64a3c2bdd475ec71551d56198547e5c8db9e62828aab20f9",
+            "references": [
+              "ref-08"
+            ],
+            "referenceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+            "reviewer": "independent blind visual reviewer, Action two-plane skirt repaint 2",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "The dynamic crop and chain framing hold."
+              },
+              "values": {
+                "score": 18,
+                "evidence": "The blue-to-cyan range, purple accent and pale reverse are closest."
+              },
+              "drawing": {
+                "score": 17,
+                "evidence": "The upper flap and exposed reverse give a convincing directional turn."
+              },
+              "material": {
+                "score": 18,
+                "evidence": "The two cloth faces separate and read as satin, though the left pink streak is thick and soft."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Masthead, badge, credits and imprint read in order."
+              }
+            },
+            "quality": {
+              "score": 92,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 96,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Taper the left pink reflection to a narrow interrupted accent and sharpen the face-to-reverse transition.",
+            "origin": "generated-retouch",
+            "variant": "Action two-plane skirt repaint with source paint crops"
+          }
+        ],
+        [
+          {
+            "candidate": "action-skirt-two-plane-turn-words.png",
+            "sha256": "815d9ce8fe2e09517bde91f8bb53e74190552234ea9d252b2c47c661fd073520",
+            "references": [
+              "ref-08"
+            ],
+            "referenceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+            "reviewer": "independent blind visual reviewer, Action two-plane skirt repaint 3",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "The white field, diagonal reach and chain framing hold, with a larger skirt."
+              },
+              "values": {
+                "score": 16,
+                "evidence": "Cobalt and lavender lining displace the source teal and pale cyan."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "The billowing hem is clean but rounder."
+              },
+              "material": {
+                "score": 15,
+                "evidence": "A broad blue gradient and magenta slashes flatten the satin turn."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Giant serif, round badge and compact credits retain the print hierarchy."
+              }
+            },
+            "quality": {
+              "score": 89,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 94,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Sharpen the turning plane and make the lining pale cyan.",
+            "origin": "generated-retouch",
+            "variant": "Action two-plane skirt repaint using the identical written repaint without source crops"
+          },
+          {
+            "candidate": "action-skirt-two-plane-turn-board.png",
+            "sha256": "2f830cf082b46c9d64a3c2bdd475ec71551d56198547e5c8db9e62828aab20f9",
+            "references": [
+              "ref-08"
+            ],
+            "referenceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+            "reviewer": "independent blind visual reviewer, Action two-plane skirt repaint 3",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "Diagonal reach, upper-right badge and chain negative space track the source."
+              },
+              "values": {
+                "score": 18,
+                "evidence": "Teal-blue and cyan lining recover the cool hue steps."
+              },
+              "drawing": {
+                "score": 17,
+                "evidence": "The kink at the liner marks a plane change."
+              },
+              "material": {
+                "score": 17,
+                "evidence": "Broken pink sheen and a gold lip separate satin from hardware, though the skirt face remains soft."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Masthead and credits read cleanly at cover scale."
+              }
+            },
+            "quality": {
+              "score": 92,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 95,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Narrow the diffuse skirt highlight and give its leading edge a firmer fold boundary.",
+            "origin": "generated-retouch",
+            "variant": "Action two-plane skirt repaint with source paint crops"
+          },
+          {
+            "candidate": "action-matched-material-details-with-board.png",
+            "sha256": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
+            "references": [
+              "ref-08"
+            ],
+            "referenceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+            "reviewer": "independent blind visual reviewer, Action two-plane skirt repaint 3",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "The arm and skirt form a diagonal across the white field."
+              },
+              "values": {
+                "score": 17,
+                "evidence": "Navy takes over the skirt and the undersurface stays purple."
+              },
+              "drawing": {
+                "score": 17,
+                "evidence": "The long lower crease defines a second plane but tapers into a seam."
+              },
+              "material": {
+                "score": 16,
+                "evidence": "The teal flare reads at the hip while much of the dark satin loses sheen."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "The large serif and numbered badge anchor the cover."
+              }
+            },
+            "quality": {
+              "score": 91,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 94,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Broaden the mid-value teal plane at the turn and cool the lining toward cyan.",
+            "origin": "generated-retouch",
+            "variant": "Action localized skin, satin, and steel retouch, with-board"
+          }
+        ]
+      ],
+      "comparisons": {
+        "anchor": "action-matched-material-details-with-board.png",
+        "references": [
+          "ref-08"
+        ],
+        "reviewers": [
+          "independent blind visual reviewer, Action two-plane skirt repaint 1",
+          "independent blind visual reviewer, Action two-plane skirt repaint 2",
+          "independent blind visual reviewer, Action two-plane skirt repaint 3"
+        ],
+        "comparisons": [
+          {
+            "candidate": "action-skirt-two-plane-turn-board.png",
+            "reviewed": 3,
+            "wins": 2,
+            "ties": 0,
+            "losses": 1,
+            "style": {
+              "minimum": 86,
+              "median": 87,
+              "maximum": 89
+            },
+            "pairedStyleDifference": {
+              "minimum": -3,
+              "median": 2,
+              "maximum": 3
+            },
+            "quality": {
+              "minimum": 89,
+              "median": 92,
+              "maximum": 92
+            },
+            "type": {
+              "minimum": 94,
+              "median": 95,
+              "maximum": 96
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, Action two-plane skirt repaint 1",
+                "anchorStyle": 89,
+                "style": 86,
+                "quality": 89,
+                "type": 94
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Action two-plane skirt repaint 2",
+                "anchorStyle": 86,
+                "style": 89,
+                "quality": 92,
+                "type": 96
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Action two-plane skirt repaint 3",
+                "anchorStyle": 85,
+                "style": 87,
+                "quality": 92,
+                "type": 95
+              }
+            ]
+          },
+          {
+            "candidate": "action-skirt-two-plane-turn-words.png",
+            "reviewed": 3,
+            "wins": 0,
+            "ties": 0,
+            "losses": 3,
+            "style": {
+              "minimum": 82,
+              "median": 83,
+              "maximum": 83
+            },
+            "pairedStyleDifference": {
+              "minimum": -6,
+              "median": -3,
+              "maximum": -3
+            },
+            "quality": {
+              "minimum": 89,
+              "median": 89,
+              "maximum": 89
+            },
+            "type": {
+              "minimum": 93,
+              "median": 94,
+              "maximum": 96
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, Action two-plane skirt repaint 1",
+                "anchorStyle": 89,
+                "style": 83,
+                "quality": 89,
+                "type": 93
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Action two-plane skirt repaint 2",
+                "anchorStyle": 86,
+                "style": 83,
+                "quality": 89,
+                "type": 96
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Action two-plane skirt repaint 3",
+                "anchorStyle": 85,
+                "style": 82,
+                "quality": 89,
+                "type": 94
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "throne": {
+      "reference": "ref-14",
+      "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+      "anchor": "throne-cape-open-vermilion-planes.png",
+      "anchorSha256": "8abc5c8848ff604a879e663522caa8e319e3384341183e280c8f0f45e850caec",
+      "controlPaint": [
+        {
+          "label": "Left shoulder and diagonal",
+          "features": {
+            "meanLuma": {
+              "observed": 0.281,
+              "min": 0.2946,
+              "max": 0.2946,
+              "median": 0.2946,
+              "delta": -0.0136,
+              "outside": -0.0136
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.3987,
+              "min": -0.3111,
+              "max": -0.3111,
+              "median": -0.3111,
+              "delta": -0.0876,
+              "outside": -0.0876
+            },
+            "nearWhiteShare": {
+              "observed": 0.067,
+              "min": 0.0741,
+              "max": 0.0741,
+              "median": 0.0741,
+              "delta": -0.0071,
+              "outside": -0.0071
+            },
+            "strongEdgeShare": {
+              "observed": 0.0152,
+              "min": 0.0075,
+              "max": 0.0075,
+              "median": 0.0075,
+              "delta": 0.0077,
+              "outside": 0.0077
+            }
+          }
+        },
+        {
+          "label": "Right cape crest",
+          "features": {
+            "meanLuma": {
+              "observed": 0.2718,
+              "min": 0.2575,
+              "max": 0.2575,
+              "median": 0.2575,
+              "delta": 0.0143,
+              "outside": 0.0143
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.4076,
+              "min": -0.3724,
+              "max": -0.3724,
+              "median": -0.3724,
+              "delta": -0.0352,
+              "outside": -0.0352
+            },
+            "nearWhiteShare": {
+              "observed": 0.0483,
+              "min": 0.0087,
+              "max": 0.0087,
+              "median": 0.0087,
+              "delta": 0.0396,
+              "outside": 0.0396
+            },
+            "strongEdgeShare": {
+              "observed": 0.016,
+              "min": 0.0042,
+              "max": 0.0042,
+              "median": 0.0042,
+              "delta": 0.0118,
+              "outside": 0.0118
+            }
+          }
+        },
+        {
+          "label": "Glove and knee context",
+          "features": {
+            "meanLuma": {
+              "observed": 0.3818,
+              "min": 0.379,
+              "max": 0.379,
+              "median": 0.379,
+              "delta": 0.0028,
+              "outside": 0.0028
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0479,
+              "min": 0.0498,
+              "max": 0.0498,
+              "median": 0.0498,
+              "delta": -0.0019,
+              "outside": -0.0019
+            },
+            "nearWhiteShare": {
+              "observed": 0.012,
+              "min": 0.0538,
+              "max": 0.0538,
+              "median": 0.0538,
+              "delta": -0.0418,
+              "outside": -0.0418
+            },
+            "strongEdgeShare": {
+              "observed": 0.0473,
+              "min": 0.0472,
+              "max": 0.0472,
+              "median": 0.0472,
+              "delta": 0.0001,
+              "outside": 0.0001
+            }
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "candidate": "throne-cape-interrupted-satin-board.png",
+          "sha256": "c42e6afc0ec63a7f3fc67996c97b3dc728ce3daebc0b1f29a79ce2a5ac2adb93",
+          "target": "throne-cape-open-vermilion-planes.png",
+          "targetSha256": "8abc5c8848ff604a879e663522caa8e319e3384341183e280c8f0f45e850caec",
+          "origin": "generated-retouch",
+          "draft": "drafts/throne-cape-interrupted-satin.json",
+          "boardRecipe": "boards/throne-cape-interrupted-satin.json",
+          "regions": "regions/throne-cape-interrupted-satin.json",
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nKeep the broad warm red cape and shorten four overlong satin reflections on the existing Throne cover.\n\nChange only these elements:\n- Repaint only the bright reflected pink lines above the white glove cuffs and beneath the gold shoulder pieces. On the left keep the little hook under the epaulette. On the longer diagonal below it, leave a short pale crest near the middle and repaint both the tails into the neighboring warm vermilion; select a contact edge that blends out and a clear center that holds. On the right use one short angled warm red-pink reflection near the outer turn and one much smaller pink catch near the epaulette. Fill the rest of the right-side pink streaks with the same red midtone as the surrounding plane, keeping the two angled catches obviously separate. Keep the outer red fold heights and the broad light red faces at their present values. Preserve the deeper maroon that touches the torso and the return behind the gloves.\n\nPreserve these elements:\n- Return the entire exact 477:824 portrait. Preserve every existing cape edge and fold direction, all figure lines, gloves, knees, hair, shoulder gold, chair, lettering and credits.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this generated cover in place. Retain the original design and all areas outside the planned edit.\nImage 2 (finish): Use these two red cloth crops to see how a short reflected center gives way to an ordinary red fold before and after the crest. Apply the relative shape and handling to the original contours in Image 1.\n\nKeep the image free of lengthened pale ribbons, new bright creases, darkened outer cape, new lettering, new silhouette.",
+          "attachments": [
+            "throne-cape-open-vermilion-planes.png",
+            "throne-cape-interrupted-satin-board.png"
+          ],
+          "attachmentDigests": {
+            "throne-cape-open-vermilion-planes.png": "8abc5c8848ff604a879e663522caa8e319e3384341183e280c8f0f45e850caec",
+            "throne-cape-interrupted-satin-board.png": "29e72ffe8ed7e7074c9e6c96e3da630ac85a7cc0b1daa4f8bf6d38022b055ab8"
+          },
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 0.13,
+            "withinTolerance": true
+          },
+          "targetFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "draftFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 0.13,
+            "withinTolerance": true
+          },
+          "editRegions": [
+            [
+              0,
+              0.367,
+              0.35,
+              0.25
+            ],
+            [
+              0.65,
+              0.367,
+              0.35,
+              0.25
+            ]
+          ],
+          "drift": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 41860,
+              "meanChannelDelta": 0.0377,
+              "changedShare": 0.2228
+            },
+            "protected": {
+              "pixels": 194940,
+              "meanChannelDelta": 0.012,
+              "changedShare": 0.011
+            }
+          },
+          "paint": [
+            {
+              "label": "Left shoulder and diagonal",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.2621,
+                  "min": 0.2946,
+                  "max": 0.2946,
+                  "median": 0.2946,
+                  "delta": -0.0325,
+                  "outside": -0.0325
+                },
+                "meanBlueMinusRed": {
+                  "observed": -0.3828,
+                  "min": -0.3111,
+                  "max": -0.3111,
+                  "median": -0.3111,
+                  "delta": -0.0717,
+                  "outside": -0.0717
+                },
+                "nearWhiteShare": {
+                  "observed": 0.0665,
+                  "min": 0.0741,
+                  "max": 0.0741,
+                  "median": 0.0741,
+                  "delta": -0.0076,
+                  "outside": -0.0076
+                },
+                "strongEdgeShare": {
+                  "observed": 0.0127,
+                  "min": 0.0075,
+                  "max": 0.0075,
+                  "median": 0.0075,
+                  "delta": 0.0052,
+                  "outside": 0.0052
+                }
+              }
+            },
+            {
+              "label": "Right cape crest",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.2494,
+                  "min": 0.2575,
+                  "max": 0.2575,
+                  "median": 0.2575,
+                  "delta": -0.0081,
+                  "outside": -0.0081
+                },
+                "meanBlueMinusRed": {
+                  "observed": -0.3836,
+                  "min": -0.3724,
+                  "max": -0.3724,
+                  "median": -0.3724,
+                  "delta": -0.0112,
+                  "outside": -0.0112
+                },
+                "nearWhiteShare": {
+                  "observed": 0.0472,
+                  "min": 0.0087,
+                  "max": 0.0087,
+                  "median": 0.0087,
+                  "delta": 0.0385,
+                  "outside": 0.0385
+                },
+                "strongEdgeShare": {
+                  "observed": 0.014,
+                  "min": 0.0042,
+                  "max": 0.0042,
+                  "median": 0.0042,
+                  "delta": 0.0098,
+                  "outside": 0.0098
+                }
+              }
+            },
+            {
+              "label": "Glove and knee context",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.382,
+                  "min": 0.379,
+                  "max": 0.379,
+                  "median": 0.379,
+                  "delta": 0.003,
+                  "outside": 0.003
+                },
+                "meanBlueMinusRed": {
+                  "observed": 0.0589,
+                  "min": 0.0498,
+                  "max": 0.0498,
+                  "median": 0.0498,
+                  "delta": 0.0091,
+                  "outside": 0.0091
+                },
+                "nearWhiteShare": {
+                  "observed": 0.0111,
+                  "min": 0.0538,
+                  "max": 0.0538,
+                  "median": 0.0538,
+                  "delta": -0.0427,
+                  "outside": -0.0427
+                },
+                "strongEdgeShare": {
+                  "observed": 0.0448,
+                  "min": 0.0472,
+                  "max": 0.0472,
+                  "median": 0.0472,
+                  "delta": -0.0024,
+                  "outside": -0.0024
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "throne-cape-interrupted-satin-words.png",
+          "sha256": "8725ca99491670e8f72225457f6076b44f6439f196c7bb8b32d5471935b7fff6",
+          "target": "throne-cape-open-vermilion-planes.png",
+          "targetSha256": "8abc5c8848ff604a879e663522caa8e319e3384341183e280c8f0f45e850caec",
+          "origin": "generated-retouch",
+          "draft": "drafts/throne-cape-interrupted-satin.json",
+          "regions": "regions/throne-cape-interrupted-satin.json",
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nKeep the broad warm red cape and shorten four overlong satin reflections on the existing Throne cover.\n\nChange only these elements:\n- Repaint only the bright reflected pink lines above the white glove cuffs and beneath the gold shoulder pieces. On the left keep the little hook under the epaulette. On the longer diagonal below it, leave a short pale crest near the middle and repaint both the tails into the neighboring warm vermilion; select a contact edge that blends out and a clear center that holds. On the right use one short angled warm red-pink reflection near the outer turn and one much smaller pink catch near the epaulette. Fill the rest of the right-side pink streaks with the same red midtone as the surrounding plane, keeping the two angled catches obviously separate. Keep the outer red fold heights and the broad light red faces at their present values. Preserve the deeper maroon that touches the torso and the return behind the gloves.\n\nPreserve these elements:\n- Return the entire exact 477:824 portrait. Preserve every existing cape edge and fold direction, all figure lines, gloves, knees, hair, shoulder gold, chair, lettering and credits.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this generated cover in place. Retain the original design and all areas outside the planned edit.\n\nKeep the image free of lengthened pale ribbons, new bright creases, darkened outer cape, new lettering, new silhouette.",
+          "attachments": [
+            "throne-cape-open-vermilion-planes.png"
+          ],
+          "attachmentDigests": {
+            "throne-cape-open-vermilion-planes.png": "8abc5c8848ff604a879e663522caa8e319e3384341183e280c8f0f45e850caec"
+          },
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 0.13,
+            "withinTolerance": true
+          },
+          "targetFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0606,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "draftFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0606,
+            "tolerancePercent": 0.13,
+            "withinTolerance": true
+          },
+          "editRegions": [
+            [
+              0,
+              0.367,
+              0.35,
+              0.25
+            ],
+            [
+              0.65,
+              0.367,
+              0.35,
+              0.25
+            ]
+          ],
+          "drift": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 41860,
+              "meanChannelDelta": 0.0426,
+              "changedShare": 0.2283
+            },
+            "protected": {
+              "pixels": 194940,
+              "meanChannelDelta": 0.0113,
+              "changedShare": 0.008
+            }
+          },
+          "paint": [
+            {
+              "label": "Left shoulder and diagonal",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.2718,
+                  "min": 0.2946,
+                  "max": 0.2946,
+                  "median": 0.2946,
+                  "delta": -0.0228,
+                  "outside": -0.0228
+                },
+                "meanBlueMinusRed": {
+                  "observed": -0.4004,
+                  "min": -0.3111,
+                  "max": -0.3111,
+                  "median": -0.3111,
+                  "delta": -0.0893,
+                  "outside": -0.0893
+                },
+                "nearWhiteShare": {
+                  "observed": 0.0669,
+                  "min": 0.0741,
+                  "max": 0.0741,
+                  "median": 0.0741,
+                  "delta": -0.0072,
+                  "outside": -0.0072
+                },
+                "strongEdgeShare": {
+                  "observed": 0.0117,
+                  "min": 0.0075,
+                  "max": 0.0075,
+                  "median": 0.0075,
+                  "delta": 0.0042,
+                  "outside": 0.0042
+                }
+              }
+            },
+            {
+              "label": "Right cape crest",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.2529,
+                  "min": 0.2575,
+                  "max": 0.2575,
+                  "median": 0.2575,
+                  "delta": -0.0046,
+                  "outside": -0.0046
+                },
+                "meanBlueMinusRed": {
+                  "observed": -0.3899,
+                  "min": -0.3724,
+                  "max": -0.3724,
+                  "median": -0.3724,
+                  "delta": -0.0175,
+                  "outside": -0.0175
+                },
+                "nearWhiteShare": {
+                  "observed": 0.0485,
+                  "min": 0.0087,
+                  "max": 0.0087,
+                  "median": 0.0087,
+                  "delta": 0.0398,
+                  "outside": 0.0398
+                },
+                "strongEdgeShare": {
+                  "observed": 0.0135,
+                  "min": 0.0042,
+                  "max": 0.0042,
+                  "median": 0.0042,
+                  "delta": 0.0093,
+                  "outside": 0.0093
+                }
+              }
+            },
+            {
+              "label": "Glove and knee context",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.3863,
+                  "min": 0.379,
+                  "max": 0.379,
+                  "median": 0.379,
+                  "delta": 0.0073,
+                  "outside": 0.0073
+                },
+                "meanBlueMinusRed": {
+                  "observed": 0.0457,
+                  "min": 0.0498,
+                  "max": 0.0498,
+                  "median": 0.0498,
+                  "delta": -0.0041,
+                  "outside": -0.0041
+                },
+                "nearWhiteShare": {
+                  "observed": 0.0134,
+                  "min": 0.0538,
+                  "max": 0.0538,
+                  "median": 0.0538,
+                  "delta": -0.0404,
+                  "outside": -0.0404
+                },
+                "strongEdgeShare": {
+                  "observed": 0.0447,
+                  "min": 0.0472,
+                  "max": 0.0472,
+                  "median": 0.0472,
+                  "delta": -0.0025,
+                  "outside": -0.0025
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "reviews": [
+        [
+          {
+            "candidate": "throne-cape-interrupted-satin-board.png",
+            "sha256": "c42e6afc0ec63a7f3fc67996c97b3dc728ce3daebc0b1f29a79ce2a5ac2adb93",
+            "references": [
+              "ref-14"
+            ],
+            "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+            "reviewer": "independent blind visual reviewer, Throne shorter satin reflections 1",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "Seated symmetry and volume at upper left hold, with a larger foreground knee and wider throne."
+              },
+              "values": {
+                "score": 17,
+                "evidence": "Crimson, navy and gold are close, although the cape is more uniform in the midtones."
+              },
+              "drawing": {
+                "score": 15,
+                "evidence": "Left gathering reads, while right fan folds are faint."
+              },
+              "material": {
+                "score": 16,
+                "evidence": "Interrupted pink highlights suggest satin amid big soft passages."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Masthead, credits, seal and imprint preserve the print hierarchy."
+              }
+            },
+            "quality": {
+              "score": 89,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 94,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Build two angular right-shoulder folds with short tapered glints separated by burgundy.",
+            "origin": "generated-retouch",
+            "variant": "Throne shorter satin reflections with source paint crops"
+          },
+          {
+            "candidate": "throne-cape-open-vermilion-planes.png",
+            "sha256": "8abc5c8848ff604a879e663522caa8e319e3384341183e280c8f0f45e850caec",
+            "references": [
+              "ref-14"
+            ],
+            "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+            "reviewer": "independent blind visual reviewer, Throne shorter satin reflections 1",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "Centered figure and wide cape carry the same cover structure, with a taller foreground knee."
+              },
+              "values": {
+                "score": 18,
+                "evidence": "Scarlet ridges against maroon shadow match the source, with hotter pink."
+              },
+              "drawing": {
+                "score": 18,
+                "evidence": "Shoulder-to-cuff fold fans have the clearest directional construction."
+              },
+              "material": {
+                "score": 18,
+                "evidence": "Satin sheen tracks the folds, although several glints extend farther than the reference."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Masthead, credits and seal are legible and properly placed."
+              }
+            },
+            "quality": {
+              "score": 93,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 95,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Interrupt the long right mid-cape glint and darken its downstream stretch to expose the fold turn.",
+            "origin": "generated-retouch",
+            "variant": "Throne broad warm vermilion cape midtones with shorter dark fold troughs"
+          },
+          {
+            "candidate": "throne-cape-interrupted-satin-words.png",
+            "sha256": "8725ca99491670e8f72225457f6076b44f6439f196c7bb8b32d5471935b7fff6",
+            "references": [
+              "ref-14"
+            ],
+            "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+            "reviewer": "independent blind visual reviewer, Throne shorter satin reflections 1",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "The central silhouette holds, with a larger foreground knee."
+              },
+              "values": {
+                "score": 16,
+                "evidence": "Mid-red dominates where the source has strong maroon and scarlet separation."
+              },
+              "drawing": {
+                "score": 14,
+                "evidence": "Outside shoulder contours read, but the inner fan folds fade."
+              },
+              "material": {
+                "score": 14,
+                "evidence": "Broad diffuse shading gives the cape a more matte finish."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Title and production marks still read as a manga cover."
+              }
+            },
+            "quality": {
+              "score": 86,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 93,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Define two angular right-side crests from the clasp and give each a short, crisp highlight.",
+            "origin": "generated-retouch",
+            "variant": "Throne shorter satin reflections using the identical written repaint without source crops"
+          }
+        ],
+        [
+          {
+            "candidate": "throne-cape-open-vermilion-planes.png",
+            "sha256": "8abc5c8848ff604a879e663522caa8e319e3384341183e280c8f0f45e850caec",
+            "references": [
+              "ref-14"
+            ],
+            "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+            "reviewer": "independent blind visual reviewer, Throne shorter satin reflections 2",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "Centered shoulder-to-knee symmetry and offset badge and credits echo the source."
+              },
+              "values": {
+                "score": 17,
+                "evidence": "Red, navy and gold balance well but near-neon coral occupies too much of the cape."
+              },
+              "drawing": {
+                "score": 18,
+                "evidence": "The radiating shoulder creases are clearest here."
+              },
+              "material": {
+                "score": 17,
+                "evidence": "Gloss identifies satin while long uninterrupted ribbons look slicker than the source."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "The title, badge and right credits work, with a much smaller imprint."
+              }
+            },
+            "quality": {
+              "score": 93,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 96,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Break and taper the longest pink ribbon on each shoulder while keeping the underlying folds.",
+            "origin": "generated-retouch",
+            "variant": "Throne broad warm vermilion cape midtones with shorter dark fold troughs"
+          },
+          {
+            "candidate": "throne-cape-interrupted-satin-words.png",
+            "sha256": "8725ca99491670e8f72225457f6076b44f6439f196c7bb8b32d5471935b7fff6",
+            "references": [
+              "ref-14"
+            ],
+            "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+            "reviewer": "independent blind visual reviewer, Throne shorter satin reflections 2",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "The frontal throne and central raised knee match the structure."
+              },
+              "values": {
+                "score": 16,
+                "evidence": "The shoulder reds occupy a narrow value band."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "Radiating creases mostly dissolve inside the contour."
+              },
+              "material": {
+                "score": 14,
+                "evidence": "Diffuse shading and near-absent speculars read as matte."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Publication hierarchy holds with a very small imprint."
+              }
+            },
+            "quality": {
+              "score": 87,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 95,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Add two short coral highlights at clearly defined fold crests on each shoulder.",
+            "origin": "generated-retouch",
+            "variant": "Throne shorter satin reflections using the identical written repaint without source crops"
+          },
+          {
+            "candidate": "throne-cape-interrupted-satin-board.png",
+            "sha256": "c42e6afc0ec63a7f3fc67996c97b3dc728ce3daebc0b1f29a79ce2a5ac2adb93",
+            "references": [
+              "ref-14"
+            ],
+            "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+            "reviewer": "independent blind visual reviewer, Throne shorter satin reflections 2",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "Throne, gloves and cape keep the central silhouette and offset type."
+              },
+              "values": {
+                "score": 18,
+                "evidence": "Crimson fields and restrained pink accents follow the reference red value structure."
+              },
+              "drawing": {
+                "score": 17,
+                "evidence": "Shoulder cap and diagonal folds read, but the right outer panel loses a crease."
+              },
+              "material": {
+                "score": 18,
+                "evidence": "Interrupted glints communicate satin without overwhelming the dark folds."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Masthead and badge carry the hierarchy, with an undersized imprint."
+              }
+            },
+            "quality": {
+              "score": 92,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 96,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Draw one secondary fan fold on the right with a short, harder-edged red highlight.",
+            "origin": "generated-retouch",
+            "variant": "Throne shorter satin reflections with source paint crops"
+          }
+        ],
+        [
+          {
+            "candidate": "throne-cape-interrupted-satin-words.png",
+            "sha256": "8725ca99491670e8f72225457f6076b44f6439f196c7bb8b32d5471935b7fff6",
+            "references": [
+              "ref-14"
+            ],
+            "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+            "reviewer": "independent blind visual reviewer, Throne shorter satin reflections 3",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "Centered throne, crossed knee and left badge follow the source hierarchy."
+              },
+              "values": {
+                "score": 16,
+                "evidence": "Warm red and pale blue fit, but shoulder values cluster in deep red."
+              },
+              "drawing": {
+                "score": 17,
+                "evidence": "Folds and hands are legible with fewer angular shoulder breaks."
+              },
+              "material": {
+                "score": 14,
+                "evidence": "Broad soft airbrushing looks closer to matte cloth."
+              },
+              "typography": {
+                "score": 17,
+                "evidence": "Serif and right credits match the print hierarchy, with a very small publisher line."
+              }
+            },
+            "quality": {
+              "score": 89,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 94,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Add two short pink-red glints at the shoulder turn and lower fold.",
+            "origin": "generated-retouch",
+            "variant": "Throne shorter satin reflections using the identical written repaint without source crops"
+          },
+          {
+            "candidate": "throne-cape-interrupted-satin-board.png",
+            "sha256": "c42e6afc0ec63a7f3fc67996c97b3dc728ce3daebc0b1f29a79ce2a5ac2adb93",
+            "references": [
+              "ref-14"
+            ],
+            "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+            "reviewer": "independent blind visual reviewer, Throne shorter satin reflections 3",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "Throne rails and crossed leg hold the vertical center."
+              },
+              "values": {
+                "score": 18,
+                "evidence": "Deep crimson, pink peaks, cool gloves and gold track the source."
+              },
+              "drawing": {
+                "score": 17,
+                "evidence": "Diagonal shoulder creases are coherent, with some gentle tapers."
+              },
+              "material": {
+                "score": 18,
+                "evidence": "Restrained interrupted glints read as satin across both shoulders."
+              },
+              "typography": {
+                "score": 17,
+                "evidence": "Masthead, number and right credits read as a retail cover."
+              }
+            },
+            "quality": {
+              "score": 93,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 95,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Give the right outer shoulder a more angular highlight turn.",
+            "origin": "generated-retouch",
+            "variant": "Throne shorter satin reflections with source paint crops"
+          },
+          {
+            "candidate": "throne-cape-open-vermilion-planes.png",
+            "sha256": "8abc5c8848ff604a879e663522caa8e319e3384341183e280c8f0f45e850caec",
+            "references": [
+              "ref-14"
+            ],
+            "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+            "reviewer": "independent blind visual reviewer, Throne shorter satin reflections 3",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "Centered sitter, rails and badge keep the same silhouette."
+              },
+              "values": {
+                "score": 17,
+                "evidence": "Bright pink-red ridges take a larger share of the value range."
+              },
+              "drawing": {
+                "score": 17,
+                "evidence": "Closely spaced shoulder ridges draw a coherent but busier fan."
+              },
+              "material": {
+                "score": 16,
+                "evidence": "Long continuous ribbons look glossier and harder than the source satin."
+              },
+              "typography": {
+                "score": 17,
+                "evidence": "Serif and credit block hold the hierarchy."
+              }
+            },
+            "quality": {
+              "score": 91,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 95,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Interrupt the long right-shoulder ribbon and darken its adjacent ridge.",
+            "origin": "generated-retouch",
+            "variant": "Throne broad warm vermilion cape midtones with shorter dark fold troughs"
+          }
+        ]
+      ],
+      "comparisons": {
+        "anchor": "throne-cape-open-vermilion-planes.png",
+        "references": [
+          "ref-14"
+        ],
+        "reviewers": [
+          "independent blind visual reviewer, Throne shorter satin reflections 1",
+          "independent blind visual reviewer, Throne shorter satin reflections 2",
+          "independent blind visual reviewer, Throne shorter satin reflections 3"
+        ],
+        "comparisons": [
+          {
+            "candidate": "throne-cape-interrupted-satin-board.png",
+            "reviewed": 3,
+            "wins": 2,
+            "ties": 0,
+            "losses": 1,
+            "style": {
+              "minimum": 83,
+              "median": 88,
+              "maximum": 89
+            },
+            "pairedStyleDifference": {
+              "minimum": -6,
+              "median": 1,
+              "maximum": 3
+            },
+            "quality": {
+              "minimum": 89,
+              "median": 92,
+              "maximum": 93
+            },
+            "type": {
+              "minimum": 94,
+              "median": 95,
+              "maximum": 96
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, Throne shorter satin reflections 1",
+                "anchorStyle": 89,
+                "style": 83,
+                "quality": 89,
+                "type": 94
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Throne shorter satin reflections 2",
+                "anchorStyle": 88,
+                "style": 89,
+                "quality": 92,
+                "type": 96
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Throne shorter satin reflections 3",
+                "anchorStyle": 85,
+                "style": 88,
+                "quality": 93,
+                "type": 95
+              }
+            ]
+          },
+          {
+            "candidate": "throne-cape-interrupted-satin-words.png",
+            "reviewed": 3,
+            "wins": 0,
+            "ties": 0,
+            "losses": 3,
+            "style": {
+              "minimum": 79,
+              "median": 82,
+              "maximum": 82
+            },
+            "pairedStyleDifference": {
+              "minimum": -10,
+              "median": -6,
+              "maximum": -3
+            },
+            "quality": {
+              "minimum": 86,
+              "median": 87,
+              "maximum": 89
+            },
+            "type": {
+              "minimum": 93,
+              "median": 94,
+              "maximum": 95
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, Throne shorter satin reflections 1",
+                "anchorStyle": 89,
+                "style": 79,
+                "quality": 86,
+                "type": 93
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Throne shorter satin reflections 2",
+                "anchorStyle": 88,
+                "style": 82,
+                "quality": 87,
+                "type": 95
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Throne shorter satin reflections 3",
+                "anchorStyle": 85,
+                "style": 82,
+                "quality": 89,
+                "type": 94
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "selectionChanges": []
+}

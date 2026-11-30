@@ -1459,6 +1459,16 @@ A smaller edit started from the selected cover itself and put a short blue break
 
 Each group rotated every candidate through every letter position. The shortlist remains at 83.4 for recorded style, with zero at 100. The ledger contains 915 renders and 2,180 blind rechecks. [Drafts, exact prompts, rotated reviews, and measurements](epee-narrow-refit-and-steel-light-study.json)
 
+## Testing Action's skirt planes and Throne's shorter satin reflections
+
+Both studies compared identical written edits with and without a two-tile reference crop board. Three independent reviewers each saw the selected cover and both new renders. The three packs rotated each candidate through A, B and C.
+
+The crop-guided Action skirt scored 86, 89 and 87 for style, against 89, 86 and 85 for the selected cover. Two reviewers preferred the cyan lining and the separation between cloth faces. The third saw a broad, diffuse surface with less fold definition. The new finish scores were 89, 92 and 92. The words-only skirt scored 83, 83 and 82 for style, with finish at 89 in all three reviews. Its saturated blue and detached violet marks weakened the satin effect. The crop-guided version changed 1.96% of sampled pixels outside the planned skirt window. Keeping the existing fold and changing only the lining would isolate the improvement the reviewers saw.
+
+The crop-guided Throne cape scored 83, 89 and 88 for style, against 89, 88 and 85 for the selected cover. The two higher reviews preferred the shorter reflections and the third found the fold fan too soft. Finish scored 89, 92 and 93. The words-only edit scored 79, 82 and 82 for style and lost more of the directional fold structure. The crop-guided version changed 1.10% of sampled pixels outside the planned cape windows. In the left shoulder crop, mean luminance fell from 0.281 to 0.262, away from the reference's 0.295. Shortening a single highlight while preserving its underlying fold and midtone would isolate the remaining correction.
+
+All four renders stayed within 0.13% of the source aspect ratio. Both crop-guided edits won two out of three matched style comparisons and received a finish score of 89 in the remaining review. The ten selected covers still average 83.4 for style, with zero at 100. The ledger holds 919 renders and 2,194 blind rechecks. [Exact prompts, crops, rotated reviews and measurements](action-skirt-and-throne-satin-study.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

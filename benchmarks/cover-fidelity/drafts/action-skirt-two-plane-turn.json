@@ -1,0 +1,46 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Clarify the two overlapping skirt folds on the original Action cover and restore the blue and violet differences between them.",
+  "focal": "Below the jacket, two angular folds follow the movement of the belt in clearly separated dark blue and petrol-blue planes.",
+  "decisions": {
+    "moment": "Retain the original adult character's sweeping turn, smile and outstretched palm.",
+    "values": "Give the top plane a narrow navy cavity against the belt and give the broad lower plane a visibly lighter opaque blue body.",
+    "light": "Use one smooth blend for the blue body and a shorter muted violet reflection broken away from the edge, with firm contact shadows.",
+    "space": "Retain the exterior cut, rim, returning boot, chain, and the white paper to the left.",
+    "color": "Use navy, medium desaturated petrol blue, a smaller cool cyan turn, a short dusty orchid mark, and muted blue ivory on the existing turned lining.",
+    "material": "Give the fabric a few deliberate angular transitions and local light rolls carried by the cloth planes.",
+    "finish": "Keep the existing cover sharp, including all colors and printing outside the skirt."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/action-matched-material-details-with-board.png",
+      "use": "Edit this generated cover in place. Retain the original design and all areas outside the planned edit."
+    },
+    {
+      "id": "paint",
+      "role": "finish",
+      "file": "../reference-inputs/action-skirt-two-plane-turn-board.png",
+      "use": "Study the proportions and edges of the broad opaque blue face, the narrow navy contact shadow and the short displaced violet cast. The source crop comes from a different illustration. Keep the first image's clothing design and silhouette."
+    }
+  ],
+  "change": [
+    "Repaint only the blue pleated skirt below the red belt and above the cropped boot. Use the large dark upper pleat as a narrow wedge, clearly separated from a lighter blue plane below it. Inside the lighter plane make a broad blue value step that bends once toward the right and dissolves into a cool slate-blue roll. Add two short distinct orchid marks within the middle blue, with the shorter one near the bound red edge and a clear area of plain blue between them. Bring the existing folded-under lining on the left up a little toward muted blue ivory. The shadow immediately under the overlapping pleat stays tight, indigo, and tapered. Preserve all existing corners and the irregular edge; wrap the paint around the shape already drawn."
+  ],
+  "preserve": [
+    "Return the entire exact 477:824 portrait. Preserve the existing cut and hem endpoints, boot, belt and red binding, position of the character and crop, full chain route, face, jacket, titles, credits, badge, and imprint."
+  ],
+  "exclude": [
+    "continuous purple stripe",
+    "new seams",
+    "added panels",
+    "flat solid cyan",
+    "comb-like pleats",
+    "changed print"
+  ]
+}
