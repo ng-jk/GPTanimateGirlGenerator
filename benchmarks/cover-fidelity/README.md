@@ -939,6 +939,12 @@ Both edits used the same paint instructions and two source crops. One kept the c
 
 The paint-only edit scored 82 and 80 for style against 79 and 81 for the starting cover. The rounded armrest and return scored 79 and 83, with finish scores of 89 and 92. Both reviewers recognized the added return and called for broken highlights and more distinct finger shadows. Neither edit entered the shortlist. The ten-cover average remains 81.7, with zero of ten at 100. The ledger holds 745 complete covers and 1,320 blind rechecks. [Blind comparisons](duet-chair-return-paired.json) · [Selected reviews](reviews.json)
 
+## Testing Duet's finger shadows and broken reflections
+
+Three edits used the rounded armrest as their drawing target and kept the same detail board. One asked for tapered shadows below the fingertips, one asked for broken cream and pink reflections, and one combined both changes. Each new image appeared in two blind packets with the existing shortlist cover. [Prompts and crop recipe](duet-chair-shadow-shape-experiments.json) · [Blind comparisons](duet-chair-shadow-shape-paired.json)
+
+The shadow edit scored 75 and 79 for style, the reflection edit 79 and 77, and the combined edit 78 twice. The existing shortlist cover scored 68 or 69 in the same packets. Each new edit scored 89 and 90 for finish, below the requirement of 90 in both reviews. Reviewers noted that the long, pointed fingertips differed from the reference's rounder hand drawing. The combined edit changed 1.22% of sampled pixels outside the planned window, the smallest change of the three. The shortlist remained at 81.7 with zero of ten at 100. This brought the ledger to 748 covers and 1,326 blind rechecks. [Frame and paint measurements](duet-chair-shadow-shape-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

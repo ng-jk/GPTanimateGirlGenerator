@@ -34288,6 +34288,144 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Carry the chair back’s broken highlight shapes onto the armrest and add four tapered shadows directly beneath the fingers."
+    },
+    {
+      "candidate": "duet-chair-shadow-shape-shadows.png",
+      "sha256": "08544a6b606ba9fa3fd05d9df670bbdc267a724d59c31cb5297109f12ec0e1ad",
+      "origin": "generated-retouch",
+      "variant": "Duet chair surface, shadows",
+      "references": [
+        "ref-18"
+      ],
+      "reviewer": "independent blind visual reviewer, chair finish a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 15,
+          "evidence": "The oversized masthead and two overlapping figures follow the source hierarchy, while the foreground thigh fills more of the lower-left corner and the credits sit beside a larger white wedge."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "A broad pale-pink reflection runs through muted amber on the chair, while the foreground skin has a warmer salmon cast than the source."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "The hanging fingers are longer and more pointed, with thinner nail contours and brighter white knuckle strokes than the source."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "The armrest uses a smooth continuous highlight band where the source breaks the gold into crooked painted streaks and dark reflected finger shapes."
+        },
+        "typography": {
+          "score": 16,
+          "evidence": "The source and candidate both stack Japanese credits low on the right, with a thin white outline around A's lettering in place of the source's diffuse halo."
+        }
+      },
+      "quality": {
+        "score": 89,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Shorten and round the hanging fingertips and give the nails firmer ink contours to bring the hand closer to the source drawing."
+    },
+    {
+      "candidate": "duet-chair-shadow-shape-both.png",
+      "sha256": "d670ecebc5167479740ea30eae63f696f6059ce3098d506eebeaf5e7a5aff158",
+      "origin": "generated-retouch",
+      "variant": "Duet chair surface, both",
+      "references": [
+        "ref-18"
+      ],
+      "reviewer": "independent blind visual reviewer, chair finish a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 15,
+          "evidence": "The stacked silhouettes and the white interval between the faces track the source, while the standing figure enters farther left and the reclined pose reads as a broader diagonal across the bottom."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The armrest pairs dark mauve-brown with warm yellow and pale pink as the source does, while the dominant creamy highlight is broader and the skin remains warmer."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "The hand has longer, more uniformly narrow fingers with pointed tips, while the source varies their widths and outlines the rounded tips more heavily."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "The angular cream and pink marks in the gold sit close to the source's broad painted reflections, though C simplifies the chair into fewer and larger planes."
+        },
+        "typography": {
+          "score": 16,
+          "evidence": "The masthead and bottom imprint carry the source's visual weight, while the credit names have crisp white contours and diamond dividers in place of the source's soft glow and plain rules."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Give the hanging fingers varied widths and rounded tips, and replace some white knuckle slashes with simple ink accents."
+    },
+    {
+      "candidate": "duet-chair-shadow-shape-highlights.png",
+      "sha256": "8eba4980caaa0e1acb05608925f7b11c7e9790522500141d617b9c0d16c9cf60",
+      "origin": "generated-retouch",
+      "variant": "Duet chair surface, highlights",
+      "references": [
+        "ref-18"
+      ],
+      "reviewer": "independent blind visual reviewer, chair finish b",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 15,
+          "evidence": "The lower-right support frames the imprint and restores a second chair plane. The open white triangle between the supports is larger than the reference’s blue-gray recess."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Warm yellow and pink run through the chair arm beside a broad plum-brown shadow, close to the reference’s color balance. The shadow beneath the fingertips spreads into a softer oval."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "The wrist and finger contours are finely drawn, with pointed tips and brighter, more segmented knuckle highlights than the reference’s rounder hand."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "The irregular upper highlight and pink lower reflection give the arm a painted sheen. The cast shadows merge into the brown midtone where the reference separates them into discrete finger shapes."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The oversized serif masthead and lower-right credits follow the reference’s placement. The Japanese names have a narrow, crisp keyline in place of the reference’s broad white glow."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Round and slightly shorten the fingertips, and simplify the knuckle and nail rendering to match the reference’s hand drawing."
     }
   ],
   "crossChecks": [
@@ -51020,6 +51158,72 @@
         "type": 97
       },
       "note": "Replace the continuous orange rim with a few broader, broken pink-white reflections separated by deep brown-violet shadow."
+    },
+    {
+      "candidate": "duet-masthead-bleed-words.png",
+      "reference": "ref-18",
+      "group": "chair-finish-a",
+      "scores": {
+        "style": 68,
+        "quality": 87,
+        "type": 97
+      },
+      "note": "Replace the narrow rim lights and parallel glints with a few broad, uneven yellow and pink strokes against muted brown shadow."
+    },
+    {
+      "candidate": "duet-masthead-bleed-words.png",
+      "reference": "ref-18",
+      "group": "chair-finish-b",
+      "scores": {
+        "style": 69,
+        "quality": 87,
+        "type": 96
+      },
+      "note": "Replace the parallel edge glints with broad gold and plum paint bands, and give each fingertip a distinct cast shadow on the chair arm."
+    },
+    {
+      "candidate": "duet-chair-shadow-shape-both.png",
+      "reference": "ref-18",
+      "group": "chair-finish-b",
+      "scores": {
+        "style": 78,
+        "quality": 89,
+        "type": 97
+      },
+      "note": "Shorten and round the resting fingertips, simplify the nail marks, and group the knuckle highlights into broader painted planes."
+    },
+    {
+      "candidate": "duet-masthead-bleed-words.png",
+      "reference": "ref-18",
+      "group": "chair-finish-c",
+      "scores": {
+        "style": 68,
+        "quality": 87,
+        "type": 96
+      },
+      "note": "Repaint the chair arm with broad brown and yellow planes, one irregular pink-white reflection, and visible finger shadows."
+    },
+    {
+      "candidate": "duet-chair-shadow-shape-highlights.png",
+      "reference": "ref-18",
+      "group": "chair-finish-c",
+      "scores": {
+        "style": 77,
+        "quality": 89,
+        "type": 97
+      },
+      "note": "Shorten and round the hanging fingers, then merge the small knuckle highlights into a single pale plane."
+    },
+    {
+      "candidate": "duet-chair-shadow-shape-shadows.png",
+      "reference": "ref-18",
+      "group": "chair-finish-c",
+      "scores": {
+        "style": 79,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Round and slightly shorten the hanging fingers, and replace the thin white knuckle streaks with broad pale-pink planes."
     }
   ]
 }

@@ -1,0 +1,827 @@
+{
+  "reference": "ref-18",
+  "sourceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+  "anchor": "duet-masthead-bleed-words.png",
+  "anchorSha256": "f339be66a825f9ecc0fab3a0e6492d7508776f6cdf9f469e3248d3d2388c1b32",
+  "anchorFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1648
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.0607,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "target": "duet-chair-return-chair-return.png",
+  "targetSha256": "ffc39057e3a72b588d8a4f1090dd3ab7812e4a5ef70e561398b25ac11031c674",
+  "sampling": "regions/duet-chair-shadow-shape.json",
+  "anchorPaint": [
+    {
+      "label": "Fingertips and cast shadows",
+      "metrics": {
+        "p50": {
+          "render": 0.6471,
+          "source": 0.5569
+        },
+        "p90": {
+          "render": 0.9098,
+          "source": 0.9137
+        },
+        "meanLuma": {
+          "render": 0.5808,
+          "source": 0.5484
+        },
+        "brightShare": {
+          "render": 0.3944,
+          "source": 0.3414
+        },
+        "nearWhiteShare": {
+          "render": 0.0633,
+          "source": 0.0479
+        },
+        "meanSaturation": {
+          "render": 0.4167,
+          "source": 0.3939
+        },
+        "meanBlueMinusRed": {
+          "render": -0.2519,
+          "source": -0.2189
+        },
+        "strongEdgeShare": {
+          "render": 0.0239,
+          "source": 0.0136
+        },
+        "quietEdgeShare": {
+          "render": 0.8888,
+          "source": 0.9027
+        }
+      }
+    },
+    {
+      "label": "Gold face under fingertips",
+      "metrics": {
+        "p50": {
+          "render": 0.5569,
+          "source": 0.4431
+        },
+        "p90": {
+          "render": 0.9765,
+          "source": 0.9294
+        },
+        "meanLuma": {
+          "render": 0.5412,
+          "source": 0.4878
+        },
+        "brightShare": {
+          "render": 0.2976,
+          "source": 0.2819
+        },
+        "nearWhiteShare": {
+          "render": 0.1064,
+          "source": 0.0709
+        },
+        "meanSaturation": {
+          "render": 0.4521,
+          "source": 0.3879
+        },
+        "meanBlueMinusRed": {
+          "render": -0.2813,
+          "source": -0.1867
+        },
+        "strongEdgeShare": {
+          "render": 0.058,
+          "source": 0.0353
+        },
+        "quietEdgeShare": {
+          "render": 0.8195,
+          "source": 0.8515
+        }
+      }
+    },
+    {
+      "label": "Lower terminal, return and imprint",
+      "metrics": {
+        "p50": {
+          "render": 0.702,
+          "source": 0.4784
+        },
+        "p90": {
+          "render": 0.9961,
+          "source": 0.9843
+        },
+        "meanLuma": {
+          "render": 0.6726,
+          "source": 0.5263
+        },
+        "brightShare": {
+          "render": 0.4634,
+          "source": 0.3366
+        },
+        "nearWhiteShare": {
+          "render": 0.392,
+          "source": 0.1582
+        },
+        "meanSaturation": {
+          "render": 0.3567,
+          "source": 0.3215
+        },
+        "meanBlueMinusRed": {
+          "render": -0.2409,
+          "source": -0.1616
+        },
+        "strongEdgeShare": {
+          "render": 0.0729,
+          "source": 0.0613
+        },
+        "quietEdgeShare": {
+          "render": 0.8329,
+          "source": 0.7881
+        }
+      }
+    }
+  ],
+  "targetPaint": [
+    {
+      "label": "Fingertips and cast shadows",
+      "metrics": {
+        "p50": {
+          "render": 0.6235,
+          "source": 0.5569
+        },
+        "p90": {
+          "render": 0.9098,
+          "source": 0.9137
+        },
+        "meanLuma": {
+          "render": 0.5745,
+          "source": 0.5484
+        },
+        "brightShare": {
+          "render": 0.4206,
+          "source": 0.3414
+        },
+        "nearWhiteShare": {
+          "render": 0.0618,
+          "source": 0.0479
+        },
+        "meanSaturation": {
+          "render": 0.361,
+          "source": 0.3939
+        },
+        "meanBlueMinusRed": {
+          "render": -0.1981,
+          "source": -0.2189
+        },
+        "strongEdgeShare": {
+          "render": 0.0222,
+          "source": 0.0136
+        },
+        "quietEdgeShare": {
+          "render": 0.9004,
+          "source": 0.9027
+        }
+      }
+    },
+    {
+      "label": "Gold face under fingertips",
+      "metrics": {
+        "p50": {
+          "render": 0.4902,
+          "source": 0.4431
+        },
+        "p90": {
+          "render": 0.9137,
+          "source": 0.9294
+        },
+        "meanLuma": {
+          "render": 0.5294,
+          "source": 0.4878
+        },
+        "brightShare": {
+          "render": 0.3078,
+          "source": 0.2819
+        },
+        "nearWhiteShare": {
+          "render": 0.0816,
+          "source": 0.0709
+        },
+        "meanSaturation": {
+          "render": 0.4088,
+          "source": 0.3879
+        },
+        "meanBlueMinusRed": {
+          "render": -0.2334,
+          "source": -0.1867
+        },
+        "strongEdgeShare": {
+          "render": 0.0509,
+          "source": 0.0353
+        },
+        "quietEdgeShare": {
+          "render": 0.8463,
+          "source": 0.8515
+        }
+      }
+    },
+    {
+      "label": "Lower terminal, return and imprint",
+      "metrics": {
+        "p50": {
+          "render": 0.6039,
+          "source": 0.4784
+        },
+        "p90": {
+          "render": 0.9961,
+          "source": 0.9843
+        },
+        "meanLuma": {
+          "render": 0.6063,
+          "source": 0.5263
+        },
+        "brightShare": {
+          "render": 0.3672,
+          "source": 0.3366
+        },
+        "nearWhiteShare": {
+          "render": 0.3031,
+          "source": 0.1582
+        },
+        "meanSaturation": {
+          "render": 0.36,
+          "source": 0.3215
+        },
+        "meanBlueMinusRed": {
+          "render": -0.2146,
+          "source": -0.1616
+        },
+        "strongEdgeShare": {
+          "render": 0.0689,
+          "source": 0.0613
+        },
+        "quietEdgeShare": {
+          "render": 0.8487,
+          "source": 0.7881
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "duet-chair-shadow-shape-shadows.png",
+      "condition": "shadows",
+      "sha256": "08544a6b606ba9fa3fd05d9df670bbdc267a724d59c31cb5297109f12ec0e1ad",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Fingertips and cast shadows",
+          "metrics": {
+            "p50": {
+              "render": 0.6353,
+              "source": 0.5569
+            },
+            "p90": {
+              "render": 0.9098,
+              "source": 0.9137
+            },
+            "meanLuma": {
+              "render": 0.5832,
+              "source": 0.5484
+            },
+            "brightShare": {
+              "render": 0.4246,
+              "source": 0.3414
+            },
+            "nearWhiteShare": {
+              "render": 0.0621,
+              "source": 0.0479
+            },
+            "meanSaturation": {
+              "render": 0.3689,
+              "source": 0.3939
+            },
+            "meanBlueMinusRed": {
+              "render": -0.2074,
+              "source": -0.2189
+            },
+            "strongEdgeShare": {
+              "render": 0.0228,
+              "source": 0.0136
+            },
+            "quietEdgeShare": {
+              "render": 0.8979,
+              "source": 0.9027
+            }
+          }
+        },
+        {
+          "label": "Gold face under fingertips",
+          "metrics": {
+            "p50": {
+              "render": 0.5529,
+              "source": 0.4431
+            },
+            "p90": {
+              "render": 0.9216,
+              "source": 0.9294
+            },
+            "meanLuma": {
+              "render": 0.5429,
+              "source": 0.4878
+            },
+            "brightShare": {
+              "render": 0.3201,
+              "source": 0.2819
+            },
+            "nearWhiteShare": {
+              "render": 0.0822,
+              "source": 0.0709
+            },
+            "meanSaturation": {
+              "render": 0.422,
+              "source": 0.3879
+            },
+            "meanBlueMinusRed": {
+              "render": -0.2487,
+              "source": -0.1867
+            },
+            "strongEdgeShare": {
+              "render": 0.052,
+              "source": 0.0353
+            },
+            "quietEdgeShare": {
+              "render": 0.8452,
+              "source": 0.8515
+            }
+          }
+        },
+        {
+          "label": "Lower terminal, return and imprint",
+          "metrics": {
+            "p50": {
+              "render": 0.6235,
+              "source": 0.4784
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 0.9843
+            },
+            "meanLuma": {
+              "render": 0.6229,
+              "source": 0.5263
+            },
+            "brightShare": {
+              "render": 0.4036,
+              "source": 0.3366
+            },
+            "nearWhiteShare": {
+              "render": 0.3043,
+              "source": 0.1582
+            },
+            "meanSaturation": {
+              "render": 0.365,
+              "source": 0.3215
+            },
+            "meanBlueMinusRed": {
+              "render": -0.2237,
+              "source": -0.1616
+            },
+            "strongEdgeShare": {
+              "render": 0.0694,
+              "source": 0.0613
+            },
+            "quietEdgeShare": {
+              "render": 0.8459,
+              "source": 0.7881
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.462,
+          0.539,
+          0.538,
+          0.461
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 59200,
+          "meanChannelDelta": 0.0308,
+          "changedShare": 0.1338
+        },
+        "protected": {
+          "pixels": 177600,
+          "meanChannelDelta": 0.0125,
+          "changedShare": 0.0189
+        }
+      }
+    },
+    {
+      "candidate": "duet-chair-shadow-shape-highlights.png",
+      "condition": "highlights",
+      "sha256": "8eba4980caaa0e1acb05608925f7b11c7e9790522500141d617b9c0d16c9cf60",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Fingertips and cast shadows",
+          "metrics": {
+            "p50": {
+              "render": 0.6314,
+              "source": 0.5569
+            },
+            "p90": {
+              "render": 0.9098,
+              "source": 0.9137
+            },
+            "meanLuma": {
+              "render": 0.5728,
+              "source": 0.5484
+            },
+            "brightShare": {
+              "render": 0.4176,
+              "source": 0.3414
+            },
+            "nearWhiteShare": {
+              "render": 0.0629,
+              "source": 0.0479
+            },
+            "meanSaturation": {
+              "render": 0.3621,
+              "source": 0.3939
+            },
+            "meanBlueMinusRed": {
+              "render": -0.1953,
+              "source": -0.2189
+            },
+            "strongEdgeShare": {
+              "render": 0.0227,
+              "source": 0.0136
+            },
+            "quietEdgeShare": {
+              "render": 0.8973,
+              "source": 0.9027
+            }
+          }
+        },
+        {
+          "label": "Gold face under fingertips",
+          "metrics": {
+            "p50": {
+              "render": 0.4745,
+              "source": 0.4431
+            },
+            "p90": {
+              "render": 0.9451,
+              "source": 0.9294
+            },
+            "meanLuma": {
+              "render": 0.5243,
+              "source": 0.4878
+            },
+            "brightShare": {
+              "render": 0.3179,
+              "source": 0.2819
+            },
+            "nearWhiteShare": {
+              "render": 0.0819,
+              "source": 0.0709
+            },
+            "meanSaturation": {
+              "render": 0.4031,
+              "source": 0.3879
+            },
+            "meanBlueMinusRed": {
+              "render": -0.2214,
+              "source": -0.1867
+            },
+            "strongEdgeShare": {
+              "render": 0.0507,
+              "source": 0.0353
+            },
+            "quietEdgeShare": {
+              "render": 0.838,
+              "source": 0.8515
+            }
+          }
+        },
+        {
+          "label": "Lower terminal, return and imprint",
+          "metrics": {
+            "p50": {
+              "render": 0.5922,
+              "source": 0.4784
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 0.9843
+            },
+            "meanLuma": {
+              "render": 0.6053,
+              "source": 0.5263
+            },
+            "brightShare": {
+              "render": 0.412,
+              "source": 0.3366
+            },
+            "nearWhiteShare": {
+              "render": 0.3041,
+              "source": 0.1582
+            },
+            "meanSaturation": {
+              "render": 0.3509,
+              "source": 0.3215
+            },
+            "meanBlueMinusRed": {
+              "render": -0.2012,
+              "source": -0.1616
+            },
+            "strongEdgeShare": {
+              "render": 0.0682,
+              "source": 0.0613
+            },
+            "quietEdgeShare": {
+              "render": 0.8435,
+              "source": 0.7881
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.462,
+          0.539,
+          0.538,
+          0.461
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 59200,
+          "meanChannelDelta": 0.0359,
+          "changedShare": 0.1859
+        },
+        "protected": {
+          "pixels": 177600,
+          "meanChannelDelta": 0.0128,
+          "changedShare": 0.0232
+        }
+      }
+    },
+    {
+      "candidate": "duet-chair-shadow-shape-both.png",
+      "condition": "both",
+      "sha256": "d670ecebc5167479740ea30eae63f696f6059ce3098d506eebeaf5e7a5aff158",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Fingertips and cast shadows",
+          "metrics": {
+            "p50": {
+              "render": 0.6471,
+              "source": 0.5569
+            },
+            "p90": {
+              "render": 0.902,
+              "source": 0.9137
+            },
+            "meanLuma": {
+              "render": 0.5816,
+              "source": 0.5484
+            },
+            "brightShare": {
+              "render": 0.4329,
+              "source": 0.3414
+            },
+            "nearWhiteShare": {
+              "render": 0.0571,
+              "source": 0.0479
+            },
+            "meanSaturation": {
+              "render": 0.3699,
+              "source": 0.3939
+            },
+            "meanBlueMinusRed": {
+              "render": -0.2026,
+              "source": -0.2189
+            },
+            "strongEdgeShare": {
+              "render": 0.0225,
+              "source": 0.0136
+            },
+            "quietEdgeShare": {
+              "render": 0.8921,
+              "source": 0.9027
+            }
+          }
+        },
+        {
+          "label": "Gold face under fingertips",
+          "metrics": {
+            "p50": {
+              "render": 0.4863,
+              "source": 0.4431
+            },
+            "p90": {
+              "render": 0.9294,
+              "source": 0.9294
+            },
+            "meanLuma": {
+              "render": 0.5151,
+              "source": 0.4878
+            },
+            "brightShare": {
+              "render": 0.2911,
+              "source": 0.2819
+            },
+            "nearWhiteShare": {
+              "render": 0.0809,
+              "source": 0.0709
+            },
+            "meanSaturation": {
+              "render": 0.4144,
+              "source": 0.3879
+            },
+            "meanBlueMinusRed": {
+              "render": -0.2215,
+              "source": -0.1867
+            },
+            "strongEdgeShare": {
+              "render": 0.0518,
+              "source": 0.0353
+            },
+            "quietEdgeShare": {
+              "render": 0.8363,
+              "source": 0.8515
+            }
+          }
+        },
+        {
+          "label": "Lower terminal, return and imprint",
+          "metrics": {
+            "p50": {
+              "render": 0.6353,
+              "source": 0.4784
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 0.9843
+            },
+            "meanLuma": {
+              "render": 0.6215,
+              "source": 0.5263
+            },
+            "brightShare": {
+              "render": 0.4067,
+              "source": 0.3366
+            },
+            "nearWhiteShare": {
+              "render": 0.3081,
+              "source": 0.1582
+            },
+            "meanSaturation": {
+              "render": 0.3504,
+              "source": 0.3215
+            },
+            "meanBlueMinusRed": {
+              "render": -0.2088,
+              "source": -0.1616
+            },
+            "strongEdgeShare": {
+              "render": 0.0698,
+              "source": 0.0613
+            },
+            "quietEdgeShare": {
+              "render": 0.8402,
+              "source": 0.7881
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.462,
+          0.539,
+          0.538,
+          0.461
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 59200,
+          "meanChannelDelta": 0.0465,
+          "changedShare": 0.231
+        },
+        "protected": {
+          "pixels": 177600,
+          "meanChannelDelta": 0.0103,
+          "changedShare": 0.0122
+        }
+      }
+    }
+  ]
+}
