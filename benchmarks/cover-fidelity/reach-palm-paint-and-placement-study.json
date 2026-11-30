@@ -1,0 +1,2765 @@
+{
+  "reference": "ref-13",
+  "sourceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+  "anchor": "reach-teal-sash-midtones.png",
+  "anchorSha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+  "matrix": "drafts/reach-palm-ink-and-brass-planes-matrix.json",
+  "regions": [
+    {
+      "label": "Palm contour and paint",
+      "reference": [
+        0,
+        0.466,
+        0.462,
+        0.373
+      ],
+      "candidate": [
+        0,
+        0.49,
+        0.452,
+        0.383
+      ]
+    },
+    {
+      "label": "Palmar contrast and brass cuff",
+      "reference": [
+        0,
+        0.558,
+        0.407,
+        0.179
+      ],
+      "candidate": [
+        0,
+        0.591,
+        0.395,
+        0.192
+      ]
+    },
+    {
+      "label": "Finger roots and compact reflection",
+      "reference": [
+        0.033,
+        0.497,
+        0.327,
+        0.187
+      ],
+      "candidate": [
+        0.019,
+        0.517,
+        0.341,
+        0.202
+      ]
+    },
+    {
+      "label": "Lower hand, chain and page opening",
+      "reference": [
+        0,
+        0.665,
+        0.486,
+        0.333
+      ],
+      "candidate": [
+        0,
+        0.662,
+        0.486,
+        0.337
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "candidate": "reach-palm-ink-and-brass-planes-palm.png",
+      "sha256": "b3ab1dc2d198b25b9aaf949d0efd2a11449c7dc2510b1dbcf3aef7a168150957",
+      "target": "reach-paper-wedge-chain-return.png",
+      "targetSha256": "c80cbb24cfe5167c66b8cf1e84a61f9738530090341be0bb885ca31f5ab455a5",
+      "origin": "generated-retouch",
+      "draft": "drafts/reach-palm-ink-and-brass-planes.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRefine the ink and shaded planes of the original foreshortened hand while preserving the cleaner lower-left page layout.\n\nChange only these elements:\n- On the near forward hand only, keep the exact existing anatomy, silhouette, each fingertip, wrist, thumb, and nail. Thin the heavy black contour on the lit upper tips and along the side facing the white, leaving one short dark ink junction where each finger overlaps another. Replace the long smooth gradient across the palm with three joined paint planes: light peach-ivory on the top two finger pads, a muted warm pink half-tone on the large middle surface beneath the fingertips, and a short darker mauve edge below the lower finger joints. Use one compact pale reflection along the thumb-side palm turn and one short blue-lilac bounce near the underside. Let each pale shape have a firm boundary at the turn and soften only on the far side. Retain the original nails; keep their almond contours and reduce the fine bright pink outline to a short warm-gray edge. Keep the relaxed reach and precise overlap with the brass cuff. Leave everything beyond this near hand intact.\n\nPreserve these elements:\n- Return the whole 477:824 cover, with the original head, gaze, proportions, both hand poses, clothes, cuff shape, chain course, sash, skirt angle, lower white opening, lettering, number and page trim. Keep all line and paint outside the changed materials.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this full original cover, preserving the complete pose and page. Work only on the near foreground hand and materials named in the edit.\nImage 2 (finish): Read the matte rose hand planes, curved paths and thickness changes of the ink, and broad amber facets among the existing highlights. Use those paint relationships in the original geometry of Image 1.\n\nKeep the image free of moved or extra fingers, glossy hand highlights, new jewelry or text, redrawn face, removed lower chain, new border.",
+      "attachments": [
+        "reach-paper-wedge-chain-return.png",
+        "reach-palm-ink-and-brass-planes-finish.png"
+      ],
+      "changes": {
+        "added": [],
+        "removed": [],
+        "replaced": []
+      },
+      "referenceCrop": {
+        "file": "reach-palm-ink-and-brass-planes-finish.png",
+        "region": [
+          0,
+          0.462,
+          0.462,
+          0.384
+        ],
+        "sha256": "ccd77d237ecb5888ffd0953f86c96743a3f45537010a2ebf10cd6bc243a5c13d"
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "editRegions": [
+        [
+          0,
+          0.49,
+          0.452,
+          0.383
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 41328,
+          "meanChannelDelta": 0.0418,
+          "changedShare": 0.1867
+        },
+        "protected": {
+          "pixels": 195472,
+          "meanChannelDelta": 0.0113,
+          "changedShare": 0.0127
+        }
+      },
+      "paint": [
+        {
+          "label": "Palm contour and paint",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6393,
+              "min": 0.6467,
+              "max": 0.6467,
+              "median": 0.6467,
+              "delta": -0.0074,
+              "outside": -0.0074
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.18,
+              "min": -0.1496,
+              "max": -0.1496,
+              "median": -0.1496,
+              "delta": -0.0304,
+              "outside": -0.0304
+            },
+            "nearWhiteShare": {
+              "observed": 0.153,
+              "min": 0.1928,
+              "max": 0.1928,
+              "median": 0.1928,
+              "delta": -0.0398,
+              "outside": -0.0398
+            },
+            "strongEdgeShare": {
+              "observed": 0.0618,
+              "min": 0.0658,
+              "max": 0.0658,
+              "median": 0.0658,
+              "delta": -0.004,
+              "outside": -0.004
+            }
+          }
+        },
+        {
+          "label": "Palmar contrast and brass cuff",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6115,
+              "min": 0.5894,
+              "max": 0.5894,
+              "median": 0.5894,
+              "delta": 0.0221,
+              "outside": 0.0221
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.3559,
+              "min": -0.3125,
+              "max": -0.3125,
+              "median": -0.3125,
+              "delta": -0.0434,
+              "outside": -0.0434
+            },
+            "nearWhiteShare": {
+              "observed": 0.0475,
+              "min": 0.0777,
+              "max": 0.0777,
+              "median": 0.0777,
+              "delta": -0.0302,
+              "outside": -0.0302
+            },
+            "strongEdgeShare": {
+              "observed": 0.0362,
+              "min": 0.0258,
+              "max": 0.0258,
+              "median": 0.0258,
+              "delta": 0.0104,
+              "outside": 0.0104
+            }
+          }
+        },
+        {
+          "label": "Finger roots and compact reflection",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6674,
+              "min": 0.5853,
+              "max": 0.5853,
+              "median": 0.5853,
+              "delta": 0.0821,
+              "outside": 0.0821
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.2985,
+              "min": -0.3256,
+              "max": -0.3256,
+              "median": -0.3256,
+              "delta": 0.0271,
+              "outside": 0.0271
+            },
+            "nearWhiteShare": {
+              "observed": 0.0792,
+              "min": 0.0235,
+              "max": 0.0235,
+              "median": 0.0235,
+              "delta": 0.0557,
+              "outside": 0.0557
+            },
+            "strongEdgeShare": {
+              "observed": 0.0391,
+              "min": 0.0234,
+              "max": 0.0234,
+              "median": 0.0234,
+              "delta": 0.0157,
+              "outside": 0.0157
+            }
+          }
+        },
+        {
+          "label": "Lower hand, chain and page opening",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5607,
+              "min": 0.6398,
+              "max": 0.6398,
+              "median": 0.6398,
+              "delta": -0.0791,
+              "outside": -0.0791
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0533,
+              "min": -0.0036,
+              "max": -0.0036,
+              "median": -0.0036,
+              "delta": 0.0569,
+              "outside": 0.0569
+            },
+            "nearWhiteShare": {
+              "observed": 0.2186,
+              "min": 0.329,
+              "max": 0.329,
+              "median": 0.329,
+              "delta": -0.1104,
+              "outside": -0.1104
+            },
+            "strongEdgeShare": {
+              "observed": 0.0436,
+              "min": 0.0437,
+              "max": 0.0437,
+              "median": 0.0437,
+              "delta": -0.0001,
+              "outside": -0.0001
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "reach-palm-ink-and-brass-planes-palm-and-cuff.png",
+      "sha256": "d0d3acc479de663541decd7b2ed998aeb391e9e17dc5f79eaea2e414c492d517",
+      "target": "reach-paper-wedge-chain-return.png",
+      "targetSha256": "c80cbb24cfe5167c66b8cf1e84a61f9738530090341be0bb885ca31f5ab455a5",
+      "origin": "generated-retouch",
+      "draft": "drafts/reach-palm-ink-and-brass-planes.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRefine the ink and shaded planes of the original foreshortened hand while preserving the cleaner lower-left page layout.\n\nChange only these elements:\n- On the near forward hand only, keep the exact existing anatomy, silhouette, each fingertip, wrist, thumb, and nail. Thin the heavy black contour on the lit upper tips and along the side facing the white, leaving one short dark ink junction where each finger overlaps another. Replace the long smooth gradient across the palm with three joined paint planes: light peach-ivory on the top two finger pads, a muted warm pink half-tone on the large middle surface beneath the fingertips, and a short darker mauve edge below the lower finger joints. Use one compact pale reflection along the thumb-side palm turn and one short blue-lilac bounce near the underside. Let each pale shape have a firm boundary at the turn and soften only on the far side. Retain the original nails; keep their almond contours and reduce the fine bright pink outline to a short warm-gray edge. Keep the relaxed reach and precise overlap with the brass cuff.\n- On the existing near cuff face just under the fingers, hold the same orientation, overlap and silhouette. Replace the long near-white mirror streak with a medium amber-orange band, one short pale-yellow catch on its top lip, and a muted dark ochre underturn. Paint the broad horizontal gold face in two warm values, with a firm contact shadow along the finger overlap and a single small reflection at the rounded outer angle. Use large opaque paint rather than subdividing the gilt into many narrow sparkling facets. Leave all other metal and art unchanged.\n\nPreserve these elements:\n- Return the whole 477:824 cover, with the original head, gaze, proportions, both hand poses, clothes, cuff shape, chain course, sash, skirt angle, lower white opening, lettering, number and page trim. Keep all line and paint outside the changed materials.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this full original cover, preserving the complete pose and page. Work only on the near foreground hand and materials named in the edit.\nImage 2 (finish): Read the matte rose hand planes, curved paths and thickness changes of the ink, and broad amber facets among the existing highlights. Use those paint relationships in the original geometry of Image 1.\n\nKeep the image free of moved or extra fingers, glossy hand highlights, new jewelry or text, redrawn face, removed lower chain, new border.",
+      "attachments": [
+        "reach-paper-wedge-chain-return.png",
+        "reach-palm-ink-and-brass-planes-finish.png"
+      ],
+      "changes": {
+        "added": [],
+        "removed": [],
+        "replaced": [],
+        "instructions": {
+          "before": [
+            "On the near forward hand only, keep the exact existing anatomy, silhouette, each fingertip, wrist, thumb, and nail. Thin the heavy black contour on the lit upper tips and along the side facing the white, leaving one short dark ink junction where each finger overlaps another. Replace the long smooth gradient across the palm with three joined paint planes: light peach-ivory on the top two finger pads, a muted warm pink half-tone on the large middle surface beneath the fingertips, and a short darker mauve edge below the lower finger joints. Use one compact pale reflection along the thumb-side palm turn and one short blue-lilac bounce near the underside. Let each pale shape have a firm boundary at the turn and soften only on the far side. Retain the original nails; keep their almond contours and reduce the fine bright pink outline to a short warm-gray edge. Keep the relaxed reach and precise overlap with the brass cuff. Leave everything beyond this near hand intact."
+          ],
+          "after": [
+            "On the near forward hand only, keep the exact existing anatomy, silhouette, each fingertip, wrist, thumb, and nail. Thin the heavy black contour on the lit upper tips and along the side facing the white, leaving one short dark ink junction where each finger overlaps another. Replace the long smooth gradient across the palm with three joined paint planes: light peach-ivory on the top two finger pads, a muted warm pink half-tone on the large middle surface beneath the fingertips, and a short darker mauve edge below the lower finger joints. Use one compact pale reflection along the thumb-side palm turn and one short blue-lilac bounce near the underside. Let each pale shape have a firm boundary at the turn and soften only on the far side. Retain the original nails; keep their almond contours and reduce the fine bright pink outline to a short warm-gray edge. Keep the relaxed reach and precise overlap with the brass cuff.",
+            "On the existing near cuff face just under the fingers, hold the same orientation, overlap and silhouette. Replace the long near-white mirror streak with a medium amber-orange band, one short pale-yellow catch on its top lip, and a muted dark ochre underturn. Paint the broad horizontal gold face in two warm values, with a firm contact shadow along the finger overlap and a single small reflection at the rounded outer angle. Use large opaque paint rather than subdividing the gilt into many narrow sparkling facets. Leave all other metal and art unchanged."
+          ]
+        }
+      },
+      "referenceCrop": {
+        "file": "reach-palm-ink-and-brass-planes-finish.png",
+        "region": [
+          0,
+          0.462,
+          0.462,
+          0.384
+        ],
+        "sha256": "ccd77d237ecb5888ffd0953f86c96743a3f45537010a2ebf10cd6bc243a5c13d"
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "editRegions": [
+        [
+          0,
+          0.49,
+          0.452,
+          0.383
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 41328,
+          "meanChannelDelta": 0.0564,
+          "changedShare": 0.2501
+        },
+        "protected": {
+          "pixels": 195472,
+          "meanChannelDelta": 0.0115,
+          "changedShare": 0.0166
+        }
+      },
+      "paint": [
+        {
+          "label": "Palm contour and paint",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6198,
+              "min": 0.6467,
+              "max": 0.6467,
+              "median": 0.6467,
+              "delta": -0.0269,
+              "outside": -0.0269
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.191,
+              "min": -0.1496,
+              "max": -0.1496,
+              "median": -0.1496,
+              "delta": -0.0414,
+              "outside": -0.0414
+            },
+            "nearWhiteShare": {
+              "observed": 0.148,
+              "min": 0.1928,
+              "max": 0.1928,
+              "median": 0.1928,
+              "delta": -0.0448,
+              "outside": -0.0448
+            },
+            "strongEdgeShare": {
+              "observed": 0.0582,
+              "min": 0.0658,
+              "max": 0.0658,
+              "median": 0.0658,
+              "delta": -0.0076,
+              "outside": -0.0076
+            }
+          }
+        },
+        {
+          "label": "Palmar contrast and brass cuff",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5725,
+              "min": 0.5894,
+              "max": 0.5894,
+              "median": 0.5894,
+              "delta": -0.0169,
+              "outside": -0.0169
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.3802,
+              "min": -0.3125,
+              "max": -0.3125,
+              "median": -0.3125,
+              "delta": -0.0677,
+              "outside": -0.0677
+            },
+            "nearWhiteShare": {
+              "observed": 0.0435,
+              "min": 0.0777,
+              "max": 0.0777,
+              "median": 0.0777,
+              "delta": -0.0342,
+              "outside": -0.0342
+            },
+            "strongEdgeShare": {
+              "observed": 0.0301,
+              "min": 0.0258,
+              "max": 0.0258,
+              "median": 0.0258,
+              "delta": 0.0043,
+              "outside": 0.0043
+            }
+          }
+        },
+        {
+          "label": "Finger roots and compact reflection",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6461,
+              "min": 0.5853,
+              "max": 0.5853,
+              "median": 0.5853,
+              "delta": 0.0608,
+              "outside": 0.0608
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.32,
+              "min": -0.3256,
+              "max": -0.3256,
+              "median": -0.3256,
+              "delta": 0.0056,
+              "outside": 0.0056
+            },
+            "nearWhiteShare": {
+              "observed": 0.0737,
+              "min": 0.0235,
+              "max": 0.0235,
+              "median": 0.0235,
+              "delta": 0.0502,
+              "outside": 0.0502
+            },
+            "strongEdgeShare": {
+              "observed": 0.0337,
+              "min": 0.0234,
+              "max": 0.0234,
+              "median": 0.0234,
+              "delta": 0.0103,
+              "outside": 0.0103
+            }
+          }
+        },
+        {
+          "label": "Lower hand, chain and page opening",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5461,
+              "min": 0.6398,
+              "max": 0.6398,
+              "median": 0.6398,
+              "delta": -0.0937,
+              "outside": -0.0937
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0512,
+              "min": -0.0036,
+              "max": -0.0036,
+              "median": -0.0036,
+              "delta": 0.0548,
+              "outside": 0.0548
+            },
+            "nearWhiteShare": {
+              "observed": 0.2158,
+              "min": 0.329,
+              "max": 0.329,
+              "median": 0.329,
+              "delta": -0.1132,
+              "outside": -0.1132
+            },
+            "strongEdgeShare": {
+              "observed": 0.0411,
+              "min": 0.0437,
+              "max": 0.0437,
+              "median": 0.0437,
+              "delta": -0.0026,
+              "outside": -0.0026
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "reach-palm-crease-and-light.png",
+      "sha256": "8a9909b7d66618cd5a8fdf3b63b22f5d5d373a7df53521a502735965118ea4d5",
+      "target": "reach-palm-ink-and-brass-planes-palm.png",
+      "targetSha256": "b3ab1dc2d198b25b9aaf949d0efd2a11449c7dc2510b1dbcf3aef7a168150957",
+      "origin": "generated-retouch",
+      "draft": "drafts/reach-palm-crease-and-light.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nAdd a short palm reflection and two tapered finger-base creases to the painted foreground hand.\n\nChange only these elements:\n- In the large foreground palm only, just beneath the base of the uppermost two existing fingers and directly above the curved gold cuff, interrupt the existing broad rose half-tone with one short, uneven patch of pale peach-ivory. Follow the angle of the finger roots, with a firmer edge beside the raised finger and a short warm fade toward the cuff. Do not let this patch reach the cuff or either outline. Its brightest part is a small local oval, not a stripe. Add two fine, very short, separate dark-rose curves at the existing finger roots. Begin each at an actual overlap and let it taper and vanish into the palm before touching the new light patch. Keep the hand geometry, ink contour, the previous bright underside light, nails and gold exactly where they are. Let the rest of the painted hand stay the same.\n\nPreserve these elements:\n- Return the complete original 477:824 cover. Preserve the hands, face, gaze, apparel, cuffs, sash, silver chain, clean white paper, all typography, layout and trim. Edit only the tiny patch and two crease marks.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this complete generated page and keep its existing palm planes, fingers, cuff, horizontal chain and clean paper opening.\nImage 2 (finish): Read the short pale palm patch and two thin crease marks at the finger bases. Reuse the small scale and localized light in the pose of Image 1, keeping its own fingers, hand and cuff.\n\nKeep the image free of wide luminous stripes, thick new finger outlines, extra fingers, redrawn face, changed cuff or chain, new printing.",
+      "attachments": [
+        "reach-palm-ink-and-brass-planes-palm.png",
+        "reach-palm-crease-and-light-finish.png"
+      ],
+      "referenceCrop": {
+        "file": "reach-palm-crease-and-light-finish.png",
+        "region": [
+          0.033,
+          0.497,
+          0.327,
+          0.187
+        ],
+        "sha256": "dd12d4a2dd653ac23b941f31aa9e95cce0ec90f318cd231d0372aa6cf190f850"
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "editRegions": [
+        [
+          0.09,
+          0.609,
+          0.202,
+          0.101
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 5016,
+          "meanChannelDelta": 0.0578,
+          "changedShare": 0.3214
+        },
+        "protected": {
+          "pixels": 231784,
+          "meanChannelDelta": 0.0112,
+          "changedShare": 0.0092
+        }
+      },
+      "paint": [
+        {
+          "label": "Palm contour and paint",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6517,
+              "min": 0.6467,
+              "max": 0.6467,
+              "median": 0.6467,
+              "delta": 0.005,
+              "outside": 0.005
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.1793,
+              "min": -0.1496,
+              "max": -0.1496,
+              "median": -0.1496,
+              "delta": -0.0297,
+              "outside": -0.0297
+            },
+            "nearWhiteShare": {
+              "observed": 0.1524,
+              "min": 0.1928,
+              "max": 0.1928,
+              "median": 0.1928,
+              "delta": -0.0404,
+              "outside": -0.0404
+            },
+            "strongEdgeShare": {
+              "observed": 0.0623,
+              "min": 0.0658,
+              "max": 0.0658,
+              "median": 0.0658,
+              "delta": -0.0035,
+              "outside": -0.0035
+            }
+          }
+        },
+        {
+          "label": "Palmar contrast and brass cuff",
+          "features": {
+            "meanLuma": {
+              "observed": 0.636,
+              "min": 0.5894,
+              "max": 0.5894,
+              "median": 0.5894,
+              "delta": 0.0466,
+              "outside": 0.0466
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.3569,
+              "min": -0.3125,
+              "max": -0.3125,
+              "median": -0.3125,
+              "delta": -0.0444,
+              "outside": -0.0444
+            },
+            "nearWhiteShare": {
+              "observed": 0.0481,
+              "min": 0.0777,
+              "max": 0.0777,
+              "median": 0.0777,
+              "delta": -0.0296,
+              "outside": -0.0296
+            },
+            "strongEdgeShare": {
+              "observed": 0.0368,
+              "min": 0.0258,
+              "max": 0.0258,
+              "median": 0.0258,
+              "delta": 0.011,
+              "outside": 0.011
+            }
+          }
+        },
+        {
+          "label": "Finger roots and compact reflection",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6884,
+              "min": 0.5853,
+              "max": 0.5853,
+              "median": 0.5853,
+              "delta": 0.1031,
+              "outside": 0.1031
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.301,
+              "min": -0.3256,
+              "max": -0.3256,
+              "median": -0.3256,
+              "delta": 0.0246,
+              "outside": 0.0246
+            },
+            "nearWhiteShare": {
+              "observed": 0.0778,
+              "min": 0.0235,
+              "max": 0.0235,
+              "median": 0.0235,
+              "delta": 0.0543,
+              "outside": 0.0543
+            },
+            "strongEdgeShare": {
+              "observed": 0.0398,
+              "min": 0.0234,
+              "max": 0.0234,
+              "median": 0.0234,
+              "delta": 0.0164,
+              "outside": 0.0164
+            }
+          }
+        },
+        {
+          "label": "Lower hand, chain and page opening",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5699,
+              "min": 0.6398,
+              "max": 0.6398,
+              "median": 0.6398,
+              "delta": -0.0699,
+              "outside": -0.0699
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0617,
+              "min": -0.0036,
+              "max": -0.0036,
+              "median": -0.0036,
+              "delta": 0.0653,
+              "outside": 0.0653
+            },
+            "nearWhiteShare": {
+              "observed": 0.2184,
+              "min": 0.329,
+              "max": 0.329,
+              "median": 0.329,
+              "delta": -0.1106,
+              "outside": -0.1106
+            },
+            "strongEdgeShare": {
+              "observed": 0.0436,
+              "min": 0.0437,
+              "max": 0.0437,
+              "median": 0.0437,
+              "delta": -0.0001,
+              "outside": -0.0001
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "reach-guided-web-reflection.png",
+      "sha256": "af4f38475156b2e005f45a50fe8314689102a3e973ca2e3a7c71881639898fde",
+      "target": "reach-palm-crease-and-light.png",
+      "targetSha256": "8a9909b7d66618cd5a8fdf3b63b22f5d5d373a7df53521a502735965118ea4d5",
+      "origin": "generated-retouch",
+      "draft": "drafts/reach-guided-web-reflection.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nMove the loose palm reflection to a narrow rooted light at the finger web.\n\nChange only these elements:\n- Replace the existing broad pale diffuse spot in the middle of the foreground hand with the existing surrounding muted rose paint. At the white mark on Image 2, directly below the left finger web on the first image, paint the new reflection as a short near-vertical wedge of pale peach. It should join the web at one thin edge, extend only a little down the palm, and have a sharp light-facing side plus a short softer end. Keep its footprint small as shown in Image 2, with a softly sculpted color transition inside it. Retain both existing finger-root creases, the lower wrist highlight, the hand silhouette and every other mark in Image 1.\n\nPreserve these elements:\n- Return the whole existing 477:824 cover. Keep all drawing, face, nails, hand size, wrist and cuff, posture, chain, blue diagonal, white paper, sash, title and lettering. Only the named reflection changes.\n\nImage inputs in attachment order:\nImage 1 (target): Edit the full original cover, preserving its current hand pose, lines, paint and all positions except the one reflection.\nImage 2 (layout): This full-page guide marks one new reflection with a white shape. Use that shape's position and size directly on the first image, on the shaded palm. The guide contributes position and footprint only. Do not include its black background or copy the shape as a graphic.\nImage 3 (finish): Use only the pale near-vertical hand reflection and how its lower edge softens into the rose paint. Keep Image 1's anatomy and rendering.\n\nKeep the image free of centered halo, long highlight stripe, extra light spots, new outlines, new lettering, reframe.",
+      "attachments": [
+        "reach-palm-crease-and-light.png",
+        "reach-guided-web-reflection-position.png",
+        "reach-palm-crease-and-light-finish.png"
+      ],
+      "referenceCrop": {
+        "file": "reach-palm-crease-and-light-finish.png",
+        "region": [
+          0.033,
+          0.497,
+          0.327,
+          0.187
+        ],
+        "sha256": "dd12d4a2dd653ac23b941f31aa9e95cce0ec90f318cd231d0372aa6cf190f850"
+      },
+      "placement": {
+        "file": "reach-guided-web-reflection-position.png",
+        "recipe": "regions/reach-guided-web-reflection-polygon.json",
+        "sha256": "43d258f566d51ece3c3f52752e7b5e25760906f845e60b74f7e1a03a37a10e2e"
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "editRegions": [
+        [
+          0.106,
+          0.626,
+          0.165,
+          0.082
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 3348,
+          "meanChannelDelta": 0.0847,
+          "changedShare": 0.4731
+        },
+        "protected": {
+          "pixels": 233452,
+          "meanChannelDelta": 0.0148,
+          "changedShare": 0.0407
+        }
+      },
+      "paint": [
+        {
+          "label": "Palm contour and paint",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6409,
+              "min": 0.6467,
+              "max": 0.6467,
+              "median": 0.6467,
+              "delta": -0.0058,
+              "outside": -0.0058
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.1801,
+              "min": -0.1496,
+              "max": -0.1496,
+              "median": -0.1496,
+              "delta": -0.0305,
+              "outside": -0.0305
+            },
+            "nearWhiteShare": {
+              "observed": 0.1497,
+              "min": 0.1928,
+              "max": 0.1928,
+              "median": 0.1928,
+              "delta": -0.0431,
+              "outside": -0.0431
+            },
+            "strongEdgeShare": {
+              "observed": 0.0624,
+              "min": 0.0658,
+              "max": 0.0658,
+              "median": 0.0658,
+              "delta": -0.0034,
+              "outside": -0.0034
+            }
+          }
+        },
+        {
+          "label": "Palmar contrast and brass cuff",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6168,
+              "min": 0.5894,
+              "max": 0.5894,
+              "median": 0.5894,
+              "delta": 0.0274,
+              "outside": 0.0274
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.3535,
+              "min": -0.3125,
+              "max": -0.3125,
+              "median": -0.3125,
+              "delta": -0.041,
+              "outside": -0.041
+            },
+            "nearWhiteShare": {
+              "observed": 0.0483,
+              "min": 0.0777,
+              "max": 0.0777,
+              "median": 0.0777,
+              "delta": -0.0294,
+              "outside": -0.0294
+            },
+            "strongEdgeShare": {
+              "observed": 0.0371,
+              "min": 0.0258,
+              "max": 0.0258,
+              "median": 0.0258,
+              "delta": 0.0113,
+              "outside": 0.0113
+            }
+          }
+        },
+        {
+          "label": "Finger roots and compact reflection",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6647,
+              "min": 0.5853,
+              "max": 0.5853,
+              "median": 0.5853,
+              "delta": 0.0794,
+              "outside": 0.0794
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.3032,
+              "min": -0.3256,
+              "max": -0.3256,
+              "median": -0.3256,
+              "delta": 0.0224,
+              "outside": 0.0224
+            },
+            "nearWhiteShare": {
+              "observed": 0.0744,
+              "min": 0.0235,
+              "max": 0.0235,
+              "median": 0.0235,
+              "delta": 0.0509,
+              "outside": 0.0509
+            },
+            "strongEdgeShare": {
+              "observed": 0.0402,
+              "min": 0.0234,
+              "max": 0.0234,
+              "median": 0.0234,
+              "delta": 0.0168,
+              "outside": 0.0168
+            }
+          }
+        },
+        {
+          "label": "Lower hand, chain and page opening",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5646,
+              "min": 0.6398,
+              "max": 0.6398,
+              "median": 0.6398,
+              "delta": -0.0752,
+              "outside": -0.0752
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0709,
+              "min": -0.0036,
+              "max": -0.0036,
+              "median": -0.0036,
+              "delta": 0.0745,
+              "outside": 0.0745
+            },
+            "nearWhiteShare": {
+              "observed": 0.2174,
+              "min": 0.329,
+              "max": 0.329,
+              "median": 0.329,
+              "delta": -0.1116,
+              "outside": -0.1116
+            },
+            "strongEdgeShare": {
+              "observed": 0.0433,
+              "min": 0.0437,
+              "max": 0.0437,
+              "median": 0.0437,
+              "delta": -0.0004,
+              "outside": -0.0004
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "comparisons": {
+    "palm": {
+      "anchor": "reach-paper-wedge-chain-return.png",
+      "references": [
+        "ref-13"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, Reach palm and cuff reach-a",
+        "independent blind visual reviewer, Reach palm and cuff reach-b",
+        "independent blind visual reviewer, Reach palm and cuff reach-c"
+      ],
+      "comparisons": [
+        {
+          "candidate": "reach-palm-ink-and-brass-planes-palm.png",
+          "reviewed": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 80,
+            "median": 85,
+            "maximum": 85
+          },
+          "pairedStyleDifference": {
+            "minimum": 3,
+            "median": 3,
+            "maximum": 3
+          },
+          "quality": {
+            "minimum": 86,
+            "median": 90,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 90,
+            "median": 93,
+            "maximum": 95
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Reach palm and cuff reach-a",
+              "anchorStyle": 82,
+              "style": 85,
+              "quality": 92,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach palm and cuff reach-b",
+              "anchorStyle": 77,
+              "style": 80,
+              "quality": 86,
+              "type": 90
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach palm and cuff reach-c",
+              "anchorStyle": 82,
+              "style": 85,
+              "quality": 90,
+              "type": 95
+            }
+          ]
+        },
+        {
+          "candidate": "reach-palm-ink-and-brass-planes-palm-and-cuff.png",
+          "reviewed": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 79,
+            "median": 83,
+            "maximum": 84
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 2,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 85,
+            "median": 87,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 90,
+            "median": 93,
+            "maximum": 94
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Reach palm and cuff reach-a",
+              "anchorStyle": 82,
+              "style": 84,
+              "quality": 91,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach palm and cuff reach-b",
+              "anchorStyle": 77,
+              "style": 79,
+              "quality": 85,
+              "type": 90
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach palm and cuff reach-c",
+              "anchorStyle": 82,
+              "style": 83,
+              "quality": 87,
+              "type": 94
+            }
+          ]
+        },
+        {
+          "candidate": "reach-teal-sash-midtones.png",
+          "reviewed": 3,
+          "wins": 0,
+          "ties": 0,
+          "losses": 3,
+          "style": {
+            "minimum": 74,
+            "median": 78,
+            "maximum": 79
+          },
+          "pairedStyleDifference": {
+            "minimum": -4,
+            "median": -3,
+            "maximum": -3
+          },
+          "quality": {
+            "minimum": 79,
+            "median": 82,
+            "maximum": 85
+          },
+          "type": {
+            "minimum": 85,
+            "median": 88,
+            "maximum": 90
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Reach palm and cuff reach-a",
+              "anchorStyle": 82,
+              "style": 79,
+              "quality": 85,
+              "type": 88
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach palm and cuff reach-b",
+              "anchorStyle": 77,
+              "style": 74,
+              "quality": 79,
+              "type": 85
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach palm and cuff reach-c",
+              "anchorStyle": 82,
+              "style": 78,
+              "quality": 82,
+              "type": 90
+            }
+          ]
+        }
+      ]
+    },
+    "light": {
+      "anchor": "reach-palm-ink-and-brass-planes-palm.png",
+      "references": [
+        "ref-13"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, Reach palm and cuff light-a",
+        "independent blind visual reviewer, Reach palm and cuff light-b",
+        "independent blind visual reviewer, Reach palm and cuff light-c"
+      ],
+      "comparisons": [
+        {
+          "candidate": "reach-teal-sash-midtones.png",
+          "reviewed": 3,
+          "wins": 0,
+          "ties": 0,
+          "losses": 3,
+          "style": {
+            "minimum": 75,
+            "median": 75,
+            "maximum": 76
+          },
+          "pairedStyleDifference": {
+            "minimum": -5,
+            "median": -5,
+            "maximum": -5
+          },
+          "quality": {
+            "minimum": 81,
+            "median": 83,
+            "maximum": 84
+          },
+          "type": {
+            "minimum": 85,
+            "median": 86,
+            "maximum": 88
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Reach palm and cuff light-a",
+              "anchorStyle": 80,
+              "style": 75,
+              "quality": 84,
+              "type": 88
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach palm and cuff light-b",
+              "anchorStyle": 80,
+              "style": 75,
+              "quality": 81,
+              "type": 85
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach palm and cuff light-c",
+              "anchorStyle": 81,
+              "style": 76,
+              "quality": 83,
+              "type": 86
+            }
+          ]
+        },
+        {
+          "candidate": "reach-palm-crease-and-light.png",
+          "reviewed": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 82,
+            "median": 82,
+            "maximum": 82
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 2,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 87,
+            "median": 89,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 90,
+            "median": 90,
+            "maximum": 93
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Reach palm and cuff light-a",
+              "anchorStyle": 80,
+              "style": 82,
+              "quality": 89,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach palm and cuff light-b",
+              "anchorStyle": 80,
+              "style": 82,
+              "quality": 87,
+              "type": 90
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach palm and cuff light-c",
+              "anchorStyle": 81,
+              "style": 82,
+              "quality": 90,
+              "type": 90
+            }
+          ]
+        }
+      ]
+    },
+    "guide": {
+      "anchor": "reach-palm-crease-and-light.png",
+      "references": [
+        "ref-13"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, Reach palm and cuff guide-a",
+        "independent blind visual reviewer, Reach palm and cuff guide-b",
+        "independent blind visual reviewer, Reach palm and cuff guide-c"
+      ],
+      "comparisons": [
+        {
+          "candidate": "reach-guided-web-reflection.png",
+          "reviewed": 3,
+          "wins": 1,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 82,
+            "median": 84,
+            "maximum": 84
+          },
+          "pairedStyleDifference": {
+            "minimum": -2,
+            "median": -1,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 82,
+            "median": 87,
+            "maximum": 89
+          },
+          "type": {
+            "minimum": 90,
+            "median": 90,
+            "maximum": 93
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Reach palm and cuff guide-a",
+              "anchorStyle": 82,
+              "style": 84,
+              "quality": 87,
+              "type": 90
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach palm and cuff guide-b",
+              "anchorStyle": 85,
+              "style": 84,
+              "quality": 89,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach palm and cuff guide-c",
+              "anchorStyle": 84,
+              "style": 82,
+              "quality": 82,
+              "type": 90
+            }
+          ]
+        },
+        {
+          "candidate": "reach-teal-sash-midtones.png",
+          "reviewed": 3,
+          "wins": 0,
+          "ties": 0,
+          "losses": 3,
+          "style": {
+            "minimum": 77,
+            "median": 77,
+            "maximum": 79
+          },
+          "pairedStyleDifference": {
+            "minimum": -8,
+            "median": -5,
+            "maximum": -5
+          },
+          "quality": {
+            "minimum": 79,
+            "median": 79,
+            "maximum": 82
+          },
+          "type": {
+            "minimum": 83,
+            "median": 87,
+            "maximum": 88
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Reach palm and cuff guide-a",
+              "anchorStyle": 82,
+              "style": 77,
+              "quality": 79,
+              "type": 83
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach palm and cuff guide-b",
+              "anchorStyle": 85,
+              "style": 77,
+              "quality": 82,
+              "type": 88
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Reach palm and cuff guide-c",
+              "anchorStyle": 84,
+              "style": 79,
+              "quality": 79,
+              "type": 87
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "reviews": {
+    "reach-a": [
+      {
+        "candidate": "reach-paper-wedge-chain-return.png",
+        "sha256": "c80cbb24cfe5167c66b8cf1e84a61f9738530090341be0bb885ca31f5ab455a5",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff reach-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Hand diagonal and horizontal chain align, with more title margin."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Finger contact shadows and wrist light diffuse farther."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Foreshortening holds, with fewer inner creases."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "A long bright cuff streak replaces shorter source reflections."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Hierarchy is similar with a smaller imprint."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add a short localized light below the finger web.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer shallow chain across the white opening"
+      },
+      {
+        "candidate": "reach-palm-ink-and-brass-planes-palm.png",
+        "sha256": "b3ab1dc2d198b25b9aaf949d0efd2a11449c7dc2510b1dbcf3aef7a168150957",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff reach-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The lower chain preserves the white opening under the hand."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Firm palm shadow and bright wrist wedge are close, with weaker web light."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "Small crease hooks describe finger roots with fewer wrist lines."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "The cuff combines warm shadow and metal reflection with a longer rim light."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title and badge read well, with the masthead contained and a smaller imprint."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add a compact near-white light at the base of the fingers.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer palm ink and localized pale rose planes"
+      },
+      {
+        "candidate": "reach-palm-ink-and-brass-planes-palm-and-cuff.png",
+        "sha256": "d0d3acc479de663541decd7b2ed998aeb391e9e17dc5f79eaea2e414c492d517",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff reach-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The reach and chain preserve the opening with a shallower title."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The brighter wrist patch has a sharper edge."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "Joint arcs are heavier than source crease marks."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The cuff has broad orange planes and fewer compact bright accents."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The editorial hierarchy holds with a smaller imprint."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Lighten a small edge of the cuff and keep the crease lines short.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer palm ink with simplified amber cuff"
+      },
+      {
+        "candidate": "reach-teal-sash-midtones.png",
+        "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff reach-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The diagonal chain and wider skirt crowd the opening."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Palm transitions are softer and eye reflections brighter."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Clustered glints interrupt pupil and lash outlines."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Chain blue is vivid and skin lights spread more broadly."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The hazy white patch softens the imprint."
+          }
+        },
+        "quality": {
+          "score": 85,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 88,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Contain the iris glints and restore clean eye outlines.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer medium turquoise folds and quieter weave"
+      }
+    ],
+    "reach-b": [
+      {
+        "candidate": "reach-palm-ink-and-brass-planes-palm-and-cuff.png",
+        "sha256": "d0d3acc479de663541decd7b2ed998aeb391e9e17dc5f79eaea2e414c492d517",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff reach-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The reach is close, with an inset title block."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The broad rose palm has one isolated wrist light."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Repeated curved seams and smooth fingers differ."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Orange cuff paint is close with an unbroken rim glint."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The credit and badge order hold with heavier imprint tracking."
+          }
+        },
+        "quality": {
+          "score": 85,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 90,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Taper the finger-root creases and put a break in the cuff glint.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer palm ink with simplified amber cuff"
+      },
+      {
+        "candidate": "reach-paper-wedge-chain-return.png",
+        "sha256": "c80cbb24cfe5167c66b8cf1e84a61f9738530090341be0bb885ca31f5ab455a5",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff reach-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The structure holds with a larger opening under the palm."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Airbrushed shading flattens the localized light steps."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Nails and knuckles are soft with heavier silhouette ink."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "A large white cuff flare replaces short gold catches."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The hierarchy is close with larger title margins."
+          }
+        },
+        "quality": {
+          "score": 84,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 90,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Build small localized paint planes into the hand shadows.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer shallow chain across the white opening"
+      },
+      {
+        "candidate": "reach-teal-sash-midtones.png",
+        "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff reach-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "Blue skirt covers the opening while the chain turns diagonal."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Extra blue compresses white paper."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "Fragmented eye rings interrupt the drawing."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Electric chain and cuff reflection are unusually bright."
+          },
+          "typography": {
+            "score": 15,
+            "evidence": "The imprint has a pale feathered backing."
+          }
+        },
+        "quality": {
+          "score": 79,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 85,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Recover crisp iris edges and reduce the electric chain tint.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer medium turquoise folds and quieter weave"
+      },
+      {
+        "candidate": "reach-palm-ink-and-brass-planes-palm.png",
+        "sha256": "b3ab1dc2d198b25b9aaf949d0efd2a11449c7dc2510b1dbcf3aef7a168150957",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff reach-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The low chain and white wedge return with a shorter title."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The wrist is lit, with a broad uninterrupted palm midtone."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Restrained finger-root lines are close, but thumb-base creases are missing."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Skin and metal separate under a wide cuff flare."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The badge and credits follow the source with an inset masthead."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 90,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add a narrow soft-edged highlight from the index root toward the cuff.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer palm ink and localized pale rose planes"
+      }
+    ],
+    "reach-c": [
+      {
+        "candidate": "reach-paper-wedge-chain-return.png",
+        "sha256": "c80cbb24cfe5167c66b8cf1e84a61f9738530090341be0bb885ca31f5ab455a5",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff reach-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Pose and chain align with a larger hand."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Smooth mauve reduces bright palm patches."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The foreshortening reads with fewer creases and heavier lashes."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The cuff has a wider orange sheen and broken reflections."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Title and credits align with a smaller imprint."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the broad palm gradient into a few bounded lights and middle values.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer shallow chain across the white opening"
+      },
+      {
+        "candidate": "reach-teal-sash-midtones.png",
+        "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff reach-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "A wide skirt and rising chain shrink white space."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "More blue mass and a smooth palm shift the balance."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Dense iris rings crowd the eye."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Cuff flare is broader and chain gets brighter blue."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The imprint rests over a diffuse uneven fade."
+          }
+        },
+        "quality": {
+          "score": 82,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 90,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Restore the diagonal skirt edge and a clean print background.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer medium turquoise folds and quieter weave"
+      },
+      {
+        "candidate": "reach-palm-ink-and-brass-planes-palm.png",
+        "sha256": "b3ab1dc2d198b25b9aaf949d0efd2a11449c7dc2510b1dbcf3aef7a168150957",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff reach-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The angled silhouette and lower chain align with a broader hand and sash."
+          },
+          "values": {
+            "score": 18,
+            "evidence": "Defined palm shadows and soft wrist light track the source."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The finger joints read with fewer fine inner creases."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Skin keeps a soft sheen, while cuff glints are busier."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The layered title and credits align with a smaller imprint."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add two tapered creases where the front fingers meet the palm.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer palm ink and localized pale rose planes"
+      },
+      {
+        "candidate": "reach-palm-ink-and-brass-planes-palm-and-cuff.png",
+        "sha256": "d0d3acc479de663541decd7b2ed998aeb391e9e17dc5f79eaea2e414c492d517",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff reach-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The chain and opening align with a fuller lower skirt."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Light and dark differ clearly, with a sharper wrist patch."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Connected finger-base lines are heavier."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The long gold band and angular highlight flatten the cuff."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The editorial hierarchy follows the source with a smaller imprint."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the metal band into short highlights and quiet warm turns.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer palm ink with simplified amber cuff"
+      }
+    ],
+    "light-a": [
+      {
+        "candidate": "reach-teal-sash-midtones.png",
+        "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff light-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "Skirt fills the corner and the chain exits before the wrist."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Diffuse transitions replace localized pale accents."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Thick finger edges and soft nail rims understate creases."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Electric-blue chain and orange sheen diverge from steel and amber."
+          },
+          "typography": {
+            "score": 15,
+            "evidence": "The imprint is backed by broad white haze."
+          }
+        },
+        "quality": {
+          "score": 84,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 88,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Reconnect the lower chain horizontally behind the wrist.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer medium turquoise folds and quieter weave"
+      },
+      {
+        "candidate": "reach-palm-crease-and-light.png",
+        "sha256": "8a9909b7d66618cd5a8fdf3b63b22f5d5d373a7df53521a502735965118ea4d5",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff light-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The low chain and white wedge return, with a larger foreground hand."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Light and shaded pink separate, while the palm hotspot is too wide."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Creases and nail rims read, with rounder finger junctions."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Metal reads well, with a shinier gold cuff."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "Imprint and titles read, with a wider margin and rougher rules."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Narrow the palm hotspot to a short upright patch near the left web.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer compact palm light and short finger-base creases"
+      },
+      {
+        "candidate": "reach-palm-ink-and-brass-planes-palm.png",
+        "sha256": "b3ab1dc2d198b25b9aaf949d0efd2a11449c7dc2510b1dbcf3aef7a168150957",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff light-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Chain and wedge align with more space occupied by the hand and face."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The palm is a nearly even pink field."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Nails and tapered marks read with rounder pads and thumb."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Steel and gold separate, but the matte palm lacks a small light accent."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The hierarchy reads with a low imprint and inset title."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add one narrow highlight just inward of the left finger web.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer palm ink and localized pale rose planes"
+      }
+    ],
+    "light-b": [
+      {
+        "candidate": "reach-palm-ink-and-brass-planes-palm.png",
+        "sha256": "b3ab1dc2d198b25b9aaf949d0efd2a11449c7dc2510b1dbcf3aef7a168150957",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff light-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The lower opening and chain follow the source, with a lower face."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The palm stays nearly uniform rose without the pale accent."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Rounder thumb and finger marks simplify the angular planes."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The band uses broader light sweeps."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The hierarchy holds with a flatter number ring."
+          }
+        },
+        "quality": {
+          "score": 84,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 89,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Paint a short pale wedge at the finger web, harder where it meets the shadow.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer palm ink and localized pale rose planes"
+      },
+      {
+        "candidate": "reach-teal-sash-midtones.png",
+        "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff light-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "Blue skirt reduces the white opening and changes the chain route."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Mauve gradients flatten local light and dark patches."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Extra eye highlights fragment the irises and hand outlines are heavy."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The lower chain reads glossy blue instead of opaque steel."
+          },
+          "typography": {
+            "score": 15,
+            "evidence": "A feathered wash sits behind the imprint."
+          }
+        },
+        "quality": {
+          "score": 81,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 85,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Restore the white opening and run the chain horizontally in gray steel.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer medium turquoise folds and quieter weave"
+      },
+      {
+        "candidate": "reach-palm-crease-and-light.png",
+        "sha256": "8a9909b7d66618cd5a8fdf3b63b22f5d5d373a7df53521a502735965118ea4d5",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff light-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The opening and chain hold, with a lower face and contained title."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The pale accent returns, with a broader edge farther from the web."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Nails and foreshortening read, while finger-base curves are softer."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "The steel and thumb plane read with a wider gold reflection."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The hierarchy aligns, with a flatter ring and low imprint."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 90,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Shift the highlight to the finger web and give the wedge a defined edge.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer compact palm light and short finger-base creases"
+      }
+    ],
+    "light-c": [
+      {
+        "candidate": "reach-teal-sash-midtones.png",
+        "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff light-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The chain climbs and the blue cloth fills the opening."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Diffuse mauve replaces small firm pale shapes."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Finger joins have fewer creases and the eyes show tangled bright rings."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The lower chain has a glassy blue finish."
+          },
+          "typography": {
+            "score": 15,
+            "evidence": "A broad white haze supports the imprint."
+          }
+        },
+        "quality": {
+          "score": 83,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 86,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Run the lower chain at a shallow angle in cool steel.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer medium turquoise folds and quieter weave"
+      },
+      {
+        "candidate": "reach-palm-ink-and-brass-planes-palm.png",
+        "sha256": "b3ab1dc2d198b25b9aaf949d0efd2a11449c7dc2510b1dbcf3aef7a168150957",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff light-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Shallow chain and angled hem frame similar white space."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Light on fingers and thumb has stronger edges, with a uniform palm midtone."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Creases and nails read with rounder tips and simpler eyes."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The metal reads but the sash lacks tight seams."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The imprint crosses the edge cleanly with a contained title."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 90,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add a small narrow light just below the finger web.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer palm ink and localized pale rose planes"
+      },
+      {
+        "candidate": "reach-palm-crease-and-light.png",
+        "sha256": "8a9909b7d66618cd5a8fdf3b63b22f5d5d373a7df53521a502735965118ea4d5",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff light-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The white wedge and chain align, with a wider figure and sash."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The palm and thumb highlights restore the value alternation, with softer edges."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Nails and creases read with rounded tips and simpler iris highlights."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Steel differs from gold while the sash remains smooth."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The title and credits hold with a right serif inside trim."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 90,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the soft oval with a short near-vertical light linked to the web.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer compact palm light and short finger-base creases"
+      }
+    ],
+    "guide-a": [
+      {
+        "candidate": "reach-palm-crease-and-light.png",
+        "sha256": "8a9909b7d66618cd5a8fdf3b63b22f5d5d373a7df53521a502735965118ea4d5",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff guide-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The composition holds with the wordmark stopping short of the right edge."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The broad palm glow softens the mauve shade."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Foreshortening holds but fine finger-base creases are fewer."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Polished gold has a broader flare."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The hierarchy is clear with the masthead farther in."
+          }
+        },
+        "quality": {
+          "score": 85,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 89,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Narrow and shift the broad palm glow into the finger gap.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer compact palm light and short finger-base creases"
+      },
+      {
+        "candidate": "reach-guided-web-reflection.png",
+        "sha256": "af4f38475156b2e005f45a50fe8314689102a3e973ca2e3a7c71881639898fde",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff guide-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Hand and low horizontal chain frame the cover."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The narrower light allows the mauve palm to remain dark."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Rounded bases lack the shorter angular creases."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Cool steel and a crisp gold rim read distinctly."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The hierarchy holds with a small low imprint."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 90,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add a short tapered crease at the root of each upright finger.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer narrow web reflection placed with a page-size guide"
+      },
+      {
+        "candidate": "reach-teal-sash-midtones.png",
+        "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff guide-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "Chain and skirt crowd the lower-left white field."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "A purple wash and lower fade soften value edges."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Busy irises and soft nails lose precision."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Electric-blue links differ from cool steel."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "A cloudy patch supports the imprint."
+          }
+        },
+        "quality": {
+          "score": 79,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 83,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Recover a crisp blue-paper edge and a shallower steel chain.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer medium turquoise folds and quieter weave"
+      }
+    ],
+    "guide-b": [
+      {
+        "candidate": "reach-teal-sash-midtones.png",
+        "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff guide-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The chain stub and skirt crowd the lower white region."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Continuous mauve flattens the finger web."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Finger creases are faint and iris highlights fragment."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Blue links and broad gold sheen are glossier."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The main hierarchy holds over a pale imprint cloud."
+          }
+        },
+        "quality": {
+          "score": 82,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 88,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Open the lower white region and separate its chain from the skirt.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer medium turquoise folds and quieter weave"
+      },
+      {
+        "candidate": "reach-guided-web-reflection.png",
+        "sha256": "af4f38475156b2e005f45a50fe8314689102a3e973ca2e3a7c71881639898fde",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff guide-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "Horizontal chain and white opening restore the lower silhouette."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The palm exterior is defined while the center stays flat."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Finger roots read with rounder creases."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Steel, gold and cloth separate, with a yellower cuff."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Credits and roundel align, with a restrained imprint halo."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Place a smaller controlled reflection into the palm near the finger web.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer narrow web reflection placed with a page-size guide"
+      },
+      {
+        "candidate": "reach-palm-crease-and-light.png",
+        "sha256": "8a9909b7d66618cd5a8fdf3b63b22f5d5d373a7df53521a502735965118ea4d5",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff guide-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The stronger chain and white opening remain."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The added light improves contrast but is broad and central."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Finger contours are resolved, with softer web creases."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Steel and cloth read with diffuse skin light and bright metal."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Title and credits are organized, with a slight imprint halo."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Move the oval toward the left web and taper it to a short patch.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer compact palm light and short finger-base creases"
+      }
+    ],
+    "guide-c": [
+      {
+        "candidate": "reach-guided-web-reflection.png",
+        "sha256": "af4f38475156b2e005f45a50fe8314689102a3e973ca2e3a7c71881639898fde",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff guide-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The main layout holds with a more inset title."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "A uniform rose palm shadow looks flat."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Finger outlines are heavier and creases fewer."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Gold and steel are clear with a bright cuff rim and smooth skin."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The cover hierarchy holds with a low wordmark."
+          }
+        },
+        "quality": {
+          "score": 82,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 90,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Put a compact defined highlight into the palm without breaking the surrounding shade.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer narrow web reflection placed with a page-size guide"
+      },
+      {
+        "candidate": "reach-palm-crease-and-light.png",
+        "sha256": "8a9909b7d66618cd5a8fdf3b63b22f5d5d373a7df53521a502735965118ea4d5",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff guide-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The lower chain and white wedge restore spacing."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Palm light breaks the shade but spreads farther than source."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The hand reads with heavier contours and fewer interior creases."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Light gives skin volume beside sharp gold reflections."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The clear hierarchy has a low wordmark."
+          }
+        },
+        "quality": {
+          "score": 84,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 91,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Shape the broad glow into a tapered wedge below the finger webs.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer compact palm light and short finger-base creases"
+      },
+      {
+        "candidate": "reach-teal-sash-midtones.png",
+        "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+        "references": [
+          "ref-13"
+        ],
+        "referenceSha256": "58dc3037afa088e64d94f81fd1638d667423b018c74f8b823be9bf9f54183b5e",
+        "reviewer": "independent blind visual reviewer, Reach palm and cuff guide-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "Skirt and diagonal chain reduce white space at lower left."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "A darker palm and faded lower edge change contrast."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Busy eyes and heavier fingertip outlines reduce clarity."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Gold reads while blue links and eyes are glossier."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The hierarchy holds with a fuzzy imprint background."
+          }
+        },
+        "quality": {
+          "score": 79,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 87,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Reduce busy eye highlights and give the imprint a clean edge.",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer medium turquoise folds and quieter weave"
+      }
+    ]
+  }
+}

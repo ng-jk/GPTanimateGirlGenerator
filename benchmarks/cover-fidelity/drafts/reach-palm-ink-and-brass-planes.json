@@ -1,0 +1,26 @@
+{
+  "mode": "edit",
+  "canvas": { "width": 954, "height": 1648 },
+  "brief": "Refine the ink and shaded planes of the original foreshortened hand while preserving the cleaner lower-left page layout.",
+  "focal": "The large pale reaching hand with two distinct rose planes and ink that tapers where the light crosses a fingertip.",
+  "decisions": {
+    "moment": "Hold the current foreshortened pose and separate fingertip shapes.",
+    "values": "Pale fingertips and a few small reflected shapes turn into a muted rose palm.",
+    "light": "The palm has a short pale upper plane, a distinct warm side and localized near-white accents.",
+    "space": "Keep the hand, cuff, lower chain and skirt in their existing overlap and exact locations.",
+    "color": "Dusty rose, quiet ivory pink, a cool lilac return, amber and ochre.",
+    "material": "Use weighted tapered contours, brief smooth paint transitions and broad opaque faces.",
+    "finish": "Keep all printing and the clean paper opening under the hand."
+  },
+  "references": [
+    { "id": "target", "role": "target", "file": "../reference-inputs/reach-paper-wedge-chain-return.png", "use": "Edit this full original cover, preserving the complete pose and page. Work only on the near foreground hand and materials named in the edit." },
+    { "id": "surface-paint", "role": "finish", "file": "../reference-inputs/reach-palm-ink-and-brass-planes-finish.png", "use": "Read the matte rose hand planes, curved paths and thickness changes of the ink, and broad amber facets among the existing highlights. Use those paint relationships in the original geometry of Image 1." }
+  ],
+  "change": [
+    "On the near forward hand only, keep the exact existing anatomy, silhouette, each fingertip, wrist, thumb, and nail. Thin the heavy black contour on the lit upper tips and along the side facing the white, leaving one short dark ink junction where each finger overlaps another. Replace the long smooth gradient across the palm with three joined paint planes: light peach-ivory on the top two finger pads, a muted warm pink half-tone on the large middle surface beneath the fingertips, and a short darker mauve edge below the lower finger joints. Use one compact pale reflection along the thumb-side palm turn and one short blue-lilac bounce near the underside. Let each pale shape have a firm boundary at the turn and soften only on the far side. Retain the original nails; keep their almond contours and reduce the fine bright pink outline to a short warm-gray edge. Keep the relaxed reach and precise overlap with the brass cuff. Leave everything beyond this near hand intact."
+  ],
+  "preserve": [
+    "Return the whole 477:824 cover, with the original head, gaze, proportions, both hand poses, clothes, cuff shape, chain course, sash, skirt angle, lower white opening, lettering, number and page trim. Keep all line and paint outside the changed materials."
+  ],
+  "exclude": ["moved or extra fingers", "glossy hand highlights", "new jewelry or text", "redrawn face", "removed lower chain", "new border"]
+}

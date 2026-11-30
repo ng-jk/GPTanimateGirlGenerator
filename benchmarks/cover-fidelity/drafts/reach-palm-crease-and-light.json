@@ -1,0 +1,26 @@
+{
+  "mode": "edit",
+  "canvas": { "width": 954, "height": 1648 },
+  "brief": "Add a short palm reflection and two tapered finger-base creases to the painted foreground hand.",
+  "focal": "The two forward fingers keep their shape, with a compact patch of pale reflected light interrupted by two quiet rose ink marks.",
+  "decisions": {
+    "moment": "Keep the reaching hand and rolled fingers exactly where they are.",
+    "values": "A small peach-white light interrupts the broad muted rose plane and stops beside the dark creases.",
+    "light": "Use a short bright center and a small warm fade into the adjacent palm midtone.",
+    "space": "Work only between the bases of the two upper finger stalks, just before they meet the cuff.",
+    "color": "Quiet rose-chalk, pale peach, and deep restrained red-brown ink.",
+    "material": "A bounded soft-edged paint spot with two fine hand-drawn tapering marks.",
+    "finish": "Preserve the hand and all other page and print features."
+  },
+  "references": [
+    { "id": "target", "role": "target", "file": "../reference-inputs/reach-palm-ink-and-brass-planes-palm.png", "use": "Edit this complete generated page and keep its existing palm planes, fingers, cuff, horizontal chain and clean paper opening." },
+    { "id": "palm-light", "role": "finish", "file": "../reference-inputs/reach-palm-crease-and-light-finish.png", "use": "Read the short pale palm patch and two thin crease marks at the finger bases. Reuse the small scale and localized light in the pose of Image 1, keeping its own fingers, hand and cuff." }
+  ],
+  "change": [
+    "In the large foreground palm only, just beneath the base of the uppermost two existing fingers and directly above the curved gold cuff, interrupt the existing broad rose half-tone with one short, uneven patch of pale peach-ivory. Follow the angle of the finger roots, with a firmer edge beside the raised finger and a short warm fade toward the cuff. Do not let this patch reach the cuff or either outline. Its brightest part is a small local oval, not a stripe. Add two fine, very short, separate dark-rose curves at the existing finger roots. Begin each at an actual overlap and let it taper and vanish into the palm before touching the new light patch. Keep the hand geometry, ink contour, the previous bright underside light, nails and gold exactly where they are. Let the rest of the painted hand stay the same."
+  ],
+  "preserve": [
+    "Return the complete original 477:824 cover. Preserve the hands, face, gaze, apparel, cuffs, sash, silver chain, clean white paper, all typography, layout and trim. Edit only the tiny patch and two crease marks."
+  ],
+  "exclude": ["wide luminous stripes", "thick new finger outlines", "extra fingers", "redrawn face", "changed cuff or chain", "new printing"]
+}

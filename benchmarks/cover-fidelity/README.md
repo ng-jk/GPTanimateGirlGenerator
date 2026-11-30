@@ -1371,6 +1371,14 @@ A cut along the lower-left cobalt skirt reopened the white wedge under the hand 
 
 Near-white pixels in the sampled lower-left area rose from 16.18% on the eye-only edit to 32.92% with the new skirt edge. Restoring the chain brought the share to 27.58%, compared with 38.28% in the reference. The chain edit changed 1.43% of sampled pixels outside its planned window. All four renders stayed within 0.13% of the reference aspect ratio. The shortlist still averages 82.7 for style, with zero at 100. The ledger holds 879 renders and 1,942 blind rechecks. [Prompts, crops, measurements and resolved reviews](reach-iris-paper-and-chain-study.json)
 
+## Painting Reaching Cartographer's foreground hand
+
+Both initial edits kept the restored chain and white opening. They thinned the ink at lit fingertips and broke the palm's mauve gradient into brighter pads, quiet pink middle values and shorter shadows. The hand-only version scored 85, 80 and 85 for style, 92, 86 and 90 for finish, and 93, 90 and 95 for cover type. It beat the input and the simultaneous cuff repaint in every matched style review. The cuff repaint flattened the metal into broader orange bands and reduced the shorter glints.
+
+A follow-up added a small light and two finger-base creases. All three reviewers scored it 82 for style and preferred it to its hand-only input. Finish ranged from 87 to 90. A final placement guide put a narrower light beside the web. It scored 84, 84 and 82 for style and 87, 89 and 82 for finish. Two reviewers preferred the broader light in the preceding version. The page-size guide edit altered 4.07% of sampled pixels outside its planned window, compared with 0.92% on the light-and-creases pass. All four variants held the source aspect ratio within 0.13%.
+
+The ten-cover mean is 82.7, with zero at 100. The ledger holds 883 renders and 1,968 blind rechecks. [Drafts, placement guide recipe, measurements and blind scores](reach-palm-paint-and-placement-study.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
