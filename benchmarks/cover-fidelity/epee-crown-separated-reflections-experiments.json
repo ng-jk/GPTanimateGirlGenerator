@@ -1,0 +1,24 @@
+{
+  "method": "Paint separate crown and fringe lights on the selected Épée. A blind pack compares the crop-guided edit, the selected cover and the previous selection.",
+  "origin": "generated-retouch",
+  "reference": "ref-03",
+  "anchor": "epee-archived-crown-left-lock.png",
+  "target": "epee-archived-crown-left-lock.png",
+  "archive": "epee-source-sibling-paint-language-same.png",
+  "candidate": "epee-crown-separated-reflections.png",
+  "sampling": "regions/epee-crown-separated-reflections.json",
+  "reviewRegions": "regions/epee-crown-separated-reflections.json",
+  "draft": "drafts/epee-crown-separated-reflections.json",
+  "targetSha256": "541882f83e2ca4ff5cfd7038d387cfabb9e0ce1dea60f597b2e6e429b8f79f30",
+  "archiveSha256": "2e14a45367fdd0e50460ffed8845bed63b1c8d9ab3570f603a3c8f121253dad7",
+  "board": {
+    "file": "epee-crown-separated-reflections-board.png",
+    "recipe": "boards/epee-crown-separated-reflections.json",
+    "sha256": "dfe2721b129fe986743e066fa91e29ef816dd7f8330c8d34255936d241f2380f"
+  },
+  "attachments": [
+    "epee-archived-crown-left-lock.png",
+    "epee-crown-separated-reflections-board.png"
+  ],
+  "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nSeparate the existing pink and warm-yellow crown reflections into distinct short paint shapes.\n\nChange only these elements:\n- Repaint only the crown and the upper half of the existing fringe above the eyes. Leave an asymmetrical pale cream-pink patch following the upper arc of the crown. Interrupt its lower edge with several short unequal deep lavender and indigo paint breaks, so the broad connected pale shine ends before it covers the bangs. Put only two small broken straw yellow reflections on separate locks along the lower boundary, with a little muted ochre at one corner. Blend gently inside each paint plane and stop the plane clearly at a visible strand boundary. Keep the outline, volume and angle of every major lock, the nose and eyes, the diagonal front hair at the waist and all art outside the crown.\n\nPreserve these elements:\n- Return the full original 477:824 page. Preserve the exact face, gloves, weapon, suit, left-side hair sweep and all print, including unchanged title, number and imprint.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this full original generated artwork in place. Retain its character identities, print design, and everything outside the named change.\nImage 2 (finish): The left example shows a broad pale crown patch above a deeper violet break. The right shows short isolated warm reflections stopping at the ends of individual bangs. Use those light boundaries inside Image 1’s existing pink hair and exact strand shapes.\n\nKeep the image free of continuous yellow band, uniform glossy sheen across the full crown, extra flyaway strands, new lettering, new border."
+}

@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **82.1/100** for style, with a range of **77–86/100** in their recorded selection reviews. Those reviews put illustration at 92–94 and manga-cover type at 95–98. The latest Épée replacement scored 86, 90 and 91 for style and met both finish and type minimums in all three blind reviews. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **82.1/100** for style, with a range of **77–86/100** in their recorded selection reviews. Those reviews put illustration at 92–94 and manga-cover type at 95–98. The latest Épée replacement scored 87, 88 and 86 for style and met both finish and type minimums in all three blind reviews. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -1244,6 +1244,18 @@ Both edits stayed within 0.07% of the source aspect ratio. The sampled board cha
 An earlier image with a lighter crown had scored 90 for style. GPT Image retouched its left hair sweep using two detail crops to close the white opening at the waist, extend the blue underside to the trim, and taper the pink lock toward the knee. Three blind reviews compared the edit, its immediate input, another older render, and the selected cover. The retouch won all three groups at 90, 86 and 91. The selected cover scored 82, 80 and 87, and the immediate input scored 84, 82 and 88. The retouch earned 97, 94 and 97 for illustration finish and 99, 96 and 99 for cover type. [Exact prompt and attachments](epee-archived-crown-left-lock-experiments.json) · [Blind comparisons](epee-archived-crown-left-lock-paired.json)
 
 The edit held the aspect ratio within 0.13% of the source and changed 3.97% of sampled pixels outside the planned window. Reviewers saw a closer silhouette and noted the broad continuous highlight on the crown. Near-white coverage across the left detail fell from 4.98% to 3.35%, compared with 4.55% in the source. The edit enters the shortlist at its lowest blind style score of 86, raising the ten-cover average from 81.7 to 82.1. Zero covers reach 100. The ledger holds 847 renders and 1,728 blind rechecks. [Frame, paint and drift](epee-archived-crown-left-lock-measurements.json) · [Updated selection](reviews.json)
+
+## Separating crown reflections on Épée
+
+GPT Image used two detail crops to paint an ivory-pink crown patch, violet shadow and short yellow accents while retaining the new hair silhouette. The edit scored 87, 88 and 86 for style against 82, 85 and 81 for the selected cover in the same reviews. Illustration finish scored 94, 95 and 93 and cover type scored 98, 98 and 97. A third cover in the packs, the former selection with darker hair, scored 88, 84 and 86 for style. Reviewers saw more distinct light shapes, with further differences in the width and hue of the forehead shadow. [Prompt and crop recipe](epee-crown-separated-reflections-experiments.json) · [Blind comparisons](epee-crown-separated-reflections-paired.json)
+
+Mean luminance in the upper crown moved from 0.637 to 0.575, compared with 0.566 in the source. The repaint held the reference ratio within 0.13% and changed 1.31% of sampled pixels outside the planned edit window. It enters the shortlist at 86, the lowest of its three blind style scores and the same recorded score as the outgoing cover. [Frame, paint and drift](epee-crown-separated-reflections-measurements.json)
+
+## Raising the standing figure on an earlier Duet cover
+
+Two layout crops guided GPT Image to lift the standing head on the earlier rounded-fingertips cover. Style scores rose from 68, 75 and 71 on that starting render to 69, 76 and 72 on the edit. The selected cover led in all three groups at 78, 81 and 81. Reviewers agreed that the higher head improved the masthead overlap. They preferred the current cover's contained knee, cooler skin paint, and clearer facial linework. The raised-head edit held the reference ratio within 0.07% and changed 2.01% of sampled pixels outside the planned window. [Prompt and layout crops](duet-archived-upper-figure-spacing-experiments.json) · [Blind comparisons](duet-archived-upper-figure-spacing-paired.json) · [Measurements](duet-archived-upper-figure-spacing-measurements.json)
+
+The ten-cover style average remains 82.1, with zero covers at 100. The ledger holds 849 renders and 1,744 blind rechecks. [Current selection](reviews.json)
 
 ## Run the benchmark
 

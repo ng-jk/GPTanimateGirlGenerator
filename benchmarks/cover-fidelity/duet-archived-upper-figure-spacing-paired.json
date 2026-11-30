@@ -1,0 +1,535 @@
+{
+  "anchor": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+  "references": [
+    "ref-18"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, duet-archived-upper-figure-spacing a",
+    "independent blind visual reviewer, duet-archived-upper-figure-spacing b",
+    "independent blind visual reviewer, duet-archived-upper-figure-spacing c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "duet-hand-ink-round-tips.png",
+      "reviewed": 3,
+      "wins": 0,
+      "ties": 0,
+      "losses": 3,
+      "style": {
+        "minimum": 68,
+        "median": 71,
+        "maximum": 75
+      },
+      "pairedStyleDifference": {
+        "minimum": -10,
+        "median": -10,
+        "maximum": -6
+      },
+      "quality": {
+        "minimum": 88,
+        "median": 89,
+        "maximum": 92
+      },
+      "type": {
+        "minimum": 95,
+        "median": 97,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, duet-archived-upper-figure-spacing a",
+          "anchorStyle": 78,
+          "style": 68,
+          "quality": 92,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, duet-archived-upper-figure-spacing b",
+          "anchorStyle": 81,
+          "style": 75,
+          "quality": 89,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, duet-archived-upper-figure-spacing c",
+          "anchorStyle": 81,
+          "style": 71,
+          "quality": 88,
+          "type": 95
+        }
+      ]
+    },
+    {
+      "candidate": "duet-archived-upper-figure-spacing.png",
+      "reviewed": 3,
+      "wins": 0,
+      "ties": 0,
+      "losses": 3,
+      "style": {
+        "minimum": 69,
+        "median": 72,
+        "maximum": 76
+      },
+      "pairedStyleDifference": {
+        "minimum": -9,
+        "median": -9,
+        "maximum": -5
+      },
+      "quality": {
+        "minimum": 88,
+        "median": 90,
+        "maximum": 92
+      },
+      "type": {
+        "minimum": 95,
+        "median": 97,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, duet-archived-upper-figure-spacing a",
+          "anchorStyle": 78,
+          "style": 69,
+          "quality": 92,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, duet-archived-upper-figure-spacing b",
+          "anchorStyle": 81,
+          "style": 76,
+          "quality": 90,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, duet-archived-upper-figure-spacing c",
+          "anchorStyle": 81,
+          "style": 72,
+          "quality": 88,
+          "type": 95
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "a": [
+      {
+        "candidate": "duet-hand-ink-round-tips.png",
+        "sha256": "ba69d64504c124c61e77b5d6f7919eafb120f0c42821f70cc0a3afd07c094c2a",
+        "origin": "generated-retouch",
+        "variant": "Duet hand, round-tips",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet-archived-upper-figure-spacing a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 14,
+            "evidence": "The two diagonal figures frame white space, and the foreground thigh runs through the lower edge."
+          },
+          "values": {
+            "score": 13,
+            "evidence": "The navy, red, and gold arrangement holds. Peach skin and scarlet piping are more saturated."
+          },
+          "drawing": {
+            "score": 12,
+            "evidence": "Small facial contours are interrupted by bright flecks around the eyes and lips."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The gold chair has broad amber bands and fewer narrow white reflections."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The oversized serif, round volume badge, and stacked credits read clearly. The footer imprint is undersized."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Pull the foreground knee inward and reveal a narrow white strip below the seat."
+      },
+      {
+        "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+        "sha256": "0726225e9ddee74be85507d1d7dcde3f4e567126cd2eb2f85f74f39f2a53507f",
+        "origin": "generated-retouch",
+        "variant": "Duet foreground pale skin and shape, paint-and-crop",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet-archived-upper-figure-spacing a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The raised knee, seated smile, and space beneath the chair recover the reference's lower silhouette."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Cooler rose skin shadows and deeper navy bring the figures closer. The red trim remains vivid."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The seated eye and smile use clean contours. The hair and insignia carry more small marks."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The leg has a readable shadow shape. The chair and uniform use broader, smoother reflections."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The title overlap and lower-right credit stack are clear. The footer imprint reads smaller than the reference's."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add a narrow white highlight down the gold armrest, with a deeper brown band immediately beside it."
+      },
+      {
+        "candidate": "duet-archived-upper-figure-spacing.png",
+        "sha256": "1b47a40eb9e4e603f5e998d55f5a8f6daabdb66b535fadb926fb9f37ac102f92",
+        "origin": "generated-retouch",
+        "variant": "Duet earlier rounded-fingertips cover with raised standing figure and opened diagonal paper gap",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet-archived-upper-figure-spacing a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The standing head overlaps the masthead higher, while the thigh still extends through the bottom edge."
+          },
+          "values": {
+            "score": 13,
+            "evidence": "Warm coral skin and bright red piping dominate the deep blue and gold."
+          },
+          "drawing": {
+            "score": 12,
+            "evidence": "Highlights interrupt the contours around both faces, especially the seated character's eye."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The fabric and chair have broad smooth sheen, with concentrated sparkles on the small fittings."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The contrast serif, round badge, and credit placement fit the format. The tiny footer has less weight."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Give the seated eye a continuous dark upper lid and remove the overlapping gold-white flecks."
+      }
+    ],
+    "b": [
+      {
+        "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+        "sha256": "0726225e9ddee74be85507d1d7dcde3f4e567126cd2eb2f85f74f39f2a53507f",
+        "origin": "generated-retouch",
+        "variant": "Duet foreground pale skin and shape, paint-and-crop",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet-archived-upper-figure-spacing b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The contained knee and opposing poses preserve the page’s main diagonals, with a wider gap between the faces."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Cool navy, muted pink skin, and warm gold follow the reference, though the chair sits in a brighter orange range."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Clear facial contours carry the expressions, while the hands and uniform trim use more small, angular marks."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The broad skin gradients read well. The cuff, upholstery, and brass carry more fragmented highlights."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The cropped serif masthead, red title accent, volume seal, stacked credits, and bottom imprint establish the same reading order."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Reshape the chair’s reflection into a continuous cream-gold streak that bends around the upholstered arm."
+      },
+      {
+        "candidate": "duet-hand-ink-round-tips.png",
+        "sha256": "ba69d64504c124c61e77b5d6f7919eafb120f0c42821f70cc0a3afd07c094c2a",
+        "origin": "generated-retouch",
+        "variant": "Duet hand, round-tips",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet-archived-upper-figure-spacing b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The enlarged foreground leg runs off both edges and weights the lower left more heavily."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "Peach skin and hot orange upholstery shift the balance warmer, with sharper highlights on the faces."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The eye, lip, and finger accents are sharper and busier than the reference’s simple drawn contours."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "White facets break up the hand and hardware, while the dark jacket and chair have large smooth color fields."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The title, volume seal, and credit stack read clearly. The bottom imprint is smaller than the reference’s."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Bring the foreground knee back into the page and restore the dark wedge below it."
+      },
+      {
+        "candidate": "duet-archived-upper-figure-spacing.png",
+        "sha256": "1b47a40eb9e4e603f5e998d55f5a8f6daabdb66b535fadb926fb9f37ac102f92",
+        "origin": "generated-retouch",
+        "variant": "Duet earlier rounded-fingertips cover with raised standing figure and opened diagonal paper gap",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet-archived-upper-figure-spacing b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The higher standing head interrupts the masthead in a similar place, while the foreground leg dominates the lower left."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The cool uniform and blue-black hair fit, but the skin reads coral and the chair stays strongly orange."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The close-ups show heavy lip, lash, and fingertip accents where the reference uses fewer marks."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Bright skin and brass highlights resolve into more separate hard-edged patches than in the reference."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The masthead overlap, top title, seal, and lower-right credits produce a convincing volume cover."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Cool the foreground skin toward pale rose and merge the strongest highlights into a broad value turn."
+      }
+    ],
+    "c": [
+      {
+        "candidate": "duet-archived-upper-figure-spacing.png",
+        "sha256": "1b47a40eb9e4e603f5e998d55f5a8f6daabdb66b535fadb926fb9f37ac102f92",
+        "origin": "generated-retouch",
+        "variant": "Duet earlier rounded-fingertips cover with raised standing figure and opened diagonal paper gap",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet-archived-upper-figure-spacing c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The upper head sits close to the reference height. The enlarged foreground knee fills most of the lower left."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "Navy, red and gold carry the cover. The skin shifts toward warm coral."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "Fine strands and facial glints break up the stronger figure contours."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Sharp glints on fingers, buttons and the book make the surfaces similarly glossy."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized serif, round badge and stacked credits establish the hierarchy. The imprint is small."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Pull back the lower figure enough to show the knee bend and the lower edge of the seat."
+      },
+      {
+        "candidate": "duet-hand-ink-round-tips.png",
+        "sha256": "ba69d64504c124c61e77b5d6f7919eafb120f0c42821f70cc0a3afd07c094c2a",
+        "origin": "generated-retouch",
+        "variant": "Duet hand, round-tips",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet-archived-upper-figure-spacing c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 14,
+            "evidence": "The leaning head sits lower than in the reference, and the foreground thigh dominates the bottom crop."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The dark uniform and warm chair preserve the value split. Coral skin and hot red trim intensify it."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The faces have small, fragmented accents, especially around the eyes and hairline."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Bright facets interrupt the hand and metal highlights. The reference groups its reflections into larger shapes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The black masthead and badge read immediately. The credits and small imprint retain their expected positions."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Raise the leaning figure's head until its crown overlaps the top of the masthead."
+      },
+      {
+        "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+        "sha256": "0726225e9ddee74be85507d1d7dcde3f4e567126cd2eb2f85f74f39f2a53507f",
+        "origin": "generated-retouch",
+        "variant": "Duet foreground pale skin and shape, paint-and-crop",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet-archived-upper-figure-spacing c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The bent knee and seat re-establish the lower silhouette. The gap between the faces remains open."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Cool blush and a muted knee shadow bring the skin closer to the reference."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The reclining eye and mouth use clearer shapes. Hair accessories and lace still carry busy contours."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The leg has broad tonal transitions. The hands and furniture retain hard, bright specular accents."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title, volume medallion and stacked byline read in the expected order. The imprint remains small."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Merge the scattered white highlights across the book-holding fingers into two broad light shapes."
+      }
+    ]
+  }
+}
