@@ -1,8 +1,9 @@
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { mkdtemp, readFile, readdir, realpath, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { basename, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import test from 'node:test';
 import sharp from 'sharp';
@@ -455,6 +456,13 @@ test('paired style comparisons preserve reviewer-specific differences and enforc
   const [anchor, candidate] = record.groups[0];
   assert.throws(() => compareBlindReviews({ ...record, groups: [[anchor, anchor]] }), /at most once/);
   assert.throws(() => compareBlindReviews({ ...record, groups: [[anchor, { ...candidate, references: ['another cover'] }]] }), /same reference list/);
+  assert.throws(() => compareBlindReviews({ ...record, groups: [[
+    { ...anchor, referenceSha256: 'a'.repeat(64) }, { ...candidate, referenceSha256: 'b'.repeat(64) },
+  ]] }), /reference bytes differ/);
+  const [secondCandidate, secondAnchor] = record.groups[1];
+  assert.throws(() => compareBlindReviews({ ...record, groups: [
+    [{ ...anchor, sha256: 'a'.repeat(64) }, candidate], [secondCandidate, { ...secondAnchor, sha256: 'b'.repeat(64) }],
+  ] }), /image bytes differ for incumbent/);
 
   const folder = await directory(t);
   const file = join(folder, 'paired.json');
@@ -714,8 +722,9 @@ test('blind review packs preserve opaque pixels, strip metadata and keep input f
   assert.equal(images[0].original, await realpath(reference));
   const originals = await Promise.all(candidates.map((file) => realpath(file)));
   assert.deepEqual(images.slice(1).map(({ original }) => original).sort(), originals.sort());
-  for (const { id, original } of images) {
+  for (const { id, original, sha256 } of images) {
     const labeled = join(review, id + '.png');
+    assert.equal(sha256, createHash('sha256').update(await readFile(original)).digest('hex'));
     assert.ok((await sharp(original).metadata()).exif);
     assert.equal((await sharp(labeled).metadata()).exif, undefined);
     assert.deepEqual(await sharp(labeled).raw().toBuffer(), await sharp(original).raw().toBuffer());
@@ -725,6 +734,28 @@ test('blind review packs preserve opaque pixels, strip metadata and keep input f
   });
   assert.equal(cli('blind', reference, ...candidates, '--out', out).status, 1);
   assert.equal(cli('blind', reference, reference, candidates[0], '--out', join(folder, 'duplicate')).status, 1);
+
+  const assessment = join(folder, 'scores.json');
+  const scores = (drawing) => ({
+    axes: Object.fromEntries(Object.keys(axes).map(axis => [axis, { score: axis === 'drawing' ? drawing : 20, evidence: 'Compared at both scales.' }])),
+    quality: { score: 93, evidence: 'Clean finish.' }, type: { score: 94, evidence: 'Clear cover hierarchy.' },
+    nextCorrection: 'Taper the crease.', origin: 'generated-retouch',
+  });
+  const ratings = { reviewer: 'Blind reviewer', reference: 'ref-01', scales: { thumbnail: true, detail: true }, scores: { B: scores(17), A: scores(16) } };
+  await writeFile(assessment, JSON.stringify(ratings));
+  const restored = cli('unblind', key, assessment);
+  assert.equal(restored.status, 0, restored.stderr);
+  const reviews = JSON.parse(restored.stdout);
+  assert.deepEqual(reviews.map(item => item.candidate), images.slice(1).map(({ original }) => basename(original)));
+  assert.deepEqual(reviews.map(item => item.sha256), images.slice(1).map(({ sha256 }) => sha256));
+  assert.deepEqual(reviews.map(item => item.axes.drawing.score), [16, 17]);
+  assert.ok(reviews.every(item => item.referenceSha256 === images[0].sha256 && item.origin === 'generated-retouch'));
+  assert.match(cli('unblind', key, assessment, '--out', key).stderr, /EEXIST/);
+  await writeFile(assessment, JSON.stringify({ ...ratings, scores: { A: scores(16) } }));
+  assert.match(cli('unblind', key, assessment).stderr, /each candidate letter/);
+  await writeFile(assessment, JSON.stringify(ratings));
+  await writeFile(images[1].original, await readFile(images[2].original));
+  assert.match(cli('unblind', key, assessment).stderr, /original for A changed/);
 });
 
 test('blind review keeps distinct crop positions with their images after shuffling', async (t) => {

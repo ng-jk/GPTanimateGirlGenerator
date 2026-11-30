@@ -85,7 +85,9 @@ export function compareBlindReviews(record) {
 
   const reviewers = new Set();
   const candidates = new Map();
+  const fingerprints = new Map();
   let references;
+  let referenceFingerprint;
   for (const group of groups) {
     if (!Array.isArray(group) || group.length < 2) throw new Error('Each group needs the anchor and at least one contender.');
     const reviews = group.map(evaluate);
@@ -107,6 +109,15 @@ export function compareBlindReviews(record) {
     reviewers.add(reviewer);
 
     for (const review of reviews) {
+      if (review.referenceSha256) {
+        referenceFingerprint ??= review.referenceSha256;
+        if (referenceFingerprint !== review.referenceSha256) throw new Error('The reference bytes differ between matched reviews.');
+      }
+      if (review.sha256) {
+        const prior = fingerprints.get(review.candidate);
+        if (prior && prior !== review.sha256) throw new Error('The image bytes differ for ' + review.candidate + ' between matched reviews.');
+        fingerprints.set(review.candidate, review.sha256);
+      }
       if (review === baseline) continue;
       if (!candidates.has(review.candidate)) candidates.set(review.candidate, []);
       candidates.get(review.candidate).push({ reviewer, anchorStyle: baseline.score.style, ...review.score });

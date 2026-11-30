@@ -1,5 +1,5 @@
-import { randomInt } from 'node:crypto';
-import { mkdir, realpath, stat, writeFile } from 'node:fs/promises';
+import { createHash, randomInt } from 'node:crypto';
+import { mkdir, readFile, realpath, stat, writeFile } from 'node:fs/promises';
 import { basename, extname, join, resolve } from 'node:path';
 import sharp from 'sharp';
 import { validBox } from './core.mjs';
@@ -401,9 +401,11 @@ export async function blindReviewPack(reference, candidates, output, detailSpec)
   const key = join(folder, 'private-key.json');
   await mkdir(folder);
   await mkdir(review);
-  for (const { id, original } of entries) {
+  for (const entry of entries) {
+    const bytes = await readFile(entry.original);
+    entry.sha256 = createHash('sha256').update(bytes).digest('hex');
     // PNG output from open normalizes orientation and removes source metadata.
-    await open(original).png().toFile(join(review, id + '.png'));
+    await open(bytes).png().toFile(join(review, entry.id + '.png'));
   }
   const view = async (name, regionOf) => referenceBoard({
     columns: entries.length,

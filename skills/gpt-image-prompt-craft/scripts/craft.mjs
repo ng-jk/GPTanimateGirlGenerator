@@ -20,6 +20,7 @@ const usage = `GPT Image Prompt Craft
   craft verify CANDIDATE REFERENCE... [--region left,top,width,height] [--ref-region left,top,width,height] [--sheet FILE.png] [--out FILE.json]
   craft regions CANDIDATE REFERENCE REGIONS.json [--sheet FILE.png] [--out FILE.json]
   craft blind REFERENCE CANDIDATE CANDIDATE... --out NEW_DIRECTORY [--regions REGIONS.json]
+  craft unblind PRIVATE-KEY.json SCORES.json [--out NEW_FILE.json]
   craft mask TARGET [--edit-region left,top,width,height]... [--edit-polygon FILE.json]... [--guide] --out FILE.png
   craft drift BEFORE AFTER --edit-region left,top,width,height [--edit-region ...] [--out FILE.json]
   craft edges BEFORE AFTER [--region left,top,width,height] [--out FILE.json]
@@ -70,6 +71,7 @@ const spec = {
   verify: { paths: 2, variadic: true, options: ['region', 'ref-region', 'out', 'sheet'] },
   regions: { paths: 3, options: ['out', 'sheet'] },
   blind: { paths: 3, variadic: true, options: ['out', 'regions'], out: true },
+  unblind: { paths: 2, options: ['out'] },
   mask: { paths: 1, options: ['edit-region', 'edit-polygon', 'guide', 'out'], out: true },
   drift: { paths: 2, options: ['out', 'edit-region'] },
   edges: { paths: 2, options: ['out', 'region'] },
@@ -82,9 +84,9 @@ const spec = {
 async function load(path) {
   return JSON.parse((await readFile(path, 'utf8')).replace(/^\uFEFF/, ''));
 }
-async function emit(value, out) {
+async function emit(value, out, options) {
   const content = (typeof value === 'string' ? value : JSON.stringify(value, null, 2)) + '\n';
-  if (out) await writeFile(out, content);
+  if (out) await writeFile(out, content, options);
   else process.stdout.write(content);
 }
 
@@ -254,6 +256,11 @@ async function main() {
       const { blindReviewPack } = await import('./vision.mjs');
       const detailSpec = values.regions === undefined ? undefined : await load(values.regions);
       return emit(await blindReviewPack(first, paths.slice(1), values.out, detailSpec));
+    }
+    case 'unblind': {
+      const { unblindReview } = await import('./unblind.mjs');
+      const [key, scores] = await Promise.all([load(first), load(second)]);
+      return emit(await unblindReview(key, scores), values.out, { flag: 'wx' });
     }
     case 'mask': {
       const { createEditMask } = await import('./vision.mjs');

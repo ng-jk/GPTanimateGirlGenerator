@@ -44,6 +44,16 @@ Rate each axis from 0 to 20. Use 20 only when no distinguishing style difference
 
 Quality covers visible technical execution. Type covers whether it is the requested medium and deliverable. Record both out of 100 with visual justification. They cannot rescue the style score. The strict gate requires 100 style, 90 quality, and 90 type. In the JSON use `method: "independent-visual"`, a named reviewer, candidate ID, a reference ID list, `scales: {thumbnail:true, detail:true}`, the five `axes` entries with `score` and `evidence`, and separate `quality` and `type` entries in the same format. A failed style score also needs `nextCorrection`.
 
+## Resolve blind scores to verified originals
+
+Complete the letter scores before opening the key. Set `reviewer` to the reviewer ID, `reference` to the reference ID, and `scales` to the two views they inspected. Put one object in `scores` per candidate letter. Each uses the five `axes`, `quality`, `type`, and `nextCorrection` fields above. Add `origin` and `variant` from your run records after scoring when you need them for the gate or ledger.
+
+```shell
+node scripts/craft.mjs unblind review-round/private-key.json examples/blind-scores.json --out review-group.json
+```
+
+`unblind` checks the SHA-256 digests of the source and each original used to prepare the pack. It substitutes the filename for each letter and produces one review array for `paired`. It requires a key written by a version of `blind` that records digests. Keep the original files where the key recorded them until the scores are resolved.
+
 ## Compare independent scores against the same cover
 
 When reviewers use different parts of the scoring range, include the current candidate in each pack. After unblinding, save its candidate ID under `anchor` in a JSON object. Set `groups` to an array of review arrays, one per fresh reviewer. Each review uses the format above. All reviews within a group have the same reviewer name, and each group uses the same reference list and includes the anchor.
@@ -52,7 +62,7 @@ When reviewers use different parts of the scoring range, include the current can
 node scripts/craft.mjs paired blind-groups.json --out comparison.json
 ```
 
-For each contender, the report counts style wins, ties and losses among packs that included it. It also summarizes its absolute scores and the style difference against the anchor from the same reviewer. Use those differences to decide which revision to retest. Keep the actual review records for acceptance. The strict `gate` still uses an individual eligible review per selected image.
+For each contender, the report counts style wins, ties and losses among packs that included it. It also summarizes its absolute scores and the style difference against the anchor from the same reviewer. When the records carry digests, `paired` checks that repeat appearances use the same image bytes. Use the differences to decide which revision to retest. Keep the actual review records for acceptance. The strict `gate` still uses an individual eligible review per selected image.
 
 ## Track the origin of a render
 
