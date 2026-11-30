@@ -915,6 +915,12 @@ Three edits used the same crown and fringe crops. The paint-only prompt kept the
 
 The proof-assisted edit scored 87 and 88 for style against 86 and 84 for the starting cover. Illustration finish was 94 and 93. It held the reference ratio within 0.07% and changed 5.78% of sampled pixels outside the planned window. It enters the shortlist at the lower blind score of 87. The main light still reads as one band in places, and the hair still sweeps wider around the waist. The ten-cover average rises to 81.7, with zero of ten at 100. The ledger holds 735 complete covers and 1,297 blind rechecks. [Paint, trim and drift](epee-fringe-facets-measurements.json) · [Current selection](reviews.json)
 
+## Refitting the stronger Épée fringe repaint
+
+Three refits started from the narrow paint-only Épée cover. Two asked to extend the existing side artwork and paper, with and without the correctly proportioned selected cover as a format guide. The third asked to shorten the page vertically. The extension with words alone returned at the same 938 × 1677 pixels, 3.44% narrower than the reference. The guide-assisted extension and vertical trim both returned at 954 × 1648, within 0.07% of the reference ratio. [Exact prompts and inputs](epee-fringe-trim-experiments.json) · [Frame and fringe measurements](epee-fringe-trim-measurements.json)
+
+The extension with words alone tied the selected cover at 89 and beat it 86 to 83 while retaining the narrower frame. The guide-assisted extension scored 88 and 80 for style against 89 and 85 for the selected cover. Reviewers saw the face and credits move down. The vertical trim won 86 to 83 and lost 82 to 85, with reviewers identifying a more continuous feathered fringe highlight. The shortlist stays at 81.7 with zero of ten at 100. The ledger holds 738 complete covers and 1,303 blind rechecks. [Independent blind scores](epee-fringe-trim-paired.json) · [Current selection](reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

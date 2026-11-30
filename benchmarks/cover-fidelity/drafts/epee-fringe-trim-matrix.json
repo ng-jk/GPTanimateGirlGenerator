@@ -1,0 +1,23 @@
+{
+  "baseline": "extend",
+  "variants": [
+    {
+      "id": "extend",
+      "without": [
+        "format"
+      ]
+    },
+    {
+      "id": "ratio-guide"
+    },
+    {
+      "id": "vertical-trim",
+      "without": [
+        "format"
+      ],
+      "change": [
+        "Keep the full width of Image 1. Shorten only the page height by about 3.4 percent. Take a very thin sliver of unused space from the top and the rest from the bottom edge below the publisher imprint. Preserve every visible word and the full original artwork in the remaining page. Leave the exact width and center details intact."
+      ]
+    }
+  ]
+}
