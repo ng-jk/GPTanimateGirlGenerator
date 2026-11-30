@@ -1,0 +1,380 @@
+{
+  "anchor": "duet-masthead-bleed-words.png",
+  "references": [
+    "ref-18"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, knee layer a",
+    "independent blind visual reviewer, knee layer b"
+  ],
+  "comparisons": [
+    {
+      "candidate": "duet-knee-layer-placement.png",
+      "reviewed": 2,
+      "wins": 2,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 75,
+        "median": 76.5,
+        "maximum": 78
+      },
+      "pairedStyleDifference": {
+        "minimum": 7,
+        "median": 10.5,
+        "maximum": 14
+      },
+      "quality": {
+        "minimum": 88,
+        "median": 88.5,
+        "maximum": 89
+      },
+      "type": {
+        "minimum": 97,
+        "median": 97,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, knee layer a",
+          "anchorStyle": 71,
+          "style": 78,
+          "quality": 88,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, knee layer b",
+          "anchorStyle": 61,
+          "style": 75,
+          "quality": 89,
+          "type": 97
+        }
+      ]
+    },
+    {
+      "candidate": "duet-knee-layer-words.png",
+      "reviewed": 2,
+      "wins": 2,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 71,
+        "median": 74,
+        "maximum": 77
+      },
+      "pairedStyleDifference": {
+        "minimum": 6,
+        "median": 8,
+        "maximum": 10
+      },
+      "quality": {
+        "minimum": 88,
+        "median": 88.5,
+        "maximum": 89
+      },
+      "type": {
+        "minimum": 97,
+        "median": 97,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, knee layer a",
+          "anchorStyle": 71,
+          "style": 77,
+          "quality": 89,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, knee layer b",
+          "anchorStyle": 61,
+          "style": 71,
+          "quality": 88,
+          "type": 97
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "knee-layer-a": [
+      {
+        "candidate": "duet-knee-layer-placement.png",
+        "sha256": "f11b69a24a630d088276c80ba3bbdfcd047a2a738f8ba0ff356d9ef87383045f",
+        "origin": "generated-retouch",
+        "variant": "Duet foreground silhouette, placement",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, knee layer a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The upper figures overlap the oversized title and leave a clear white opening between their faces. A narrow white strip also survives beneath the foreground figure."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Navy, red, and gold carry the same broad color hierarchy. The foreground skin has warmer peach midtones and weaker rose shadows than the source."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The raised knee has an uninterrupted rounded contour, while the source breaks the thigh silhouette with angular garment overlaps."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The armrest carries broad bands of cream and pink reflection, while the buckles and shoulder trim add many small, sharp glints."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized black serif title and left volume roundel establish the same hierarchy, although the credits use a hard white outline where the source has a diffuse halo."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Shape the lower thigh with a cooler rose shadow plane and give the overlapping hem a clearer inked edge."
+      },
+      {
+        "candidate": "duet-masthead-bleed-words.png",
+        "sha256": "f339be66a825f9ecc0fab3a0e6492d7508776f6cdf9f469e3248d3d2388c1b32",
+        "origin": "generated-retouch",
+        "variant": "masthead bleed, words",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, knee layer a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The broad foreground diagonal echoes the source, but the raised leg exits through both the left and bottom edges and closes much of the white beneath the figures."
+          },
+          "values": {
+            "score": 13,
+            "evidence": "Intense orange and near-white reflections across the chair compete with the faces for the lightest accents."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The reclining hand has several long, nearly parallel fingers. The source has more variation in finger angle and more visible ink at the knuckles."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "Broken white glints and thin luminous edge streaks give the chair a polished metal appearance. The source groups its reflections in broader painted bands."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The title, roundel, and stacked credits occupy comparable positions, though the publisher mark sits entirely on white and the credits have a crisp outline."
+          }
+        },
+        "quality": {
+          "score": 84,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Group the chair reflections into a few broad cream and pale pink bands, with muted plum shadows under the fingers."
+      },
+      {
+        "candidate": "duet-knee-layer-words.png",
+        "sha256": "f125a569d5cb7a3a4c02882d4fb4e3470c36c79b87eb285f1f430008c6fe427e",
+        "origin": "generated-retouch",
+        "variant": "Duet foreground silhouette, words",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, knee layer a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The white opening between the faces and the title overlap read clearly at thumbnail size. The taller knee and skirt sweep fill most of the lower margin."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The navy uniform and golden chair separate clearly, but the raised leg stays peach through much of the midtone range and has a smaller pale highlight than the source."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The eyes and mouth use small reflective accents amid fine contours, while the source defines those features with more continuous dark ink."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The armrest uses broad warm reflections and finger shadows, but the hair and epaulettes break into many small glossy facets."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The black serif masthead and left roundel retain the print hierarchy, although the compact Japanese title line and hard-edged credit outlines differ from the source."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Strengthen the dark eye and mouth contours and reduce the small highlights around them so the expressions read at thumbnail size."
+      }
+    ],
+    "knee-layer-b": [
+      {
+        "candidate": "duet-masthead-bleed-words.png",
+        "sha256": "f339be66a825f9ecc0fab3a0e6492d7508776f6cdf9f469e3248d3d2388c1b32",
+        "origin": "generated-retouch",
+        "variant": "masthead bleed, words",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, knee layer b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 12,
+            "evidence": "The oversized serif title and opposing figures establish the source hierarchy, but the foreground thigh runs out of the left and bottom edges, crowding the lower white area."
+          },
+          "values": {
+            "score": 11,
+            "evidence": "The navy and red uniform palette carries over, while the skin reads as warmer salmon and the gold reaches brighter orange-white peaks."
+          },
+          "drawing": {
+            "score": 12,
+            "evidence": "The reclined figure's eye and lips have clusters of tiny glints where the source uses simpler shapes and more visible ink."
+          },
+          "material": {
+            "score": 10,
+            "evidence": "The chair has numerous thin, bright reflective streaks. The source groups its gold reflections into wider, irregular strokes with brown interruptions."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The serif title, red Japanese accent, round volume badge and lower-right credits follow the source hierarchy. The credit outlines and diamond rules are sharper than the source's soft halos and plain rules."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the chair with fewer, wider yellow-white reflection bands broken by broad brown shadow shapes."
+      },
+      {
+        "candidate": "duet-knee-layer-words.png",
+        "sha256": "f125a569d5cb7a3a4c02882d4fb4e3470c36c79b87eb285f1f430008c6fe427e",
+        "origin": "generated-retouch",
+        "variant": "Duet foreground silhouette, words",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, knee layer b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The bent leg has a readable silhouette and overlaps the lower figure cleanly, though the dark upholstery still fills more of the bottom edge than in the source."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The chair's muted gold and brown bands fit the source palette, but the foreground skin stays peach through its lit areas where the source approaches cool pink-white."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The resting hand has a continuous ink contour, with more sculpted knuckle details and narrow tapered fingertips than the source."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The broad strokes on the armrest are closer to the source, while the seat back and thigh rely more heavily on long, even gradients."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The title and volume badge have the right relative weight. The lower-right credits have crisp white strokes and diamond-centered rules where the source uses diffuse white halos and simpler rules."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the foreground thigh gradient into a broad pale highlight and a distinct mauve shadow plane at the skirt edge."
+      },
+      {
+        "candidate": "duet-knee-layer-placement.png",
+        "sha256": "f11b69a24a630d088276c80ba3bbdfcd047a2a738f8ba0ff356d9ef87383045f",
+        "origin": "generated-retouch",
+        "variant": "Duet foreground silhouette, placement",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, knee layer b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The full foreground silhouette and white strip beneath the seat restore the source's lower breathing room, though the two heads still sit farther apart."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The leg has a pale highlight and a discrete mauve shadow plane, while the cheeks and red trim remain warmer and more saturated than the source."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The knee outline and crease read clearly in ink, but the faces still depend on clustered lash, lip and hair glints where the source uses longer contours and fewer small marks."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The chair and foreground skin have broad, legible paint shapes. The densely patterned book and bright collar ornaments add a concentration of metallic detail absent from the equivalent areas of the source."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The cropped serif title, Japanese accent and small volume badge reproduce the source's hierarchy. The credit names have a hard white keyline in place of the source's soft halo."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Simplify the two faces by grouping the small eye and lip glints into a few highlights and making the eyelid and mouth contours carry the expressions."
+      }
+    ]
+  }
+}

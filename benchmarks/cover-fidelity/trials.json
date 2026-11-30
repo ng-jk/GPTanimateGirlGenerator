@@ -34518,6 +34518,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Reduce the foreground thigh’s scale and raise the upper figure’s head slightly to recover more of the source’s negative space and cover balance."
+    },
+    {
+      "candidate": "duet-knee-layer-placement.png",
+      "sha256": "f11b69a24a630d088276c80ba3bbdfcd047a2a738f8ba0ff356d9ef87383045f",
+      "origin": "generated-retouch",
+      "variant": "Duet foreground silhouette, placement",
+      "references": [
+        "ref-18"
+      ],
+      "reviewer": "independent blind visual reviewer, knee layer a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The upper figures overlap the oversized title and leave a clear white opening between their faces. A narrow white strip also survives beneath the foreground figure."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "Navy, red, and gold carry the same broad color hierarchy. The foreground skin has warmer peach midtones and weaker rose shadows than the source."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "The raised knee has an uninterrupted rounded contour, while the source breaks the thigh silhouette with angular garment overlaps."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The armrest carries broad bands of cream and pink reflection, while the buckles and shoulder trim add many small, sharp glints."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The oversized black serif title and left volume roundel establish the same hierarchy, although the credits use a hard white outline where the source has a diffuse halo."
+        }
+      },
+      "quality": {
+        "score": 88,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Shape the lower thigh with a cooler rose shadow plane and give the overlapping hem a clearer inked edge."
+    },
+    {
+      "candidate": "duet-knee-layer-words.png",
+      "sha256": "f125a569d5cb7a3a4c02882d4fb4e3470c36c79b87eb285f1f430008c6fe427e",
+      "origin": "generated-retouch",
+      "variant": "Duet foreground silhouette, words",
+      "references": [
+        "ref-18"
+      ],
+      "reviewer": "independent blind visual reviewer, knee layer a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The white opening between the faces and the title overlap read clearly at thumbnail size. The taller knee and skirt sweep fill most of the lower margin."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The navy uniform and golden chair separate clearly, but the raised leg stays peach through much of the midtone range and has a smaller pale highlight than the source."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "The eyes and mouth use small reflective accents amid fine contours, while the source defines those features with more continuous dark ink."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The armrest uses broad warm reflections and finger shadows, but the hair and epaulettes break into many small glossy facets."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The black serif masthead and left roundel retain the print hierarchy, although the compact Japanese title line and hard-edged credit outlines differ from the source."
+        }
+      },
+      "quality": {
+        "score": 89,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Strengthen the dark eye and mouth contours and reduce the small highlights around them so the expressions read at thumbnail size."
     }
   ],
   "crossChecks": [
@@ -51360,6 +51452,50 @@
         "type": 97
       },
       "note": "Round and vary the pointed knuckle shadows so each follows the shape of its finger, and add the source's short, fine ink creases."
+    },
+    {
+      "candidate": "duet-masthead-bleed-words.png",
+      "reference": "ref-18",
+      "group": "knee-layer-a",
+      "scores": {
+        "style": 71,
+        "quality": 84,
+        "type": 96
+      },
+      "note": "Group the chair reflections into a few broad cream and pale pink bands, with muted plum shadows under the fingers."
+    },
+    {
+      "candidate": "duet-masthead-bleed-words.png",
+      "reference": "ref-18",
+      "group": "knee-layer-b",
+      "scores": {
+        "style": 61,
+        "quality": 86,
+        "type": 96
+      },
+      "note": "Repaint the chair with fewer, wider yellow-white reflection bands broken by broad brown shadow shapes."
+    },
+    {
+      "candidate": "duet-knee-layer-words.png",
+      "reference": "ref-18",
+      "group": "knee-layer-b",
+      "scores": {
+        "style": 71,
+        "quality": 88,
+        "type": 97
+      },
+      "note": "Break the foreground thigh gradient into a broad pale highlight and a distinct mauve shadow plane at the skirt edge."
+    },
+    {
+      "candidate": "duet-knee-layer-placement.png",
+      "reference": "ref-18",
+      "group": "knee-layer-b",
+      "scores": {
+        "style": 75,
+        "quality": 89,
+        "type": 97
+      },
+      "note": "Simplify the two faces by grouping the small eye and lip glints into a few highlights and making the eyelid and mouth contours carry the expressions."
     }
   ]
 }

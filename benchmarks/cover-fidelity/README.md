@@ -951,6 +951,12 @@ Both prompts asked for shorter, rounder tips on the hanging hand while preservin
 
 Both edits kept the 954 × 1648 canvas. The share of sampled pixels changed outside the planned window was 1.82% for the fingertip edit and 1.31% with the added skin paint. [Frame, paint and drift measurements](duet-hand-ink-measurements.json)
 
+## Rebuilding Duet's foreground overlap
+
+Two prompts revised the knee, dark hem, rear leg and low seat. The prompts shared the same target and wording. One added a transparent guide with four overlapping shapes. The guided edit scored 78 and 75 for style. The words-only edit scored 77 and 71. The shortlist cover scored 71 and 61 in the same groups. Both new covers received one 88 and one 89 for finish. Reviewers identified a clearer foreground silhouette and white below the seat on the guided cover, with remaining differences in skin light and fine glints around the faces. [Prompts and guide](duet-knee-layer-experiments.json) · [Blind comparisons](duet-knee-layer-paired.json)
+
+Near-white coverage in the sampled strip beneath the seat was 33.82% with the guide, 5.65% with words alone, and 100% in the source. Both edits kept the 954 × 1648 canvas. Outside the planned window, 1.53% of sampled pixels changed with the guide and 6.49% with words alone. The shortlist remained at 81.7 with zero of ten at 100. This brought the ledger to 752 covers and 1,334 blind rechecks. [Frame, paint and drift measurements](duet-knee-layer-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
