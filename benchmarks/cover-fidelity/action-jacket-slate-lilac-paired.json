@@ -1,0 +1,535 @@
+{
+  "anchor": "action-matched-material-details-with-board.png",
+  "references": [
+    "ref-08"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, action-jacket-slate-lilac a",
+    "independent blind visual reviewer, action-jacket-slate-lilac b",
+    "independent blind visual reviewer, action-jacket-slate-lilac c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "action-collar-jacket-light-collar.png",
+      "reviewed": 3,
+      "wins": 2,
+      "ties": 0,
+      "losses": 1,
+      "style": {
+        "minimum": 78,
+        "median": 88,
+        "maximum": 89
+      },
+      "pairedStyleDifference": {
+        "minimum": -5,
+        "median": 3,
+        "maximum": 6
+      },
+      "quality": {
+        "minimum": 89,
+        "median": 92,
+        "maximum": 95
+      },
+      "type": {
+        "minimum": 96,
+        "median": 97,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, action-jacket-slate-lilac a",
+          "anchorStyle": 83,
+          "style": 89,
+          "quality": 92,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, action-jacket-slate-lilac b",
+          "anchorStyle": 85,
+          "style": 88,
+          "quality": 95,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, action-jacket-slate-lilac c",
+          "anchorStyle": 83,
+          "style": 78,
+          "quality": 89,
+          "type": 96
+        }
+      ]
+    },
+    {
+      "candidate": "action-jacket-slate-lilac.png",
+      "reviewed": 3,
+      "wins": 0,
+      "ties": 0,
+      "losses": 3,
+      "style": {
+        "minimum": 77,
+        "median": 80,
+        "maximum": 81
+      },
+      "pairedStyleDifference": {
+        "minimum": -6,
+        "median": -5,
+        "maximum": -2
+      },
+      "quality": {
+        "minimum": 87,
+        "median": 89,
+        "maximum": 91
+      },
+      "type": {
+        "minimum": 96,
+        "median": 96,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, action-jacket-slate-lilac a",
+          "anchorStyle": 83,
+          "style": 81,
+          "quality": 89,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, action-jacket-slate-lilac b",
+          "anchorStyle": 85,
+          "style": 80,
+          "quality": 91,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, action-jacket-slate-lilac c",
+          "anchorStyle": 83,
+          "style": 77,
+          "quality": 87,
+          "type": 96
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "a": [
+      {
+        "candidate": "action-matched-material-details-with-board.png",
+        "sha256": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
+        "origin": "generated-retouch",
+        "variant": "Action localized skin, satin, and steel retouch, with-board",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action-jacket-slate-lilac a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "Recreates the sweeping pose, with a lower head and a more horizontal arm. The diagonal chain competes with the silhouette."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Navy, scarlet and gold are close. The jacket has wider, darker midtones than the reference."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Clear hair and facial contours, with heavier exterior strokes and extra fine marks around the eye."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Gold and chain surfaces read clearly. The jacket flap has a broad gradient where the reference breaks the sheen across folds."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "Oversized serif title, stacked credits and rimmed volume badge read in the expected order. The title ends slightly higher."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Split the jacket flap reflection into a cyan fold plane and two short violet streaks that follow the raised and turned edges."
+      },
+      {
+        "candidate": "action-collar-jacket-light-collar.png",
+        "sha256": "9498f0ebee48a203242980f999b29fe69a7089395228881254d8b02e16a91326",
+        "origin": "generated-retouch",
+        "variant": "Action collar and jacket light, collar",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action-jacket-slate-lilac a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The raised face, open arm and kicked-back boot make a cohesive diagonal. The thin left chain leaves more open space than the reference."
+          },
+          "values": {
+            "score": 19,
+            "evidence": "Cyan and violet reflections across the dark navy match closely. The red edging is brighter and more saturated."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "Faceted hair tips and articulated fabric folds are close. The large lash and mouth contours read heavier."
+          },
+          "material": {
+            "score": 18,
+            "evidence": "The flap and skirt have colored reflections that follow the folds. Gold accents are sharper and glossier."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The dominant serif masthead, red title accent and number badge reproduce the hierarchy. The credit block sits slightly low."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Thicken the left chain loop and bring one moderately sized link up behind the extended arm to restore the reference's edge framing."
+      },
+      {
+        "candidate": "action-jacket-slate-lilac.png",
+        "sha256": "aa47d6f7c97052c275ff8df19a4e131fd5e1e361ba3f66b118cf6c4e50873412",
+        "origin": "generated-retouch",
+        "variant": "Action broad slate-teal reflection and short lilac turn on the jacket fold",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action-jacket-slate-lilac a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The outstretched arm and whipping skirt give the right movement. The heavy diagonal chain fills the left-side opening."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The large jacket flap is darker and flatter, with less cyan separation against the surrounding navy."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The outer contour is crisp. The almost uninterrupted flap has fewer interior seams and fold breaks."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The jacket sheen spreads evenly across the flap. The reference shows distinct reflective facets and stronger turns at the edges."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The masthead, volume seal and stacked credits are convincing. The artwork overlaps less of the title's lower edge."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Draw a sharply turning secondary fold across the upper flap and let its narrow cyan reflection fade into the violet sheen."
+      }
+    ],
+    "b": [
+      {
+        "candidate": "action-matched-material-details-with-board.png",
+        "sha256": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
+        "origin": "generated-retouch",
+        "variant": "Action localized skin, satin, and steel retouch, with-board",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action-jacket-slate-lilac b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The sweeping pose and heavy chain frame read well. The skirt spreads farther left and the torso is more enclosed."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Navy, teal, violet and warm gold are close. The central fold stays darker through the turn."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "Tapered hair and fold marks are convincing. The outer contours are more consistently crisp."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The coat has a coherent sheen. The cyan and lilac reflections are smoother and less varied than the reference."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif title, red accent and round volume mark set the right hierarchy. The bottom imprint has less weight."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Extend a broken blue-cyan reflection along the fold turning toward the lower center, with a small lilac patch inside it."
+      },
+      {
+        "candidate": "action-jacket-slate-lilac.png",
+        "sha256": "aa47d6f7c97052c275ff8df19a4e131fd5e1e361ba3f66b118cf6c4e50873412",
+        "origin": "generated-retouch",
+        "variant": "Action broad slate-teal reflection and short lilac turn on the jacket fold",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action-jacket-slate-lilac b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The arm, skirt sweep and large chain links carry the same diagonal energy. The skirt still projects farther into the left margin."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The main coat plane is more uniformly slate blue and loses much of the cyan-to-navy separation."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Fine facial and hair details hold up. The coat's angular crease above the highlight reads weakly."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The broad lavender reflection looks diffuse across the otherwise even coat panel."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "Title overlap, badge placement and credits are close. The bottom imprint is comparatively slight."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Restore a clear angular fold above the lavender reflection, with a narrow dark crease and a cool highlight on its turned edge."
+      },
+      {
+        "candidate": "action-collar-jacket-light-collar.png",
+        "sha256": "9498f0ebee48a203242980f999b29fe69a7089395228881254d8b02e16a91326",
+        "origin": "generated-retouch",
+        "variant": "Action collar and jacket light, collar",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action-jacket-slate-lilac b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The pose and pointed cloth silhouette read well. The much smaller links along the left and waist weaken the chain framing."
+          },
+          "values": {
+            "score": 18,
+            "evidence": "The fold has the closest navy, cyan and mauve value separation. The cyan and red are slightly too saturated."
+          },
+          "drawing": {
+            "score": 18,
+            "evidence": "The eye, hair and sharp cloth creases have strong definition. Several silhouette edges are heavier than the reference."
+          },
+          "material": {
+            "score": 18,
+            "evidence": "The folded coat has varied cool reflections and distinct planes. The edge glow is a little more continuous than the reference."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "Title and volume mark are well balanced over the figure. The publisher imprint needs more visual presence."
+          }
+        },
+        "quality": {
+          "score": 95,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Enlarge the links on the left-edge chain and through the middle crossing so the chain frames the figure at cover size."
+      }
+    ],
+    "c": [
+      {
+        "candidate": "action-collar-jacket-light-collar.png",
+        "sha256": "9498f0ebee48a203242980f999b29fe69a7089395228881254d8b02e16a91326",
+        "origin": "generated-retouch",
+        "variant": "Action collar and jacket light, collar",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action-jacket-slate-lilac c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 14,
+            "evidence": "The sweeping arm and skirt echo the reference, while the thin chain leaves the lower left sparse."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Cyan and violet reflections are well placed, with brighter, more saturated blues."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Hair and garment folds have crisp angular contours. Interior lines carry more weight."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The jacket has distinct reflective planes, with smoother transitions than the printed cloth."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif title and round badge match the hierarchy. The footer imprint is smaller."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Strengthen the lower-left chain with a few large, tilted links to restore a diagonal through the white space."
+      },
+      {
+        "candidate": "action-matched-material-details-with-board.png",
+        "sha256": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
+        "origin": "generated-retouch",
+        "variant": "Action localized skin, satin, and steel retouch, with-board",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action-jacket-slate-lilac c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The open-arm gesture, kicked skirt and diagonal chain create a similar sweep. The torso occupies a tighter crop."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Teal, cobalt and violet sit close to the reference, though the skirt shadows are deeper."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Hair strands and bent folds have varied edges. Several metal and fabric outlines remain heavier."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Jacket highlights follow the folds, with convincing painted reflections. The gold fold accent is comparatively sharp."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The masthead and volume badge read at the intended scale. The footer imprint is smaller."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Lift the inner jacket flap toward pale cyan so it reads as a separate illuminated plane against the dark outer cloth."
+      },
+      {
+        "candidate": "action-jacket-slate-lilac.png",
+        "sha256": "aa47d6f7c97052c275ff8df19a4e131fd5e1e361ba3f66b118cf6c4e50873412",
+        "origin": "generated-retouch",
+        "variant": "Action broad slate-teal reflection and short lilac turn on the jacket fold",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action-jacket-slate-lilac c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "Broad chain links reinforce the sweeping silhouette, with a larger uninterrupted skirt and thigh toward the bottom."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The front jacket panel stays muted and even where the reference has brighter cyan and lavender peaks."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The hair retains lively strand edges, while the large front cloth panel has few interior fold marks."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The softened jacket shading reduces the angular, reflective character of the cloth."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The serif masthead, volume disc and stacked credits read clearly. The footer imprint has less presence."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Give the lower jacket panel a distinct cyan fold ridge and a short lavender reflected streak that follows its turn."
+      }
+    ]
+  }
+}

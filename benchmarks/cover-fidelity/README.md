@@ -1277,6 +1277,16 @@ The turquoise sash edit beat the selected cover in all three matched style revie
 
 The alternate reframe brought the earlier cover from 3.00% narrower than the reference to within 0.07%. Its style scores were 80, 82 and 81, with one win and one tie against the selected cover. The sash repaint joins the shortlist at its lowest style score of 79. The outgoing cover's archival score of 82 came from a different set of reviews, so the recorded ten-cover average moves from 82.1 to 81.8 despite the three direct wins. Zero covers reach 100. The ledger holds 854 renders and 1,778 blind rechecks. [Updated selection](reviews.json)
 
+## Repainting Action's teal jacket fold
+
+GPT Image widened the slate-teal reflection and added a lilac turn to the jacket below the extended arm. The edit scored 81, 80 and 77 for style, against 83, 85 and 83 for the selected cover. The older collar repaint scored 89, 88 and 78. The new reflection brought mean luminance in the broad jacket crop from 0.413 to 0.428, against 0.442 in the reference. Reviewers still saw a flatter blue fold with less cyan-to-navy separation. They found stronger blue and mauve separation on the older collar repaint and flagged its thin chain at the left edge. The new edit held the aspect ratio within 0.07% and changed 3.25% of sampled pixels outside the planned window. [Prompt and crop recipe](action-jacket-slate-lilac-experiments.json) · [Blind comparisons](action-jacket-slate-lilac-paired.json) · [Measurements](action-jacket-slate-lilac-measurements.json)
+
+## Adding a diagonal fold beneath Tide's red binding
+
+The new crease scored 84, 80 and 73 for style, against 85, 80 and 74 for the selected cover. It held the source aspect ratio within 0.07% and changed 1.19% of sampled pixels outside the knee window. The earlier lower-geometry render scored 81, 86 and 78 with finish scores of 92, 94 and 90. Two reviewers preferred its angled leg shape and more visible red-edged cuff, and identified repetitive grain and darker blue than in the source. The new local edit retained the broad horizontal foreground. [Prompt and crop recipe](tide-knee-angled-fold-under-binding-experiments.json) · [Blind comparisons](tide-knee-angled-fold-under-binding-paired.json) · [Measurements](tide-knee-angled-fold-under-binding-measurements.json)
+
+The ten-cover shortlist averages 81.8 for recorded style, with zero at 100. The ledger holds 856 renders and 1,794 blind rechecks. [Current selection](reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

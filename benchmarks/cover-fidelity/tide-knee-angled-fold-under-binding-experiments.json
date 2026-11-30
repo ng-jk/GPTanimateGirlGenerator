@@ -1,0 +1,24 @@
+{
+  "method": "Use two matching blue cloth crops to add one crease below the red binding. Compare the edit with its starting cover and an earlier lower-geometry revision.",
+  "origin": "generated-retouch",
+  "reference": "ref-07",
+  "anchor": "tide-shape-junction-folded-binding.png",
+  "target": "tide-shape-junction-folded-binding.png",
+  "archive": "tide-lower-geometry-guide.png",
+  "candidate": "tide-knee-angled-fold-under-binding.png",
+  "sampling": "regions/tide-knee-angled-fold-under-binding.json",
+  "reviewRegions": "regions/tide-knee-angled-fold-under-binding.json",
+  "draft": "drafts/tide-knee-angled-fold-under-binding.json",
+  "targetSha256": "c158b0217f12823a8351ce0c7b8c3312bb3f8b3de5acbfb467dd5310071389f8",
+  "archiveSha256": "2b5f4f720cf44087796514e1406ec2951fa827856be015cb7cc4bfe73d4e38ce",
+  "board": {
+    "file": "tide-knee-angled-fold-under-binding-board.png",
+    "recipe": "boards/tide-knee-angled-fold-under-binding.json",
+    "sha256": "9d34ec7626b01a5c11f81f652bdd52d858e98101b1f1cc6335b3a068f7e54f7f"
+  },
+  "attachments": [
+    "tide-shape-junction-folded-binding.png",
+    "tide-knee-angled-fold-under-binding-board.png"
+  ],
+  "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nPaint a short diagonal knee fold immediately under the existing red turned binding.\n\nChange only these elements:\n- On the dark blue knee in the lower right just beneath the red turned edge, paint a short curved dark indigo crease descending diagonally toward the lower left. Start it at the current binding corner then let it turn around the knee, narrowing into the cobalt surface. Above that dark mark retain a medium cobalt reflection, a little slate blue at its high edge then a quieter blue turn. Leave the pale blue rim at the right trim and the whole red bound edge intact. Keep the existing thigh contour, far sleeve placement, glove and belt paint and all art outside this local knee.\n\nPreserve these elements:\n- Return the complete 477:824 original cover. Maintain the exact existing page boundaries and full-bleed design, face, ink, figure pose, overlap with far sleeve, white paper, chain, masthead, credits, issue 3 and footer.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this full original generated artwork in place. Retain its character identities, print design, and everything outside the named change.\nImage 2 (finish): These two crops illustrate the oblique dark cloth turn under red binding and the short softer blue reflection across the knee face. Use this shape and paint behavior inside Image 1’s original leg only.\n\nKeep the image free of full-length hard stripe, neon sheen, new knee anatomy, changed sleeve, new text or frame."
+}

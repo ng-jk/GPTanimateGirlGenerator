@@ -1,0 +1,24 @@
+{
+  "method": "Refine the broad jacket fold with matching detail crops. Review the new local edit, its starting cover and an earlier collar retouch.",
+  "origin": "generated-retouch",
+  "reference": "ref-08",
+  "anchor": "action-matched-material-details-with-board.png",
+  "target": "action-matched-material-details-with-board.png",
+  "archive": "action-collar-jacket-light-collar.png",
+  "candidate": "action-jacket-slate-lilac.png",
+  "sampling": "regions/action-jacket-slate-lilac.json",
+  "reviewRegions": "regions/action-jacket-slate-lilac.json",
+  "draft": "drafts/action-jacket-slate-lilac.json",
+  "targetSha256": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
+  "archiveSha256": "9498f0ebee48a203242980f999b29fe69a7089395228881254d8b02e16a91326",
+  "board": {
+    "file": "action-jacket-slate-lilac-board.png",
+    "recipe": "boards/action-jacket-slate-lilac.json",
+    "sha256": "6a3cd1051719bd5a916fe3d5403dd24aaadb7e4516f8a7d7948193f4d8bf18c0"
+  },
+  "attachments": [
+    "action-matched-material-details-with-board.png",
+    "action-jacket-slate-lilac-board.png"
+  ],
+  "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRefine the light in the main folded teal jacket panel on the original Action cover.\n\nChange only these elements:\n- Paint the existing broad loose jacket fold that hangs below the forward arm, above the white opening and just left of the red front trim. Broaden its midtone in muted slate teal from the inward shade to the turn of the flap. Place one short uneven dusty lilac reflection within the blue, fading out before the existing dark crease. Keep the neighboring tucked plane deep blue-green with a narrow tapered dark contact mark. Maintain the established jacket silhouette, pale arm, shoulder gold, red seams, and flap tips. Keep the hair, face, skirt, skin, chain and all print unaltered.\n\nPreserve these elements:\n- Return the exact original 477:824 full portrait trim. Preserve the silhouette and pose, hand shapes, existing face, lower navy skirt, gold fitting and red trim, extended arms, chain paths, masthead, credits, issue badge and footer.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this full original generated artwork in place. Retain its character identities, print design, and everything outside the named change.\nImage 2 (finish): These two crops show the broad blue midtone, warm violet hint, and a small dark overlap crease inside fluttering jacket cloth. Use them for the relative paint values and short transitions inside the existing artwork contours.\n\nKeep the image free of continuous shine stripe, neon cyan, new cloth contours, rough texture, new lettering, border."
+}

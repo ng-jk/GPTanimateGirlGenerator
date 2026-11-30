@@ -1,0 +1,535 @@
+{
+  "anchor": "tide-shape-junction-folded-binding.png",
+  "references": [
+    "ref-07"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, tide-knee-angled-fold-under-binding a",
+    "independent blind visual reviewer, tide-knee-angled-fold-under-binding b",
+    "independent blind visual reviewer, tide-knee-angled-fold-under-binding c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "tide-lower-geometry-guide.png",
+      "reviewed": 3,
+      "wins": 2,
+      "ties": 0,
+      "losses": 1,
+      "style": {
+        "minimum": 78,
+        "median": 81,
+        "maximum": 86
+      },
+      "pairedStyleDifference": {
+        "minimum": -4,
+        "median": 4,
+        "maximum": 6
+      },
+      "quality": {
+        "minimum": 90,
+        "median": 92,
+        "maximum": 94
+      },
+      "type": {
+        "minimum": 96,
+        "median": 97,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, tide-knee-angled-fold-under-binding a",
+          "anchorStyle": 85,
+          "style": 81,
+          "quality": 92,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, tide-knee-angled-fold-under-binding b",
+          "anchorStyle": 80,
+          "style": 86,
+          "quality": 94,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, tide-knee-angled-fold-under-binding c",
+          "anchorStyle": 74,
+          "style": 78,
+          "quality": 90,
+          "type": 97
+        }
+      ]
+    },
+    {
+      "candidate": "tide-knee-angled-fold-under-binding.png",
+      "reviewed": 3,
+      "wins": 0,
+      "ties": 1,
+      "losses": 2,
+      "style": {
+        "minimum": 73,
+        "median": 80,
+        "maximum": 84
+      },
+      "pairedStyleDifference": {
+        "minimum": -1,
+        "median": -1,
+        "maximum": 0
+      },
+      "quality": {
+        "minimum": 87,
+        "median": 92,
+        "maximum": 92
+      },
+      "type": {
+        "minimum": 97,
+        "median": 97,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, tide-knee-angled-fold-under-binding a",
+          "anchorStyle": 85,
+          "style": 84,
+          "quality": 92,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, tide-knee-angled-fold-under-binding b",
+          "anchorStyle": 80,
+          "style": 80,
+          "quality": 92,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, tide-knee-angled-fold-under-binding c",
+          "anchorStyle": 74,
+          "style": 73,
+          "quality": 87,
+          "type": 97
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "a": [
+      {
+        "candidate": "tide-lower-geometry-guide.png",
+        "sha256": "2b5f4f720cf44087796514e1406ec2951fa827856be015cb7cc4bfe73d4e38ce",
+        "origin": "generated-retouch",
+        "variant": "lower geometry, guide",
+        "references": [
+          "ref-07"
+        ],
+        "reviewer": "independent blind visual reviewer, tide-knee-angled-fold-under-binding a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The hand-on-hip silhouette reads clearly. The foreground leg rises into a steep wedge and reduces the chain framing."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Cobalt shadows are deeper and more saturated, and the leg carries less pale blue and violet than the reference."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Clean hair, glove and epaulette strokes. The thigh has minimal interior articulation."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Fine grain and polished metal are visible. The foreground cloth shades as one broad surface beneath the trim."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The bold masthead, left volume badge and right byline are immediately legible. The publisher mark is smaller."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Paint a cool, angled highlight across the foreground fabric and break it into two planes with a short kinked fold."
+      },
+      {
+        "candidate": "tide-shape-junction-folded-binding.png",
+        "sha256": "c158b0217f12823a8351ce0c7b8c3312bb3f8b3de5acbfb467dd5310071389f8",
+        "origin": "generated-retouch",
+        "variant": "shape junction, folded binding",
+        "references": [
+          "ref-07"
+        ],
+        "reviewer": "independent blind visual reviewer, tide-knee-angled-fold-under-binding a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The hip lean and crossed foreground leg echo the reference. The lower leg forms a wider band across the bottom."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The cyan rim and violet reflections are present. Strong cobalt saturation and dark compressed shadows dominate the uniform."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "Fine hair strokes and distinct seam breaks are convincing. Sleeve outlines are harder and more uniform."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "The sleeve and glove have sculpted folds, with subtle fabric grain. The foreground leg remains unusually smooth."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The serif masthead, red Japanese accent, left disc and right byline create the same reading order. The disc is redder."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Broaden and lighten the upper sleeve's reflection with a desaturated cyan plane that carries from the shoulder into the bend."
+      },
+      {
+        "candidate": "tide-knee-angled-fold-under-binding.png",
+        "sha256": "91d51356d4dd4b2f6b7334ea0b1e355e62fdc6736e9aa44f85b834af4a99a604",
+        "origin": "generated-retouch",
+        "variant": "Tide short angled knee fold beneath red binding",
+        "references": [
+          "ref-07"
+        ],
+        "reviewer": "independent blind visual reviewer, tide-knee-angled-fold-under-binding a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The turned face, raised elbow and waist placement track closely. A large continuous foreground leg band takes more of the lower crop."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Luminous cobalt and cold edge lights are close. Rich blue midtones replace much of the reference's paler, muted blue."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The hair and face are delicately outlined. The elbow and the lower silhouette have harder contours."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Gold and gloves are distinct. The smooth thigh and sleeve blends have fewer visible changes in paint direction across folds."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The large serif, red accent and two-tier byline capture the printed hierarchy. The small publisher mark carries less weight."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add a short, tapered violet crease to the foreground thigh and interrupt the sheen at that crease to show the fabric turning."
+      }
+    ],
+    "b": [
+      {
+        "candidate": "tide-knee-angled-fold-under-binding.png",
+        "sha256": "91d51356d4dd4b2f6b7334ea0b1e355e62fdc6736e9aa44f85b834af4a99a604",
+        "origin": "generated-retouch",
+        "variant": "Tide short angled knee fold beneath red binding",
+        "references": [
+          "ref-07"
+        ],
+        "reviewer": "independent blind visual reviewer, tide-knee-angled-fold-under-binding b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The upper pose and tilted sash fit. A continuous blue foreground shape replaces the reference's stepped lower diagonal."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Gold and cobalt are recognizable. The blues sit deeper and more saturated than the reference's pale cyan midtones."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "Fine hair, lashes and glove creases are convincing. The lower garment has minimal interior line articulation."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The torso and sleeve show rounded gloss. The foreground panel dissolves into a wide, even gradient."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The large serif masthead, outlined volume medallion and right-hand credits match the hierarchy. The bottom imprint is small."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Bring the foreground into a steeper diagonal and use a visible blue cuff with red piping to break up the broad blue field."
+      },
+      {
+        "candidate": "tide-lower-geometry-guide.png",
+        "sha256": "2b5f4f720cf44087796514e1406ec2951fa827856be015cb7cc4bfe73d4e38ce",
+        "origin": "generated-retouch",
+        "variant": "lower geometry, guide",
+        "references": [
+          "ref-07"
+        ],
+        "reviewer": "independent blind visual reviewer, tide-knee-angled-fold-under-binding b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised diagonal foreground and distinct garment edge recover the reference's lower silhouette."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The pale blue cuff and red piping bring back the lower value contrast. The upper cobalt is still deeper and more saturated."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The cuff edge and fitting are legible. The blue panel has fewer selective crease marks than the reference."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The blue planes separate clearly. A visible embossed-looking pattern takes the place of the reference's more irregular highlight and crease shapes."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The masthead, medallion and right-aligned credit block carry the right order. The imprint reads light at the foot."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Suppress the repeating texture in the foreground blue and shape its highlight around two short, tapered folds."
+      },
+      {
+        "candidate": "tide-shape-junction-folded-binding.png",
+        "sha256": "c158b0217f12823a8351ce0c7b8c3312bb3f8b3de5acbfb467dd5310071389f8",
+        "origin": "generated-retouch",
+        "variant": "shape junction, folded binding",
+        "references": [
+          "ref-07"
+        ],
+        "reviewer": "independent blind visual reviewer, tide-knee-angled-fold-under-binding b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The face, shoulders and sash are well placed. The near-horizontal blue foreground flattens the lower silhouette."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The cool rim on the sleeve works. The foreground stays uniformly royal blue where the reference breaks into lighter cyan and violet."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The hair and eyes have precise fine lines. The foreground contour is sharp with little crease drawing inside it."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "A faint surface pattern is visible in the lower highlight. The broad gradient still gives the garment little local form."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The title, volume number and credits read in the expected order. The imprint is undersized relative to the reference."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the foreground gradient into a broad cyan reflection and a short darker crease that follows the bend."
+      }
+    ],
+    "c": [
+      {
+        "candidate": "tide-lower-geometry-guide.png",
+        "sha256": "2b5f4f720cf44087796514e1406ec2951fa827856be015cb7cc4bfe73d4e38ce",
+        "origin": "generated-retouch",
+        "variant": "lower geometry, guide",
+        "references": [
+          "ref-07"
+        ],
+        "reviewer": "independent blind visual reviewer, tide-knee-angled-fold-under-binding c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The angled thigh band and hand-on-hip pose echo the reference. The bright thigh occupies more of the lower frame."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The blue cloth is darker and more saturated, with less pale blue bounce light."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Fine eye and hair detail reads well. The stocking edge and chain have uniformly crisp contours."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The thigh band and stocking are differentiated, with broad smooth shading and a faint surface pattern."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized masthead, left volume disc and right credits establish the reference hierarchy. The small footer recedes."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break up the stocking gradient with a broad, pale cyan reflected shape and two short crease strokes near the outer edge."
+      },
+      {
+        "candidate": "tide-knee-angled-fold-under-binding.png",
+        "sha256": "91d51356d4dd4b2f6b7334ea0b1e355e62fdc6736e9aa44f85b834af4a99a604",
+        "origin": "generated-retouch",
+        "variant": "Tide short angled knee fold beneath red binding",
+        "references": [
+          "ref-07"
+        ],
+        "reviewer": "independent blind visual reviewer, tide-knee-angled-fold-under-binding c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 14,
+            "evidence": "The shoulder and extended arm fit the reference layout. The low horizontal foreground creates a heavier blue base."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The cobalt stays dense across the torso and foreground, with narrow electric-blue edges."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "Hair and eyes carry fine detail. The foreground stocking is bounded by a long clean contour with little interior drawing."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Broad smooth gradients and the uninterrupted foreground make the stocking read more uniformly than the reference cloth."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The masthead, badge and aligned credit block are strong. The badge ring is quieter and the footer smaller."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Angle the foreground stocking edge up toward the right and expose more of the blue band and red piping."
+      },
+      {
+        "candidate": "tide-shape-junction-folded-binding.png",
+        "sha256": "c158b0217f12823a8351ce0c7b8c3312bb3f8b3de5acbfb467dd5310071389f8",
+        "origin": "generated-retouch",
+        "variant": "shape junction, folded binding",
+        "references": [
+          "ref-07"
+        ],
+        "reviewer": "independent blind visual reviewer, tide-knee-angled-fold-under-binding c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 14,
+            "evidence": "The head and upper-body placement fit well. The uninterrupted lower blue shape sits more horizontally than the reference."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The foreground has a slight lighter sweep, while the blue midtones remain darker and more saturated."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The sleeve has a clear bent contour, with fewer small fold marks across the foreground fabric."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Faint surface variation helps the stocking, while its diffuse highlight still lacks distinct folded planes."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The black serif title and volume badge carry the intended emphasis. The footer remains comparatively small."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Put a broad pale-cyan reflected patch on the foreground stocking, shaped around two shallow creases."
+      }
+    ]
+  }
+}
