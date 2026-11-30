@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.7/100** for style, with a range of **75–87/100** in their archived selection reviews. Those reviews put illustration at 92–95 and manga-cover type at 95–98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **82.1/100** for style, with a range of **79–87/100** in their archived selection reviews. Those reviews put illustration at 91–95 and manga-cover type at 95–98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -1000,6 +1000,12 @@ Both edits kept the 954 × 1648 canvas. The words-only edit changed 2.49% of sam
 The two edits shared the same cover and detail board. Both asked for finer upper lids, more muted irises and a softer chin edge. The second added cool reflected light beneath the jaw. The combined edit scored 75, 77 and 77 for style, compared with 74, 79 and 76 for ink alone and 71, 75 and 74 for the prior shortlist cover. Its finish scores were 92, 91 and 91. Reviewers saw closer iris color and better taper, with the chin still longer and the foreground sword more evenly shaded than the reference. [Exact prompts and crop recipe](warden-tapered-face-ink-experiments.json) · [Blind comparisons](warden-tapered-face-ink-paired.json)
 
 The combined edit changed 2.36% of sampled pixels outside the face window and held the full 954 × 1648 crop. It enters the shortlist at its lower score of 75. The ten-cover average rises to 81.7, with zero at 100. This brought the ledger to 766 renders and 1,386 blind rechecks. [Frame and paint measurements](warden-tapered-face-ink-measurements.json)
+
+## Separating the olive blade plane from the pale reflection
+
+Both Steel Warden edits used the same source board and asked for a broader olive-gray reflection inside the existing foreground blade. The second added broken pale-blue and ivory reflections on the cutting face. The combined edit scored 79, 83 and 83 for style. The dark-plane edit scored 78, 83 and 83. The starting cover scored 74, 79 and 79. The combined edit's finish scores were 91, 94 and 93. Reviewers preferred the clearer dark-to-light split and still saw longer bright streaks and more saturated hair and cloth than in the reference. [Exact prompts and crop recipe](warden-blade-olive-plane-experiments.json) · [Blind comparisons](warden-blade-olive-plane-paired.json)
+
+The combined edit held the 954 × 1648 canvas and changed 2.19% of sampled pixels outside the planned windows. The rear blade tip moved just inside the right trim. The combined edit enters at its minimum style score of 79, raising the ten-cover average to 82.1. Zero covers meet 100 for style. The ledger holds 768 renders and 1,393 blind rechecks. [Frame and paint measurements](warden-blade-olive-plane-measurements.json) · [Updated selection](reviews.json)
 
 ## Run the benchmark
 

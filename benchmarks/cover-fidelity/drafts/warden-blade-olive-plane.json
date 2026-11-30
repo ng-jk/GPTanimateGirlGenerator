@@ -1,0 +1,44 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Paint a clearer dark reflection plane and a quiet cutting face on the existing foreground sword.",
+  "focal": "The dark-gray olive return and pale-blue sweep on the exact existing curved blade.",
+  "decisions": {
+    "moment": "Hold the charging pose and concentrated look exactly.",
+    "values": "A short near-black return and broad pale metal with smaller color interruptions.",
+    "light": "One soft high light source, short transitions at skin and main lock turns.",
+    "space": "Keep the existing sword and armor silhouette except for any named underside tab.",
+    "color": "Slate blue, gray olive, pale ice and ivory.",
+    "material": "Hand-painted steel with short opaque strokes inside inked edges.",
+    "finish": "Keep the original trim, printed lettering and the entire original scene."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/warden-tapered-face-ink-ink-and-light.png",
+      "use": "Use this whole printed cover as the target and preserve every outer blade curve."
+    },
+    {
+      "id": "blade-board",
+      "role": "finish",
+      "file": "../reference-inputs/warden-blade-olive-plane-board.png",
+      "use": "Use the close-ups for the relative width and dark olive color on the reflected plane. Use the blue-white breaks where the prompt also asks for the pale face to be repainted. Keep the actual blade shape, its exact position and all other imagery from Image 1."
+    }
+  ],
+  "change": [
+    "Repaint only the surfaces inside the original wide curved foreground sword. Keep the exact two outer ink contours, width, curvature, hilt and position through the right trim. Replace the very thin navy line along the back edge with a wider, single dark gray-olive inward face painted entirely inside the blade. Start narrow at the guard, let it occupy about one sixth to one fifth of the white blade’s local width through the middle of the visible sweep, and taper gradually to a narrow end near the right edge. Let the dark plane move from restrained blue-gray next to the guard to deep green-gray in the middle and one short gray-gold note toward the right. Use a controlled, slightly irregular inner edge and short color transitions within that dark plane."
+  ],
+  "preserve": [
+    "Keep the original adult character, revised facial ink and cool jaw, original pink hair, front guard, far glove, rear sword, lower armor and shapes, the distinct white openings and all the exact printing. Keep the complete original tall cover crop. Keep paint outside the named change unchanged."
+  ],
+  "exclude": [
+    "new blade detail outside its outline",
+    "uniform parallel streaks",
+    "new lettering",
+    "border"
+  ]
+}

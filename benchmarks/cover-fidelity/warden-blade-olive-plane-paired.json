@@ -1,0 +1,535 @@
+{
+  "anchor": "warden-tapered-face-ink-ink-and-light.png",
+  "references": [
+    "ref-19"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, olive blade a",
+    "independent blind visual reviewer, olive blade b",
+    "independent blind visual reviewer, olive blade c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "warden-blade-olive-plane-dark-and-pale.png",
+      "reviewed": 3,
+      "wins": 3,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 79,
+        "median": 83,
+        "maximum": 83
+      },
+      "pairedStyleDifference": {
+        "minimum": 4,
+        "median": 4,
+        "maximum": 5
+      },
+      "quality": {
+        "minimum": 91,
+        "median": 93,
+        "maximum": 94
+      },
+      "type": {
+        "minimum": 95,
+        "median": 95,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, olive blade a",
+          "anchorStyle": 74,
+          "style": 79,
+          "quality": 91,
+          "type": 95
+        },
+        {
+          "reviewer": "independent blind visual reviewer, olive blade b",
+          "anchorStyle": 79,
+          "style": 83,
+          "quality": 94,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, olive blade c",
+          "anchorStyle": 79,
+          "style": 83,
+          "quality": 93,
+          "type": 95
+        }
+      ]
+    },
+    {
+      "candidate": "warden-blade-olive-plane-dark-plane.png",
+      "reviewed": 3,
+      "wins": 3,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 78,
+        "median": 83,
+        "maximum": 83
+      },
+      "pairedStyleDifference": {
+        "minimum": 4,
+        "median": 4,
+        "maximum": 4
+      },
+      "quality": {
+        "minimum": 90,
+        "median": 92,
+        "maximum": 94
+      },
+      "type": {
+        "minimum": 95,
+        "median": 95,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, olive blade a",
+          "anchorStyle": 74,
+          "style": 78,
+          "quality": 90,
+          "type": 95
+        },
+        {
+          "reviewer": "independent blind visual reviewer, olive blade b",
+          "anchorStyle": 79,
+          "style": 83,
+          "quality": 94,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, olive blade c",
+          "anchorStyle": 79,
+          "style": 83,
+          "quality": 92,
+          "type": 95
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "olive-blade-a": [
+      {
+        "candidate": "warden-tapered-face-ink-ink-and-light.png",
+        "sha256": "4ba5402224543bc648082b191aafb64cbb463d482032cf4f844337e7eea91fce",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden taper and reflected light, ink-and-light",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, olive blade a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The raised sword arm, forward blade sweep and crossed diagonals match the reference hierarchy. The lower-right silhouette leaves a much larger white wedge."
+          },
+          "values": {
+            "score": 13,
+            "evidence": "Hot-pink hair and electric-blue cloth are brighter and more saturated. The main blade reads as a nearly uninterrupted blue-white band."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Heavy upper lashes and a foreshortened arm carry over, while the face and plate contours use thinner, more uniform ink."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The blade has a smooth silver gradient and a hairline dark ridge. The reference has a broad dark olive facet and directional reflection marks."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The cropped serif masthead, red Japanese title accent and lower-left imprint match the hierarchy. The credit block and volume disc sit lower and are smaller."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Widen the dark ridge into an olive-black facet that tapers toward the tip, with a thin pale catchlight along its spine."
+      },
+      {
+        "candidate": "warden-blade-olive-plane-dark-and-pale.png",
+        "sha256": "4aacfb1b70a9559b2b9b50f1cd4939fae364eb7dd373a512bff3caf980c99745",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden blade planes, dark-and-pale",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, olive blade a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The dark blade facet strengthens the foreground diagonal across the torso. The armor and leg still taper away from the lower-right corner sooner than in the reference."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The olive-to-gray blade facet restores the reference's light and dark contrast. The hair and tunic still lean toward saturated magenta and cobalt."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The eyes use similarly heavy upper lids and red irises, but their fine lashes and sharply tapered strands are more intricate than the reference's broader contours."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The layered dark facet, white edge and brushed streaks give the blade reflective depth. Its bright streaks are larger and sharper than the reference's fine marks."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized cropped serif lettering and black-and-red Japanese line form the same masthead hierarchy. The credits are packed tightly and the volume disc sits lower."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Mute the cobalt tunic toward slate navy and confine its strongest blue highlights to the fold crests."
+      },
+      {
+        "candidate": "warden-blade-olive-plane-dark-plane.png",
+        "sha256": "0d11bbfb6e51e8a18d8ba4bfafeb8f9237f690abe74a7bb3dbdff2bb89c25a86",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden blade planes, dark-plane",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, olive blade a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The broad dark band carries the sword sweep through the lower foreground. A long white gap remains beside the lower-right leg, where the reference keeps more armor and fabric in frame."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The blade shifts from dark olive into a warm gold cast near the tip. The reference moves into a cooler, paler gray-green reflection."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The eye shapes and foreshortened sword arm are close in gesture. The fine hair strands and smooth cheek shading give the face a more polished finish than the reference's chunkier ink."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The broad blade facet is close in width, but its irregular boundary and softly blended silver face miss the reference's finer directional scratches."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The cropped serif headline, Japanese accent line, numbered red disc and bottom-left imprint read in the same order. The smaller credit stack sits farther down the left edge."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Sharpen the blade facet boundary and paint a few fine cool-white reflection strokes along the curve."
+      }
+    ],
+    "olive-blade-b": [
+      {
+        "candidate": "warden-blade-olive-plane-dark-and-pale.png",
+        "sha256": "4aacfb1b70a9559b2b9b50f1cd4939fae364eb7dd373a512bff3caf980c99745",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden blade planes, dark-and-pale",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, olive blade b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The face, foreshortened arm, and sweeping blade follow the source hierarchy. The lower-right white wedge is larger."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The olive blade reflection and icy edge match the source palette closely. The hair and uniform use brighter magenta and cobalt."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The narrowed eyes and foreshortened glove read similarly. The lashes and individual hair strands have finer, sharper contours."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "The dark blade plane and broken blue-white highlights reproduce much of the source’s steel treatment. The armor uses broader brushed patches where the source breaks up surfaces with smaller facets and ink seams."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The cropped black serif masthead, stacked Japanese credits, red volume medallion, and footer echo the source. The masthead is shallower and the badge sits lower."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the neon pink and white streaks across the bangs with broad, muted lavender highlight shapes."
+      },
+      {
+        "candidate": "warden-tapered-face-ink-ink-and-light.png",
+        "sha256": "4ba5402224543bc648082b191aafb64cbb463d482032cf4f844337e7eea91fce",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden taper and reflected light, ink-and-light",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, olive blade b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The forward guard, head, and diagonal blade establish the same depth order. The lower-right figure silhouette leaves a wider white wedge."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The pink hair and cobalt costume are more saturated. The sword is predominantly blue-white, where the source pairs white steel with a broad dark olive reflection."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The eye angles and foreshortened arm recall the source. The upper lashes, iris highlights, and hair-strand separations are sharper and more regular."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The dominant blade reflection collapses into a narrow black strip. The adjacent blue-white roll is smoother than the source’s layered dark plane and broken steel highlights."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized cropped serif word, Japanese credit stack, red medallion, and small imprint read like the source. The masthead has less vertical reach and the medallion sits lower."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Widen the narrow black blade strip into a tapered olive-gray reflective plane with a fine pale line along its upper edge."
+      },
+      {
+        "candidate": "warden-blade-olive-plane-dark-plane.png",
+        "sha256": "0d11bbfb6e51e8a18d8ba4bfafeb8f9237f690abe74a7bb3dbdff2bb89c25a86",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden blade planes, dark-plane",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, olive blade b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The face remains prominent above the crossing blades, with the glove leading in from the left. The figure is less tightly cropped at the lower right."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The broad olive-to-warm-gray blade reflection and cool white edge recover the source’s main value split. The hair stays brighter and pinker."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The face and foreshortened silhouette are close in gesture. Fine strand contours and crisp lash points give the eyes and fringe a more polished finish."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The dark blade plane has comparable breadth and taper. The pale steel reflection is a continuous soft gradient, while the source has more abrupt blue strokes and a little hatching."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The cropped serif masthead, vertical credit grouping, red number circle, and tiny imprint establish the same cover hierarchy. The number circle is smaller and farther down."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the continuous blue-white blade gradient into a few tapered cyan brush marks and add short hatch strokes inside the olive plane."
+      }
+    ],
+    "olive-blade-c": [
+      {
+        "candidate": "warden-tapered-face-ink-ink-and-light.png",
+        "sha256": "4ba5402224543bc648082b191aafb64cbb463d482032cf4f844337e7eea91fce",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden taper and reflected light, ink-and-light",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, olive blade c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The masthead sits behind the head and the saber crosses the torso as in the source, while the lower right opens into a larger white wedge."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The hair is brighter pink and the uniform is more saturated blue. The saber face stays pale blue and white across most of its width."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The eyes have thicker upper lashes and narrower openings, and the fringe breaks into finer pointed strands."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The saber has a thin dark rim and a broad smooth reflection. The source has a wide olive-gray facet and shorter, directional paint strokes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The large serif masthead, red Japanese accent, stacked credits and round volume badge follow the source’s placement. The credits sit on a brighter, more uniform backing."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Paint a broad olive-gray bevel along the saber’s inner edge and let it taper toward the tip."
+      },
+      {
+        "candidate": "warden-blade-olive-plane-dark-and-pale.png",
+        "sha256": "4aacfb1b70a9559b2b9b50f1cd4939fae364eb7dd373a512bff3caf980c99745",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden blade planes, dark-and-pale",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, olive blade c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The head overlaps the masthead and the forward glove anchors the saber diagonal. The large lower-right plate leaves a wider white wedge beneath it than in the source."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The saber’s dark facet restores the source’s dark-to-light break, while the hair and uniform retain stronger magenta and cobalt."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The narrowed eyes and black upper lash shapes are sharper than the source’s rounder eyes, and the hair is divided into thinner inked locks."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "The saber has a tapered olive-gray facet and visible directional strokes. Its white reflection breaks into longer, sharper streaks than the source’s."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The masthead overlaps the head and the round number badge sits below the left credits as in the source. The credits occupy a more rectangular white field."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the brightest crown and fringe locks in muted dusty rose and lilac, reserving near-white for a few narrow reflected strokes."
+      },
+      {
+        "candidate": "warden-blade-olive-plane-dark-plane.png",
+        "sha256": "0d11bbfb6e51e8a18d8ba4bfafeb8f9237f690abe74a7bb3dbdff2bb89c25a86",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden blade planes, dark-plane",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, olive blade c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The face, foreshortened glove and foreground saber preserve the source’s depth hierarchy. The lower-right silhouette ends higher and leaves more open white."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The blade separates into a dark green-gray bevel, cool blue body and white edge, with an olive glint at the tip. The costume and hair are still more saturated than the source’s."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The jagged fringe and pointed upper lashes give the face a sharper expression than the source’s broader locks and rounder eyes."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The saber’s olive bevel reads clearly, but the silver face is a soft continuous gradient. The source has small directional streaks that interrupt its reflection."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The large serif masthead, top Japanese line, left credits and red number medallion closely track the source’s hierarchy. The volume badge sits slightly lower."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break up the saber’s soft blue-to-white reflection with short, tapered cool-white strokes that follow the curve of the blade."
+      }
+    ]
+  }
+}

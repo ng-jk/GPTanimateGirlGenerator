@@ -35254,6 +35254,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Give the foreground sword a broad olive-black spine and break the bright face into irregular blue-white reflections."
+    },
+    {
+      "candidate": "warden-blade-olive-plane-dark-and-pale.png",
+      "sha256": "4aacfb1b70a9559b2b9b50f1cd4939fae364eb7dd373a512bff3caf980c99745",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden blade planes, dark-and-pale",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, olive blade a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The dark blade facet strengthens the foreground diagonal across the torso. The armor and leg still taper away from the lower-right corner sooner than in the reference."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The olive-to-gray blade facet restores the reference's light and dark contrast. The hair and tunic still lean toward saturated magenta and cobalt."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The eyes use similarly heavy upper lids and red irises, but their fine lashes and sharply tapered strands are more intricate than the reference's broader contours."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "The layered dark facet, white edge and brushed streaks give the blade reflective depth. Its bright streaks are larger and sharper than the reference's fine marks."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The oversized cropped serif lettering and black-and-red Japanese line form the same masthead hierarchy. The credits are packed tightly and the volume disc sits lower."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 95,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Mute the cobalt tunic toward slate navy and confine its strongest blue highlights to the fold crests."
+    },
+    {
+      "candidate": "warden-blade-olive-plane-dark-plane.png",
+      "sha256": "0d11bbfb6e51e8a18d8ba4bfafeb8f9237f690abe74a7bb3dbdff2bb89c25a86",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden blade planes, dark-plane",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, olive blade a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The broad dark band carries the sword sweep through the lower foreground. A long white gap remains beside the lower-right leg, where the reference keeps more armor and fabric in frame."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The blade shifts from dark olive into a warm gold cast near the tip. The reference moves into a cooler, paler gray-green reflection."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The eye shapes and foreshortened sword arm are close in gesture. The fine hair strands and smooth cheek shading give the face a more polished finish than the reference's chunkier ink."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "The broad blade facet is close in width, but its irregular boundary and softly blended silver face miss the reference's finer directional scratches."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The cropped serif headline, Japanese accent line, numbered red disc and bottom-left imprint read in the same order. The smaller credit stack sits farther down the left edge."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 95,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Sharpen the blade facet boundary and paint a few fine cool-white reflection strokes along the curve."
     }
   ],
   "crossChecks": [
@@ -52712,6 +52804,83 @@
         "type": 96
       },
       "note": "Give the foreground blade a sharply bounded, uneven dark reflection band with a cool white edge highlight."
+    },
+    {
+      "candidate": "warden-tapered-face-ink-ink-and-light.png",
+      "reference": "ref-19",
+      "group": "olive-blade-a",
+      "scores": {
+        "style": 74,
+        "quality": 89,
+        "type": 95
+      },
+      "note": "Widen the dark ridge into an olive-black facet that tapers toward the tip, with a thin pale catchlight along its spine."
+    },
+    {
+      "candidate": "warden-blade-olive-plane-dark-and-pale.png",
+      "reference": "ref-19",
+      "group": "olive-blade-b",
+      "scores": {
+        "style": 83,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Replace the neon pink and white streaks across the bangs with broad, muted lavender highlight shapes."
+    },
+    {
+      "candidate": "warden-tapered-face-ink-ink-and-light.png",
+      "reference": "ref-19",
+      "group": "olive-blade-b",
+      "scores": {
+        "style": 79,
+        "quality": 92,
+        "type": 98
+      },
+      "note": "Widen the narrow black blade strip into a tapered olive-gray reflective plane with a fine pale line along its upper edge."
+    },
+    {
+      "candidate": "warden-blade-olive-plane-dark-plane.png",
+      "reference": "ref-19",
+      "group": "olive-blade-b",
+      "scores": {
+        "style": 83,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Break the continuous blue-white blade gradient into a few tapered cyan brush marks and add short hatch strokes inside the olive plane."
+    },
+    {
+      "candidate": "warden-tapered-face-ink-ink-and-light.png",
+      "reference": "ref-19",
+      "group": "olive-blade-c",
+      "scores": {
+        "style": 79,
+        "quality": 90,
+        "type": 94
+      },
+      "note": "Paint a broad olive-gray bevel along the saber’s inner edge and let it taper toward the tip."
+    },
+    {
+      "candidate": "warden-blade-olive-plane-dark-and-pale.png",
+      "reference": "ref-19",
+      "group": "olive-blade-c",
+      "scores": {
+        "style": 83,
+        "quality": 93,
+        "type": 95
+      },
+      "note": "Repaint the brightest crown and fringe locks in muted dusty rose and lilac, reserving near-white for a few narrow reflected strokes."
+    },
+    {
+      "candidate": "warden-blade-olive-plane-dark-plane.png",
+      "reference": "ref-19",
+      "group": "olive-blade-c",
+      "scores": {
+        "style": 83,
+        "quality": 92,
+        "type": 95
+      },
+      "note": "Break up the saber’s soft blue-to-white reflection with short, tapered cool-white strokes that follow the curve of the blade."
     }
   ]
 }
