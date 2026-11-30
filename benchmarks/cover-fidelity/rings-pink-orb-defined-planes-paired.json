@@ -1,0 +1,535 @@
+{
+  "anchor": "rings-material-continuity-one.png",
+  "references": [
+    "ref-17"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, rings-pink-orb-defined-planes a",
+    "independent blind visual reviewer, rings-pink-orb-defined-planes b",
+    "independent blind visual reviewer, rings-pink-orb-defined-planes c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "rings-cyan-crown-midtone-lift.png",
+      "reviewed": 3,
+      "wins": 3,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 79,
+        "median": 82,
+        "maximum": 82
+      },
+      "pairedStyleDifference": {
+        "minimum": 3,
+        "median": 3,
+        "maximum": 4
+      },
+      "quality": {
+        "minimum": 90,
+        "median": 90,
+        "maximum": 91
+      },
+      "type": {
+        "minimum": 96,
+        "median": 96,
+        "maximum": 96
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, rings-pink-orb-defined-planes a",
+          "anchorStyle": 78,
+          "style": 82,
+          "quality": 90,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, rings-pink-orb-defined-planes b",
+          "anchorStyle": 79,
+          "style": 82,
+          "quality": 90,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, rings-pink-orb-defined-planes c",
+          "anchorStyle": 76,
+          "style": 79,
+          "quality": 91,
+          "type": 96
+        }
+      ]
+    },
+    {
+      "candidate": "rings-pink-orb-defined-planes.png",
+      "reviewed": 3,
+      "wins": 1,
+      "ties": 1,
+      "losses": 1,
+      "style": {
+        "minimum": 77,
+        "median": 77,
+        "maximum": 79
+      },
+      "pairedStyleDifference": {
+        "minimum": -1,
+        "median": 0,
+        "maximum": 1
+      },
+      "quality": {
+        "minimum": 86,
+        "median": 86,
+        "maximum": 88
+      },
+      "type": {
+        "minimum": 96,
+        "median": 96,
+        "maximum": 96
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, rings-pink-orb-defined-planes a",
+          "anchorStyle": 78,
+          "style": 77,
+          "quality": 86,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, rings-pink-orb-defined-planes b",
+          "anchorStyle": 79,
+          "style": 79,
+          "quality": 86,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, rings-pink-orb-defined-planes c",
+          "anchorStyle": 76,
+          "style": 77,
+          "quality": 88,
+          "type": 96
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "a": [
+      {
+        "candidate": "rings-material-continuity-one.png",
+        "sha256": "43ebde7451d7d97b3a43d517e3261d2ce3af956c07124d90fb0f630b6fe0ef66",
+        "origin": "generated-retouch",
+        "variant": "material continuity, one",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-pink-orb-defined-planes a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "Airborne diagonal reads clearly, with a wider arm span and more open framing than the reference."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Bright pink light carries through, but the hair shifts strongly toward violet and the orb rim goes deep crimson."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Crisp eyes and glove contours sit beside denser lash work and more segmented hair."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The orb and hair have broad glossy transitions where the reference uses narrower highlights and thinner pink contours."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Masthead and volume badge set the hierarchy, while credits and imprint are smaller than the reference."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Shift the violet midtones in the hair toward the reference’s clear cyan-blue while retaining the pink highlight."
+      },
+      {
+        "candidate": "rings-cyan-crown-midtone-lift.png",
+        "sha256": "886baa4dee733877533c6201cb9d1383740aa345b56cfd9fad673d3d0238c9b5",
+        "origin": "generated-retouch",
+        "variant": "Rings higher pale cyan hair midtones while preserving separated pink-white reflections",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-pink-orb-defined-planes a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The lifted glove, floating orb and diagonal figure closely echo the reference, with a wider crop."
+          },
+          "values": {
+            "score": 18,
+            "evidence": "Cyan hair, cool shadows and the white-pink orb core bring the palette close, with darker outer reds."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Face and glove silhouettes are readable, with heavier detail in the lashes and curled locks."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The orb reads as illuminated material, although its thick dark ridges and soft gradients are more sculptural."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Oversize serif lettering and a ringed badge anchor the page, while the lower-right credit block has less weight."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Lighten and narrow the orb’s dark-red ridges into translucent pink bands around the white core."
+      },
+      {
+        "candidate": "rings-pink-orb-defined-planes.png",
+        "sha256": "add6b288691acef3a650ec097c3a945cf3ad3acf3f335d8e1af6eaaeb99721a6",
+        "origin": "generated-retouch",
+        "variant": "Rings cyan-crown version with pale pink defined orb compartments",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-pink-orb-defined-planes a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The raised glove and diagonal figure maintain the reference’s rhythm, with more room around the limbs."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The blue hair is close, while the low-contrast pink orb loses the reference’s concentrated white light."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Clean pink interior shapes bring the orb contours closer, while the eyelashes and hair remain more intricate."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The orb reads as a solid emblem because its pale shapes lack the reference’s glow and translucent edges."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The serif title, number badge and lower-right bylines read immediately, with a smaller imprint."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Bring the orb’s central pink shape up to near-white and add a narrow pink halo beyond its silhouette."
+      }
+    ],
+    "b": [
+      {
+        "candidate": "rings-material-continuity-one.png",
+        "sha256": "43ebde7451d7d97b3a43d517e3261d2ce3af956c07124d90fb0f630b6fe0ef66",
+        "origin": "generated-retouch",
+        "variant": "material continuity, one",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-pink-orb-defined-planes b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The raised glove and centered orb echo the reference, with a wider gesture and more open space around the lower figure."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The orb has a hot white center and a dark red haze, while the hair shifts toward lavender."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Dense lashes and hair strands give the face a finer ink rhythm than the reference."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The orb reads as soft, glossy relief. The reference has clearer pink partitions and a thinner rim glow."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized serif title and circular volume marker work well. The lower credits and imprint feel undersized."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Confine the orb glow to a thin outer halo and give the interior lobes continuous pink edges."
+      },
+      {
+        "candidate": "rings-cyan-crown-midtone-lift.png",
+        "sha256": "886baa4dee733877533c6201cb9d1383740aa345b56cfd9fad673d3d0238c9b5",
+        "origin": "generated-retouch",
+        "variant": "Rings higher pale cyan hair midtones while preserving separated pink-white reflections",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-pink-orb-defined-planes b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The floating pose and title overlap read clearly, with the torso tilted further across the cover."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Cyan hair with pink reflections is close to the reference. The orb retains a darker red haze."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The face and hair have crisp detail, with heavier lashes and more interior strand lines."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The hair has convincing painted shine. The orb's broad central bloom obscures its lobe boundaries."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title and issue marker anchor the hierarchy. The lower credits and imprint carry less visual weight."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Reduce the white bloom where it crosses the orb's interior rim so the pink channels remain legible."
+      },
+      {
+        "candidate": "rings-pink-orb-defined-planes.png",
+        "sha256": "add6b288691acef3a650ec097c3a945cf3ad3acf3f335d8e1af6eaaeb99721a6",
+        "origin": "generated-retouch",
+        "variant": "Rings cyan-crown version with pale pink defined orb compartments",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-pink-orb-defined-planes b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The orb forms a clear compact silhouette above the floating figure, whose arms and legs spread further across the cover."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The hair hues track the reference closely. The evenly pale pink orb loses the luminous core."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Continuous pink seams make the orb easy to read. The fine hair and lash lines remain dense."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The orb reads as a flat emblem against the glossy hair and clothing."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The serif title and issue marker preserve the hierarchy. The lower credits and imprint remain small."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add a restrained near-white gradient inside the largest lobe and a faint halo just outside the existing pink contour."
+      }
+    ],
+    "c": [
+      {
+        "candidate": "rings-material-continuity-one.png",
+        "sha256": "43ebde7451d7d97b3a43d517e3261d2ce3af956c07124d90fb0f630b6fe0ef66",
+        "origin": "generated-retouch",
+        "variant": "material continuity, one",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-pink-orb-defined-planes c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "Raised gloves and the floating orb establish the same diagonal, with more room around the bent legs."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The orb has a white core and red shadows, while violet dominates the hair. The source carries pale cyan hair and a broader pink-white glow."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The eyes and cuffs read sharply, while the orb divides into fewer, thicker channels."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Deep shading makes the orb look like a raised shell. The source has thin pink rims around broad luminous fields."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The black serif masthead, Japanese title line, volume seal and stacked credits follow the same hierarchy. The footer reads smaller."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Open the orb's inner chambers into pale pink-white fields and confine the deep pink to thin channel rims."
+      },
+      {
+        "candidate": "rings-pink-orb-defined-planes.png",
+        "sha256": "add6b288691acef3a650ec097c3a945cf3ad3acf3f335d8e1af6eaaeb99721a6",
+        "origin": "generated-retouch",
+        "variant": "Rings cyan-crown version with pale pink defined orb compartments",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-pink-orb-defined-planes c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The overhead hands and orb frame the face well, with a broader sweep across the bottom of the cover."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The cyan hair is close to the source, but the orb's pink and cream stay nearly uniform against the black masthead."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The fine hair strands and clearly divided orb chambers are close, although the orb perimeter reads heavier."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The chambers look matte and opaque. The source has luminous interiors and a soft pink-white halo."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The black serif masthead, Japanese title line, volume seal and stacked credits follow the same hierarchy. The footer reads smaller."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Keep the existing orb divisions and add pale interior gradients with a narrow white-pink bloom along the outside edge."
+      },
+      {
+        "candidate": "rings-cyan-crown-midtone-lift.png",
+        "sha256": "886baa4dee733877533c6201cb9d1383740aa345b56cfd9fad673d3d0238c9b5",
+        "origin": "generated-retouch",
+        "variant": "Rings higher pale cyan hair midtones while preserving separated pink-white reflections",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-pink-orb-defined-planes c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The overhead hands, orb and face preserve the focal sequence, while the more exposed legs open up the lower silhouette."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Cyan hair and reflected pink are close, but the orb concentrates most of its light in one spot and grades into deeper red."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Crisp lashes and finer hair strands fit. The large curved channel makes the orb read as a swirl."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The orb glows convincingly, though its dark red folds convey more depth than the source's shallow, luminous divisions."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The black serif masthead, Japanese title line, volume seal and stacked credits follow the same hierarchy. The footer reads smaller."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Brighten the upper and lower orb chambers toward cream-pink so the emission reads across the full face of the orb."
+      }
+    ]
+  }
+}

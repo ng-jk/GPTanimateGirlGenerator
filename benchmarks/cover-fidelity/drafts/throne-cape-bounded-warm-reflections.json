@@ -1,0 +1,45 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Add three short warm reflections to the existing calmer crimson cape.",
+  "focal": "The centered seated figure with warm satin at the shoulder fold and quiet heavier red beneath.",
+  "decisions": {
+    "moment": "Keep the existing original adult pose and expression.",
+    "values": "Keep the broad crimson midtones. Give the nearest upper turns a slightly lighter red facing plane and one warm-lit crest.",
+    "light": "Two narrow broken scarlet-rose glints on the main outer upper crests, with a subtler return halfway down one fold.",
+    "space": "Hold both shoulders, the existing silhouette and cape overlaps, gloves and printed trim.",
+    "color": "Muted rose red and warm scarlet within existing crimson and dark burgundy.",
+    "material": "Broad opaque red paint, locally defined crest highlight and a short tapered start and finish.",
+    "finish": "Preserve all original lettering and the complete printed cover."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/throne-broad-crimson-cape-planes.png",
+      "use": "Edit this full original generated artwork in place. Retain its character identities, print design, and everything outside the named change."
+    },
+    {
+      "id": "detail",
+      "role": "finish",
+      "file": "../reference-inputs/throne-cape-bounded-warm-reflections-board.png",
+      "use": "Read only the narrow warm reflections at the upper folds and the scarlet bounce that eases into crimson further down. Carry them inside the existing quiet cape folds of Image 1."
+    }
+  ],
+  "change": [
+    "Only on the current crimson cape, add one narrow warm rose-red highlight along the upper main fold below each gold epaulette. Break it once at the first angular edge, and taper its two ends into the existing red. Let a short, slightly warmer medium scarlet facing plane sit directly under each new highlight, with one small short reflected turn midway down the right cape. Keep the broad crimson and burgundy shapes, soft turns in the remaining folds, exact cape silhouette, selected inward gloves and gold fittings. Preserve the whole face, knees, armor, blue chair, white paper and existing printing."
+  ],
+  "preserve": [
+    "Return the whole original 477:824 cover. Change only short local rose and scarlet reflections on the current cape folds. Preserve all linework, all position, all type and the look of the existing dark red cape."
+  ],
+  "exclude": [
+    "long pink streaks",
+    "wet gloss all over the cape",
+    "drawn outlines around reflections",
+    "new contours or design",
+    "new border"
+  ]
+}

@@ -1,0 +1,535 @@
+{
+  "anchor": "throne-figure-contact-guide.png",
+  "references": [
+    "ref-14"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, throne-cape-bounded-warm-reflections a",
+    "independent blind visual reviewer, throne-cape-bounded-warm-reflections b",
+    "independent blind visual reviewer, throne-cape-bounded-warm-reflections c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "throne-broad-crimson-cape-planes.png",
+      "reviewed": 3,
+      "wins": 3,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 79,
+        "median": 82,
+        "maximum": 83
+      },
+      "pairedStyleDifference": {
+        "minimum": 4,
+        "median": 5,
+        "maximum": 6
+      },
+      "quality": {
+        "minimum": 89,
+        "median": 90,
+        "maximum": 90
+      },
+      "type": {
+        "minimum": 96,
+        "median": 96,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, throne-cape-bounded-warm-reflections a",
+          "anchorStyle": 77,
+          "style": 82,
+          "quality": 90,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, throne-cape-bounded-warm-reflections b",
+          "anchorStyle": 77,
+          "style": 83,
+          "quality": 90,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, throne-cape-bounded-warm-reflections c",
+          "anchorStyle": 75,
+          "style": 79,
+          "quality": 89,
+          "type": 97
+        }
+      ]
+    },
+    {
+      "candidate": "throne-cape-bounded-warm-reflections.png",
+      "reviewed": 3,
+      "wins": 3,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 83,
+        "median": 84,
+        "maximum": 86
+      },
+      "pairedStyleDifference": {
+        "minimum": 7,
+        "median": 8,
+        "maximum": 9
+      },
+      "quality": {
+        "minimum": 92,
+        "median": 93,
+        "maximum": 93
+      },
+      "type": {
+        "minimum": 96,
+        "median": 96,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, throne-cape-bounded-warm-reflections a",
+          "anchorStyle": 77,
+          "style": 84,
+          "quality": 92,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, throne-cape-bounded-warm-reflections b",
+          "anchorStyle": 77,
+          "style": 86,
+          "quality": 93,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, throne-cape-bounded-warm-reflections c",
+          "anchorStyle": 75,
+          "style": 83,
+          "quality": 93,
+          "type": 97
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "a": [
+      {
+        "candidate": "throne-figure-contact-guide.png",
+        "sha256": "1a13c9cf3033ad139ee16fbcf66b7253830b94eb315e6ec6b6ef178b324f1658",
+        "origin": "generated-retouch",
+        "variant": "figure contact, guide",
+        "references": [
+          "ref-14"
+        ],
+        "reviewer": "independent blind visual reviewer, throne-cape-bounded-warm-reflections a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Frontal throne, crossed leg and outward cape make a close silhouette, with a larger foreground knee."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "Scarlet and hot-pink ridges make the cape brighter and higher contrast than the reference."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Extra black creases split the cape into smaller shapes than the reference’s broad folds."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Hard specular slashes make the red cloth read as much shinier than the reference."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Serif masthead, badge and credits land in familiar positions, while the imprint is smaller and lower."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Reduce the brightest magenta streaks on the shoulder folds to short warm-red reflections."
+      },
+      {
+        "candidate": "throne-broad-crimson-cape-planes.png",
+        "sha256": "97883b091368364f53284f6863324e21fc8eaa10064a637b6920c0657a2f9a91",
+        "origin": "generated-retouch",
+        "variant": "Throne broad warm crimson cape surfaces with quieter red edges",
+        "references": [
+          "ref-14"
+        ],
+        "reviewer": "independent blind visual reviewer, throne-cape-bounded-warm-reflections a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Centered pose and cape width are close, with the foreground knee taking up more of the lower cover."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The broad red masses are controlled, though the cape is darker and more muted than the reference."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "Large continuous fold shapes and clean outlines approach the reference’s simplified drape."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Wide soft bands give the cloth weight but miss the source’s small, bright satin accents."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Masthead, number badge and Japanese bylines establish the expected hierarchy, with a quieter imprint."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add a small sharply edged pale-red reflection where each outer shoulder fold turns."
+      },
+      {
+        "candidate": "throne-cape-bounded-warm-reflections.png",
+        "sha256": "66371641490a186db8d8e96c597a377b1620a3164ba47ecae1b2d0a6babb93cf",
+        "origin": "generated-retouch",
+        "variant": "Throne controlled warm cape reflections on broad crimson fold planes",
+        "references": [
+          "ref-14"
+        ],
+        "reviewer": "independent blind visual reviewer, throne-cape-bounded-warm-reflections a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The centered sitter, armrests and curved cape reproduce the cover’s visual structure, with a more prominent knee."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Dark red folds carry localized scarlet highlights close to the reference, though the deepest reds are darker."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Cape contours are clear and economical, while the gold braid and collar use finer detail."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Localized highlights over broad red planes capture the source’s satin feel, with softer transitions along the folds."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Oversize black serif lettering, colored badge and tight bylines read as a printed volume, with reduced imprint prominence."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Sharpen the short outer shoulder highlight into one pale hooked edge to match the reference’s fold turn."
+      }
+    ],
+    "b": [
+      {
+        "candidate": "throne-cape-bounded-warm-reflections.png",
+        "sha256": "66371641490a186db8d8e96c597a377b1620a3164ba47ecae1b2d0a6babb93cf",
+        "origin": "generated-retouch",
+        "variant": "Throne controlled warm cape reflections on broad crimson fold planes",
+        "references": [
+          "ref-14"
+        ],
+        "reviewer": "independent blind visual reviewer, throne-cape-bounded-warm-reflections b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The frontal throne, wide cape and crossed knees closely echo the reference. The front leg fills more of the lower cover."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The navy, gold and red balance is close. The cape's bright red is confined to narrower ribbons."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The cape silhouette is clean, while its long folds rely more heavily on color transitions than drawn creases."
+          },
+          "material": {
+            "score": 18,
+            "evidence": "The cape has controlled satin highlights and broad dark planes. The gold braid carries denser reflections."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The masthead, left-side volume badge and right-side credits read in the expected order. The imprint is small."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Widen one shoulder highlight on each cape panel into a shaped red-orange plane with a tapered edge."
+      },
+      {
+        "candidate": "throne-broad-crimson-cape-planes.png",
+        "sha256": "97883b091368364f53284f6863324e21fc8eaa10064a637b6920c0657a2f9a91",
+        "origin": "generated-retouch",
+        "variant": "Throne broad warm crimson cape surfaces with quieter red edges",
+        "references": [
+          "ref-14"
+        ],
+        "reviewer": "independent blind visual reviewer, throne-cape-bounded-warm-reflections b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The seated figure has the same centered authority, with a wider dark shape through the knee and lower body."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Muted burgundy and rose highlights soften the bright scarlet separation visible in the reference."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Simple cape fold shapes read cleanly, with fewer dark interior crease accents."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Broad matte fold bands flatten the cape's satin response, especially near the shoulders."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The large serif masthead and round badge establish the hierarchy. The right credits and bottom imprint remain subdued."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Restore a narrow bright scarlet sheen at the upper fold on each shoulder while retaining the broad burgundy planes."
+      },
+      {
+        "candidate": "throne-figure-contact-guide.png",
+        "sha256": "1a13c9cf3033ad139ee16fbcf66b7253830b94eb315e6ec6b6ef178b324f1658",
+        "origin": "generated-retouch",
+        "variant": "figure contact, guide",
+        "references": [
+          "ref-14"
+        ],
+        "reviewer": "independent blind visual reviewer, throne-cape-bounded-warm-reflections b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The central throne silhouette holds, though the brighter cape competes with the face and crossed knee."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "Highly saturated scarlet and hot pink highlights raise the cape contrast above the reference."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "Broken black interior lines and busy small creases interrupt the broad folds."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Hard, fragmented shine makes the cloth read glossier and rougher around the folds."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title, badge and credits stay legible. The intense cape pulls attention away from the upper type."
+          }
+        },
+        "quality": {
+          "score": 85,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Consolidate the broken bright streaks and black crease fragments into one tapered highlight per major fold."
+      }
+    ],
+    "c": [
+      {
+        "candidate": "throne-broad-crimson-cape-planes.png",
+        "sha256": "97883b091368364f53284f6863324e21fc8eaa10064a637b6920c0657a2f9a91",
+        "origin": "generated-retouch",
+        "variant": "Throne broad warm crimson cape surfaces with quieter red edges",
+        "references": [
+          "ref-14"
+        ],
+        "reviewer": "independent blind visual reviewer, throne-cape-bounded-warm-reflections c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The centered throne, lateral gloves and crossed legs match the pose structure. The foreground leg takes more of the lower cover."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The cloak settles into dark burgundy and dusty rose, with less lively scarlet at the shoulder and fold edges."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The fold paths are easy to read. Their broad, angular planes have fewer tight turns than the source's shoulder folds."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The cape looks matte. Broad highlight bands sit on the folds where the source uses narrower glints."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The dominant masthead, upper-right credits and left volume seal establish the reference hierarchy. The publisher mark is more discreet."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Narrow and brighten the highlight on each shoulder fold, letting it taper where the fabric gathers under the epaulette."
+      },
+      {
+        "candidate": "throne-figure-contact-guide.png",
+        "sha256": "1a13c9cf3033ad139ee16fbcf66b7253830b94eb315e6ec6b6ef178b324f1658",
+        "origin": "generated-retouch",
+        "variant": "figure contact, guide",
+        "references": [
+          "ref-14"
+        ],
+        "reviewer": "independent blind visual reviewer, throne-cape-bounded-warm-reflections c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The seated silhouette and framing align, with stronger lateral emphasis from the red cape."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "Vivid scarlet approaches the source's brightest reds, but the hot pink peaks and abrupt black breaks spread much farther."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "Broken crease lines and jagged highlights give the folds a rougher structure than the source's continuous arcs."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Bright streaks and sharp fissures make the cape read as crumpled, highly reflective cloth."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The dominant masthead, upper-right credits and left volume seal establish the reference hierarchy. The publisher mark is more discreet."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Join the fragmented streaks into a few continuous, tapering highlights that follow the main folds from the shoulders."
+      },
+      {
+        "candidate": "throne-cape-bounded-warm-reflections.png",
+        "sha256": "66371641490a186db8d8e96c597a377b1620a3164ba47ecae1b2d0a6babb93cf",
+        "origin": "generated-retouch",
+        "variant": "Throne controlled warm cape reflections on broad crimson fold planes",
+        "references": [
+          "ref-14"
+        ],
+        "reviewer": "independent blind visual reviewer, throne-cape-bounded-warm-reflections c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The centered throne, lateral gloves and crossed legs preserve the reference's framing. The foreground leg takes more of the lower cover."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Restrained scarlet highlights clarify the cape against the navy uniform, though broad areas remain darker and more burgundy than the source."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Smooth, tapered fold edges are close, with fewer secondary crease turns near the shoulder."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Narrow sheen on the fold ridges and softer gradients across the fabric match the print's treatment closely."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The dominant masthead, upper-right credits and left volume seal establish the reference hierarchy. The publisher mark is more discreet."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Lift the red midtones on the broad outer folds, keeping the current narrow glints and deep shadows at the gathers."
+      }
+    ]
+  }
+}

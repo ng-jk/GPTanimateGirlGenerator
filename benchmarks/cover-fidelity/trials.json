@@ -39762,6 +39762,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Add a thin, broken pink-red reflection to the upper shoulder fold on each side while keeping the dark red planes."
+    },
+    {
+      "candidate": "rings-pink-orb-defined-planes.png",
+      "sha256": "add6b288691acef3a650ec097c3a945cf3ad3acf3f335d8e1af6eaaeb99721a6",
+      "origin": "generated-retouch",
+      "variant": "Rings cyan-crown version with pale pink defined orb compartments",
+      "references": [
+        "ref-17"
+      ],
+      "reviewer": "independent blind visual reviewer, rings-pink-orb-defined-planes a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The raised glove and diagonal figure maintain the reference’s rhythm, with more room around the limbs."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The blue hair is close, while the low-contrast pink orb loses the reference’s concentrated white light."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "Clean pink interior shapes bring the orb contours closer, while the eyelashes and hair remain more intricate."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "The orb reads as a solid emblem because its pale shapes lack the reference’s glow and translucent edges."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The serif title, number badge and lower-right bylines read immediately, with a smaller imprint."
+        }
+      },
+      "quality": {
+        "score": 86,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Bring the orb’s central pink shape up to near-white and add a narrow pink halo beyond its silhouette."
+    },
+    {
+      "candidate": "throne-cape-bounded-warm-reflections.png",
+      "sha256": "66371641490a186db8d8e96c597a377b1620a3164ba47ecae1b2d0a6babb93cf",
+      "origin": "generated-retouch",
+      "variant": "Throne controlled warm cape reflections on broad crimson fold planes",
+      "references": [
+        "ref-14"
+      ],
+      "reviewer": "independent blind visual reviewer, throne-cape-bounded-warm-reflections a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The centered sitter, armrests and curved cape reproduce the cover’s visual structure, with a more prominent knee."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Dark red folds carry localized scarlet highlights close to the reference, though the deepest reds are darker."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "Cape contours are clear and economical, while the gold braid and collar use finer detail."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "Localized highlights over broad red planes capture the source’s satin feel, with softer transitions along the folds."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "Oversize black serif lettering, colored badge and tight bylines read as a printed volume, with reduced imprint prominence."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Sharpen the short outer shoulder highlight into one pale hooked edge to match the reference’s fold turn."
     }
   ],
   "crossChecks": [
@@ -62412,6 +62504,182 @@
         "type": 97
       },
       "note": "Add narrow warm red highlights to the main folds radiating from each shoulder."
+    },
+    {
+      "candidate": "rings-material-continuity-one.png",
+      "reference": "ref-17",
+      "group": "rings-pink-orb-defined-planes-a",
+      "scores": {
+        "style": 78,
+        "quality": 88,
+        "type": 96
+      },
+      "note": "Shift the violet midtones in the hair toward the reference’s clear cyan-blue while retaining the pink highlight."
+    },
+    {
+      "candidate": "rings-cyan-crown-midtone-lift.png",
+      "reference": "ref-17",
+      "group": "rings-pink-orb-defined-planes-a",
+      "scores": {
+        "style": 82,
+        "quality": 90,
+        "type": 96
+      },
+      "note": "Lighten and narrow the orb’s dark-red ridges into translucent pink bands around the white core."
+    },
+    {
+      "candidate": "rings-material-continuity-one.png",
+      "reference": "ref-17",
+      "group": "rings-pink-orb-defined-planes-b",
+      "scores": {
+        "style": 79,
+        "quality": 89,
+        "type": 96
+      },
+      "note": "Confine the orb glow to a thin outer halo and give the interior lobes continuous pink edges."
+    },
+    {
+      "candidate": "rings-cyan-crown-midtone-lift.png",
+      "reference": "ref-17",
+      "group": "rings-pink-orb-defined-planes-b",
+      "scores": {
+        "style": 82,
+        "quality": 90,
+        "type": 96
+      },
+      "note": "Reduce the white bloom where it crosses the orb's interior rim so the pink channels remain legible."
+    },
+    {
+      "candidate": "rings-pink-orb-defined-planes.png",
+      "reference": "ref-17",
+      "group": "rings-pink-orb-defined-planes-b",
+      "scores": {
+        "style": 79,
+        "quality": 86,
+        "type": 96
+      },
+      "note": "Add a restrained near-white gradient inside the largest lobe and a faint halo just outside the existing pink contour."
+    },
+    {
+      "candidate": "rings-material-continuity-one.png",
+      "reference": "ref-17",
+      "group": "rings-pink-orb-defined-planes-c",
+      "scores": {
+        "style": 76,
+        "quality": 89,
+        "type": 96
+      },
+      "note": "Open the orb's inner chambers into pale pink-white fields and confine the deep pink to thin channel rims."
+    },
+    {
+      "candidate": "rings-pink-orb-defined-planes.png",
+      "reference": "ref-17",
+      "group": "rings-pink-orb-defined-planes-c",
+      "scores": {
+        "style": 77,
+        "quality": 88,
+        "type": 96
+      },
+      "note": "Keep the existing orb divisions and add pale interior gradients with a narrow white-pink bloom along the outside edge."
+    },
+    {
+      "candidate": "rings-cyan-crown-midtone-lift.png",
+      "reference": "ref-17",
+      "group": "rings-pink-orb-defined-planes-c",
+      "scores": {
+        "style": 79,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Brighten the upper and lower orb chambers toward cream-pink so the emission reads across the full face of the orb."
+    },
+    {
+      "candidate": "throne-figure-contact-guide.png",
+      "reference": "ref-14",
+      "group": "throne-cape-bounded-warm-reflections-a",
+      "scores": {
+        "style": 77,
+        "quality": 86,
+        "type": 96
+      },
+      "note": "Reduce the brightest magenta streaks on the shoulder folds to short warm-red reflections."
+    },
+    {
+      "candidate": "throne-broad-crimson-cape-planes.png",
+      "reference": "ref-14",
+      "group": "throne-cape-bounded-warm-reflections-a",
+      "scores": {
+        "style": 82,
+        "quality": 90,
+        "type": 96
+      },
+      "note": "Add a small sharply edged pale-red reflection where each outer shoulder fold turns."
+    },
+    {
+      "candidate": "throne-cape-bounded-warm-reflections.png",
+      "reference": "ref-14",
+      "group": "throne-cape-bounded-warm-reflections-b",
+      "scores": {
+        "style": 86,
+        "quality": 93,
+        "type": 96
+      },
+      "note": "Widen one shoulder highlight on each cape panel into a shaped red-orange plane with a tapered edge."
+    },
+    {
+      "candidate": "throne-broad-crimson-cape-planes.png",
+      "reference": "ref-14",
+      "group": "throne-cape-bounded-warm-reflections-b",
+      "scores": {
+        "style": 83,
+        "quality": 90,
+        "type": 96
+      },
+      "note": "Restore a narrow bright scarlet sheen at the upper fold on each shoulder while retaining the broad burgundy planes."
+    },
+    {
+      "candidate": "throne-figure-contact-guide.png",
+      "reference": "ref-14",
+      "group": "throne-cape-bounded-warm-reflections-b",
+      "scores": {
+        "style": 77,
+        "quality": 85,
+        "type": 95
+      },
+      "note": "Consolidate the broken bright streaks and black crease fragments into one tapered highlight per major fold."
+    },
+    {
+      "candidate": "throne-broad-crimson-cape-planes.png",
+      "reference": "ref-14",
+      "group": "throne-cape-bounded-warm-reflections-c",
+      "scores": {
+        "style": 79,
+        "quality": 89,
+        "type": 97
+      },
+      "note": "Narrow and brighten the highlight on each shoulder fold, letting it taper where the fabric gathers under the epaulette."
+    },
+    {
+      "candidate": "throne-figure-contact-guide.png",
+      "reference": "ref-14",
+      "group": "throne-cape-bounded-warm-reflections-c",
+      "scores": {
+        "style": 75,
+        "quality": 86,
+        "type": 97
+      },
+      "note": "Join the fragmented streaks into a few continuous, tapering highlights that follow the main folds from the shoulders."
+    },
+    {
+      "candidate": "throne-cape-bounded-warm-reflections.png",
+      "reference": "ref-14",
+      "group": "throne-cape-bounded-warm-reflections-c",
+      "scores": {
+        "style": 83,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Lift the red midtones on the broad outer folds, keeping the current narrow glints and deep shadows at the gathers."
     }
   ]
 }

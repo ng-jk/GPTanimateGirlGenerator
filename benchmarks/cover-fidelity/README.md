@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.8/100** for style, with a range of **77–86/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. All ten renders are within 0.13% of their reference aspect ratios. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.9/100** for style, with a range of **77–86/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. All ten renders are within 0.13% of their reference aspect ratios. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -1326,6 +1326,16 @@ GPT Image raised the blue midtones of the shorter-reflection version while keepi
 The crop-guided repaint grouped the sharp pink creases into broader crimson planes. It scored 81, 81 and 76 for style, against 79, 73 and 79 for the selected cover. Finish scored 93, 95 and 87. Reviewers preferred the quieter crimson and found the cape needed narrow warm highlights on the larger folds. The left crop's mean blue-minus-red moved from −0.326 to −0.232, close to −0.232 in the reference, while mean luminance fell from 0.301 to 0.286 against 0.365 in the source. The render held the aspect ratio within 0.07% and changed 7.07% of sampled pixels outside the planned cape windows. [Prompt and crops](throne-broad-crimson-cape-planes-experiments.json) · [Blind comparisons](throne-broad-crimson-cape-planes-paired.json) · [Measurements](throne-broad-crimson-cape-planes-measurements.json)
 
 The shortlist remains at 81.8 for recorded style, with zero at 100. The ledger holds 864 renders and 1,858 blind rechecks. [Current selection](reviews.json)
+
+## Comparing a defined pink orb with the luminous Rings version
+
+GPT Image painted flatter pale-pink compartments and narrower rose divisions on the cyan-crown render. The new orb scored 77, 79 and 77 for style and 86, 86 and 88 for finish. Its unmodified luminous input scored 82, 82 and 79 for style and 90, 90 and 91 for finish, beating the selected cover's style scores of 78, 79 and 76. Reviewers preferred the light cyan crown and retained glow, while the dark ridges around the orb still look deeper and thicker than in the source. The new orb changed 0.63% of sampled pixels outside its planned window and both variants held the aspect ratio within 0.13%. The earlier cyan-crown version enters the shortlist at 79 on this fresh three-review comparison. It scored 87 for finish in one earlier blind group. [Prompt and crops](rings-pink-orb-defined-planes-experiments.json) · [Blind comparisons](rings-pink-orb-defined-planes-paired.json) · [Measurements](rings-pink-orb-defined-planes-measurements.json)
+
+## Restoring short warm reflections on Throne's cape
+
+The edit added restrained highlights to the broader crimson folds. It scored 84, 86 and 83 for style, against 77, 77 and 75 for the selected cover and 82, 83 and 79 for its direct input. Illustration finish scored 92, 93 and 93, and cover type scored 96, 96 and 97. Reviewers preferred the localized satin highlights and found the general cape midtones darker than the source. The edit held the reference aspect ratio within 0.07% and changed 2.03% of sampled pixels outside the planned cape windows. It enters the shortlist at its lowest style score of 83. [Prompt and crops](throne-cape-bounded-warm-reflections-experiments.json) · [Blind comparisons](throne-cape-bounded-warm-reflections-paired.json) · [Measurements](throne-cape-bounded-warm-reflections-measurements.json)
+
+The two replacements bring the ten-cover recorded mean to 81.9. Zero covers reach 100. The ledger holds 866 renders and 1,874 blind rechecks. [Updated selection](reviews.json)
 
 ## Run the benchmark
 
