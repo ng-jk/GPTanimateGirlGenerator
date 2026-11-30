@@ -8,7 +8,7 @@ Use this protocol when a user requests a numerical visual match, especially a st
 node scripts/craft.mjs blind reference.png baseline.png variant.png --out review-round --regions examples/matched-regions.json
 ```
 
-Use a new directory and two or three candidate images. The command randomly assigns candidate letters and prepares an overview and full-size labeled PNGs with the source metadata removed. Give the reviewer only the `review` folder and the rubric below. Keep `private-key.json` and the generated prompts with the person recording the experiment. Open the key after the reviewer returns all scores and corrections. When using an agent, start it without the earlier creative discussion or results.
+Use a new directory and two to four candidate images. A four-candidate pack can show an incumbent and three alternatives together. The command randomly assigns candidate letters and prepares an overview and full-size labeled PNGs with the source metadata removed. Give the reviewer only the `review` folder and the rubric below. Keep `private-key.json` and the generated prompts with the person recording the experiment. Open the key after the reviewer returns all scores and corrections. When using an agent, start it without the earlier creative discussion or results.
 
 The optional `--regions` file accepts the same `reference` and `candidate` boxes as `regions`. A single `candidate` box applies to every variant. For `blind`, when framing or pose changes, replace that field with a `candidates` array containing one normalized box for each candidate in command-line order. The boxes follow the images when the letters are randomized. The reviewer sees only the resulting crops and neutral letters.
 

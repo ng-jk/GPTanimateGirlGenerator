@@ -1,0 +1,723 @@
+{
+  "anchor": "profile-fold-pass-combined.png",
+  "references": [
+    "ref-15"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, a",
+    "independent blind visual reviewer, b",
+    "independent blind visual reviewer, c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "profile-archive-hair-shape-transfer-color.png",
+      "reviewed": 3,
+      "wins": 0,
+      "ties": 0,
+      "losses": 3,
+      "style": {
+        "minimum": 70,
+        "median": 73,
+        "maximum": 77
+      },
+      "pairedStyleDifference": {
+        "minimum": -7,
+        "median": -5,
+        "maximum": -2
+      },
+      "quality": {
+        "minimum": 90,
+        "median": 92,
+        "maximum": 92
+      },
+      "type": {
+        "minimum": 97,
+        "median": 98,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, a",
+          "anchorStyle": 80,
+          "style": 73,
+          "quality": 92,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, b",
+          "anchorStyle": 79,
+          "style": 77,
+          "quality": 92,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, c",
+          "anchorStyle": 75,
+          "style": 70,
+          "quality": 90,
+          "type": 98
+        }
+      ]
+    },
+    {
+      "candidate": "profile-archive-hair-shape-transfer-monochrome.png",
+      "reviewed": 3,
+      "wins": 0,
+      "ties": 0,
+      "losses": 3,
+      "style": {
+        "minimum": 72,
+        "median": 73,
+        "maximum": 75
+      },
+      "pairedStyleDifference": {
+        "minimum": -7,
+        "median": -4,
+        "maximum": -3
+      },
+      "quality": {
+        "minimum": 91,
+        "median": 91,
+        "maximum": 92
+      },
+      "type": {
+        "minimum": 97,
+        "median": 98,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, a",
+          "anchorStyle": 80,
+          "style": 73,
+          "quality": 92,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, b",
+          "anchorStyle": 79,
+          "style": 75,
+          "quality": 91,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, c",
+          "anchorStyle": 75,
+          "style": 72,
+          "quality": 91,
+          "type": 98
+        }
+      ]
+    },
+    {
+      "candidate": "profile-archive-hair-shape-transfer-words.png",
+      "reviewed": 3,
+      "wins": 0,
+      "ties": 0,
+      "losses": 3,
+      "style": {
+        "minimum": 71,
+        "median": 72,
+        "maximum": 73
+      },
+      "pairedStyleDifference": {
+        "minimum": -9,
+        "median": -6,
+        "maximum": -3
+      },
+      "quality": {
+        "minimum": 89,
+        "median": 90,
+        "maximum": 91
+      },
+      "type": {
+        "minimum": 97,
+        "median": 98,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, a",
+          "anchorStyle": 80,
+          "style": 71,
+          "quality": 90,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, b",
+          "anchorStyle": 79,
+          "style": 73,
+          "quality": 89,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, c",
+          "anchorStyle": 75,
+          "style": 72,
+          "quality": 91,
+          "type": 98
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "a": [
+      {
+        "candidate": "profile-archive-hair-shape-transfer-color.png",
+        "sha256": "f2575d8103b2721f4213862ab0a0080a6ac119052a68d33e0c4ba9b7d088e6f0",
+        "origin": "generated-retouch",
+        "variant": "Profile Runner hair shape transfer, color",
+        "references": [
+          "ref-15"
+        ],
+        "reviewer": "independent blind visual reviewer, a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The diagonal pose and cropped props match the layout, while open hair loops lighten the upper-left silhouette."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The uniform shifts toward teal, and the hair reads pinkish beige beside the source’s golden blonde."
+          },
+          "drawing": {
+            "score": 12,
+            "evidence": "The face and glove have clean, heavy contours, with fewer interior ink marks in the hair."
+          },
+          "material": {
+            "score": 11,
+            "evidence": "Broad satin bands and smooth glove gradients soften the source’s stepped paint edges."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif masthead, red Japanese accent, volume badge, vertical credits, and bottom imprint establish the same hierarchy."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the broad highlights in the leftward hair into tapered strokes and add a few dark strand boundaries."
+      },
+      {
+        "candidate": "profile-archive-hair-shape-transfer-monochrome.png",
+        "sha256": "bb2f7775ebc2df80549d753bfb54cba340357962894d36253e2d8c9e52c1ffa1",
+        "origin": "generated-retouch",
+        "variant": "Profile Runner hair shape transfer, monochrome",
+        "references": [
+          "ref-15"
+        ],
+        "reviewer": "independent blind visual reviewer, a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The figure and title overlap in the right places, while the leftward curls have more open white gaps."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The dark uniform and pink insert reproduce the main value contrast, while the hair shadows are cooler and pinker."
+          },
+          "drawing": {
+            "score": 12,
+            "evidence": "The face-framing locks have crisp edges and broad uninterrupted interiors where the source has fine ink accents."
+          },
+          "material": {
+            "score": 11,
+            "evidence": "The shoulder curl has clear light and dark planes, but its continuous highlight reads as satin."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The large black wordmark leads, with the red title accent, badge, credits, and imprint in the expected positions."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Split the shoulder curl’s long cream highlight into several narrower strokes and define its underside with a fine dark line."
+      },
+      {
+        "candidate": "profile-fold-pass-combined.png",
+        "sha256": "4e5a0a8ae0e54dbeb608a012bd3e5802abc956895d172db3022112d6f0c83e13",
+        "origin": "generated-retouch",
+        "variant": "fold pass order, combined",
+        "references": [
+          "ref-15"
+        ],
+        "reviewer": "independent blind visual reviewer, a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The diagonal pose and major crops align with the source, and finer wisps make the hair silhouette fuller."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Cream highlights recover some of the source’s warmth, while the hair shadows are cooler and more violet."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Fine internal strands in the bangs and back curls recover drawing detail, though the eye and jaw contours remain heavier."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Layered striations approach the source’s painted locks, with brighter and more continuous highlights around the shoulder."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The black masthead and compact credit stack create a convincing volume-cover hierarchy, with a slightly smaller bottom imprint."
+          }
+        },
+        "quality": {
+          "score": 95,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Reduce the brightest hair shine to a few broken cream strokes along the shoulder curl and bangs."
+      },
+      {
+        "candidate": "profile-archive-hair-shape-transfer-words.png",
+        "sha256": "47724b5dee855a6bc6bc5413836e0967b05d1f3a1b3597be36bdd83b317cab0a",
+        "origin": "generated-retouch",
+        "variant": "Profile Runner hair shape transfer, words",
+        "references": [
+          "ref-15"
+        ],
+        "reviewer": "independent blind visual reviewer, a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The overall figure placement holds, but the broad curls and large white openings simplify the upper-left silhouette."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The warm cream ridges move toward the source’s blonde highlights, while the teal uniform and peach complexion remain stronger."
+          },
+          "drawing": {
+            "score": 11,
+            "evidence": "The outer contours are clear, but interior strand marks are sparse in the broad bangs and curls."
+          },
+          "material": {
+            "score": 9,
+            "evidence": "Large uniform shadow bands and soft gradients make the hair feel molded beside the source’s smaller painted accents."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The serif masthead, volume badge, vertical credits, and tracked imprint immediately read as a printed volume cover."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Subdivide the broad leftward curls into overlapping locks with thin ink edges and staggered highlights."
+      }
+    ],
+    "b": [
+      {
+        "candidate": "profile-archive-hair-shape-transfer-monochrome.png",
+        "sha256": "bb2f7775ebc2df80549d753bfb54cba340357962894d36253e2d8c9e52c1ffa1",
+        "origin": "generated-retouch",
+        "variant": "Profile Runner hair shape transfer, monochrome",
+        "references": [
+          "ref-15"
+        ],
+        "reviewer": "independent blind visual reviewer, b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The high-right face, leftward hair sweep and cropped book repeat the source's diagonal, with wider gaps between locks."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Deep teal and coral preserve the main contrast. The hair shifts from gold to taupe."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The eye and jaw are crisply drawn, with fewer ink marks inside the locks and glove."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "Soft ribbon highlights and even shading replace the source's sharper paint edges and localized sheen."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The black masthead, red title accent, numbered seal and bottom imprint share the source's reading order."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add tapered ink lines inside the leftward locks and sharpen the highlight edges alongside them."
+      },
+      {
+        "candidate": "profile-archive-hair-shape-transfer-words.png",
+        "sha256": "47724b5dee855a6bc6bc5413836e0967b05d1f3a1b3597be36bdd83b317cab0a",
+        "origin": "generated-retouch",
+        "variant": "Profile Runner hair shape transfer, words",
+        "references": [
+          "ref-15"
+        ],
+        "reviewer": "independent blind visual reviewer, b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Figure placement and crop match closely. Wide hair loops leave more white space around the shoulder."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "White, deep teal and pink occupy similar areas. The palest hair bands shift toward peach."
+          },
+          "drawing": {
+            "score": 12,
+            "evidence": "Smooth inner lock edges and sparse strand marks simplify the source's contour work."
+          },
+          "material": {
+            "score": 11,
+            "evidence": "Broad cream highlights look uniformly blended, especially above the volume seal."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif title, numbered seal and compact credits give the same volume-cover hierarchy."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Split the two broadest cream bands into narrower, irregular strokes over distinct strands."
+      },
+      {
+        "candidate": "profile-archive-hair-shape-transfer-color.png",
+        "sha256": "f2575d8103b2721f4213862ab0a0080a6ac119052a68d33e0c4ba9b7d088e6f0",
+        "origin": "generated-retouch",
+        "variant": "Profile Runner hair shape transfer, color",
+        "references": [
+          "ref-15"
+        ],
+        "reviewer": "independent blind visual reviewer, b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The arched back, head placement and lower crop follow the source, with a looser hair silhouette."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Dark blue-green and warm reflections preserve the main value divisions. The hair and side panel read pinker."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "Distinct locks frame the eye and cheek, while the sweeping hair carries fewer interior ink marks."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The shoulder lock has a selective light band. The glove and torso remain smoothly shaded."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "Masthead scale, red lettering, numbered badge and corner imprint establish a convincing manga-cover grid."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add angular blue fold accents on the sleeve and short, broken ink creases on the glove."
+      },
+      {
+        "candidate": "profile-fold-pass-combined.png",
+        "sha256": "4e5a0a8ae0e54dbeb608a012bd3e5802abc956895d172db3022112d6f0c83e13",
+        "origin": "generated-retouch",
+        "variant": "fold pass order, combined",
+        "references": [
+          "ref-15"
+        ],
+        "reviewer": "independent blind visual reviewer, b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The leftward hair sweep retains the high-right head placement and cropped book."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The teal and coral masses stay close. The hair has cooler lilac-brown shadows and brighter highlights."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Directional strand accents come closest to the source's drawing density. The facial contour is cleaner and darker."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Layered highlights add depth, but the continuous shine on several curls reads glossier than the source's patchy strokes."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The large black title, overlapping figure and compact left-side credits preserve the cover hierarchy."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break up the continuous highlights on the left curls and warm the hair midtones toward muted gold."
+      }
+    ],
+    "c": [
+      {
+        "candidate": "profile-archive-hair-shape-transfer-monochrome.png",
+        "sha256": "bb2f7775ebc2df80549d753bfb54cba340357962894d36253e2d8c9e52c1ffa1",
+        "origin": "generated-retouch",
+        "variant": "Profile Runner hair shape transfer, monochrome",
+        "references": [
+          "ref-15"
+        ],
+        "reviewer": "independent blind visual reviewer, c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The title overlap and sweeping pose match closely, with a broader hip and more open hair loops."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The teal, pink, and white palette tracks the source, but the hair reads cool taupe instead of olive gold."
+          },
+          "drawing": {
+            "score": 12,
+            "evidence": "Strong eyelid ink echoes the source, while the glove and hair contours are more uniform."
+          },
+          "material": {
+            "score": 11,
+            "evidence": "The hair falls into smooth light and shadow bands, and the glove has a soft satin sheen."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif, red Japanese accent, numbered badge, credits, and imprint follow the source hierarchy."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break up the broad hair highlights with short, irregular warm strokes and a few visible strand contours."
+      },
+      {
+        "candidate": "profile-archive-hair-shape-transfer-words.png",
+        "sha256": "47724b5dee855a6bc6bc5413836e0967b05d1f3a1b3597be36bdd83b317cab0a",
+        "origin": "generated-retouch",
+        "variant": "Profile Runner hair shape transfer, words",
+        "references": [
+          "ref-15"
+        ],
+        "reviewer": "independent blind visual reviewer, c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The same diagonal figure anchors the cover, with airier hair loops and a more pronounced hip curve."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The cream highlights bring some source warmth, though the shadowed hair remains rosy brown."
+          },
+          "drawing": {
+            "score": 12,
+            "evidence": "The eye and jaw are crisply inked, while hand joints and hair interiors rely more on shading."
+          },
+          "material": {
+            "score": 11,
+            "evidence": "Bright continuous ribbons round the locks more evenly than the source's patchy painted highlights."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The large black serif and compact credit stack establish the same printed hierarchy."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Interrupt the brightest hair ribbons with segmented brush accents and thin, intermittent dark strand lines."
+      },
+      {
+        "candidate": "profile-fold-pass-combined.png",
+        "sha256": "4e5a0a8ae0e54dbeb608a012bd3e5802abc956895d172db3022112d6f0c83e13",
+        "origin": "generated-retouch",
+        "variant": "fold pass order, combined",
+        "references": [
+          "ref-15"
+        ],
+        "reviewer": "independent blind visual reviewer, c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The figure, badge, and imprint have close placement, while the looping hair opens larger white gaps."
+          },
+          "values": {
+            "score": 13,
+            "evidence": "The silvery mauve hair is cooler than the source and carries more bright specular contrast."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "Fine strand accents recover some internal drawing, while the glove and silhouette retain clean, even contours."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Layered directional streaks bring back hair texture, but the brightest streaks give it a glossier finish."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The title block, volume badge, stacked author credits, and small imprint read clearly in the source's order."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Warm the hair toward olive blonde and shorten the brightest streaks into irregular clusters."
+      },
+      {
+        "candidate": "profile-archive-hair-shape-transfer-color.png",
+        "sha256": "f2575d8103b2721f4213862ab0a0080a6ac119052a68d33e0c4ba9b7d088e6f0",
+        "origin": "generated-retouch",
+        "variant": "Profile Runner hair shape transfer, color",
+        "references": [
+          "ref-15"
+        ],
+        "reviewer": "independent blind visual reviewer, c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The cover preserves the crop and serif overlap, with a fuller silhouette and more regular curls."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "Navy and blush sit close to the source palette, while the hair holds a muted rosy cast."
+          },
+          "drawing": {
+            "score": 11,
+            "evidence": "The hair shapes are cleanly bounded with little internal ink, and the glove creases are largely tonal."
+          },
+          "material": {
+            "score": 10,
+            "evidence": "Large smooth planes make the curls look like ribbons, with sparse texture across their shadowed faces."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The black masthead, red subhead accent, green badge, credits, and corner imprint match the editorial pattern."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add irregular strand contours and broken highlight marks inside the broad hair shapes."
+      }
+    ]
+  }
+}

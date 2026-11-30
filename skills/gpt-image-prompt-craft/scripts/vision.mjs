@@ -377,8 +377,8 @@ export async function compareRegions(candidate, reference, spec, sheet) {
 }
 
 export async function blindReviewPack(reference, candidates, output, detailSpec) {
-  if (candidates.length < 2 || candidates.length > 3) {
-    throw new Error('A blind review pack needs two or three candidates.');
+  if (candidates.length < 2 || candidates.length > 4) {
+    throw new Error('A blind review pack needs two to four candidates.');
   }
   const regions = detailSpec === undefined ? [] : matchedRegions(detailSpec, candidates.length);
   const inputs = await Promise.all([reference, ...candidates].map((file) => realpath(file)));
@@ -393,7 +393,7 @@ export async function blindReviewPack(reference, candidates, output, detailSpec)
   }
   const entries = [
     { id: 'Source', original: source },
-    ...shuffled.map((original, index) => ({ id: 'ABC'[index], original })),
+    ...shuffled.map((original, index) => ({ id: 'ABCD'[index], original })),
   ];
   const folder = resolve(output);
   const review = join(folder, 'review');
@@ -710,8 +710,8 @@ export async function referenceBoard(spec, directory, output) {
   if (!Array.isArray(tiles) || tiles.length < 2 || tiles.length > 8) {
     throw new Error('A reference board needs 2–8 tiles.');
   }
-  if (!Number.isInteger(columns) || columns < 1 || columns > Math.min(4, tiles.length) || typeof labels !== 'boolean') {
-    throw new Error('Use 1–4 columns and a Boolean labels value.');
+  if (!Number.isInteger(columns) || columns < 1 || columns > Math.min(5, tiles.length) || typeof labels !== 'boolean') {
+    throw new Error('Use 1–5 columns and a Boolean labels value.');
   }
   if (sampleGrid !== undefined && !validSampleGrid(sampleGrid)) {
     throw new Error('Use a sampleGrid of 1 for a solid color swatch, or 4–32 for sampled shapes.');

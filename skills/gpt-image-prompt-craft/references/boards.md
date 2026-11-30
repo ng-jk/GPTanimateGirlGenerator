@@ -2,7 +2,7 @@
 
 A board is a contact sheet of close-up crops. Use it to show how a reference handles eyelids, highlights, cloth, metal, or other small details. A full reference can establish composition and a second board can establish paint behavior.
 
-Create a JSON file with `columns` (1–4, default 2), `labels` (default true), and `tiles` (2–8). Each tile has a `file`, a normalized `region: [left, top, width, height]`, and a short `label` for human-facing boards. Paths resolve from the board JSON. Tiles fill rows from left to right. Colors and proportions remain visible within each tile.
+Create a JSON file with `columns` (1–5, default 2), `labels` (default true), and `tiles` (2–8). Each tile has a `file`, a normalized `region: [left, top, width, height]`, and a short `label` for human-facing boards. Paths resolve from the board JSON. Tiles fill rows from left to right. Colors and proportions remain visible within each tile.
 
 ```shell
 node scripts/craft.mjs board examples/style-board.json --out study-board.png

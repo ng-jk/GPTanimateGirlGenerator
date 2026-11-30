@@ -1,0 +1,46 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Repaint only the champagne hair of the original generated Profile Runner cover. Simplify the number of hair marks and preserve its warm original colors.",
+  "focal": "The existing upturned face under an ash-champagne crown and long bands of hair in front of the collar.",
+  "decisions": {
+    "moment": "The original adult turns to glance back over one shoulder while her hair sweeps left.",
+    "values": "Preserve the cream crown light, broad taupe undersides and darker warm contacts inside overlaid locks.",
+    "light": "Retain the narrow white crown rim and separate broad opaque light shapes set into the hair.",
+    "space": "Keep the original angle, projection and tip of each visible lock and all overlaps with the cap and jacket.",
+    "color": "Ash champagne and pearl cream in the light, warm neutral fawn in midtones and muted brown taupe in shadows.",
+    "material": "Grouped hair ribbons built from alternating long opaque planes and occasional hard changes at the roots of each turn.",
+    "finish": "Printed manga finish with a small number of tapered interior ink strokes. Keep the paper and printing fixed."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/profile-fold-pass-combined.png",
+      "use": "Use this original generated cover as the only image to edit. It supplies the whole page, color family and exact form of the hair silhouette."
+    },
+    {
+      "id": "hair-planes",
+      "role": "finish",
+      "file": "../reference-inputs/profile-archive-hair-shape-transfer-color.png",
+      "use": "A four-tile board from a previously generated version of this character. Use the simplified ribbon edges, broader dark contacts and count of light shapes. Use the champagne palette and the exact silhouette from Image 1."
+    }
+  ],
+  "change": [
+    "Keep the warm ash-champagne color of the current hair. Within the existing crown and bangs, replace the fine parallel strands with a few broad opaque planes, one ivory-lit top plane per wide lock and warm neutral fawn at the turns. Keep a compact cream crown accent. Leave the forehead, eye, mouth, brow, ear drawing and cap fixed.",
+    "Inside each existing swoop left of the face and over the teal collar, merge the tiny glints into one or two joined pale cream bands, with a narrow tapered end following the bend. Use a broad steady taupe underside under the main lit plane, with a more decisive edge where one lock goes underneath another. Retain the current curve, edge, tip, spread, color family, and air openings of the hair. Carry a few small shadows into the tied locks behind the ear."
+  ],
+  "preserve": [
+    "Match full 477:824 trim. Keep the original face and expression, existing hair silhouette and warm neutral colors, cap, uniform and its existing creases, both gloves, burgundy book and its right-edge crop. Leave the white paper, oversized masthead, exact Japanese lines, badge 4 and imprint as they are. Return one complete original printed cover."
+  ],
+  "exclude": [
+    "cool blue or purple hair",
+    "extra hair wisps",
+    "full-page grain",
+    "new lettering",
+    "frame or mock-up"
+  ]
+}

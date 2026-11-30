@@ -716,11 +716,12 @@ test('blind review packs preserve opaque pixels, strip metadata and keep input f
 test('blind review keeps distinct crop positions with their images after shuffling', async (t) => {
   const folder = await directory(t);
   const reference = join(folder, 'reference.png');
-  const inputs = ['lower-left.png', 'upper-right.png', 'center.png'].map((name) => join(folder, name));
+  const inputs = ['lower-left.png', 'upper-right.png', 'center.png', 'lower-right.png'].map((name) => join(folder, name));
   const swatches = [
     { left: 0, top: 24, color: '#aa141e' },
     { left: 24, top: 0, color: '#14501e' },
     { left: 12, top: 12, color: '#1428c8' },
+    { left: 24, top: 24, color: '#a05519' },
   ];
   const canvas = (width, height, background) => ({ create: { width, height, channels: 3, background } });
   await sharp(canvas(48, 48, '#121212')).png().toFile(reference);
@@ -741,6 +742,7 @@ test('blind review keeps distinct crop positions with their images after shuffli
   assert.equal(result.status, 0, result.stderr);
   const { review, key } = JSON.parse(result.stdout);
   const { images } = await load(key);
+  assert.deepEqual(images.map(({ id }) => id), ['Source', 'A', 'B', 'C', 'D']);
   const inputPaths = await Promise.all(inputs.map((file) => realpath(file)));
   const { data, info } = await sharp(join(review, 'Detail-1.png')).removeAlpha().raw().toBuffer({ resolveWithObject: true });
   for (const [column, { original }] of images.entries()) {

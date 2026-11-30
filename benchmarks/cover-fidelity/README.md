@@ -1163,6 +1163,12 @@ Both edits repainted the face, forearm, hand, cloth and metal on the same genera
 
 Both repaints stayed within 0.07% of the source ratio. The average blue-minus-red difference in the sampled palm and forearm was −0.132 for the source, −0.144 for the selected cover, −0.242 for the baseline repaint and −0.219 with the edge instructions. The ten-cover shortlist's recorded style average holds at 81.4, with zero at 100. The ledger holds 820 renders and 1,608 blind rechecks. [Frame, paint and drift measurements](action-ink-paint-edge-hierarchy-measurements.json)
 
+## Transferring hair shapes between generated Profile Runner covers
+
+Three edits repainted the same champagne hair. One used words alone. The others attached four matching crops from an earlier GPT Image cover, shown in color or grayscale. The color version scored 73, 77 and 70 for style. The grayscale version scored 73, 75 and 72. Words alone scored 71, 73 and 72. The current cover scored 80, 79 and 75 in the same groups and stays selected. All board-assisted grades met the finish and type minimums. Reviewers favored the existing fine ink in the bangs and irregular highlights on the outer locks. The repaints replaced them with broad, continuous light bands. [Exact prompts and board recipes](profile-archive-hair-shape-transfer-experiments.json) · [Blind comparisons](profile-archive-hair-shape-transfer-paired.json)
+
+All three held the aspect ratio within 0.13% of the source. The sampled share of pixels changed outside the three hair windows was 1.09% for words alone, 1.62% for the color board and 2.41% for the grayscale board. The ten-cover shortlist averages 81.4 for recorded style, with zero at 100. The ledger holds 823 renders and 1,617 blind rechecks. [Frame, paint and drift measurements](profile-archive-hair-shape-transfer-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

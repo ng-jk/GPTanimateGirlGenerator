@@ -37738,6 +37738,144 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Blend the hard-ended teal and violet skirt patches into broader satin highlights that follow the folds."
+    },
+    {
+      "candidate": "profile-archive-hair-shape-transfer-color.png",
+      "sha256": "f2575d8103b2721f4213862ab0a0080a6ac119052a68d33e0c4ba9b7d088e6f0",
+      "origin": "generated-retouch",
+      "variant": "Profile Runner hair shape transfer, color",
+      "references": [
+        "ref-15"
+      ],
+      "reviewer": "independent blind visual reviewer, a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The diagonal pose and cropped props match the layout, while open hair loops lighten the upper-left silhouette."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The uniform shifts toward teal, and the hair reads pinkish beige beside the source’s golden blonde."
+        },
+        "drawing": {
+          "score": 12,
+          "evidence": "The face and glove have clean, heavy contours, with fewer interior ink marks in the hair."
+        },
+        "material": {
+          "score": 11,
+          "evidence": "Broad satin bands and smooth glove gradients soften the source’s stepped paint edges."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The oversized serif masthead, red Japanese accent, volume badge, vertical credits, and bottom imprint establish the same hierarchy."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Break the broad highlights in the leftward hair into tapered strokes and add a few dark strand boundaries."
+    },
+    {
+      "candidate": "profile-archive-hair-shape-transfer-monochrome.png",
+      "sha256": "bb2f7775ebc2df80549d753bfb54cba340357962894d36253e2d8c9e52c1ffa1",
+      "origin": "generated-retouch",
+      "variant": "Profile Runner hair shape transfer, monochrome",
+      "references": [
+        "ref-15"
+      ],
+      "reviewer": "independent blind visual reviewer, a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The figure and title overlap in the right places, while the leftward curls have more open white gaps."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The dark uniform and pink insert reproduce the main value contrast, while the hair shadows are cooler and pinker."
+        },
+        "drawing": {
+          "score": 12,
+          "evidence": "The face-framing locks have crisp edges and broad uninterrupted interiors where the source has fine ink accents."
+        },
+        "material": {
+          "score": 11,
+          "evidence": "The shoulder curl has clear light and dark planes, but its continuous highlight reads as satin."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The large black wordmark leads, with the red title accent, badge, credits, and imprint in the expected positions."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Split the shoulder curl’s long cream highlight into several narrower strokes and define its underside with a fine dark line."
+    },
+    {
+      "candidate": "profile-archive-hair-shape-transfer-words.png",
+      "sha256": "47724b5dee855a6bc6bc5413836e0967b05d1f3a1b3597be36bdd83b317cab0a",
+      "origin": "generated-retouch",
+      "variant": "Profile Runner hair shape transfer, words",
+      "references": [
+        "ref-15"
+      ],
+      "reviewer": "independent blind visual reviewer, a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The overall figure placement holds, but the broad curls and large white openings simplify the upper-left silhouette."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The warm cream ridges move toward the source’s blonde highlights, while the teal uniform and peach complexion remain stronger."
+        },
+        "drawing": {
+          "score": 11,
+          "evidence": "The outer contours are clear, but interior strand marks are sparse in the broad bangs and curls."
+        },
+        "material": {
+          "score": 9,
+          "evidence": "Large uniform shadow bands and soft gradients make the hair feel molded beside the source’s smaller painted accents."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The serif masthead, volume badge, vertical credits, and tracked imprint immediately read as a printed volume cover."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Subdivide the broad leftward curls into overlapping locks with thin ink edges and staggered highlights."
     }
   ],
   "crossChecks": [
@@ -57638,6 +57776,105 @@
         "type": 88
       },
       "note": "Replace the warm grainy rendering across the forearm with a smooth pale-pink top plane and a wider, continuous rose shadow underneath."
+    },
+    {
+      "candidate": "profile-fold-pass-combined.png",
+      "reference": "ref-15",
+      "group": "a",
+      "scores": {
+        "style": 80,
+        "quality": 95,
+        "type": 98
+      },
+      "note": "Reduce the brightest hair shine to a few broken cream strokes along the shoulder curl and bangs."
+    },
+    {
+      "candidate": "profile-archive-hair-shape-transfer-monochrome.png",
+      "reference": "ref-15",
+      "group": "b",
+      "scores": {
+        "style": 75,
+        "quality": 91,
+        "type": 97
+      },
+      "note": "Add tapered ink lines inside the leftward locks and sharpen the highlight edges alongside them."
+    },
+    {
+      "candidate": "profile-archive-hair-shape-transfer-words.png",
+      "reference": "ref-15",
+      "group": "b",
+      "scores": {
+        "style": 73,
+        "quality": 89,
+        "type": 97
+      },
+      "note": "Split the two broadest cream bands into narrower, irregular strokes over distinct strands."
+    },
+    {
+      "candidate": "profile-archive-hair-shape-transfer-color.png",
+      "reference": "ref-15",
+      "group": "b",
+      "scores": {
+        "style": 77,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Add angular blue fold accents on the sleeve and short, broken ink creases on the glove."
+    },
+    {
+      "candidate": "profile-fold-pass-combined.png",
+      "reference": "ref-15",
+      "group": "b",
+      "scores": {
+        "style": 79,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Break up the continuous highlights on the left curls and warm the hair midtones toward muted gold."
+    },
+    {
+      "candidate": "profile-archive-hair-shape-transfer-monochrome.png",
+      "reference": "ref-15",
+      "group": "c",
+      "scores": {
+        "style": 72,
+        "quality": 91,
+        "type": 98
+      },
+      "note": "Break up the broad hair highlights with short, irregular warm strokes and a few visible strand contours."
+    },
+    {
+      "candidate": "profile-archive-hair-shape-transfer-words.png",
+      "reference": "ref-15",
+      "group": "c",
+      "scores": {
+        "style": 72,
+        "quality": 91,
+        "type": 98
+      },
+      "note": "Interrupt the brightest hair ribbons with segmented brush accents and thin, intermittent dark strand lines."
+    },
+    {
+      "candidate": "profile-fold-pass-combined.png",
+      "reference": "ref-15",
+      "group": "c",
+      "scores": {
+        "style": 75,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Warm the hair toward olive blonde and shorten the brightest streaks into irregular clusters."
+    },
+    {
+      "candidate": "profile-archive-hair-shape-transfer-color.png",
+      "reference": "ref-15",
+      "group": "c",
+      "scores": {
+        "style": 70,
+        "quality": 90,
+        "type": 98
+      },
+      "note": "Add irregular strand contours and broken highlight marks inside the broad hair shapes."
     }
   ]
 }

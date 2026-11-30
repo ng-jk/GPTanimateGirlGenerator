@@ -1,0 +1,25 @@
+{
+  "method": "Compare an original generated cover receiving the same local hair repaint in three conditions. Words alone are the control. The second and third use color and grayscale boards of the same crops from a different original GPT Image cover. Evaluate all three against the same selected anchor in the same blind packs. The source image is a comparison reference for the review only.",
+  "origin": "generated-retouch",
+  "reference": "ref-15",
+  "anchor": "profile-fold-pass-combined.png",
+  "target": "profile-fold-pass-combined.png",
+  "sampling": "regions/profile-archive-hair-shape-transfer.json",
+  "reviewRegions": "regions/profile-archive-hair-shape-transfer.json",
+  "draft": "drafts/profile-archive-hair-shape-transfer.json",
+  "matrix": "drafts/profile-archive-hair-shape-transfer-matrix.json",
+  "donor": "profile-portrait-short-insert.png",
+  "donorSha256": "260946dd4bb92aa0886ee28cc77d2c982d96d0985ca4fa1f36c9fe47285a3302",
+  "boards": [
+    {
+      "file": "profile-archive-hair-shape-transfer-color.png",
+      "recipe": "boards/profile-archive-hair-shape-transfer-color.json",
+      "sha256": "69a1269299c02638b740f877a2341d2af3e720dfd899c5c70fddf2a8f8a99d56"
+    },
+    {
+      "file": "profile-archive-hair-shape-transfer-mono.png",
+      "recipe": "boards/profile-archive-hair-shape-transfer-mono.json",
+      "sha256": "e2dbfd2976ff6e41aa81b2086d47d24a0cc5ae845ae7c3db022ed9be5f4bbb95"
+    }
+  ]
+}
