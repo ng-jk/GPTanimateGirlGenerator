@@ -1,0 +1,2662 @@
+{
+  "reference": "ref-19",
+  "sourceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+  "anchor": "warden-front-plate-overlap-words.png",
+  "anchorSha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+  "matrix": "drafts/warden-rounded-eye-ink-and-fringe-matrix.json",
+  "regions": [
+    {
+      "label": "Eye and cheek drawing",
+      "reference": [
+        0.49,
+        0.241,
+        0.302,
+        0.12
+      ],
+      "candidate": [
+        0.489,
+        0.262,
+        0.311,
+        0.123
+      ]
+    },
+    {
+      "label": "Pink crown and fringe",
+      "reference": [
+        0.402,
+        0.102,
+        0.438,
+        0.215
+      ],
+      "candidate": [
+        0.349,
+        0.096,
+        0.569,
+        0.232
+      ]
+    },
+    {
+      "label": "Navy chest planes",
+      "reference": [
+        0.401,
+        0.357,
+        0.438,
+        0.203
+      ],
+      "candidate": [
+        0.354,
+        0.356,
+        0.49,
+        0.195
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "candidate": "warden-rounded-eye-ink-and-fringe-eyes.png",
+      "sha256": "9f0d9ea1246ca7c681de22e8bdbd49a9586535bf357022a95819d0728618d707",
+      "target": "warden-front-plate-overlap-words.png",
+      "targetSha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+      "origin": "generated-retouch",
+      "draft": "drafts/warden-rounded-eye-ink-and-fringe.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nBring the face drawing on the existing Steel Warden cover closer to rounded, strongly inked manga eyes and softly painted skin.\n\nChange only these elements:\n- Redraw the visible eyes in the current tilted gaze. Keep their exact center points, spacing, tilt and recognizable shape. Make each lower lid bend into a small clean bowl so the white opening just below the red iris is a little taller and more legible. Draw one continuous deep burgundy upper lid that thickens at the outer turn, with a pair of short tapered dark lash ends. Keep the darker lower stroke very thin and broken at the light. Let each iris retain its original dark crimson, with one compact off-white glint and a smaller pale speck, a dark upper arc and a clear pink-red lower turn. Remove only the tiny bright flecks crossing the eyelid. Keep the original face and expression. Soften the glossy vertical nose stripe into one small ivory cool reflection at the tip, then run quiet peach and dusty rose paint across the original cheek planes. Maintain the existing brow, jaw and mouth locations.\n\nPreserve these elements:\n- Return the full 477:824 cover. Keep the exact pose, head and hair silhouette, eye placement, skin outline, sword, uniform, chest plates, shoulder fittings, jewelry, title, badge and printed credits. Keep all art outside the named head area unchanged.\n\nImage inputs in attachment order:\nImage 1 (target): Edit the full existing generated cover. Retain the composition, character identity, expression and sleeve and armor placements.\nImage 2 (finish): Read the curved eyes, variable upper and lower ink, compact highlights, and the pink and cream paint planes. Use those construction and material choices within the original facial expression and hair silhouette of Image 1.\n\nKeep the image free of elongated slit eyes, starburst iris highlights, flat vector fill, new facial expression, new lettering, changed armor or weapons.",
+      "attachments": [
+        "warden-front-plate-overlap-words.png",
+        "warden-rounded-eye-ink-and-fringe-board.png"
+      ],
+      "changes": {
+        "added": [],
+        "removed": [],
+        "replaced": []
+      },
+      "finishReference": {
+        "file": "warden-rounded-eye-ink-and-fringe-board.png",
+        "recipe": "boards/warden-rounded-eye-ink-and-fringe.json",
+        "sha256": "49a556c759beb1ec490125e70ddfe8eab7ec826d88fa4e7baf995b5d6e028e5b"
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "editRegions": [
+        [
+          0.489,
+          0.262,
+          0.311,
+          0.123
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 9280,
+          "meanChannelDelta": 0.0615,
+          "changedShare": 0.2841
+        },
+        "protected": {
+          "pixels": 227520,
+          "meanChannelDelta": 0.0171,
+          "changedShare": 0.0366
+        }
+      },
+      "paint": [
+        {
+          "label": "Eye and cheek drawing",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5849,
+              "min": 0.5588,
+              "max": 0.5588,
+              "median": 0.5588,
+              "delta": 0.0261,
+              "outside": 0.0261
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.1317,
+              "min": -0.0964,
+              "max": -0.0964,
+              "median": -0.0964,
+              "delta": -0.0353,
+              "outside": -0.0353
+            },
+            "nearWhiteShare": {
+              "observed": 0.0177,
+              "min": 0.0197,
+              "max": 0.0197,
+              "median": 0.0197,
+              "delta": -0.002,
+              "outside": -0.002
+            },
+            "strongEdgeShare": {
+              "observed": 0.0646,
+              "min": 0.0567,
+              "max": 0.0567,
+              "median": 0.0567,
+              "delta": 0.0079,
+              "outside": 0.0079
+            }
+          }
+        },
+        {
+          "label": "Pink crown and fringe",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6126,
+              "min": 0.6563,
+              "max": 0.6563,
+              "median": 0.6563,
+              "delta": -0.0437,
+              "outside": -0.0437
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0621,
+              "min": -0.1025,
+              "max": -0.1025,
+              "median": -0.1025,
+              "delta": 0.0404,
+              "outside": 0.0404
+            },
+            "nearWhiteShare": {
+              "observed": 0.0559,
+              "min": 0.1034,
+              "max": 0.1034,
+              "median": 0.1034,
+              "delta": -0.0475,
+              "outside": -0.0475
+            },
+            "strongEdgeShare": {
+              "observed": 0.1006,
+              "min": 0.0933,
+              "max": 0.0933,
+              "median": 0.0933,
+              "delta": 0.0073,
+              "outside": 0.0073
+            }
+          }
+        },
+        {
+          "label": "Navy chest planes",
+          "features": {
+            "meanLuma": {
+              "observed": 0.3944,
+              "min": 0.4396,
+              "max": 0.4396,
+              "median": 0.4396,
+              "delta": -0.0452,
+              "outside": -0.0452
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.089,
+              "min": 0.0571,
+              "max": 0.0571,
+              "median": 0.0571,
+              "delta": 0.0319,
+              "outside": 0.0319
+            },
+            "nearWhiteShare": {
+              "observed": 0.036,
+              "min": 0.0246,
+              "max": 0.0246,
+              "median": 0.0246,
+              "delta": 0.0114,
+              "outside": 0.0114
+            },
+            "strongEdgeShare": {
+              "observed": 0.0376,
+              "min": 0.0327,
+              "max": 0.0327,
+              "median": 0.0327,
+              "delta": 0.0049,
+              "outside": 0.0049
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "warden-rounded-eye-ink-and-fringe-eyes-and-fringe.png",
+      "sha256": "5a74a0738ed7c84a5a8e58e198413a9dd98412844793295d884cc757f7ea88f4",
+      "target": "warden-front-plate-overlap-words.png",
+      "targetSha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+      "origin": "generated-retouch",
+      "draft": "drafts/warden-rounded-eye-ink-and-fringe.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nBring the face drawing on the existing Steel Warden cover closer to rounded, strongly inked manga eyes and softly painted skin.\n\nChange only these elements:\n- Redraw the visible eyes in the current tilted gaze. Keep their exact center points, spacing, tilt and recognizable shape. Make each lower lid bend into a small clean bowl so the white opening just below the red iris is a little taller and more legible. Draw one continuous deep burgundy upper lid that thickens at the outer turn, with a pair of short tapered dark lash ends. Keep the darker lower stroke very thin and broken at the light. Let each iris retain its original dark crimson, with one compact off-white glint and a smaller pale speck, a dark upper arc and a clear pink-red lower turn. Remove only the tiny bright flecks crossing the eyelid. Keep the original face and expression. Soften the glossy vertical nose stripe into one small ivory cool reflection at the tip, then run quiet peach and dusty rose paint across the original cheek planes. Maintain the existing brow, jaw and mouth locations.\n- In the high pink crown and forward fringe only, gather the fine repeated strand strokes into a few broad overlapping dusty-rose locks. Leave the original outer silhouette, wind direction and accessory. Carry two irregular, short pale cream-pink reflection patches across the broad upper-facing locks. Stop each at the next main contour and start the lower dusty-pink face just beneath it. Use two or three fine tapered strand marks only at each ending and a few quiet mauve seams near the roots. Keep older darks where locks actually overlap. Preserve the sweeping tail, face geometry, crown accessory, and all other coverage.\n\nPreserve these elements:\n- Return the full 477:824 cover. Keep the exact pose, head and hair silhouette, eye placement, skin outline, sword, uniform, chest plates, shoulder fittings, jewelry, title, badge and printed credits. Keep all art outside the named head area unchanged.\n\nImage inputs in attachment order:\nImage 1 (target): Edit the full existing generated cover. Retain the composition, character identity, expression and sleeve and armor placements.\nImage 2 (finish): Read the curved eyes, variable upper and lower ink, compact highlights, and the pink and cream paint planes. Use those construction and material choices within the original facial expression and hair silhouette of Image 1.\n\nKeep the image free of elongated slit eyes, starburst iris highlights, flat vector fill, new facial expression, new lettering, changed armor or weapons.",
+      "attachments": [
+        "warden-front-plate-overlap-words.png",
+        "warden-rounded-eye-ink-and-fringe-board.png"
+      ],
+      "changes": {
+        "added": [],
+        "removed": [],
+        "replaced": [],
+        "instructions": {
+          "before": [
+            "Redraw the visible eyes in the current tilted gaze. Keep their exact center points, spacing, tilt and recognizable shape. Make each lower lid bend into a small clean bowl so the white opening just below the red iris is a little taller and more legible. Draw one continuous deep burgundy upper lid that thickens at the outer turn, with a pair of short tapered dark lash ends. Keep the darker lower stroke very thin and broken at the light. Let each iris retain its original dark crimson, with one compact off-white glint and a smaller pale speck, a dark upper arc and a clear pink-red lower turn. Remove only the tiny bright flecks crossing the eyelid. Keep the original face and expression. Soften the glossy vertical nose stripe into one small ivory cool reflection at the tip, then run quiet peach and dusty rose paint across the original cheek planes. Maintain the existing brow, jaw and mouth locations."
+          ],
+          "after": [
+            "Redraw the visible eyes in the current tilted gaze. Keep their exact center points, spacing, tilt and recognizable shape. Make each lower lid bend into a small clean bowl so the white opening just below the red iris is a little taller and more legible. Draw one continuous deep burgundy upper lid that thickens at the outer turn, with a pair of short tapered dark lash ends. Keep the darker lower stroke very thin and broken at the light. Let each iris retain its original dark crimson, with one compact off-white glint and a smaller pale speck, a dark upper arc and a clear pink-red lower turn. Remove only the tiny bright flecks crossing the eyelid. Keep the original face and expression. Soften the glossy vertical nose stripe into one small ivory cool reflection at the tip, then run quiet peach and dusty rose paint across the original cheek planes. Maintain the existing brow, jaw and mouth locations.",
+            "In the high pink crown and forward fringe only, gather the fine repeated strand strokes into a few broad overlapping dusty-rose locks. Leave the original outer silhouette, wind direction and accessory. Carry two irregular, short pale cream-pink reflection patches across the broad upper-facing locks. Stop each at the next main contour and start the lower dusty-pink face just beneath it. Use two or three fine tapered strand marks only at each ending and a few quiet mauve seams near the roots. Keep older darks where locks actually overlap. Preserve the sweeping tail, face geometry, crown accessory, and all other coverage."
+          ]
+        }
+      },
+      "finishReference": {
+        "file": "warden-rounded-eye-ink-and-fringe-board.png",
+        "recipe": "boards/warden-rounded-eye-ink-and-fringe.json",
+        "sha256": "49a556c759beb1ec490125e70ddfe8eab7ec826d88fa4e7baf995b5d6e028e5b"
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "editRegions": [
+        [
+          0.489,
+          0.262,
+          0.311,
+          0.123
+        ],
+        [
+          0.349,
+          0.096,
+          0.569,
+          0.232
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 35731,
+          "meanChannelDelta": 0.0712,
+          "changedShare": 0.4168
+        },
+        "protected": {
+          "pixels": 201069,
+          "meanChannelDelta": 0.016,
+          "changedShare": 0.0282
+        }
+      },
+      "paint": [
+        {
+          "label": "Eye and cheek drawing",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5694,
+              "min": 0.5588,
+              "max": 0.5588,
+              "median": 0.5588,
+              "delta": 0.0106,
+              "outside": 0.0106
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.1576,
+              "min": -0.0964,
+              "max": -0.0964,
+              "median": -0.0964,
+              "delta": -0.0612,
+              "outside": -0.0612
+            },
+            "nearWhiteShare": {
+              "observed": 0.01,
+              "min": 0.0197,
+              "max": 0.0197,
+              "median": 0.0197,
+              "delta": -0.0097,
+              "outside": -0.0097
+            },
+            "strongEdgeShare": {
+              "observed": 0.0575,
+              "min": 0.0567,
+              "max": 0.0567,
+              "median": 0.0567,
+              "delta": 0.0008,
+              "outside": 0.0008
+            }
+          }
+        },
+        {
+          "label": "Pink crown and fringe",
+          "features": {
+            "meanLuma": {
+              "observed": 0.586,
+              "min": 0.6563,
+              "max": 0.6563,
+              "median": 0.6563,
+              "delta": -0.0703,
+              "outside": -0.0703
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0909,
+              "min": -0.1025,
+              "max": -0.1025,
+              "median": -0.1025,
+              "delta": 0.0116,
+              "outside": 0.0116
+            },
+            "nearWhiteShare": {
+              "observed": 0.0468,
+              "min": 0.1034,
+              "max": 0.1034,
+              "median": 0.1034,
+              "delta": -0.0566,
+              "outside": -0.0566
+            },
+            "strongEdgeShare": {
+              "observed": 0.0867,
+              "min": 0.0933,
+              "max": 0.0933,
+              "median": 0.0933,
+              "delta": -0.0066,
+              "outside": -0.0066
+            }
+          }
+        },
+        {
+          "label": "Navy chest planes",
+          "features": {
+            "meanLuma": {
+              "observed": 0.398,
+              "min": 0.4396,
+              "max": 0.4396,
+              "median": 0.4396,
+              "delta": -0.0416,
+              "outside": -0.0416
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0787,
+              "min": 0.0571,
+              "max": 0.0571,
+              "median": 0.0571,
+              "delta": 0.0216,
+              "outside": 0.0216
+            },
+            "nearWhiteShare": {
+              "observed": 0.0365,
+              "min": 0.0246,
+              "max": 0.0246,
+              "median": 0.0246,
+              "delta": 0.0119,
+              "outside": 0.0119
+            },
+            "strongEdgeShare": {
+              "observed": 0.035,
+              "min": 0.0327,
+              "max": 0.0327,
+              "median": 0.0327,
+              "delta": 0.0023,
+              "outside": 0.0023
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "warden-bounded-navy-fold-light.png",
+      "sha256": "d0ff0da6fe0e2269757e2be4f7b22c50ef98b90b9fd87321c540408bcf4fdd48",
+      "target": "warden-rounded-eye-ink-and-fringe-eyes.png",
+      "targetSha256": "9f0d9ea1246ca7c681de22e8bdbd49a9586535bf357022a95819d0728618d707",
+      "origin": "generated-retouch",
+      "draft": "drafts/warden-bounded-navy-fold-light.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nBreak the broad glossy pools on the existing navy tunic into shorter reflected cloth planes.\n\nChange only these elements:\n- Repaint only the dark navy chest cloth between the existing neck, gold fasteners and lower red seams. Preserve the original fold drawing, posture and shape. On the small navy panel directly left of the red trim, replace the current long luminous diagonal with two short irregular slate-lavender reflections on adjacent fold faces. One starts at the existing diagonal turn with a distinct soft edge and fades in a short distance, while the other is dimmer and smaller. Keep a muted dark navy band between them. On the larger navy panel directly right of that red trim, reduce the broad ivory oval sheen to one angular, pale blue-gray cloth reflection and a much shorter warm-gray secondary touch near the upper seam. Give both reflections a small soft turn inside the existing deep blue. Keep the rose and crimson piping, pins, thread lines and all visible edges exactly in place. Leave the remainder of the navy costume painting and every other material as it is.\n\nPreserve these elements:\n- Return the whole original 477:824 portrait. Keep the original face, hair, eyes, pose, sleeve edges, gloved hands, blades, cyan and gold armor, printed title and credits, roundel and imprint. Only the named navy cloth reflections change.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this complete original cover. Work in the existing navy cloth panels and retain all face, hair, blade, armor and printing details exactly.\nImage 2 (finish): Read the smaller angular slate and muted pale cloth fields, how each light stops or softens along a fabric turn, and the dark navy between them. Use that paint logic on the existing fabric in Image 1.\n\nKeep the image free of continuous specular stripes, flat blue chest fill, new cut lines, new armor, new text, changed crop.",
+      "attachments": [
+        "warden-rounded-eye-ink-and-fringe-eyes.png",
+        "warden-bounded-navy-fold-light-finish.png"
+      ],
+      "finishReference": {
+        "file": "warden-bounded-navy-fold-light-finish.png",
+        "region": [
+          0.401,
+          0.357,
+          0.438,
+          0.203
+        ],
+        "sha256": "ac23eeae3392d21a32bad1e268115a1b6f9dc096a9fe3f5809d978e0ec0e64d3"
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "editRegions": [
+        [
+          0.354,
+          0.356,
+          0.49,
+          0.195
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 23058,
+          "meanChannelDelta": 0.0732,
+          "changedShare": 0.4815
+        },
+        "protected": {
+          "pixels": 213742,
+          "meanChannelDelta": 0.0153,
+          "changedShare": 0.0373
+        }
+      },
+      "paint": [
+        {
+          "label": "Eye and cheek drawing",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5868,
+              "min": 0.5588,
+              "max": 0.5588,
+              "median": 0.5588,
+              "delta": 0.028,
+              "outside": 0.028
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.1366,
+              "min": -0.0964,
+              "max": -0.0964,
+              "median": -0.0964,
+              "delta": -0.0402,
+              "outside": -0.0402
+            },
+            "nearWhiteShare": {
+              "observed": 0.0187,
+              "min": 0.0197,
+              "max": 0.0197,
+              "median": 0.0197,
+              "delta": -0.001,
+              "outside": -0.001
+            },
+            "strongEdgeShare": {
+              "observed": 0.0643,
+              "min": 0.0567,
+              "max": 0.0567,
+              "median": 0.0567,
+              "delta": 0.0076,
+              "outside": 0.0076
+            }
+          }
+        },
+        {
+          "label": "Pink crown and fringe",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6169,
+              "min": 0.6563,
+              "max": 0.6563,
+              "median": 0.6563,
+              "delta": -0.0394,
+              "outside": -0.0394
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0628,
+              "min": -0.1025,
+              "max": -0.1025,
+              "median": -0.1025,
+              "delta": 0.0397,
+              "outside": 0.0397
+            },
+            "nearWhiteShare": {
+              "observed": 0.0587,
+              "min": 0.1034,
+              "max": 0.1034,
+              "median": 0.1034,
+              "delta": -0.0447,
+              "outside": -0.0447
+            },
+            "strongEdgeShare": {
+              "observed": 0.0999,
+              "min": 0.0933,
+              "max": 0.0933,
+              "median": 0.0933,
+              "delta": 0.0066,
+              "outside": 0.0066
+            }
+          }
+        },
+        {
+          "label": "Navy chest planes",
+          "features": {
+            "meanLuma": {
+              "observed": 0.341,
+              "min": 0.4396,
+              "max": 0.4396,
+              "median": 0.4396,
+              "delta": -0.0986,
+              "outside": -0.0986
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0615,
+              "min": 0.0571,
+              "max": 0.0571,
+              "median": 0.0571,
+              "delta": 0.0044,
+              "outside": 0.0044
+            },
+            "nearWhiteShare": {
+              "observed": 0.0376,
+              "min": 0.0246,
+              "max": 0.0246,
+              "median": 0.0246,
+              "delta": 0.013,
+              "outside": 0.013
+            },
+            "strongEdgeShare": {
+              "observed": 0.035,
+              "min": 0.0327,
+              "max": 0.0327,
+              "median": 0.0327,
+              "delta": 0.0023,
+              "outside": 0.0023
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "warden-curved-navy-midtone.png",
+      "sha256": "6917c6b2681d91d89b4689fbcf76c7a8a39a514d98fd0cf61a1a02bc86fdffee",
+      "target": "warden-rounded-eye-ink-and-fringe-eyes.png",
+      "targetSha256": "9f0d9ea1246ca7c681de22e8bdbd49a9586535bf357022a95819d0728618d707",
+      "origin": "generated-retouch",
+      "draft": "drafts/warden-curved-navy-midtone.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nPaint one broad turning blue-gray cloth plane with a short crease and soft lower falloff on the near navy panel.\n\nChange only these elements:\n- Only on the large visible navy chest panel next to the red facing at viewer right, quiet the existing small bright streak. Spread its light out into one broader, lower-contrast blue-gray midtone that follows the existing round turning fabric. Start it immediately under the red facing, and let the lowest part feather gradually into the existing navy. Keep a muted pale gray-blue at its center, below the intensity of the sword and gold pins. At the upper end draw one short thin dark blue crease tucked under the red edge. Let that short crease point toward the panel's center and taper away into the soft middle value before the bright part. Keep the broad light connected. Hold every boundary, exact posture, red trim edge, hardware and other navy panel.\n\nPreserve these elements:\n- Return the complete original 477:824 page. Preserve the face, eye paint, hair, figure, shoulder, cuffs, weapons, all armor, existing costume outline, editorial wordmark, Japanese title, credits, roundel and imprint. Only the named cloth panel is repainted.\n\nImage inputs in attachment order:\nImage 1 (target): Use this whole generated cover as the target. Preserve the existing face, clothes, weapons and print. Change the near navy chest paint only as described.\nImage 2 (finish): Read the width and low intensity of the broad blue-gray midtone on the garment, and the short crease that gives it a starting edge. Keep the original folds and placement in Image 1.\n\nKeep the image free of parallel bright bars, knife-edged metallic wedge, sharp white shine, extra pins, new type, changed pose.",
+      "attachments": [
+        "warden-rounded-eye-ink-and-fringe-eyes.png",
+        "warden-bounded-navy-fold-light-finish.png"
+      ],
+      "finishReference": {
+        "file": "warden-bounded-navy-fold-light-finish.png",
+        "region": [
+          0.401,
+          0.357,
+          0.438,
+          0.203
+        ],
+        "sha256": "ac23eeae3392d21a32bad1e268115a1b6f9dc096a9fe3f5809d978e0ec0e64d3"
+      },
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "editRegions": [
+        [
+          0.555,
+          0.403,
+          0.264,
+          0.137
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 8811,
+          "meanChannelDelta": 0.0531,
+          "changedShare": 0.2556
+        },
+        "protected": {
+          "pixels": 227989,
+          "meanChannelDelta": 0.014,
+          "changedShare": 0.0178
+        }
+      },
+      "paint": [
+        {
+          "label": "Eye and cheek drawing",
+          "features": {
+            "meanLuma": {
+              "observed": 0.595,
+              "min": 0.5588,
+              "max": 0.5588,
+              "median": 0.5588,
+              "delta": 0.0362,
+              "outside": 0.0362
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.1291,
+              "min": -0.0964,
+              "max": -0.0964,
+              "median": -0.0964,
+              "delta": -0.0327,
+              "outside": -0.0327
+            },
+            "nearWhiteShare": {
+              "observed": 0.0195,
+              "min": 0.0197,
+              "max": 0.0197,
+              "median": 0.0197,
+              "delta": -0.0002,
+              "outside": -0.0002
+            },
+            "strongEdgeShare": {
+              "observed": 0.0657,
+              "min": 0.0567,
+              "max": 0.0567,
+              "median": 0.0567,
+              "delta": 0.009,
+              "outside": 0.009
+            }
+          }
+        },
+        {
+          "label": "Pink crown and fringe",
+          "features": {
+            "meanLuma": {
+              "observed": 0.619,
+              "min": 0.6563,
+              "max": 0.6563,
+              "median": 0.6563,
+              "delta": -0.0373,
+              "outside": -0.0373
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.059,
+              "min": -0.1025,
+              "max": -0.1025,
+              "median": -0.1025,
+              "delta": 0.0435,
+              "outside": 0.0435
+            },
+            "nearWhiteShare": {
+              "observed": 0.0602,
+              "min": 0.1034,
+              "max": 0.1034,
+              "median": 0.1034,
+              "delta": -0.0432,
+              "outside": -0.0432
+            },
+            "strongEdgeShare": {
+              "observed": 0.1015,
+              "min": 0.0933,
+              "max": 0.0933,
+              "median": 0.0933,
+              "delta": 0.0082,
+              "outside": 0.0082
+            }
+          }
+        },
+        {
+          "label": "Navy chest planes",
+          "features": {
+            "meanLuma": {
+              "observed": 0.375,
+              "min": 0.4396,
+              "max": 0.4396,
+              "median": 0.4396,
+              "delta": -0.0646,
+              "outside": -0.0646
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0952,
+              "min": 0.0571,
+              "max": 0.0571,
+              "median": 0.0571,
+              "delta": 0.0381,
+              "outside": 0.0381
+            },
+            "nearWhiteShare": {
+              "observed": 0.0366,
+              "min": 0.0246,
+              "max": 0.0246,
+              "median": 0.0246,
+              "delta": 0.012,
+              "outside": 0.012
+            },
+            "strongEdgeShare": {
+              "observed": 0.0373,
+              "min": 0.0327,
+              "max": 0.0327,
+              "median": 0.0327,
+              "delta": 0.0046,
+              "outside": 0.0046
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "comparisons": {
+    "eyes": {
+      "anchor": "warden-front-plate-overlap-words.png",
+      "references": [
+        "ref-19"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, Warden eye ink and cloth warden-a",
+        "independent blind visual reviewer, Warden eye ink and cloth warden-b",
+        "independent blind visual reviewer, Warden eye ink and cloth warden-c"
+      ],
+      "comparisons": [
+        {
+          "candidate": "warden-rounded-eye-ink-and-fringe-eyes-and-fringe.png",
+          "reviewed": 3,
+          "wins": 2,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 80,
+            "median": 83,
+            "maximum": 85
+          },
+          "pairedStyleDifference": {
+            "minimum": -3,
+            "median": 3,
+            "maximum": 5
+          },
+          "quality": {
+            "minimum": 89,
+            "median": 92,
+            "maximum": 94
+          },
+          "type": {
+            "minimum": 92,
+            "median": 94,
+            "maximum": 95
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth warden-a",
+              "anchorStyle": 83,
+              "style": 80,
+              "quality": 89,
+              "type": 92
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth warden-b",
+              "anchorStyle": 80,
+              "style": 83,
+              "quality": 92,
+              "type": 95
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth warden-c",
+              "anchorStyle": 80,
+              "style": 85,
+              "quality": 94,
+              "type": 94
+            }
+          ]
+        },
+        {
+          "candidate": "warden-rounded-eye-ink-and-fringe-eyes.png",
+          "reviewed": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 82,
+            "median": 82,
+            "maximum": 84
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 2,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 90,
+            "median": 91,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 92,
+            "median": 93,
+            "maximum": 95
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth warden-a",
+              "anchorStyle": 83,
+              "style": 84,
+              "quality": 91,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth warden-b",
+              "anchorStyle": 80,
+              "style": 82,
+              "quality": 90,
+              "type": 95
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth warden-c",
+              "anchorStyle": 80,
+              "style": 82,
+              "quality": 91,
+              "type": 92
+            }
+          ]
+        }
+      ]
+    },
+    "navy": {
+      "anchor": "warden-rounded-eye-ink-and-fringe-eyes.png",
+      "references": [
+        "ref-19"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, Warden eye ink and cloth cloth-a",
+        "independent blind visual reviewer, Warden eye ink and cloth cloth-b",
+        "independent blind visual reviewer, Warden eye ink and cloth cloth-c"
+      ],
+      "comparisons": [
+        {
+          "candidate": "warden-front-plate-overlap-words.png",
+          "reviewed": 3,
+          "wins": 0,
+          "ties": 0,
+          "losses": 3,
+          "style": {
+            "minimum": 79,
+            "median": 80,
+            "maximum": 81
+          },
+          "pairedStyleDifference": {
+            "minimum": -3,
+            "median": -2,
+            "maximum": -1
+          },
+          "quality": {
+            "minimum": 84,
+            "median": 85,
+            "maximum": 85
+          },
+          "type": {
+            "minimum": 91,
+            "median": 91,
+            "maximum": 92
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth cloth-a",
+              "anchorStyle": 82,
+              "style": 80,
+              "quality": 84,
+              "type": 91
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth cloth-b",
+              "anchorStyle": 82,
+              "style": 79,
+              "quality": 85,
+              "type": 91
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth cloth-c",
+              "anchorStyle": 82,
+              "style": 81,
+              "quality": 85,
+              "type": 92
+            }
+          ]
+        },
+        {
+          "candidate": "warden-bounded-navy-fold-light.png",
+          "reviewed": 3,
+          "wins": 0,
+          "ties": 1,
+          "losses": 2,
+          "style": {
+            "minimum": 80,
+            "median": 80,
+            "maximum": 82
+          },
+          "pairedStyleDifference": {
+            "minimum": -2,
+            "median": -2,
+            "maximum": 0
+          },
+          "quality": {
+            "minimum": 85,
+            "median": 87,
+            "maximum": 87
+          },
+          "type": {
+            "minimum": 92,
+            "median": 93,
+            "maximum": 93
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth cloth-a",
+              "anchorStyle": 82,
+              "style": 82,
+              "quality": 85,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth cloth-b",
+              "anchorStyle": 82,
+              "style": 80,
+              "quality": 87,
+              "type": 92
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth cloth-c",
+              "anchorStyle": 82,
+              "style": 80,
+              "quality": 87,
+              "type": 93
+            }
+          ]
+        }
+      ]
+    },
+    "blend": {
+      "anchor": "warden-rounded-eye-ink-and-fringe-eyes.png",
+      "references": [
+        "ref-19"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, Warden eye ink and cloth blend-a",
+        "independent blind visual reviewer, Warden eye ink and cloth blend-b",
+        "independent blind visual reviewer, Warden eye ink and cloth blend-c"
+      ],
+      "comparisons": [
+        {
+          "candidate": "warden-front-plate-overlap-words.png",
+          "reviewed": 3,
+          "wins": 1,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 78,
+            "median": 80,
+            "maximum": 82
+          },
+          "pairedStyleDifference": {
+            "minimum": -3,
+            "median": -3,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 85,
+            "median": 85,
+            "maximum": 86
+          },
+          "type": {
+            "minimum": 90,
+            "median": 93,
+            "maximum": 93
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth blend-a",
+              "anchorStyle": 81,
+              "style": 78,
+              "quality": 85,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth blend-b",
+              "anchorStyle": 80,
+              "style": 82,
+              "quality": 86,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth blend-c",
+              "anchorStyle": 83,
+              "style": 80,
+              "quality": 85,
+              "type": 90
+            }
+          ]
+        },
+        {
+          "candidate": "warden-curved-navy-midtone.png",
+          "reviewed": 3,
+          "wins": 0,
+          "ties": 1,
+          "losses": 2,
+          "style": {
+            "minimum": 78,
+            "median": 80,
+            "maximum": 83
+          },
+          "pairedStyleDifference": {
+            "minimum": -2,
+            "median": -1,
+            "maximum": 0
+          },
+          "quality": {
+            "minimum": 87,
+            "median": 89,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 92,
+            "median": 93,
+            "maximum": 94
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth blend-a",
+              "anchorStyle": 81,
+              "style": 80,
+              "quality": 89,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth blend-b",
+              "anchorStyle": 80,
+              "style": 78,
+              "quality": 87,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth blend-c",
+              "anchorStyle": 83,
+              "style": 83,
+              "quality": 90,
+              "type": 92
+            }
+          ]
+        }
+      ]
+    },
+    "all": {
+      "anchor": "warden-front-plate-overlap-words.png",
+      "references": [
+        "ref-19"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, Warden eye ink and cloth warden-a",
+        "independent blind visual reviewer, Warden eye ink and cloth warden-b",
+        "independent blind visual reviewer, Warden eye ink and cloth warden-c",
+        "independent blind visual reviewer, Warden eye ink and cloth cloth-a",
+        "independent blind visual reviewer, Warden eye ink and cloth cloth-b",
+        "independent blind visual reviewer, Warden eye ink and cloth cloth-c",
+        "independent blind visual reviewer, Warden eye ink and cloth blend-a",
+        "independent blind visual reviewer, Warden eye ink and cloth blend-b",
+        "independent blind visual reviewer, Warden eye ink and cloth blend-c"
+      ],
+      "comparisons": [
+        {
+          "candidate": "warden-rounded-eye-ink-and-fringe-eyes-and-fringe.png",
+          "reviewed": 3,
+          "wins": 2,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 80,
+            "median": 83,
+            "maximum": 85
+          },
+          "pairedStyleDifference": {
+            "minimum": -3,
+            "median": 3,
+            "maximum": 5
+          },
+          "quality": {
+            "minimum": 89,
+            "median": 92,
+            "maximum": 94
+          },
+          "type": {
+            "minimum": 92,
+            "median": 94,
+            "maximum": 95
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth warden-a",
+              "anchorStyle": 83,
+              "style": 80,
+              "quality": 89,
+              "type": 92
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth warden-b",
+              "anchorStyle": 80,
+              "style": 83,
+              "quality": 92,
+              "type": 95
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth warden-c",
+              "anchorStyle": 80,
+              "style": 85,
+              "quality": 94,
+              "type": 94
+            }
+          ]
+        },
+        {
+          "candidate": "warden-rounded-eye-ink-and-fringe-eyes.png",
+          "reviewed": 9,
+          "wins": 8,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 80,
+            "median": 82,
+            "maximum": 84
+          },
+          "pairedStyleDifference": {
+            "minimum": -2,
+            "median": 2,
+            "maximum": 3
+          },
+          "quality": {
+            "minimum": 88,
+            "median": 89,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 92,
+            "median": 93,
+            "maximum": 95
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth warden-a",
+              "anchorStyle": 83,
+              "style": 84,
+              "quality": 91,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth warden-b",
+              "anchorStyle": 80,
+              "style": 82,
+              "quality": 90,
+              "type": 95
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth warden-c",
+              "anchorStyle": 80,
+              "style": 82,
+              "quality": 91,
+              "type": 92
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth cloth-a",
+              "anchorStyle": 80,
+              "style": 82,
+              "quality": 88,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth cloth-b",
+              "anchorStyle": 79,
+              "style": 82,
+              "quality": 89,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth cloth-c",
+              "anchorStyle": 81,
+              "style": 82,
+              "quality": 89,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth blend-a",
+              "anchorStyle": 78,
+              "style": 81,
+              "quality": 88,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth blend-b",
+              "anchorStyle": 82,
+              "style": 80,
+              "quality": 89,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth blend-c",
+              "anchorStyle": 80,
+              "style": 83,
+              "quality": 89,
+              "type": 92
+            }
+          ]
+        },
+        {
+          "candidate": "warden-bounded-navy-fold-light.png",
+          "reviewed": 3,
+          "wins": 2,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 80,
+            "median": 80,
+            "maximum": 82
+          },
+          "pairedStyleDifference": {
+            "minimum": -1,
+            "median": 1,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 85,
+            "median": 87,
+            "maximum": 87
+          },
+          "type": {
+            "minimum": 92,
+            "median": 93,
+            "maximum": 93
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth cloth-a",
+              "anchorStyle": 80,
+              "style": 82,
+              "quality": 85,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth cloth-b",
+              "anchorStyle": 79,
+              "style": 80,
+              "quality": 87,
+              "type": 92
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth cloth-c",
+              "anchorStyle": 81,
+              "style": 80,
+              "quality": 87,
+              "type": 93
+            }
+          ]
+        },
+        {
+          "candidate": "warden-curved-navy-midtone.png",
+          "reviewed": 3,
+          "wins": 2,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 78,
+            "median": 80,
+            "maximum": 83
+          },
+          "pairedStyleDifference": {
+            "minimum": -4,
+            "median": 2,
+            "maximum": 3
+          },
+          "quality": {
+            "minimum": 87,
+            "median": 89,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 92,
+            "median": 93,
+            "maximum": 94
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth blend-a",
+              "anchorStyle": 78,
+              "style": 80,
+              "quality": 89,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth blend-b",
+              "anchorStyle": 82,
+              "style": 78,
+              "quality": 87,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Warden eye ink and cloth blend-c",
+              "anchorStyle": 80,
+              "style": 83,
+              "quality": 90,
+              "type": 92
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "reviews": {
+    "warden-a": [
+      {
+        "candidate": "warden-rounded-eye-ink-and-fringe-eyes-and-fringe.png",
+        "sha256": "5a74a0738ed7c84a5a8e58e198413a9dd98412844793295d884cc757f7ea88f4",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth warden-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The title, face and blade read in order with more lower blue armor."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Small cream glints leave a broad cool-pink mass."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The eyes have a smooth weight unlike the source’s varied ink."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Long soft bands make the hair satin-like."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The masthead and title hold, with more uniform credit rules."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 92,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Reshape the cream stripe into broader near-white planes with tapered edges.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden rounded eyes and broad pink fringe highlights"
+      },
+      {
+        "candidate": "warden-front-plate-overlap-words.png",
+        "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth warden-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The sword and title carry the thumbnail, with a larger lower-right wedge."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The cool jaw reads, with extra bright eye accents."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Thin wisps add movement while the eyelid edges break up."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Reflective flecks spread across hair and skin."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The Japanese title and metallic number badge have the right order with a smaller dial."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 91,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Remove white strokes outside the lower lids and retain the iris catches.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+      },
+      {
+        "candidate": "warden-rounded-eye-ink-and-fringe-eyes.png",
+        "sha256": "9f0d9ea1246ca7c681de22e8bdbd49a9586535bf357022a95819d0728618d707",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth warden-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The opposing blade and credits stay readable while the front shield is broad."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Pink crown and navy balance, with more continuous blue below."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Clear lid and fringe edges are thinner and more even."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "The face and broken hair highlights read well, with broad chest reflections."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The giant serif and credit scale are close, with a heavier imprint."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Shorten the oval chest highlight to an angular gray-blue patch.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden slightly rounder eye openings with continuous dark lids and quiet catches"
+      }
+    ],
+    "warden-b": [
+      {
+        "candidate": "warden-front-plate-overlap-words.png",
+        "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth warden-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "Crossed blades and credits hold, with a wide head and right opening."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Pink-white eye glints bleed, while cool chin light is close."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Broken lines obscure eyelid shape."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Gold and steel separate with scattered glints on cuff and hair."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The hierarchy holds with a smaller redder badge."
+          }
+        },
+        "quality": {
+          "score": 84,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Restore a thin lower lid and two small internal catches per iris.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+      },
+      {
+        "candidate": "warden-rounded-eye-ink-and-fringe-eyes.png",
+        "sha256": "9f0d9ea1246ca7c681de22e8bdbd49a9586535bf357022a95819d0728618d707",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth warden-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The blade sweeps well, with large plates and a less dense right corner."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Dark lids are clear, with a smoother warmer chin."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The pointed lids and restrained mouth improve drawing."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Tiny chips divide the fringe highlights into more narrow planes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Masthead and credits read, with long rules near a high badge."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Regroup fine fringe flecks into two broken-edge ivory bands.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden slightly rounder eye openings with continuous dark lids and quiet catches"
+      },
+      {
+        "candidate": "warden-rounded-eye-ink-and-fringe-eyes-and-fringe.png",
+        "sha256": "5a74a0738ed7c84a5a8e58e198413a9dd98412844793295d884cc757f7ea88f4",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth warden-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The figure holds, with a larger swept hair silhouette."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Pink and cream separate, but the crown and jaw have less light."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "Clean lashes and continuous hair contours read, with a softer expression."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Dry-edged hair paint is strong, while the tunic and plate stay glossy."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The top line and large serif align, with a softer imprint edge."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add a short pale-cyan plane under the right jaw.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden rounded eyes and broad pink fringe highlights"
+      }
+    ],
+    "warden-c": [
+      {
+        "candidate": "warden-rounded-eye-ink-and-fringe-eyes.png",
+        "sha256": "9f0d9ea1246ca7c681de22e8bdbd49a9586535bf357022a95819d0728618d707",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth warden-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The blade, title and credits hold with a broad right wedge."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Small forehead and hair lights spread across the main locks."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The gaze is clear while narrow flyaways compete with the main groups."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Cloth and hair use long soft gradients and streaks."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The serif and volume badge work with softer credit halo."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 92,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Merge fine streaks into one broken cream band per major lock.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden slightly rounder eye openings with continuous dark lids and quiet catches"
+      },
+      {
+        "candidate": "warden-rounded-eye-ink-and-fringe-eyes-and-fringe.png",
+        "sha256": "5a74a0738ed7c84a5a8e58e198413a9dd98412844793295d884cc757f7ea88f4",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth warden-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The action and print hierarchy hold with more lower armor and white wedge."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Hair has broad light planes, while source crown and jaw are paler."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "Locks and lashes are coherent with less broken source ink weight."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Cream highlight bands are close, while navy and gold remain glossier."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title and credits align with a thinner imprint plus."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace a long soft chest specular with two short angular cloth reflections.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden rounded eyes and broad pink fringe highlights"
+      },
+      {
+        "candidate": "warden-front-plate-overlap-words.png",
+        "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth warden-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The title and blade read with a large lower armor block."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "White marks around the lid and lip interrupt the quieter skin planes."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Light crosses and breaks the upper-lid shapes."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The skin looks glassy beside filament-like hair lights."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Title and badge hold with more regular credit spacing."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 89,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Remove eye marks outside the iris and keep one small nose reflection.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+      }
+    ],
+    "cloth-a": [
+      {
+        "candidate": "warden-front-plate-overlap-words.png",
+        "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth cloth-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Thrust, crossed blades and left credits hold with a larger head."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The broad value hierarchy holds, while white eye glints compete with the blade."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Thin fragmented eye and metal marks weaken the contour."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The shirt has two glossy soft ovals and the button reads like chrome."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Headline and badge read, with a clouded credit backing."
+          }
+        },
+        "quality": {
+          "score": 84,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 91,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Keep one clear eye reflection and remove scattered lid sparkles.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+      },
+      {
+        "candidate": "warden-rounded-eye-ink-and-fringe-eyes.png",
+        "sha256": "9f0d9ea1246ca7c681de22e8bdbd49a9586535bf357022a95819d0728618d707",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth cloth-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Strong layout holds, with a larger face and lower credit block."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The eye-to-face balance improves, with heavier lower blue."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Clean lids improve drawing while outer strokes remain fine."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The two soft cloth ovals lack a defining crease."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title and print hierarchy remain readable."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Shape the chest light into a broad gray-violet plane with a short upper crease.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden slightly rounder eye openings with continuous dark lids and quiet catches"
+      },
+      {
+        "candidate": "warden-bounded-navy-fold-light.png",
+        "sha256": "d0ff0da6fe0e2269757e2be4f7b22c50ef98b90b9fd87321c540408bcf4fdd48",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth cloth-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Blade and title stay in their places."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Deeper navy separates the face but loses broad source midtones."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The eye drawing stays clean with finer hair and armor lines."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The disconnected bars make the cloth read like faceted armor."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The familiar print furniture holds around a lower credit block."
+          }
+        },
+        "quality": {
+          "score": 85,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Join the bars into one curved midtone with a short crease edge.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden short angular navy fabric reflections over cleaned eye ink"
+      }
+    ],
+    "cloth-b": [
+      {
+        "candidate": "warden-front-plate-overlap-words.png",
+        "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth cloth-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The focal sweep holds, with a wider blank wedge."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Warm skin and cool chin echo source, while eye-rim shine distracts."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Broken strokes interrupt the eyes."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The sleeve and chest are too slick."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Large serif and credit hierarchy work, with a smaller imprint."
+          }
+        },
+        "quality": {
+          "score": 85,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 91,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Reduce broken eye streaks to small confined catches.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+      },
+      {
+        "candidate": "warden-rounded-eye-ink-and-fringe-eyes.png",
+        "sha256": "9f0d9ea1246ca7c681de22e8bdbd49a9586535bf357022a95819d0728618d707",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth cloth-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Title, face and crossing blades align with a broad white right corner."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The skin shading is more uniform and the chest light is narrower."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Cleaner eyelids keep the gaze resolved."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Soft chest reflections are closer with too much polish."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title and badge read with lower credits."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Broaden the muted blue-gray cloth midtone and keep one defined fold edge.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden slightly rounder eye openings with continuous dark lids and quiet catches"
+      },
+      {
+        "candidate": "warden-bounded-navy-fold-light.png",
+        "sha256": "d0ff0da6fe0e2269757e2be4f7b22c50ef98b90b9fd87321c540408bcf4fdd48",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth cloth-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Shared cover landmarks hold with a large lower-right opening."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The chest drops darker from a distance."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The cleaned eye contours remain distinct."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Knife-edged blue wedges look metallic."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The hierarchy holds with a smaller imprint."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 92,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Feather the wedges into brighter middle navy values.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden short angular navy fabric reflections over cleaned eye ink"
+      }
+    ],
+    "cloth-c": [
+      {
+        "candidate": "warden-front-plate-overlap-words.png",
+        "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth cloth-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The blade and title hold, with a larger head and white wedge."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Cool jaw light is close, with hotter red and white."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Broken eyelid marks interrupt the contours."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The softened chest lights approach the source but remain glossy."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title hierarchy carries through with heavier credits."
+          }
+        },
+        "quality": {
+          "score": 85,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 92,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Group catches inside each iris and keep the cool jaw reflection.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+      },
+      {
+        "candidate": "warden-bounded-navy-fold-light.png",
+        "sha256": "d0ff0da6fe0e2269757e2be4f7b22c50ef98b90b9fd87321c540408bcf4fdd48",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth cloth-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The thumbnail landmarks and open right corner hold."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Hard shadows yield larger dark navy masses."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Bold lids improve drawing, with softer face planes and finer hair."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Parallel angular chest bands read as rigid armor."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The hierarchy holds with a mottled wordmark."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Merge the reflections into a curved patch with a softer lower edge.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden short angular navy fabric reflections over cleaned eye ink"
+      },
+      {
+        "candidate": "warden-rounded-eye-ink-and-fringe-eyes.png",
+        "sha256": "9f0d9ea1246ca7c681de22e8bdbd49a9586535bf357022a95819d0728618d707",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth cloth-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The pose and typography hold with a larger head and wedge."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Softer chest light gives a coherent thumbnail with warmer jaw."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Clean eyes and cheek retain finer line handling."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Curved cloth highlights fit better, but extend across a shiny surface."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Large title and credits retain their hierarchy."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Put a short crease under the red facing and fade it into the blue.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden slightly rounder eye openings with continuous dark lids and quiet catches"
+      }
+    ],
+    "blend-a": [
+      {
+        "candidate": "warden-front-plate-overlap-words.png",
+        "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth blend-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "Title and thrust read, with wide hair, low armor and a large white wedge."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The cool chin echoes source, while glints crowd the gaze."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Fragmented eyelids and busy hair weaken decisive contours."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Diffuse gloss and sparks flatten material distinctions."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The hierarchy is credible with a shallower title and fine imprint."
+          }
+        },
+        "quality": {
+          "score": 85,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Retain one clear catchlight and a clean lower lid.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+      },
+      {
+        "candidate": "warden-curved-navy-midtone.png",
+        "sha256": "6917c6b2681d91d89b4689fbcf76c7a8a39a514d98fd0cf61a1a02bc86fdffee",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth blend-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The action holds with a more continuous lower armor group."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The eyes focus the face while the chest becomes a single dark mass."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Solid upper lashes restore eye shape, with longer fine hair."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The softer navy reads as cloth beside polished metal."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Masthead and credits hold with a fine imprint plus."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add a restrained blue-gray turning plane beside the red trim.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden broad blue-gray turning cloth midtone over cleaned eye ink"
+      },
+      {
+        "candidate": "warden-rounded-eye-ink-and-fringe-eyes.png",
+        "sha256": "9f0d9ea1246ca7c681de22e8bdbd49a9586535bf357022a95819d0728618d707",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth blend-a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The landmarks hold with wider hair and a large right opening."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Clear eyes and stronger chest contrast read at thumbnail."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Decisive eye edges are close, with more fine hair cutouts."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Twin smooth gleams look polished and armor bevels are cleaner."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The printed hierarchy reads with a shorter masthead."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the lower-right void with a connected pale-blue armor panel.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden slightly rounder eye openings with continuous dark lids and quiet catches"
+      }
+    ],
+    "blend-b": [
+      {
+        "candidate": "warden-rounded-eye-ink-and-fringe-eyes.png",
+        "sha256": "9f0d9ea1246ca7c681de22e8bdbd49a9586535bf357022a95819d0728618d707",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth blend-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Diagonal and credit placement hold, with greater face and wedge weight."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The navy and cream reflections are warmer and softer."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Narrow eyes, finer strands and uniform bevels change the rhythm."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The metal reads, while the cloth has a broad soft sheen."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Title and credits hold with a smoky tint and smaller badge."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Join angular cool cloth planes to the existing seam.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden slightly rounder eye openings with continuous dark lids and quiet catches"
+      },
+      {
+        "candidate": "warden-front-plate-overlap-words.png",
+        "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth blend-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The blade and title anchor a larger face and broad armor."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Cool jaw and warm facial planes track, with excess eye-rim white."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Shiny marks cross the lashes."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The stronger clothing sheen and cool jaw approach source, with glossy eyes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Title and credits read with a smaller imprint."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Confine the strongest whites to two compact iris highlights.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+      },
+      {
+        "candidate": "warden-curved-navy-midtone.png",
+        "sha256": "6917c6b2681d91d89b4689fbcf76c7a8a39a514d98fd0cf61a1a02bc86fdffee",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth blend-b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The badge and blade land well with a larger lower-right white area."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The dark garment is even and loses local changes in value."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Clean contours retain smaller eyes and very fine hair."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Lower cloth reflections flatten the navy."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Bold typography holds with a soft color tint."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Restore broken blue-violet light with a small warm apex above the seam.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden broad blue-gray turning cloth midtone over cleaned eye ink"
+      }
+    ],
+    "blend-c": [
+      {
+        "candidate": "warden-front-plate-overlap-words.png",
+        "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth blend-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The main cover landmarks hold with a larger head and right wedge."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Pink and navy separate with stronger eye sparkles."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Fine strands and crossed lid flecks weaken the contour."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Skin, uniform and gold have similarly sharp accents."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Same print hierarchy, with a smaller imprint and a lower stack."
+          }
+        },
+        "quality": {
+          "score": 85,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 90,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Group eye marks into one catchlight and clarify the lower lid.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+      },
+      {
+        "candidate": "warden-rounded-eye-ink-and-fringe-eyes.png",
+        "sha256": "9f0d9ea1246ca7c681de22e8bdbd49a9586535bf357022a95819d0728618d707",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth blend-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The thumbnail landmarks hold with a larger head and open right."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Localized warm lights and stronger lids focus the gaze."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The eyes read more decisively, with even edges and fine hair."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Face and metal separate while the cloth still reads lacquered."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Type hierarchy is close with lower credits."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 92,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Shape the cream streaks into irregular shorter cloth planes.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden slightly rounder eye openings with continuous dark lids and quiet catches"
+      },
+      {
+        "candidate": "warden-curved-navy-midtone.png",
+        "sha256": "6917c6b2681d91d89b4689fbcf76c7a8a39a514d98fd0cf61a1a02bc86fdffee",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Warden eye ink and cloth blend-c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The title and blade and credits hold with a wider open corner."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The cloth is a continuous darker navy at thumbnail scale."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Tapered lids and neat strands read with even ink."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Navy texture clearly separates from the bright blade and plate."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The hierarchy holds with a smaller imprint."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 92,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add a narrow cool midtone and short crease near the red trim.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden broad blue-gray turning cloth midtone over cleaned eye ink"
+      }
+    ]
+  }
+}

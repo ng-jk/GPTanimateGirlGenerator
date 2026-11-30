@@ -1385,6 +1385,14 @@ GPT Image opened the dark outer folds toward warm crimson while preserving the f
 
 Three fresh blind reviewers scored the edit 85, 84 and 84 for style, 93, 90 and 90 for finish, and 94, 93 and 95 for cover type. They preferred the broader warm red and found the new pink reflections too continuous along some ridges. The edit beat the selected cover in all three matched comparisons. It enters the shortlist at its lowest style score of 84. The ten-cover mean is 82.8, with zero at 100. The ledger holds 884 renders and 1,976 blind rechecks. [Prompt, reference board, measurements and matched reviews](throne-cape-open-vermilion-planes-study.json)
 
+## Simplifying Steel Warden's eye ink and testing navy cloth light
+
+The eye-only edit rounded the lower eye openings and confined the white accents to the irises. It won the three initial matched style reviews at 84, 82 and 82, with illustration finish at 91, 90 and 91. Adding broader fringe highlights yielded 80, 83 and 85 for style, with finish at 89, 92 and 94. The reviewers preferred cleaner eye contours in both and disagreed over the broader hair bands.
+
+Two navy cloth edits started from the eye-only version. Short angular blue-gray bands looked metallic to the new panel. A broader gray-blue reflection read more convincingly as fabric to two reviewers, while the overall navy grew darker. In the matched chest crop, luminance fell from 0.394 to 0.341 with the bands and 0.375 with the broader repaint, against 0.440 in the source. The broader repaint changed 1.78% of sampled pixels outside its planned window. All four renders held the reference ratio within 0.07%.
+
+Across nine reviewers, the eye-only version won eight matched style comparisons and scored 80–84 for style. The later finish scores went as low as 88, so the benchmark retains the current selection. The ten-cover mean is 82.8, with zero at 100. The ledger holds 888 renders and 1,999 blind rechecks. [Drafts, matched reviews and measurements](warden-eye-ink-and-navy-cloth-study.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

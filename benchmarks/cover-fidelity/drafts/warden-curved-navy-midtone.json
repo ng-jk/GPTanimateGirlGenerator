@@ -1,0 +1,26 @@
+{
+  "mode": "edit",
+  "canvas": { "width": 954, "height": 1648 },
+  "brief": "Paint one broad turning blue-gray cloth plane with a short crease and soft lower falloff on the near navy panel.",
+  "focal": "The original gaze and sweeping blade stay strongest. A quiet continuous slate midtone models the navy cloth underneath.",
+  "decisions": {
+    "moment": "Hold the existing sword thrust and face.",
+    "values": "A broad muted slate middle value connects the lit side to the dark navy underneath.",
+    "light": "One soft curved reflected field fades downward, with one short tapered upper crease.",
+    "space": "Confine the edit to the cloth panel immediately beside the existing red facing.",
+    "color": "Muted indigo, blue-gray and a small cool lavender reflection.",
+    "material": "Soft opaque paint over a rounded cloth surface with a narrow ink break at the fold.",
+    "finish": "Keep the face, hands, armor, blades and all printed marks."
+  },
+  "references": [
+    { "id": "target", "role": "target", "file": "../reference-inputs/warden-rounded-eye-ink-and-fringe-eyes.png", "use": "Use this whole generated cover as the target. Preserve the existing face, clothes, weapons and print. Change the near navy chest paint only as described." },
+    { "id": "cloth", "role": "finish", "file": "../reference-inputs/warden-bounded-navy-fold-light-finish.png", "use": "Read the width and low intensity of the broad blue-gray midtone on the garment, and the short crease that gives it a starting edge. Keep the original folds and placement in Image 1." }
+  ],
+  "change": [
+    "Only on the large visible navy chest panel next to the red facing at viewer right, quiet the existing small bright streak. Spread its light out into one broader, lower-contrast blue-gray midtone that follows the existing round turning fabric. Start it immediately under the red facing, and let the lowest part feather gradually into the existing navy. Keep a muted pale gray-blue at its center, below the intensity of the sword and gold pins. At the upper end draw one short thin dark blue crease tucked under the red edge. Let that short crease point toward the panel's center and taper away into the soft middle value before the bright part. Keep the broad light connected. Hold every boundary, exact posture, red trim edge, hardware and other navy panel."
+  ],
+  "preserve": [
+    "Return the complete original 477:824 page. Preserve the face, eye paint, hair, figure, shoulder, cuffs, weapons, all armor, existing costume outline, editorial wordmark, Japanese title, credits, roundel and imprint. Only the named cloth panel is repainted."
+  ],
+  "exclude": ["parallel bright bars", "knife-edged metallic wedge", "sharp white shine", "extra pins", "new type", "changed pose"]
+}

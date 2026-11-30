@@ -1,0 +1,26 @@
+{
+  "mode": "edit",
+  "canvas": { "width": 954, "height": 1648 },
+  "brief": "Bring the face drawing on the existing Steel Warden cover closer to rounded, strongly inked manga eyes and softly painted skin.",
+  "focal": "The forward gaze stays stern and direct beneath the pink fringe. The eyelids frame small vermilion iris catches and a visible white opening.",
+  "decisions": {
+    "moment": "Keep the existing forward sword thrust, tilted head and concentration.",
+    "values": "Short deep lash strokes define the eyes; quieter peach and cool pink describe the face planes.",
+    "light": "One small white catch is visible in each iris and one cool light sits on the nose tip.",
+    "space": "Preserve the original eyes' angle and positions, face outline and armor overlaps.",
+    "color": "Quiet blush and peach, dark burgundy ink, muted vermilion and a little cool violet.",
+    "material": "Weighted, tapered ink and low-gloss skin paint with an occasional sharply bounded light.",
+    "finish": "Keep the complete existing editorial cover."
+  },
+  "references": [
+    { "id": "target", "role": "target", "file": "../reference-inputs/warden-front-plate-overlap-words.png", "use": "Edit the full existing generated cover. Retain the composition, character identity, expression and sleeve and armor placements." },
+    { "id": "face-paint", "role": "finish", "file": "../reference-inputs/warden-rounded-eye-ink-and-fringe-board.png", "use": "Read the curved eyes, variable upper and lower ink, compact highlights, and the pink and cream paint planes. Use those construction and material choices within the original facial expression and hair silhouette of Image 1." }
+  ],
+  "change": [
+    "Redraw the visible eyes in the current tilted gaze. Keep their exact center points, spacing, tilt and recognizable shape. Make each lower lid bend into a small clean bowl so the white opening just below the red iris is a little taller and more legible. Draw one continuous deep burgundy upper lid that thickens at the outer turn, with a pair of short tapered dark lash ends. Keep the darker lower stroke very thin and broken at the light. Let each iris retain its original dark crimson, with one compact off-white glint and a smaller pale speck, a dark upper arc and a clear pink-red lower turn. Remove only the tiny bright flecks crossing the eyelid. Keep the original face and expression. Soften the glossy vertical nose stripe into one small ivory cool reflection at the tip, then run quiet peach and dusty rose paint across the original cheek planes. Maintain the existing brow, jaw and mouth locations."
+  ],
+  "preserve": [
+    "Return the full 477:824 cover. Keep the exact pose, head and hair silhouette, eye placement, skin outline, sword, uniform, chest plates, shoulder fittings, jewelry, title, badge and printed credits. Keep all art outside the named head area unchanged."
+  ],
+  "exclude": ["elongated slit eyes", "starburst iris highlights", "flat vector fill", "new facial expression", "new lettering", "changed armor or weapons"]
+}
