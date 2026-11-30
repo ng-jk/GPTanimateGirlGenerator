@@ -1,0 +1,1286 @@
+{
+  "reference": "ref-19",
+  "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+  "anchor": "warden-front-plate-overlap-words.png",
+  "anchorSha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+  "prior": "warden-pale-steel-feathered-turn.png",
+  "priorSha256": "e2d118c142511c2ed8f8dbf6d582419b20253b31f4eabf5bf2314598658e7437",
+  "evidence": {
+    "candidate": "warden-moderated-steel-turn.png",
+    "sha256": "6dd19562fb2fb311903e7f1d5e5b4db7d9d3b4d728a35d4e10e2832b65900bb7",
+    "target": "warden-wide-pale-steel-face-board.png",
+    "targetSha256": "0792ea4d5480030442d37887827eda24d66ccf5d7e34583edacefbef628ddb54",
+    "origin": "generated-retouch",
+    "draft": "drafts/warden-moderated-steel-turn.json",
+    "regionRecipe": "regions/warden-moderated-steel-turn.json",
+    "editPolygon": "regions/warden-moderated-steel-turn-polygon.json",
+    "protectPolygon": "regions/warden-moderated-steel-turn-protected-joint.json",
+    "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nModerate the light on the right steel plate and let the blue turn fade into the face inside its existing edges.\n\nChange only these elements:\n- On the right-hand front plate below the curved sword, replace the harsh wavy blue stripe with an irregular cool half tone on the lower-right quarter of that same plate. Leave a broad smooth neutral pearl-white paint field higher up, about the upper third of this existing right plate. As it turns down, let pearl blue gradually emerge, then deepen toward the existing narrow steel-blue bevel. Use the pale blue-gray of the left plate as a limit for the middle value on the right. Keep a small variation in the length of the blue transition rather than a perfectly even stripe. Make the lighting transition inside the plate, leaving the narrow, bowed dark joint beside the small diamond and its contour exactly in place.\n\nPreserve these elements:\n- Return the exact 954 pixel wide by 1648 pixel tall full original artwork, or exactly 477 parts wide by 824 tall. Preserve the cyan diamond, curved dark physical joint, curved saber overlap, neighboring steel, all contours, full bleed, hair, face, and all printed marks.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this existing full cover. Keep the exact drawing, material joins and trim.\nImage 2 (layout): This transparent outline marks the paint area inside the right metal plane. Use the location to leave a margin at the actual seam and edges. The finished cover contains only the art.\n\nKeep the image free of visible annotation, hard blue graphic stripe, yellow cast, removed plate division, changed trim.",
+    "attachments": [
+      "warden-wide-pale-steel-face-board.png",
+      "warden-moderated-steel-turn-overlay.png"
+    ],
+    "attachmentDigests": {
+      "warden-wide-pale-steel-face-board.png": "0792ea4d5480030442d37887827eda24d66ccf5d7e34583edacefbef628ddb54",
+      "warden-moderated-steel-turn-overlay.png": "2d22f9d2d6144fb1f28b2964e7f4cc31770350175cfc4826e7c4db6614f2d53b"
+    },
+    "frame": {
+      "design": {
+        "width": 1060,
+        "height": 1830
+      },
+      "actual": {
+        "width": 954,
+        "height": 1648
+      },
+      "exactPixels": false,
+      "aspectChangePercent": -0.0607,
+      "tolerancePercent": 0.13,
+      "withinTolerance": true
+    },
+    "targetFrame": {
+      "design": {
+        "width": 954,
+        "height": 1648
+      },
+      "actual": {
+        "width": 954,
+        "height": 1648
+      },
+      "exactPixels": true,
+      "aspectChangePercent": 0,
+      "tolerancePercent": 2,
+      "withinTolerance": true
+    },
+    "draftFrame": {
+      "design": {
+        "width": 954,
+        "height": 1648
+      },
+      "actual": {
+        "width": 954,
+        "height": 1648
+      },
+      "exactPixels": true,
+      "aspectChangePercent": 0,
+      "tolerancePercent": 0.13,
+      "withinTolerance": true
+    },
+    "drift": {
+      "warden-moderated-steel-turn.png": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 4689,
+          "changedPixels": 3676,
+          "meanChannelDelta": 0.169,
+          "changedShare": 0.784
+        },
+        "protected": {
+          "pixels": 232111,
+          "changedPixels": 16584,
+          "meanChannelDelta": 0.0219,
+          "changedShare": 0.0714
+        },
+        "protectedDetail": {
+          "polygon": [
+            [
+              0.708,
+              0.721
+            ],
+            [
+              0.725,
+              0.722
+            ],
+            [
+              0.689,
+              0.758
+            ],
+            [
+              0.665,
+              0.789
+            ],
+            [
+              0.641,
+              0.821
+            ],
+            [
+              0.629,
+              0.852
+            ],
+            [
+              0.624,
+              0.883
+            ],
+            [
+              0.63,
+              0.904
+            ],
+            [
+              0.618,
+              0.906
+            ],
+            [
+              0.609,
+              0.883
+            ],
+            [
+              0.616,
+              0.849
+            ],
+            [
+              0.626,
+              0.819
+            ],
+            [
+              0.65,
+              0.787
+            ],
+            [
+              0.673,
+              0.756
+            ]
+          ],
+          "pixels": 688,
+          "changedPixels": 401,
+          "meanChannelDelta": 0.0888,
+          "changedShare": 0.5828
+        },
+        "edges": {
+          "region": [
+            0.609,
+            0.72,
+            0.116,
+            0.187
+          ],
+          "sample": {
+            "width": 370,
+            "height": 640,
+            "lumaThreshold": 0.16,
+            "tolerancePixels": 2
+          },
+          "beforeEdges": {
+            "edgePixels": 819,
+            "matched": 765,
+            "matchShare": 0.9341
+          },
+          "afterEdges": {
+            "edgePixels": 754,
+            "matched": 754,
+            "matchShare": 1
+          }
+        }
+      },
+      "warden-pale-steel-feathered-turn.png": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 4689,
+          "changedPixels": 1312,
+          "meanChannelDelta": 0.0455,
+          "changedShare": 0.2798
+        },
+        "protected": {
+          "pixels": 232111,
+          "changedPixels": 10918,
+          "meanChannelDelta": 0.0169,
+          "changedShare": 0.047
+        },
+        "protectedDetail": {
+          "polygon": [
+            [
+              0.708,
+              0.721
+            ],
+            [
+              0.725,
+              0.722
+            ],
+            [
+              0.689,
+              0.758
+            ],
+            [
+              0.665,
+              0.789
+            ],
+            [
+              0.641,
+              0.821
+            ],
+            [
+              0.629,
+              0.852
+            ],
+            [
+              0.624,
+              0.883
+            ],
+            [
+              0.63,
+              0.904
+            ],
+            [
+              0.618,
+              0.906
+            ],
+            [
+              0.609,
+              0.883
+            ],
+            [
+              0.616,
+              0.849
+            ],
+            [
+              0.626,
+              0.819
+            ],
+            [
+              0.65,
+              0.787
+            ],
+            [
+              0.673,
+              0.756
+            ]
+          ],
+          "pixels": 688,
+          "changedPixels": 511,
+          "meanChannelDelta": 0.2198,
+          "changedShare": 0.7427
+        },
+        "edges": {
+          "region": [
+            0.609,
+            0.72,
+            0.116,
+            0.187
+          ],
+          "sample": {
+            "width": 370,
+            "height": 640,
+            "lumaThreshold": 0.16,
+            "tolerancePixels": 2
+          },
+          "beforeEdges": {
+            "edgePixels": 819,
+            "matched": 550,
+            "matchShare": 0.6716
+          },
+          "afterEdges": {
+            "edgePixels": 516,
+            "matched": 516,
+            "matchShare": 1
+          }
+        }
+      }
+    },
+    "paint": {
+      "warden-moderated-steel-turn.png": [
+        {
+          "label": "Pale steel face and turn",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6594,
+              "min": 0.7167,
+              "max": 0.7167,
+              "median": 0.7167,
+              "delta": -0.0573,
+              "outside": -0.0573
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.1406,
+              "min": 0.0855,
+              "max": 0.0855,
+              "median": 0.0855,
+              "delta": 0.0551,
+              "outside": 0.0551
+            },
+            "nearWhiteShare": {
+              "observed": 0.0993,
+              "min": 0.17,
+              "max": 0.17,
+              "median": 0.17,
+              "delta": -0.0707,
+              "outside": -0.0707
+            },
+            "strongEdgeShare": {
+              "observed": 0.0154,
+              "min": 0.0122,
+              "max": 0.0122,
+              "median": 0.0122,
+              "delta": 0.0032,
+              "outside": 0.0032
+            }
+          }
+        },
+        {
+          "label": "Plate seam and forward sword",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6479,
+              "min": 0.6638,
+              "max": 0.6638,
+              "median": 0.6638,
+              "delta": -0.0159,
+              "outside": -0.0159
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.1274,
+              "min": 0.1106,
+              "max": 0.1106,
+              "median": 0.1106,
+              "delta": 0.0168,
+              "outside": 0.0168
+            },
+            "nearWhiteShare": {
+              "observed": 0.1407,
+              "min": 0.2285,
+              "max": 0.2285,
+              "median": 0.2285,
+              "delta": -0.0878,
+              "outside": -0.0878
+            },
+            "strongEdgeShare": {
+              "observed": 0.0383,
+              "min": 0.0675,
+              "max": 0.0675,
+              "median": 0.0675,
+              "delta": -0.0292,
+              "outside": -0.0292
+            }
+          }
+        },
+        {
+          "label": "Face, weapons and cover lettering",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5767,
+              "min": 0.5839,
+              "max": 0.5839,
+              "median": 0.5839,
+              "delta": -0.0072,
+              "outside": -0.0072
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0313,
+              "min": -0.0113,
+              "max": -0.0113,
+              "median": -0.0113,
+              "delta": 0.0426,
+              "outside": 0.0426
+            },
+            "nearWhiteShare": {
+              "observed": 0.0907,
+              "min": 0.1346,
+              "max": 0.1346,
+              "median": 0.1346,
+              "delta": -0.0439,
+              "outside": -0.0439
+            },
+            "strongEdgeShare": {
+              "observed": 0.1091,
+              "min": 0.1271,
+              "max": 0.1271,
+              "median": 0.1271,
+              "delta": -0.018,
+              "outside": -0.018
+            }
+          }
+        }
+      ],
+      "warden-pale-steel-feathered-turn.png": [
+        {
+          "label": "Pale steel face and turn",
+          "features": {
+            "meanLuma": {
+              "observed": 0.756,
+              "min": 0.7167,
+              "max": 0.7167,
+              "median": 0.7167,
+              "delta": 0.0393,
+              "outside": 0.0393
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0781,
+              "min": 0.0855,
+              "max": 0.0855,
+              "median": 0.0855,
+              "delta": -0.0074,
+              "outside": -0.0074
+            },
+            "nearWhiteShare": {
+              "observed": 0.2715,
+              "min": 0.17,
+              "max": 0.17,
+              "median": 0.17,
+              "delta": 0.1015,
+              "outside": 0.1015
+            },
+            "strongEdgeShare": {
+              "observed": 0.0159,
+              "min": 0.0122,
+              "max": 0.0122,
+              "median": 0.0122,
+              "delta": 0.0037,
+              "outside": 0.0037
+            }
+          }
+        },
+        {
+          "label": "Plate seam and forward sword",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6858,
+              "min": 0.6638,
+              "max": 0.6638,
+              "median": 0.6638,
+              "delta": 0.022,
+              "outside": 0.022
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.1122,
+              "min": 0.1106,
+              "max": 0.1106,
+              "median": 0.1106,
+              "delta": 0.0016,
+              "outside": 0.0016
+            },
+            "nearWhiteShare": {
+              "observed": 0.2659,
+              "min": 0.2285,
+              "max": 0.2285,
+              "median": 0.2285,
+              "delta": 0.0374,
+              "outside": 0.0374
+            },
+            "strongEdgeShare": {
+              "observed": 0.036,
+              "min": 0.0675,
+              "max": 0.0675,
+              "median": 0.0675,
+              "delta": -0.0315,
+              "outside": -0.0315
+            }
+          }
+        },
+        {
+          "label": "Face, weapons and cover lettering",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5808,
+              "min": 0.5839,
+              "max": 0.5839,
+              "median": 0.5839,
+              "delta": -0.0031,
+              "outside": -0.0031
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.032,
+              "min": -0.0113,
+              "max": -0.0113,
+              "median": -0.0113,
+              "delta": 0.0433,
+              "outside": 0.0433
+            },
+            "nearWhiteShare": {
+              "observed": 0.1033,
+              "min": 0.1346,
+              "max": 0.1346,
+              "median": 0.1346,
+              "delta": -0.0313,
+              "outside": -0.0313
+            },
+            "strongEdgeShare": {
+              "observed": 0.1086,
+              "min": 0.1271,
+              "max": 0.1271,
+              "median": 0.1271,
+              "delta": -0.0185,
+              "outside": -0.0185
+            }
+          }
+        }
+      ],
+      "warden-wide-pale-steel-face-board.png": [
+        {
+          "label": "Pale steel face and turn",
+          "features": {
+            "meanLuma": {
+              "observed": 0.7551,
+              "min": 0.7167,
+              "max": 0.7167,
+              "median": 0.7167,
+              "delta": 0.0384,
+              "outside": 0.0384
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0764,
+              "min": 0.0855,
+              "max": 0.0855,
+              "median": 0.0855,
+              "delta": -0.0091,
+              "outside": -0.0091
+            },
+            "nearWhiteShare": {
+              "observed": 0.2366,
+              "min": 0.17,
+              "max": 0.17,
+              "median": 0.17,
+              "delta": 0.0666,
+              "outside": 0.0666
+            },
+            "strongEdgeShare": {
+              "observed": 0.0167,
+              "min": 0.0122,
+              "max": 0.0122,
+              "median": 0.0122,
+              "delta": 0.0045,
+              "outside": 0.0045
+            }
+          }
+        },
+        {
+          "label": "Plate seam and forward sword",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6662,
+              "min": 0.6638,
+              "max": 0.6638,
+              "median": 0.6638,
+              "delta": 0.0024,
+              "outside": 0.0024
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.1252,
+              "min": 0.1106,
+              "max": 0.1106,
+              "median": 0.1106,
+              "delta": 0.0146,
+              "outside": 0.0146
+            },
+            "nearWhiteShare": {
+              "observed": 0.2052,
+              "min": 0.2285,
+              "max": 0.2285,
+              "median": 0.2285,
+              "delta": -0.0233,
+              "outside": -0.0233
+            },
+            "strongEdgeShare": {
+              "observed": 0.0389,
+              "min": 0.0675,
+              "max": 0.0675,
+              "median": 0.0675,
+              "delta": -0.0286,
+              "outside": -0.0286
+            }
+          }
+        },
+        {
+          "label": "Face, weapons and cover lettering",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5786,
+              "min": 0.5839,
+              "max": 0.5839,
+              "median": 0.5839,
+              "delta": -0.0053,
+              "outside": -0.0053
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0335,
+              "min": -0.0113,
+              "max": -0.0113,
+              "median": -0.0113,
+              "delta": 0.0448,
+              "outside": 0.0448
+            },
+            "nearWhiteShare": {
+              "observed": 0.0964,
+              "min": 0.1346,
+              "max": 0.1346,
+              "median": 0.1346,
+              "delta": -0.0382,
+              "outside": -0.0382
+            },
+            "strongEdgeShare": {
+              "observed": 0.1091,
+              "min": 0.1271,
+              "max": 0.1271,
+              "median": 0.1271,
+              "delta": -0.018,
+              "outside": -0.018
+            }
+          }
+        }
+      ]
+    }
+  },
+  "reviews": [
+    [
+      {
+        "candidate": "warden-pale-steel-feathered-turn.png",
+        "sha256": "e2d118c142511c2ed8f8dbf6d582419b20253b31f4eabf5bf2314598658e7437",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Steel Warden moderated turn 1",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The cropped serif, lunge and sword diagonal read immediately, with a larger white lower-right wedge."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The near-white main plate sits in a broad, shallow value field."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The cyan gem appears isolated between sparse internal edges."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The narrow bevel and diffuse center lack the source's blue faceting."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The serif and Japanese type, credits and roundel establish the format, with a smaller roundel."
+          }
+        },
+        "quality": {
+          "score": 81,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 90,
+          "evidence": "Blind recognition as a printed manga cover."
+        },
+        "nextCorrection": "Add a localized blue-gray plane change past the gem.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden local blue-gray feathering from the pale crop-guided plate"
+      },
+      {
+        "candidate": "warden-moderated-steel-turn.png",
+        "sha256": "6dd19562fb2fb311903e7f1d5e5b4db7d9d3b4d728a35d4e10e2832b65900bb7",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Steel Warden moderated turn 1",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The masthead, thrust and blade follow the source's hierarchy, with more white at lower right."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Slate steel stays separate from the sword and fits the navy, cyan and gold rhythm."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The curved seam gives the gem and plate plausible structure."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Reflections are restrained, with fine streaks still spread across the plate."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title, volume, credits and imprint work, with a smaller roundel."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 92,
+          "evidence": "Blind recognition as a printed manga cover."
+        },
+        "nextCorrection": "Taper the seam below the gem and fade its brush streaks into the shadow.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden moderated right steel turn with a location guide inset from the joint"
+      },
+      {
+        "candidate": "warden-front-plate-overlap-words.png",
+        "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Steel Warden moderated turn 1",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The lunge and diagonal sword keep the source staging with a more open corner."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Two near-white highlights draw the eye down."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The bright bevel and seam explain the plane division."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Conspicuous brushing and a white seam rim compete with the surrounding paint."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The cropped title, Japanese line, credits, roundel and imprint hold with darker burgundy at left."
+          }
+        },
+        "quality": {
+          "score": 84,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 91,
+          "evidence": "Blind recognition as a printed manga cover."
+        },
+        "nextCorrection": "Lower the secondary highlight and break up the white seam rim.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+      }
+    ],
+    [
+      {
+        "candidate": "warden-moderated-steel-turn.png",
+        "sha256": "6dd19562fb2fb311903e7f1d5e5b4db7d9d3b4d728a35d4e10e2832b65900bb7",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Steel Warden moderated turn 2",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "High title, crossed blades and left credits preserve the composition with a larger lower-right wedge."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Darker blue and a modest silver highlight compress white and blue separation."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The central seam reads as an incised curve with little change between faces."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Diagonal brushing is more uniformly metallic than the source's broad shading."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The masthead is shallower and the volume seal smaller and lower, though all print cues read."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind recognition as a printed manga cover."
+        },
+        "nextCorrection": "Clarify the value turn across the seam while retaining the bevel.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden moderated right steel turn with a location guide inset from the joint"
+      },
+      {
+        "candidate": "warden-front-plate-overlap-words.png",
+        "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Steel Warden moderated turn 2",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The thrust, high title, diagonal and left credits hold with a larger face."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Reflective blue and white planes separate cleanly, with a cooler right plate."
+          },
+          "drawing": {
+            "score": 18,
+            "evidence": "Bevel and cyan inset mark the clearest two-part construction."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Sharp reflective planes describe the metals, with busy brushing on the right."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The serif, roundel, stacked credits and bottom imprint read like a volume cover."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind recognition as a printed manga cover."
+        },
+        "nextCorrection": "Subdue the right bevel and streaks so the broad light plane dominates.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+      },
+      {
+        "candidate": "warden-pale-steel-feathered-turn.png",
+        "sha256": "e2d118c142511c2ed8f8dbf6d582419b20253b31f4eabf5bf2314598658e7437",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Steel Warden moderated turn 2",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The shared high title and cropped diagonal hold with a more open white wedge."
+          },
+          "values": {
+            "score": 18,
+            "evidence": "Near-white silver and soft blue falloff are closest to the source."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The unbroken field leaves the inset isolated without a plane boundary."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Soft steel light loses the source's angular panel separation."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The established print hierarchy remains clear despite a smaller, lower seal."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind recognition as a printed manga cover."
+        },
+        "nextCorrection": "Restore a narrow dark join from the inset to the lower plate edge.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden local blue-gray feathering from the pale crop-guided plate"
+      }
+    ],
+    [
+      {
+        "candidate": "warden-front-plate-overlap-words.png",
+        "sha256": "5958852e4705349552e9ac61779242630c4fa854ac4c17121ac8a992d59177d2",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Steel Warden moderated turn 3",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Large serif, blade and left stack hold with a less dense lower-right crop."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Two off-white highlights pull attention onto the lower plate."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The facet division stays legible with busier hair and shoulder edges."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Parallel brushing and a bright inner chamfer become conspicuous."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The imprint and number are smaller, with a more rigid credit stack."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 92,
+          "evidence": "Blind recognition as a printed manga cover."
+        },
+        "nextCorrection": "Replace the bright internal rim with a narrow inked seam.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden curved front armor overlap and contact shadow, words only"
+      },
+      {
+        "candidate": "warden-pale-steel-feathered-turn.png",
+        "sha256": "e2d118c142511c2ed8f8dbf6d582419b20253b31f4eabf5bf2314598658e7437",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Steel Warden moderated turn 3",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The title and blade carry the cover hierarchy with a larger lower face and white wedge."
+          },
+          "values": {
+            "score": 18,
+            "evidence": "The near-white to pale-blue span is closest in value."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The seam is absent, with the cyan inset inside a continuous gradient."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Restrained grain reads cleanly, with more angular definition on the blade than the plate."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The shared logo, credits, seal and imprint remain readable."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind recognition as a printed manga cover."
+        },
+        "nextCorrection": "Restore a restrained thin join beside the cyan inset.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden local blue-gray feathering from the pale crop-guided plate"
+      },
+      {
+        "candidate": "warden-moderated-steel-turn.png",
+        "sha256": "6dd19562fb2fb311903e7f1d5e5b4db7d9d3b4d728a35d4e10e2832b65900bb7",
+        "references": [
+          "ref-19"
+        ],
+        "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "reviewer": "independent blind visual reviewer, Steel Warden moderated turn 3",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The serif and diagonal blade preserve the focal rhythm, with a more open lower right."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Restrained highlights fit the steel, though the right face stays bluer than the source."
+          },
+          "drawing": {
+            "score": 18,
+            "evidence": "The dark joint clarifies the plate geometry."
+          },
+          "material": {
+            "score": 18,
+            "evidence": "Controlled diagonal grain and distinct highlights give a convincing steel finish."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The masthead, credits, seal and imprint read, though the seal and imprint are smaller."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish across the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind recognition as a printed manga cover."
+        },
+        "nextCorrection": "Raise a localized wide highlight on the right face and preserve the blue edge and dark join.",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden moderated right steel turn with a location guide inset from the joint"
+      }
+    ]
+  ],
+  "comparisons": {
+    "selection": {
+      "anchor": "warden-front-plate-overlap-words.png",
+      "references": [
+        "ref-19"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, Steel Warden moderated turn 1",
+        "independent blind visual reviewer, Steel Warden moderated turn 2",
+        "independent blind visual reviewer, Steel Warden moderated turn 3"
+      ],
+      "comparisons": [
+        {
+          "candidate": "warden-pale-steel-feathered-turn.png",
+          "reviewed": 3,
+          "wins": 1,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 77,
+            "median": 86,
+            "maximum": 86
+          },
+          "pairedStyleDifference": {
+            "minimum": -5,
+            "median": -1,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 81,
+            "median": 88,
+            "maximum": 89
+          },
+          "type": {
+            "minimum": 90,
+            "median": 93,
+            "maximum": 94
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Steel Warden moderated turn 1",
+              "anchorStyle": 82,
+              "style": 77,
+              "quality": 81,
+              "type": 90
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Steel Warden moderated turn 2",
+              "anchorStyle": 87,
+              "style": 86,
+              "quality": 88,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Steel Warden moderated turn 3",
+              "anchorStyle": 84,
+              "style": 86,
+              "quality": 89,
+              "type": 93
+            }
+          ]
+        },
+        {
+          "candidate": "warden-moderated-steel-turn.png",
+          "reviewed": 3,
+          "wins": 2,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 84,
+            "median": 84,
+            "maximum": 88
+          },
+          "pairedStyleDifference": {
+            "minimum": -3,
+            "median": 2,
+            "maximum": 4
+          },
+          "quality": {
+            "minimum": 86,
+            "median": 87,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 92,
+            "median": 93,
+            "maximum": 93
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Steel Warden moderated turn 1",
+              "anchorStyle": 82,
+              "style": 84,
+              "quality": 86,
+              "type": 92
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Steel Warden moderated turn 2",
+              "anchorStyle": 87,
+              "style": 84,
+              "quality": 87,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Steel Warden moderated turn 3",
+              "anchorStyle": 84,
+              "style": 88,
+              "quality": 91,
+              "type": 93
+            }
+          ]
+        }
+      ]
+    },
+    "earlierPaint": {
+      "anchor": "warden-pale-steel-feathered-turn.png",
+      "references": [
+        "ref-19"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, Steel Warden moderated turn 1",
+        "independent blind visual reviewer, Steel Warden moderated turn 2",
+        "independent blind visual reviewer, Steel Warden moderated turn 3"
+      ],
+      "comparisons": [
+        {
+          "candidate": "warden-moderated-steel-turn.png",
+          "reviewed": 3,
+          "wins": 2,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 84,
+            "median": 84,
+            "maximum": 88
+          },
+          "pairedStyleDifference": {
+            "minimum": -2,
+            "median": 2,
+            "maximum": 7
+          },
+          "quality": {
+            "minimum": 86,
+            "median": 87,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 92,
+            "median": 93,
+            "maximum": 93
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Steel Warden moderated turn 1",
+              "anchorStyle": 77,
+              "style": 84,
+              "quality": 86,
+              "type": 92
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Steel Warden moderated turn 2",
+              "anchorStyle": 86,
+              "style": 84,
+              "quality": 87,
+              "type": 93
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Steel Warden moderated turn 3",
+              "anchorStyle": 86,
+              "style": 88,
+              "quality": 91,
+              "type": 93
+            }
+          ]
+        },
+        {
+          "candidate": "warden-front-plate-overlap-words.png",
+          "reviewed": 3,
+          "wins": 2,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 82,
+            "median": 84,
+            "maximum": 87
+          },
+          "pairedStyleDifference": {
+            "minimum": -2,
+            "median": 1,
+            "maximum": 5
+          },
+          "quality": {
+            "minimum": 84,
+            "median": 88,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 91,
+            "median": 92,
+            "maximum": 94
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Steel Warden moderated turn 1",
+              "anchorStyle": 77,
+              "style": 82,
+              "quality": 84,
+              "type": 91
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Steel Warden moderated turn 2",
+              "anchorStyle": 86,
+              "style": 87,
+              "quality": 90,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Steel Warden moderated turn 3",
+              "anchorStyle": 86,
+              "style": 84,
+              "quality": 88,
+              "type": 92
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

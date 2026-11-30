@@ -507,15 +507,30 @@ async function alignedSamples(before, after) {
   return { first, second, width, height };
 }
 
-export async function compareEditDrift(before, after, regions) {
-  if (!Array.isArray(regions) || !regions.length || regions.some((region) => !validBox(region))) {
+export async function compareEditDrift(before, after, regions, { polygons = [], protectedPolygons = [] } = {}) {
+  if (!Array.isArray(regions) || (!regions.length && !polygons.length) || regions.some((region) => !validBox(region))) {
     throw new Error('Supply at least one normalized edit region.');
   }
+  for (const polygon of polygons) validatePolygon(polygon, 'An edit polygon');
+  for (const polygon of protectedPolygons) validatePolygon(polygon, 'A protected polygon');
   const { first, second, width, height } = await alignedSamples(before, after);
   const boxes = regions.map((region) => pixelBox(region, width, height));
+  const rasterize = (shapes) => coverageSurface(width, height, shapes.map((polygon) =>
+    polygonMark(polygon, width, height)).join('')).extractChannel(0).threshold(128).raw().toBuffer();
+  const [editMask, ...protectedMasks] = await Promise.all([
+    polygons.length ? rasterize(polygons) : null,
+    ...protectedPolygons.map((polygon) => rasterize([polygon])),
+  ]);
+  if (editMask && !editMask.includes(255) && !boxes.length) {
+    throw new Error('The edit polygons must cover at least one pixel at the comparison scale.');
+  }
+  if (protectedMasks.some((mask) => !mask.includes(255))) {
+    throw new Error('Each protected polygon must cover at least one pixel at the comparison scale.');
+  }
   const tally = () => ({ pixels: 0, sum: 0, aboveThreshold: 0 });
   const inside = tally();
   const outside = tally();
+  const locks = protectedMasks.map(tally);
   const grid = Array.from({ length: 6 }, () => Array.from({ length: 6 }, tally));
   const threshold = 24;
   const add = (area, sum, changed) => {
@@ -525,24 +540,33 @@ export async function compareEditDrift(before, after, regions) {
   };
   for (let y = 0; y < height; y++) {
     for (let x = 0; x < width; x++) {
-      const index = (y * width + x) * 3;
+      const pixel = y * width + x;
+      const index = pixel * 3;
       const red = Math.abs(first[index] - second[index]);
       const green = Math.abs(first[index + 1] - second[index + 1]);
       const blue = Math.abs(first[index + 2] - second[index + 2]);
       const sum = red + green + blue;
       const changed = Math.max(red, green, blue) >= threshold;
-      const inEdit = boxes.some((box) => x >= box.left && x < box.left + box.width && y >= box.top && y < box.top + box.height);
+      const inEdit = editMask?.[pixel] ||
+        boxes.some((box) => x >= box.left && x < box.left + box.width && y >= box.top && y < box.top + box.height);
       add(inEdit ? inside : outside, sum, changed);
       if (!inEdit) add(grid[Math.floor(y * 6 / height)][Math.floor(x * 6 / width)], sum, changed);
+      for (let lock = 0; lock < locks.length; lock++) {
+        if (protectedMasks[lock][pixel]) add(locks[lock], sum, changed);
+      }
     }
   }
   const summarize = ({ pixels, sum, aboveThreshold }) => ({
-    pixels,
+    pixels, changedPixels: aboveThreshold,
     meanChannelDelta: pixels ? pct(sum, pixels * 3 * 255) : null,
     changedShare: pixels ? pct(aboveThreshold, pixels) : null,
   });
   return {
     before, after, sample: { width, height, channelThreshold: threshold }, regions,
+    ...(polygons.length ? { polygons } : {}),
+    ...(locks.length ? {
+      protectedPolygons: protectedPolygons.map((polygon, i) => ({ polygon, ...summarize(locks[i]) })),
+    } : {}),
     evidence: 'Aligned sRGB pixel differences indicate where to inspect an edit. They are not style or quality scores.',
     edit: summarize(inside), protected: summarize(outside),
     protectedGrid: grid.map((row) => row.map(summarize)),

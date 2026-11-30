@@ -939,6 +939,40 @@ test('edit drift reports changed pixels separately inside and outside the intend
   assert.match(missing.stderr, /at least one normalized edit region/);
 });
 
+test('polygon drift reports a protected detail inside an edit and gates on exact sample counts', async (t) => {
+  const folder = await directory(t);
+  const before = join(folder, 'before.png');
+  const after = join(folder, 'after.png');
+  const edit = join(folder, 'edit.json');
+  const detail = join(folder, 'detail.json');
+  const tiny = join(folder, 'pixel.json');
+  await Promise.all([
+    writeFile(edit, JSON.stringify([[0, 0], [1, 0], [0, 1]])),
+    writeFile(detail, JSON.stringify([[.09, .09], [.12, .09], [.12, .12], [.09, .12]])),
+    writeFile(tiny, JSON.stringify([[.1, .1], [.102, .1], [.102, .102], [.1, .102]])),
+  ]);
+  const black = { create: { width: 640, height: 640, channels: 3, background: '#000000' } };
+  const pixel = await sharp({ create: { width: 1, height: 1, channels: 3, background: '#ffffff' } }).png().toBuffer();
+  await sharp(black).png().toFile(before);
+  await sharp(before).composite([{ input: pixel, left: 64, top: 64 }]).png().toFile(after);
+  const result = cli('drift', before, after, '--edit-polygon', edit, '--protect-polygon', detail,
+    '--protect-polygon', tiny, '--max-protected-change', '0');
+  assert.equal(result.status, 2, result.stderr);
+  const report = JSON.parse(result.stdout);
+  assert.ok(report.edit.pixels > 200_000 && report.edit.pixels < 210_000);
+  assert.equal(report.edit.changedPixels, 1);
+  assert.equal(report.protected.changedPixels, 0);
+  assert.equal(report.protectedPolygons[0].changedPixels, 1);
+  assert.equal(report.protectedPolygons[1].changedShare, 1);
+  assert.deepEqual(report.guard, { maximumPercent: 0, passed: false });
+  const roundedAway = cli('drift', before, after, '--edit-region', '0.5,0.5,0.5,0.5', '--max-protected-change', '0');
+  assert.equal(roundedAway.status, 2, roundedAway.stderr);
+  assert.equal(JSON.parse(roundedAway.stdout).protected.changedShare, 0);
+  const passes = cli('drift', before, after, '--edit-polygon', edit, '--max-protected-change', '0');
+  assert.equal(passes.status, 0, passes.stderr);
+  assert.deepEqual(JSON.parse(passes.stdout).guard, { maximumPercent: 0, passed: true });
+});
+
 
 test('aligned edges separate a changed paint color from a moved boundary', async (t) => {
   const folder = await directory(t);

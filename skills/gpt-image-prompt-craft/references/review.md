@@ -92,12 +92,13 @@ For a paint edit that changes warm rose to a cooler blue while keeping the geome
 
 ## Check what a local edit preserved
 
-Compare the original generated image and the edited image at the same framing. Repeat `--edit-region` for each intended change. `drift` reports mean absolute RGB channel change on a 0–1 scale and the share of pixels where any channel changes by at least 24 of 255. It reports the intended boxes and the surrounding image separately. A 6×6 grid reports the protected pixel count and change within each page cell. Use high-share cells with substantial coverage to choose crops for direct inspection. A changed border, shifted framing, or new text can all cause a high reading.
+Compare the original generated image and the edited image at the same framing. Repeat `--edit-region` for rectangular paint areas and `--edit-polygon` for angled or curved areas. The command combines them into one edit area. A polygon file is a JSON array of at least three normalized `[x,y]` points on the full image, using the same format as `markup`. Add `--protect-polygon` for each detail to inspect on its own, such as a dark joint, a hand contact, or a small imprint. The separate reading includes even the parts of that detail inside the edit area.
 
 ```shell
 node scripts/craft.mjs drift original.png repaint.png --edit-region 0.7,0.7,0.3,0.29 --out drift.json
+node scripts/craft.mjs drift original.png repaint.png --edit-polygon paint.json --protect-polygon seam.json --out drift.json
 ```
 
-The command compares sRGB samples at 640 pixels on the long side. It resizes the edited image to the original sample dimensions and requires the input aspect ratios to agree within 2%. Inspect the actual before and after images when lining up the same view. These measurements have no acceptance threshold and do not contribute to the style score.
+The command compares sRGB samples at 640 pixels on the long side and requires the input aspect ratios to agree within 2%. It reports the mean absolute RGB channel change on a 0–1 scale and counts samples where any channel moved by at least 24 out of 255. The 6×6 outside grid helps identify which areas to inspect at full size. Use `--max-protected-change PERCENT` to exit 2 when the overall outside area or any explicitly protected detail exceeds the supplied percentage. The report is still written and includes the guard result. Inspect the full-size images to judge drawing, finish, and style.
 
 For an ink-to-color pass, `edges` measures how often a strong horizontal or vertical luminance transition has a same-direction neighbor within two sampled pixels in the other image. It measures from before to after and from after to before. An area with no strong edges reports a null share. Use `--region` to keep large text or white fields outside a cloth or anatomy check. Edge matches measure approximate positions, including borders between paint planes. Use a visual comparison to determine what produced a change.

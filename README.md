@@ -53,6 +53,8 @@ For multiple independent reviewers, use `craft blind ... --packs 3` to rotate ca
 
 For local edits through the Image API, the CLI can create rectangle and polygon PNG masks and compile a validated multipart manifest. It can also export the same region as an opaque diagram to inspect beside the target. [Masked edit usage](skills/gpt-image-prompt-craft/references/draft.md#guide-a-local-api-edit-with-a-mask)
 
+For a local paint edit near an important seam, title or contact, reuse the paint polygon with `drift --edit-polygon` and trace the detail separately with `--protect-polygon`. An optional change threshold makes the check usable in a scripted review. [Protected detail measurements](skills/gpt-image-prompt-craft/references/review.md#check-what-a-local-edit-preserved)
+
 For exact trim studies, export `plate --full-size` and run `frame DRAFT RENDER` on the result to compare its aspect ratio with the draft. Add `--transparent` to export a clear PNG layer of the proof marks. Use `--check-bleed` to flag suspected white or black edge strips on a full-bleed cover. [Placement and trim checks](skills/gpt-image-prompt-craft/references/placement.md#check-the-paper-shape)
 
 To create an alternate design on a supplied painted cover, keep it as the first edit target and describe local lettering and character changes. The workflow captures where the existing editorial layers meet the trim, and checks whether existing paint moves outside the requested areas. [Cover-edit workflow](skills/gpt-image-prompt-craft/references/source-cover-edit.md)

@@ -23,7 +23,7 @@ const usage = `GPT Image Prompt Craft
   craft unblind PRIVATE-KEY.json SCORES.json [--out NEW_FILE.json]
   craft mask TARGET [--edit-region left,top,width,height]... [--edit-polygon FILE.json]... [--guide] --out FILE.png
   craft markup TARGET [--edit-region left,top,width,height]... [--edit-polygon FILE.json]... [--color HEX] --out FILE.png
-  craft drift BEFORE AFTER --edit-region left,top,width,height [--edit-region ...] [--out FILE.json]
+  craft drift BEFORE AFTER [--edit-region left,top,width,height]... [--edit-polygon FILE.json]... [--protect-polygon FILE.json]... [--max-protected-change PERCENT] [--out FILE.json]
   craft edges BEFORE AFTER [--region left,top,width,height] [--out FILE.json]
   craft apply DRAFT CORRECTION --out NEW-DRAFT.json
   craft review REVIEW.json [--out FILE.json]
@@ -52,6 +52,8 @@ const options = {
   'ref-region': { type: 'string', multiple: true },
   'edit-region': { type: 'string', multiple: true },
   'edit-polygon': { type: 'string', multiple: true },
+  'protect-polygon': { type: 'string', multiple: true },
+  'max-protected-change': { type: 'string' },
   guide: { type: 'boolean' },
   color: { type: 'string' },
   regions: { type: 'string' },
@@ -78,7 +80,7 @@ const spec = {
   unblind: { paths: 2, options: ['out'] },
   mask: { paths: 1, options: ['edit-region', 'edit-polygon', 'guide', 'out'], out: true },
   markup: { paths: 1, options: ['edit-region', 'edit-polygon', 'color', 'out'], out: true },
-  drift: { paths: 2, options: ['out', 'edit-region'] },
+  drift: { paths: 2, options: ['out', 'edit-region', 'edit-polygon', 'protect-polygon', 'max-protected-change'] },
   edges: { paths: 2, options: ['out', 'region'] },
   apply: { paths: 2, options: ['out'], out: true },
   review: { paths: 1, options: ['out'] },
@@ -302,7 +304,27 @@ async function main() {
         return emit(await compareEdgeOverlap(first, second, regionOf(values.region)), values.out);
       }
       const { compareEditDrift } = await import('./vision.mjs');
-      return emit(await compareEditDrift(first, second, values['edit-region']?.map(regionOf)), values.out);
+      const polygonFiles = values['edit-polygon'] ?? [];
+      const protectedFiles = values['protect-polygon'] ?? [];
+      if (values.out && [...polygonFiles, ...protectedFiles].some((path) => resolve(path) === resolve(values.out))) {
+        throw new Error('Use a different path for the drift report and the polygon recipes.');
+      }
+      const limit = values['max-protected-change'];
+      const maximum = Number(limit);
+      if (limit !== undefined && (!limit.trim() || !Number.isFinite(maximum) || maximum < 0 || maximum > 100)) {
+        throw new Error('Maximum protected change must be a percent from 0 to 100.');
+      }
+      const [polygons, protectedPolygons] = await Promise.all([
+        Promise.all(polygonFiles.map(load)), Promise.all(protectedFiles.map(load)),
+      ]);
+      const report = await compareEditDrift(first, second, (values['edit-region'] ?? []).map(regionOf), { polygons, protectedPolygons });
+      if (limit !== undefined) {
+        const areas = [report.protected, ...(report.protectedPolygons ?? [])];
+        const passed = areas.every(({ pixels, changedPixels }) => changedPixels * 100 <= pixels * maximum);
+        report.guard = { maximumPercent: maximum, passed };
+        if (!passed) process.exitCode = 2;
+      }
+      return emit(report, values.out);
     }
   }
 }

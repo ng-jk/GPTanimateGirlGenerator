@@ -42670,6 +42670,53 @@
       "nextCorrection": "Add a single inked overlap under the sword and carry the existing falloff across each plane.",
       "origin": "generated-retouch",
       "variant": "Steel Warden local blue-gray feathering from the pale crop-guided plate"
+    },
+    {
+      "candidate": "warden-moderated-steel-turn.png",
+      "sha256": "6dd19562fb2fb311903e7f1d5e5b4db7d9d3b4d728a35d4e10e2832b65900bb7",
+      "references": [
+        "ref-19"
+      ],
+      "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+      "reviewer": "independent blind visual reviewer, Steel Warden moderated turn 1",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The masthead, thrust and blade follow the source's hierarchy, with more white at lower right."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Slate steel stays separate from the sword and fits the navy, cyan and gold rhythm."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "The curved seam gives the gem and plate plausible structure."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "Reflections are restrained, with fine streaks still spread across the plate."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The title, volume, credits and imprint work, with a smaller roundel."
+        }
+      },
+      "quality": {
+        "score": 86,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
+      },
+      "type": {
+        "score": 92,
+        "evidence": "Blind recognition as a printed manga cover."
+      },
+      "nextCorrection": "Taper the seam below the gem and fade its brush streaks into the shadow.",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden moderated right steel turn with a location guide inset from the joint"
     }
   ],
   "crossChecks": [
@@ -69335,6 +69382,94 @@
         "type": 94
       },
       "note": "Feather the inner blue edge and retain the sharper physical bevel and seam."
+    },
+    {
+      "candidate": "warden-pale-steel-feathered-turn.png",
+      "reference": "ref-19",
+      "group": "warden-moderated-steel-turn-1",
+      "scores": {
+        "style": 77,
+        "quality": 81,
+        "type": 90
+      },
+      "note": "Add a localized blue-gray plane change past the gem."
+    },
+    {
+      "candidate": "warden-front-plate-overlap-words.png",
+      "reference": "ref-19",
+      "group": "warden-moderated-steel-turn-1",
+      "scores": {
+        "style": 82,
+        "quality": 84,
+        "type": 91
+      },
+      "note": "Lower the secondary highlight and break up the white seam rim."
+    },
+    {
+      "candidate": "warden-moderated-steel-turn.png",
+      "reference": "ref-19",
+      "group": "warden-moderated-steel-turn-2",
+      "scores": {
+        "style": 84,
+        "quality": 87,
+        "type": 93
+      },
+      "note": "Clarify the value turn across the seam while retaining the bevel."
+    },
+    {
+      "candidate": "warden-front-plate-overlap-words.png",
+      "reference": "ref-19",
+      "group": "warden-moderated-steel-turn-2",
+      "scores": {
+        "style": 87,
+        "quality": 90,
+        "type": 94
+      },
+      "note": "Subdue the right bevel and streaks so the broad light plane dominates."
+    },
+    {
+      "candidate": "warden-pale-steel-feathered-turn.png",
+      "reference": "ref-19",
+      "group": "warden-moderated-steel-turn-2",
+      "scores": {
+        "style": 86,
+        "quality": 88,
+        "type": 94
+      },
+      "note": "Restore a narrow dark join from the inset to the lower plate edge."
+    },
+    {
+      "candidate": "warden-front-plate-overlap-words.png",
+      "reference": "ref-19",
+      "group": "warden-moderated-steel-turn-3",
+      "scores": {
+        "style": 84,
+        "quality": 88,
+        "type": 92
+      },
+      "note": "Replace the bright internal rim with a narrow inked seam."
+    },
+    {
+      "candidate": "warden-pale-steel-feathered-turn.png",
+      "reference": "ref-19",
+      "group": "warden-moderated-steel-turn-3",
+      "scores": {
+        "style": 86,
+        "quality": 89,
+        "type": 93
+      },
+      "note": "Restore a restrained thin join beside the cyan inset."
+    },
+    {
+      "candidate": "warden-moderated-steel-turn.png",
+      "reference": "ref-19",
+      "group": "warden-moderated-steel-turn-3",
+      "scores": {
+        "style": 88,
+        "quality": 91,
+        "type": 93
+      },
+      "note": "Raise a localized wide highlight on the right face and preserve the blue edge and dark join."
     }
   ]
 }

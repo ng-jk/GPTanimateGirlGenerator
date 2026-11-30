@@ -1489,6 +1489,14 @@ In the matched crop, near-white coverage rose from 10.67% on the selection to 23
 
 The shortlist remains at 83.6 for style, with zero at 100. The ledger contains 926 renders and 2,223 blind rechecks. [Exact prompts, source crop plans, blind scores and measurements](warden-pale-steel-and-feathered-bevel-study.json)
 
+## Checking Steel Warden's preserved armor joint
+
+GPT Image started from the pale crop-guided plate and used a transparent location guide inset from the saber, gem and overlapping joint. The new image retained the joint, a softer blue turn and the exact 954 × 1648 canvas. It scored 84, 84 and 88 for style, with finish at 86, 87 and 91 and printed-cover recognition at 92, 93 and 93. It won two of three style comparisons against the selected cover and two of three against the preceding feathered edit. Reviewers preferred the defined plate overlap and found parts of the right face too dark and uniformly brushed. Near-white coverage in the matched paint crop fell to 9.93%, below the source's 17.00%.
+
+The polygon drift check isolated the narrow joint from the overall edit area. Against the common pale-plate input, the old feathered edit changed 74.27% of samples in the joint polygon and kept 67.16% of the original strong edges within two comparison pixels in the surrounding joint crop. The new revision changed 58.28% of samples in the joint polygon and kept 93.41% of those edge matches. Its outside-area change was 7.14%. The measured color changes and the visible seam can coexist because the two checks track different properties.
+
+The revision missed the 90 finish cutoff in two reviews. The ten-cover shortlist averages 83.6 for style, with zero at 100. The ledger contains 927 renders and 2,231 blind rechecks. [Exact prompt, protected polygon, independent reviews and measurements](warden-moderated-turn-and-joint-study.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
