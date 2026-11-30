@@ -1,0 +1,479 @@
+{
+  "reference": "ref-19",
+  "sourceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+  "anchor": "warden-muted-hair-uniform-hair.png",
+  "anchorSha256": "e946328aeb12f14dd33db8dd4ed0de65b88b15258c9d7741a2ed3bd0991a0dba",
+  "anchorFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1648
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.0607,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "target": "warden-muted-hair-uniform-hair.png",
+  "targetSha256": "e946328aeb12f14dd33db8dd4ed0de65b88b15258c9d7741a2ed3bd0991a0dba",
+  "sampling": "regions/warden-lower-metal-contact-light.json",
+  "anchorPaint": [
+    {
+      "label": "Main steel reflection and side face",
+      "metrics": {
+        "p50": {
+          "render": 0.7412,
+          "source": 0.7412
+        },
+        "p90": {
+          "render": 0.9922,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.7095,
+          "source": 0.7442
+        },
+        "brightShare": {
+          "render": 0.4447,
+          "source": 0.4785
+        },
+        "nearWhiteShare": {
+          "render": 0.1559,
+          "source": 0.2593
+        },
+        "meanSaturation": {
+          "render": 0.2965,
+          "source": 0.2225
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1526,
+          "source": 0.1078
+        },
+        "strongEdgeShare": {
+          "render": 0.0312,
+          "source": 0.0278
+        },
+        "quietEdgeShare": {
+          "render": 0.901,
+          "source": 0.9091
+        }
+      }
+    },
+    {
+      "label": "Gold return and white opening",
+      "metrics": {
+        "p50": {
+          "render": 0.7843,
+          "source": 0.7255
+        },
+        "p90": {
+          "render": 0.9961,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.7584,
+          "source": 0.7117
+        },
+        "brightShare": {
+          "render": 0.513,
+          "source": 0.4785
+        },
+        "nearWhiteShare": {
+          "render": 0.4591,
+          "source": 0.222
+        },
+        "meanSaturation": {
+          "render": 0.2524,
+          "source": 0.2183
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1014,
+          "source": 0.0179
+        },
+        "strongEdgeShare": {
+          "render": 0.0175,
+          "source": 0.0165
+        },
+        "quietEdgeShare": {
+          "render": 0.9376,
+          "source": 0.9356
+        }
+      }
+    }
+  ],
+  "targetPaint": [
+    {
+      "label": "Main steel reflection and side face",
+      "metrics": {
+        "p50": {
+          "render": 0.7412,
+          "source": 0.7412
+        },
+        "p90": {
+          "render": 0.9922,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.7095,
+          "source": 0.7442
+        },
+        "brightShare": {
+          "render": 0.4447,
+          "source": 0.4785
+        },
+        "nearWhiteShare": {
+          "render": 0.1559,
+          "source": 0.2593
+        },
+        "meanSaturation": {
+          "render": 0.2965,
+          "source": 0.2225
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1526,
+          "source": 0.1078
+        },
+        "strongEdgeShare": {
+          "render": 0.0312,
+          "source": 0.0278
+        },
+        "quietEdgeShare": {
+          "render": 0.901,
+          "source": 0.9091
+        }
+      }
+    },
+    {
+      "label": "Gold return and white opening",
+      "metrics": {
+        "p50": {
+          "render": 0.7843,
+          "source": 0.7255
+        },
+        "p90": {
+          "render": 0.9961,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.7584,
+          "source": 0.7117
+        },
+        "brightShare": {
+          "render": 0.513,
+          "source": 0.4785
+        },
+        "nearWhiteShare": {
+          "render": 0.4591,
+          "source": 0.222
+        },
+        "meanSaturation": {
+          "render": 0.2524,
+          "source": 0.2183
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1014,
+          "source": 0.0179
+        },
+        "strongEdgeShare": {
+          "render": 0.0175,
+          "source": 0.0165
+        },
+        "quietEdgeShare": {
+          "render": 0.9376,
+          "source": 0.9356
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "warden-lower-metal-contact-light-steel.png",
+      "condition": "steel",
+      "sha256": "eb83e00fe13ab9328a7933386aa27ed2984b3cd42d6b9c58324e24364a2e5a07",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Main steel reflection and side face",
+          "metrics": {
+            "p50": {
+              "render": 0.7529,
+              "source": 0.7412
+            },
+            "p90": {
+              "render": 0.9922,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.7039,
+              "source": 0.7442
+            },
+            "brightShare": {
+              "render": 0.5073,
+              "source": 0.4785
+            },
+            "nearWhiteShare": {
+              "render": 0.163,
+              "source": 0.2593
+            },
+            "meanSaturation": {
+              "render": 0.2707,
+              "source": 0.2225
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1168,
+              "source": 0.1078
+            },
+            "strongEdgeShare": {
+              "render": 0.0303,
+              "source": 0.0278
+            },
+            "quietEdgeShare": {
+              "render": 0.9082,
+              "source": 0.9091
+            }
+          }
+        },
+        {
+          "label": "Gold return and white opening",
+          "metrics": {
+            "p50": {
+              "render": 0.7882,
+              "source": 0.7255
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.7374,
+              "source": 0.7117
+            },
+            "brightShare": {
+              "render": 0.5165,
+              "source": 0.4785
+            },
+            "nearWhiteShare": {
+              "render": 0.4586,
+              "source": 0.222
+            },
+            "meanSaturation": {
+              "render": 0.2391,
+              "source": 0.2183
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0629,
+              "source": 0.0179
+            },
+            "strongEdgeShare": {
+              "render": 0.0187,
+              "source": 0.0165
+            },
+            "quietEdgeShare": {
+              "render": 0.943,
+              "source": 0.9356
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.394,
+          0.645,
+          0.606,
+          0.279
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 40500,
+          "meanChannelDelta": 0.0403,
+          "changedShare": 0.2464
+        },
+        "protected": {
+          "pixels": 196300,
+          "meanChannelDelta": 0.0135,
+          "changedShare": 0.0151
+        }
+      }
+    },
+    {
+      "candidate": "warden-lower-metal-contact-light-steel-and-gold.png",
+      "condition": "steel-and-gold",
+      "sha256": "c4cef6c430dd8f11100225e846d29ebbd0c0ba6a5d9f0b205fe58b8c35e1a233",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Main steel reflection and side face",
+          "metrics": {
+            "p50": {
+              "render": 0.7451,
+              "source": 0.7412
+            },
+            "p90": {
+              "render": 0.9922,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.6914,
+              "source": 0.7442
+            },
+            "brightShare": {
+              "render": 0.49,
+              "source": 0.4785
+            },
+            "nearWhiteShare": {
+              "render": 0.1635,
+              "source": 0.2593
+            },
+            "meanSaturation": {
+              "render": 0.2842,
+              "source": 0.2225
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1256,
+              "source": 0.1078
+            },
+            "strongEdgeShare": {
+              "render": 0.031,
+              "source": 0.0278
+            },
+            "quietEdgeShare": {
+              "render": 0.9037,
+              "source": 0.9091
+            }
+          }
+        },
+        {
+          "label": "Gold return and white opening",
+          "metrics": {
+            "p50": {
+              "render": 0.7137,
+              "source": 0.7255
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.7229,
+              "source": 0.7117
+            },
+            "brightShare": {
+              "render": 0.4911,
+              "source": 0.4785
+            },
+            "nearWhiteShare": {
+              "render": 0.4569,
+              "source": 0.222
+            },
+            "meanSaturation": {
+              "render": 0.2564,
+              "source": 0.2183
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0706,
+              "source": 0.0179
+            },
+            "strongEdgeShare": {
+              "render": 0.0167,
+              "source": 0.0165
+            },
+            "quietEdgeShare": {
+              "render": 0.9383,
+              "source": 0.9356
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.394,
+          0.645,
+          0.606,
+          0.279
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 40500,
+          "meanChannelDelta": 0.0463,
+          "changedShare": 0.3132
+        },
+        "protected": {
+          "pixels": 196300,
+          "meanChannelDelta": 0.0131,
+          "changedShare": 0.0199
+        }
+      }
+    }
+  ]
+}

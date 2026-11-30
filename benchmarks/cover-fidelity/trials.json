@@ -37462,6 +37462,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Replace the continuous diagonal reflection on the lower plate with two hard-edged light planes and a short near-white edge highlight."
+    },
+    {
+      "candidate": "warden-lower-metal-contact-light-steel.png",
+      "sha256": "eb83e00fe13ab9328a7933386aa27ed2984b3cd42d6b9c58324e24364a2e5a07",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden lower metal contact light, steel",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The foreshortened sword arm and crossing blades create strong depth. A broad white wedge opens at lower right."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "Pink hair and navy cloth preserve the palette. The lower plate has a subdued lavender midtone and the gold runs orange."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "Thin, even contours and narrow eyes give the face a sharper look than the reference’s heavier ink and rounder eyes."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "The lower plate reads as one smooth bevel with a small corner highlight and an isolated cyan inset."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "An oversized cropped serif, black-and-red Japanese title, stacked credits, and a numbered roundel reproduce the reference’s hierarchy."
+        }
+      },
+      "quality": {
+        "score": 93,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Paint a hard-edged silver-blue facet into the lower plate and carry a broad, near-white reflection across it."
+    },
+    {
+      "candidate": "warden-lower-metal-contact-light-steel-and-gold.png",
+      "sha256": "c4cef6c430dd8f11100225e846d29ebbd0c0ba6a5d9f0b205fe58b8c35e1a233",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden lower metal contact light, steel-and-gold",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The hilt and foreground blade lead cleanly toward the face. Dark cloth and a white wedge dominate the lower silhouette."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The navy and pink balance is close. The plate remains muted blue-violet and its trim is warm amber."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "The eye openings are narrow and the jaw contour is fine and even. The reference uses rounder eyes and more variable ink weight."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The seam beneath the cyan inset gives the plate a distinct facet. Its blue-gray gradients and bevels remain very smooth."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The cropped display serif and left credit stack match the reference’s structure. The volume circle sits smaller and lower."
+        }
+      },
+      "quality": {
+        "score": 94,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Extend the plate’s near-white reflection from the upper left toward the seam, with a short broken brush edge where it meets the blue facet."
     }
   ],
   "crossChecks": [
@@ -57131,6 +57223,83 @@
         "type": 94
       },
       "note": "Vary the ink weight around the jaw and fringe, using heavier lines at overlaps and tapering them along the lit edges."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair.png",
+      "reference": "ref-19",
+      "group": "a",
+      "scores": {
+        "style": 80,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Open the lower eyelid arcs slightly and vary the ink weight along the upper lashes and jaw to bring the face closer to the reference."
+    },
+    {
+      "candidate": "warden-lower-metal-contact-light-steel.png",
+      "reference": "ref-19",
+      "group": "b",
+      "scores": {
+        "style": 75,
+        "quality": 89,
+        "type": 96
+      },
+      "note": "Break the hip plate reflection at a central facet and narrow the bright bevel along its shadowed edge."
+    },
+    {
+      "candidate": "warden-lower-metal-contact-light-steel-and-gold.png",
+      "reference": "ref-19",
+      "group": "b",
+      "scores": {
+        "style": 77,
+        "quality": 90,
+        "type": 96
+      },
+      "note": "Shape the hip plate reflection into a broader near-white patch that stops cleanly at the stepped seam."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair.png",
+      "reference": "ref-19",
+      "group": "b",
+      "scores": {
+        "style": 79,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Vary the ink weight along the fringe and upper eyelids, concentrating the heavier strokes at overlaps."
+    },
+    {
+      "candidate": "warden-lower-metal-contact-light-steel.png",
+      "reference": "ref-19",
+      "group": "c",
+      "scores": {
+        "style": 79,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Split the lower steel plate into a broad near-white reflection and a cool shadow plane with a tapered ink seam."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair.png",
+      "reference": "ref-19",
+      "group": "c",
+      "scores": {
+        "style": 82,
+        "quality": 91,
+        "type": 97
+      },
+      "note": "Replace the uniform diagonal texture across the lower plate with a cleaner white reflection broken by a few short strokes at its edges."
+    },
+    {
+      "candidate": "warden-lower-metal-contact-light-steel-and-gold.png",
+      "reference": "ref-19",
+      "group": "c",
+      "scores": {
+        "style": 80,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Widen the plate's pale reflection and feather its edge with a few irregular cool brush strokes across the two facets."
     }
   ]
 }

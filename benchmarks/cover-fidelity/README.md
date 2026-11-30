@@ -1145,6 +1145,12 @@ Both edits broke the broad plate into a pale front face, darker return and warm 
 
 In the sampled gold-and-paper window, the share of bright pixels rose from 48.45% to 59.64% with words and to 53.93% with the plan. The source measured 48.06%. Both renders stayed within 0.07% of the source ratio. The plan changed 2.30% of sampled pixels outside the planned armor window, compared with 0.86% for words alone. The ten-cover shortlist averages 81.4, with zero at 100. The ledger holds 814 renders and 1,587 blind rechecks. [Frame, paint and drift measurements](warden-overlapping-lower-facets-measurements.json)
 
+## Separating Steel Warden's armor materials with paint
+
+Both edits kept the selected armor outline and added a pale reflection and stepped blue shadow inside it. The second also repainted the narrow gold return. The combined edit scored 77, 77 and 80 for style and 94, 90 and 92 for finish. It beat steel alone, which scored 76, 75 and 79 for style. The selected cover scored 80, 79 and 82 in the same groups. Reviewers saw a clearer facet seam in the new paint, but the reflections and bevel looked too smooth and the steel stayed darker than the source. [Exact prompts and crop recipe](warden-lower-metal-contact-light-experiments.json) · [Blind comparisons](warden-lower-metal-contact-light-paired.json)
+
+Both stayed within 0.07% of the source aspect ratio. The combined edit changed 1.99% of sampled pixels outside the planned window, compared with 1.51% for steel alone. In the mixed gold-and-paper sample, the combined edit's bright share was 49.11%, compared with 47.85% in the source and 51.30% on the selected cover. The ten-cover shortlist averages 81.4, with zero at 100. The ledger holds 816 renders and 1,594 blind rechecks. [Frame, paint and drift measurements](warden-lower-metal-contact-light-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

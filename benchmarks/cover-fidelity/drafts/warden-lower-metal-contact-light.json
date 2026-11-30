@@ -1,0 +1,45 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Increase visible separation between the existing lower steel faces with short contrasting near-white and slate-blue reflections.",
+  "focal": "The sweeping sword stays brightest. The armor supports its depth with a compact pale reflection and a narrow contact edge.",
+  "decisions": {
+    "moment": "Hold the existing torso twist and reaching action.",
+    "values": "Deep slate-navy shadow with two separate muted steel-blue reflection shapes.",
+    "light": "One pale reflection immediately inside the red trim and a smaller slate half-tone on the opposite plane, both blended into blue-black only along their lower edges.",
+    "space": "Keep the overall armor footprint and right margin. The broad front face covers a shorter blue-gray return and a slim gold undercut.",
+    "color": "Slate navy, gray-periwinkle, a warm gray reflection and restrained violet-blue shadow.",
+    "material": "Separate warm gold from pale cool steel through short highlights and dark, tapered contact shadows.",
+    "finish": "Preserve the entire cover, original drawing and exact trim."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/warden-muted-hair-uniform-hair.png",
+      "use": "Edit only this complete generated cover. It defines every outer silhouette, clip and printed word."
+    },
+    {
+      "id": "metal",
+      "role": "finish",
+      "file": "../reference-inputs/warden-lower-metal-contact-light-board.png",
+      "use": "The crops show contrasting steel values and a warm metal undercut at a join. Use only those paint relationships inside the named changes. Keep existing shapes, objects and markings from the generated cover."
+    }
+  ],
+  "change": [
+    "Inside the existing lower steel plate beneath the foreground sword, restore two unlike painted values without moving a silhouette or adding a plate. On the broad front face, paint a compact broken near-white reflection under the sword toward the viewer-left half, flowing into a broad cool light silver plane. Across the small right-side return just past the existing inlay, use a quieter middle slate-blue face and darker narrow contact at the step where the plates meet. Keep the existing bevel and cyan inlay. Give the white reflection one crisp irregular edge facing the blade and a soft short fade into blue. Leave surrounding blue steel in midtone so the white does not expand across the whole plate. Reduce the long uniformly grainy strokes on the metal."
+  ],
+  "preserve": [
+    "Keep the exact full 477:824 cover, unchanged outer armor and cloak outline, existing step, cyan inset and original paper opening. Preserve the original adult character, hair, lines, costume, face and hands, both crossing swords and all blade paint, exact lettering, badge and imprint. Return the full cover."
+  ],
+  "exclude": [
+    "new seams outside the existing step",
+    "new armor silhouettes",
+    "continuous white glare",
+    "new lettering",
+    "border"
+  ]
+}
