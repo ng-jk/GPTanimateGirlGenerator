@@ -1091,6 +1091,12 @@ Both edits added warm light along the cheek and jaw of the crop-assisted face. T
 
 The combined edit returned at 954 × 1649, within 0.13% of the source aspect ratio. It changed 10.14% of sampled pixels outside the face window, compared with 1.29% for light alone. The combined edit enters the selection at its lowest score of 81. The ten-cover average moves from 81.8 to 81.5 because the outgoing cover's 84 came from an earlier review. Zero covers reach 100. The ledger holds 796 renders and 1,518 blind rechecks. [Frame, paint and drift measurements](epee-warm-rim-and-open-gaze-measurements.json) · [Updated selection](reviews.json)
 
+## Separating the rear hair locks on Épée
+
+Both edits split the broad lower-right hair fan into three angled locks. The second attached a transparent placement plate. The plate edit scored 81, 82 and 81 for style against the outgoing cover's 78, 75 and 78. Words alone scored 79, 83 and 79. Reviewers gave the plate edit 92–93 for finish and favored it in two of three comparisons against words alone. The diagonal gaps reveal the chain and create a stronger overlap. The wider imprint now crosses a white gap. Reviewers still saw too little muted cyan in the lower locks. [Exact prompts and placement recipe](epee-rear-hair-separation-experiments.json) · [Blind comparisons](epee-rear-hair-separation-paired.json)
+
+Both edits stayed within 0.13% of the source aspect ratio. Outside the lower hair window, 2.46% of sampled pixels changed with the plate and 2.14% with words alone. The plate edit enters at its lowest style score of 81. The ten-cover average is 81.5, with zero at 100. The ledger holds 798 renders and 1,525 blind rechecks. [Frame, paint and drift measurements](epee-rear-hair-separation-measurements.json) · [Updated selection](reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

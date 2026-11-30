@@ -36634,6 +36634,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Broaden and soften the orange jaw edge into pale yellow, then carry that light into the lock directly behind the cheek."
+    },
+    {
+      "candidate": "epee-rear-hair-separation-words.png",
+      "sha256": "2c4aa4d1ea4a3d8969f253b7512fafb9a745a88a70cad5019c84547e929c9a99",
+      "origin": "generated-retouch",
+      "variant": "Épée rear hair separation, words",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "Raised arm and vertical blade preserve the cover hierarchy, though the right-side hair sits higher under the elbow."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "Clean blue shadows and vivid magenta highlights are more saturated than the source’s muted lavender and teal."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The face reads clearly, with a sharper jaw and heavier upper lashes than the source."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "Parallel highlight streaks give the rear hair a glossy finish where the source has broken paint patches and fine strand lines."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The oversized black title, red volume badge, and lower-right imprint follow the source’s placement, though the imprint is wider."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 95,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Break the long rear-hair highlights into irregular lavender and teal patches with fine interior strand lines."
+    },
+    {
+      "candidate": "epee-rear-hair-separation-with-plate.png",
+      "sha256": "a3ae74af343328439875398f112eb31e03b9ac613953d15a249c3f398e37b006",
+      "origin": "generated-retouch",
+      "variant": "Épée rear hair separation, with-plate",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "The diagonal rear locks and white gaps reveal the chain and keep the layered silhouette close to the source."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The rear locks favor deep royal violet and leave out much of the source’s muted teal and warm rim light."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The eye and mouth shapes capture the source’s expression, though the lashes and chin contour are heavier."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "Tapered lock contours read clearly, but broad, evenly shaded planes simplify the source’s mottled brushwork."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "Black title type and stacked credits balance the red badge, though the wider imprint crosses a white gap."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Restore the rear hair’s muted teal and warm pink by breaking up the dark violet planes with irregular, tapered paint patches."
     }
   ],
   "crossChecks": [
@@ -55544,6 +55636,83 @@
         "type": 98
       },
       "note": "Repaint the chain links with fewer hard white reflections and broader blue-gray shadow shapes."
+    },
+    {
+      "candidate": "epee-warm-rim-and-open-gaze-rim-and-gaze.png",
+      "reference": "ref-03",
+      "group": "a",
+      "scores": {
+        "style": 78,
+        "quality": 90,
+        "type": 95
+      },
+      "note": "Draw two tapered interior seams through the rear-hair mass so its broad color strokes resolve into distinct overlapping locks."
+    },
+    {
+      "candidate": "epee-warm-rim-and-open-gaze-rim-and-gaze.png",
+      "reference": "ref-03",
+      "group": "b",
+      "scores": {
+        "style": 75,
+        "quality": 87,
+        "type": 98
+      },
+      "note": "Split the rear hair mass into distinct ink-edged locks and give each an angular highlight that follows its curve."
+    },
+    {
+      "candidate": "epee-rear-hair-separation-with-plate.png",
+      "reference": "ref-03",
+      "group": "b",
+      "scores": {
+        "style": 82,
+        "quality": 92,
+        "type": 98
+      },
+      "note": "Add muted cyan facets to the lower rear locks and small pale-yellow glints along their lit edges."
+    },
+    {
+      "candidate": "epee-rear-hair-separation-words.png",
+      "reference": "ref-03",
+      "group": "b",
+      "scores": {
+        "style": 83,
+        "quality": 93,
+        "type": 98
+      },
+      "note": "Open the eyes slightly and lighten the outer eyelid strokes to match the reference's rounder eye shapes."
+    },
+    {
+      "candidate": "epee-rear-hair-separation-words.png",
+      "reference": "ref-03",
+      "group": "c",
+      "scores": {
+        "style": 79,
+        "quality": 92,
+        "type": 98
+      },
+      "note": "Paint the rear locks with broader, broken mauve highlights and irregular cyan shadow patches."
+    },
+    {
+      "candidate": "epee-rear-hair-separation-with-plate.png",
+      "reference": "ref-03",
+      "group": "c",
+      "scores": {
+        "style": 81,
+        "quality": 93,
+        "type": 98
+      },
+      "note": "Break up the rear hair’s continuous highlight bands with uneven mauve paint patches and distinct cyan facets."
+    },
+    {
+      "candidate": "epee-warm-rim-and-open-gaze-rim-and-gaze.png",
+      "reference": "ref-03",
+      "group": "c",
+      "scores": {
+        "style": 78,
+        "quality": 89,
+        "type": 97
+      },
+      "note": "Reinstate two tapered ink contours through the rear hair and confine the cream rim light to the edges of the individual locks."
     }
   ]
 }

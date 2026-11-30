@@ -1,0 +1,535 @@
+{
+  "anchor": "epee-warm-rim-and-open-gaze-rim-and-gaze.png",
+  "references": [
+    "ref-03"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, a",
+    "independent blind visual reviewer, b",
+    "independent blind visual reviewer, c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "epee-rear-hair-separation-words.png",
+      "reviewed": 3,
+      "wins": 3,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 79,
+        "median": 79,
+        "maximum": 83
+      },
+      "pairedStyleDifference": {
+        "minimum": 1,
+        "median": 1,
+        "maximum": 8
+      },
+      "quality": {
+        "minimum": 91,
+        "median": 92,
+        "maximum": 93
+      },
+      "type": {
+        "minimum": 95,
+        "median": 98,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, a",
+          "anchorStyle": 78,
+          "style": 79,
+          "quality": 91,
+          "type": 95
+        },
+        {
+          "reviewer": "independent blind visual reviewer, b",
+          "anchorStyle": 75,
+          "style": 83,
+          "quality": 93,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, c",
+          "anchorStyle": 78,
+          "style": 79,
+          "quality": 92,
+          "type": 98
+        }
+      ]
+    },
+    {
+      "candidate": "epee-rear-hair-separation-with-plate.png",
+      "reviewed": 3,
+      "wins": 3,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 81,
+        "median": 81,
+        "maximum": 82
+      },
+      "pairedStyleDifference": {
+        "minimum": 3,
+        "median": 3,
+        "maximum": 7
+      },
+      "quality": {
+        "minimum": 92,
+        "median": 92,
+        "maximum": 93
+      },
+      "type": {
+        "minimum": 96,
+        "median": 98,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, a",
+          "anchorStyle": 78,
+          "style": 81,
+          "quality": 92,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, b",
+          "anchorStyle": 75,
+          "style": 82,
+          "quality": 92,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, c",
+          "anchorStyle": 78,
+          "style": 81,
+          "quality": 93,
+          "type": 98
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "a": [
+      {
+        "candidate": "epee-rear-hair-separation-words.png",
+        "sha256": "2c4aa4d1ea4a3d8969f253b7512fafb9a745a88a70cad5019c84547e929c9a99",
+        "origin": "generated-retouch",
+        "variant": "Épée rear hair separation, words",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Raised arm and vertical blade preserve the cover hierarchy, though the right-side hair sits higher under the elbow."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Clean blue shadows and vivid magenta highlights are more saturated than the source’s muted lavender and teal."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The face reads clearly, with a sharper jaw and heavier upper lashes than the source."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Parallel highlight streaks give the rear hair a glossy finish where the source has broken paint patches and fine strand lines."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized black title, red volume badge, and lower-right imprint follow the source’s placement, though the imprint is wider."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the long rear-hair highlights into irregular lavender and teal patches with fine interior strand lines."
+      },
+      {
+        "candidate": "epee-rear-hair-separation-with-plate.png",
+        "sha256": "a3ae74af343328439875398f112eb31e03b9ac613953d15a249c3f398e37b006",
+        "origin": "generated-retouch",
+        "variant": "Épée rear hair separation, with-plate",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The diagonal rear locks and white gaps reveal the chain and keep the layered silhouette close to the source."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The rear locks favor deep royal violet and leave out much of the source’s muted teal and warm rim light."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The eye and mouth shapes capture the source’s expression, though the lashes and chin contour are heavier."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Tapered lock contours read clearly, but broad, evenly shaded planes simplify the source’s mottled brushwork."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Black title type and stacked credits balance the red badge, though the wider imprint crosses a white gap."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Restore the rear hair’s muted teal and warm pink by breaking up the dark violet planes with irregular, tapered paint patches."
+      },
+      {
+        "candidate": "epee-warm-rim-and-open-gaze-rim-and-gaze.png",
+        "sha256": "a60e171e287606ab3db5fbab845d0d5aeb79d0fe9a3db39ce7f18fe893313229",
+        "origin": "generated-retouch",
+        "variant": "Épée cheek rim and gaze, rim-and-gaze",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The broad rear-hair mass fills the lower-right corner and reduces the white gaps visible between the source’s locks."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The pink-to-cyan transition and pale rim catch the source’s light direction, though the warm highlight is broader and the cyan more saturated."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The face and gripping hand are sharply defined, with heavier eye ink and a more angular chin than the source."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Broad blended strokes merge the rear locks and lose the thin inked boundaries visible in the source."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title, badge, credits, and imprint retain the source’s hierarchy, though the imprint spans a wider band."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Draw two tapered interior seams through the rear-hair mass so its broad color strokes resolve into distinct overlapping locks."
+      }
+    ],
+    "b": [
+      {
+        "candidate": "epee-warm-rim-and-open-gaze-rim-and-gaze.png",
+        "sha256": "a60e171e287606ab3db5fbab845d0d5aeb79d0fe9a3db39ce7f18fe893313229",
+        "origin": "generated-retouch",
+        "variant": "Épée cheek rim and gaze, rim-and-gaze",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The sword and raised arm establish the same hierarchy, but the broad rear hair mass closes the gaps between locks."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "Cobalt dominates the rear hair, while the reference breaks up its violet with cyan and warm yellow light."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The eyelids are heavier, the jaw is sharper, and the gripping hand is fuller."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Broad highlights blur across the rear hair, where the reference uses angular paint patches and fine strand edges."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized serif title, right-side credits, circular number, and bottom imprint follow the reference, with a wider imprint."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Split the rear hair mass into distinct ink-edged locks and give each an angular highlight that follows its curve."
+      },
+      {
+        "candidate": "epee-rear-hair-separation-with-plate.png",
+        "sha256": "a3ae74af343328439875398f112eb31e03b9ac613953d15a249c3f398e37b006",
+        "origin": "generated-retouch",
+        "variant": "Épée rear hair separation, with-plate",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "Tapered rear locks leave white openings and reveal the chain, keeping the depth and spacing close to the reference."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Lavender and magenta dominate the rear hair, with fewer cyan and pale yellow accents than the reference."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The eyelids are heavier, the jaw is sharper, and the gripping hand is fuller."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Fine strand marks and overlapping locks give the hair definition, though the highlight bands are more even and continuous."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title and volume badge hold the reference hierarchy, while the wider imprint crosses a white opening."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add muted cyan facets to the lower rear locks and small pale-yellow glints along their lit edges."
+      },
+      {
+        "candidate": "epee-rear-hair-separation-words.png",
+        "sha256": "2c4aa4d1ea4a3d8969f253b7512fafb9a745a88a70cad5019c84547e929c9a99",
+        "origin": "generated-retouch",
+        "variant": "Épée rear hair separation, words",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The rear locks separate clearly, though the high arch of the upper lock crowds the gap under the bent elbow."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The cool blue shadows and pink light are close, while the brightest rear sheen is more magenta than the reference."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The eyelids are heavier, the jaw is sharper, and the gripping hand is fuller."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Tapered streaks follow each lock, though the long gradients are smoother than the reference's angular paint patches."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title, credits, badge, and bottom imprint follow the reference hierarchy, with a wider imprint."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Open the eyes slightly and lighten the outer eyelid strokes to match the reference's rounder eye shapes."
+      }
+    ],
+    "c": [
+      {
+        "candidate": "epee-rear-hair-separation-words.png",
+        "sha256": "2c4aa4d1ea4a3d8969f253b7512fafb9a745a88a70cad5019c84547e929c9a99",
+        "origin": "generated-retouch",
+        "variant": "Épée rear hair separation, words",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The raised arm, vertical sword, and right-side credits echo the reference. The rear locks form broad horizontal waves."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The pink-to-indigo figure lighting is close. The rear locks are more saturated blue and violet."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The heavy, tapered upper lashes narrow the eyes. The glove and bent elbow retain a clear silhouette."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The rear hair uses long, fine highlight streaks where the reference has broader, irregular paint patches."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The cropped serif masthead, stacked credits, and volume disc read clearly. The footer spans more of the cover."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Paint the rear locks with broader, broken mauve highlights and irregular cyan shadow patches."
+      },
+      {
+        "candidate": "epee-rear-hair-separation-with-plate.png",
+        "sha256": "a3ae74af343328439875398f112eb31e03b9ac613953d15a249c3f398e37b006",
+        "origin": "generated-retouch",
+        "variant": "Épée rear hair separation, with-plate",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The diagonal rear locks and white cutouts recover the reference’s layered silhouette. The cutouts are wider."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The face and sleeve carry the reference’s pink light. The rear locks read as deep violet with little cyan or muted mauve."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The angular fringe and inked hand are close. The eyes are narrower and more heavily lined."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The rear locks have clean overlapping contours. Their interiors are smoother and more regularly banded."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The masthead, Japanese credits, and volume stamp share the reference hierarchy. The footer crosses a white cutout."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break up the rear hair’s continuous highlight bands with uneven mauve paint patches and distinct cyan facets."
+      },
+      {
+        "candidate": "epee-warm-rim-and-open-gaze-rim-and-gaze.png",
+        "sha256": "a60e171e287606ab3db5fbab845d0d5aeb79d0fe9a3db39ce7f18fe893313229",
+        "origin": "generated-retouch",
+        "variant": "Épée cheek rim and gaze, rim-and-gaze",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The upper cover follows the reference hierarchy. The broad lower-right hair mass closes the white gaps between locks."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The rear hair brings back cyan and a warm rim light. The cream highlight spreads across much more of the hair."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The pointed fringe and foreshortened grip are clearly drawn. The heavy upper lashes flatten the eye openings."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Soft blue paint merges the rear locks into one surface, obscuring the reference’s inked overlaps and discrete highlights."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized serif lettering and compact volume disc register immediately. The imprint is wider across the bottom."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Reinstate two tapered ink contours through the rear hair and confine the cream rim light to the edges of the individual locks."
+      }
+    ]
+  }
+}

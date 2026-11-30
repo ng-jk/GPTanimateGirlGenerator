@@ -1,0 +1,217 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Break the broad rear hair sweep in the lower-right quadrant into three clear overlapping locks.",
+  "focal": "Keep the eyes, raised sword and front waist lock first. The quieter rear hair frames them.",
+  "decisions": {
+    "moment": "A confident, watchful look with two tapered eyelids and a small asymmetrical smile.",
+    "values": "Preserve the white field and comparable shape hierarchy.",
+    "light": "Waxing and waning light along a single cyan blade reflection with indigo at the bevel.",
+    "space": "Three swept rear locks behind the blade and glove, with one narrow white gap near the right trim and a tight overlap near the waist.",
+    "color": "Tiny pale warm lemon accents over the existing rose face, with violet hair in shadow.",
+    "material": "Blue steel with distinct faces, cool rounded chain with clear inner rims, and ochre-gold fittings with short irregular pale highlights.",
+    "finish": "Weighted plum-black upper eyelids, fine lower ink, compact angular jaw and restrained rose shadows."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/epee-warm-rim-and-open-gaze-rim-and-gaze.png",
+      "use": "This is the complete generated cover to edit. Match exact placement and paint outside the lower-right rear hair."
+    },
+    {
+      "id": "locks",
+      "role": "layout",
+      "file": "../reference-inputs/epee-rear-hair-separation-plate.png",
+      "use": "The aligned transparent diagram shows only the outer footprints and relative depth of three hair locks. Paint the final shapes as hair using the generated target, with its existing white ground and chain showing in the small gap. Keep the print above all shapes."
+    }
+  ],
+  "layout": [
+    {
+      "id": "upper-rear-lock",
+      "kind": "object",
+      "box": [
+        0.715,
+        0.712,
+        0.285,
+        0.147
+      ],
+      "z": 2,
+      "description": "Muted violet upper lock flares diagonally below the far elbow, splitting away from the lower fan along the outer right edge.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#835B9B",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.23,
+            0.29
+          ],
+          [
+            0.6,
+            0.55
+          ],
+          [
+            1,
+            0.61
+          ],
+          [
+            1,
+            0.95
+          ],
+          [
+            0.72,
+            0.88
+          ],
+          [
+            0.44,
+            0.69
+          ],
+          [
+            0.17,
+            0.41
+          ],
+          [
+            0,
+            0.16
+          ]
+        ]
+      }
+    },
+    {
+      "id": "middle-rear-lock",
+      "kind": "object",
+      "box": [
+        0.707,
+        0.746,
+        0.293,
+        0.201
+      ],
+      "z": 1,
+      "description": "A separate indigo-violet ribbon of hair descends on a steeper angle and crosses the right trim farther down.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#51558D",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.24,
+            0.17
+          ],
+          [
+            0.52,
+            0.38
+          ],
+          [
+            0.75,
+            0.55
+          ],
+          [
+            1,
+            0.7
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.77,
+            0.86
+          ],
+          [
+            0.5,
+            0.67
+          ],
+          [
+            0.23,
+            0.41
+          ],
+          [
+            0,
+            0.2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lower-rear-lock",
+      "kind": "object",
+      "box": [
+        0.708,
+        0.802,
+        0.244,
+        0.198
+      ],
+      "z": 0,
+      "description": "A quieter blue-violet lock falls behind the first two toward the lower edge to support the imprint.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#445D8C",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.19,
+            0.17
+          ],
+          [
+            0.4,
+            0.36
+          ],
+          [
+            0.66,
+            0.62
+          ],
+          [
+            0.86,
+            0.84
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.42,
+            1
+          ],
+          [
+            0.28,
+            0.78
+          ],
+          [
+            0.14,
+            0.57
+          ],
+          [
+            0.03,
+            0.32
+          ]
+        ]
+      }
+    }
+  ],
+  "change": [
+    "Redraw only the large blue-violet rear hair fan to the right of the standing blade and below the far glove. Starting from its existing root behind the waist, separate the fan into three broad, angular tapering locks. One rises slightly under the elbow and flares toward the upper part of the right trim. A longer middle lock turns diagonally downward and meets the trim farther down. The quiet lower lock drops behind both and leaves through the bottom. Expose a short narrow triangular slice of white page between the upper and middle locks near the right edge. If the existing rear chain crosses that gap, let it remain behind the hair.",
+    "Retain the original violet-blue gradient and general hair direction. Use a muted rose-lilac upper light plane and deeper indigo-blue undersides. Break the longest reflection on each lock into two opaque streaks following its sweep, with an occasional tapered interior strand. Keep enough layered hair behind the lower-right publisher mark to hold the same contrast and scale."
+  ],
+  "preserve": [
+    "Keep the exact full 477:824 cover trim, face and warm cheek light, all hair around the face and across the waist, pose, both grips, continuous cyan blade reflection, gold hardware, knee, chain routes and exact lettering, volume badge and imprint. Only edit the rear hair right of the blade below the far elbow. Return one complete cover."
+  ],
+  "exclude": [
+    "new objects or typography",
+    "neon blue hair glow",
+    "white outlines around every lock",
+    "border"
+  ]
+}
