@@ -1,0 +1,26 @@
+{
+  "mode": "edit",
+  "canvas": { "width": 954, "height": 1648 },
+  "brief": "Paint two short turns of light around the near elbow and preserve the wide pale sleeve stripe.",
+  "focal": "The original raised profile leads into a teal sleeve with two clearly painted folds.",
+  "decisions": {
+    "moment": "Keep the exact backward glance and arm gesture.",
+    "values": "Keep deep teal as the large mass and small separated blue-gray reflections at the folds.",
+    "light": "A near-white stripe briefly breaks into slate-blue as it crosses the elbow fold.",
+    "space": "Work inside the near striped sleeve, about halfway from shoulder to cuff.",
+    "color": "Existing petrol teal, cool slate, ivory blue and quiet indigo.",
+    "material": "Firm painted edges at two cloth turns and a softer midtone beyond.",
+    "finish": "Preserve the full editorial cover, warm taupe hair and existing hip paint."
+  },
+  "references": [
+    { "id": "target", "role": "target", "file": "../reference-inputs/profile-muted-hip-markup-overlay.png", "use": "Use this entire generated cover as the edit target. Preserve the head, hair, hip, gloves, book, print and pose. Work only at the elbow within its existing stripe and dark teal sleeve." },
+    { "id": "elbow-paint", "role": "finish", "file": "../reference-inputs/profile-elbow-light-breaks-finish.png", "use": "Read the short offset changes of light within the pale stripe and the subdued adjacent teal fold. Apply those material properties within the contours of Image 1." }
+  ],
+  "change": [
+    "At the near elbow in the long pale stripe, paint two short offset reflection breaks where the existing sleeve turns. Keep the same stripe width and silhouette above and below the elbow. One small blue-white face comes to a firm angled edge, followed by a narrow muted slate-blue return. A second lower break softly fades into the existing pale blue. Put just one quiet blue-green reflected plane beside the elbow crease in the dark teal fabric. Leave broad calm cloth between the reflections. Keep the exact existing cuff, glove, shoulder, arm outline, hair, face, hip and print. Preserve the same hues and material beyond the elbow."
+  ],
+  "preserve": [
+    "Return the whole 477:824 printed cover with all wording, portrait pose and look, hair, costume, cuffs, two gloves, book and exact full-bleed trim."
+  ],
+  "exclude": ["new seams across the stripe", "streaks through the whole sleeve", "hard gloss on every face", "new lettering or borders"]
+}

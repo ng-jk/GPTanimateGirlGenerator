@@ -1441,6 +1441,16 @@ All four variants were within 0.13% of the source aspect ratio. Neither cover’
 
 The two first-round pairs each happened to place their new render first in all three review folders. Future panels can generate every folder in one call with `blind --packs 3`, which rotates candidate positions across reviewers. The scores above are from the original blind folders.
 
+## Rechecking earlier Épée and Profile covers with rotated review positions
+
+For each cover, the archive search kept generated artwork with at least three recorded ratings against the same source and at least 90 for finish and cover type in each rating. It ranked eligible candidates by median style, then by minimum style, minimum finish and rating count. The two highest-ranked alternatives joined the selected cover in three matched reviews. Each candidate appeared exactly once in each of the three letter positions.
+
+The selected Épée artwork scored 91, 92 and 90 in the archive comparison. The two alternatives scored 88, 85 and 90, and 83, 86 and 86. Reviewers consistently liked the selected cover’s pointed forelock and crown colors, and wanted stronger boundaries in the steel reflection. Two follow-up edits added a compact cyan facet. Both returned 988 × 1591, a 7.34% wider aspect ratio than the 954 × 1649 target. The crop-assisted version scored 89, 87 and 88 for style and 90 for finish in every review. The words-only version scored 86, 87 and 85 for style. Reviewers thought the longer variations on the existing blade described steel more convincingly. The widened frames were excluded from aligned pixel-drift comparisons.
+
+The earlier Profile hip correction scored 86, 92 and 90 in its archive recheck, against 86, 91 and 89 for the selected cover. It received 89 for finish in one review. A new elbow edit based on that variant scored 89, 87 and 86 for style and 85, 89 and 87 for finish. It made the sleeve highlight more continuous and altered 5.38% of sampled pixels outside the planned elbow box. All three reviewers preferred the selected sleeve treatment.
+
+The ten-cover selection remains at 83.4 for recorded style, with zero at 100. The ledger contains 912 renders and 2,158 blind rechecks. [Archive ranking criteria, exact prompts, and matched reviews](epee-profile-archive-and-local-finish-study.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
