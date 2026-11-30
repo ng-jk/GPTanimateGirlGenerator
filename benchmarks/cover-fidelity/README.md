@@ -1515,6 +1515,16 @@ In the matched hair crop, near-white coverage was 28.50% on the selected cover, 
 
 The ten-cover shortlist averages 83.6 for style, with zero at 100. The ledger contains 932 renders and 2,260 blind rechecks. [Drafts, crop recipes, blind reviews and measurements](profile-grouped-locks-and-shadow-edges-study.json)
 
+## Warming Profile Runner's lower locks and testing one lifted curl
+
+Both GPT Image edits started from the crop-guided connected sweep. One warmed the lower hair while keeping its existing shapes. The other lifted a small curl near the badge. Four fresh blind reviewers saw the shortlisted cover, the common input and both new edits, with every candidate shown once in each letter position.
+
+The warm repaint won all four style comparisons against both the selection and its input. Its style scores were 84, 85, 82 and 85, its finish scores were 94, 91, 92 and 93, and its manga-cover recognition scores were 96, 96, 95 and 96. Reviewers preferred the warmer beige and ochre while noting repeated gloss and soft inner contours. The separate lifted curl scored 81, 83, 81 and 85 for style. It tied the warm repaint in one review and scored lower in the other three.
+
+The warm edit returned the exact 954 × 1648 draft dimensions and changed 1.08% of sampled pixels outside the planned hair window. The lifted-curl edit changed 1.39%. The warm edit shifted mean blue-minus-red in the lock-and-badge crop from −0.025 to −0.064, against −0.032 in the reference. The metric describes the whole crop and the visual reviewers preferred the warmer hair even though its crop average went farther redward.
+
+Profile Runner enters the shortlist at its lowest matched style score of 82, up from 81. The ten-cover shortlist averages 83.7, with zero at 100. The ledger contains 934 renders and 2,274 blind rechecks. [Exact prompts, protected detail measurements and rotated reviews](profile-warm-underlocks-and-curl-study.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

@@ -42952,6 +42952,100 @@
       "nextCorrection": "Replace the broad inset with staggered crescent shadows following the curls.",
       "origin": "generated-retouch",
       "variant": "Profile Runner local lower-lock shadow edges from the guided hair"
+    },
+    {
+      "candidate": "profile-single-underside-curl.png",
+      "sha256": "3e23906c50b81b6f17cdd3a8aa22bfffb87a018b6905c2b3ede0bddbb4ff8b2e",
+      "references": [
+        "ref-15"
+      ],
+      "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+      "reviewer": "independent blind visual reviewer, Profile Runner lower locks 1",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "Broad sweep and hooked ends approach the source layout."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "Dark pink-brown shades cool the lower interior."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "Hooked tips hold while nested arcs repeat."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "Soft concentric shading gives little sharp turnover."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "Main title, badge and credits preserve the hierarchy."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
+      },
+      "type": {
+        "score": 95,
+        "evidence": "Blind recognition as a printed manga cover."
+      },
+      "nextCorrection": "Replace the lower swirls with three ochre-taupe surfaces and selective ink.",
+      "origin": "generated-retouch",
+      "variant": "Profile Runner single lifted curl above the volume badge"
+    },
+    {
+      "candidate": "profile-wheat-ochre-underlocks.png",
+      "sha256": "82701774557af870a6091fc34dfcc7a5c46be6724d73ede215b98debbedce8e2",
+      "references": [
+        "ref-15"
+      ],
+      "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+      "reviewer": "independent blind visual reviewer, Profile Runner lower locks 1",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "Grouped wind-swept hair retains the mass beside the title and badge."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Golden beige under the crest is the closest palette match."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "Inky hooks and the linked lower sweep resemble the source."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "The crest sheen remains long and the lower fold edges soft."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "Black serif, title, badge and imprint preserve the print structure."
+        }
+      },
+      "quality": {
+        "score": 94,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind recognition as a printed manga cover."
+      },
+      "nextCorrection": "Break the top sheen into short angular cream shapes.",
+      "origin": "generated-retouch",
+      "variant": "Profile Runner lower hair recolored warm wheat and stone ochre while holding the lock shapes"
     }
   ],
   "crossChecks": [
@@ -70024,6 +70118,160 @@
         "type": 91
       },
       "note": "Merge repeated arcs into two larger warm planes and taper one contour along the lowest curl."
+    },
+    {
+      "candidate": "profile-fold-pass-combined.png",
+      "reference": "ref-15",
+      "group": "profile-lower-hair-1",
+      "scores": {
+        "style": 77,
+        "quality": 93,
+        "type": 94
+      },
+      "note": "Connect the lower locks into one broad outlined group with narrower gaps."
+    },
+    {
+      "candidate": "profile-coherent-wind-swept-locks-board.png",
+      "reference": "ref-15",
+      "group": "profile-lower-hair-1",
+      "scores": {
+        "style": 81,
+        "quality": 92,
+        "type": 95
+      },
+      "note": "Add ash-blonde midtones and firm shadow edges to two overlaps."
+    },
+    {
+      "candidate": "profile-single-underside-curl.png",
+      "reference": "ref-15",
+      "group": "profile-lower-hair-2",
+      "scores": {
+        "style": 83,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Warm the broad trough above the badge and concentrate lavender in narrower accents."
+    },
+    {
+      "candidate": "profile-wheat-ochre-underlocks.png",
+      "reference": "ref-15",
+      "group": "profile-lower-hair-2",
+      "scores": {
+        "style": 85,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Add one narrow curved seam above the badge and flatten neighboring color bands."
+    },
+    {
+      "candidate": "profile-coherent-wind-swept-locks-board.png",
+      "reference": "ref-15",
+      "group": "profile-lower-hair-2",
+      "scores": {
+        "style": 83,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Sharpen the lower-left curl into a tapered hook with one short internal ink line."
+    },
+    {
+      "candidate": "profile-fold-pass-combined.png",
+      "reference": "ref-15",
+      "group": "profile-lower-hair-2",
+      "scores": {
+        "style": 80,
+        "quality": 89,
+        "type": 96
+      },
+      "note": "Join two central lower loops, preserving gaps only near their tips."
+    },
+    {
+      "candidate": "profile-wheat-ochre-underlocks.png",
+      "reference": "ref-15",
+      "group": "profile-lower-hair-3",
+      "scores": {
+        "style": 82,
+        "quality": 92,
+        "type": 95
+      },
+      "note": "Use two irregular overlap seams and shorten adjacent gloss."
+    },
+    {
+      "candidate": "profile-coherent-wind-swept-locks-board.png",
+      "reference": "ref-15",
+      "group": "profile-lower-hair-3",
+      "scores": {
+        "style": 81,
+        "quality": 91,
+        "type": 95
+      },
+      "note": "Lift the outer underside towards beige-taupe, keeping cool creases."
+    },
+    {
+      "candidate": "profile-fold-pass-combined.png",
+      "reference": "ref-15",
+      "group": "profile-lower-hair-3",
+      "scores": {
+        "style": 81,
+        "quality": 90,
+        "type": 94
+      },
+      "note": "Fill the two widest channels and leave one slit near a hooked tip."
+    },
+    {
+      "candidate": "profile-single-underside-curl.png",
+      "reference": "ref-15",
+      "group": "profile-lower-hair-3",
+      "scores": {
+        "style": 81,
+        "quality": 91,
+        "type": 95
+      },
+      "note": "Reshape the lower-left edge into one upturned hook with a narrow tapered opening."
+    },
+    {
+      "candidate": "profile-coherent-wind-swept-locks-board.png",
+      "reference": "ref-15",
+      "group": "profile-lower-hair-4",
+      "scores": {
+        "style": 83,
+        "quality": 92,
+        "type": 95
+      },
+      "note": "Add two tapered nested ink arcs to the curl beside the badge."
+    },
+    {
+      "candidate": "profile-fold-pass-combined.png",
+      "reference": "ref-15",
+      "group": "profile-lower-hair-4",
+      "scores": {
+        "style": 80,
+        "quality": 91,
+        "type": 94
+      },
+      "note": "Join two lower locks while retaining a single narrow slit."
+    },
+    {
+      "candidate": "profile-single-underside-curl.png",
+      "reference": "ref-15",
+      "group": "profile-lower-hair-4",
+      "scores": {
+        "style": 85,
+        "quality": 93,
+        "type": 96
+      },
+      "note": "Sharpen a small lower highlight into flatter beige-gray steps."
+    },
+    {
+      "candidate": "profile-wheat-ochre-underlocks.png",
+      "reference": "ref-15",
+      "group": "profile-lower-hair-4",
+      "scores": {
+        "style": 85,
+        "quality": 93,
+        "type": 96
+      },
+      "note": "Replace one broad lower gold band with a thin irregular contour and muted beige fill."
     }
   ]
 }
