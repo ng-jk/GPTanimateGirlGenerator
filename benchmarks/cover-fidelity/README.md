@@ -1037,6 +1037,12 @@ Both edits started from the same forearm and palm repaint and used the same chai
 
 Both edits held the 954 × 1648 canvas. The crop-assisted edit changed 0.91% of sampled pixels outside the planned windows, compared with 1.28% for words alone. The two edits subdued the chrome reflections. All three sampled regions remained darker on average than the reference. The ten-cover shortlist stays at 82.1, with zero at 100. The ledger holds 778 renders and 1,434 blind rechecks. [Frame, paint and drift measurements](action-chain-cool-steel-measurements.json)
 
+## Lightening Action's steel and thinning the links beside the credits
+
+Both edits used the same chain crops and asked for pale silver faces with dark inner contours. The second also asked for narrower links near the credits. The paint-only edit scored 80, 82, 76 and 76 for style. The narrower edit scored 78, 81, 80 and 77. Both beat the shortlist cover in its two groups and the darker steel edit in its two groups. Finish scores ranged from 89 to 90 for paint alone and 88 to 90 for the narrower edit. Both covers fell short of the finish minimum in at least one review. [Exact prompts and crop recipe](action-chain-silver-rim-experiments.json) · [Four blind comparisons](action-chain-silver-rim-paired.json)
+
+Both edits held the 954 × 1648 canvas. The narrower edit changed 0.72% of sampled pixels outside the planned windows, compared with 1.34% for paint alone. Reviewers saw clearer silver edges and more white in the slimmer loops. The large diagonal still crossed the credit area, where the reference turns down the left edge before looping below the credits. The shortlist stays at 82.1, with zero at 100. The ledger holds 780 renders and 1,444 blind rechecks. [Frame, paint and drift measurements](action-chain-silver-rim-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

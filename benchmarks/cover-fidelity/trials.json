@@ -35806,6 +35806,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Repaint the chain links with pale gray-blue faces, thin teal inner shadows, and narrow edge reflections."
+    },
+    {
+      "candidate": "action-chain-silver-rim-silver-and-slim.png",
+      "sha256": "a15e5cfd630e0ca67cbc7c2d0fe47345cbb6569939ee2e633f947a13b743b2c9",
+      "origin": "generated-retouch",
+      "variant": "Action pale steel chain, silver-and-slim",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, archive a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The face overlaps the oversized masthead and the outstretched arm drives the silhouette left. The larger skirt and heavier diagonal chains fill more of the lower white field."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Navy, magenta hair tips and rose skin shadows echo the reference. Brighter cyan on the jacket and smoother arm shading shift the light balance."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "Jagged hair marks and strong upper lashes carry the manga drawing style. The broad mouth, rounded chin and extended forearm give the figure a different construction."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The chains have muted steel-blue color, but their thick oval sections and diffuse highlights miss the reference's slimmer, flatter links with a dark teal inner rim."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The oversized serif, black-and-red Japanese line, circular number and footer establish the same hierarchy. The Latin masthead is more fully contained within the trim and has visible gray modulation."
+        }
+      },
+      "quality": {
+        "score": 88,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Narrow the chain cross-sections and paint a slim pale edge beside a continuous dark teal inner rim."
+    },
+    {
+      "candidate": "action-chain-silver-rim-silver.png",
+      "sha256": "4c865e2dfdbee1eadfab238df9f06d6d322a8e19abcb526b1de58b284318e308",
+      "origin": "generated-retouch",
+      "variant": "Action pale steel chain, silver",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, archive a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The face, masthead and upper-right volume circle produce clear hierarchy. The low sweeping skirt and large diagonally strung links take up more of the lower field."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The dark blue, violet and warm pink palette stays close. The jacket's electric cyan and the forearm's long blended sheen are stronger than in the reference."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The segmented hair and crisp eye contours read clearly. The wide open smile and large, nearly horizontal forearm depart from the reference's compact face and more angled foreshortening."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "Controlled pale bands and deeper teal undersides make the steel readable. The links remain rounder and more evenly polished than the reference's flattened, slightly irregular shapes."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The black-and-red title line, huge serif and imprint are placed coherently. The softer black in the Latin letters and their inset edge treatment differ from the reference."
+        }
+      },
+      "quality": {
+        "score": 89,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Tighten the mouth opening and redraw the smile with a thinner light tooth band and a smaller, more sharply inked lower shape."
     }
   ],
   "crossChecks": [
@@ -53792,6 +53884,116 @@
         "type": 96
       },
       "note": "Widen the pale blue-gray face of each chain link and confine the teal to the inner bevel and underside."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "archive-a",
+      "scores": {
+        "style": 71,
+        "quality": 83,
+        "type": 96
+      },
+      "note": "Repaint each chain link with a continuous subdued silver-gray highlight and a narrow dark teal inner edge, removing the scattered white reflections."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "archive-b",
+      "scores": {
+        "style": 75,
+        "quality": 87,
+        "type": 96
+      },
+      "note": "Repaint the chain links with a continuous pale steel band and a narrow dark teal inner rim."
+    },
+    {
+      "candidate": "action-chain-silver-rim-silver-and-slim.png",
+      "reference": "ref-08",
+      "group": "archive-b",
+      "scores": {
+        "style": 81,
+        "quality": 89,
+        "type": 96
+      },
+      "note": "Define a narrower dark inner rim on the chain links, especially along the run crossing the credits."
+    },
+    {
+      "candidate": "action-chain-silver-rim-silver.png",
+      "reference": "ref-08",
+      "group": "archive-b",
+      "scores": {
+        "style": 82,
+        "quality": 90,
+        "type": 96
+      },
+      "note": "Turn the chain beside the creator credits into a near-vertical run along the left edge before it curves behind the waist."
+    },
+    {
+      "candidate": "action-chain-silver-rim-silver.png",
+      "reference": "ref-08",
+      "group": "target-a",
+      "scores": {
+        "style": 76,
+        "quality": 89,
+        "type": 97
+      },
+      "note": "Slim the links around the credits and paint a narrow silver rim beside a thin dark inner contour."
+    },
+    {
+      "candidate": "action-chain-cool-steel-with-board.png",
+      "reference": "ref-08",
+      "group": "target-a",
+      "scores": {
+        "style": 72,
+        "quality": 87,
+        "type": 97
+      },
+      "note": "Lift the chain’s blue-green midtones to pale silver and confine the dark shade to the inner edge and interlocking contact points."
+    },
+    {
+      "candidate": "action-chain-silver-rim-silver-and-slim.png",
+      "reference": "ref-08",
+      "group": "target-a",
+      "scores": {
+        "style": 80,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Redraw the open smile with a smaller silhouette and a finer mouth contour to bring the face closer to the reference’s ink treatment."
+    },
+    {
+      "candidate": "action-chain-cool-steel-with-board.png",
+      "reference": "ref-08",
+      "group": "target-b",
+      "scores": {
+        "style": 73,
+        "quality": 88,
+        "type": 97
+      },
+      "note": "Repaint the chain links with slimmer cross-sections, a narrow pale silver edge and a distinct dark inner rim."
+    },
+    {
+      "candidate": "action-chain-silver-rim-silver.png",
+      "reference": "ref-08",
+      "group": "target-b",
+      "scores": {
+        "style": 76,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Round off the jaw beneath the mouth and use a finer contour through the transition into the chin."
+    },
+    {
+      "candidate": "action-chain-silver-rim-silver-and-slim.png",
+      "reference": "ref-08",
+      "group": "target-b",
+      "scores": {
+        "style": 77,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Round and subtly shorten the angular chin beneath the smile, using a finer peach-toned contour at the cheek-to-jaw transition."
     }
   ]
 }
