@@ -1,0 +1,564 @@
+{
+  "anchor": "action-fold-pass-serial.png",
+  "references": [
+    "ref-08"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, action hair a",
+    "independent blind visual reviewer, action hair b",
+    "independent blind visual reviewer, action hair c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reviewed": 2,
+      "wins": 2,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 80,
+        "median": 83.5,
+        "maximum": 87
+      },
+      "pairedStyleDifference": {
+        "minimum": 7,
+        "median": 7,
+        "maximum": 7
+      },
+      "quality": {
+        "minimum": 92,
+        "median": 92.5,
+        "maximum": 93
+      },
+      "type": {
+        "minimum": 96,
+        "median": 96.5,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, action hair a",
+          "anchorStyle": 80,
+          "style": 87,
+          "quality": 93,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, action hair c",
+          "anchorStyle": 73,
+          "style": 80,
+          "quality": 92,
+          "type": 96
+        }
+      ]
+    },
+    {
+      "candidate": "action-hair-grouping-sampled.png",
+      "reviewed": 2,
+      "wins": 1,
+      "ties": 1,
+      "losses": 0,
+      "style": {
+        "minimum": 81,
+        "median": 81.5,
+        "maximum": 82
+      },
+      "pairedStyleDifference": {
+        "minimum": 0,
+        "median": 0.5,
+        "maximum": 1
+      },
+      "quality": {
+        "minimum": 91,
+        "median": 91.5,
+        "maximum": 92
+      },
+      "type": {
+        "minimum": 96,
+        "median": 96.5,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, action hair a",
+          "anchorStyle": 80,
+          "style": 81,
+          "quality": 92,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, action hair b",
+          "anchorStyle": 82,
+          "style": 82,
+          "quality": 91,
+          "type": 96
+        }
+      ]
+    },
+    {
+      "candidate": "action-hair-grouping-words.png",
+      "reviewed": 2,
+      "wins": 1,
+      "ties": 0,
+      "losses": 1,
+      "style": {
+        "minimum": 75,
+        "median": 77.5,
+        "maximum": 80
+      },
+      "pairedStyleDifference": {
+        "minimum": -2,
+        "median": 0,
+        "maximum": 2
+      },
+      "quality": {
+        "minimum": 91,
+        "median": 91.5,
+        "maximum": 92
+      },
+      "type": {
+        "minimum": 96,
+        "median": 96,
+        "maximum": 96
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, action hair b",
+          "anchorStyle": 82,
+          "style": 80,
+          "quality": 92,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, action hair c",
+          "anchorStyle": 73,
+          "style": 75,
+          "quality": 91,
+          "type": 96
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "action-hair-a": [
+      {
+        "candidate": "action-fold-pass-serial.png",
+        "sha256": "7e73321a789925c9b969ea171876bfbe54d120f48bdfcd6faa22c8a9a6a72642",
+        "origin": "generated-retouch",
+        "variant": "fold pass order, serial",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action hair a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The title overlap and leftward arm echo the source, while the skirt sweeps farther left."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The navy-to-pink palette matches, but electric blue and violet make the hair brighter."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "Fine flyaways break up the broad, pointed locks that define the source silhouette."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Broken highlights recall the source brushwork, but bright streaks cover too many strands."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif title, red subtitle accent, and ringed volume badge establish the same reading order."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the full cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Merge the fine flyaways into fewer pointed locks and confine the broken highlights to short patches."
+      },
+      {
+        "candidate": "action-hair-grouping-full.png",
+        "sha256": "e3f5e3de356a2b62692ddb4ac63a80311632f1c898248978f2d6c976a1951f73",
+        "origin": "generated-retouch",
+        "variant": "hair grouping, full",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action hair a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The head overlaps the masthead at a similar scale, while the chains run more diagonally behind the credits."
+          },
+          "values": {
+            "score": 18,
+            "evidence": "Muted blue-violet highlights and pink ends closely follow the source hair palette."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "Broad tapered locks and a few loose strands capture the source silhouette, though the contours are cleaner."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Jagged highlight patches echo the source, while the skirt and skin retain broader gradients."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The serif masthead, red Japanese accent, stacked credits, and round badge preserve the source hierarchy."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the full cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the broad crown highlight into smaller, irregular lavender patches with dark gaps between them."
+      },
+      {
+        "candidate": "action-hair-grouping-sampled.png",
+        "sha256": "b4a56484fa0bc0f4c366159cd0de4b4642c7788d60f40ca3f0e86858d67a8ae5",
+        "origin": "generated-retouch",
+        "variant": "hair grouping, sampled",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action hair a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The white field, masthead overlap, and reaching arm echo the source, while the skirt occupies more of the lower left."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The navy and pink family holds, but the periwinkle highlight ribbons read lighter and more uniform."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Large tapered locks match the source scale, but their repeated curves make the outline more regular."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Long polished reflection bands replace the short, irregular strokes visible in the source hair."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The large serif wordmark and ringed red volume badge remain easy to read above the stacked credits."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the full cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace each long periwinkle band with a few uneven, strand-aligned marks and leave dark gaps between them."
+      }
+    ],
+    "action-hair-b": [
+      {
+        "candidate": "action-hair-grouping-sampled.png",
+        "sha256": "b4a56484fa0bc0f4c366159cd0de4b4642c7788d60f40ca3f0e86858d67a8ae5",
+        "origin": "generated-retouch",
+        "variant": "hair grouping, sampled",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action hair b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The sweeping arm and tilted head echo the source, with the skirt filling more of the bottom."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Navy, magenta, and red carry over, while the skirt reads darker and less teal."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Broad, curved locks replace the source’s shorter, angular tufts."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The hair has wide lavender shine bands, with fewer broken strokes and hatch marks."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif title, ringed volume badge, and stacked credits follow the source hierarchy."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the full cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the broad lavender hair highlights into staggered, jagged patches with short dark hatching."
+      },
+      {
+        "candidate": "action-fold-pass-serial.png",
+        "sha256": "7e73321a789925c9b969ea171876bfbe54d120f48bdfcd6faa22c8a9a6a72642",
+        "origin": "generated-retouch",
+        "variant": "fold pass order, serial",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action hair b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The upper-right face and leftward reach match the source’s diagonal, with less white space around the lower figure."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Electric violet highlights and hot magenta tips push the hair brighter than the source."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Fine flyaways multiply around the crown and left edge, where the source uses larger pointed shapes."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Broken highlight strokes echo the source’s rough paint edges, with denser striations across each lock."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The title, red badge, and two credit blocks keep the same reading order as the source."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the full cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Merge the peripheral flyaways into a few large angular locks and concentrate the broken highlights inside them."
+      },
+      {
+        "candidate": "action-hair-grouping-words.png",
+        "sha256": "650b84c059fc831a6a47a499edaf25908f7c2390100d7fc0c6cdb38183c632ec",
+        "origin": "generated-retouch",
+        "variant": "hair grouping, words",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action hair b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The tilted head, outstretched arm, and left-side credits echo the source, while the flared skirt takes up more of the lower cover."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The navy and pink palette is close, with a brighter gold crown rim and deeper blue skirt shadows."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Rounded hair lobes and slick eye contours differ from the source’s sharper tufts and simpler lashes."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Long glossy ribbons and smooth gradients dominate the hair where the source breaks up the sheen with dry strokes."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The black serif masthead, red Japanese lettering, and circular badge reproduce the source’s emphasis."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the full cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Reshape the outer hair into shorter, pointed tufts and interrupt the continuous crown sheen with dry-edged strokes."
+      }
+    ],
+    "action-hair-c": [
+      {
+        "candidate": "action-hair-grouping-full.png",
+        "sha256": "e3f5e3de356a2b62692ddb4ac63a80311632f1c898248978f2d6c976a1951f73",
+        "origin": "generated-retouch",
+        "variant": "hair grouping, full",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action hair c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Keeps the diagonal reach and looping chains, with more skirt filling the lower cover."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Matches the navy-to-pink hair ramp, while the skirt is deeper blue and less teal."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Broad tapered locks are close, with finer lash ink and more modeled anatomy."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Broken lavender brush bands echo the source, with a glossier face and brighter metal."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Retains the oversized serif, Japanese title, and ringed badge, with a smaller imprint."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the full cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the repeated lavender bands into smaller, uneven patches and add a pale crown highlight."
+      },
+      {
+        "candidate": "action-hair-grouping-words.png",
+        "sha256": "650b84c059fc831a6a47a499edaf25908f7c2390100d7fc0c6cdb38183c632ec",
+        "origin": "generated-retouch",
+        "variant": "hair grouping, words",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action hair c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Preserves the reaching silhouette and chain sweeps, with more skirt filling the lower cover."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The hair carries larger, cooler violet highlights, and the skirt loses some teal."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "Clean, evenly curved locks and hooked tips are more uniform than the source silhouette."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "Smooth hair gradients and broad highlight ribbons flatten the source’s broken brush texture."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Retains the oversized serif, Japanese title, and ringed badge, with a smaller imprint."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the full cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the smooth hair ribbons with shorter, irregular strokes across fewer broad locks."
+      },
+      {
+        "candidate": "action-fold-pass-serial.png",
+        "sha256": "7e73321a789925c9b969ea171876bfbe54d120f48bdfcd6faa22c8a9a6a72642",
+        "origin": "generated-retouch",
+        "variant": "fold pass order, serial",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action hair c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "Keeps the action pose and chain placement, with flyaways crowding the masthead overlap."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "Electric blue and violet hair reflections are more saturated than the source’s dusty lavender."
+          },
+          "drawing": {
+            "score": 12,
+            "evidence": "Numerous narrow strand splits and loops interrupt the source’s broad tapered silhouette."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Dense directional streaks give the hair a metallic sheen beside the source’s matte brush patches."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "Retains the oversized serif, Japanese title, and ringed badge, with a smaller imprint."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish in the full cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Merge the thin blue and magenta strands into fewer broad locks with quieter, broken highlights."
+      }
+    ]
+  }
+}

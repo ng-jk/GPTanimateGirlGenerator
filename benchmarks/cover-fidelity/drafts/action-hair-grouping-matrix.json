@@ -1,0 +1,20 @@
+{
+  "baseline": "full",
+  "variants": [
+    {
+      "id": "full"
+    },
+    {
+      "id": "sampled",
+      "files": {
+        "paint": "../reference-inputs/action-hair-grouping-sampled.png"
+      }
+    },
+    {
+      "id": "words",
+      "without": [
+        "paint"
+      ]
+    }
+  ]
+}

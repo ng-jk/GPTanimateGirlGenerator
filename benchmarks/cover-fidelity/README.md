@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.2/100** for style, with a range of **77–83/100**. Illustration scores range from 90 to 94 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.3/100** for style, with a range of **77–83/100**. Illustration scores range from 90 to 94 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -884,6 +884,12 @@ The color edit scored 78 and 84 for style against 72 and 76 for the outgoing cov
 Both Duet edits enlarged the black masthead past the side trim, put a tall ascender through the top and kept the leaning head in front. The words-only edit scored 77 and 84 for style, and the edit with a transparent proof scored 78 and 84. The outgoing cover scored 75 and 79 in those reviews. Each contender scored 92 for finish in both groups. Both renders crowded the badge with the lower end of the first letter. The sampled dark share across the masthead region went from 20.1% on the outgoing cover to 33.3% and 33.6%. The source measured 27.1%. [Exact prompts and proof recipe](duet-masthead-bleed-experiments.json) · [Print and frame measurements](duet-masthead-bleed-measurements.json)
 
 Moving the badge down and lifting the nearby letter tip restored a narrow white gap. The clearance edit beat its immediate input 82 to 80 and 83 to 81 for style. Against the outgoing shortlist cover it scored 82 to 84 and 83 to 79. Its finish scores were 89 and 90. The proof version also scored 89 for finish in one of its two rechecks. All three renders stayed within 0.07% of the reference ratio. The words-only edit enters at its lower blind score of 77 because it beat the outgoing cover in both shared reviews and met both finish and cover-type minimums. Its badge still crowds the title. The archived average moves from 81.3 to 81.2. The ledger contains 721 complete covers and 1,267 blind rechecks. [Blind comparisons](duet-masthead-bleed-paired.json) · [Current selection](reviews.json)
+
+## Preserving brush marks when grouping Action's hair
+
+Three Action edits used the same prompt for broader navy locks and shorter magenta and periwinkle accents. The first attached two full-detail source crops. The second used the same crops sampled on a 14 by 14 grid. The third used the written directions alone. All three held the target dimensions and stayed within 0.07% of the source ratio. The full-detail edit changed 2.94% of sampled pixels outside the planned head window. The sampled and words-only edits changed 1.61% and 1.27%. [Exact prompts and board recipes](action-hair-grouping-experiments.json) · [Frame and local measurements](action-hair-grouping-measurements.json)
+
+The full-detail edit scored 87 and 80 for style, compared with 80 and 73 for the outgoing cover in its two comparisons. Its finish scored 93 and 92. Both reviewers saw broader tapered locks with irregular brush marks, while the other edits produced smoother, more repeated highlight bands. The sampled edit scored 81 and 82. The words-only edit scored 80 and 75. The full-detail edit enters at its lower style score of 80. Its crown highlights are still broader than the source's in places, and the skirt remains darker and more expansive. The ten-cover average rises to 81.3. The ledger now holds 724 complete covers and 1,273 blind rechecks. [Blind comparisons](action-hair-grouping-paired.json) · [Current selection](reviews.json)
 
 ## Run the benchmark
 
