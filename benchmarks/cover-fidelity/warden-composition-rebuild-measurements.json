@@ -1,0 +1,807 @@
+{
+  "reference": "ref-19",
+  "sourceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+  "anchor": "warden-muted-hair-uniform-hair.png",
+  "anchorSha256": "e946328aeb12f14dd33db8dd4ed0de65b88b15258c9d7741a2ed3bd0991a0dba",
+  "anchorFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1648
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.0607,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "target": "warden-muted-hair-uniform-hair.png",
+  "targetSha256": "e946328aeb12f14dd33db8dd4ed0de65b88b15258c9d7741a2ed3bd0991a0dba",
+  "sampling": "regions/warden-composition-rebuild.json",
+  "anchorPaint": [
+    {
+      "label": "Head scale and arm openings",
+      "metrics": {
+        "p50": {
+          "render": 0.6118,
+          "source": 0.6627
+        },
+        "p90": {
+          "render": 0.9137,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.5697,
+          "source": 0.5904
+        },
+        "brightShare": {
+          "render": 0.3252,
+          "source": 0.4133
+        },
+        "nearWhiteShare": {
+          "render": 0.0825,
+          "source": 0.1703
+        },
+        "meanSaturation": {
+          "render": 0.3032,
+          "source": 0.2931
+        },
+        "meanBlueMinusRed": {
+          "render": -0.0378,
+          "source": -0.0388
+        },
+        "strongEdgeShare": {
+          "render": 0.1005,
+          "source": 0.1031
+        },
+        "quietEdgeShare": {
+          "render": 0.7068,
+          "source": 0.7453
+        }
+      }
+    },
+    {
+      "label": "Near and rear blade overlap",
+      "metrics": {
+        "p50": {
+          "render": 0.7098,
+          "source": 0.6392
+        },
+        "p90": {
+          "render": 0.9922,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.6144,
+          "source": 0.6052
+        },
+        "brightShare": {
+          "render": 0.4312,
+          "source": 0.4218
+        },
+        "nearWhiteShare": {
+          "render": 0.1577,
+          "source": 0.2091
+        },
+        "meanSaturation": {
+          "render": 0.3386,
+          "source": 0.3031
+        },
+        "meanBlueMinusRed": {
+          "render": 0.0861,
+          "source": 0.0395
+        },
+        "strongEdgeShare": {
+          "render": 0.0641,
+          "source": 0.0821
+        },
+        "quietEdgeShare": {
+          "render": 0.8183,
+          "source": 0.7819
+        }
+      }
+    },
+    {
+      "label": "Stepped lower armor and paper",
+      "metrics": {
+        "p50": {
+          "render": 0.7216,
+          "source": 0.6863
+        },
+        "p90": {
+          "render": 0.9922,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.6508,
+          "source": 0.6493
+        },
+        "brightShare": {
+          "render": 0.4012,
+          "source": 0.3952
+        },
+        "nearWhiteShare": {
+          "render": 0.1651,
+          "source": 0.1976
+        },
+        "meanSaturation": {
+          "render": 0.3295,
+          "source": 0.3212
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1403,
+          "source": 0.0741
+        },
+        "strongEdgeShare": {
+          "render": 0.0406,
+          "source": 0.071
+        },
+        "quietEdgeShare": {
+          "render": 0.8783,
+          "source": 0.8097
+        }
+      }
+    },
+    {
+      "label": "Top masthead and print hierarchy",
+      "metrics": {
+        "p50": {
+          "render": 0.6706,
+          "source": 0.6392
+        },
+        "p90": {
+          "render": 0.9725,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.5938,
+          "source": 0.5424
+        },
+        "brightShare": {
+          "render": 0.4182,
+          "source": 0.3639
+        },
+        "nearWhiteShare": {
+          "render": 0.148,
+          "source": 0.1706
+        },
+        "meanSaturation": {
+          "render": 0.2527,
+          "source": 0.2994
+        },
+        "meanBlueMinusRed": {
+          "render": -0.05,
+          "source": -0.0511
+        },
+        "strongEdgeShare": {
+          "render": 0.0888,
+          "source": 0.1185
+        },
+        "quietEdgeShare": {
+          "render": 0.7517,
+          "source": 0.7505
+        }
+      }
+    }
+  ],
+  "targetPaint": [
+    {
+      "label": "Head scale and arm openings",
+      "metrics": {
+        "p50": {
+          "render": 0.6118,
+          "source": 0.6627
+        },
+        "p90": {
+          "render": 0.9137,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.5697,
+          "source": 0.5904
+        },
+        "brightShare": {
+          "render": 0.3252,
+          "source": 0.4133
+        },
+        "nearWhiteShare": {
+          "render": 0.0825,
+          "source": 0.1703
+        },
+        "meanSaturation": {
+          "render": 0.3032,
+          "source": 0.2931
+        },
+        "meanBlueMinusRed": {
+          "render": -0.0378,
+          "source": -0.0388
+        },
+        "strongEdgeShare": {
+          "render": 0.1005,
+          "source": 0.1031
+        },
+        "quietEdgeShare": {
+          "render": 0.7068,
+          "source": 0.7453
+        }
+      }
+    },
+    {
+      "label": "Near and rear blade overlap",
+      "metrics": {
+        "p50": {
+          "render": 0.7098,
+          "source": 0.6392
+        },
+        "p90": {
+          "render": 0.9922,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.6144,
+          "source": 0.6052
+        },
+        "brightShare": {
+          "render": 0.4312,
+          "source": 0.4218
+        },
+        "nearWhiteShare": {
+          "render": 0.1577,
+          "source": 0.2091
+        },
+        "meanSaturation": {
+          "render": 0.3386,
+          "source": 0.3031
+        },
+        "meanBlueMinusRed": {
+          "render": 0.0861,
+          "source": 0.0395
+        },
+        "strongEdgeShare": {
+          "render": 0.0641,
+          "source": 0.0821
+        },
+        "quietEdgeShare": {
+          "render": 0.8183,
+          "source": 0.7819
+        }
+      }
+    },
+    {
+      "label": "Stepped lower armor and paper",
+      "metrics": {
+        "p50": {
+          "render": 0.7216,
+          "source": 0.6863
+        },
+        "p90": {
+          "render": 0.9922,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.6508,
+          "source": 0.6493
+        },
+        "brightShare": {
+          "render": 0.4012,
+          "source": 0.3952
+        },
+        "nearWhiteShare": {
+          "render": 0.1651,
+          "source": 0.1976
+        },
+        "meanSaturation": {
+          "render": 0.3295,
+          "source": 0.3212
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1403,
+          "source": 0.0741
+        },
+        "strongEdgeShare": {
+          "render": 0.0406,
+          "source": 0.071
+        },
+        "quietEdgeShare": {
+          "render": 0.8783,
+          "source": 0.8097
+        }
+      }
+    },
+    {
+      "label": "Top masthead and print hierarchy",
+      "metrics": {
+        "p50": {
+          "render": 0.6706,
+          "source": 0.6392
+        },
+        "p90": {
+          "render": 0.9725,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.5938,
+          "source": 0.5424
+        },
+        "brightShare": {
+          "render": 0.4182,
+          "source": 0.3639
+        },
+        "nearWhiteShare": {
+          "render": 0.148,
+          "source": 0.1706
+        },
+        "meanSaturation": {
+          "render": 0.2527,
+          "source": 0.2994
+        },
+        "meanBlueMinusRed": {
+          "render": -0.05,
+          "source": -0.0511
+        },
+        "strongEdgeShare": {
+          "render": 0.0888,
+          "source": 0.1185
+        },
+        "quietEdgeShare": {
+          "render": 0.7517,
+          "source": 0.7505
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "warden-composition-rebuild-words.png",
+      "condition": "words",
+      "sha256": "fe9799c3a80cf040d2cb2015ee59d3a7b58bb413cfa248864ab7160f0385eb37",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0606,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Head scale and arm openings",
+          "metrics": {
+            "p50": {
+              "render": 0.5373,
+              "source": 0.6627
+            },
+            "p90": {
+              "render": 0.9922,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.5135,
+              "source": 0.5904
+            },
+            "brightShare": {
+              "render": 0.2922,
+              "source": 0.4133
+            },
+            "nearWhiteShare": {
+              "render": 0.1475,
+              "source": 0.1703
+            },
+            "meanSaturation": {
+              "render": 0.3282,
+              "source": 0.2931
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0323,
+              "source": -0.0388
+            },
+            "strongEdgeShare": {
+              "render": 0.0973,
+              "source": 0.1031
+            },
+            "quietEdgeShare": {
+              "render": 0.7182,
+              "source": 0.7453
+            }
+          }
+        },
+        {
+          "label": "Near and rear blade overlap",
+          "metrics": {
+            "p50": {
+              "render": 0.5765,
+              "source": 0.6392
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.5619,
+              "source": 0.6052
+            },
+            "brightShare": {
+              "render": 0.3389,
+              "source": 0.4218
+            },
+            "nearWhiteShare": {
+              "render": 0.2081,
+              "source": 0.2091
+            },
+            "meanSaturation": {
+              "render": 0.3388,
+              "source": 0.3031
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0875,
+              "source": 0.0395
+            },
+            "strongEdgeShare": {
+              "render": 0.0638,
+              "source": 0.0821
+            },
+            "quietEdgeShare": {
+              "render": 0.8081,
+              "source": 0.7819
+            }
+          }
+        },
+        {
+          "label": "Stepped lower armor and paper",
+          "metrics": {
+            "p50": {
+              "render": 0.5882,
+              "source": 0.6863
+            },
+            "p90": {
+              "render": 0.9373,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.5579,
+              "source": 0.6493
+            },
+            "brightShare": {
+              "render": 0.2834,
+              "source": 0.3952
+            },
+            "nearWhiteShare": {
+              "render": 0.0868,
+              "source": 0.1976
+            },
+            "meanSaturation": {
+              "render": 0.3607,
+              "source": 0.3212
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1638,
+              "source": 0.0741
+            },
+            "strongEdgeShare": {
+              "render": 0.0456,
+              "source": 0.071
+            },
+            "quietEdgeShare": {
+              "render": 0.848,
+              "source": 0.8097
+            }
+          }
+        },
+        {
+          "label": "Top masthead and print hierarchy",
+          "metrics": {
+            "p50": {
+              "render": 0.6431,
+              "source": 0.6392
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.5576,
+              "source": 0.5424
+            },
+            "brightShare": {
+              "render": 0.3637,
+              "source": 0.3639
+            },
+            "nearWhiteShare": {
+              "render": 0.1896,
+              "source": 0.1706
+            },
+            "meanSaturation": {
+              "render": 0.269,
+              "source": 0.2994
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0405,
+              "source": -0.0511
+            },
+            "strongEdgeShare": {
+              "render": 0.094,
+              "source": 0.1185
+            },
+            "quietEdgeShare": {
+              "render": 0.7521,
+              "source": 0.7505
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0,
+          0.102,
+          1,
+          0.898
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 212750,
+          "meanChannelDelta": 0.2113,
+          "changedShare": 0.7407
+        },
+        "protected": {
+          "pixels": 24050,
+          "meanChannelDelta": 0.0524,
+          "changedShare": 0.2294
+        }
+      }
+    },
+    {
+      "candidate": "warden-composition-rebuild-with-plate.png",
+      "condition": "with-plate",
+      "sha256": "539b66e10cf421712476660d994bfbf2e464bb3660fbb358f01928d321dbeada",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0606,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Head scale and arm openings",
+          "metrics": {
+            "p50": {
+              "render": 0.498,
+              "source": 0.6627
+            },
+            "p90": {
+              "render": 0.9843,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.4966,
+              "source": 0.5904
+            },
+            "brightShare": {
+              "render": 0.2898,
+              "source": 0.4133
+            },
+            "nearWhiteShare": {
+              "render": 0.1131,
+              "source": 0.1703
+            },
+            "meanSaturation": {
+              "render": 0.3793,
+              "source": 0.2931
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0252,
+              "source": -0.0388
+            },
+            "strongEdgeShare": {
+              "render": 0.0995,
+              "source": 0.1031
+            },
+            "quietEdgeShare": {
+              "render": 0.7045,
+              "source": 0.7453
+            }
+          }
+        },
+        {
+          "label": "Near and rear blade overlap",
+          "metrics": {
+            "p50": {
+              "render": 0.4275,
+              "source": 0.6392
+            },
+            "p90": {
+              "render": 0.9922,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.4943,
+              "source": 0.6052
+            },
+            "brightShare": {
+              "render": 0.2531,
+              "source": 0.4218
+            },
+            "nearWhiteShare": {
+              "render": 0.1502,
+              "source": 0.2091
+            },
+            "meanSaturation": {
+              "render": 0.4078,
+              "source": 0.3031
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1097,
+              "source": 0.0395
+            },
+            "strongEdgeShare": {
+              "render": 0.0595,
+              "source": 0.0821
+            },
+            "quietEdgeShare": {
+              "render": 0.8123,
+              "source": 0.7819
+            }
+          }
+        },
+        {
+          "label": "Stepped lower armor and paper",
+          "metrics": {
+            "p50": {
+              "render": 0.4275,
+              "source": 0.6863
+            },
+            "p90": {
+              "render": 0.851,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.4692,
+              "source": 0.6493
+            },
+            "brightShare": {
+              "render": 0.1803,
+              "source": 0.3952
+            },
+            "nearWhiteShare": {
+              "render": 0.0361,
+              "source": 0.1976
+            },
+            "meanSaturation": {
+              "render": 0.4492,
+              "source": 0.3212
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1917,
+              "source": 0.0741
+            },
+            "strongEdgeShare": {
+              "render": 0.0409,
+              "source": 0.071
+            },
+            "quietEdgeShare": {
+              "render": 0.8665,
+              "source": 0.8097
+            }
+          }
+        },
+        {
+          "label": "Top masthead and print hierarchy",
+          "metrics": {
+            "p50": {
+              "render": 0.6039,
+              "source": 0.6392
+            },
+            "p90": {
+              "render": 0.9922,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.5479,
+              "source": 0.5424
+            },
+            "brightShare": {
+              "render": 0.3701,
+              "source": 0.3639
+            },
+            "nearWhiteShare": {
+              "render": 0.1871,
+              "source": 0.1706
+            },
+            "meanSaturation": {
+              "render": 0.3268,
+              "source": 0.2994
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0405,
+              "source": -0.0511
+            },
+            "strongEdgeShare": {
+              "render": 0.095,
+              "source": 0.1185
+            },
+            "quietEdgeShare": {
+              "render": 0.7443,
+              "source": 0.7505
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0,
+          0.102,
+          1,
+          0.898
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 212750,
+          "meanChannelDelta": 0.2341,
+          "changedShare": 0.772
+        },
+        "protected": {
+          "pixels": 24050,
+          "meanChannelDelta": 0.039,
+          "changedShare": 0.1484
+        }
+      }
+    }
+  ]
+}

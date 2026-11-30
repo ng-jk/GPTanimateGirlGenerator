@@ -37554,6 +37554,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Extend the plate’s near-white reflection from the upper left toward the seam, with a short broken brush edge where it meets the blue facet."
+    },
+    {
+      "candidate": "warden-composition-rebuild-words.png",
+      "sha256": "fe9799c3a80cf040d2cb2015ee59d3a7b58bb413cfa248864ab7160f0385eb37",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden whole illustration redraw, words",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The crossed blades preserve the foreground hierarchy, while sweeping cloth fills much of the lower margin."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The warm pink hair highlights fit the reference, but deeper blue shadows darken the lower half."
+        },
+        "drawing": {
+          "score": 13,
+          "evidence": "Fine hair strands and narrow eyes give the face a sharper expression than the reference’s rounder eyes and heavier contours."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "Evenly beveled armor and gold catch continuous highlights where the reference uses irregular patches of paint."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The oversized serif title, Japanese credits, and red volume seal follow the reference’s hierarchy."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 95,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Break the long armor and gold highlights into shorter, irregular painted patches along the existing facets."
+    },
+    {
+      "candidate": "warden-composition-rebuild-with-plate.png",
+      "sha256": "539b66e10cf421712476660d994bfbf2e464bb3660fbb358f01928d321dbeada",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden whole illustration redraw, with-plate",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 15,
+          "evidence": "Strong sword foreshortening keeps the foreground clear, while the deep folds close off the lower-right edge."
+        },
+        "values": {
+          "score": 14,
+          "evidence": "The darkest navy shadows and warm hair highlights make the cover denser than the reference’s pale blue treatment."
+        },
+        "drawing": {
+          "score": 13,
+          "evidence": "Fine parallel hair strands and sharply tapered eyelids are more polished than the reference’s broad shapes and heavier linework."
+        },
+        "material": {
+          "score": 12,
+          "evidence": "Long glossy reflections on the plate and ribbon-like cloth folds give the rendering a more uniform finish than the reference."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The oversized serif, compact Japanese line, left credit stack, and circular volume number read as a printed manga cover."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 95,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Repaint the large lower-right cloth fold in broad, uneven blue planes with distinct shadow edges."
     }
   ],
   "crossChecks": [
@@ -57300,6 +57392,83 @@
         "type": 97
       },
       "note": "Widen the plate's pale reflection and feather its edge with a few irregular cool brush strokes across the two facets."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair.png",
+      "reference": "ref-19",
+      "group": "a",
+      "scores": {
+        "style": 79,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Use a heavier, tapered ink contour at the outer cheek and lower eyelid to anchor the face."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair.png",
+      "reference": "ref-19",
+      "group": "b",
+      "scores": {
+        "style": 74,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Break the pale-blue armor shading into hard-edged planes with dark ink seams and short hatching at the bevels."
+    },
+    {
+      "candidate": "warden-composition-rebuild-words.png",
+      "reference": "ref-19",
+      "group": "b",
+      "scores": {
+        "style": 74,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Break up the broad armor panel with darker inked panel boundaries and small, hard-edged shadow accents."
+    },
+    {
+      "candidate": "warden-composition-rebuild-with-plate.png",
+      "reference": "ref-19",
+      "group": "b",
+      "scores": {
+        "style": 71,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Give steel crisp inked edges and abrupt white highlights, reserving the long brush strokes for fabric."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair.png",
+      "reference": "ref-19",
+      "group": "c",
+      "scores": {
+        "style": 73,
+        "quality": 88,
+        "type": 95
+      },
+      "note": "Divide the lower plate into smaller blue-white enamel panels with dark seams and a few compact brush highlights."
+    },
+    {
+      "candidate": "warden-composition-rebuild-words.png",
+      "reference": "ref-19",
+      "group": "c",
+      "scores": {
+        "style": 79,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Break the main silver plate into three uneven enamel sections and ink the joints with varied line weight."
+    },
+    {
+      "candidate": "warden-composition-rebuild-with-plate.png",
+      "reference": "ref-19",
+      "group": "c",
+      "scores": {
+        "style": 73,
+        "quality": 94,
+        "type": 96
+      },
+      "note": "Pull the upper edge of the right-hand fabric bank down to reopen the white wedge beside the secondary blade."
     }
   ]
 }

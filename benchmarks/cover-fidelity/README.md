@@ -1151,6 +1151,12 @@ Both edits kept the selected armor outline and added a pale reflection and stepp
 
 Both stayed within 0.07% of the source aspect ratio. The combined edit changed 1.99% of sampled pixels outside the planned window, compared with 1.51% for steel alone. In the mixed gold-and-paper sample, the combined edit's bright share was 49.11%, compared with 47.85% in the source and 51.30% on the selected cover. The ten-cover shortlist averages 81.4, with zero at 100. The ledger holds 816 renders and 1,594 blind rechecks. [Frame, paint and drift measurements](warden-lower-metal-contact-light-measurements.json)
 
+## Redrawing the Steel Warden composition
+
+Both edits reduced the head, rebuilt the overlapping blades and redrew the layered armor. One also attached a transparent guide for relative size and placement. The text-only redraw scored 74, 74 and 79 for style. The guided redraw scored 71, 71 and 73. The selected cover scored 79, 74 and 73 in the same groups and kept its place. The new covers scored 90–94 for finish and 95–98 for cover type. Reviewers saw stronger blade depth and a closer head scale in the text-only redraw, alongside darker fabric that filled the openings around the blades. They also found the contours too even and the metal highlights too continuous. [Exact prompts and placement guide](warden-composition-rebuild-experiments.json) · [Blind comparisons](warden-composition-rebuild-paired.json)
+
+Both redraws stayed within 0.13% of the source aspect ratio. In the lower armor and paper sample, bright pixels covered 39.52% of the source, 40.12% of the selected cover, 28.34% of the text-only redraw and 18.03% of the guided redraw. The ten-cover average holds at 81.4, with zero at 100. The ledger holds 818 renders and 1,601 blind rechecks. [Frame, paint and drift measurements](warden-composition-rebuild-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
