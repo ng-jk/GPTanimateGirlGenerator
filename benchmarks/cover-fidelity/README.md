@@ -1061,6 +1061,12 @@ Both edits enlarged the cropped boot beneath the skirt and made the foreground c
 
 The two 954 × 1649 renders stayed within 0.13% of the source aspect ratio. The words-only edit changed 1.24% of sampled pixels outside the lower-left edit window, compared with 2.16% for the guide. Both held the white pocket around the credits. The shortlist averages 82.1, with zero at 100. The ledger holds 786 renders and 1,474 blind rechecks. [Frame and drift measurements](action-returning-boot-depth-measurements.json)
 
+## Restoring pale blue boot paint and space between the foreground links
+
+Both edits used the same source crops and asked for a narrower returning boot, broad petrol-blue paint and a pale lavender cuff. The second also asked to reduce two foreground chain turns. The combined edit scored 78, 74, 80 and 79 for style. The boot-only edit scored 76, 74, 80 and 76. Both beat the glossy boot in its two matched groups. The shortlist cover scored 79 and 78 in its matched groups and remains selected. The combined edit's finish scores were 92, 88, 88 and 89. [Exact prompts and crop recipe](action-boot-satin-clearance-experiments.json) · [Four blind comparisons](action-boot-satin-clearance-paired.json)
+
+In the lower-left sample containing both chain and paper, the share of bright pixels rose from 43.16% on the starting cover to 59.84% with boot paint alone and 62.92% with slimmer links. The source sample measured 62.95%. Reviewers saw smoother, cooler leather and more space between foreground shapes. They still saw a straighter leg and rounder cuff than the reference. The combined edit changed 1.75% of sampled pixels outside the planned window, compared with 1.71% for boot alone. The shortlist averages 82.1, with zero at 100. The ledger holds 788 renders and 1,484 blind rechecks. [Frame, paint and drift measurements](action-boot-satin-clearance-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

@@ -1,0 +1,760 @@
+{
+  "archive": {
+    "anchor": "action-hair-grouping-full.png",
+    "references": [
+      "ref-08"
+    ],
+    "reviewers": [
+      "independent blind visual reviewer, archive a",
+      "independent blind visual reviewer, archive b"
+    ],
+    "comparisons": [
+      {
+        "candidate": "action-boot-satin-clearance-boot.png",
+        "reviewed": 2,
+        "wins": 0,
+        "ties": 0,
+        "losses": 2,
+        "style": {
+          "minimum": 74,
+          "median": 75,
+          "maximum": 76
+        },
+        "pairedStyleDifference": {
+          "minimum": -4,
+          "median": -3.5,
+          "maximum": -3
+        },
+        "quality": {
+          "minimum": 87,
+          "median": 88.5,
+          "maximum": 90
+        },
+        "type": {
+          "minimum": 96,
+          "median": 96.5,
+          "maximum": 97
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, archive a",
+            "anchorStyle": 79,
+            "style": 76,
+            "quality": 90,
+            "type": 96
+          },
+          {
+            "reviewer": "independent blind visual reviewer, archive b",
+            "anchorStyle": 78,
+            "style": 74,
+            "quality": 87,
+            "type": 97
+          }
+        ]
+      },
+      {
+        "candidate": "action-boot-satin-clearance-boot-and-chain.png",
+        "reviewed": 2,
+        "wins": 0,
+        "ties": 0,
+        "losses": 2,
+        "style": {
+          "minimum": 74,
+          "median": 76,
+          "maximum": 78
+        },
+        "pairedStyleDifference": {
+          "minimum": -4,
+          "median": -2.5,
+          "maximum": -1
+        },
+        "quality": {
+          "minimum": 88,
+          "median": 90,
+          "maximum": 92
+        },
+        "type": {
+          "minimum": 96,
+          "median": 96,
+          "maximum": 96
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, archive a",
+            "anchorStyle": 79,
+            "style": 78,
+            "quality": 92,
+            "type": 96
+          },
+          {
+            "reviewer": "independent blind visual reviewer, archive b",
+            "anchorStyle": 78,
+            "style": 74,
+            "quality": 88,
+            "type": 96
+          }
+        ]
+      }
+    ]
+  },
+  "immediate": {
+    "anchor": "action-returning-boot-depth-words.png",
+    "references": [
+      "ref-08"
+    ],
+    "reviewers": [
+      "independent blind visual reviewer, target a",
+      "independent blind visual reviewer, target b"
+    ],
+    "comparisons": [
+      {
+        "candidate": "action-boot-satin-clearance-boot-and-chain.png",
+        "reviewed": 2,
+        "wins": 2,
+        "ties": 0,
+        "losses": 0,
+        "style": {
+          "minimum": 79,
+          "median": 79.5,
+          "maximum": 80
+        },
+        "pairedStyleDifference": {
+          "minimum": 5,
+          "median": 5.5,
+          "maximum": 6
+        },
+        "quality": {
+          "minimum": 88,
+          "median": 88.5,
+          "maximum": 89
+        },
+        "type": {
+          "minimum": 96,
+          "median": 96.5,
+          "maximum": 97
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, target a",
+            "anchorStyle": 74,
+            "style": 80,
+            "quality": 88,
+            "type": 96
+          },
+          {
+            "reviewer": "independent blind visual reviewer, target b",
+            "anchorStyle": 74,
+            "style": 79,
+            "quality": 89,
+            "type": 97
+          }
+        ]
+      },
+      {
+        "candidate": "action-boot-satin-clearance-boot.png",
+        "reviewed": 2,
+        "wins": 2,
+        "ties": 0,
+        "losses": 0,
+        "style": {
+          "minimum": 76,
+          "median": 78,
+          "maximum": 80
+        },
+        "pairedStyleDifference": {
+          "minimum": 2,
+          "median": 4,
+          "maximum": 6
+        },
+        "quality": {
+          "minimum": 88,
+          "median": 88.5,
+          "maximum": 89
+        },
+        "type": {
+          "minimum": 96,
+          "median": 96.5,
+          "maximum": 97
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, target a",
+            "anchorStyle": 74,
+            "style": 80,
+            "quality": 89,
+            "type": 96
+          },
+          {
+            "reviewer": "independent blind visual reviewer, target b",
+            "anchorStyle": 74,
+            "style": 76,
+            "quality": 88,
+            "type": 97
+          }
+        ]
+      }
+    ]
+  },
+  "reviews": {
+    "archive-a": [
+      {
+        "candidate": "action-boot-satin-clearance-boot.png",
+        "sha256": "ed9754a7aa1a9a6d9ea349ea853d38c3ce976dd0c7d9541b3503f5f0b0135ec8",
+        "origin": "generated-retouch",
+        "variant": "Action boot satin and chain clearance, boot",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 14,
+            "evidence": "The large title and diagonal reach align with the reference, while the straight stocking and thick lower links simplify its layered lower-left silhouette."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Navy, cyan and red carry the palette, with broader violet glow and softer skin shadows."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The wide grin, round eye and chunky hair marks make the face more exaggerated."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The rounded chain highlights and long skirt gradients look smoother than the reference's broken paint accents."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The Japanese heading, volume roundel and stacked credits match the hierarchy, while the oversized serif title sits farther inside the trim."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Rework the lower-left silhouette with a bent leg and overlapping chain links at two distinct depths."
+      },
+      {
+        "candidate": "action-hair-grouping-full.png",
+        "sha256": "e3f5e3de356a2b62692ddb4ac63a80311632f1c898248978f2d6c976a1951f73",
+        "origin": "generated-retouch",
+        "variant": "hair grouping, full",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The bent boot, repeated chain overlaps and flared skirt recover much of the reference's lower-left depth, though a large link crowds the credits."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The dark navy skirt preserves the value hierarchy, with brighter metal highlights and fewer luminous teal planes."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The finer strands around the face and the angled eye come closer to the reference, while the open grin is broader."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "White specular streaks make the boot and links look glossier than the reference's softly brushed silver and blue surfaces."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The black title, red volume roundel and paired credits read immediately, with the main word set farther from the trim."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Soften and break up the white reflections on the boot and chain, keeping the strongest highlight on a single leading edge."
+      },
+      {
+        "candidate": "action-boot-satin-clearance-boot-and-chain.png",
+        "sha256": "27bc6ac432d16c0e0a5e07db13914e5574cbe78917e5c7770852e7b95fe3b878",
+        "origin": "generated-retouch",
+        "variant": "Action boot satin and chain clearance, boot-and-chain",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The slender links leave more readable negative space around the credits, while the straight stocking still quiets the lower-left silhouette."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The teal stocking light and warm red trim echo the reference, but skin and fabric shading remain more smoothly blended."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The clean contours and expressive eye fit the genre, with a larger mouth and more angular hair hatching than the reference."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The oval links and cool cuff are closer in scale and finish, while the skirt and stocking retain soft, continuous gradients."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The heading, roundel, credit stack and imprint sit in familiar zones, while the largest serif letters have more room at the trim."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the straight stocking silhouette with a foreshortened bend and bring one foreground link across it."
+      }
+    ],
+    "archive-b": [
+      {
+        "candidate": "action-boot-satin-clearance-boot.png",
+        "sha256": "ed9754a7aa1a9a6d9ea349ea853d38c3ce976dd0c7d9541b3503f5f0b0135ec8",
+        "origin": "generated-retouch",
+        "variant": "Action boot satin and chain clearance, boot",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The title, tilted figure and white credit pocket align well. The straight left chain and descending leg flatten the lower-left depth."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Navy, cyan and magenta echo the source. The thigh is paler and the skirt highlights fade into long, soft gradients."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The hair has similar jagged highlight breaks. The angular jaw, broad open mouth and strongly outlined eye change the expression."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "The lower-left links look thick and cylindrical. The cuff and skirt lack the source’s angular planes and broken highlights."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The giant serif title, red Japanese lettering, volume badge and imprint read clearly. The credits are smaller within their white pocket."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the lower-left cuff as a bent, angular form with a pale face, warm rim and firm shadow plane."
+      },
+      {
+        "candidate": "action-hair-grouping-full.png",
+        "sha256": "e3f5e3de356a2b62692ddb4ac63a80311632f1c898248978f2d6c976a1951f73",
+        "origin": "generated-retouch",
+        "variant": "hair grouping, full",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The bent boot and layered diagonal chains restore movement and foreground depth. The middle chain crowds the lower credit."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Warm edge light and hard pink forearm shadows are close to the source. White chrome glints and saturated cyan are stronger."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The eyes and palm have dense glints and creases. The jaw and open mouth read more angularly than in the source."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Gold hardware has distinct light planes. The boot and chains read as glossy lacquer and chrome beside the softer skirt."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The bilingual title, volume badge and imprint establish the cover hierarchy. The chain touches the lower credit’s visual outline."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Simplify the palm and eye rendering to fewer ink marks and highlight shapes, keeping one broad pink shadow across the hand."
+      },
+      {
+        "candidate": "action-boot-satin-clearance-boot-and-chain.png",
+        "sha256": "27bc6ac432d16c0e0a5e07db13914e5574cbe78917e5c7770852e7b95fe3b878",
+        "origin": "generated-retouch",
+        "variant": "Action boot satin and chain clearance, boot-and-chain",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The angled cuff and looser foreground links give the lower left more depth. The small middle chain leaves a larger white gap."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Cyan and violet carry through the blue fabric. The thigh and skirt still use softer, broader transitions than the source."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The tapered hair locks and weighted lashes are close. The broad mouth and angular lower face alter the expression."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The cuff reads as a separate folded piece and the links are slimmer. The skirt sheen remains broad and airbrushed."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The title, badge, credits and imprint sit in expected locations. Visible mottling softens the large black serif letters."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the skirt’s broad blue gradient into sharper fold planes with narrow cyan and pink reflections."
+      }
+    ],
+    "target-a": [
+      {
+        "candidate": "action-boot-satin-clearance-boot-and-chain.png",
+        "sha256": "27bc6ac432d16c0e0a5e07db13914e5574cbe78917e5c7770852e7b95fe3b878",
+        "origin": "generated-retouch",
+        "variant": "Action boot satin and chain clearance, boot-and-chain",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The head overlaps the masthead and the arm opens the left edge. The narrow lower-left chain leaves more white space around the skirt."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Cobalt, turquoise and pink are close. The thigh and forearm use softer transitions than the reference's rose shadow planes."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The face has a squarer chin and heavier lashes. The open palm shows wider finger spacing and more creases."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The skirt uses broad blue-violet gradients. The cuff forms a rounded band with a small stud."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif, red Japanese title, number badge and two credit tiers closely match the reference's hierarchy. Gray gradients soften the black masthead."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Redraw the lower-left cuff as an angular lavender fold with a bright edge and a pale-gold top plane."
+      },
+      {
+        "candidate": "action-boot-satin-clearance-boot.png",
+        "sha256": "ed9754a7aa1a9a6d9ea349ea853d38c3ce976dd0c7d9541b3503f5f0b0135ec8",
+        "origin": "generated-retouch",
+        "variant": "Action boot satin and chain clearance, boot",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The larger lower-left chain strengthens the overlap with the leg. The reference carries more links through the lower silhouette."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The blue and magenta accents are similarly placed. Smooth skin shading and broad turquoise highlights soften the reference's sharper value changes."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Heavy lashes, an angular jaw and widely spread fingers give the face and reaching hand sharper contours."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The large steel links have thick cross sections and broad white reflections. The reference uses narrower links and tighter strips of light."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The masthead, red badge and credit tiers reproduce the reference's hierarchy. Soft gray gradients show within the black serif letters."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the large lower-left links with narrower steel cross sections and thin, interrupted highlights."
+      },
+      {
+        "candidate": "action-returning-boot-depth-words.png",
+        "sha256": "64eb4a45b2692c727ae59a5263aaebb8f500926ea0c95e4ac68872345d49b381",
+        "origin": "generated-retouch",
+        "variant": "Action returning boot depth, words",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The title and figure retain their hierarchy. The buckle and heavy folds create a second focal point at the bottom left."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "Blue-black wrinkles, sharp electric-blue highlights and bright gold raise the lower leg's contrast substantially."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The angular jaw, thick lashes and splayed fingers sharpen the contours. Dense folds around the knee add more linework."
+          },
+          "material": {
+            "score": 11,
+            "evidence": "The lower leg reads as glossy gathered leather with polished hardware. The reference uses smooth blue cloth with isolated cyan and lilac accents and a pale folded cuff."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The serif masthead, credit tiers, red number badge and imprint read clearly. The imprint lies over a busier part of the illustration."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Redraw the lower-left leg as smooth dark-blue satin with a pale lavender cuff and restrained cyan and lilac highlights."
+      }
+    ],
+    "target-b": [
+      {
+        "candidate": "action-returning-boot-depth-words.png",
+        "sha256": "64eb4a45b2692c727ae59a5263aaebb8f500926ea0c95e4ac68872345d49b381",
+        "origin": "generated-retouch",
+        "variant": "Action returning boot depth, words",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The arm and flaring skirt preserve the diagonal, but the oversized lower chain and buckle crowd the imprint."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "Navy, magenta and red echo the reference, while electric-blue boot highlights and pinker skin shift the balance."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Heavy lashes and a sharply angled jaw give the face harder contours than the reference."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "Repeated gloss ridges and the gold buckle make the boot read as patent leather."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The masthead, volume badge and credits follow the reference hierarchy, while the masthead has a mottled fill."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the boot’s bright wrinkle bands and buckle with broad teal satin shading and a pale folded cuff."
+      },
+      {
+        "candidate": "action-boot-satin-clearance-boot-and-chain.png",
+        "sha256": "27bc6ac432d16c0e0a5e07db13914e5574cbe78917e5c7770852e7b95fe3b878",
+        "origin": "generated-retouch",
+        "variant": "Action boot satin and chain clearance, boot-and-chain",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The leftward reach, open credit area and thinner foreground links preserve the reference’s depth and spacing."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The teal boot and lavender cuff suit the palette, though the skirt shadows skew more violet."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The jaw is more angular and the exposed ear has more internal lines than the reference."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The boot seam and chain edges are close, but the skirt reads as soft blended bands across rounded folds."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The masthead, volume badge and credits follow the reference hierarchy, while the masthead has a mottled fill."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Sharpen the skirt’s major fold boundaries and add a narrow warm highlight along its raised outer edge."
+      },
+      {
+        "candidate": "action-boot-satin-clearance-boot.png",
+        "sha256": "ed9754a7aa1a9a6d9ea349ea853d38c3ce976dd0c7d9541b3503f5f0b0135ec8",
+        "origin": "generated-retouch",
+        "variant": "Action boot satin and chain clearance, boot",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The figure and title overlap convincingly, while the thick lower-left links occupy more white space near the imprint."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The teal boot fits the palette, but the subdued cuff and broad violet skirt sheen reduce the reference’s light-dark separation."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Thick facial ink and a squared jaw depart from the reference’s finer face contours."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The foreground links have bulbous profiles and broad mirror-like highlights compared with the reference’s slimmer, edged steel."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The masthead, volume badge and credits follow the reference hierarchy, while the masthead has a mottled fill."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Redraw the two lower-left foreground links with slimmer cross-sections and narrower edge highlights."
+      }
+    ]
+  }
+}

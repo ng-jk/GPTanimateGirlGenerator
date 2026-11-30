@@ -36174,6 +36174,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Paint the boot with fewer fold ridges, broad muted blue shading, and a distinct pale cuff."
+    },
+    {
+      "candidate": "action-boot-satin-clearance-boot.png",
+      "sha256": "ed9754a7aa1a9a6d9ea349ea853d38c3ce976dd0c7d9541b3503f5f0b0135ec8",
+      "origin": "generated-retouch",
+      "variant": "Action boot satin and chain clearance, boot",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, archive a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 14,
+          "evidence": "The large title and diagonal reach align with the reference, while the straight stocking and thick lower links simplify its layered lower-left silhouette."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "Navy, cyan and red carry the palette, with broader violet glow and softer skin shadows."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The wide grin, round eye and chunky hair marks make the face more exaggerated."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The rounded chain highlights and long skirt gradients look smoother than the reference's broken paint accents."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The Japanese heading, volume roundel and stacked credits match the hierarchy, while the oversized serif title sits farther inside the trim."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Rework the lower-left silhouette with a bent leg and overlapping chain links at two distinct depths."
+    },
+    {
+      "candidate": "action-boot-satin-clearance-boot-and-chain.png",
+      "sha256": "27bc6ac432d16c0e0a5e07db13914e5574cbe78917e5c7770852e7b95fe3b878",
+      "origin": "generated-retouch",
+      "variant": "Action boot satin and chain clearance, boot-and-chain",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, archive a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 15,
+          "evidence": "The slender links leave more readable negative space around the credits, while the straight stocking still quiets the lower-left silhouette."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The teal stocking light and warm red trim echo the reference, but skin and fabric shading remain more smoothly blended."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The clean contours and expressive eye fit the genre, with a larger mouth and more angular hair hatching than the reference."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "The oval links and cool cuff are closer in scale and finish, while the skirt and stocking retain soft, continuous gradients."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The heading, roundel, credit stack and imprint sit in familiar zones, while the largest serif letters have more room at the trim."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Break the straight stocking silhouette with a foreshortened bend and bring one foreground link across it."
     }
   ],
   "crossChecks": [
@@ -54600,6 +54692,116 @@
         "type": 96
       },
       "note": "Replace the boot’s electric-blue streaks and mirror-bright buckle accents with wider, softer blue-gray and muted gold highlights."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "archive-a",
+      "scores": {
+        "style": 79,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Soften and break up the white reflections on the boot and chain, keeping the strongest highlight on a single leading edge."
+    },
+    {
+      "candidate": "action-boot-satin-clearance-boot.png",
+      "reference": "ref-08",
+      "group": "archive-b",
+      "scores": {
+        "style": 74,
+        "quality": 87,
+        "type": 97
+      },
+      "note": "Repaint the lower-left cuff as a bent, angular form with a pale face, warm rim and firm shadow plane."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "archive-b",
+      "scores": {
+        "style": 78,
+        "quality": 86,
+        "type": 97
+      },
+      "note": "Simplify the palm and eye rendering to fewer ink marks and highlight shapes, keeping one broad pink shadow across the hand."
+    },
+    {
+      "candidate": "action-boot-satin-clearance-boot-and-chain.png",
+      "reference": "ref-08",
+      "group": "archive-b",
+      "scores": {
+        "style": 74,
+        "quality": 88,
+        "type": 96
+      },
+      "note": "Break the skirt’s broad blue gradient into sharper fold planes with narrow cyan and pink reflections."
+    },
+    {
+      "candidate": "action-boot-satin-clearance-boot-and-chain.png",
+      "reference": "ref-08",
+      "group": "target-a",
+      "scores": {
+        "style": 80,
+        "quality": 88,
+        "type": 96
+      },
+      "note": "Redraw the lower-left cuff as an angular lavender fold with a bright edge and a pale-gold top plane."
+    },
+    {
+      "candidate": "action-boot-satin-clearance-boot.png",
+      "reference": "ref-08",
+      "group": "target-a",
+      "scores": {
+        "style": 80,
+        "quality": 89,
+        "type": 96
+      },
+      "note": "Repaint the large lower-left links with narrower steel cross sections and thin, interrupted highlights."
+    },
+    {
+      "candidate": "action-returning-boot-depth-words.png",
+      "reference": "ref-08",
+      "group": "target-a",
+      "scores": {
+        "style": 74,
+        "quality": 87,
+        "type": 95
+      },
+      "note": "Redraw the lower-left leg as smooth dark-blue satin with a pale lavender cuff and restrained cyan and lilac highlights."
+    },
+    {
+      "candidate": "action-returning-boot-depth-words.png",
+      "reference": "ref-08",
+      "group": "target-b",
+      "scores": {
+        "style": 74,
+        "quality": 87,
+        "type": 97
+      },
+      "note": "Replace the boot’s bright wrinkle bands and buckle with broad teal satin shading and a pale folded cuff."
+    },
+    {
+      "candidate": "action-boot-satin-clearance-boot-and-chain.png",
+      "reference": "ref-08",
+      "group": "target-b",
+      "scores": {
+        "style": 79,
+        "quality": 89,
+        "type": 97
+      },
+      "note": "Sharpen the skirt’s major fold boundaries and add a narrow warm highlight along its raised outer edge."
+    },
+    {
+      "candidate": "action-boot-satin-clearance-boot.png",
+      "reference": "ref-08",
+      "group": "target-b",
+      "scores": {
+        "style": 76,
+        "quality": 88,
+        "type": 97
+      },
+      "note": "Redraw the two lower-left foreground links with slimmer cross-sections and narrower edge highlights."
     }
   ]
 }
