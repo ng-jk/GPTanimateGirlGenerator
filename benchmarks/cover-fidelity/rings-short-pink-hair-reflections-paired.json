@@ -1,0 +1,535 @@
+{
+  "anchor": "rings-material-continuity-one.png",
+  "references": [
+    "ref-17"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, rings-short-pink-hair-reflections a",
+    "independent blind visual reviewer, rings-short-pink-hair-reflections b",
+    "independent blind visual reviewer, rings-short-pink-hair-reflections c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "rings-short-pink-hair-reflections.png",
+      "reviewed": 3,
+      "wins": 1,
+      "ties": 0,
+      "losses": 2,
+      "style": {
+        "minimum": 73,
+        "median": 79,
+        "maximum": 80
+      },
+      "pairedStyleDifference": {
+        "minimum": -3,
+        "median": -2,
+        "maximum": 4
+      },
+      "quality": {
+        "minimum": 91,
+        "median": 92,
+        "maximum": 92
+      },
+      "type": {
+        "minimum": 96,
+        "median": 96,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, rings-short-pink-hair-reflections a",
+          "anchorStyle": 75,
+          "style": 73,
+          "quality": 92,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, rings-short-pink-hair-reflections b",
+          "anchorStyle": 76,
+          "style": 80,
+          "quality": 92,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, rings-short-pink-hair-reflections c",
+          "anchorStyle": 82,
+          "style": 79,
+          "quality": 91,
+          "type": 96
+        }
+      ]
+    },
+    {
+      "candidate": "rings-quiet-paint-separated-legs.png",
+      "reviewed": 3,
+      "wins": 0,
+      "ties": 0,
+      "losses": 3,
+      "style": {
+        "minimum": 67,
+        "median": 70,
+        "maximum": 71
+      },
+      "pairedStyleDifference": {
+        "minimum": -11,
+        "median": -9,
+        "maximum": -5
+      },
+      "quality": {
+        "minimum": 87,
+        "median": 87,
+        "maximum": 90
+      },
+      "type": {
+        "minimum": 95,
+        "median": 95,
+        "maximum": 95
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, rings-short-pink-hair-reflections a",
+          "anchorStyle": 75,
+          "style": 70,
+          "quality": 90,
+          "type": 95
+        },
+        {
+          "reviewer": "independent blind visual reviewer, rings-short-pink-hair-reflections b",
+          "anchorStyle": 76,
+          "style": 67,
+          "quality": 87,
+          "type": 95
+        },
+        {
+          "reviewer": "independent blind visual reviewer, rings-short-pink-hair-reflections c",
+          "anchorStyle": 82,
+          "style": 71,
+          "quality": 87,
+          "type": 95
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "a": [
+      {
+        "candidate": "rings-short-pink-hair-reflections.png",
+        "sha256": "f19f8e825b966824a1726549a2e8dfb4329bb819f80cb41d788b7bd1d606a517",
+        "origin": "generated-retouch",
+        "variant": "Rings blue crown with divided pale pink and blue reflections",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-short-pink-hair-reflections a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "Raised gloves and tucked legs recover the reference’s airborne diagonal, with more chain visible beneath the figure."
+          },
+          "values": {
+            "score": 13,
+            "evidence": "Deeper navy and concentrated pink streaks darken the hair relative to the reference’s icy cyan crown."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "Fine lashes and facial contours read clearly, while internal hair strokes are denser and less distinctly grouped."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Gloves and garments have a convincing satin finish, and the pink orb reads as glossy lobes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized serif title, outlined volume circle, and compact credits reproduce the hierarchy, with a smaller imprint."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Lighten the crown to pale cyan and break the brightest highlight into spaced, hard-edged bands across the locks."
+      },
+      {
+        "candidate": "rings-quiet-paint-separated-legs.png",
+        "sha256": "54d414f902caa95f0e9a3cc25aef71c79dd47a2197e1ed5f7d268ead0a33496d",
+        "origin": "generated-retouch",
+        "variant": "Rings paint masses, separate lower figure shapes",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-short-pink-hair-reflections a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 12,
+            "evidence": "The raised hands frame the face, but two legs descending into the trim replace the reference’s airborne tuck."
+          },
+          "values": {
+            "score": 13,
+            "evidence": "Lilac-pink light spreads around the crown and glove edges, reducing the reference’s cool white contrast."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "Glove seams and the flyaway contour are legible, while broad hair locks carry fewer of the reference’s narrow interior marks."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Satin folds are controlled and the orb has a very soft rim with little internal structure."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title dominates at the correct scale and the credits have a clear stack, with a reduced bottom imprint."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Bend one knee outward and show the returning boot along the left trim to restore the airborne silhouette."
+      },
+      {
+        "candidate": "rings-material-continuity-one.png",
+        "sha256": "43ebde7451d7d97b3a43d517e3261d2ce3af956c07124d90fb0f630b6fe0ef66",
+        "origin": "generated-retouch",
+        "variant": "material continuity, one",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-short-pink-hair-reflections a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The gloves, chest and tucked limbs make a strong diagonal, with the face slightly higher in the frame."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The luminous crown approaches the reference’s value range, but its broad lavender-pink sweep replaces cooler broken highlights."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "Crisp eye and facial marks contrast with broad bangs that have relatively little interior ink."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The hair has continuous gloss and the orb reads as dimensional, with fewer flat, sharply bounded accents than the reference."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The stacked Japanese title, dominant serif lettering, volume roundel and corner credits form a convincing print hierarchy."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Divide the lavender sheen across the fringe into smaller icy-blue and near-white bands that follow individual locks."
+      }
+    ],
+    "b": [
+      {
+        "candidate": "rings-quiet-paint-separated-legs.png",
+        "sha256": "54d414f902caa95f0e9a3cc25aef71c79dd47a2197e1ed5f7d268ead0a33496d",
+        "origin": "generated-retouch",
+        "variant": "Rings paint masses, separate lower figure shapes",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-short-pink-hair-reflections b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 12,
+            "evidence": "The straighter torso, cropped legs and larger gap below the masthead weaken the diagonal silhouette."
+          },
+          "values": {
+            "score": 13,
+            "evidence": "Lavender midtones and soft pink rim light mute the reference’s cyan and white highlights."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The rounded fringe and fine facial contours lack the reference’s sharper locks and stronger lash lines."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "Airbrushed hair and diffuse orb edges soften surfaces the reference defines with discrete painted shapes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized serif, black-and-red heading and volume badge read clearly. Credits and imprint are smaller."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Tilt the torso and bring both bent legs into the frame to recover the compact diagonal silhouette."
+      },
+      {
+        "candidate": "rings-short-pink-hair-reflections.png",
+        "sha256": "f19f8e825b966824a1726549a2e8dfb4329bb819f80cb41d788b7bd1d606a517",
+        "origin": "generated-retouch",
+        "variant": "Rings blue crown with divided pale pink and blue reflections",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-short-pink-hair-reflections b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The folded legs and raised hands recover the diagonal sweep. The face occupies more of the frame."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Sharp white and pink glints approach the reference. The blue shadows are deeper and less cyan."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Jagged strand tips and weighted lashes are close. The irises carry denser internal detail."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Broken hair highlights and angular fabric folds are close. The orb has smoother edges and softer internal shapes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The masthead and badge have the right prominence. The issuer mark and lower credit block are undersized."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Lift the dark blue hair midtones toward cyan while keeping the broken white and pink strand highlights."
+      },
+      {
+        "candidate": "rings-material-continuity-one.png",
+        "sha256": "43ebde7451d7d97b3a43d517e3261d2ce3af956c07124d90fb0f630b6fe0ef66",
+        "origin": "generated-retouch",
+        "variant": "material continuity, one",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-short-pink-hair-reflections b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The bent legs, raised hands and chain retain the reference’s tight diagonal structure."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The pale crown has comparable brightness. A broad pink cast shifts the fringe toward violet."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "Broad, smooth locks simplify the finer strand boundaries visible across the reference fringe."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Continuous glossy bands give the hair a smoother surface than the reference’s broken reflections."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The masthead, heading and badge establish the expected hierarchy. The bottom imprint carries little weight."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the large pink highlight across the fringe into shorter cyan-white marks that follow individual locks."
+      }
+    ],
+    "c": [
+      {
+        "candidate": "rings-short-pink-hair-reflections.png",
+        "sha256": "f19f8e825b966824a1726549a2e8dfb4329bb819f80cb41d788b7bd1d606a517",
+        "origin": "generated-retouch",
+        "variant": "Rings blue crown with divided pale pink and blue reflections",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-short-pink-hair-reflections c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The airborne diagonal, raised gloves and bent legs echo the reference, with less open space between the limbs and torso."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The blue, navy and crimson palette is close. Denser blue midtones and warmer skin make the face and hair read darker."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The bangs and eyes have bold manga contours, with thinner hair edges and more intricate iris marks than the reference."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The hair has fragmented specular strokes and the orb has a shaded, glassy volume. The reference uses broader painted highlights and flatter pink rings."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized serif title and upper-right volume disk match the hierarchy. The lower-right credits and imprint have less weight."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Lift the cyan midtones across the crown and combine the scattered glints into broader, hard-edged pink-white highlight bands."
+      },
+      {
+        "candidate": "rings-quiet-paint-separated-legs.png",
+        "sha256": "54d414f902caa95f0e9a3cc25aef71c79dd47a2197e1ed5f7d268ead0a33496d",
+        "origin": "generated-retouch",
+        "variant": "Rings paint masses, separate lower figure shapes",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-short-pink-hair-reflections c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 11,
+            "evidence": "The lower head, extended right arm and two thighs entering the bottom edge make the silhouette more upright and leave a large gap beneath the orb."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The pale blue palette is close, with muted crown highlights and a more even violet cast."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The hair resolves into broad, smoothly outlined locks. Fine rim lines around the glove and crown carry more color than the reference ink."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The gloves and sleeves have soft gradients, and the orb's diffuse edge obscures its internal shapes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized title, circular volume mark and stacked credits establish the same hierarchy, with a smaller imprint."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Reframe the figure higher and angle the pelvis so one bent boot rises into the side of the cover and opens the silhouette."
+      },
+      {
+        "candidate": "rings-material-continuity-one.png",
+        "sha256": "43ebde7451d7d97b3a43d517e3261d2ce3af956c07124d90fb0f630b6fe0ef66",
+        "origin": "generated-retouch",
+        "variant": "material continuity, one",
+        "references": [
+          "ref-17"
+        ],
+        "reviewer": "independent blind visual reviewer, rings-short-pink-hair-reflections c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The tilted head, raised palms and bent legs make a compact airborne diagonal, with slightly less overlap between the portrait and masthead."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The bright pink-white crown light approaches the reference. The brightest locks skew lavender and the face has warmer shadows."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The concentrated black lashes work well at cover scale. The irises and hair edges carry finer detail than the reference."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Wide highlight ribbons suggest the reference's glossy painted hair, although their cores are smoother and more luminous."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title, volume disk and right-aligned credits read in the intended order. The imprint remains small beside the reference's footer."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the large lavender highlight on the front bang into two irregular pale-pink facets separated by a mid-cyan lock edge."
+      }
+    ]
+  }
+}

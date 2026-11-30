@@ -1,0 +1,535 @@
+{
+  "anchor": "throne-fold-example-rear-knee-light-repeat-2.png",
+  "references": [
+    "ref-14"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, throne-existing-cover-ratio-fit a",
+    "independent blind visual reviewer, throne-existing-cover-ratio-fit b",
+    "independent blind visual reviewer, throne-existing-cover-ratio-fit c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "throne-existing-cover-ratio-fit.png",
+      "reviewed": 3,
+      "wins": 2,
+      "ties": 1,
+      "losses": 0,
+      "style": {
+        "minimum": 75,
+        "median": 76,
+        "maximum": 80
+      },
+      "pairedStyleDifference": {
+        "minimum": 0,
+        "median": 1,
+        "maximum": 1
+      },
+      "quality": {
+        "minimum": 91,
+        "median": 91,
+        "maximum": 92
+      },
+      "type": {
+        "minimum": 97,
+        "median": 97,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, throne-existing-cover-ratio-fit a",
+          "anchorStyle": 75,
+          "style": 75,
+          "quality": 92,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, throne-existing-cover-ratio-fit b",
+          "anchorStyle": 75,
+          "style": 76,
+          "quality": 91,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, throne-existing-cover-ratio-fit c",
+          "anchorStyle": 79,
+          "style": 80,
+          "quality": 91,
+          "type": 97
+        }
+      ]
+    },
+    {
+      "candidate": "throne-figure-contact-guide.png",
+      "reviewed": 3,
+      "wins": 3,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 79,
+        "median": 80,
+        "maximum": 81
+      },
+      "pairedStyleDifference": {
+        "minimum": 2,
+        "median": 4,
+        "maximum": 5
+      },
+      "quality": {
+        "minimum": 91,
+        "median": 94,
+        "maximum": 94
+      },
+      "type": {
+        "minimum": 97,
+        "median": 97,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, throne-existing-cover-ratio-fit a",
+          "anchorStyle": 75,
+          "style": 79,
+          "quality": 94,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, throne-existing-cover-ratio-fit b",
+          "anchorStyle": 75,
+          "style": 80,
+          "quality": 94,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, throne-existing-cover-ratio-fit c",
+          "anchorStyle": 79,
+          "style": 81,
+          "quality": 91,
+          "type": 97
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "a": [
+      {
+        "candidate": "throne-existing-cover-ratio-fit.png",
+        "sha256": "e8fde63da38d40ad534ea6c84d7780ce6605d0db52658c19a4e58afa11fbb5e7",
+        "origin": "generated-retouch",
+        "variant": "Throne proportional frame-only refit using another generated cover for page shape",
+        "references": [
+          "ref-14"
+        ],
+        "reviewer": "independent blind visual reviewer, throne-existing-cover-ratio-fit a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The centered throne, cape triangle and crossed knee establish the pose, with both hands hanging outside the lap."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The red cape, gold trim and cool seat match the major color blocks, while the foreground navy is cooler and darker."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "Facial marks are fine, with considerably more scratchy contour and trim detail across the hair and gloves."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Cape and cuff highlights are glossy and intricate, and the tights use broader, softer value changes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The large serif title, left badge and right credits track the reference, with a much smaller footer mark."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Angle the forearms inward so the gloved fingers settle beside the crossed knee."
+      },
+      {
+        "candidate": "throne-fold-example-rear-knee-light-repeat-2.png",
+        "sha256": "ec938d62a1165b721891b32ed5c78616e4abc254c922af214044330ef29b33a9",
+        "origin": "generated-retouch",
+        "variant": "reflection repeatability, repeat-2",
+        "references": [
+          "ref-14"
+        ],
+        "reviewer": "independent blind visual reviewer, throne-existing-cover-ratio-fit a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The high knee and broad cape under the centered head fit the cover silhouette, while the vertical hands widen the lap."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Blue, crimson and gold sit in comparable blocks, with deeper navy legs and stronger red saturation."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The small facial contours are crisp, while the gloves and epaulettes have denser short marks and outline variation."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Strong cape sheen and small metallic gleams contrast with the smoother, less segmented stocking shadows."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The badge, credits and overscale title remain legible around the figure, and the imprint is visually minor."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add a compact, sharply bounded lavender knee highlight and a separate dark reflection along the crossing."
+      },
+      {
+        "candidate": "throne-figure-contact-guide.png",
+        "sha256": "1a13c9cf3033ad139ee16fbcf66b7253830b94eb315e6ec6b6ef178b324f1658",
+        "origin": "generated-retouch",
+        "variant": "figure contact, guide",
+        "references": [
+          "ref-14"
+        ],
+        "reviewer": "independent blind visual reviewer, throne-existing-cover-ratio-fit a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "Inward forearms and hands closer to the knee are the nearest match to the reference’s compact seated pose."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The warm red cape and cool chair read immediately, with a darker, more blue-toned foreground leg."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The gloves are cleaner and have more economical internal marks, while the decorations retain dense edge detail."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Broad glove planes and cape folds read clearly, though the knee still has a long, soft highlight."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title, number and credit groups match the reference’s relative positions, with a subtler publisher mark."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Shorten the lavender sheen on the crossed knee into a firmer, compact shape and separate it from the lower blue midtone."
+      }
+    ],
+    "b": [
+      {
+        "candidate": "throne-fold-example-rear-knee-light-repeat-2.png",
+        "sha256": "ec938d62a1165b721891b32ed5c78616e4abc254c922af214044330ef29b33a9",
+        "origin": "generated-retouch",
+        "variant": "reflection repeatability, repeat-2",
+        "references": [
+          "ref-14"
+        ],
+        "reviewer": "independent blind visual reviewer, throne-existing-cover-ratio-fit b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The centered throne and crossed legs read immediately. The higher knee and outward-hanging hands shift the pose."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The cape is brighter crimson and the trousers are bluer, with softer transitions through the knee light."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The finer facial strokes and irregular glove contours depart from the reference’s clean, decisive outlines."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Metal trim and cape highlights are busier. The raised knee has a smoother finish."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The masthead, badge and side credits follow the reference’s hierarchy. The bottom imprint is much lighter."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Angle both wrists inward and rest the fingers closer to the crossed leg to recover the reference’s arm silhouette."
+      },
+      {
+        "candidate": "throne-existing-cover-ratio-fit.png",
+        "sha256": "e8fde63da38d40ad534ea6c84d7780ce6605d0db52658c19a4e58afa11fbb5e7",
+        "origin": "generated-retouch",
+        "variant": "Throne proportional frame-only refit using another generated cover for page shape",
+        "references": [
+          "ref-14"
+        ],
+        "reviewer": "independent blind visual reviewer, throne-existing-cover-ratio-fit b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The cape fills the crop and frames the crossed legs. The nearly vertical hands change the lower silhouette."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "Electric reds and cool blue shadows intensify the reference’s more restrained values."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The cape edges have clear weight. Fine, irregular marks around the glove fingers and facial features accumulate."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Busy satin glints and gold trim contrast with the broad, soft treatment of the knee and trouser leg."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The large serif and split-color heading give the right top hierarchy. Credits and imprint have less visual mass."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Define the lavender knee highlight with a firmer edge and a dark violet shape immediately beneath it."
+      },
+      {
+        "candidate": "throne-figure-contact-guide.png",
+        "sha256": "1a13c9cf3033ad139ee16fbcf66b7253830b94eb315e6ec6b6ef178b324f1658",
+        "origin": "generated-retouch",
+        "variant": "figure contact, guide",
+        "references": [
+          "ref-14"
+        ],
+        "reviewer": "independent blind visual reviewer, throne-existing-cover-ratio-fit b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "Inward-angled forearms frame the raised knee in a silhouette closest to the reference."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The recurring red, gold and violet values are recognizable. The cape is hotter and the legs are bluer."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Cleaner, more continuous glove contours match the reference more closely. The face still uses finer strokes."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Broad glove planes communicate the material well. Smooth trouser gradients soften the reference’s faceted sheen."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The masthead, split-color heading, badge and credits hold their positions. The publisher mark is small and light."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Darken the slate-blue trousers toward violet-black and give the lavender knee reflection a more sharply faceted edge."
+      }
+    ],
+    "c": [
+      {
+        "candidate": "throne-figure-contact-guide.png",
+        "sha256": "1a13c9cf3033ad139ee16fbcf66b7253830b94eb315e6ec6b6ef178b324f1658",
+        "origin": "generated-retouch",
+        "variant": "figure contact, guide",
+        "references": [
+          "ref-14"
+        ],
+        "reviewer": "independent blind visual reviewer, throne-existing-cover-ratio-fit c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The centered, low-angle throne pose and inward-slanting gloves are close. The foreground leg fills more of the lower frame."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Crimson, deep blue, lavender and gold follow the reference. The cape is brighter and the face has less pale frontal light."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The face, hair and collar use finer marks and more small internal edges than the reference's broad contours."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The cape and gold trim have concentrated reflective detail. The reference groups these into larger, simpler color shapes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The left-side volume disk, stacked upper-right credits and black serif masthead establish the same rhythm. The imprint has less contrast and scale."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Group the cape reflections under each epaulette into a few wider angular planes and remove the small bright creases between them."
+      },
+      {
+        "candidate": "throne-existing-cover-ratio-fit.png",
+        "sha256": "e8fde63da38d40ad534ea6c84d7780ce6605d0db52658c19a4e58afa11fbb5e7",
+        "origin": "generated-retouch",
+        "variant": "Throne proportional frame-only refit using another generated cover for page shape",
+        "references": [
+          "ref-14"
+        ],
+        "reviewer": "independent blind visual reviewer, throne-existing-cover-ratio-fit c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The cross-legged silhouette and throne symmetry are close. Both gloves hang more vertically over the armrests and frame the knee farther outward."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Strong red and gold accents work against dark blue. The concentrated pink cape highlights are more saturated than the reference."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The fine glove creases, hair strands and elaborate collar marks make the linework busier than the reference."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Sharp streaks in the cape and reflective flecks on the epaulettes give the surfaces a more polished finish than the reference's flatter paint."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The large title, left volume badge and compact right credits read as a volume cover. The footer has a much quieter imprint."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Turn the inner glove fingers diagonally toward the lap and group the existing creases into two blue-gray shadow shapes per hand."
+      },
+      {
+        "candidate": "throne-fold-example-rear-knee-light-repeat-2.png",
+        "sha256": "ec938d62a1165b721891b32ed5c78616e4abc254c922af214044330ef29b33a9",
+        "origin": "generated-retouch",
+        "variant": "reflection repeatability, repeat-2",
+        "references": [
+          "ref-14"
+        ],
+        "reviewer": "independent blind visual reviewer, throne-existing-cover-ratio-fit c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The figure sits higher in the frame, and the larger knee and vertical hanging gloves give the lower half more visual weight."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The blue-gold backdrop and crimson cape are close in hue. The face is darker and warmer than the reference's pink-white front light."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Facial features and glove folds have fine, angular internal marks, with less of the reference's simple contour emphasis."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The knee uses broad lavender and slate planes. The cape and collar have comparatively dense specular detail."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The masthead, tucked-in volume circle and right credit stack preserve the hierarchy. The bottom-left imprint is small and low contrast."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Ease the foreground knee down and slightly reduce its scale to restore more space for the chest and the arms of the throne."
+      }
+    ]
+  }
+}

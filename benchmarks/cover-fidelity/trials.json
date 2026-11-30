@@ -39578,6 +39578,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Remove the small white highlights around the eyes and nose, keeping just a broad blush plane and the strongest eye catches."
+    },
+    {
+      "candidate": "rings-short-pink-hair-reflections.png",
+      "sha256": "f19f8e825b966824a1726549a2e8dfb4329bb819f80cb41d788b7bd1d606a517",
+      "origin": "generated-retouch",
+      "variant": "Rings blue crown with divided pale pink and blue reflections",
+      "references": [
+        "ref-17"
+      ],
+      "reviewer": "independent blind visual reviewer, rings-short-pink-hair-reflections a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "Raised gloves and tucked legs recover the reference’s airborne diagonal, with more chain visible beneath the figure."
+        },
+        "values": {
+          "score": 13,
+          "evidence": "Deeper navy and concentrated pink streaks darken the hair relative to the reference’s icy cyan crown."
+        },
+        "drawing": {
+          "score": 13,
+          "evidence": "Fine lashes and facial contours read clearly, while internal hair strokes are denser and less distinctly grouped."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "Gloves and garments have a convincing satin finish, and the pink orb reads as glossy lobes."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The oversized serif title, outlined volume circle, and compact credits reproduce the hierarchy, with a smaller imprint."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Lighten the crown to pale cyan and break the brightest highlight into spaced, hard-edged bands across the locks."
+    },
+    {
+      "candidate": "throne-existing-cover-ratio-fit.png",
+      "sha256": "e8fde63da38d40ad534ea6c84d7780ce6605d0db52658c19a4e58afa11fbb5e7",
+      "origin": "generated-retouch",
+      "variant": "Throne proportional frame-only refit using another generated cover for page shape",
+      "references": [
+        "ref-14"
+      ],
+      "reviewer": "independent blind visual reviewer, throne-existing-cover-ratio-fit a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The centered throne, cape triangle and crossed knee establish the pose, with both hands hanging outside the lap."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The red cape, gold trim and cool seat match the major color blocks, while the foreground navy is cooler and darker."
+        },
+        "drawing": {
+          "score": 13,
+          "evidence": "Facial marks are fine, with considerably more scratchy contour and trim detail across the hair and gloves."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "Cape and cuff highlights are glossy and intricate, and the tights use broader, softer value changes."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The large serif title, left badge and right credits track the reference, with a much smaller footer mark."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Angle the forearms inward so the gloved fingers settle beside the crossed knee."
     }
   ],
   "crossChecks": [
@@ -61876,6 +61968,182 @@
         "type": 95
       },
       "note": "Break the smooth fringe sheen into irregular cool white and lavender strokes."
+    },
+    {
+      "candidate": "rings-quiet-paint-separated-legs.png",
+      "reference": "ref-17",
+      "group": "rings-short-pink-hair-reflections-a",
+      "scores": {
+        "style": 70,
+        "quality": 90,
+        "type": 95
+      },
+      "note": "Bend one knee outward and show the returning boot along the left trim to restore the airborne silhouette."
+    },
+    {
+      "candidate": "rings-material-continuity-one.png",
+      "reference": "ref-17",
+      "group": "rings-short-pink-hair-reflections-a",
+      "scores": {
+        "style": 75,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Divide the lavender sheen across the fringe into smaller icy-blue and near-white bands that follow individual locks."
+    },
+    {
+      "candidate": "rings-quiet-paint-separated-legs.png",
+      "reference": "ref-17",
+      "group": "rings-short-pink-hair-reflections-b",
+      "scores": {
+        "style": 67,
+        "quality": 87,
+        "type": 95
+      },
+      "note": "Tilt the torso and bring both bent legs into the frame to recover the compact diagonal silhouette."
+    },
+    {
+      "candidate": "rings-short-pink-hair-reflections.png",
+      "reference": "ref-17",
+      "group": "rings-short-pink-hair-reflections-b",
+      "scores": {
+        "style": 80,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Lift the dark blue hair midtones toward cyan while keeping the broken white and pink strand highlights."
+    },
+    {
+      "candidate": "rings-material-continuity-one.png",
+      "reference": "ref-17",
+      "group": "rings-short-pink-hair-reflections-b",
+      "scores": {
+        "style": 76,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Break the large pink highlight across the fringe into shorter cyan-white marks that follow individual locks."
+    },
+    {
+      "candidate": "rings-short-pink-hair-reflections.png",
+      "reference": "ref-17",
+      "group": "rings-short-pink-hair-reflections-c",
+      "scores": {
+        "style": 79,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Lift the cyan midtones across the crown and combine the scattered glints into broader, hard-edged pink-white highlight bands."
+    },
+    {
+      "candidate": "rings-quiet-paint-separated-legs.png",
+      "reference": "ref-17",
+      "group": "rings-short-pink-hair-reflections-c",
+      "scores": {
+        "style": 71,
+        "quality": 87,
+        "type": 95
+      },
+      "note": "Reframe the figure higher and angle the pelvis so one bent boot rises into the side of the cover and opens the silhouette."
+    },
+    {
+      "candidate": "rings-material-continuity-one.png",
+      "reference": "ref-17",
+      "group": "rings-short-pink-hair-reflections-c",
+      "scores": {
+        "style": 82,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Break the large lavender highlight on the front bang into two irregular pale-pink facets separated by a mid-cyan lock edge."
+    },
+    {
+      "candidate": "throne-fold-example-rear-knee-light-repeat-2.png",
+      "reference": "ref-14",
+      "group": "throne-existing-cover-ratio-fit-a",
+      "scores": {
+        "style": 75,
+        "quality": 91,
+        "type": 97
+      },
+      "note": "Add a compact, sharply bounded lavender knee highlight and a separate dark reflection along the crossing."
+    },
+    {
+      "candidate": "throne-figure-contact-guide.png",
+      "reference": "ref-14",
+      "group": "throne-existing-cover-ratio-fit-a",
+      "scores": {
+        "style": 79,
+        "quality": 94,
+        "type": 97
+      },
+      "note": "Shorten the lavender sheen on the crossed knee into a firmer, compact shape and separate it from the lower blue midtone."
+    },
+    {
+      "candidate": "throne-fold-example-rear-knee-light-repeat-2.png",
+      "reference": "ref-14",
+      "group": "throne-existing-cover-ratio-fit-b",
+      "scores": {
+        "style": 75,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Angle both wrists inward and rest the fingers closer to the crossed leg to recover the reference’s arm silhouette."
+    },
+    {
+      "candidate": "throne-existing-cover-ratio-fit.png",
+      "reference": "ref-14",
+      "group": "throne-existing-cover-ratio-fit-b",
+      "scores": {
+        "style": 76,
+        "quality": 91,
+        "type": 97
+      },
+      "note": "Define the lavender knee highlight with a firmer edge and a dark violet shape immediately beneath it."
+    },
+    {
+      "candidate": "throne-figure-contact-guide.png",
+      "reference": "ref-14",
+      "group": "throne-existing-cover-ratio-fit-b",
+      "scores": {
+        "style": 80,
+        "quality": 94,
+        "type": 97
+      },
+      "note": "Darken the slate-blue trousers toward violet-black and give the lavender knee reflection a more sharply faceted edge."
+    },
+    {
+      "candidate": "throne-figure-contact-guide.png",
+      "reference": "ref-14",
+      "group": "throne-existing-cover-ratio-fit-c",
+      "scores": {
+        "style": 81,
+        "quality": 91,
+        "type": 97
+      },
+      "note": "Group the cape reflections under each epaulette into a few wider angular planes and remove the small bright creases between them."
+    },
+    {
+      "candidate": "throne-existing-cover-ratio-fit.png",
+      "reference": "ref-14",
+      "group": "throne-existing-cover-ratio-fit-c",
+      "scores": {
+        "style": 80,
+        "quality": 91,
+        "type": 97
+      },
+      "note": "Turn the inner glove fingers diagonally toward the lap and group the existing creases into two blue-gray shadow shapes per hand."
+    },
+    {
+      "candidate": "throne-fold-example-rear-knee-light-repeat-2.png",
+      "reference": "ref-14",
+      "group": "throne-existing-cover-ratio-fit-c",
+      "scores": {
+        "style": 79,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Ease the foreground knee down and slightly reduce its scale to restore more space for the chest and the arms of the throne."
     }
   ]
 }

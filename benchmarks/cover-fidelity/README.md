@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **82.2/100** for style, with a range of **77–86/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. The latest Leap replacement beat the outgoing cover in all three matched style reviews and scored 92–94 for finish. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.8/100** for style, with a range of **77–86/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. All ten renders are within 0.13% of their reference aspect ratios. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -1306,6 +1306,16 @@ GPT Image grouped the palm shading into broader pink and ivory paint while leavi
 GPT Image used two matching crops to turn broad glossy hair reflections into short separated blue and lavender marks on the existing teal locks. It scored 86, 87 and 86 for style against 82, 83 and 84 for the starting cover. Illustration finish scored 94, 94 and 92 and cover type scored 98, 99 and 95. Reviewers saw more distinct painted reflections and flagged the dense bright detail on the glove and face. The edit held the source aspect ratio within 0.13% and changed 3.08% of sampled pixels outside the planned window. It enters the shortlist at 86. [Prompt and crops](leap-broken-fringe-and-bun-light-experiments.json) · [Blind comparisons](leap-broken-fringe-and-bun-light-paired.json) · [Measurements](leap-broken-fringe-and-bun-light-measurements.json)
 
 The ten-cover average rises from 81.9 to 82.2, with zero covers at 100. The ledger holds 860 renders and 1,826 blind rechecks. [Updated selection](reviews.json)
+
+## Separating the pink hair highlights on Rings
+
+The two-crop GPT Image edit broke the pink reflection into shorter pale marks. It scored 73, 80 and 79 for style against 75, 76 and 82 for the selected cover. Its illustration finish scores were 92, 92 and 91. Reviewers saw more distinct reflections and a darker blue crown. In the crown crop, mean luminance fell from 0.639 to 0.589, versus 0.698 in the reference. The edit held the aspect ratio within 0.07% and changed 1.02% of sampled pixels outside the planned window. The current cover stays selected. [Prompt and crops](rings-short-pink-hair-reflections-experiments.json) · [Blind comparisons](rings-short-pink-hair-reflections-paired.json) · [Measurements](rings-short-pink-hair-reflections-measurements.json)
+
+## Matching Throne's paper proportions
+
+GPT Image refit the complete selected cover from 941 × 1672 to 954 × 1648 using an earlier original render as a frame reference. The refit and the earlier render both measure within 0.07% of the reference ratio. The refit scored 75, 76 and 80 for style, compared with 75, 75 and 79 for its starting image. The earlier render, with gloves angled toward the knee, led all three reviews at 79, 80 and 81 for style, with finish scores of 94, 94 and 91 and cover type at 97 throughout. [Exact prompt and inputs](throne-existing-cover-ratio-fit-experiments.json) · [Blind comparisons](throne-existing-cover-ratio-fit-paired.json) · [Frame and paint measurements](throne-existing-cover-ratio-fit-measurements.json)
+
+The earlier render joins the shortlist at its lowest matched score of 79. The outgoing score of 83 was from older reviewers, so the recorded mean falls from 82.2 to 81.8 despite three direct wins. All ten selected renders now match the reference ratios within 0.13%. Zero reach 100 for style. The ledger holds 862 renders and 1,842 blind rechecks. [Updated selection](reviews.json)
 
 ## Run the benchmark
 
