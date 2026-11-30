@@ -2,6 +2,7 @@ import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { renderCraft } from './lib/craft-render.mjs';
 import { InputError, makeJobs } from './lib/jobs.mjs';
 import { makeOpenAI } from './lib/openai.mjs';
 import { threshold } from './lib/quality.mjs';
@@ -91,6 +92,7 @@ const server = createServer(async (request, response) => {
       if (path === '/api/studio') return json(response, 200, {
         configured: provider.ready, profile: profile.name, threshold, samples, imageModel: provider.imageModel, reviewModel: provider.reviewModel,
       });
+      if (path === '/api/craft/config') return json(response, 200, { configured: provider.ready, imageModel: provider.imageModel });
       if (path === '/api/runs') return json(response, 200, await jobs.list());
       const [empty, first, second, third, fourth, ...extra] = path.split('/');
       if (empty === '' && first === 'examples' && !third && examples.has(second)) {
@@ -108,6 +110,15 @@ const server = createServer(async (request, response) => {
       }
     }
     if (request.method === 'POST') {
+      if (path === '/api/craft/render') {
+        const input = await body(request);
+        try {
+          return send(response, 200, 'image/png', await renderCraft(input, provider));
+        } catch (error) {
+          if (error instanceof InputError) throw error;
+          return json(response, 502, { error: error.message });
+        }
+      }
       if (path === '/api/runs') return json(response, 202, await jobs.create(await body(request)));
       const match = /^\/api\/runs\/([a-f0-9-]+)\/resume$/.exec(path);
       if (match) return json(response, 202, await jobs.resume(match[1], await body(request)));

@@ -10,6 +10,10 @@ let draft = { mode: 'generate', canvas: { width: 1024, height: 1536 }, decisions
 let compiledFormat;
 let jsonEdited = false;
 let experiment;
+let renderConfig;
+let renderInputs;
+let rendering = false;
+let renderUrl;
 
 for (const [key, description] of labels) {
   const row = document.createElement('div');
@@ -49,6 +53,8 @@ function clearOutput() {
   $('save-output').disabled = true;
   $('attachment-panel').hidden = true;
   $('warnings').hidden = true;
+  renderInputs = undefined;
+  updateRenderButton();
 }
 
 function useDraft(value, retainOmission = false) {
@@ -179,6 +185,7 @@ function download(name, value, type) {
 
 function compileSettings(input, target) {
   return {
+    model: renderConfig?.imageModel,
     quality: $('quality').value,
     fitCanvas: target === 'api' && $('fit-canvas').checked,
     compactEdit: input.mode === 'edit' && $('compact-edit').checked,
@@ -214,9 +221,109 @@ function compileDraft() {
     $('attachments').replaceChildren(...result.references.map(({ role, file }) => item(role + ' · ' + file)));
     $('warnings').hidden = result.warnings.length === 0;
     $('warnings').replaceChildren(...result.warnings.map(({ path, message }) => item(path + ' · ' + message)));
+    prepareRender(result.references);
     announce('Compiled. ' + (result.references.length ? 'Attach the listed images in order.' : 'No image attachments required.'));
   } catch (error) {
     announce(error.message, true);
+  }
+}
+
+function updateRenderButton() {
+  const missing = [...$('render-files').querySelectorAll('input')].some(input => !input.files.length);
+  $('render-button').disabled = !renderConfig?.configured || !renderInputs || renderInputs.length > 16 ||
+    missing || rendering;
+}
+
+function prepareRender(references) {
+  renderInputs = references;
+  const container = $('render-files');
+  const previous = new Map([...container.children].map(row => [row.dataset.key, row]));
+  container.replaceChildren(...references.map(({ id, file, role }, index) => {
+    const key = JSON.stringify([id, file]);
+    const row = previous.get(key) ?? document.createElement('div');
+    row.className = 'field';
+    row.dataset.key = key;
+    let input = row.querySelector('input');
+    if (!input) {
+      input = document.createElement('input');
+      input.type = 'file';
+      input.accept = 'image/png,image/jpeg,image/webp';
+      row.append(document.createElement('label'), input);
+    }
+    input.id = 'render-input-' + (index + 1);
+    const label = row.querySelector('label');
+    label.htmlFor = input.id;
+    label.textContent = 'Image ' + (index + 1) + ' · ' + role + ' · ' + file;
+    return row;
+  }));
+  $('render-access').textContent = renderConfig?.configured
+    ? renderConfig.imageModel + ' · One billable image per render. PNG, JPEG or WebP up to 4 MiB per file.'
+    : 'Set OPENAI_API_KEY on the server to render drafts.';
+  if (references.length > 16) $('render-access').textContent = 'Render supports up to 16 image attachments.';
+  updateRenderButton();
+}
+
+function readUpload(file) {
+  return new Promise((resolve, reject) => {
+    if (!file || file.size > 4 * 1024 * 1024) {
+      reject(new Error('Choose an image up to 4 MiB for each attachment.'));
+      return;
+    }
+    const reader = new FileReader();
+    reader.onload = () => resolve(reader.result);
+    reader.onerror = () => reject(new Error('Could not read ' + file.name + '.'));
+    reader.readAsDataURL(file);
+  });
+}
+
+async function renderImage() {
+  if ($('render-button').disabled) return;
+  const input = currentDraft();
+  const { quality, fitCanvas, compactEdit } = compileSettings(input, $('target').value);
+  const withoutReference = $('omit').value || undefined;
+  const files = [...$('render-files').querySelectorAll('input')].map(field => field.files[0]);
+  const status = $('render-status');
+  status.removeAttribute('data-error');
+  status.textContent = 'Rendering the submitted draft…';
+  rendering = true;
+  updateRenderButton();
+  try {
+    const uploads = await Promise.all(files.map(readUpload));
+    const response = await fetch('/api/craft/render', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ draft: input, quality, fitCanvas, compactEdit, withoutReference, uploads }),
+    });
+    if (!response.ok) {
+      const failure = await response.json().catch(() => ({}));
+      throw new Error(failure.error || 'The render could not be completed.');
+    }
+    const png = await response.blob();
+    if (png.type !== 'image/png') throw new Error('The render did not return a PNG.');
+    if (renderUrl) URL.revokeObjectURL(renderUrl);
+    renderUrl = URL.createObjectURL(png);
+    $('render-preview').src = renderUrl;
+    $('render-preview').hidden = false;
+    $('render-download').href = renderUrl;
+    $('render-download').hidden = false;
+    status.textContent = 'Image ready to download.';
+  } catch (error) {
+    status.textContent = error.message;
+    status.setAttribute('data-error', '');
+  } finally {
+    rendering = false;
+    updateRenderButton();
+  }
+}
+
+async function loadRenderConfig() {
+  try {
+    const response = await fetch('/api/craft/config');
+    if (!response.ok) throw new Error('Could not check render access.');
+    renderConfig = await response.json();
+    if (renderInputs) compileDraft();
+  } catch {
+    $('render-access').textContent = 'Render access could not be checked. Reload the page to try again.';
   }
 }
 
@@ -404,6 +511,13 @@ $('save-output').addEventListener('click', () => {
   download(plain ? 'gpt-image-prompt.txt' : 'gpt-image-' + compiledFormat + '.json', $('compiled').value,
     plain ? 'text/plain' : 'application/json');
 });
+$('render-files').addEventListener('change', updateRenderButton);
+$('render-button').addEventListener('click', renderImage);
+$('render-jump').addEventListener('click', () => {
+  const panel = $('render-panel');
+  panel.open = true;
+  panel.querySelector('summary').focus({ preventScroll: true });
+});
 
 $('experiment-jump').addEventListener('click', () => {
   const panel = $('experiment-panel');
@@ -460,3 +574,4 @@ $('experiment-download').addEventListener('click', () => {
 
 useDraft(draft);
 loadExample();
+loadRenderConfig();

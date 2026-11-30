@@ -114,12 +114,25 @@
           <button class="button primary" type="submit" form="draft-form">Compile prompt <span aria-hidden="true">↗</span></button>
           <button class="button secondary" type="button" id="copy" disabled>Copy</button>
           <button class="button secondary" type="button" id="save-output" disabled>Download</button>
+          <a class="button secondary" id="render-jump" href="#render-panel">Render draft</a>
           <a class="button secondary" id="experiment-jump" href="#experiment-panel">Compare variants</a>
         </div>
         <p id="craft-status" class="hint craft-status" role="status" aria-live="polite">Loading example draft…</p>
         <div class="field"><label for="compiled">Compiled output</label><textarea id="compiled" readonly rows="14" spellcheck="false"></textarea></div>
         <div id="attachment-panel" hidden><h3>Attachment order</h3><p class="hint">Use the listed files when running the prompt. JSON keeps paths as entered.</p><ol id="attachments"></ol></div>
         <ul id="warnings" class="craft-warnings" hidden></ul>
+        <details id="render-panel" class="craft-advanced craft-render">
+          <summary>Render with GPT Image</summary>
+          <p class="hint">Choose Image API manifest to set quality or fit the canvas. Pick a local image for each attachment before rendering.</p>
+          <p id="render-access" class="hint">Checking API access…</p>
+          <div id="render-files"></div>
+          <div class="actions">
+            <button class="button primary" type="button" id="render-button" disabled>Render image</button>
+            <a class="button secondary" id="render-download" download="gpt-image-render.png" hidden>Download PNG</a>
+          </div>
+          <p id="render-status" class="hint craft-status" role="status" aria-live="polite"></p>
+          <img id="render-preview" alt="Generated image from the submitted draft" hidden>
+        </details>
       </section>
     </div>
     <details class="craft-advanced craft-experiment" id="experiment-panel">

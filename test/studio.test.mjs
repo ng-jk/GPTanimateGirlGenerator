@@ -5,6 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { makeJobs } from '../lib/jobs.mjs';
 import { makeOpenAI } from '../lib/openai.mjs';
+import { renderCraft } from '../lib/craft-render.mjs';
 
 const png = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
 const passing = { style: 90, quality: 90, type: 90, notes: 'Close match', revision: '' };
@@ -93,10 +94,55 @@ test('the server sends image and review API payloads with separate fresh request
   await provider.generate('A brief', [ref]);
   assert.equal(calls[1].url, 'https://api.openai.com/v1/images/edits');
   assert.equal(calls[1].options.body.get('image[]').name, ref.name);
+  assert.match(calls[1].options.body.get('prompt'), /style references only/);
   assert.deepEqual(await provider.review(png, [ref], 'Style direction', scene), passing);
   assert.equal(calls[2].url, 'https://api.openai.com/v1/responses');
   const request = JSON.parse(calls[2].options.body);
   assert.equal(request.store, false);
   assert.equal(request.text.format.strict, true);
   assert.equal(request.input[0].content.filter(({ type }) => type === 'input_image').length, 2);
+});
+
+test('Prompt Craft renders compiled edit roles in upload order and sends the fitted canvas', async () => {
+  const calls = [];
+  const provider = makeOpenAI({
+    apiKey: 'fixture',
+    imageModel: 'gpt-image-2',
+    async fetcher(url, options) {
+      calls.push({ url, options });
+      return new Response(JSON.stringify({ data: [{ b64_json: png.toString('base64') }] }));
+    },
+  });
+  const example = new URL('../skills/gpt-image-prompt-craft/examples/local-cover-edit.json', import.meta.url);
+  const draft = JSON.parse(await readFile(example, 'utf8'));
+  draft.canvas = { width: 954, height: 1648 };
+  const attachment = (number) => 'data:image/png;base64,' + Buffer.concat([png, Buffer.from([number])]).toString('base64');
+  const options = { draft, quality: 'medium', fitCanvas: true, compactEdit: true };
+  const omitted = draft.references[1].id;
+  const missing = renderCraft({ ...options, uploads: [attachment(1)] }, provider);
+  await assert.rejects(missing, /Choose one file for each included attachment/);
+  await assert.rejects(renderCraft({ ...options, withoutReference: draft.references[0].id }, provider), /edit target is required/);
+  assert.equal(calls.length, 0);
+
+  assert.deepEqual(await renderCraft({ ...options, uploads: [attachment(1), attachment(2)] }, provider), png);
+  const { url, options: request } = calls[0];
+  assert.equal(url, 'https://api.openai.com/v1/images/edits');
+  assert.equal(request.body.get('size'), '960x1648');
+  assert.equal(request.body.get('quality'), 'medium');
+  assert.match(request.body.get('prompt'), /Image 1 \(target\):/);
+  assert.match(request.body.get('prompt'), /Image 2 \(insert\):/);
+  assert.doesNotMatch(request.body.get('prompt'), /style references only/);
+  const files = request.body.getAll('image[]');
+  assert.deepEqual(await Promise.all(files.map(async file => new Uint8Array(await file.arrayBuffer()).at(-1))), [1, 2]);
+
+  await renderCraft({ ...options, withoutReference: omitted, uploads: [attachment(1)] }, provider);
+  assert.equal(calls[1].options.body.getAll('image[]').length, 1);
+  assert.doesNotMatch(calls[1].options.body.get('prompt'), /Image 2/);
+
+  const story = new URL('../skills/gpt-image-prompt-craft/examples/two-panel.json', import.meta.url);
+  const generation = JSON.parse(await readFile(story, 'utf8'));
+  assert.deepEqual(await renderCraft({ draft: generation, quality: 'low' }, provider), png);
+  assert.equal(calls[2].url, 'https://api.openai.com/v1/images/generations');
+  assert.equal(JSON.parse(calls[2].options.body).quality, 'low');
+  assert.equal(calls.length, 3);
 });

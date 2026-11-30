@@ -30,6 +30,10 @@
 .craft-status { white-space: pre-wrap; overflow-wrap: anywhere; margin: 13px 0; }
 .craft-status[data-error] { color: var(--dark-red); }
 .craft-warnings, #attachments, #experiment-attachments { padding-left: 22px; margin: 8px 0 0; color: var(--muted); font-size: 13px; overflow-wrap: anywhere; }
+.craft-render { margin-top: 20px; }
+.craft-render label { overflow-wrap: anywhere; }
+.craft-render input[type="file"] { display: block; max-width: 100%; margin-top: 4px; }
+.craft-render img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
 .craft-experiment { margin-top: 32px; }
 .craft-experiment summary { font: 700 clamp(23px, 3vw, 38px)/1.2 var(--serif); }
 .craft-experiment-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 14px; }

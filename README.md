@@ -16,6 +16,8 @@ Run `npm start` and open the Prompt Craft workspace. Edit the seven visual decis
 
 In **Matched experiments**, paste or open a matrix JSON for the current draft. **Use optional attachments** starts a test with and without an optional image. Compile the experiment, then select a variant to inspect its changes, attachment order, and output. Download the full manifest to keep the baseline and all variant payloads together. The workspace uses the same matrix format as the CLI. [Example matrix](skills/gpt-image-prompt-craft/examples/reference-experiment.json)
 
+To render the current draft in the workspace, set `OPENAI_API_KEY` on the local server and open **Render with GPT Image**. Pick a local PNG, JPEG or WebP for each included reference, following the displayed order. Edit mode sends the target first. Choose **Image API manifest** to set quality or fit the canvas, then render and download the PNG. Each render makes one billable Image API request. [OpenAI Image API guide](https://developers.openai.com/api/docs/guides/image-generation)
+
 ### Command line
 
 Run these from the skill folder.
@@ -53,4 +55,4 @@ The previous Cover Studio browser app and ten illustrations are retained in this
 
 ## Test
 
-`npm --prefix skills/gpt-image-prompt-craft test` checks the toolkit. `npm test` checks the older browser app's generation API contract and retry behavior.
+`npm --prefix skills/gpt-image-prompt-craft test` checks the toolkit. `npm test` checks the Prompt Craft render request, the Cover Studio API contract and retry behavior.
