@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.2/100** for style, with a range of **78–83/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. Later comparisons put the selected Action cover's finish below 90. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.4/100** for style, with a range of **79–83/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. Later comparisons put the selected Action cover's finish below 90. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -1120,6 +1120,12 @@ Both stayed within 0.13% of the source ratio. The combined edit changed 1.81% of
 Both edits used the same cloth crops and replaced the bright chest streaks with a broad dusty mauve light over indigo shade. The second also muted the raised sleeve. The chest-only edit scored 82, 80, 83 and 84 for style. It beat the immediate target twice at 83 to 80 and 84 to 81. The combined edit scored 79, 83, 79 and 83. Both cleared the finish and type thresholds in all four reviews. The selected cover scored 82 in both matched groups. Reviewers found the new shadow structure closer, with chest folds that were too smooth and an especially even sleeve gradient in the combined edit. [Exact prompts and crop recipe](epee-uniform-shadow-masses-experiments.json) · [Four blind comparisons](epee-uniform-shadow-masses-paired.json)
 
 Both renders stayed within 0.13% of the source ratio. Outside the two planned cloth windows, 4.25% of sampled pixels changed in the chest-only edit and 8.61% in the combined edit. The ten-cover shortlist averages 81.2, with zero at 100. The ledger holds 806 renders and 1,556 blind rechecks. [Frame, paint and drift measurements](epee-uniform-shadow-masses-measurements.json)
+
+## Placing a single tapered cloth crease on Épée
+
+Both edits added an angled crease and a short violet half-tone to the rounded chest repaint. The second attached a transparent plate locating the two shapes. The plate edit scored 80 and 84 against the selected cover's 76 and 78, then 84 and 86 against the chest repaint's 81 and 80. The words-only edit scored 78, 81, 83 and 82. The plate edit cleared all four finish reviews at 92–93. Reviewers saw a more convincing fold and better connected shade. They still found the crease longer and sharper than the source and saw heavier eyelids and a broader front fringe. [Exact prompts and placement recipe](epee-tapered-cloth-fold-experiments.json) · [Four blind comparisons](epee-tapered-cloth-fold-paired.json)
+
+Both renders stayed within 0.07% of the reference aspect ratio. The plate version changed 2.00% of sampled pixels outside the cloth window, compared with 0.87% for words alone. It joins the selection at its lowest score of 80. The ten-cover average rises to 81.4, with zero at 100. The ledger holds 808 renders and 1,566 blind rechecks. [Frame, paint and drift measurements](epee-tapered-cloth-fold-measurements.json) · [Updated selection](reviews.json)
 
 ## Run the benchmark
 

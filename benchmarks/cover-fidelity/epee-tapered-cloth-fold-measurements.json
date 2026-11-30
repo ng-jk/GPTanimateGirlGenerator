@@ -1,0 +1,479 @@
+{
+  "reference": "ref-03",
+  "sourceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+  "anchor": "epee-rear-hair-paint-planes-words.png",
+  "anchorSha256": "6484fb584e5ead67fd1c11ca22be628aaa2487c4c3a8a51348a81c73e5e8564c",
+  "anchorFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1649
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.1213,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "target": "epee-uniform-shadow-masses-chest.png",
+  "targetSha256": "2cb2340fdc099da3b65535de5cdaeac7fb2b865fe699ab2982e3de96f6c24bd8",
+  "sampling": "regions/epee-tapered-cloth-fold.json",
+  "anchorPaint": [
+    {
+      "label": "Chest crease and lower fabric turn",
+      "metrics": {
+        "p50": {
+          "render": 0.2824,
+          "source": 0.2118
+        },
+        "p90": {
+          "render": 0.5294,
+          "source": 0.4902
+        },
+        "meanLuma": {
+          "render": 0.3246,
+          "source": 0.2643
+        },
+        "brightShare": {
+          "render": 0.0293,
+          "source": 0.0301
+        },
+        "nearWhiteShare": {
+          "render": 0.0026,
+          "source": 0.0018
+        },
+        "meanSaturation": {
+          "render": 0.655,
+          "source": 0.6736
+        },
+        "meanBlueMinusRed": {
+          "render": 0.0371,
+          "source": 0.0128
+        },
+        "strongEdgeShare": {
+          "render": 0.0152,
+          "source": 0.0031
+        },
+        "quietEdgeShare": {
+          "render": 0.9192,
+          "source": 0.9431
+        }
+      }
+    },
+    {
+      "label": "Sleeve and chest tonal relationship",
+      "metrics": {
+        "p50": {
+          "render": 0.3333,
+          "source": 0.3451
+        },
+        "p90": {
+          "render": 0.9176,
+          "source": 0.9216
+        },
+        "meanLuma": {
+          "render": 0.4337,
+          "source": 0.4038
+        },
+        "brightShare": {
+          "render": 0.2122,
+          "source": 0.2156
+        },
+        "nearWhiteShare": {
+          "render": 0.0869,
+          "source": 0.0719
+        },
+        "meanSaturation": {
+          "render": 0.5113,
+          "source": 0.5331
+        },
+        "meanBlueMinusRed": {
+          "render": 0.0888,
+          "source": 0.0297
+        },
+        "strongEdgeShare": {
+          "render": 0.0913,
+          "source": 0.0775
+        },
+        "quietEdgeShare": {
+          "render": 0.742,
+          "source": 0.7379
+        }
+      }
+    }
+  ],
+  "targetPaint": [
+    {
+      "label": "Chest crease and lower fabric turn",
+      "metrics": {
+        "p50": {
+          "render": 0.2902,
+          "source": 0.2118
+        },
+        "p90": {
+          "render": 0.5412,
+          "source": 0.4902
+        },
+        "meanLuma": {
+          "render": 0.3269,
+          "source": 0.2643
+        },
+        "brightShare": {
+          "render": 0.0323,
+          "source": 0.0301
+        },
+        "nearWhiteShare": {
+          "render": 0.0031,
+          "source": 0.0018
+        },
+        "meanSaturation": {
+          "render": 0.6173,
+          "source": 0.6736
+        },
+        "meanBlueMinusRed": {
+          "render": -0.0487,
+          "source": 0.0128
+        },
+        "strongEdgeShare": {
+          "render": 0.0178,
+          "source": 0.0031
+        },
+        "quietEdgeShare": {
+          "render": 0.9079,
+          "source": 0.9431
+        }
+      }
+    },
+    {
+      "label": "Sleeve and chest tonal relationship",
+      "metrics": {
+        "p50": {
+          "render": 0.3412,
+          "source": 0.3451
+        },
+        "p90": {
+          "render": 0.9255,
+          "source": 0.9216
+        },
+        "meanLuma": {
+          "render": 0.4254,
+          "source": 0.4038
+        },
+        "brightShare": {
+          "render": 0.2174,
+          "source": 0.2156
+        },
+        "nearWhiteShare": {
+          "render": 0.089,
+          "source": 0.0719
+        },
+        "meanSaturation": {
+          "render": 0.4906,
+          "source": 0.5331
+        },
+        "meanBlueMinusRed": {
+          "render": 0.0455,
+          "source": 0.0297
+        },
+        "strongEdgeShare": {
+          "render": 0.0957,
+          "source": 0.0775
+        },
+        "quietEdgeShare": {
+          "render": 0.7443,
+          "source": 0.7379
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "epee-tapered-cloth-fold-words.png",
+      "condition": "words",
+      "sha256": "dbcfe7c50ad6aa6c77da485ea29340e552690aa01bddf08883d41193b4703115",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Chest crease and lower fabric turn",
+          "metrics": {
+            "p50": {
+              "render": 0.2902,
+              "source": 0.2118
+            },
+            "p90": {
+              "render": 0.5255,
+              "source": 0.4902
+            },
+            "meanLuma": {
+              "render": 0.3242,
+              "source": 0.2643
+            },
+            "brightShare": {
+              "render": 0.0311,
+              "source": 0.0301
+            },
+            "nearWhiteShare": {
+              "render": 0.0033,
+              "source": 0.0018
+            },
+            "meanSaturation": {
+              "render": 0.6104,
+              "source": 0.6736
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0365,
+              "source": 0.0128
+            },
+            "strongEdgeShare": {
+              "render": 0.0179,
+              "source": 0.0031
+            },
+            "quietEdgeShare": {
+              "render": 0.9033,
+              "source": 0.9431
+            }
+          }
+        },
+        {
+          "label": "Sleeve and chest tonal relationship",
+          "metrics": {
+            "p50": {
+              "render": 0.3451,
+              "source": 0.3451
+            },
+            "p90": {
+              "render": 0.9294,
+              "source": 0.9216
+            },
+            "meanLuma": {
+              "render": 0.4292,
+              "source": 0.4038
+            },
+            "brightShare": {
+              "render": 0.2186,
+              "source": 0.2156
+            },
+            "nearWhiteShare": {
+              "render": 0.0893,
+              "source": 0.0719
+            },
+            "meanSaturation": {
+              "render": 0.4824,
+              "source": 0.5331
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0512,
+              "source": 0.0297
+            },
+            "strongEdgeShare": {
+              "render": 0.0955,
+              "source": 0.0775
+            },
+            "quietEdgeShare": {
+              "render": 0.7381,
+              "source": 0.7379
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.329,
+          0.54,
+          0.365,
+          0.228
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 19992,
+          "meanChannelDelta": 0.0192,
+          "changedShare": 0.0314
+        },
+        "protected": {
+          "pixels": 216808,
+          "meanChannelDelta": 0.0109,
+          "changedShare": 0.0087
+        }
+      }
+    },
+    {
+      "candidate": "epee-tapered-cloth-fold-with-plate.png",
+      "condition": "with-plate",
+      "sha256": "7a197051c2344da53635b20bbf9834f93b849b600927a74b1b3471a2830d6046",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Chest crease and lower fabric turn",
+          "metrics": {
+            "p50": {
+              "render": 0.2745,
+              "source": 0.2118
+            },
+            "p90": {
+              "render": 0.5059,
+              "source": 0.4902
+            },
+            "meanLuma": {
+              "render": 0.3127,
+              "source": 0.2643
+            },
+            "brightShare": {
+              "render": 0.0318,
+              "source": 0.0301
+            },
+            "nearWhiteShare": {
+              "render": 0.0033,
+              "source": 0.0018
+            },
+            "meanSaturation": {
+              "render": 0.6111,
+              "source": 0.6736
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0349,
+              "source": 0.0128
+            },
+            "strongEdgeShare": {
+              "render": 0.0166,
+              "source": 0.0031
+            },
+            "quietEdgeShare": {
+              "render": 0.903,
+              "source": 0.9431
+            }
+          }
+        },
+        {
+          "label": "Sleeve and chest tonal relationship",
+          "metrics": {
+            "p50": {
+              "render": 0.3373,
+              "source": 0.3451
+            },
+            "p90": {
+              "render": 0.9333,
+              "source": 0.9216
+            },
+            "meanLuma": {
+              "render": 0.4298,
+              "source": 0.4038
+            },
+            "brightShare": {
+              "render": 0.2189,
+              "source": 0.2156
+            },
+            "nearWhiteShare": {
+              "render": 0.0905,
+              "source": 0.0719
+            },
+            "meanSaturation": {
+              "render": 0.4717,
+              "source": 0.5331
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0441,
+              "source": 0.0297
+            },
+            "strongEdgeShare": {
+              "render": 0.0943,
+              "source": 0.0775
+            },
+            "quietEdgeShare": {
+              "render": 0.7435,
+              "source": 0.7379
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.329,
+          0.54,
+          0.365,
+          0.228
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 19992,
+          "meanChannelDelta": 0.0356,
+          "changedShare": 0.1577
+        },
+        "protected": {
+          "pixels": 216808,
+          "meanChannelDelta": 0.014,
+          "changedShare": 0.02
+        }
+      }
+    }
+  ]
+}

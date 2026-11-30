@@ -37094,6 +37094,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Add the tapered upper-chest crease and two shallow curved folds where the purple cloth turns into navy."
+    },
+    {
+      "candidate": "epee-tapered-cloth-fold-words.png",
+      "sha256": "dbcfe7c50ad6aa6c77da485ea29340e552690aa01bddf08883d41193b4703115",
+      "origin": "generated-retouch",
+      "variant": "Épée tapered cloth fold, words",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, archive a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The raised-arm silhouette, upright blade, and wraparound chains hold the same depth cues, though the torso occupies more of the lower frame."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The lower bodice reads as a continuous cool shadow, while the cheek and upper cloth stay warmer than in the source."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The pointed hair and upturned eyes match the expression, though the jaw is broader and the lashes are thicker."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "Fine grain and a long diagonal ridge give the chest a taut finish where the source uses a short, subdued dark fold."
+        },
+        "typography": {
+          "score": 16,
+          "evidence": "Black serif lettering, red title accents, and small right-side credits preserve the cover hierarchy, with fewer letterforms cut by the outer edges."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 95,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Shorten the diagonal chest ridge and replace its bright edge with a soft, tapered indigo crease."
+    },
+    {
+      "candidate": "epee-tapered-cloth-fold-with-plate.png",
+      "sha256": "7a197051c2344da53635b20bbf9834f93b849b600927a74b1b3471a2830d6046",
+      "origin": "generated-retouch",
+      "variant": "Épée tapered cloth fold, with-plate",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, archive a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The arm and sword frame the face cleanly and reserve white space for the credits, while the broader torso closes more of the lower composition."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "The lavender chest light descends into deep indigo with a small warm rebound, close to the source's broad color masses."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The jaw stays wider at the cheeks and the outer lash line is heavier, making the expression sharper."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "The chest crease tapers into the purple fabric, though it is longer and more sharply cut than the source crease."
+        },
+        "typography": {
+          "score": 16,
+          "evidence": "The large black serif title, red Japanese accent, and circular volume badge retain the print hierarchy, while the title sits farther inside the outer edges."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 95,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Narrow the lower cheek-to-chin contour and lighten the outer upper-lash stroke to match the source's face."
     }
   ],
   "crossChecks": [
@@ -56422,6 +56514,116 @@
         "type": 98
       },
       "note": "Add one short tapered diagonal crease in the upper bodice and let it dissolve into the dark lower shadow."
+    },
+    {
+      "candidate": "epee-rear-hair-paint-planes-words.png",
+      "reference": "ref-03",
+      "group": "archive-a",
+      "scores": {
+        "style": 76,
+        "quality": 87,
+        "type": 94
+      },
+      "note": "Blend the lower bodice bands into a continuous indigo shadow and retain a single short, tapered crease under the collar."
+    },
+    {
+      "candidate": "epee-tapered-cloth-fold-words.png",
+      "reference": "ref-03",
+      "group": "archive-b",
+      "scores": {
+        "style": 81,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Replace the long bright chest crease with a short tapered violet shadow, and let the surrounding mauve light gather into one broad plane."
+    },
+    {
+      "candidate": "epee-tapered-cloth-fold-with-plate.png",
+      "reference": "ref-03",
+      "group": "archive-b",
+      "scores": {
+        "style": 84,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Broaden the mauve light on the upper chest into one plane and merge the narrow lower highlight into the deep navy shadow."
+    },
+    {
+      "candidate": "epee-rear-hair-paint-planes-words.png",
+      "reference": "ref-03",
+      "group": "archive-b",
+      "scores": {
+        "style": 78,
+        "quality": 88,
+        "type": 95
+      },
+      "note": "Repaint the torso inside clean piping edges with one broad mauve plane, one connected navy shadow and a single tapered chest crease."
+    },
+    {
+      "candidate": "epee-tapered-cloth-fold-words.png",
+      "reference": "ref-03",
+      "group": "target-a",
+      "scores": {
+        "style": 83,
+        "quality": 93,
+        "type": 98
+      },
+      "note": "Rebalance the face by tapering the upper lash ink and breaking the broad front fringe into narrower angular locks."
+    },
+    {
+      "candidate": "epee-uniform-shadow-masses-chest.png",
+      "reference": "ref-03",
+      "group": "target-a",
+      "scores": {
+        "style": 81,
+        "quality": 90,
+        "type": 98
+      },
+      "note": "Break up the broad chest gradient with a short tapered violet crease and small magenta transitions into the navy shadow."
+    },
+    {
+      "candidate": "epee-tapered-cloth-fold-with-plate.png",
+      "reference": "ref-03",
+      "group": "target-a",
+      "scores": {
+        "style": 84,
+        "quality": 92,
+        "type": 98
+      },
+      "note": "Split the broad front fringe into narrower pointed locks and soften the upper eyelid line toward the outer corner."
+    },
+    {
+      "candidate": "epee-tapered-cloth-fold-words.png",
+      "reference": "ref-03",
+      "group": "target-b",
+      "scores": {
+        "style": 82,
+        "quality": 91,
+        "type": 97
+      },
+      "note": "Shorten and steepen the central bodice crease, with a dark center and a soft violet transition into the fabric."
+    },
+    {
+      "candidate": "epee-tapered-cloth-fold-with-plate.png",
+      "reference": "ref-03",
+      "group": "target-b",
+      "scores": {
+        "style": 86,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Open the eyes slightly and taper the lower jaw toward a more pointed chin."
+    },
+    {
+      "candidate": "epee-uniform-shadow-masses-chest.png",
+      "reference": "ref-03",
+      "group": "target-b",
+      "scores": {
+        "style": 80,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Add a short tapered shadow crease between the upper buttons and break the lower highlight into curved cloth planes."
     }
   ]
 }
