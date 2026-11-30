@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.9/100** for style, with a range of **77–87/100**. Illustration scores range from 91 to 95 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **82.1/100** for style, with a range of **79–87/100** in their archived selection reviews. Those reviews put illustration at 90–95 and manga-cover type at 95–98. Later reviewers scored the current Steel Warden cover below the finish minimum. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -967,7 +967,13 @@ Reviewers saw clearer eyelid ink and a restrained mouth line in the crop-assiste
 
 The paired requests shared the selected cover, a board of face and hair crops, and the same facial ink and skin directions. The second added one instruction to enlarge the ivory and rose shapes inside the pink crown. The face-only edit scored 77 and 78 for style and 91 and 92 for finish. The edit with a crown repaint scored 78 and 75 for style and 93 and 91 for finish. The previous selection scored 68 for style in both groups. Reviewers saw more continuous eyelid ink in both revisions and split on the crown, where broader highlights could still read as smooth ribbons. [Exact prompts and crop recipe](warden-face-crown-experiments.json) · [Blind comparisons](warden-face-crown-paired.json)
 
-The face-only edit enters at 77, the higher of the two edits' minimum style scores. The outgoing record of 79 came from an earlier review, so the archived ten-cover mean moves from 82.1 to 81.9 despite the gain in both matched reviews. Both edits kept the exact canvas. The face-only edit changed 2.89% of sampled pixels outside the planned head window, compared with 3.18% for the combination. The lower-right plate still takes up more of the page than in the source. The ledger holds 756 covers and 1,342 blind rechecks. [Frame and paint measurements](warden-face-crown-measurements.json)
+The face-only edit advanced provisionally at 77, the higher of the two edits' minimum style scores. The previous record of 79 came from an earlier review. Both edits kept the exact canvas. The face-only edit changed 2.89% of sampled pixels outside the planned head window, compared with 3.18% for the combination. The lower-right plate still takes up more of the page than in the source. This brought the ledger to 756 covers and 1,342 blind rechecks. [Frame and paint measurements](warden-face-crown-measurements.json)
+
+## Opening Steel Warden's lower-right silhouette
+
+Both armor edits started from the face-only version. The prompts shared the same wording and one added a transparent guide to position the pale plate, blue backing, gold underside and white opening. The guided edit scored 77 and 73 for style, compared with 75 and 71 for words alone and 72 and 67 for the face-only starting cover. Its initial finish scores were 92 and 91. Both variants restored a near-white lower-right corner in the sampled window. Reviewers found the opening taller and more continuous than the reference's small gaps between the armor pieces. The guide changed 1.85% of sampled pixels outside the planned area, compared with 2.55% for words alone. [Prompts and guide recipe](warden-lower-plate-overlap-experiments.json) · [Blind comparisons](warden-lower-plate-overlap-paired.json) · [Measurements](warden-lower-plate-overlap-measurements.json)
+
+Two fresh reviewers compared the three stages directly. Each put the guided edit first, at 73 and 66 for style, followed by the face-only edit at 68 and 65 and the original shortlist cover at 64 in both groups. The guided edit scored 88 and 89 for finish and the face-only edit 87 and 88. Those rechecks ruled out both replacements. The original shortlist cover also scored below 90 for finish in the rechecks. The archive returns to its previous ten covers, averaging 82.1 across the selection reviews, with zero at 100. The ledger holds 758 renders and 1,352 blind rechecks. [Direct comparison across all three stages](warden-revision-chain-paired.json)
 
 ## Run the benchmark
 

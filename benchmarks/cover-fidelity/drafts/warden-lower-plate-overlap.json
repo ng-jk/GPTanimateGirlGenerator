@@ -1,0 +1,46 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Clarify overlapping lower armor and expose white paper at the lower-right trim.",
+  "focal": "A smaller foreground steel plate covers a darker lower plate and a separate short gold return beneath the unchanged sweeping sword.",
+  "decisions": {
+    "moment": "Hold the charging pose and concentrated look exactly.",
+    "values": "Dark tapered outlines with restrained pale face reflections.",
+    "light": "One soft high light source, short transitions at skin and main lock turns.",
+    "space": "The sword stays in front. Two plates recede below it, with white paper behind the rightmost overlap.",
+    "color": "Pale rose, muted periwinkle, crimson iris and ivory reflection.",
+    "material": "Opaque paint planes, irregular light and selective dark ink contours.",
+    "finish": "Keep the original trim, printed lettering and the entire original scene."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/warden-face-crown-face.png",
+      "use": "Use the full printed cover as the retouch target."
+    },
+    {
+      "id": "plate-guide",
+      "role": "layout",
+      "file": "../reference-inputs/warden-lower-plate-overlap-guide.png",
+      "optional": true,
+      "use": "The diagram marks only lower armor. White is paper; the slate blue piece sits behind the pale silver front panel; ochre is a narrow rear return. Translate these marks into the target’s painted materials and preserve the blade."
+    }
+  ],
+  "change": [
+    "Redraw only the broad lower-right armor below the front sweep of the pale sword. Keep that sword’s exact edge, dark spine, curves and right-edge exit. Keep the upper section of the silver plate where it starts under the sword. From that overlap, turn the lower silver panel diagonally back toward the middle of the page so its outer edge leaves the right trim near about four fifths of the page height. Limit the silver front panel to a distinct, pale faceted shape with a darker blue rim and short stepped ink seam. Retain the existing gold bracket and cyan motif toward the left.",
+    "Show a separate slate-blue backing segment under the pale front plate. Add a short muted gold underside on the right, partly hidden by the silver plate. It passes through the right trim higher up, then a narrow white paper opening begins at the right edge and widens toward the lower corner. Keep the narrow existing blue shapes going through the bottom center. Use broad soft blue-violet paint with small highlights only at actual joints. Make the overlaps readable at thumbnail size. Keep the original painting above the front sword fixed."
+  ],
+  "preserve": [
+    "Preserve the original adult, newly inked face, hair, arms and pose, all line and paint on both swords, left-side armor, publisher mark, title, Japanese credits and volume seal. Keep the entire original 106:183 cover, exact word shapes and original blade edge exits. Return the whole page."
+  ],
+  "exclude": [
+    "new signage",
+    "long white polish streaks",
+    "extra decoration",
+    "border"
+  ]
+}

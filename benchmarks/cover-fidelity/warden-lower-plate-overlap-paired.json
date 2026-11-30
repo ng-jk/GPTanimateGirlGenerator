@@ -1,0 +1,380 @@
+{
+  "anchor": "warden-face-crown-face.png",
+  "references": [
+    "ref-19"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, plate overlap a",
+    "independent blind visual reviewer, plate overlap b"
+  ],
+  "comparisons": [
+    {
+      "candidate": "warden-lower-plate-overlap-words.png",
+      "reviewed": 2,
+      "wins": 2,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 71,
+        "median": 73,
+        "maximum": 75
+      },
+      "pairedStyleDifference": {
+        "minimum": 3,
+        "median": 3.5,
+        "maximum": 4
+      },
+      "quality": {
+        "minimum": 90,
+        "median": 90.5,
+        "maximum": 91
+      },
+      "type": {
+        "minimum": 97,
+        "median": 97.5,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, plate overlap a",
+          "anchorStyle": 72,
+          "style": 75,
+          "quality": 91,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, plate overlap b",
+          "anchorStyle": 67,
+          "style": 71,
+          "quality": 90,
+          "type": 98
+        }
+      ]
+    },
+    {
+      "candidate": "warden-lower-plate-overlap-placement.png",
+      "reviewed": 2,
+      "wins": 2,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 73,
+        "median": 75,
+        "maximum": 77
+      },
+      "pairedStyleDifference": {
+        "minimum": 5,
+        "median": 5.5,
+        "maximum": 6
+      },
+      "quality": {
+        "minimum": 91,
+        "median": 91.5,
+        "maximum": 92
+      },
+      "type": {
+        "minimum": 97,
+        "median": 97.5,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, plate overlap a",
+          "anchorStyle": 72,
+          "style": 77,
+          "quality": 92,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, plate overlap b",
+          "anchorStyle": 67,
+          "style": 73,
+          "quality": 91,
+          "type": 98
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "plate-overlap-a": [
+      {
+        "candidate": "warden-lower-plate-overlap-words.png",
+        "sha256": "8eba9fe6425d599635352b693d570dd9cd71c67f0c6babddb7a118bce1832768",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden lower plate overlap, words",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, plate overlap a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The oversized masthead and sweeping blade recreate the reference hierarchy, while the lower silhouette opens into a broad triangular white area."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Pink, navy, and gold retain their roles, with much more of the lower half in cool blue and less in yellow reflected light."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The eye shape and angled jaw read similarly, with thicker upper lashes and smoother contours across the face."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The pale plate has uniform diagonal brushing and a regular bevel, while the reference combines irregular ink edges, inset shapes, and patches of reflected color."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The masthead, stacked credits, and ringed volume badge follow the reference positions closely, with a smaller and slightly lower badge."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break up the pale foreground plate with an inset angular marking and vary the weight of its inked edges."
+      },
+      {
+        "candidate": "warden-lower-plate-overlap-placement.png",
+        "sha256": "eb7b3de99debb34fa443c709bd922a6fc454c6d9c7680ac8a58f02d068ba3c98",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden lower plate overlap, placement",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, plate overlap a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The gold sliver under the front plate adds an overlap near the white opening, which still cuts a taller wedge than in the reference."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The dark blue figure and warm gold accents read clearly, though the reference brings stronger yellow and cyan reflections into the foreground."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The tilted head and hard eye shapes match the broad drawing idiom, with more uniform lash weight and a smoother jaw contour."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The gold layer gives the armor some depth, while the face of the main pale plate reads as one broad field of softly brushed metal."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized serif word, Japanese title line, and ruled credit stack fit the reference hierarchy, with a smaller and slightly lower volume badge."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Interrupt the tall white wedge with a small inked warm-colored armor projection below the plate."
+      },
+      {
+        "candidate": "warden-face-crown-face.png",
+        "sha256": "4e86fe5e906f45882a7adf8290df746f141591c36de4f98da23589e110d7281e",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden face and crown, face",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, plate overlap a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 14,
+            "evidence": "The top lettering and blade crossing align closely with the reference hierarchy, while the extended blue armor closes most of the lower-right white opening."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The continuous light-blue field gives the bottom right a cooler value pattern, where the reference alternates pale metal, warm gold, and white."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The swept fringe and narrowed eyes carry the expression, with cleaner, heavier lash edges and smoother skin contours."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "Long even bevels and soft white streaks make the extended armor look polished and uniform, while the reference has smaller facets, angular marks, and variable ink weight."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The Japanese title, huge serif masthead, and two-tier credits occupy the expected zones, with a smaller and slightly lower volume badge."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Shorten the continuous blue plate and give it a few inked facets with distinct warm and cool reflections."
+      }
+    ],
+    "plate-overlap-b": [
+      {
+        "candidate": "warden-face-crown-face.png",
+        "sha256": "4e86fe5e906f45882a7adf8290df746f141591c36de4f98da23589e110d7281e",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden face and crown, face",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, plate overlap b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 13,
+            "evidence": "The face, diagonal blade and masthead read in the source’s order, while the enlarged lower armor fills the right edge and closes the white gaps."
+          },
+          "values": {
+            "score": 12,
+            "evidence": "Pale blue dominates the lower half where the source alternates dark navy, icy highlights and bright yellow-gold."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "Thick upper lashes and round scarlet irises give the face a sharper, cleaner finish than the source’s irregular ink and clustered eye highlights."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "Long brushed reflections spread across the armor where the source uses articulated planes, dark seams and cyan insets."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The oversized serif masthead and left-side volume badge echo the source, while the credits sit lower and use long straight rules."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break up the lower-right plate with a gold backing and an interrupted outer silhouette that leaves a small white pocket."
+      },
+      {
+        "candidate": "warden-lower-plate-overlap-words.png",
+        "sha256": "8eba9fe6425d599635352b693d570dd9cd71c67f0c6babddb7a118bce1832768",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden lower plate overlap, words",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, plate overlap b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The sweeping blade and left-side credits preserve the hierarchy, while the lower silhouette cuts away in one long diagonal and makes the white corner larger than in the source."
+          },
+          "values": {
+            "score": 13,
+            "evidence": "The white corner restores light-dark separation, but the lower half still reads as cool blue with only a narrow rim of gold."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The clean eyelid wedges and nearly continuous jaw contour lack the small changes in line weight visible in the source."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The stepped plate rim casts a convincing shadow, but the broad armor surface has a more uniform brushed finish than the source’s inset panels."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The Japanese header, large serif lettering and ringed number match the format, while the credit block is lower and more evenly ruled."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Extend a small angular layer of gold armor into the lower-right white wedge to interrupt the diagonal and bring the negative space closer to the source."
+      },
+      {
+        "candidate": "warden-lower-plate-overlap-placement.png",
+        "sha256": "eb7b3de99debb34fa443c709bd922a6fc454c6d9c7680ac8a58f02d068ba3c98",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden lower plate overlap, placement",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, plate overlap b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "A tighter lower-right white wedge gives the blade, plate and backing a silhouette closer to the source, though the outer contour is still one continuous sweep."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The exposed gold backing breaks up the cool lower half, while the upper face and hair remain brighter and more uniformly pink than in the source."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The face has the source’s focused expression, with thicker uniform upper lashes and cleaner eyes and jaw contours."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The bevel and gold underlayer read as separate materials, but the broad light-blue face of the plate lacks the source’s detailed enamel shapes and deep seams."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The serif masthead and colored volume seal have the right scale, while the credit rules are longer and the credit block sits lower."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Divide the broad pale plate into smaller inked facets with a compact enamel inset and sharper shifts between light and shadow."
+      }
+    ]
+  }
+}
