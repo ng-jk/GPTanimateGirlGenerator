@@ -1,0 +1,380 @@
+{
+  "anchor": "duet-masthead-bleed-words.png",
+  "references": [
+    "ref-18"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, duet chair a",
+    "independent blind visual reviewer, duet chair b"
+  ],
+  "comparisons": [
+    {
+      "candidate": "duet-chair-return-chair-return.png",
+      "reviewed": 2,
+      "wins": 1,
+      "ties": 1,
+      "losses": 0,
+      "style": {
+        "minimum": 79,
+        "median": 81,
+        "maximum": 83
+      },
+      "pairedStyleDifference": {
+        "minimum": 0,
+        "median": 1,
+        "maximum": 2
+      },
+      "quality": {
+        "minimum": 89,
+        "median": 90.5,
+        "maximum": 92
+      },
+      "type": {
+        "minimum": 98,
+        "median": 98,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, duet chair a",
+          "anchorStyle": 79,
+          "style": 79,
+          "quality": 89,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, duet chair b",
+          "anchorStyle": 81,
+          "style": 83,
+          "quality": 92,
+          "type": 98
+        }
+      ]
+    },
+    {
+      "candidate": "duet-chair-return-paint-only.png",
+      "reviewed": 2,
+      "wins": 1,
+      "ties": 0,
+      "losses": 1,
+      "style": {
+        "minimum": 80,
+        "median": 81,
+        "maximum": 82
+      },
+      "pairedStyleDifference": {
+        "minimum": -1,
+        "median": 1,
+        "maximum": 3
+      },
+      "quality": {
+        "minimum": 90,
+        "median": 90.5,
+        "maximum": 91
+      },
+      "type": {
+        "minimum": 97,
+        "median": 97.5,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, duet chair a",
+          "anchorStyle": 79,
+          "style": 82,
+          "quality": 90,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, duet chair b",
+          "anchorStyle": 81,
+          "style": 80,
+          "quality": 91,
+          "type": 97
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "duet-chair-a": [
+      {
+        "candidate": "duet-chair-return-chair-return.png",
+        "sha256": "ffc39057e3a72b588d8a4f1090dd3ab7812e4a5ef70e561398b25ac11031c674",
+        "origin": "generated-retouch",
+        "variant": "Duet armrest, chair-return",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet chair a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The diagonal pair, foreground knee, and lower-right gold sliver echo the source."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Navy, scarlet, and gold align, while the skin shadows run warmer."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Angular hair strands and long tapered fingers are sharper than the source’s contours."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Broad amber bands flatten the armrest, with little dark reflection beneath the fingers."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The serif masthead and volume badge align, while the credits use a crisp white outline."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break up the armrest’s amber bands with irregular cream highlights and dark, finger-shaped reflections."
+      },
+      {
+        "candidate": "duet-masthead-bleed-words.png",
+        "sha256": "f339be66a825f9ecc0fab3a0e6492d7508776f6cdf9f469e3248d3d2388c1b32",
+        "origin": "generated-retouch",
+        "variant": "masthead bleed, words",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet chair a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The diagonal pair holds, with a larger white wedge below the armrest."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Orange and near-white reflections push the gold brighter and warmer than the source."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Pointed fingertips and segmented hair highlights give the figures a sharper finish."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Bright edge streaks wrap almost continuously around the armrest and flare across the chair back."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized masthead and badge anchor the top, while the credits cross onto white."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the continuous orange-white rim into a few irregular cream streaks and deepen the brown reflected shadows."
+      },
+      {
+        "candidate": "duet-chair-return-paint-only.png",
+        "sha256": "6c1c1a42a100f30bac2bb5e1b53afb039d6da93b088e4531e46ad9652138e2fa",
+        "origin": "generated-retouch",
+        "variant": "Duet armrest, paint-only",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet chair a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The opposing profiles and rising knee preserve the diagonal, with more open white at lower right."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Warm gold and cool navy balance well, while the skin remains more coral than the source."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Fine angular edges on the hair and fingers differ from the source’s fuller ink contours."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The chair back has broken highlights, while the armrest has one smooth pale band."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title and badge read in the right order, while the smaller imprint sits entirely on white."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Carry the chair back’s broken highlight shapes onto the armrest and add four tapered shadows directly beneath the fingers."
+      }
+    ],
+    "duet-chair-b": [
+      {
+        "candidate": "duet-chair-return-paint-only.png",
+        "sha256": "6c1c1a42a100f30bac2bb5e1b53afb039d6da93b088e4531e46ad9652138e2fa",
+        "origin": "generated-retouch",
+        "variant": "Duet armrest, paint-only",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet chair b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The leaning figure overlaps the masthead, but the lower-right chair return is missing."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Coral skin and amber gold run warmer than the source’s pale pinks and brown-violet shadows."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Fine contours and busy costume details contrast with the source’s bolder silhouettes and simpler folds."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The armrest highlight forms nested bands with little finger-shadow definition."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The masthead and volume seal read clearly, while the credits use tight white outlines."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Paint distinct soft-edged finger shadows across the armrest and interrupt the wide highlight with a narrow pink-white reflection."
+      },
+      {
+        "candidate": "duet-chair-return-chair-return.png",
+        "sha256": "ffc39057e3a72b588d8a4f1090dd3ab7812e4a5ef70e561398b25ac11031c674",
+        "origin": "generated-retouch",
+        "variant": "Duet armrest, chair-return",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet chair b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The rounded armrest and lower-right chair return repeat the source’s diagonal framing."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Muted amber and brown give the chair more weight, though skin remains peachier than the source."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The faces retain finer, more intricate contours than the source’s clean, emphatic outlines."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The chair has a broad, soft reflection with few sharp accents or cast shadows."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The volume seal, stacked credits, and imprint follow the source’s hierarchy, though the credit halo is thinner."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break up the armrest’s broad yellow stripe with irregular pink-white highlights and visible shadows beneath the fingertips."
+      },
+      {
+        "candidate": "duet-masthead-bleed-words.png",
+        "sha256": "f339be66a825f9ecc0fab3a0e6492d7508776f6cdf9f469e3248d3d2388c1b32",
+        "origin": "generated-retouch",
+        "variant": "masthead bleed, words",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, duet chair b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The diagonal figure overlap reads immediately, but the lower-right corner opens into a larger wedge of white."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Hot orange gold and near-white rim light overpower the source’s deeper brown and violet reflections."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The hand and sleeve have crisper fine contours and more angular highlights than the source."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The chair captures polished gold, but the continuous bright rim and needle-thin streaks make it look glossier."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The black masthead, circular seal, and stacked credits read clearly, though the credit dividers are heavier."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the continuous orange rim with a few broader, broken pink-white reflections separated by deep brown-violet shadow."
+      }
+    ]
+  }
+}

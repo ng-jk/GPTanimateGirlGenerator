@@ -1,0 +1,15 @@
+{
+  "method": "Compile two prompts with the same finish board. Compare paint alone with the same paint plus a rounded foreground armrest and a separate gold chair return.",
+  "origin": "generated-retouch",
+  "reference": "ref-18",
+  "anchor": "duet-masthead-bleed-words.png",
+  "sampling": "regions/duet-chair-return.json",
+  "reviewRegions": "regions/duet-chair-return.json",
+  "draft": "drafts/duet-chair-return.json",
+  "matrix": "drafts/duet-chair-return-matrix.json",
+  "board": {
+    "file": "duet-chair-return-board.png",
+    "recipe": "boards/duet-chair-return-board.json",
+    "sha256": "f3f398ae4e80b4fb042178daae10870865c6f467849bd86ebef254b71df2cc79"
+  }
+}

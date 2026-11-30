@@ -933,6 +933,12 @@ Two edits moved the cyan ornament off the left cloth and formed two separate inl
 
 The follow-up reduced the plate sheen while preserving the new inlays. The median luminance of the lower detail crop fell from 0.784 to 0.702 against 0.631 in the source. It met the finish minimum in both reviews, but its style scores split against the selected cover at 75 to 76 and 80 to 77. All three renders stayed within 0.07% of the reference ratio. The shortlist remains at 81.7 with zero of ten at 100. The ledger holds 743 complete covers and 1,316 blind rechecks. [Frame, paint and drift measurements](warden-inlay-placement-measurements.json)
 
+## Comparing Duet's armrest paint and lower-right return
+
+Both edits used the same paint instructions and two source crops. One kept the chair silhouette. The other rounded the main armrest, extended it through the right trim, and added a separate gold return below it. Both kept the starting canvas at 954 × 1648, within 0.07% of the source ratio. [Exact prompts and crop recipe](duet-chair-return-experiments.json) · [Frame, paint and drift measurements](duet-chair-return-measurements.json)
+
+The paint-only edit scored 82 and 80 for style against 79 and 81 for the starting cover. The rounded armrest and return scored 79 and 83, with finish scores of 89 and 92. Both reviewers recognized the added return and called for broken highlights and more distinct finger shadows. Neither edit entered the shortlist. The ten-cover average remains 81.7, with zero of ten at 100. The ledger holds 745 complete covers and 1,320 blind rechecks. [Blind comparisons](duet-chair-return-paired.json) · [Selected reviews](reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

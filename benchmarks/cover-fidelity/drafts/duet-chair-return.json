@@ -1,0 +1,45 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Match the gold armrest with broad ochre paint and short warm reflections.",
+  "focal": "The recliner’s hand and black overprinted credits read over a curved gold foreground form.",
+  "decisions": {
+    "moment": "Preserve the original action and composition.",
+    "space": "Apply the correction to the named surface within its existing silhouette.",
+    "material": "Use selectively sharp colored boundaries with short paint transitions.",
+    "finish": "Preserve exact borders, typography and other artwork.",
+    "values": "Use brilliant gold with a substantial plum-brown return and very short pale reflection patches.",
+    "light": "Narrow pink-white light changes strength along the curve.",
+    "color": "Rich amber, warm pale white, pink and purple-brown reflections."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/duet-masthead-bleed-words.png",
+      "use": "Use this complete original generated cover for the existing characters, chair, book, typography and page crop."
+    },
+    {
+      "id": "finish",
+      "role": "finish",
+      "file": "../reference-inputs/duet-chair-return-board.png",
+      "use": "Use these chair close-ups only for broad warm-yellow and cream paint, brown-violet turns and the smooth rounded end. Keep all original faces, hands, printed words and costume from Image 1."
+    }
+  ],
+  "change": [
+    "Keep the exact existing brass chair silhouette, the paper field beside it, and all overlaps with the hand, body and printed credits. Paint only inside the existing foreground armrest.",
+    "Repaint the foreground brass on the chair as a few broad curved warm-yellow planes with a substantial brown-plum turn beneath the hanging fingers. Set one broad cream-to-gold reflection just inside the right shoulder of the armrest and a shorter muted rose reflection near its rounded lower turn. Keep the reflection widths unequal. Use compact warm gray-violet contact shadows joined to the existing fingertips and a firm dark contour at the metal edge. Avoid rows of thin white glare. Preserve the exact credit ink and its soft pale backing."
+  ],
+  "preserve": [
+    "Keep the two original adult characters and exact pose, gaze, faces, inked hair, jackets, silver shoulder fringe, book, crest, Japanese title, black masthead and volume seal. Keep both hands and knee, and all words, numbers, original cover printing and full 106:183 trim. Return the complete cover."
+  ],
+  "exclude": [
+    "long rows of white glare",
+    "added text",
+    "extra ornaments",
+    "border"
+  ]
+}

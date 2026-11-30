@@ -34196,6 +34196,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Widen the dark sword bevel and cut the adjacent white reflection into two hard-edged bands."
+    },
+    {
+      "candidate": "duet-chair-return-chair-return.png",
+      "sha256": "ffc39057e3a72b588d8a4f1090dd3ab7812e4a5ef70e561398b25ac11031c674",
+      "origin": "generated-retouch",
+      "variant": "Duet armrest, chair-return",
+      "references": [
+        "ref-18"
+      ],
+      "reviewer": "independent blind visual reviewer, duet chair a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "The diagonal pair, foreground knee, and lower-right gold sliver echo the source."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Navy, scarlet, and gold align, while the skin shadows run warmer."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "Angular hair strands and long tapered fingers are sharper than the source’s contours."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "Broad amber bands flatten the armrest, with little dark reflection beneath the fingers."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The serif masthead and volume badge align, while the credits use a crisp white outline."
+        }
+      },
+      "quality": {
+        "score": 89,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Break up the armrest’s amber bands with irregular cream highlights and dark, finger-shaped reflections."
+    },
+    {
+      "candidate": "duet-chair-return-paint-only.png",
+      "sha256": "6c1c1a42a100f30bac2bb5e1b53afb039d6da93b088e4531e46ad9652138e2fa",
+      "origin": "generated-retouch",
+      "variant": "Duet armrest, paint-only",
+      "references": [
+        "ref-18"
+      ],
+      "reviewer": "independent blind visual reviewer, duet chair a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The opposing profiles and rising knee preserve the diagonal, with more open white at lower right."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Warm gold and cool navy balance well, while the skin remains more coral than the source."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "Fine angular edges on the hair and fingers differ from the source’s fuller ink contours."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "The chair back has broken highlights, while the armrest has one smooth pale band."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The title and badge read in the right order, while the smaller imprint sits entirely on white."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Carry the chair back’s broken highlight shapes onto the armrest and add four tapered shadows directly beneath the fingers."
     }
   ],
   "crossChecks": [
@@ -50884,6 +50976,50 @@
         "type": 97
       },
       "note": "Set the cyan shape into the shield face and use a dark ink border to separate it from the surrounding blue-gray planes."
+    },
+    {
+      "candidate": "duet-masthead-bleed-words.png",
+      "reference": "ref-18",
+      "group": "duet-chair-a",
+      "scores": {
+        "style": 79,
+        "quality": 88,
+        "type": 98
+      },
+      "note": "Break the continuous orange-white rim into a few irregular cream streaks and deepen the brown reflected shadows."
+    },
+    {
+      "candidate": "duet-chair-return-paint-only.png",
+      "reference": "ref-18",
+      "group": "duet-chair-b",
+      "scores": {
+        "style": 80,
+        "quality": 91,
+        "type": 97
+      },
+      "note": "Paint distinct soft-edged finger shadows across the armrest and interrupt the wide highlight with a narrow pink-white reflection."
+    },
+    {
+      "candidate": "duet-chair-return-chair-return.png",
+      "reference": "ref-18",
+      "group": "duet-chair-b",
+      "scores": {
+        "style": 83,
+        "quality": 92,
+        "type": 98
+      },
+      "note": "Break up the armrest’s broad yellow stripe with irregular pink-white highlights and visible shadows beneath the fingertips."
+    },
+    {
+      "candidate": "duet-masthead-bleed-words.png",
+      "reference": "ref-18",
+      "group": "duet-chair-b",
+      "scores": {
+        "style": 81,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Replace the continuous orange rim with a few broader, broken pink-white reflections separated by deep brown-violet shadow."
     }
   ]
 }
