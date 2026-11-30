@@ -1,0 +1,596 @@
+{
+  "reference": "ref-03",
+  "sourceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+  "anchor": "epee-archive-informed-text.png",
+  "anchorSha256": "4578e53e86a1d63fb49343a3bfd27b1cf2998acdcdc9a90b26a1425e16f3395b",
+  "anchorFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1649
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.1213,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "sampling": "regions/epee-coat-brushwork-polygons.json",
+  "anchorPaint": [
+    {
+      "label": "Sleeve at raised turn",
+      "samples": {
+        "candidate": {
+          "width": 640,
+          "height": 506,
+          "pixels": 99043,
+          "edgePairs": 197124
+        },
+        "reference": {
+          "width": 640,
+          "height": 469,
+          "pixels": 95289,
+          "edgePairs": 189657
+        }
+      },
+      "metrics": {
+        "p50": {
+          "render": 0.4275,
+          "source": 0.4118
+        },
+        "p90": {
+          "render": 0.8588,
+          "source": 0.5059
+        },
+        "meanLuma": {
+          "render": 0.4888,
+          "source": 0.3788
+        },
+        "nearWhiteShare": {
+          "render": 0.0308,
+          "source": 0.0223
+        },
+        "meanSaturation": {
+          "render": 0.4403,
+          "source": 0.4957
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1524,
+          "source": 0.1206
+        },
+        "strongEdgeShare": {
+          "render": 0.0138,
+          "source": 0.0013
+        }
+      }
+    },
+    {
+      "label": "Violet front above lower fastener",
+      "samples": {
+        "candidate": {
+          "width": 558,
+          "height": 640,
+          "pixels": 182380,
+          "edgePairs": 363763
+        },
+        "reference": {
+          "width": 640,
+          "height": 610,
+          "pixels": 205565,
+          "edgePairs": 410099
+        }
+      },
+      "metrics": {
+        "p50": {
+          "render": 0.3804,
+          "source": 0.4157
+        },
+        "p90": {
+          "render": 0.5098,
+          "source": 0.4902
+        },
+        "meanLuma": {
+          "render": 0.3612,
+          "source": 0.388
+        },
+        "nearWhiteShare": {
+          "render": 0,
+          "source": 0
+        },
+        "meanSaturation": {
+          "render": 0.5714,
+          "source": 0.4956
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1178,
+          "source": 0.0533
+        },
+        "strongEdgeShare": {
+          "render": 0.0009,
+          "source": 0.0001
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "epee-coat-brushwork-words.png",
+      "condition": "words",
+      "sha256": "5748cdf665a64ce112dc8293c76c42da1867c6854375bb8569c4609d155950d7",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1649
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Sleeve at raised turn",
+          "samples": {
+            "candidate": {
+              "width": 640,
+              "height": 506,
+              "pixels": 99043,
+              "edgePairs": 197124
+            },
+            "reference": {
+              "width": 640,
+              "height": 469,
+              "pixels": 95289,
+              "edgePairs": 189657
+            }
+          },
+          "metrics": {
+            "p50": {
+              "render": 0.451,
+              "source": 0.4118
+            },
+            "p90": {
+              "render": 0.8471,
+              "source": 0.5059
+            },
+            "meanLuma": {
+              "render": 0.4509,
+              "source": 0.3788
+            },
+            "nearWhiteShare": {
+              "render": 0.0311,
+              "source": 0.0223
+            },
+            "meanSaturation": {
+              "render": 0.453,
+              "source": 0.4957
+            },
+            "meanBlueMinusRed": {
+              "render": 0.2321,
+              "source": 0.1206
+            },
+            "strongEdgeShare": {
+              "render": 0.0191,
+              "source": 0.0013
+            }
+          }
+        },
+        {
+          "label": "Violet front above lower fastener",
+          "samples": {
+            "candidate": {
+              "width": 558,
+              "height": 640,
+              "pixels": 182380,
+              "edgePairs": 363763
+            },
+            "reference": {
+              "width": 640,
+              "height": 610,
+              "pixels": 205565,
+              "edgePairs": 410099
+            }
+          },
+          "metrics": {
+            "p50": {
+              "render": 0.3255,
+              "source": 0.4157
+            },
+            "p90": {
+              "render": 0.451,
+              "source": 0.4902
+            },
+            "meanLuma": {
+              "render": 0.333,
+              "source": 0.388
+            },
+            "nearWhiteShare": {
+              "render": 0,
+              "source": 0
+            },
+            "meanSaturation": {
+              "render": 0.5924,
+              "source": 0.4956
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1227,
+              "source": 0.0533
+            },
+            "strongEdgeShare": {
+              "render": 0.0009,
+              "source": 0.0001
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.098,
+          0.084,
+          0.429,
+          0.185
+        ],
+        [
+          0.254,
+          0.5,
+          0.449,
+          0.29
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 50328,
+          "meanChannelDelta": 0.0412,
+          "changedShare": 0.2015
+        },
+        "protected": {
+          "pixels": 186472,
+          "meanChannelDelta": 0.011,
+          "changedShare": 0.0114
+        }
+      }
+    },
+    {
+      "candidate": "epee-coat-brushwork-board.png",
+      "condition": "board",
+      "sha256": "2a66374c6d117c27707d9dc364c874e0d56a4c98b3e204422199764fe24c7ef7",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1649
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Sleeve at raised turn",
+          "samples": {
+            "candidate": {
+              "width": 640,
+              "height": 506,
+              "pixels": 99043,
+              "edgePairs": 197124
+            },
+            "reference": {
+              "width": 640,
+              "height": 469,
+              "pixels": 95289,
+              "edgePairs": 189657
+            }
+          },
+          "metrics": {
+            "p50": {
+              "render": 0.4745,
+              "source": 0.4118
+            },
+            "p90": {
+              "render": 0.9529,
+              "source": 0.5059
+            },
+            "meanLuma": {
+              "render": 0.4988,
+              "source": 0.3788
+            },
+            "nearWhiteShare": {
+              "render": 0.1049,
+              "source": 0.0223
+            },
+            "meanSaturation": {
+              "render": 0.3807,
+              "source": 0.4957
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1881,
+              "source": 0.1206
+            },
+            "strongEdgeShare": {
+              "render": 0.0219,
+              "source": 0.0013
+            }
+          }
+        },
+        {
+          "label": "Violet front above lower fastener",
+          "samples": {
+            "candidate": {
+              "width": 558,
+              "height": 640,
+              "pixels": 182380,
+              "edgePairs": 363763
+            },
+            "reference": {
+              "width": 640,
+              "height": 610,
+              "pixels": 205565,
+              "edgePairs": 410099
+            }
+          },
+          "metrics": {
+            "p50": {
+              "render": 0.3412,
+              "source": 0.4157
+            },
+            "p90": {
+              "render": 0.4392,
+              "source": 0.4902
+            },
+            "meanLuma": {
+              "render": 0.3158,
+              "source": 0.388
+            },
+            "nearWhiteShare": {
+              "render": 0,
+              "source": 0
+            },
+            "meanSaturation": {
+              "render": 0.597,
+              "source": 0.4956
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0847,
+              "source": 0.0533
+            },
+            "strongEdgeShare": {
+              "render": 0.0009,
+              "source": 0.0001
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.098,
+          0.084,
+          0.429,
+          0.185
+        ],
+        [
+          0.254,
+          0.5,
+          0.449,
+          0.29
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 50328,
+          "meanChannelDelta": 0.0409,
+          "changedShare": 0.2339
+        },
+        "protected": {
+          "pixels": 186472,
+          "meanChannelDelta": 0.0164,
+          "changedShare": 0.0333
+        }
+      }
+    },
+    {
+      "candidate": "epee-coat-brushwork-sleeve.png",
+      "condition": "sleeve",
+      "sha256": "a3e2b02204dbcb19bdd34783774d0769a87913bc94c213ca55cc54786c885a51",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1649
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Sleeve at raised turn",
+          "samples": {
+            "candidate": {
+              "width": 640,
+              "height": 506,
+              "pixels": 99043,
+              "edgePairs": 197124
+            },
+            "reference": {
+              "width": 640,
+              "height": 469,
+              "pixels": 95289,
+              "edgePairs": 189657
+            }
+          },
+          "metrics": {
+            "p50": {
+              "render": 0.3216,
+              "source": 0.4118
+            },
+            "p90": {
+              "render": 0.8353,
+              "source": 0.5059
+            },
+            "meanLuma": {
+              "render": 0.4562,
+              "source": 0.3788
+            },
+            "nearWhiteShare": {
+              "render": 0.0307,
+              "source": 0.0223
+            },
+            "meanSaturation": {
+              "render": 0.4931,
+              "source": 0.4957
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1406,
+              "source": 0.1206
+            },
+            "strongEdgeShare": {
+              "render": 0.013,
+              "source": 0.0013
+            }
+          }
+        },
+        {
+          "label": "Violet front above lower fastener",
+          "samples": {
+            "candidate": {
+              "width": 558,
+              "height": 640,
+              "pixels": 182380,
+              "edgePairs": 363763
+            },
+            "reference": {
+              "width": 640,
+              "height": 610,
+              "pixels": 205565,
+              "edgePairs": 410099
+            }
+          },
+          "metrics": {
+            "p50": {
+              "render": 0.3882,
+              "source": 0.4157
+            },
+            "p90": {
+              "render": 0.5137,
+              "source": 0.4902
+            },
+            "meanLuma": {
+              "render": 0.3672,
+              "source": 0.388
+            },
+            "nearWhiteShare": {
+              "render": 0,
+              "source": 0
+            },
+            "meanSaturation": {
+              "render": 0.5665,
+              "source": 0.4956
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1167,
+              "source": 0.0533
+            },
+            "strongEdgeShare": {
+              "render": 0.0009,
+              "source": 0.0001
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.098,
+          0.084,
+          0.429,
+          0.185
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 19080,
+          "meanChannelDelta": 0.0335,
+          "changedShare": 0.1931
+        },
+        "protected": {
+          "pixels": 217720,
+          "meanChannelDelta": 0.0116,
+          "changedShare": 0.018
+        }
+      }
+    }
+  ]
+}

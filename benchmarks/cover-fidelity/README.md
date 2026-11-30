@@ -903,6 +903,12 @@ Two crop-local polygons sample the paint inside the raised front and lower folds
 
 Two new edits asked for medium blue bases across the existing folds, with and without the same source finish crop. Both raised the central plane to about 0.40, above the source's 0.341. On the lower fold the words-only edit reached 0.404 and the crop edit 0.349. The crop-assisted result scored 82 and 83 for style. The words-only edit scored 79 and 81. The starting cover scored 84 and 86 in the same reviews. Reviewers saw smoother blends and weaker transitions from navy to cyan. The shortlist remains at 81.3 with zero of ten at 100. The ledger holds 729 complete covers and 1,284 blind rechecks. [Exact prompts](action-skirt-midtone-experiments.json) · [Blind comparisons](action-skirt-midtone-paired.json)
 
+## Balancing firm folds and soft shading on Épée
+
+Two edits used the same directions for the violet sleeve and front of the uniform. The second added two close-ups of the source material. The board edit scored 87 and 86 for style, the words-only edit 85 and 82, and the starting cover 91 and 89. Both edits flattened the rounded mauve-to-indigo transition. The board also changed the cyan shading on the raised glove, which the draft asked to preserve. [Exact prompts and board recipe](epee-coat-brushwork-experiments.json) · [Blind comparisons](epee-coat-brushwork-paired.json)
+
+The sleeve-only follow-up kept the chest shading and concentrated light toward the upper rim. It scored 84 and 88 for style, compared with 85 and 86 for the starting cover, and scored 94 and 95 for finish. The sleeve crop's median luma fell from 0.428 to 0.322 against the source's 0.412. About 1.80% of sampled pixels outside the planned edit window changed above threshold. All three renders stayed within 0.13% of the reference ratio. The shortlist stays at 81.3, with zero of ten at 100. The ledger holds 732 complete covers and 1,291 blind rechecks. [Paint and frame measurements](epee-coat-brushwork-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

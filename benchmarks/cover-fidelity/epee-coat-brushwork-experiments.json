@@ -1,0 +1,55 @@
+{
+  "method": "Compare two violet-cloth repaints with the same instructions, with and without finish crops. Then test a sleeve-only edit from the unchanged starting cover.",
+  "origin": "generated-retouch",
+  "reference": "ref-03",
+  "anchor": "epee-archive-informed-text.png",
+  "sampling": "regions/epee-coat-brushwork-polygons.json",
+  "reviewRegions": "regions/epee-coat-brushwork.json",
+  "draft": "drafts/epee-coat-brushwork.json",
+  "matrix": "drafts/epee-coat-brushwork-matrix.json",
+  "followUpDraft": "drafts/epee-coat-brushwork-sleeve.json",
+  "board": {
+    "file": "epee-coat-brushwork-board.png",
+    "recipe": "boards/epee-coat-brushwork-board.json",
+    "sha256": "3c30202d344a8b3c30d11479d8e0a6be81103c01374c421c9d789b97251ac423"
+  },
+  "conditions": [
+    {
+      "candidate": "epee-coat-brushwork-words.png",
+      "condition": "words",
+      "attachments": [
+        "epee-archive-informed-text.png"
+      ],
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRepaint two violet uniform surfaces with broad opaque brush planes and sharper fold transitions.\n\nChange only these elements:\n- Keep the raised arm exactly in place. Paint only its existing violet fabric from the elbow bend to the red-bound cuff. Set a broad dusty blue-violet lit plane directly under the thin pale upper rim. End the plane at a tapered charcoal-indigo contact crease that turns round the elbow. Set two shorter broken violet paint marks inside that bend, with clean, irregular edges and very short blends. Keep the existing off-white glove and the red cuff trim untouched.\n- On the original violet jacket front below the collar, preserve the existing broad chest curve, red seam lines, buttons, and hair overlap. Trade the brightest smooth pink-violet bloom for two closely related mid-value mauve paint shapes. Give the larger horizontal plane a slightly uneven lower edge, then a short transition into deep blue-violet. Add one slanted dark violet cloth crease returning toward the lower right seam. Keep some quiet mauve between fold marks. Keep the surrounding hair, blade, hand and gold fittings exactly as drawn.\n\nPreserve these elements:\n- Preserve the original adult face and pose, hair and crown reflections, gloved hands, all sword parts, metal links, knee, red trim and fasteners. Keep the full 106:183 paper trim and every existing printed word, number and letter. Return the whole original cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this exact complete original generated cover as the edit target.\n\nKeep the image free of new patterns, grain over the entire fabric, new accessories, borders, changed lettering.",
+      "changes": {
+        "added": [],
+        "removed": [],
+        "replaced": []
+      }
+    },
+    {
+      "candidate": "epee-coat-brushwork-board.png",
+      "condition": "board",
+      "attachments": [
+        "epee-archive-informed-text.png",
+        "epee-coat-brushwork-board.png"
+      ],
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRepaint two violet uniform surfaces with broad opaque brush planes and sharper fold transitions.\n\nChange only these elements:\n- Keep the raised arm exactly in place. Paint only its existing violet fabric from the elbow bend to the red-bound cuff. Set a broad dusty blue-violet lit plane directly under the thin pale upper rim. End the plane at a tapered charcoal-indigo contact crease that turns round the elbow. Set two shorter broken violet paint marks inside that bend, with clean, irregular edges and very short blends. Keep the existing off-white glove and the red cuff trim untouched.\n- On the original violet jacket front below the collar, preserve the existing broad chest curve, red seam lines, buttons, and hair overlap. Trade the brightest smooth pink-violet bloom for two closely related mid-value mauve paint shapes. Give the larger horizontal plane a slightly uneven lower edge, then a short transition into deep blue-violet. Add one slanted dark violet cloth crease returning toward the lower right seam. Keep some quiet mauve between fold marks. Keep the surrounding hair, blade, hand and gold fittings exactly as drawn.\n\nPreserve these elements:\n- Preserve the original adult face and pose, hair and crown reflections, gloved hands, all sword parts, metal links, knee, red trim and fasteners. Keep the full 106:183 paper trim and every existing printed word, number and letter. Return the whole original cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this exact complete original generated cover as the edit target.\nImage 2 (finish): Use these two close-ups only for the painted violet light, narrow wedge-shaped elbow folds and the short shadow transition on the jacket. Keep the original form, costume, adult figure, lettering and exact geometry from Image 1.\n\nKeep the image free of new patterns, grain over the entire fabric, new accessories, borders, changed lettering.",
+      "changes": {
+        "added": [
+          "cloth"
+        ],
+        "removed": [],
+        "replaced": []
+      }
+    },
+    {
+      "candidate": "epee-coat-brushwork-sleeve.png",
+      "condition": "sleeve",
+      "attachments": [
+        "epee-archive-informed-text.png"
+      ],
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nConcentrate the violet light along the top of the existing raised sleeve.\n\nChange only these elements:\n- Repaint only the existing diagonal violet forearm between the elbow and red cuff. Keep the exact inked silhouette, cuff and glove. Narrow the long diffuse highlight into a dusty pink-lavender band just inside the pale top rim, approximately one quarter of the visible forearm depth. The band interrupts briefly at the compressed elbow folds. Start a clear blue-violet main plane directly below it. Carry that plane into indigo at the lower edge. Keep the underarm fold shading and three small angular elbow folds. Use one short soft transition where the pale band turns, with an irregular tapered edge.\n\nPreserve these elements:\n- Do not repaint the coat front or any area below the elbow. Keep the current mauve chest shape, hair and face, all original glove color, gold fittings, blade and chains. Preserve the pose, all text and exact 106:183 crop. Return the full cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this exact complete original generated cover as the edit target.\n\nKeep the image free of new patterns, grain over the entire fabric, new accessories, borders, changed lettering."
+    }
+  ]
+}

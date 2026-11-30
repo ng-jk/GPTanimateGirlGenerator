@@ -1,0 +1,613 @@
+{
+  "anchor": "epee-archive-informed-text.png",
+  "references": [
+    "ref-03"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, epee coat a",
+    "independent blind visual reviewer, epee coat b",
+    "independent blind visual reviewer, epee sleeve a",
+    "independent blind visual reviewer, epee sleeve b"
+  ],
+  "comparisons": [
+    {
+      "candidate": "epee-coat-brushwork-board.png",
+      "reviewed": 2,
+      "wins": 0,
+      "ties": 0,
+      "losses": 2,
+      "style": {
+        "minimum": 86,
+        "median": 86.5,
+        "maximum": 87
+      },
+      "pairedStyleDifference": {
+        "minimum": -4,
+        "median": -3.5,
+        "maximum": -3
+      },
+      "quality": {
+        "minimum": 91,
+        "median": 91.5,
+        "maximum": 92
+      },
+      "type": {
+        "minimum": 97,
+        "median": 98,
+        "maximum": 99
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, epee coat a",
+          "anchorStyle": 91,
+          "style": 87,
+          "quality": 92,
+          "type": 99
+        },
+        {
+          "reviewer": "independent blind visual reviewer, epee coat b",
+          "anchorStyle": 89,
+          "style": 86,
+          "quality": 91,
+          "type": 97
+        }
+      ]
+    },
+    {
+      "candidate": "epee-coat-brushwork-words.png",
+      "reviewed": 2,
+      "wins": 0,
+      "ties": 0,
+      "losses": 2,
+      "style": {
+        "minimum": 82,
+        "median": 83.5,
+        "maximum": 85
+      },
+      "pairedStyleDifference": {
+        "minimum": -7,
+        "median": -6.5,
+        "maximum": -6
+      },
+      "quality": {
+        "minimum": 89,
+        "median": 89,
+        "maximum": 89
+      },
+      "type": {
+        "minimum": 97,
+        "median": 98,
+        "maximum": 99
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, epee coat a",
+          "anchorStyle": 91,
+          "style": 85,
+          "quality": 89,
+          "type": 99
+        },
+        {
+          "reviewer": "independent blind visual reviewer, epee coat b",
+          "anchorStyle": 89,
+          "style": 82,
+          "quality": 89,
+          "type": 97
+        }
+      ]
+    },
+    {
+      "candidate": "epee-coat-brushwork-sleeve.png",
+      "reviewed": 2,
+      "wins": 1,
+      "ties": 0,
+      "losses": 1,
+      "style": {
+        "minimum": 84,
+        "median": 86,
+        "maximum": 88
+      },
+      "pairedStyleDifference": {
+        "minimum": -1,
+        "median": 0.5,
+        "maximum": 2
+      },
+      "quality": {
+        "minimum": 94,
+        "median": 94.5,
+        "maximum": 95
+      },
+      "type": {
+        "minimum": 97,
+        "median": 97.5,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, epee sleeve a",
+          "anchorStyle": 85,
+          "style": 84,
+          "quality": 94,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, epee sleeve b",
+          "anchorStyle": 86,
+          "style": 88,
+          "quality": 95,
+          "type": 97
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "epee-coat-a": [
+      {
+        "candidate": "epee-coat-brushwork-board.png",
+        "sha256": "2a66374c6d117c27707d9dc364c874e0d56a4c98b3e204422199764fe24c7ef7",
+        "origin": "generated-retouch",
+        "variant": "Épée coat brushwork, board",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee coat a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "Raised sleeve, vertical blade, and right credit stack align closely. The hair loop is broader."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The chest highlight is flatter lavender and the glove underside is less cyan."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The lashes and pointed fringe echo the source, with heavier sleeve and hair outlines."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The chest highlight ends in a scalloped band. The source blends it into indigo."
+          },
+          "typography": {
+            "score": 19,
+            "evidence": "The oversized serif title, red kana, stacked credits, and ringed badge reproduce the hierarchy."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 99,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Blend the scalloped chest highlight into a curved magenta-to-indigo falloff while retaining the sharper fabric creases."
+      },
+      {
+        "candidate": "epee-archive-informed-text.png",
+        "sha256": "4578e53e86a1d63fb49343a3bfd27b1cf2998acdcdc9a90b26a1425e16f3395b",
+        "origin": "generated-retouch",
+        "variant": "archive-informed optics, text",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee coat a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The pose, blade, and credit stack anchor the same composition. The left hair loop is wider."
+          },
+          "values": {
+            "score": 19,
+            "evidence": "The mauve chest light, indigo shadows, and cyan glove nearly match. The forearm blue is stronger."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The eye and fringe shapes match closely, with darker, more uniform outer contours."
+          },
+          "material": {
+            "score": 18,
+            "evidence": "The chest falloff and elbow creases follow the source. The forearm sheen is more diffuse."
+          },
+          "typography": {
+            "score": 19,
+            "evidence": "The black serif and red kana dominate, with credits and the ringed badge in the same order."
+          }
+        },
+        "quality": {
+          "score": 95,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 99,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Tighten the forearm sheen into a narrow lavender band along the top edge and deepen the blue just below it."
+      },
+      {
+        "candidate": "epee-coat-brushwork-words.png",
+        "sha256": "5748cdf665a64ce112dc8293c76c42da1867c6854375bb8569c4609d155950d7",
+        "origin": "generated-retouch",
+        "variant": "Épée coat brushwork, words",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee coat a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The arm and blade frame the face as in the source. The hair covers more of the lower-left coat."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The pink, purple, and blue palette carries through, with flatter lavender on the chest and stronger blue on the sleeve."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The pointed fringe and narrow eyes match closely. The elbow folds have heavier, sharper boundaries."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Hard-edged planes segment the chest and forearm where the source uses rounded fabric shading."
+          },
+          "typography": {
+            "score": 19,
+            "evidence": "The serif display title, red kana, credit rules, and volume badge follow the source hierarchy."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 99,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Blend the broad chest and forearm planes into curved gradients and keep hard edges at the compressed elbow folds."
+      }
+    ],
+    "epee-coat-b": [
+      {
+        "candidate": "epee-coat-brushwork-words.png",
+        "sha256": "5748cdf665a64ce112dc8293c76c42da1867c6854375bb8569c4609d155950d7",
+        "origin": "generated-retouch",
+        "variant": "Épée coat brushwork, words",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee coat b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised arm, upright sword, and chain frame the face at the source's scale."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The red piping stays bright through shadows, and the sleeve skews blue."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The eyes keep the sharp manga ink, while the bangs sweep in broader curves."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Flat purple bands break up the chest and forearm folds."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversize serif, Japanese credits, and round volume badge follow the source hierarchy."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Blend the hard chest shadow into a rounded violet-to-navy transition and darken the piping where it enters shadow."
+      },
+      {
+        "candidate": "epee-archive-informed-text.png",
+        "sha256": "4578e53e86a1d63fb49343a3bfd27b1cf2998acdcdc9a90b26a1425e16f3395b",
+        "origin": "generated-retouch",
+        "variant": "archive-informed optics, text",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee coat b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised arm and narrow sword divide the cover much like the source."
+          },
+          "values": {
+            "score": 18,
+            "evidence": "Pink-violet highlights roll into navy on both the raised sleeve and chest."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The face has crisp tapered lines, with a broader fringe than the source."
+          },
+          "material": {
+            "score": 18,
+            "evidence": "Soft coat folds and firm gold highlights come close to the source's material contrast."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The large overlapping serif and right-hand credit stack read clearly at cover size."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Group the bangs' pinpoint glints into broader cream and pink reflection patches."
+      },
+      {
+        "candidate": "epee-coat-brushwork-board.png",
+        "sha256": "2a66374c6d117c27707d9dc364c874e0d56a4c98b3e204422199764fe24c7ef7",
+        "origin": "generated-retouch",
+        "variant": "Épée coat brushwork, board",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee coat b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The diagonal raised arm and vertical sword preserve the source's main composition."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The chest carries a broad mauve highlight and the forearm leans cooler blue."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "Tapered eyelids and clean contours echo the source, while the fringe is rounder."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Soft fold shadows sit beneath a scalloped, visibly stepped chest highlight."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The red Japanese title, black serif, and volume badge keep the printed cover hierarchy."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Soften the stepped edge of the chest highlight into one value transition that follows the fold."
+      }
+    ],
+    "epee-sleeve-a": [
+      {
+        "candidate": "epee-coat-brushwork-sleeve.png",
+        "sha256": "a3e2b02204dbcb19bdd34783774d0769a87913bc94c213ca55cc54786c885a51",
+        "origin": "generated-retouch",
+        "variant": "Épée coat brushwork, sleeve",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee sleeve a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised arm and upright blade frame the face, while the wider hair sweep fills more of the lower left."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Indigo cloth and pink highlights track the source, with cooler blue in the blade and sleeve."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The eyes sit under rounded, finely edged bangs where the source uses sharper wedges."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The raised sleeve blends smoothly from pink to indigo, while the source breaks that transition into angular bands."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The serif title and round volume badge anchor the cover, with smaller credits and more space at the right edge."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Give the raised forearm a narrow pale rim above two broad, angular lavender planes that converge at the elbow folds."
+      },
+      {
+        "candidate": "epee-archive-informed-text.png",
+        "sha256": "4578e53e86a1d63fb49343a3bfd27b1cf2998acdcdc9a90b26a1425e16f3395b",
+        "origin": "generated-retouch",
+        "variant": "archive-informed optics, text",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee sleeve a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised elbow, vertical blade, and right-hand badge hold the source arrangement, with a fuller hair sweep across the waist."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The sleeve adds a cyan streak beneath its pink edge, where the source stays lavender and deep violet."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Crisp face contours and fine lash marks preserve the sharp gaze, with softer and rounder bang shapes."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Broad strokes on the forearm approach the source’s painted facets, though their boundaries remain diffuse."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The red Japanese title, oversized serif word, and volume roundel carry the same hierarchy, with smaller credits and imprint."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the cyan forearm streak with a broad lavender plane and sharpen its shadow edge where the cloth folds at the elbow."
+      }
+    ],
+    "epee-sleeve-b": [
+      {
+        "candidate": "epee-archive-informed-text.png",
+        "sha256": "4578e53e86a1d63fb49343a3bfd27b1cf2998acdcdc9a90b26a1425e16f3395b",
+        "origin": "generated-retouch",
+        "variant": "archive-informed optics, text",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee sleeve b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised arm frames the face, and the blade splits the cover slightly right of center."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The upper sleeve carries a prominent cyan streak through the violet midtones."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Fine tapered lashes and rounded fringe define a softer face contour."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The blade has smooth reflective gradients and one isolated white glint."
+          },
+          "typography": {
+            "score": 19,
+            "evidence": "The oversized black serif, red kana, stacked credits and round volume badge preserve the reading order."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the sleeve’s cyan streak with two broad lilac planes and deepen the indigo below the elbow."
+      },
+      {
+        "candidate": "epee-coat-brushwork-sleeve.png",
+        "sha256": "a3e2b02204dbcb19bdd34783774d0769a87913bc94c213ca55cc54786c885a51",
+        "origin": "generated-retouch",
+        "variant": "Épée coat brushwork, sleeve",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee sleeve b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The bent knee, upright blade and open credit column sit in the same major positions."
+          },
+          "values": {
+            "score": 18,
+            "evidence": "The upper sleeve reads as a more continuous violet mass under the pink edge light."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The narrow jaw and separated lash strokes soften the source’s angular expression."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "The elbow folds resolve into clearer planes, while the hair still carries fine specular streaks."
+          },
+          "typography": {
+            "score": 19,
+            "evidence": "The black serif masthead and red kana lead into dense Japanese credits and a double-ring badge."
+          }
+        },
+        "quality": {
+          "score": 95,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Sharpen the fringe into fewer triangular locks and replace the fine shine streaks with broad cream and pink facets."
+      }
+    ]
+  }
+}

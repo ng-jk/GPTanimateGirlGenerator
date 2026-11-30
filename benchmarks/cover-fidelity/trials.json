@@ -33552,6 +33552,144 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Broaden the cyan highlight on the right turn and shape its edge into short, tapered brush marks."
+    },
+    {
+      "candidate": "epee-coat-brushwork-board.png",
+      "sha256": "2a66374c6d117c27707d9dc364c874e0d56a4c98b3e204422199764fe24c7ef7",
+      "origin": "generated-retouch",
+      "variant": "Épée coat brushwork, board",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, epee coat a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "Raised sleeve, vertical blade, and right credit stack align closely. The hair loop is broader."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "The chest highlight is flatter lavender and the glove underside is less cyan."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "The lashes and pointed fringe echo the source, with heavier sleeve and hair outlines."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "The chest highlight ends in a scalloped band. The source blends it into indigo."
+        },
+        "typography": {
+          "score": 19,
+          "evidence": "The oversized serif title, red kana, stacked credits, and ringed badge reproduce the hierarchy."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 99,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Blend the scalloped chest highlight into a curved magenta-to-indigo falloff while retaining the sharper fabric creases."
+    },
+    {
+      "candidate": "epee-coat-brushwork-words.png",
+      "sha256": "5748cdf665a64ce112dc8293c76c42da1867c6854375bb8569c4609d155950d7",
+      "origin": "generated-retouch",
+      "variant": "Épée coat brushwork, words",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, epee coat a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "The arm and blade frame the face as in the source. The hair covers more of the lower-left coat."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "The pink, purple, and blue palette carries through, with flatter lavender on the chest and stronger blue on the sleeve."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "The pointed fringe and narrow eyes match closely. The elbow folds have heavier, sharper boundaries."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "Hard-edged planes segment the chest and forearm where the source uses rounded fabric shading."
+        },
+        "typography": {
+          "score": 19,
+          "evidence": "The serif display title, red kana, credit rules, and volume badge follow the source hierarchy."
+        }
+      },
+      "quality": {
+        "score": 89,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 99,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Blend the broad chest and forearm planes into curved gradients and keep hard edges at the compressed elbow folds."
+    },
+    {
+      "candidate": "epee-coat-brushwork-sleeve.png",
+      "sha256": "a3e2b02204dbcb19bdd34783774d0769a87913bc94c213ca55cc54786c885a51",
+      "origin": "generated-retouch",
+      "variant": "Épée coat brushwork, sleeve",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, epee sleeve a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "The raised arm and upright blade frame the face, while the wider hair sweep fills more of the lower left."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Indigo cloth and pink highlights track the source, with cooler blue in the blade and sleeve."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The eyes sit under rounded, finely edged bangs where the source uses sharper wedges."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "The raised sleeve blends smoothly from pink to indigo, while the source breaks that transition into angular bands."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The serif title and round volume badge anchor the cover, with smaller credits and more space at the right edge."
+        }
+      },
+      "quality": {
+        "score": 94,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Give the raised forearm a narrow pale rim above two broad, angular lavender planes that converge at the elbow folds."
     }
   ],
   "crossChecks": [
@@ -49888,6 +50026,83 @@
         "type": 97
       },
       "note": "Add an irregular cyan reflection and a small violet brush accent across the right skirt panel."
+    },
+    {
+      "candidate": "epee-archive-informed-text.png",
+      "reference": "ref-03",
+      "group": "epee-coat-a",
+      "scores": {
+        "style": 91,
+        "quality": 95,
+        "type": 99
+      },
+      "note": "Tighten the forearm sheen into a narrow lavender band along the top edge and deepen the blue just below it."
+    },
+    {
+      "candidate": "epee-coat-brushwork-words.png",
+      "reference": "ref-03",
+      "group": "epee-coat-b",
+      "scores": {
+        "style": 82,
+        "quality": 89,
+        "type": 97
+      },
+      "note": "Blend the hard chest shadow into a rounded violet-to-navy transition and darken the piping where it enters shadow."
+    },
+    {
+      "candidate": "epee-archive-informed-text.png",
+      "reference": "ref-03",
+      "group": "epee-coat-b",
+      "scores": {
+        "style": 89,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Group the bangs' pinpoint glints into broader cream and pink reflection patches."
+    },
+    {
+      "candidate": "epee-coat-brushwork-board.png",
+      "reference": "ref-03",
+      "group": "epee-coat-b",
+      "scores": {
+        "style": 86,
+        "quality": 91,
+        "type": 97
+      },
+      "note": "Soften the stepped edge of the chest highlight into one value transition that follows the fold."
+    },
+    {
+      "candidate": "epee-archive-informed-text.png",
+      "reference": "ref-03",
+      "group": "epee-sleeve-a",
+      "scores": {
+        "style": 85,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Replace the cyan forearm streak with a broad lavender plane and sharpen its shadow edge where the cloth folds at the elbow."
+    },
+    {
+      "candidate": "epee-archive-informed-text.png",
+      "reference": "ref-03",
+      "group": "epee-sleeve-b",
+      "scores": {
+        "style": 86,
+        "quality": 94,
+        "type": 97
+      },
+      "note": "Replace the sleeve’s cyan streak with two broad lilac planes and deepen the indigo below the elbow."
+    },
+    {
+      "candidate": "epee-coat-brushwork-sleeve.png",
+      "reference": "ref-03",
+      "group": "epee-sleeve-b",
+      "scores": {
+        "style": 88,
+        "quality": 95,
+        "type": 97
+      },
+      "note": "Sharpen the fringe into fewer triangular locks and replace the fine shine streaks with broad cream and pink facets."
     }
   ]
 }
