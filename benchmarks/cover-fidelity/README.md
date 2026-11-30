@@ -1127,6 +1127,12 @@ Both edits added an angled crease and a short violet half-tone to the rounded ch
 
 Both renders stayed within 0.07% of the reference aspect ratio. The plate version changed 2.00% of sampled pixels outside the cloth window, compared with 0.87% for words alone. It joins the selection at its lowest score of 80. The ten-cover average rises to 81.4, with zero at 100. The ledger holds 808 renders and 1,566 blind rechecks. [Frame, paint and drift measurements](epee-tapered-cloth-fold-measurements.json) · [Updated selection](reviews.json)
 
+## Placing two light shapes on Steel Warden's tunic
+
+Both edits asked for two cool reflections separated by deep navy. One attached a transparent light map marking their footprints. Words alone scored 80, 74 and 80 for style. The map scored 80, 73 and 81. The selected cover scored 83, 77 and 76 in the same groups. Both edits cleared the finish and cover-type thresholds. Reviewers found the new light localized and the cloth grain too fine and directional, which made the uniform and armor read more alike. [Exact prompts and light-map recipe](warden-shaped-tunic-reflections-experiments.json) · [Blind comparisons](warden-shaped-tunic-reflections-paired.json)
+
+The map edit changed 4.01% of sampled pixels outside the tunic window, compared with 2.80% for words alone. Both stayed within 0.13% of the source aspect ratio. The ten-cover shortlist averages 81.4, with zero at 100. The ledger holds 810 renders and 1,573 blind rechecks. [Frame, paint and drift measurements](warden-shaped-tunic-reflections-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

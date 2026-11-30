@@ -37186,6 +37186,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Narrow the lower cheek-to-chin contour and lighten the outer upper-lash stroke to match the source's face."
+    },
+    {
+      "candidate": "warden-shaped-tunic-reflections-with-plate.png",
+      "sha256": "36d74903b5005ed0e0f75a9f77429cf9d76905a1fa769d7f69d85c6b58512735",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden shaped tunic reflections, with-plate",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The face and foreground blade preserve the source hierarchy, while a white wedge opens beside the lower silhouette."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The navy and vermilion palette is close, with a cooler, more continuous chest highlight than the source."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The face has finer contours and narrower eyes, and the torso lacks the source's short inked seam."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "Directional sheen gives the navy cloth a brushed-metal look where the source mixes solid paint shapes with softer reflections."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The oversized serif title, stacked credits, and red volume disk are close, with the disk sitting slightly lower."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 95,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Repaint the navy chest in broad shadow and highlight shapes with selectively softened edges, suppressing the continuous diagonal grain."
+    },
+    {
+      "candidate": "warden-shaped-tunic-reflections-words.png",
+      "sha256": "7a297e1751a81bc84d2d4945eedcaeefdf97e42eec2ccf2424b0797e4b5e8421",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden shaped tunic reflections, words",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The sword arc and face keep their visual priority, while the lower silhouette leaves more white space along the right edge."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "A concentrated pale-blue hotspot on the upper chest is colder and sharper than the source's broken warm-gray reflection."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The lashes, nose, and mouth are finely resolved, with less variation in ink weight than the corresponding source contours."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "Fine directional strokes remain visible across navy cloth and armor, giving the two materials a similar sheen."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The large serif title and red volume disk read clearly, with the title ending higher behind the head than in the source."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 95,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Keep the brushed strokes on metal and render the navy bodice with broader, quieter paint strokes and a broken warm-gray reflection."
     }
   ],
   "crossChecks": [
@@ -56624,6 +56716,83 @@
         "type": 97
       },
       "note": "Add a short tapered shadow crease between the upper buttons and break the lower highlight into curved cloth planes."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair.png",
+      "reference": "ref-19",
+      "group": "a",
+      "scores": {
+        "style": 83,
+        "quality": 92,
+        "type": 95
+      },
+      "note": "Vary the hood and cheek contour weights and restore a few short inked garment seams to match the source's drawn finish."
+    },
+    {
+      "candidate": "warden-shaped-tunic-reflections-words.png",
+      "reference": "ref-19",
+      "group": "b",
+      "scores": {
+        "style": 74,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Repaint the bodice with broad, broken highlight shapes and reserve fine strokes for folds and highlight edges."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair.png",
+      "reference": "ref-19",
+      "group": "b",
+      "scores": {
+        "style": 77,
+        "quality": 91,
+        "type": 97
+      },
+      "note": "Vary the ink weight around the jaw, sleeve and chest seam, adding short tapered crease marks where the cloth changes direction."
+    },
+    {
+      "candidate": "warden-shaped-tunic-reflections-with-plate.png",
+      "reference": "ref-19",
+      "group": "b",
+      "scores": {
+        "style": 73,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Reduce the continuous diagonal grain across the chest and use a few short stroke groups inside larger, smooth paint shapes."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair.png",
+      "reference": "ref-19",
+      "group": "c",
+      "scores": {
+        "style": 76,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Break up the broad coat gradient with short, irregular reflection shapes that follow the tension folds."
+    },
+    {
+      "candidate": "warden-shaped-tunic-reflections-words.png",
+      "reference": "ref-19",
+      "group": "c",
+      "scores": {
+        "style": 80,
+        "quality": 93,
+        "type": 96
+      },
+      "note": "Add a few tapered, interrupted ink marks at the chest seam and fold junctions so the drawing carries more of the form."
+    },
+    {
+      "candidate": "warden-shaped-tunic-reflections-with-plate.png",
+      "reference": "ref-19",
+      "group": "c",
+      "scores": {
+        "style": 81,
+        "quality": 94,
+        "type": 96
+      },
+      "note": "Vary the line weight around the eyelids, jaw, and jacket seams, placing heavier tapered accents at overlaps and turns."
     }
   ]
 }

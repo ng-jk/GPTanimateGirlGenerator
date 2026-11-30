@@ -1,0 +1,152 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Paint two shaped cool reflections on Steel Warden’s tunic so its broad planes turn visibly through the shadow.",
+  "focal": "Eyes and blade remain brightest. The two small slate highlights give the dark tunic a clearer turn.",
+  "decisions": {
+    "moment": "Hold the existing torso twist and reaching action.",
+    "values": "Deep slate-navy shadow with two separate muted steel-blue reflection shapes.",
+    "light": "One pale reflection immediately inside the red trim and a smaller slate half-tone on the opposite plane, both blended into blue-black only along their lower edges.",
+    "space": "Keep the two sides of the existing tunic divided by its red trim.",
+    "color": "Slate navy, gray-periwinkle, a warm gray reflection and restrained violet-blue shadow.",
+    "material": "A few opaque satin-painted shapes with selective ink at creases.",
+    "finish": "Preserve the entire cover, original drawing and exact trim."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/warden-muted-hair-uniform-hair.png",
+      "use": "Edit this generated cover as a complete painting. It fixes the precise garments, face, frame, objects and typography."
+    },
+    {
+      "id": "light-map",
+      "role": "layout",
+      "file": "../reference-inputs/warden-shaped-tunic-reflections-plate.png",
+      "use": "This transparent plan marks the two short reflections only. Its simplified shapes give position, footprint and relative brightness. Render them in soft opaque brush paint with an uneven firm upper edge and softer lower turn. All blank areas stay as in the target."
+    }
+  ],
+  "layout": [
+    {
+      "id": "right-turn",
+      "kind": "object",
+      "box": [
+        0.662,
+        0.427,
+        0.142,
+        0.078
+      ],
+      "z": 1,
+      "description": "Pale blue-gray reflected light just inside the red border on the right-facing chest plane, brightest in the upper middle, with a soft lower turn.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#8B9BB3",
+        "points": [
+          [
+            0.1,
+            0.35
+          ],
+          [
+            0.41,
+            0.13
+          ],
+          [
+            0.69,
+            0
+          ],
+          [
+            0.87,
+            0.17
+          ],
+          [
+            1,
+            0.45
+          ],
+          [
+            0.83,
+            0.73
+          ],
+          [
+            0.56,
+            0.94
+          ],
+          [
+            0.23,
+            1
+          ],
+          [
+            0,
+            0.79
+          ]
+        ]
+      }
+    },
+    {
+      "id": "left-turn",
+      "kind": "object",
+      "box": [
+        0.437,
+        0.41,
+        0.12,
+        0.064
+      ],
+      "z": 1,
+      "description": "Smaller muted slate-blue half-tone under the left part of the collar, resting within a deep navy chest shadow.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#64728D",
+        "points": [
+          [
+            0,
+            0.29
+          ],
+          [
+            0.26,
+            0
+          ],
+          [
+            0.6,
+            0.1
+          ],
+          [
+            0.89,
+            0.4
+          ],
+          [
+            1,
+            0.74
+          ],
+          [
+            0.73,
+            1
+          ],
+          [
+            0.29,
+            0.87
+          ],
+          [
+            0.14,
+            0.66
+          ]
+        ]
+      }
+    }
+  ],
+  "change": [
+    "On the existing slate chest fabric only, replace the diffuse sheen with two distinct reflected shapes. Just inside the viewer-right red stripe, paint a pale cool gray-blue plane with a firm short edge under the stripe and a softly fading lower edge. The brightest blue-gray should sit in its upper center and take at most one sixth of the width of the whole cover. Tone into darker blue as it turns down and left. Do not cross the red trim, gold button or outer contour.",
+    "Under the left side of the collar, lay a smaller muted gray-violet reflection into the existing dark navy. Break the upper edge once at the fold under the collar. Leave a continuous blue-black strip between the two light shapes and a clear darker plane below both. Preserve the dusty slate tones, existing fold seams and matte fabric with rounded form. Use visible brush paint with controlled edges and no glow or flat color patches."
+  ],
+  "preserve": [
+    "Keep exact full 477:824 trim and all text, white paper and pink hair, head, eye ink, armor and gold fittings, both gloves, crossing blade silhouettes and reflections, blue gem, red trim and costume contour. Only the central navy tunic paint changes. Keep outside areas intact. Return the full cover."
+  ],
+  "exclude": [
+    "new seams",
+    "uniform lavender fill",
+    "a long continuous sheen",
+    "new lettering",
+    "border"
+  ]
+}
