@@ -1,0 +1,535 @@
+{
+  "anchor": "warden-faceted-backing-facets-and-tab.png",
+  "references": [
+    "ref-19"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, far glove a",
+    "independent blind visual reviewer, far glove b",
+    "independent blind visual reviewer, far glove c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "warden-far-glove-words.png",
+      "reviewed": 3,
+      "wins": 3,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 68,
+        "median": 74,
+        "maximum": 75
+      },
+      "pairedStyleDifference": {
+        "minimum": 3,
+        "median": 3,
+        "maximum": 6
+      },
+      "quality": {
+        "minimum": 85,
+        "median": 91,
+        "maximum": 92
+      },
+      "type": {
+        "minimum": 95,
+        "median": 97,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, far glove a",
+          "anchorStyle": 72,
+          "style": 75,
+          "quality": 91,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, far glove b",
+          "anchorStyle": 62,
+          "style": 68,
+          "quality": 85,
+          "type": 95
+        },
+        {
+          "reviewer": "independent blind visual reviewer, far glove c",
+          "anchorStyle": 71,
+          "style": 74,
+          "quality": 92,
+          "type": 98
+        }
+      ]
+    },
+    {
+      "candidate": "warden-far-glove-with-board.png",
+      "reviewed": 3,
+      "wins": 3,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 73,
+        "median": 76,
+        "maximum": 80
+      },
+      "pairedStyleDifference": {
+        "minimum": 5,
+        "median": 8,
+        "maximum": 11
+      },
+      "quality": {
+        "minimum": 87,
+        "median": 92,
+        "maximum": 94
+      },
+      "type": {
+        "minimum": 96,
+        "median": 98,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, far glove a",
+          "anchorStyle": 72,
+          "style": 80,
+          "quality": 94,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, far glove b",
+          "anchorStyle": 62,
+          "style": 73,
+          "quality": 87,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, far glove c",
+          "anchorStyle": 71,
+          "style": 76,
+          "quality": 92,
+          "type": 98
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "far-glove-a": [
+      {
+        "candidate": "warden-far-glove-words.png",
+        "sha256": "4bba120807239a6b43dad2ef6a0cfb8de2f1f3c8dd3b543fdec8042780767e35",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden far glove, words",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, far glove a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The oversized title, diagonal sword and credits at left preserve the source hierarchy. The face is larger, and a pale blue wedge narrows the white opening behind the rear arm."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The vivid blue sleeve, red trim and bright pink hair are more saturated than the source. The rear sleeve has cool highlights where the source uses a warm cream band."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The face has thicker upper lashes and a smoother chin contour. The small rear fist reads as bare fingers curled around the gold loop, where the source shows a broad white glove."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The armor plate has an even brushed sheen and restrained bevel. The source plate has more pronounced planes, dark seams and bright cyan insets."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized serif title, upper Japanese line, stacked credits, volume roundel and bottom imprint follow the source structure. The credits and roundel sit lower, and the roundel is smaller."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the foreground armor plate with larger angular blue and white planes, darker seams and a brighter cyan inset."
+      },
+      {
+        "candidate": "warden-faceted-backing-facets-and-tab.png",
+        "sha256": "259b55d6a5d487ddb37912b03ff63aba87a7068ccb5441d363a776ecf95ec7d8",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden armor facets, facets-and-tab",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, far glove a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The sword and title anchor the composition. The enlarged rear sleeve and surrounding blue-white strokes fill much of the clean opening visible behind the source arm."
+          },
+          "values": {
+            "score": 13,
+            "evidence": "Deep cobalt and bright red dominate the rear sleeve. Its large blue-white surrounds add a second bright mass where the source leaves an almost white field."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The face has a heavy, clean lash line and smooth cheek contour. The thick rear sleeve reaches the cover edge, obscuring the compact glove silhouette visible in the source."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Broad soft folds dominate the sleeve, and the foreground armor carries a uniform brushed sheen. The source uses crisper fabric shadow boundaries and more abrupt changes between metal planes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title, Japanese credits, numbered seal and imprint retain the manga cover arrangement. The red seal is smaller and its center is lower than in the source."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Restore a broad white field behind the rear sleeve and use one pale blue armor plane to frame the arm."
+      },
+      {
+        "candidate": "warden-far-glove-with-board.png",
+        "sha256": "275faa44d22ce9340b092d2691ead4f766333813c23f67e18f73d1fd1d53206f",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden far glove, with-board",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, far glove a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The rear arm, white opening and pale blue plane recover the source's layered right-side silhouette. The face still takes up more space above the blade."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "A cream highlight and muted violet shadow give the rear sleeve a value pattern close to the source. The hot pink hair, saturated face and cobalt torso remain brighter overall."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The rear glove has a broad white contour, a blue shadow plane and a legible gold loop. The face has bolder lashes and smoother contours than the source."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The glove uses firm-edged shading in the source manner. The large foreground plate has finer, more uniform brushing and fewer distinct reflections than the source metal."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The cropped serif lettering, Japanese line, stacked credits and bottom imprint track the source scale and sequence. The circular volume number is smaller and lower in the composition."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break up the foreground plate's brushed gradient into angular light and shadow planes, with a stronger cyan reflection near the inset."
+      }
+    ],
+    "far-glove-b": [
+      {
+        "candidate": "warden-far-glove-words.png",
+        "sha256": "4bba120807239a6b43dad2ef6a0cfb8de2f1f3c8dd3b543fdec8042780767e35",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden far glove, words",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, far glove b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 14,
+            "evidence": "The raised hilt, face and sweeping blade carry the same thumbnail hierarchy. The lower fist and pale blue backdrop soften the separation between the rear arm and the blade."
+          },
+          "values": {
+            "score": 13,
+            "evidence": "Vivid pink hair and cobalt cloth dominate the frame. The source uses dustier pinks, grayer blues and a warmer light along the rear forearm."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The face has the source’s sharp gaze, but thicker lash strokes and simpler red irises. The rear hand reads as a rounded fist in place of the source’s flared glove silhouette."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "The front plate has an even brushed gradient and a small cyan inset. The source breaks the surface into more distinct inked planes, with abrupt reflections and a larger, irregular luminous marking."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The oversized serif title, Japanese credit stack, red volume disc and bottom imprint match the source’s hierarchy. The title ends higher and the credit and volume stack sits lower."
+          }
+        },
+        "quality": {
+          "score": 85,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the front plate with distinct inked facets, short hard-edged reflections and an angular cyan inlay."
+      },
+      {
+        "candidate": "warden-far-glove-with-board.png",
+        "sha256": "275faa44d22ce9340b092d2691ead4f766333813c23f67e18f73d1fd1d53206f",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden far glove, with-board",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, far glove b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The extended glove, upright cyan plate and open white pocket restore the source’s layered silhouette behind the blade. The lower right still opens into a much larger white wedge."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "A pale glove and soft warm light across the forearm approach the source. The hair, red piping and surrounding blue fabric remain more saturated."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The tapered sleeve, flared glove and looping gold grip follow the source’s silhouette closely. The face still has heavier upper lashes and less layered irises."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "The rear sleeve gains a readable shift from light to shadow. The broad front plate and foreground blade retain smooth, evenly brushed transitions where the source has sharper, irregular changes in reflection."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The title and publication marks create the same front-cover hierarchy. The serif block is shallower, and the credits and number badge fall lower than on the source."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the broad foreground armor gradient into separately inked facets with abrupt shifts between pale cyan reflections and deeper blue shadows."
+      },
+      {
+        "candidate": "warden-faceted-backing-facets-and-tab.png",
+        "sha256": "259b55d6a5d487ddb37912b03ff63aba87a7068ccb5441d363a776ecf95ec7d8",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden armor facets, facets-and-tab",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, far glove b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 12,
+            "evidence": "The face and foreground blade stay prominent, but the rear reach is clipped by the right edge and the blue forms fill the source’s white pocket."
+          },
+          "values": {
+            "score": 12,
+            "evidence": "The rear arm is surrounded by vivid blues and pale streaks. The source reserves that area for clean white, a muted sleeve and a small warm glint."
+          },
+          "drawing": {
+            "score": 11,
+            "evidence": "The face retains the thicker lashes and simpler irises shared by the other covers. The rear sleeve stops at the crop, so its contour cannot resolve into the source’s glove and grip."
+          },
+          "material": {
+            "score": 11,
+            "evidence": "The rear sleeve and adjacent forms blend through broad painterly strokes. The source uses firmer edges to distinguish cloth, glove and plate, and its front armor reflections are more fragmented."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The large serif title, stacked Japanese credits, red number disc and bottom imprint read clearly as publication typography. The title block is shallower and the badge is lower than on the source."
+          }
+        },
+        "quality": {
+          "score": 81,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 93,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Bring the rear cuff and white glove fully inside the right edge, with a dark glove outline and a visible gold grip against open white."
+      }
+    ],
+    "far-glove-c": [
+      {
+        "candidate": "warden-faceted-backing-facets-and-tab.png",
+        "sha256": "259b55d6a5d487ddb37912b03ff63aba87a7068ccb5441d363a776ecf95ec7d8",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden armor facets, facets-and-tab",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, far glove c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 13,
+            "evidence": "The face and sweeping sword dominate both covers. A crops the far hand and fills much of the reference’s open white right side with blue and lavender shapes."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "A intensifies the cobalt costume, hot pink hair and scarlet eyes. The reference uses softer mauve shadows and a broader cool highlight along the jaw."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The eyes have heavier black lashes and cleaner, sharper contours. The far sleeve swells into stacked folds and runs through the cover edge."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The blade and shield have smooth brushed gradients and fine bevels. The reference uses broader painted facets and more prominent cyan and crimson armor inlays."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized serif masthead, Japanese credit stack, red volume roundel and lower-left imprint echo the reference. The masthead is shallower and the credits and roundel sit lower."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Bring the far sleeve to a visible white-gloved grip and open a white pocket around it."
+      },
+      {
+        "candidate": "warden-far-glove-with-board.png",
+        "sha256": "275faa44d22ce9340b092d2691ead4f766333813c23f67e18f73d1fd1d53206f",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden far glove, with-board",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, far glove c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The extended glove floats in a white pocket above a pale blue plane, closely echoing the reference. The larger lower-right shield reduces the layering of armor pieces."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The pale sleeve highlight and open white background soften the right side. The cobalt bodice and pink hair remain more saturated than the reference."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The tapered sleeve, scalloped glove contour and gold loop closely follow the reference. The face has heavier lash ink and more uniformly crisp eye contours."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The shield is a broad brushed blue panel with a small cyan inset. The reference breaks its armor into overlapping facets with creamy highlights and several strong inlays."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The masthead and imprint anchor opposite ends of the cover, with the Japanese credits and red roundel stacked at left. The masthead is shallower and the stack sits lower."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the large blue shield face into angular planes and enlarge its cyan inset so it interrupts the silhouette."
+      },
+      {
+        "candidate": "warden-far-glove-words.png",
+        "sha256": "4bba120807239a6b43dad2ef6a0cfb8de2f1f3c8dd3b543fdec8042780767e35",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden far glove, words",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, far glove c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The far arm ends inside the cover and leaves a white pocket. Its compact fist and the sweeping lavender shape below it occupy a different silhouette from the reference’s spread glove and upright blue plane."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The navy, pink and gold palette follows the reference. The cheek shadows are warmer and smoother, and the red cuff and eyes are more saturated."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The far hand has individually outlined, curled bare fingers around a narrow gold rim. The reference simplifies the grip into a scalloped white glove."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Soft gradients and narrow edge highlights give the shield a smooth finish. The reference sets chunkier strokes and brighter cyan and crimson inlays against uneven facets."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized serif lettering, Japanese credits, red roundel and compact imprint retain the printed-cover hierarchy. The masthead occupies less vertical space and the credits sit lower."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the continuous gradient on the shield with three broad painted facets and a bright cyan inset spanning their seam."
+      }
+    ]
+  }
+}

@@ -983,6 +983,12 @@ The edit with the tab scored 73 and 73 against the archived cover's 62 and 65, t
 
 The tab edit replaces the archived cover at its lower observed style score of 73. The previous entry's 79 came from an earlier review. The recorded mean moves from 82.1 to 81.5 even though this version won all four matched comparisons. Zero covers meet 100 for style. The ledger holds 760 renders and 1,362 blind rechecks. [Updated selection](reviews.json)
 
+## Restoring Steel Warden's far glove and paper opening
+
+The two requests kept the same wording. One added close-ups of the reference cuff, glove and neighboring paper. The crop-assisted cover scored 80, 73 and 76 for style, with the words-only cover at 75, 68 and 74 and the shortlist cover at 72, 62 and 71 in the same groups. Reviewers saw a clearly attached white glove, a gold loop and a distinct pale panel behind the torso. The crop-assisted cover scored 94, 87 and 92 for finish, so it stayed out of the shortlist. [Prompts and crop recipe](warden-far-glove-experiments.json) · [Three blind comparisons](warden-far-glove-paired.json)
+
+Near-white coverage in the sampled upper pocket rose from 13.19% to 91.80% with the crops, compared with 86.57% using words alone and 100% in the source. The crop-assisted edit changed 2.79% of sampled pixels outside the planned window. Reviewers still flagged the smooth lower armor paint. The shortlist remained at 81.5 with zero at 100. This brought the ledger to 762 renders and 1,369 blind rechecks. [Frame, paint and drift measurements](warden-far-glove-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

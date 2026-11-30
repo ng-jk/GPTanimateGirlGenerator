@@ -1,0 +1,47 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Finish the far arm with a compact pale glove framed by white paper above the rising sword.",
+  "focal": "The visible connection from the far blue cuff to a small white glove.",
+  "decisions": {
+    "moment": "Keep the existing charging pose and the upper body in motion.",
+    "values": "Quiet white paper next to a clearly inked cuff and a lightly modeled glove.",
+    "light": "One short cool reflected wedge on the glove, with a soft transition toward white.",
+    "space": "The rear arm overlaps a separate paper pocket above the rising sword.",
+    "color": "Navy, muted periwinkle, cool ivory, a narrow red seam and a small gold accent.",
+    "material": "Give the distant cloth and leather a few simplified inked edges and concentrated paint marks.",
+    "finish": "Hold the exact full manga cover and all existing trim contacts outside the far wrist."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/warden-faceted-backing-facets-and-tab.png",
+      "use": "Use this entire printed cover as the edit target and retain the original depiction."
+    },
+    {
+      "id": "glove-board",
+      "role": "finish",
+      "file": "../reference-inputs/warden-far-glove-board.png",
+      "optional": true,
+      "use": "Use only the pale glove’s edge rhythm, scale relative to its cuff, cool lower plane and separation from the nearly white paper. Keep the original navy sleeve, its red accent and the character from Image 1."
+    }
+  ],
+  "change": [
+    "Redraw the final stretch of the thin far arm on the viewer’s right only, continuous with the same existing shoulder. Taper the navy fabric a little earlier so the red-trimmed cuff ends just inside the right trim at about 91 percent of page width and just below eye level. From that cuff, show an attached compact ivory glove angled down very slightly. Give it a small curved thumb and two grouped curled fingers, with a lavender-blue underside, a thin ink edge where it overlaps the paper and one short pale highlight on the top. Keep the glove fully readable, smaller than a tenth of the cover width, and assign the glove the same adult with the same reaching gesture. Add a tiny muted gold loop half-hidden beyond the fingertips if it fits the existing pose.",
+    "Clear a paper-white pocket immediately behind and below that cuff and glove, meeting the right trim but stopping at the rising sword. Leave one pale ice-blue plane behind the torso on the inner side of that white pocket. Keep white above this local arm where it clarifies the outer contour. Preserve both swords and the exact art below them, especially the blue plate, pale cyan inset, small gold tab, and the existing white lower-right margin. Keep the lower-right paper pocket separate from the new upper opening."
+  ],
+  "preserve": [
+    "Keep the established adult face, pink hair and feather, forward arm, uniform and pose, both swords and their edge exits, lower armor, gold details and all exact lettering and print accents. Keep the pale blade and spine exactly as painted. Hold the full original 106:183 unbordered cover. Return the entire image."
+  ],
+  "exclude": [
+    "detached glove",
+    "extra fingers",
+    "merged paper pockets",
+    "extra lettering",
+    "border"
+  ]
+}
