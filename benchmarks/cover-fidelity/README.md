@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **82.1/100** for style, with a range of **79–86/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. All ten renders are within 0.13% of their reference aspect ratios. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **82.7/100** for style, with a range of **79–86/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. All ten renders are within 0.13% of their reference aspect ratios. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -1356,6 +1356,12 @@ Both edits stayed within 0.07% of the reference aspect ratio. The crop changed 1
 Both GPT Image variants shortened the long violet reflections on the legs. The second added two pale pink underlayers where the charcoal hem meets the red straps and a short cool heel plane. Three fresh reviewers preferred the second variant in each matched style comparison. It scored 81, 78 and 77 for style, 88, 91 and 87 for finish, and 87, 87 and 82 for cover type. The paint-only scores were 78, 74 and 76 for style. Its navy paint removed too much reflected pink from the chest in two reviews. The original still has a tighter silhouette under the right sleeve, flatter pale bands, and larger, less ornate contours in the face.
 
 The paint-only version changed 3.17% of sampled pixels outside the planned windows. The version with pale underlayers changed 1.46% and stayed within 0.07% of the source aspect ratio. Both missed the finish and cover-type minimums in the new review round. The shortlist stays at 82.1 for style, with zero at 100. The ledger holds 872 renders and 1,904 blind rechecks. [Matched prompts, measurements and resolved reviews](rings-lower-plane-separation-study.json)
+
+## Separating Rings' shoulder pads from the hair
+
+The first two edits replaced the segmented iris reflections and condensed the side coils into broad hooks. The crop-guided version scored 84, 83 and 84 for style, and the words-only version scored 82, 81 and 83. Both missed the illustration finish minimum. Reviewers recognized the simpler eye ink and found the new hair too smooth beside the painted fringe.
+
+A third edit started from the same cover. It kept the round eyes, confined their light to small uneven catchlights and placed the tapered hair behind distinct oval shoulder pads. Three fresh blind reviewers scored it 86, 85 and 86 for style, 91, 92 and 92 for finish, and 95, 96 and 95 for cover type. It beat the previous selection by four or five style points in each matched review. The version stays within 0.13% of the source aspect ratio and changed 4.87% of sampled pixels outside the planned close-up windows. Reviewers found the pads too flat and the pale crown light too concentrated. The revision enters the shortlist at its lowest style score of 85. The ten-cover mean is 82.7, with zero at 100. The ledger holds 875 renders and 1,919 blind rechecks. [Drafts, crops, measurements and resolved reviews](rings-eye-ink-and-shoulder-layers-study.json)
 
 ## Run the benchmark
 

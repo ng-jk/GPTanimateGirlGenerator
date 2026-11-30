@@ -1,0 +1,27 @@
+{
+  "mode": "edit",
+  "canvas": { "width": 954, "height": 1648 },
+  "brief": "Redraw the eye ink and cheek-level blue locks on this existing original manga cover with fewer, stronger marks.",
+  "focal": "The original smile sits between a strong dark upper lash on each eye and a pair of broad, quietly shaded adjacent hair shapes.",
+  "decisions": {
+    "moment": "Hold the head angle, gaze, raised hands and airborne pose.",
+    "values": "Strong upper lash contours, clear warm iris planes, quiet cheek tone and two blue lock values.",
+    "light": "One clear off-white reflection per eye, with a little peach bounce below it and restrained cheek light.",
+    "space": "Keep the scale of the head, upper crown and face plane within the full printed cover.",
+    "color": "Gray-blue and slate at the sides, muted wine and amber in the irises, pink-peach face and soft cool shadows.",
+    "material": "Varied opaque ink contours, simpler cel-like iris paint and broad hair shapes with a few tapered marks.",
+    "finish": "Keep every letter, badge, chain, edge contact, and all other art."
+  },
+  "references": [
+    { "id": "target", "role": "target", "file": "../reference-inputs/rings-cyan-crown-midtone-lift.png", "use": "Work in this complete generated original. Keep the character's identity, head position and silhouette, face and eye positions, crown and accessories, and the existing page design." },
+    { "id": "face-paint", "role": "finish", "file": "../reference-inputs/rings-simplified-face-and-side-locks-finish.png", "use": "Read the varied upper versus lower lash weight, the simple burgundy-to-amber iris split, and the broad grouping of the blue lock shapes beside the face. Use only this level of detail and mark handling on Image 1. Keep Image 1's own face and character." }
+  ],
+  "change": [
+    "On both existing eyes retain their placement, size, direction and adult expression. Replace the multiple fine red and black lines at each upper lid with one long weighted dark wine-black sweep, a thicker center and two short tapered outer lash marks. Separate the lower lid with two lightly tapered dark strokes and clear pale paper between them. In each iris use one deep dusty wine shape in its upper half and one warm apricot-amber plane below; put a single clean white reflection across the edge of the pupil and one smaller catchlight. Remove the circular white starburst lines and repeated red shine points. Keep the nose and smile shape, with only a slight simplification of the shine around them.",
+    "Within the existing blue hair silhouette beside each cheek, merge the round internal spiral rings into two broad hooked blue shapes. Each can sweep down and back once with one blue-gray midtone, one smaller steel-blue reflected plane, and one short dark tapered line at the overlap. Keep the outer blue lock silhouette and its overlap with the collar, and make the inside contours feel individually inked. Leave the high pale blue crown, fringe direction, and small gold hair pieces exactly where they already are."
+  ],
+  "preserve": [
+    "Return the whole original 477:824 image. Keep the head scale and angle, chin and cheek silhouette, hand and pose, costume and chains, orb and glow, typography and crop. Only replace the marks and paint inside the two eyes, adjacent small face highlights, and blue shapes beside the cheeks."
+  ],
+  "exclude": ["iris starbursts", "multiple bright rings", "large round coil contours", "changed eye size", "new characters", "new printing"]
+}
