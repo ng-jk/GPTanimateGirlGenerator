@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.9/100** for style, with a range of **79–83/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. The latest Action replacement met both finish and type minimums in all three matched reviews. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.7/100** for style, with a range of **77–83/100** in their recorded selection reviews. Those reviews put illustration at 92–94 and manga-cover type at 95–98. The latest Action and Steel Warden replacements met both finish and type minimums in all three of their matched reviews. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -1202,6 +1202,12 @@ Reviewers saw more distinct yellow and pink hair reflections with the matching b
 Two edits used the same generated cover and the same brief for three localized surfaces. One added matching crops to show the connected rose shadow across the palm, soft teal and lilac light on cloth, and pale facing surfaces on the chain. The guided edit scored 83, 83 and 84 for style, against 85, 81 and 81 with words alone, 81, 76 and 78 for the previous selection, and 80, 73 and 77 for an earlier skirt repaint. The guided edit received 93, 92 and 93 for illustration and 97, 95 and 96 for cover type. Reviewers found the broad rose palm shadow and sparse creases closer. The skirt still fills more of the lower cover, the jacket fold turns more softly, and bright chain reflections crowd part of the credit area. [Exact prompts and board recipe](action-matched-material-details-experiments.json) · [Blind comparisons](action-matched-material-details-paired.json)
 
 Both edits stayed within 0.07% of the reference aspect ratio. The guided edit changed 2.78% of sampled pixels outside the planned windows and words alone changed 1.31%. In the palm and forearm sample, the guided edit's bright share was 49.46%, compared with 50.83% for the reference and 54.40% for the previous selection. The guided edit enters the shortlist at its lowest blind style score of 83. The ten-cover average rises to 81.9, with zero at 100. The ledger holds 835 renders and 1,665 blind rechecks. [Frame, paint and drift measurements](action-matched-material-details-measurements.json) · [Updated selection](reviews.json)
+
+## Refining Steel Warden's eye ink and material transitions
+
+Two edits used the same generated cover and the same instructions for the lower lids, satin reflections and the meeting of gold and pale steel. One added detail crops from the corresponding reference surfaces. The crop-guided edit scored 79, 78 and 77 for style. It tied the previous selection once and won twice by four points. Words alone scored 78, 76 and 75. An earlier blade repaint scored 68, 68 and 65 in the same groups. The selected retouch scored 92–94 for illustration and 96 for cover type in all three reviews. Reviewers saw broader satin highlights with the crops and still found the two lights too even, the outer ink too uniform, and the gold-to-steel transition too smooth. [Exact prompts and board recipe](warden-matched-ink-and-materials-experiments.json) · [Blind comparisons](warden-matched-ink-and-materials-paired.json)
+
+Both edits stayed within 0.07% of the source aspect ratio. The crop-guided edit changed 1.63% of sampled pixels outside the planned windows, compared with 1.86% with words alone. The new cover enters at its lowest review score of 77. The recorded shortlist average moves from 81.9 to 81.7 because the previous cover's recorded 79 came from an earlier review. Zero covers reach 100. The ledger holds 837 renders and 1,675 blind rechecks. [Frame, paint and drift measurements](warden-matched-ink-and-materials-measurements.json) · [Updated selection](reviews.json)
 
 ## Run the benchmark
 

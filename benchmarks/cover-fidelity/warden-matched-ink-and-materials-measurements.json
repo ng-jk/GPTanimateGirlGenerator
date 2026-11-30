@@ -1,0 +1,847 @@
+{
+  "reference": "ref-19",
+  "sourceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+  "anchor": "warden-muted-hair-uniform-hair.png",
+  "anchorSha256": "e946328aeb12f14dd33db8dd4ed0de65b88b15258c9d7741a2ed3bd0991a0dba",
+  "anchorFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1648
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.0607,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "target": "warden-muted-hair-uniform-hair.png",
+  "targetSha256": "e946328aeb12f14dd33db8dd4ed0de65b88b15258c9d7741a2ed3bd0991a0dba",
+  "archive": "warden-blade-olive-plane-dark-plane.png",
+  "archiveFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1648
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.0607,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "archiveSha256": "0d11bbfb6e51e8a18d8ba4bfafeb8f9237f690abe74a7bb3dbdff2bb89c25a86",
+  "sampling": "regions/warden-matched-ink-and-materials.json",
+  "anchorPaint": [
+    {
+      "label": "Upper and lower eyelid contour",
+      "metrics": {
+        "p50": {
+          "render": 0.7373,
+          "source": 0.6902
+        },
+        "p90": {
+          "render": 0.8863,
+          "source": 0.8706
+        },
+        "meanLuma": {
+          "render": 0.6669,
+          "source": 0.6283
+        },
+        "brightShare": {
+          "render": 0.472,
+          "source": 0.3591
+        },
+        "nearWhiteShare": {
+          "render": 0.0303,
+          "source": 0.0255
+        },
+        "meanSaturation": {
+          "render": 0.3154,
+          "source": 0.3143
+        },
+        "meanBlueMinusRed": {
+          "render": -0.1896,
+          "source": -0.1545
+        },
+        "strongEdgeShare": {
+          "render": 0.0828,
+          "source": 0.0579
+        },
+        "quietEdgeShare": {
+          "render": 0.7196,
+          "source": 0.7466
+        }
+      }
+    },
+    {
+      "label": "Blue-gray light on indigo tunic",
+      "metrics": {
+        "p50": {
+          "render": 0.3137,
+          "source": 0.3216
+        },
+        "p90": {
+          "render": 0.8,
+          "source": 0.8118
+        },
+        "meanLuma": {
+          "render": 0.3818,
+          "source": 0.3948
+        },
+        "brightShare": {
+          "render": 0.1386,
+          "source": 0.1362
+        },
+        "nearWhiteShare": {
+          "render": 0.0265,
+          "source": 0.0192
+        },
+        "meanSaturation": {
+          "render": 0.4869,
+          "source": 0.4294
+        },
+        "meanBlueMinusRed": {
+          "render": 0.0959,
+          "source": 0.0631
+        },
+        "strongEdgeShare": {
+          "render": 0.0308,
+          "source": 0.0237
+        },
+        "quietEdgeShare": {
+          "render": 0.8694,
+          "source": 0.888
+        }
+      }
+    },
+    {
+      "label": "Gold and steel overlap under the sword",
+      "metrics": {
+        "p50": {
+          "render": 0.7412,
+          "source": 0.5922
+        },
+        "p90": {
+          "render": 0.9529,
+          "source": 0.9765
+        },
+        "meanLuma": {
+          "render": 0.7063,
+          "source": 0.5863
+        },
+        "brightShare": {
+          "render": 0.4466,
+          "source": 0.3359
+        },
+        "nearWhiteShare": {
+          "render": 0.1022,
+          "source": 0.1212
+        },
+        "meanSaturation": {
+          "render": 0.3269,
+          "source": 0.4107
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1066,
+          "source": 0.0166
+        },
+        "strongEdgeShare": {
+          "render": 0.0336,
+          "source": 0.0438
+        },
+        "quietEdgeShare": {
+          "render": 0.8945,
+          "source": 0.8215
+        }
+      }
+    },
+    {
+      "label": "Blade overlap and print in context",
+      "metrics": {
+        "p50": {
+          "render": 0.7216,
+          "source": 0.6314
+        },
+        "p90": {
+          "render": 0.9922,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.6259,
+          "source": 0.5986
+        },
+        "brightShare": {
+          "render": 0.4557,
+          "source": 0.4107
+        },
+        "nearWhiteShare": {
+          "render": 0.1914,
+          "source": 0.1849
+        },
+        "meanSaturation": {
+          "render": 0.2979,
+          "source": 0.3029
+        },
+        "meanBlueMinusRed": {
+          "render": 0.0896,
+          "source": 0.0139
+        },
+        "strongEdgeShare": {
+          "render": 0.0851,
+          "source": 0.1247
+        },
+        "quietEdgeShare": {
+          "render": 0.7703,
+          "source": 0.7058
+        }
+      }
+    }
+  ],
+  "targetPaint": [
+    {
+      "label": "Upper and lower eyelid contour",
+      "metrics": {
+        "p50": {
+          "render": 0.7373,
+          "source": 0.6902
+        },
+        "p90": {
+          "render": 0.8863,
+          "source": 0.8706
+        },
+        "meanLuma": {
+          "render": 0.6669,
+          "source": 0.6283
+        },
+        "brightShare": {
+          "render": 0.472,
+          "source": 0.3591
+        },
+        "nearWhiteShare": {
+          "render": 0.0303,
+          "source": 0.0255
+        },
+        "meanSaturation": {
+          "render": 0.3154,
+          "source": 0.3143
+        },
+        "meanBlueMinusRed": {
+          "render": -0.1896,
+          "source": -0.1545
+        },
+        "strongEdgeShare": {
+          "render": 0.0828,
+          "source": 0.0579
+        },
+        "quietEdgeShare": {
+          "render": 0.7196,
+          "source": 0.7466
+        }
+      }
+    },
+    {
+      "label": "Blue-gray light on indigo tunic",
+      "metrics": {
+        "p50": {
+          "render": 0.3137,
+          "source": 0.3216
+        },
+        "p90": {
+          "render": 0.8,
+          "source": 0.8118
+        },
+        "meanLuma": {
+          "render": 0.3818,
+          "source": 0.3948
+        },
+        "brightShare": {
+          "render": 0.1386,
+          "source": 0.1362
+        },
+        "nearWhiteShare": {
+          "render": 0.0265,
+          "source": 0.0192
+        },
+        "meanSaturation": {
+          "render": 0.4869,
+          "source": 0.4294
+        },
+        "meanBlueMinusRed": {
+          "render": 0.0959,
+          "source": 0.0631
+        },
+        "strongEdgeShare": {
+          "render": 0.0308,
+          "source": 0.0237
+        },
+        "quietEdgeShare": {
+          "render": 0.8694,
+          "source": 0.888
+        }
+      }
+    },
+    {
+      "label": "Gold and steel overlap under the sword",
+      "metrics": {
+        "p50": {
+          "render": 0.7412,
+          "source": 0.5922
+        },
+        "p90": {
+          "render": 0.9529,
+          "source": 0.9765
+        },
+        "meanLuma": {
+          "render": 0.7063,
+          "source": 0.5863
+        },
+        "brightShare": {
+          "render": 0.4466,
+          "source": 0.3359
+        },
+        "nearWhiteShare": {
+          "render": 0.1022,
+          "source": 0.1212
+        },
+        "meanSaturation": {
+          "render": 0.3269,
+          "source": 0.4107
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1066,
+          "source": 0.0166
+        },
+        "strongEdgeShare": {
+          "render": 0.0336,
+          "source": 0.0438
+        },
+        "quietEdgeShare": {
+          "render": 0.8945,
+          "source": 0.8215
+        }
+      }
+    },
+    {
+      "label": "Blade overlap and print in context",
+      "metrics": {
+        "p50": {
+          "render": 0.7216,
+          "source": 0.6314
+        },
+        "p90": {
+          "render": 0.9922,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.6259,
+          "source": 0.5986
+        },
+        "brightShare": {
+          "render": 0.4557,
+          "source": 0.4107
+        },
+        "nearWhiteShare": {
+          "render": 0.1914,
+          "source": 0.1849
+        },
+        "meanSaturation": {
+          "render": 0.2979,
+          "source": 0.3029
+        },
+        "meanBlueMinusRed": {
+          "render": 0.0896,
+          "source": 0.0139
+        },
+        "strongEdgeShare": {
+          "render": 0.0851,
+          "source": 0.1247
+        },
+        "quietEdgeShare": {
+          "render": 0.7703,
+          "source": 0.7058
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "warden-matched-ink-and-materials-words.png",
+      "condition": "words",
+      "sha256": "b1ce1898b5c98ef3566fe8037ac37af0d77426d7796b03b7c6672452c25f9012",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Upper and lower eyelid contour",
+          "metrics": {
+            "p50": {
+              "render": 0.7529,
+              "source": 0.6902
+            },
+            "p90": {
+              "render": 0.898,
+              "source": 0.8706
+            },
+            "meanLuma": {
+              "render": 0.6723,
+              "source": 0.6283
+            },
+            "brightShare": {
+              "render": 0.505,
+              "source": 0.3591
+            },
+            "nearWhiteShare": {
+              "render": 0.0298,
+              "source": 0.0255
+            },
+            "meanSaturation": {
+              "render": 0.3078,
+              "source": 0.3143
+            },
+            "meanBlueMinusRed": {
+              "render": -0.1775,
+              "source": -0.1545
+            },
+            "strongEdgeShare": {
+              "render": 0.0846,
+              "source": 0.0579
+            },
+            "quietEdgeShare": {
+              "render": 0.7167,
+              "source": 0.7466
+            }
+          }
+        },
+        {
+          "label": "Blue-gray light on indigo tunic",
+          "metrics": {
+            "p50": {
+              "render": 0.2824,
+              "source": 0.3216
+            },
+            "p90": {
+              "render": 0.8118,
+              "source": 0.8118
+            },
+            "meanLuma": {
+              "render": 0.3628,
+              "source": 0.3948
+            },
+            "brightShare": {
+              "render": 0.1442,
+              "source": 0.1362
+            },
+            "nearWhiteShare": {
+              "render": 0.0277,
+              "source": 0.0192
+            },
+            "meanSaturation": {
+              "render": 0.5101,
+              "source": 0.4294
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0924,
+              "source": 0.0631
+            },
+            "strongEdgeShare": {
+              "render": 0.0294,
+              "source": 0.0237
+            },
+            "quietEdgeShare": {
+              "render": 0.8689,
+              "source": 0.888
+            }
+          }
+        },
+        {
+          "label": "Gold and steel overlap under the sword",
+          "metrics": {
+            "p50": {
+              "render": 0.7412,
+              "source": 0.5922
+            },
+            "p90": {
+              "render": 0.9294,
+              "source": 0.9765
+            },
+            "meanLuma": {
+              "render": 0.6938,
+              "source": 0.5863
+            },
+            "brightShare": {
+              "render": 0.4604,
+              "source": 0.3359
+            },
+            "nearWhiteShare": {
+              "render": 0.0745,
+              "source": 0.1212
+            },
+            "meanSaturation": {
+              "render": 0.3404,
+              "source": 0.4107
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1071,
+              "source": 0.0166
+            },
+            "strongEdgeShare": {
+              "render": 0.0319,
+              "source": 0.0438
+            },
+            "quietEdgeShare": {
+              "render": 0.8892,
+              "source": 0.8215
+            }
+          }
+        },
+        {
+          "label": "Blade overlap and print in context",
+          "metrics": {
+            "p50": {
+              "render": 0.7176,
+              "source": 0.6314
+            },
+            "p90": {
+              "render": 0.9922,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.6194,
+              "source": 0.5986
+            },
+            "brightShare": {
+              "render": 0.4515,
+              "source": 0.4107
+            },
+            "nearWhiteShare": {
+              "render": 0.1905,
+              "source": 0.1849
+            },
+            "meanSaturation": {
+              "render": 0.3076,
+              "source": 0.3029
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0885,
+              "source": 0.0139
+            },
+            "strongEdgeShare": {
+              "render": 0.084,
+              "source": 0.1247
+            },
+            "quietEdgeShare": {
+              "render": 0.7643,
+              "source": 0.7058
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.503,
+          0.266,
+          0.315,
+          0.074
+        ],
+        [
+          0.362,
+          0.365,
+          0.48,
+          0.181
+        ],
+        [
+          0.358,
+          0.639,
+          0.541,
+          0.223
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 55503,
+          "meanChannelDelta": 0.0358,
+          "changedShare": 0.1461
+        },
+        "protected": {
+          "pixels": 181297,
+          "meanChannelDelta": 0.0137,
+          "changedShare": 0.0186
+        }
+      }
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-with-board.png",
+      "condition": "with-board",
+      "sha256": "9e7e7a31c73530e656258f28d5e4db47711f8f244e5f81c84ec2278345f251f8",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Upper and lower eyelid contour",
+          "metrics": {
+            "p50": {
+              "render": 0.7412,
+              "source": 0.6902
+            },
+            "p90": {
+              "render": 0.8863,
+              "source": 0.8706
+            },
+            "meanLuma": {
+              "render": 0.6705,
+              "source": 0.6283
+            },
+            "brightShare": {
+              "render": 0.4811,
+              "source": 0.3591
+            },
+            "nearWhiteShare": {
+              "render": 0.0323,
+              "source": 0.0255
+            },
+            "meanSaturation": {
+              "render": 0.3142,
+              "source": 0.3143
+            },
+            "meanBlueMinusRed": {
+              "render": -0.1894,
+              "source": -0.1545
+            },
+            "strongEdgeShare": {
+              "render": 0.0822,
+              "source": 0.0579
+            },
+            "quietEdgeShare": {
+              "render": 0.717,
+              "source": 0.7466
+            }
+          }
+        },
+        {
+          "label": "Blue-gray light on indigo tunic",
+          "metrics": {
+            "p50": {
+              "render": 0.2863,
+              "source": 0.3216
+            },
+            "p90": {
+              "render": 0.8,
+              "source": 0.8118
+            },
+            "meanLuma": {
+              "render": 0.3764,
+              "source": 0.3948
+            },
+            "brightShare": {
+              "render": 0.1463,
+              "source": 0.1362
+            },
+            "nearWhiteShare": {
+              "render": 0.0273,
+              "source": 0.0192
+            },
+            "meanSaturation": {
+              "render": 0.4923,
+              "source": 0.4294
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0846,
+              "source": 0.0631
+            },
+            "strongEdgeShare": {
+              "render": 0.0307,
+              "source": 0.0237
+            },
+            "quietEdgeShare": {
+              "render": 0.8714,
+              "source": 0.888
+            }
+          }
+        },
+        {
+          "label": "Gold and steel overlap under the sword",
+          "metrics": {
+            "p50": {
+              "render": 0.7373,
+              "source": 0.5922
+            },
+            "p90": {
+              "render": 0.9216,
+              "source": 0.9765
+            },
+            "meanLuma": {
+              "render": 0.6858,
+              "source": 0.5863
+            },
+            "brightShare": {
+              "render": 0.4089,
+              "source": 0.3359
+            },
+            "nearWhiteShare": {
+              "render": 0.0769,
+              "source": 0.1212
+            },
+            "meanSaturation": {
+              "render": 0.3524,
+              "source": 0.4107
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1136,
+              "source": 0.0166
+            },
+            "strongEdgeShare": {
+              "render": 0.0323,
+              "source": 0.0438
+            },
+            "quietEdgeShare": {
+              "render": 0.8895,
+              "source": 0.8215
+            }
+          }
+        },
+        {
+          "label": "Blade overlap and print in context",
+          "metrics": {
+            "p50": {
+              "render": 0.7137,
+              "source": 0.6314
+            },
+            "p90": {
+              "render": 0.9922,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.6197,
+              "source": 0.5986
+            },
+            "brightShare": {
+              "render": 0.444,
+              "source": 0.4107
+            },
+            "nearWhiteShare": {
+              "render": 0.1861,
+              "source": 0.1849
+            },
+            "meanSaturation": {
+              "render": 0.3072,
+              "source": 0.3029
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0888,
+              "source": 0.0139
+            },
+            "strongEdgeShare": {
+              "render": 0.084,
+              "source": 0.1247
+            },
+            "quietEdgeShare": {
+              "render": 0.7621,
+              "source": 0.7058
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.503,
+          0.266,
+          0.315,
+          0.074
+        ],
+        [
+          0.362,
+          0.365,
+          0.48,
+          0.181
+        ],
+        [
+          0.358,
+          0.639,
+          0.541,
+          0.223
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 55503,
+          "meanChannelDelta": 0.0379,
+          "changedShare": 0.1884
+        },
+        "protected": {
+          "pixels": 181297,
+          "meanChannelDelta": 0.0123,
+          "changedShare": 0.0163
+        }
+      }
+    }
+  ]
+}

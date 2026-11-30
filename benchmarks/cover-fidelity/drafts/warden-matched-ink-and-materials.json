@@ -1,0 +1,47 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Refine the eye ink and two small material transitions on the existing original Steel Warden manga cover.",
+  "focal": "The original red gaze and large curved blade, with distinct paint on the indigo tunic and lower gold and silver plates.",
+  "decisions": {
+    "moment": "The adult swordswoman leans through the same forward turn with two crossed blades.",
+    "values": "Preserve bright blade and paper, with small cream reflections on navy and a stronger dark junction between steel and gold.",
+    "light": "Ivory and slate-blue reflected light turns into indigo. Gold reflects warm light in short patches and steel faces turn from ivory to light blue.",
+    "space": "Preserve the exact original crop, overlaps and artwork silhouette.",
+    "color": "Slate-blue satin, ochre-gold, blue-silver enamel, rose skin, and deep red iris.",
+    "material": "Short tapered ink, soft satin turns with a few clear fold edges, and large flat planes separated by dark edges on metal.",
+    "finish": "Preserve the existing title, credits and volume styling."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/warden-muted-hair-uniform-hair.png",
+      "use": "Use this original generated cover as the complete image to edit. Keep its pose, expression, layering, architecture of the costume, all art outside named marks, and printed wording."
+    },
+    {
+      "id": "detail",
+      "role": "finish",
+      "file": "../reference-inputs/warden-matched-ink-and-materials-board.png",
+      "use": "The left crop shows the rounded lower eyelid, dark outer stroke and smaller thin inner details. The middle crop shows a pale satin reflection curving into a dark navy fold. The right crop shows warmer light with a dark occlusion beside pale blue steel. Use only those ways of handling ink and paint within the existing drawing and silhouettes of Image 1."
+    }
+  ],
+  "change": [
+    "Within the same facial pose, keep both iris placements, the existing gaze and the slant of each upper lid. Round the small lower curve of each eye slightly inside the existing eye socket, with a fine plum lower edge that varies subtly in weight. Keep one anchored dark taper at the outer end of the upper lid and one fine lighter inner taper. Preserve distinct dark red, rose, and ivory in each iris. Leave the brows, fringe, nose, chin and cheek paint intact.",
+    "On the navy tunic just below the collar and between the gold buttons, shape the existing diffuse light into two short pale blue-gray and ivory reflections. Let each rounded patch have a firmer lit boundary at the crease and fade swiftly into a deep indigo underside. Keep the chest contour, deep shadow separating the two lights, thin red seam, gold buttons and folds. Leave the sleeves unchanged.",
+    "Repaint only the meeting of the existing lower gold bracket and the pale silver-blue armor face beneath the crossing swords. Keep every silhouette, bevel and small cyan inset. At the overlap use a short clear blue-black contact shadow. On the gold return keep a broad ochre turn and a short warm pale reflection. On the pale steel face, keep one compact hard-edged milky reflection with a muted slate-blue flank. Carry a few short uneven paint strokes at the metal turn, keeping the rest of the plate and the blade untouched."
+  ],
+  "preserve": [
+    "Return the same uninterrupted 477:824 portrait trim with the full original ink and artwork, all figure sizes and placements, exact arm and sword angles, face identity and chin, leg, cuffs and gloves, title flare, Japanese heading and credits, volume 10 seal, and GATEWARD COMICS imprint. Keep the exact pink hair and white paper openings."
+  ],
+  "exclude": [
+    "wet gloss across the cloth",
+    "new armor shapes",
+    "white outer border",
+    "extra markings or wording",
+    "different badge"
+  ]
+}

@@ -38428,6 +38428,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Route the diagonal chain around the left credit block to restore uninterrupted white around the names."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-with-board.png",
+      "sha256": "9e7e7a31c73530e656258f28d5e4db47711f8f244e5f81c84ec2278345f251f8",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden eye contours and adjacent material reflections, with-board",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, warden-matched-ink-and-materials a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The sword arc and forward lunge match the source, with more empty space at lower right."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The navy, blush, and gold are close, with more even lighting across the torso."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The lashes, hair, and seams have smoother contours and less line-weight variation."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "Paired cream highlights and evenly brushed metal make the surfaces look more uniform."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The oversized serif title and credit stack read clearly, with a smaller volume badge set lower."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Break the paired chest highlights into asymmetric planes with a sharper shadow edge."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-words.png",
+      "sha256": "b1ce1898b5c98ef3566fe8037ac37af0d77426d7796b03b7c6672452c25f9012",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden eye contours and adjacent material reflections, words",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, warden-matched-ink-and-materials a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The sword sweep and head placement echo the source, with a broader, quieter lower-right armor mass."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The cool navy and warm gold are close, while narrow white glints make the chest lighting more concentrated."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The polished lash and hair outlines have less weight variation than the source."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The narrow reflective streaks make the uniform read as more lacquered than the source."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The cropped serif masthead and credit hierarchy are close, with a tidier and lower badge stack."
+        }
+      },
+      "quality": {
+        "score": 94,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Replace the narrow chest glints with broader, uneven patches that follow the folds."
     }
   ],
   "crossChecks": [
@@ -58955,6 +59047,116 @@
         "type": 96
       },
       "note": "Sharpen the boundary between the lit teal plane and the dark underside of the central jacket fold."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair.png",
+      "reference": "ref-19",
+      "group": "warden-matched-ink-and-materials-a",
+      "scores": {
+        "style": 79,
+        "quality": 93,
+        "type": 96
+      },
+      "note": "Add a compact cream reflection to one chest plane and give the opposite plane a cooler, broader highlight."
+    },
+    {
+      "candidate": "warden-blade-olive-plane-dark-plane.png",
+      "reference": "ref-19",
+      "group": "warden-matched-ink-and-materials-a",
+      "scores": {
+        "style": 68,
+        "quality": 79,
+        "type": 94
+      },
+      "note": "Lower saturation and local contrast in the hair and uniform while retaining the gold and blade highlights."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair.png",
+      "reference": "ref-19",
+      "group": "warden-matched-ink-and-materials-b",
+      "scores": {
+        "style": 74,
+        "quality": 89,
+        "type": 96
+      },
+      "note": "Paint a broad, uneven gray-blue reflection across the navy chest panel, with an angular upper edge."
+    },
+    {
+      "candidate": "warden-blade-olive-plane-dark-plane.png",
+      "reference": "ref-19",
+      "group": "warden-matched-ink-and-materials-b",
+      "scores": {
+        "style": 68,
+        "quality": 83,
+        "type": 95
+      },
+      "note": "Bring the hair and uniform back to muted rose and gray-navy, keeping high saturation on the small red and gold accents."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-words.png",
+      "reference": "ref-19",
+      "group": "warden-matched-ink-and-materials-b",
+      "scores": {
+        "style": 76,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Broaden the chest highlights into uneven satin patches with flatter, grayer centers."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-with-board.png",
+      "reference": "ref-19",
+      "group": "warden-matched-ink-and-materials-b",
+      "scores": {
+        "style": 78,
+        "quality": 93,
+        "type": 96
+      },
+      "note": "Give the chest reflection an irregular midtone boundary and carry a thin dark seam through it."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair.png",
+      "reference": "ref-19",
+      "group": "warden-matched-ink-and-materials-c",
+      "scores": {
+        "style": 73,
+        "quality": 91,
+        "type": 95
+      },
+      "note": "Add a broad, muted cream reflection across the navy chest, with a defined transition along the lower right."
+    },
+    {
+      "candidate": "warden-blade-olive-plane-dark-plane.png",
+      "reference": "ref-19",
+      "group": "warden-matched-ink-and-materials-c",
+      "scores": {
+        "style": 65,
+        "quality": 83,
+        "type": 94
+      },
+      "note": "Repaint the cobalt and magenta edge patches around the sleeve and waist as continuous navy shadow masses."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-with-board.png",
+      "reference": "ref-19",
+      "group": "warden-matched-ink-and-materials-c",
+      "scores": {
+        "style": 77,
+        "quality": 94,
+        "type": 96
+      },
+      "note": "Break the lower gold frame into a dark amber shadow face and a narrow, sharply edged yellow reflection."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-words.png",
+      "reference": "ref-19",
+      "group": "warden-matched-ink-and-materials-c",
+      "scores": {
+        "style": 75,
+        "quality": 93,
+        "type": 95
+      },
+      "note": "Broaden and soften the bright chest streaks into muted reflected light that follows the fabric folds."
     }
   ]
 }
