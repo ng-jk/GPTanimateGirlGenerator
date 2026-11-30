@@ -39164,6 +39164,144 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Lift the sash to a midtone cyan and define its folds with a few broad blue bands."
+    },
+    {
+      "candidate": "warden-backing-and-plate-finish.png",
+      "sha256": "910b2c3f68ce171bcba8592aa0098c704e5007ac4e28704b0ec70edd9134fb89",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden quieter steel grain and short tapered junction marks",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, warden-backing-and-plate-finish a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The sword sweeps across the body at the reference angle, with a larger head and a more open lower-right edge."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The navy, scarlet, and gold carry over, with cooler midtones and a softer value break across the armor."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The blade and costume have clean contours. The armor seam is lighter and more regular than the reference ink."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "The silver panel has a broad, smooth gradient, with fewer hard reflection boundaries than the printed metal."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The oversized serif, stacked credits, and circular volume badge read in the same order, with more white behind the credits."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Give the silver panel a sharper white reflection boundary and a darker fold seam."
+    },
+    {
+      "candidate": "reach-teal-sash-midtones.png",
+      "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+      "origin": "generated-retouch",
+      "variant": "Reaching Cartographer medium turquoise folds and quieter weave",
+      "references": [
+        "ref-13"
+      ],
+      "reviewer": "independent blind visual reviewer, reach-sash-and-trim-review a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "The palm, compact high ponytail, and extended rear arm closely match the reference's distribution of shapes."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "The quieter turquoise and broad warm hair highlight are close, with slightly smoother and darker fabric shadows."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The outside silhouette stays readable. The sash relies on broad bands and loses much of the reference's fine interior ink."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "The soft gradients connect the folds cleanly, but give the sash a rounder, smoother surface than the printed piece."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The masthead scale, ruled credits, and badge align well. The imprint has wider letter spacing."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Add thin longitudinal ink lines through the knot and tail, and use them to define distinct fabric folds."
+    },
+    {
+      "candidate": "reach-archived-hand-reframe.png",
+      "sha256": "0d403831ce400d8acf51c269659661173adbe6f3da6e68ace1564a85b9c013d2",
+      "origin": "generated-retouch",
+      "variant": "Reaching Cartographer archival drawing at the matched paper ratio",
+      "references": [
+        "ref-13"
+      ],
+      "reviewer": "independent blind visual reviewer, reach-sash-and-trim-review a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 15,
+          "evidence": "The near hand reads clearly, while the lifted rear hand and wide hair arcs broaden the upper silhouette."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The blue and red blocks hold together at cover size. The white hair flashes and cyan sash edge are brighter than in print."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "The sash knot and trailing fabric carry good thin contour lines. The face is framed by denser hair linework."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "The fold facets and reflective edges define the sash, with a harder, more angular finish than the source."
+        },
+        "typography": {
+          "score": 16,
+          "evidence": "The right credit stack and circular numeral are clear. The inset title and cool badge ring depart from the printed placement and accent."
+        }
+      },
+      "quality": {
+        "score": 93,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 95,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Tighten the ponytail into one upward sweep and reduce the loose arcs crossing the masthead."
     }
   ],
   "crossChecks": [
@@ -60736,6 +60874,204 @@
         "type": 95
       },
       "note": "Consolidate the crown into fewer broad coral locks and keep the pale highlights as short bands across those locks."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-with-board.png",
+      "reference": "ref-19",
+      "group": "warden-backing-and-plate-finish-a",
+      "scores": {
+        "style": 82,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Restore a separate cool-blue reflected band underneath the exposed gold edge."
+    },
+    {
+      "candidate": "warden-outer-armor-return.png",
+      "reference": "ref-19",
+      "group": "warden-backing-and-plate-finish-a",
+      "scores": {
+        "style": 85,
+        "quality": 93,
+        "type": 96
+      },
+      "note": "Break up the uniform diagonal brushing into broad, smooth facets with a few localized scuffs."
+    },
+    {
+      "candidate": "warden-outer-armor-return.png",
+      "reference": "ref-19",
+      "group": "warden-backing-and-plate-finish-b",
+      "scores": {
+        "style": 79,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Break the armor’s broad highlight into two or three uneven reflection planes and quiet the diagonal texture within them."
+    },
+    {
+      "candidate": "warden-backing-and-plate-finish.png",
+      "reference": "ref-19",
+      "group": "warden-backing-and-plate-finish-b",
+      "scores": {
+        "style": 80,
+        "quality": 90,
+        "type": 96
+      },
+      "note": "Define one crisp blue shadow plane where the armor face meets the lower bevel."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-with-board.png",
+      "reference": "ref-19",
+      "group": "warden-backing-and-plate-finish-b",
+      "scores": {
+        "style": 81,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Confine the visible brush marks to the blue shadow and bevel, leaving the white reflection broad and clean."
+    },
+    {
+      "candidate": "warden-outer-armor-return.png",
+      "reference": "ref-19",
+      "group": "warden-backing-and-plate-finish-c",
+      "scores": {
+        "style": 82,
+        "quality": 94,
+        "type": 97
+      },
+      "note": "Break the plate’s even grain into a broad pale reflection interrupted by two or three angular blue planes."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-with-board.png",
+      "reference": "ref-19",
+      "group": "warden-backing-and-plate-finish-c",
+      "scores": {
+        "style": 84,
+        "quality": 95,
+        "type": 97
+      },
+      "note": "Add thicker dark occlusion strokes at the lower plate seam and along its overlap with the gold projection."
+    },
+    {
+      "candidate": "warden-backing-and-plate-finish.png",
+      "reference": "ref-19",
+      "group": "warden-backing-and-plate-finish-c",
+      "scores": {
+        "style": 81,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Paint a hard-edged white-blue reflection across the upper-left plate face, then step it down into a distinct darker plane."
+    },
+    {
+      "candidate": "reach-drawing-pinched-tips-board.png",
+      "reference": "ref-13",
+      "group": "reach-sash-and-trim-review-a",
+      "scores": {
+        "style": 80,
+        "quality": 93,
+        "type": 95
+      },
+      "note": "Lower the rear forearm toward horizontal so the gesture opens across the cover."
+    },
+    {
+      "candidate": "reach-hair-order-matched-first.png",
+      "reference": "ref-13",
+      "group": "reach-sash-and-trim-review-a",
+      "scores": {
+        "style": 83,
+        "quality": 89,
+        "type": 96
+      },
+      "note": "Repaint the sash in a quieter turquoise with long inked fold lines instead of scattered bright glints."
+    },
+    {
+      "candidate": "reach-hair-order-matched-first.png",
+      "reference": "ref-13",
+      "group": "reach-sash-and-trim-review-b",
+      "scores": {
+        "style": 76,
+        "quality": 86,
+        "type": 95
+      },
+      "note": "Redraw the knot with three continuous fold contours and place the brightest blue only on the raised edges."
+    },
+    {
+      "candidate": "reach-drawing-pinched-tips-board.png",
+      "reference": "ref-13",
+      "group": "reach-sash-and-trim-review-b",
+      "scores": {
+        "style": 84,
+        "quality": 94,
+        "type": 96
+      },
+      "note": "Narrow the hanging sash tail through its middle bend to reveal more of the red-trimmed coat."
+    },
+    {
+      "candidate": "reach-archived-hand-reframe.png",
+      "reference": "ref-13",
+      "group": "reach-sash-and-trim-review-b",
+      "scores": {
+        "style": 82,
+        "quality": 93,
+        "type": 96
+      },
+      "note": "Break the sash’s long cyan streak into short highlights on the raised folds."
+    },
+    {
+      "candidate": "reach-teal-sash-midtones.png",
+      "reference": "ref-13",
+      "group": "reach-sash-and-trim-review-b",
+      "scores": {
+        "style": 79,
+        "quality": 90,
+        "type": 95
+      },
+      "note": "Add two fine fold lines that follow the ribbon from the knot and taper out before the end."
+    },
+    {
+      "candidate": "reach-hair-order-matched-first.png",
+      "reference": "ref-13",
+      "group": "reach-sash-and-trim-review-c",
+      "scores": {
+        "style": 81,
+        "quality": 91,
+        "type": 97
+      },
+      "note": "Repaint the sash as continuous muted turquoise folds with narrow highlights that follow the fabric through the knot."
+    },
+    {
+      "candidate": "reach-teal-sash-midtones.png",
+      "reference": "ref-13",
+      "group": "reach-sash-and-trim-review-c",
+      "scores": {
+        "style": 86,
+        "quality": 94,
+        "type": 97
+      },
+      "note": "Add two or three narrow tapering fold lines along the long sash tail to give it the reference’s ribbed fabric detail."
+    },
+    {
+      "candidate": "reach-archived-hand-reframe.png",
+      "reference": "ref-13",
+      "group": "reach-sash-and-trim-review-c",
+      "scores": {
+        "style": 81,
+        "quality": 95,
+        "type": 97
+      },
+      "note": "Consolidate the top hair into fewer broader locks and clear the curl that cuts through the center of the title."
+    },
+    {
+      "candidate": "reach-drawing-pinched-tips-board.png",
+      "reference": "ref-13",
+      "group": "reach-sash-and-trim-review-c",
+      "scores": {
+        "style": 84,
+        "quality": 96,
+        "type": 97
+      },
+      "note": "Lower the raised rear hand toward eye-level and turn its wrist inward to recover the reference’s flatter upper-arm silhouette."
     }
   ]
 }

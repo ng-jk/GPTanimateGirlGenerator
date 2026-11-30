@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **82.1/100** for style, with a range of **77–86/100** in their recorded selection reviews. Those reviews put illustration at 92–94 and manga-cover type at 95–98. The latest Épée replacement scored 87, 88 and 86 for style and met both finish and type minimums in all three blind reviews. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.8/100** for style, with a range of **77–86/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. The latest Reaching Cartographer replacement beat the outgoing cover in all three matched style reviews and scored 90–94 for finish. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -1266,6 +1266,16 @@ GPT Image extended a shallow gold and steel backing through the right trim under
 The crop-guided repaint scored 82, 80 and 81 for style against 80, 78 and 81 for the selected cover. Its finish scores were 92, 90 and 89. The selected cover received 89, 87 and 88 for finish in the same new checks. An earlier candidate scored 80, 83 and 85 for style and cleared the finish minimum in each group, with a frame 3.00% narrower than the reference. Reviewers found the new sash closer in gloss and too dark and finely textured. In the waist crop, mean luminance fell from 0.433 to 0.330, against 0.393 in the source. The repaint held the aspect ratio within 0.07% and changed 3.64% of sampled pixels outside the sash window. [Prompt and crop recipe](reach-woven-teal-sash-experiments.json) · [Blind comparisons](reach-woven-teal-sash-paired.json) · [Measurements](reach-woven-teal-sash-measurements.json)
 
 The shortlist remains at 82.1 for recorded style, with zero at 100. The ledger holds 851 renders and 1,760 blind rechecks. [Current selection](reviews.json)
+
+## Refining the finish on Steel Warden's blue plate
+
+GPT Image reduced the diagonal grain on the steel plate while retaining the gold and blue backing. The edit scored 77, 80 and 81 for style, with finish scores of 91, 90 and 93. Its starting image, the extended-backing version, scored 85, 79 and 82 for style. The selected cover scored 82, 81 and 84 and stays in the shortlist. Reviewers said the new plate had a more uniform blue wash and needed a clearer division between light and dark faces. The edit held the source aspect ratio within 0.07% and changed 2.40% of sampled pixels outside the planned window. [Prompt and crop recipe](warden-backing-and-plate-finish-experiments.json) · [Blind comparisons](warden-backing-and-plate-finish-paired.json) · [Measurements](warden-backing-and-plate-finish-measurements.json)
+
+## Repainting the sash and refitting an earlier Reaching Cartographer cover
+
+The turquoise sash edit beat the selected cover in all three matched style reviews, scoring 84, 79 and 86 against 83, 76 and 81. Finish scored 92, 90 and 94. Reviewers preferred the quieter, brighter turquoise and saw fewer distinct fold lines than in the source. The mean luminance in the waist crop moved from 0.433 in the outgoing cover to 0.392, against 0.393 in the source. The repaint changed 1.36% of sampled pixels outside the planned window. [Prompts and attachments](reach-sash-and-trim-review-experiments.json) · [Blind comparisons](reach-sash-and-trim-review-paired.json) · [Measurements](reach-sash-and-trim-review-measurements.json)
+
+The alternate reframe brought the earlier cover from 3.00% narrower than the reference to within 0.07%. Its style scores were 80, 82 and 81, with one win and one tie against the selected cover. The sash repaint joins the shortlist at its lowest style score of 79. The outgoing cover's archival score of 82 came from a different set of reviews, so the recorded ten-cover average moves from 82.1 to 81.8 despite the three direct wins. Zero covers reach 100. The ledger holds 854 renders and 1,778 blind rechecks. [Updated selection](reviews.json)
 
 ## Run the benchmark
 

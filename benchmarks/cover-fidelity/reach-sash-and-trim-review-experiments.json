@@ -1,0 +1,42 @@
+{
+  "method": "Compare a turquoise midtone repaint, a reframe of the archival pinched-tips version, the old frame, and the incumbent.",
+  "origin": "generated-retouch",
+  "reference": "ref-13",
+  "anchor": "reach-hair-order-matched-first.png",
+  "archive": "reach-drawing-pinched-tips-board.png",
+  "sampling": "regions/reach-sash-and-trim-review.json",
+  "reviewRegions": "regions/reach-sash-and-trim-review.json",
+  "conditions": [
+    {
+      "candidate": "reach-teal-sash-midtones.png",
+      "target": "reach-woven-teal-sash.png",
+      "targetSha256": "127cd06728f984e275e2ab4b68041a0e35f9113c7077232ad0df0c268074b7c5",
+      "draft": "drafts/reach-teal-sash-midtones.json",
+      "guide": {
+        "file": "reach-woven-teal-sash-board.png",
+        "recipe": "boards/reach-woven-teal-sash.json",
+        "sha256": "d7bf9665728662fb2c8eebfb7aca75e8a4a8ce7989ed508082cf7a5af777d049"
+      },
+      "attachments": [
+        "reach-woven-teal-sash.png",
+        "reach-woven-teal-sash-board.png"
+      ],
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nLift the gray-blue sash to quiet mid-turquoise and simplify the weave.\n\nChange only these elements:\n- On the blue-gray sash only, lift the broad main face to a medium dusted turquoise. Keep the deepest petrol solely in the knot overlaps and the undersides of the tails. Soften away the dense fine textile weave and build a few long blue-teal painted faces across the wrap and both tails. Keep two or three thin, slightly irregular dark fold marks in each large cloth area where the cloth turns sharply. Use medium azure-teal along the upper bends and longer lowered-saturation reflections on the folds, with enough brightness to read above the navy clothing. Keep the same wrap widths, knot, tail ends, contours, posture, hand and cuff. Preserve everything beyond the sash.\n\nPreserve these elements:\n- Return the exact 477:824 full-bleed original page, all wording, title, credits, number 6, white paper, chains, both hands, face, clothing and the complete sash outline.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this whole original generated cover. Keep all artwork, positions, paper trim and printing outside the blue-gray sash.\nImage 2 (finish): Use the reference for medium turquoise light and long drawn crease accents in the sash only. Follow the existing shapes of Image 1.\n\nKeep the image free of slate-gray cloth, electric near-white cyan, dense machine weave, new outlines or lettering, border."
+    },
+    {
+      "candidate": "reach-archived-hand-reframe.png",
+      "target": "reach-drawing-pinched-tips-board.png",
+      "targetSha256": "ed810a59e6695dd540854dbf8d5398eb82dfba115843792cee77727eef633fec",
+      "draft": "drafts/reach-archived-hand-reframe.json",
+      "guide": {
+        "file": "reach-hair-order-matched-first.png",
+        "sha256": "2a67f7ccb16a751f667056ffb22b316350d5281e0433cc2f24308ad0ece14580"
+      },
+      "attachments": [
+        "reach-drawing-pinched-tips-board.png",
+        "reach-hair-order-matched-first.png"
+      ],
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nFit the existing printed cover to a 106:183 portrait page.\n\nChange only these elements:\n- Widen the complete first image by about three percent for the paper ratio of Image 2, with the same total vertical view. Keep every edge contact and the original relative positions. Match the frame only.\n\nPreserve these elements:\n- Keep all art, exact wording, numbers, face, hand, hairstyle, colors, edges and texture of Image 1.\n\nImage inputs in attachment order:\nImage 1 (target): Reframe this whole original generated cover. This image supplies all illustration, lettering, paint and placement.\nImage 2 (layout): Use only the outer 106:183 paper shape of this page. Preserve all content and close-ups from Image 1.\n\nKeep the image free of side borders, blank strips, new art, new lettering."
+    }
+  ]
+}

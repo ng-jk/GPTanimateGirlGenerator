@@ -1,0 +1,723 @@
+{
+  "anchor": "reach-hair-order-matched-first.png",
+  "references": [
+    "ref-13"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, reach-sash-and-trim-review a",
+    "independent blind visual reviewer, reach-sash-and-trim-review b",
+    "independent blind visual reviewer, reach-sash-and-trim-review c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "reach-drawing-pinched-tips-board.png",
+      "reviewed": 3,
+      "wins": 2,
+      "ties": 0,
+      "losses": 1,
+      "style": {
+        "minimum": 80,
+        "median": 84,
+        "maximum": 84
+      },
+      "pairedStyleDifference": {
+        "minimum": -3,
+        "median": 3,
+        "maximum": 8
+      },
+      "quality": {
+        "minimum": 93,
+        "median": 94,
+        "maximum": 96
+      },
+      "type": {
+        "minimum": 95,
+        "median": 96,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, reach-sash-and-trim-review a",
+          "anchorStyle": 83,
+          "style": 80,
+          "quality": 93,
+          "type": 95
+        },
+        {
+          "reviewer": "independent blind visual reviewer, reach-sash-and-trim-review b",
+          "anchorStyle": 76,
+          "style": 84,
+          "quality": 94,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, reach-sash-and-trim-review c",
+          "anchorStyle": 81,
+          "style": 84,
+          "quality": 96,
+          "type": 97
+        }
+      ]
+    },
+    {
+      "candidate": "reach-archived-hand-reframe.png",
+      "reviewed": 3,
+      "wins": 1,
+      "ties": 1,
+      "losses": 1,
+      "style": {
+        "minimum": 80,
+        "median": 81,
+        "maximum": 82
+      },
+      "pairedStyleDifference": {
+        "minimum": -3,
+        "median": 0,
+        "maximum": 6
+      },
+      "quality": {
+        "minimum": 93,
+        "median": 93,
+        "maximum": 95
+      },
+      "type": {
+        "minimum": 95,
+        "median": 96,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, reach-sash-and-trim-review a",
+          "anchorStyle": 83,
+          "style": 80,
+          "quality": 93,
+          "type": 95
+        },
+        {
+          "reviewer": "independent blind visual reviewer, reach-sash-and-trim-review b",
+          "anchorStyle": 76,
+          "style": 82,
+          "quality": 93,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, reach-sash-and-trim-review c",
+          "anchorStyle": 81,
+          "style": 81,
+          "quality": 95,
+          "type": 97
+        }
+      ]
+    },
+    {
+      "candidate": "reach-teal-sash-midtones.png",
+      "reviewed": 3,
+      "wins": 3,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 79,
+        "median": 84,
+        "maximum": 86
+      },
+      "pairedStyleDifference": {
+        "minimum": 1,
+        "median": 3,
+        "maximum": 5
+      },
+      "quality": {
+        "minimum": 90,
+        "median": 92,
+        "maximum": 94
+      },
+      "type": {
+        "minimum": 95,
+        "median": 96,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, reach-sash-and-trim-review a",
+          "anchorStyle": 83,
+          "style": 84,
+          "quality": 92,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, reach-sash-and-trim-review b",
+          "anchorStyle": 76,
+          "style": 79,
+          "quality": 90,
+          "type": 95
+        },
+        {
+          "reviewer": "independent blind visual reviewer, reach-sash-and-trim-review c",
+          "anchorStyle": 81,
+          "style": 86,
+          "quality": 94,
+          "type": 97
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "a": [
+      {
+        "candidate": "reach-drawing-pinched-tips-board.png",
+        "sha256": "ed810a59e6695dd540854dbf8d5398eb82dfba115843792cee77727eef633fec",
+        "origin": "generated-retouch",
+        "variant": "local drawing edit with a grayscale reference board",
+        "references": [
+          "ref-13"
+        ],
+        "reviewer": "independent blind visual reviewer, reach-sash-and-trim-review a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The reaching hand dominates correctly. The loose hair and steeply raised rear arm create a busier upper silhouette."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The navy, red, and turquoise relationship is close, with deeper angular dress shadows and a harsher white hair glint."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The knot and sash retain fine longitudinal ink. More individual hair strands compete around the face and masthead."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The sash reads as folded fabric, with more angular shoulder-to-skirt modeling than in the print."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The serif, credit stack, and badge read clearly. The inset title has less bleed and the badge has a cooler outer ring."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Lower the rear forearm toward horizontal so the gesture opens across the cover."
+      },
+      {
+        "candidate": "reach-hair-order-matched-first.png",
+        "sha256": "2a67f7ccb16a751f667056ffb22b316350d5281e0433cc2f24308ad0ece14580",
+        "origin": "generated-retouch",
+        "variant": "hair reference order, matched-first",
+        "references": [
+          "ref-13"
+        ],
+        "reviewer": "independent blind visual reviewer, reach-sash-and-trim-review a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The compact high ponytail, foreshortened palm, and near-horizontal rear arm preserve the reference silhouette."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The broad hair highlight fits the source. The electric cyan on the sash exceeds the reference saturation."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The outer contours and credit rules stay sharp. Ink around the sash knot is irregular and the tail has few interior lines."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The sash alternates intense highlights with abrupt dark joins, giving it a glossier and rougher surface than the print."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized cropped serif, ruled credits, and warm-rimmed badge closely follow the reference hierarchy."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the sash in a quieter turquoise with long inked fold lines instead of scattered bright glints."
+      },
+      {
+        "candidate": "reach-archived-hand-reframe.png",
+        "sha256": "0d403831ce400d8acf51c269659661173adbe6f3da6e68ace1564a85b9c013d2",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer archival drawing at the matched paper ratio",
+        "references": [
+          "ref-13"
+        ],
+        "reviewer": "independent blind visual reviewer, reach-sash-and-trim-review a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The near hand reads clearly, while the lifted rear hand and wide hair arcs broaden the upper silhouette."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The blue and red blocks hold together at cover size. The white hair flashes and cyan sash edge are brighter than in print."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The sash knot and trailing fabric carry good thin contour lines. The face is framed by denser hair linework."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The fold facets and reflective edges define the sash, with a harder, more angular finish than the source."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The right credit stack and circular numeral are clear. The inset title and cool badge ring depart from the printed placement and accent."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Tighten the ponytail into one upward sweep and reduce the loose arcs crossing the masthead."
+      },
+      {
+        "candidate": "reach-teal-sash-midtones.png",
+        "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer medium turquoise folds and quieter weave",
+        "references": [
+          "ref-13"
+        ],
+        "reviewer": "independent blind visual reviewer, reach-sash-and-trim-review a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The palm, compact high ponytail, and extended rear arm closely match the reference's distribution of shapes."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The quieter turquoise and broad warm hair highlight are close, with slightly smoother and darker fabric shadows."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The outside silhouette stays readable. The sash relies on broad bands and loses much of the reference's fine interior ink."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The soft gradients connect the folds cleanly, but give the sash a rounder, smoother surface than the printed piece."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The masthead scale, ruled credits, and badge align well. The imprint has wider letter spacing."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add thin longitudinal ink lines through the knot and tail, and use them to define distinct fabric folds."
+      }
+    ],
+    "b": [
+      {
+        "candidate": "reach-hair-order-matched-first.png",
+        "sha256": "2a67f7ccb16a751f667056ffb22b316350d5281e0433cc2f24308ad0ece14580",
+        "origin": "generated-retouch",
+        "variant": "hair reference order, matched-first",
+        "references": [
+          "ref-13"
+        ],
+        "reviewer": "independent blind visual reviewer, reach-sash-and-trim-review b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The hand thrust and chain loop read immediately. The rear arm stretches horizontally and the sash takes up more of the lower corner."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The sash is markedly brighter cyan than the reference and draws the eye away from the face."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The knot’s broken dark strokes interrupt the otherwise clean contours."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Sharp white streaks and bright pooled highlights make the sash look slick."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The serif masthead, ruled credit stack, and ringed numeral read clearly, with extra white on the right of the title."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Redraw the knot with three continuous fold contours and place the brightest blue only on the raised edges."
+      },
+      {
+        "candidate": "reach-drawing-pinched-tips-board.png",
+        "sha256": "ed810a59e6695dd540854dbf8d5398eb82dfba115843792cee77727eef633fec",
+        "origin": "generated-retouch",
+        "variant": "local drawing edit with a grayscale reference board",
+        "references": [
+          "ref-13"
+        ],
+        "reviewer": "independent blind visual reviewer, reach-sash-and-trim-review b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The thrust hand, turned torso, and looping chain work together. The raised rear hand and loose hair make the upper silhouette busier."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Coral hair, dark navy, and a restrained blue sash hold a similar value balance. The facial shadows run warmer."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "Thin interior hair lines and firmer exterior contours come close to the reference’s ink."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Creased blue planes and fine fold lines make the sash read as cloth. Its free end is broader and heavier."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The volume marker reads clearly. The masthead has more side clearance, and the credit stack lacks the reference’s fine rules."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Narrow the hanging sash tail through its middle bend to reveal more of the red-trimmed coat."
+      },
+      {
+        "candidate": "reach-archived-hand-reframe.png",
+        "sha256": "0d403831ce400d8acf51c269659661173adbe6f3da6e68ace1564a85b9c013d2",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer archival drawing at the matched paper ratio",
+        "references": [
+          "ref-13"
+        ],
+        "reviewer": "independent blind visual reviewer, reach-sash-and-trim-review b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The forward hand sets the depth clearly. Hair and chain fill more of the negative space around the masthead."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The navy and orange-gold accents work well. The sash and hair highlights are more luminous than the reference."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The face, collar, and hand have clear contour weights, while bundled hair strands crowd the top."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The knot has readable folds and a strong edge highlight. Bright streaks along the sash make it look glossier."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The masthead, credits, and blue roundel form a clear hierarchy. Credit spacing is more uniform than in the reference."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the sash’s long cyan streak into short highlights on the raised folds."
+      },
+      {
+        "candidate": "reach-teal-sash-midtones.png",
+        "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer medium turquoise folds and quieter weave",
+        "references": [
+          "ref-13"
+        ],
+        "reviewer": "independent blind visual reviewer, reach-sash-and-trim-review b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The foreshortened hand leads well. The horizontal rear arm and broad ribbon tail make the composition wider."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The cyan is closer to the reference in value, with a greener cast and subdued mids."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The knot has clean contours. The sash has fewer thin internal fold lines than the reference."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The ribbon turns read more convincingly, but the long smooth gradients soften the woven folds."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The ruled credits and prominent roundel are close in structure. The serif stays within more of the white margin."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add two fine fold lines that follow the ribbon from the knot and taper out before the end."
+      }
+    ],
+    "c": [
+      {
+        "candidate": "reach-hair-order-matched-first.png",
+        "sha256": "2a67f7ccb16a751f667056ffb22b316350d5281e0433cc2f24308ad0ece14580",
+        "origin": "generated-retouch",
+        "variant": "hair reference order, matched-first",
+        "references": [
+          "ref-13"
+        ],
+        "reviewer": "independent blind visual reviewer, reach-sash-and-trim-review c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The reaching hand, shoulder turn and white gaps preserve the reference’s pose rhythm."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The sash is electric cyan against the more restrained blue of the reference."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The sash knot and band folds have ragged, irregular black edges."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Sharp turquoise glare breaks into patches across the sash, giving it a hard glossy surface."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif title, ruled credits and ringed badge follow the printed hierarchy closely."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the sash as continuous muted turquoise folds with narrow highlights that follow the fabric through the knot."
+      },
+      {
+        "candidate": "reach-teal-sash-midtones.png",
+        "sha256": "3b68da18a2a75d1647a4d9d74a074091ac1708fa42559e925ad0d4221b0a794f",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer medium turquoise folds and quieter weave",
+        "references": [
+          "ref-13"
+        ],
+        "reviewer": "independent blind visual reviewer, reach-sash-and-trim-review c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The open side space and compact hair shape come close, with a broader sash tail and lower rear hand."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The restrained teal sash sits well with the navy and coral, while the skin is warmer and more evenly lit."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The main contour reads cleanly, while the sash has fewer and broader fold lines."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "The fabric bends coherently through the knot, with broader and smoother highlights than the reference."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The title, ruled creator credits and two-tone badge retain the same relative emphasis."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add two or three narrow tapering fold lines along the long sash tail to give it the reference’s ribbed fabric detail."
+      },
+      {
+        "candidate": "reach-archived-hand-reframe.png",
+        "sha256": "0d403831ce400d8acf51c269659661173adbe6f3da6e68ace1564a85b9c013d2",
+        "origin": "generated-retouch",
+        "variant": "Reaching Cartographer archival drawing at the matched paper ratio",
+        "references": [
+          "ref-13"
+        ],
+        "reviewer": "independent blind visual reviewer, reach-sash-and-trim-review c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The raised hand and large spray of curls occupy much more of the top half."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The red hair highlights and turquoise reflections are brighter and more numerous."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The hair and hand are precisely drawn, with denser fine linework in the curls and fingers."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Bright stepped sash facets and dark clothing shadows look convincing but push the contrast harder."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The large serif masthead reads clearly, while the airier credits have less of the reference’s compact printed structure."
+          }
+        },
+        "quality": {
+          "score": 95,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Consolidate the top hair into fewer broader locks and clear the curl that cuts through the center of the title."
+      },
+      {
+        "candidate": "reach-drawing-pinched-tips-board.png",
+        "sha256": "ed810a59e6695dd540854dbf8d5398eb82dfba115843792cee77727eef633fec",
+        "origin": "generated-retouch",
+        "variant": "local drawing edit with a grayscale reference board",
+        "references": [
+          "ref-13"
+        ],
+        "reviewer": "independent blind visual reviewer, reach-sash-and-trim-review c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The foreground hand reads clearly, while the high rear hand and swept hair shift the silhouette upward."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Navy and turquoise are balanced, though the hair carries brighter streaks and the hem is darker."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "Confident contours around the hand and sash come close, with more individual hair and finger marks."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Broad planes in the navy fabric and clean sash reflections feel close, while the sash tail remains unusually glossy."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The heavy serif title and compact credits read as a volume cover, with more overlap through the title and a quieter badge rim."
+          }
+        },
+        "quality": {
+          "score": 96,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Lower the raised rear hand toward eye-level and turn its wrist inward to recover the reference’s flatter upper-arm silhouette."
+      }
+    ]
+  }
+}
