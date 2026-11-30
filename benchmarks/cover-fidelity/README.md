@@ -1257,6 +1257,16 @@ Two layout crops guided GPT Image to lift the standing head on the earlier round
 
 The ten-cover style average remains 82.1, with zero covers at 100. The ledger holds 849 renders and 1,744 blind rechecks. [Current selection](reviews.json)
 
+## Extending the lower backing on Steel Warden
+
+GPT Image extended a shallow gold and steel backing through the right trim under the existing pale armor. It scored 85, 80 and 82 for style against 81, 80 and 80 for the selected cover. Its finish scores were 93, 89 and 89, below the selection requirement in two groups. Reviewers found the new blue reflection under the gold closer to the source and flagged the remaining broad white opening and uniform brushed grain on the plate. The render held the source aspect ratio within 0.07% and changed 7.83% of sampled pixels outside the planned window. Near-white coverage in the lower-right armor crop moved from 32.47% to 29.20%, compared with 29.42% in the reference. [Prompt and crop recipe](warden-outer-armor-return-experiments.json) · [Blind comparisons](warden-outer-armor-return-paired.json) · [Measurements](warden-outer-armor-return-measurements.json)
+
+## Muting the sash on Reaching Cartographer
+
+The crop-guided repaint scored 82, 80 and 81 for style against 80, 78 and 81 for the selected cover. Its finish scores were 92, 90 and 89. The selected cover received 89, 87 and 88 for finish in the same new checks. An earlier candidate scored 80, 83 and 85 for style and cleared the finish minimum in each group, with a frame 3.00% narrower than the reference. Reviewers found the new sash closer in gloss and too dark and finely textured. In the waist crop, mean luminance fell from 0.433 to 0.330, against 0.393 in the source. The repaint held the aspect ratio within 0.07% and changed 3.64% of sampled pixels outside the sash window. [Prompt and crop recipe](reach-woven-teal-sash-experiments.json) · [Blind comparisons](reach-woven-teal-sash-paired.json) · [Measurements](reach-woven-teal-sash-measurements.json)
+
+The shortlist remains at 82.1 for recorded style, with zero at 100. The ledger holds 851 renders and 1,760 blind rechecks. [Current selection](reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

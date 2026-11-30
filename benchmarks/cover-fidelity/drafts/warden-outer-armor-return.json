@@ -1,0 +1,46 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Extend a compact lower backing plate to the right trim of the original Steel Warden cover.",
+  "focal": "The preserved crossed blades and figure, with a distinct folded gold and steel return below.",
+  "decisions": {
+    "moment": "The adult swordswoman leans through the same forward turn with two crossed blades.",
+    "values": "A small warm face and narrow slate shadow interrupt the large lower white wedge.",
+    "light": "Ivory and slate-blue reflected light turns into indigo. Gold reflects warm light in short patches and steel faces turn from ivory to light blue.",
+    "space": "The gold backing passes beneath the existing front armor and runs off the right trim. Leave a smaller single paper opening below.",
+    "color": "Slate-blue satin, ochre-gold, blue-silver enamel, rose skin, and deep red iris.",
+    "material": "A broad opaque yellow face and cool steel edge are separated by short tapering dark marks. Keep the original paint on the main armor and front bracket.",
+    "finish": "Preserve the existing title, credits and volume styling."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/warden-matched-ink-and-materials-with-board.png",
+      "use": "Edit this full original generated artwork in place. Retain its character identities, print design, and everything outside the named change."
+    },
+    {
+      "id": "detail",
+      "role": "finish",
+      "file": "../reference-inputs/warden-outer-armor-return-board.png",
+      "use": "The left crop shows a warm backing tucked partly under a pale steel face and ending at the paper edge. The right crop shows a small white opening below this backing. Match these overlaps and differences in paint inside the existing original equipment."
+    }
+  ],
+  "change": [
+    "Edit only the broad white wedge immediately below the warm metal return at the lower-right edge. From the lower right edge of the existing pale thigh plate and the present gold area, extend one small flattened projection of gold-backed armor horizontally through the right page trim. Its wide surface takes a muted warm yellow edge over deeper bronze and its shallow underside is cool slate blue. Let it come out from beneath the pale thigh plate with a single dark tapered seam, then turn into the plain paper with a short descending edge. Leave a small connected white paper corner below it. This projected rear piece is only about one tenth of the total cover height. Keep the pale plate, cyan inset, large gold bracket, thigh, hands, upper body, both blades, and original print fixed."
+  ],
+  "preserve": [
+    "Keep the 477:824 paper trim and original whole page. Preserve the pale main plate outline, substantial gold bracket, original arms, face, sword pose, printed title, credits, seal and footer."
+  ],
+  "exclude": [
+    "wide stripe across the bottom",
+    "more ornaments",
+    "outline glow",
+    "armor covering the upper white gap",
+    "new text",
+    "frame"
+  ]
+}

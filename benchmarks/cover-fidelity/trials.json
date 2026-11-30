@@ -39072,6 +39072,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Shift the shadow across the forehead toward cobalt blue while retaining the broken cream crown highlight."
+    },
+    {
+      "candidate": "warden-outer-armor-return.png",
+      "sha256": "091580e121ce8d81ec2a49747b8a1dfb4c76c75fb6fa4e70d1fdf515d28ad0aa",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden folded gold and blue backing at the right trim",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, warden-outer-armor-return a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The arm, blade arc and exposed lower-right paper give the action a similar direction."
+        },
+        "values": {
+          "score": 18,
+          "evidence": "The warm-to-cool transition beneath the plate is especially close to the reference."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The armor profile is strongly inked. The central plate is more sparsely articulated."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "The backing has a convincing broad metal reflection. The plate face retains a regular diagonal grain."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The masthead, left-hand credits, volume badge and footer are clearly ranked."
+        }
+      },
+      "quality": {
+        "score": 93,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 94,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Vary the blue plate reflection into an irregular white-to-blue band that follows the bevel and breaks near the outer corner."
+    },
+    {
+      "candidate": "reach-woven-teal-sash.png",
+      "sha256": "127cd06728f984e275e2ab4b68041a0e35f9113c7077232ad0df0c268074b7c5",
+      "origin": "generated-retouch",
+      "variant": "Reaching Cartographer muted teal sash with woven ridges",
+      "references": [
+        "ref-13"
+      ],
+      "reviewer": "independent blind visual reviewer, reach-woven-teal-sash a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "The foreshortened palm, shoulder-length rear-arm diagonal and hair sweep make a close silhouette."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The face and uniform retain the reference's value grouping. The sash recedes into a muted blue-gray."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "The face has strong lash and hair contours. The hands have fewer interior ink accents."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The sash reads as finely ribbed cloth, and the bodice folds have soft, continuous shading."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The large serif title, right-side credits and outlined badge read immediately as a manga volume."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Lift the sash to a midtone cyan and define its folds with a few broad blue bands."
     }
   ],
   "crossChecks": [
@@ -60468,6 +60560,182 @@
         "type": 97
       },
       "note": "Join the separated indigo patches into one curved band across the crown above the fringe."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-with-board.png",
+      "reference": "ref-19",
+      "group": "warden-outer-armor-return-a",
+      "scores": {
+        "style": 81,
+        "quality": 92,
+        "type": 94
+      },
+      "note": "Extend the brass backing to the right trim as one plane with a yellow upper highlight, a brown middle band and a cool blue lower edge."
+    },
+    {
+      "candidate": "warden-composition-rebuild-words.png",
+      "reference": "ref-19",
+      "group": "warden-outer-armor-return-a",
+      "scores": {
+        "style": 74,
+        "quality": 91,
+        "type": 93
+      },
+      "note": "Pull the lower-right cloth back from the trim to reopen the white wedge below the plate."
+    },
+    {
+      "candidate": "warden-outer-armor-return.png",
+      "reference": "ref-19",
+      "group": "warden-outer-armor-return-b",
+      "scores": {
+        "style": 80,
+        "quality": 89,
+        "type": 95
+      },
+      "note": "Strengthen the dark contours around the lower armor joins and vary their weight where the plates overlap."
+    },
+    {
+      "candidate": "warden-composition-rebuild-words.png",
+      "reference": "ref-19",
+      "group": "warden-outer-armor-return-b",
+      "scores": {
+        "style": 74,
+        "quality": 91,
+        "type": 95
+      },
+      "note": "Pull the lowest cloth sweep inward to recover a clear wedge of white paper at the lower-right edge."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-with-board.png",
+      "reference": "ref-19",
+      "group": "warden-outer-armor-return-b",
+      "scores": {
+        "style": 80,
+        "quality": 90,
+        "type": 95
+      },
+      "note": "Paint a narrow cool-blue reflected band into the underside of the lower-right gold return."
+    },
+    {
+      "candidate": "warden-outer-armor-return.png",
+      "reference": "ref-19",
+      "group": "warden-outer-armor-return-c",
+      "scores": {
+        "style": 82,
+        "quality": 89,
+        "type": 96
+      },
+      "note": "Extend the lower-right silhouette beneath the gold rim with a small folded plate defined by tapered black seams."
+    },
+    {
+      "candidate": "warden-composition-rebuild-words.png",
+      "reference": "ref-19",
+      "group": "warden-outer-armor-return-c",
+      "scores": {
+        "style": 79,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Replace the brightest lower-right fold with a pale-blue steel-facing plane carrying a soft gold reflection."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-with-board.png",
+      "reference": "ref-19",
+      "group": "warden-outer-armor-return-c",
+      "scores": {
+        "style": 80,
+        "quality": 89,
+        "type": 96
+      },
+      "note": "Broaden the gold point into a shallow yellow-to-blue reflection band that continues under the armor plate."
+    },
+    {
+      "candidate": "reach-drawing-pinched-tips-board.png",
+      "reference": "ref-13",
+      "group": "reach-woven-teal-sash-a",
+      "scores": {
+        "style": 80,
+        "quality": 94,
+        "type": 93
+      },
+      "note": "Lower the rear wrist toward the shoulder line so the outstretched arm runs across the white field."
+    },
+    {
+      "candidate": "reach-hair-order-matched-first.png",
+      "reference": "ref-13",
+      "group": "reach-woven-teal-sash-a",
+      "scores": {
+        "style": 80,
+        "quality": 89,
+        "type": 95
+      },
+      "note": "Bring the sash highlights down to mid-cyan and run them in continuous bands along the knot and tails."
+    },
+    {
+      "candidate": "reach-hair-order-matched-first.png",
+      "reference": "ref-13",
+      "group": "reach-woven-teal-sash-b",
+      "scores": {
+        "style": 78,
+        "quality": 87,
+        "type": 95
+      },
+      "note": "Repaint the sash in medium turquoise, reducing the brightest streaks to a few restrained fold highlights."
+    },
+    {
+      "candidate": "reach-woven-teal-sash.png",
+      "reference": "ref-13",
+      "group": "reach-woven-teal-sash-b",
+      "scores": {
+        "style": 80,
+        "quality": 90,
+        "type": 95
+      },
+      "note": "Lift the sash midtones from slate blue to medium turquoise, keeping the darkest value at fold overlaps."
+    },
+    {
+      "candidate": "reach-drawing-pinched-tips-board.png",
+      "reference": "ref-13",
+      "group": "reach-woven-teal-sash-b",
+      "scores": {
+        "style": 83,
+        "quality": 93,
+        "type": 94
+      },
+      "note": "Widen the masthead across more of the cover while preserving the current overlap with the hair."
+    },
+    {
+      "candidate": "reach-hair-order-matched-first.png",
+      "reference": "ref-13",
+      "group": "reach-woven-teal-sash-c",
+      "scores": {
+        "style": 81,
+        "quality": 88,
+        "type": 96
+      },
+      "note": "Reduce the sash's cyan saturation and replace its brightest streaks with narrow blue highlights running along the folds."
+    },
+    {
+      "candidate": "reach-woven-teal-sash.png",
+      "reference": "ref-13",
+      "group": "reach-woven-teal-sash-c",
+      "scores": {
+        "style": 81,
+        "quality": 89,
+        "type": 96
+      },
+      "note": "Lift the sash into mid-turquoise and replace most of its fine weave with a few broad shaded panels."
+    },
+    {
+      "candidate": "reach-drawing-pinched-tips-board.png",
+      "reference": "ref-13",
+      "group": "reach-woven-teal-sash-c",
+      "scores": {
+        "style": 85,
+        "quality": 92,
+        "type": 95
+      },
+      "note": "Consolidate the crown into fewer broad coral locks and keep the pale highlights as short bands across those locks."
     }
   ]
 }
