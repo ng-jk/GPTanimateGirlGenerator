@@ -1,0 +1,847 @@
+{
+  "reference": "ref-18",
+  "sourceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+  "anchor": "duet-face-ink-with-ink-board.png",
+  "anchorSha256": "fba1d1fc1d435e58119fc102175004134d6d71a1f91944a46d017da1b58fd86d",
+  "anchorFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1648
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.0607,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "target": "duet-face-ink-with-ink-board.png",
+  "targetSha256": "fba1d1fc1d435e58119fc102175004134d6d71a1f91944a46d017da1b58fd86d",
+  "archive": "duet-figure-contact-dark-folio.png",
+  "archiveFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1648
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.0607,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "archiveSha256": "9b14a915d4a4d754e81f4b697de40c454f3c9c445542608c078eb7047ba130a8",
+  "sampling": "regions/duet-matched-skin-and-brass.json",
+  "anchorPaint": [
+    {
+      "label": "Hanging hand and paint on the fingers",
+      "metrics": {
+        "p50": {
+          "render": 0.5843,
+          "source": 0.5765
+        },
+        "p90": {
+          "render": 0.8863,
+          "source": 0.949
+        },
+        "meanLuma": {
+          "render": 0.5497,
+          "source": 0.557
+        },
+        "brightShare": {
+          "render": 0.3459,
+          "source": 0.3666
+        },
+        "nearWhiteShare": {
+          "render": 0.0215,
+          "source": 0.102
+        },
+        "meanSaturation": {
+          "render": 0.4147,
+          "source": 0.3061
+        },
+        "meanBlueMinusRed": {
+          "render": -0.2139,
+          "source": -0.1282
+        },
+        "strongEdgeShare": {
+          "render": 0.0236,
+          "source": 0.0221
+        },
+        "quietEdgeShare": {
+          "render": 0.8912,
+          "source": 0.8736
+        }
+      }
+    },
+    {
+      "label": "Amber shadow on gold armrest",
+      "metrics": {
+        "p50": {
+          "render": 0.5843,
+          "source": 0.5137
+        },
+        "p90": {
+          "render": 0.9059,
+          "source": 0.8745
+        },
+        "meanLuma": {
+          "render": 0.5808,
+          "source": 0.527
+        },
+        "brightShare": {
+          "render": 0.296,
+          "source": 0.2971
+        },
+        "nearWhiteShare": {
+          "render": 0.063,
+          "source": 0.0464
+        },
+        "meanSaturation": {
+          "render": 0.4919,
+          "source": 0.4519
+        },
+        "meanBlueMinusRed": {
+          "render": -0.3425,
+          "source": -0.2745
+        },
+        "strongEdgeShare": {
+          "render": 0.0319,
+          "source": 0.0245
+        },
+        "quietEdgeShare": {
+          "render": 0.8898,
+          "source": 0.892
+        }
+      }
+    },
+    {
+      "label": "Skin planes and lower crop",
+      "metrics": {
+        "p50": {
+          "render": 0.5765,
+          "source": 0.5804
+        },
+        "p90": {
+          "render": 0.8118,
+          "source": 0.9451
+        },
+        "meanLuma": {
+          "render": 0.5161,
+          "source": 0.557
+        },
+        "brightShare": {
+          "render": 0.2115,
+          "source": 0.2891
+        },
+        "nearWhiteShare": {
+          "render": 0.0052,
+          "source": 0.0923
+        },
+        "meanSaturation": {
+          "render": 0.3815,
+          "source": 0.2831
+        },
+        "meanBlueMinusRed": {
+          "render": -0.1731,
+          "source": -0.1306
+        },
+        "strongEdgeShare": {
+          "render": 0.0318,
+          "source": 0.0222
+        },
+        "quietEdgeShare": {
+          "render": 0.8936,
+          "source": 0.9185
+        }
+      }
+    },
+    {
+      "label": "Both faces and print in context",
+      "metrics": {
+        "p50": {
+          "render": 0.5725,
+          "source": 0.5412
+        },
+        "p90": {
+          "render": 0.9961,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.5481,
+          "source": 0.5648
+        },
+        "brightShare": {
+          "render": 0.4169,
+          "source": 0.4073
+        },
+        "nearWhiteShare": {
+          "render": 0.3334,
+          "source": 0.2873
+        },
+        "meanSaturation": {
+          "render": 0.2625,
+          "source": 0.2095
+        },
+        "meanBlueMinusRed": {
+          "render": -0.0592,
+          "source": -0.0154
+        },
+        "strongEdgeShare": {
+          "render": 0.09,
+          "source": 0.1001
+        },
+        "quietEdgeShare": {
+          "render": 0.7735,
+          "source": 0.756
+        }
+      }
+    }
+  ],
+  "targetPaint": [
+    {
+      "label": "Hanging hand and paint on the fingers",
+      "metrics": {
+        "p50": {
+          "render": 0.5843,
+          "source": 0.5765
+        },
+        "p90": {
+          "render": 0.8863,
+          "source": 0.949
+        },
+        "meanLuma": {
+          "render": 0.5497,
+          "source": 0.557
+        },
+        "brightShare": {
+          "render": 0.3459,
+          "source": 0.3666
+        },
+        "nearWhiteShare": {
+          "render": 0.0215,
+          "source": 0.102
+        },
+        "meanSaturation": {
+          "render": 0.4147,
+          "source": 0.3061
+        },
+        "meanBlueMinusRed": {
+          "render": -0.2139,
+          "source": -0.1282
+        },
+        "strongEdgeShare": {
+          "render": 0.0236,
+          "source": 0.0221
+        },
+        "quietEdgeShare": {
+          "render": 0.8912,
+          "source": 0.8736
+        }
+      }
+    },
+    {
+      "label": "Amber shadow on gold armrest",
+      "metrics": {
+        "p50": {
+          "render": 0.5843,
+          "source": 0.5137
+        },
+        "p90": {
+          "render": 0.9059,
+          "source": 0.8745
+        },
+        "meanLuma": {
+          "render": 0.5808,
+          "source": 0.527
+        },
+        "brightShare": {
+          "render": 0.296,
+          "source": 0.2971
+        },
+        "nearWhiteShare": {
+          "render": 0.063,
+          "source": 0.0464
+        },
+        "meanSaturation": {
+          "render": 0.4919,
+          "source": 0.4519
+        },
+        "meanBlueMinusRed": {
+          "render": -0.3425,
+          "source": -0.2745
+        },
+        "strongEdgeShare": {
+          "render": 0.0319,
+          "source": 0.0245
+        },
+        "quietEdgeShare": {
+          "render": 0.8898,
+          "source": 0.892
+        }
+      }
+    },
+    {
+      "label": "Skin planes and lower crop",
+      "metrics": {
+        "p50": {
+          "render": 0.5765,
+          "source": 0.5804
+        },
+        "p90": {
+          "render": 0.8118,
+          "source": 0.9451
+        },
+        "meanLuma": {
+          "render": 0.5161,
+          "source": 0.557
+        },
+        "brightShare": {
+          "render": 0.2115,
+          "source": 0.2891
+        },
+        "nearWhiteShare": {
+          "render": 0.0052,
+          "source": 0.0923
+        },
+        "meanSaturation": {
+          "render": 0.3815,
+          "source": 0.2831
+        },
+        "meanBlueMinusRed": {
+          "render": -0.1731,
+          "source": -0.1306
+        },
+        "strongEdgeShare": {
+          "render": 0.0318,
+          "source": 0.0222
+        },
+        "quietEdgeShare": {
+          "render": 0.8936,
+          "source": 0.9185
+        }
+      }
+    },
+    {
+      "label": "Both faces and print in context",
+      "metrics": {
+        "p50": {
+          "render": 0.5725,
+          "source": 0.5412
+        },
+        "p90": {
+          "render": 0.9961,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.5481,
+          "source": 0.5648
+        },
+        "brightShare": {
+          "render": 0.4169,
+          "source": 0.4073
+        },
+        "nearWhiteShare": {
+          "render": 0.3334,
+          "source": 0.2873
+        },
+        "meanSaturation": {
+          "render": 0.2625,
+          "source": 0.2095
+        },
+        "meanBlueMinusRed": {
+          "render": -0.0592,
+          "source": -0.0154
+        },
+        "strongEdgeShare": {
+          "render": 0.09,
+          "source": 0.1001
+        },
+        "quietEdgeShare": {
+          "render": 0.7735,
+          "source": 0.756
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "duet-matched-skin-and-brass-words.png",
+      "condition": "words",
+      "sha256": "ef618f2802c5119a52e40310140ccb6be9956e2bf9e4db887fc9c4f0d0ec4323",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0606,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Hanging hand and paint on the fingers",
+          "metrics": {
+            "p50": {
+              "render": 0.5882,
+              "source": 0.5765
+            },
+            "p90": {
+              "render": 0.8549,
+              "source": 0.949
+            },
+            "meanLuma": {
+              "render": 0.524,
+              "source": 0.557
+            },
+            "brightShare": {
+              "render": 0.2647,
+              "source": 0.3666
+            },
+            "nearWhiteShare": {
+              "render": 0.0102,
+              "source": 0.102
+            },
+            "meanSaturation": {
+              "render": 0.4842,
+              "source": 0.3061
+            },
+            "meanBlueMinusRed": {
+              "render": -0.267,
+              "source": -0.1282
+            },
+            "strongEdgeShare": {
+              "render": 0.0219,
+              "source": 0.0221
+            },
+            "quietEdgeShare": {
+              "render": 0.8882,
+              "source": 0.8736
+            }
+          }
+        },
+        {
+          "label": "Amber shadow on gold armrest",
+          "metrics": {
+            "p50": {
+              "render": 0.5961,
+              "source": 0.5137
+            },
+            "p90": {
+              "render": 0.8667,
+              "source": 0.8745
+            },
+            "meanLuma": {
+              "render": 0.5568,
+              "source": 0.527
+            },
+            "brightShare": {
+              "render": 0.2116,
+              "source": 0.2971
+            },
+            "nearWhiteShare": {
+              "render": 0.0559,
+              "source": 0.0464
+            },
+            "meanSaturation": {
+              "render": 0.5832,
+              "source": 0.4519
+            },
+            "meanBlueMinusRed": {
+              "render": -0.4131,
+              "source": -0.2745
+            },
+            "strongEdgeShare": {
+              "render": 0.0304,
+              "source": 0.0245
+            },
+            "quietEdgeShare": {
+              "render": 0.8839,
+              "source": 0.892
+            }
+          }
+        },
+        {
+          "label": "Skin planes and lower crop",
+          "metrics": {
+            "p50": {
+              "render": 0.5725,
+              "source": 0.5804
+            },
+            "p90": {
+              "render": 0.8,
+              "source": 0.9451
+            },
+            "meanLuma": {
+              "render": 0.5146,
+              "source": 0.557
+            },
+            "brightShare": {
+              "render": 0.2073,
+              "source": 0.2891
+            },
+            "nearWhiteShare": {
+              "render": 0.0053,
+              "source": 0.0923
+            },
+            "meanSaturation": {
+              "render": 0.39,
+              "source": 0.2831
+            },
+            "meanBlueMinusRed": {
+              "render": -0.1834,
+              "source": -0.1306
+            },
+            "strongEdgeShare": {
+              "render": 0.0317,
+              "source": 0.0222
+            },
+            "quietEdgeShare": {
+              "render": 0.8899,
+              "source": 0.9185
+            }
+          }
+        },
+        {
+          "label": "Both faces and print in context",
+          "metrics": {
+            "p50": {
+              "render": 0.5725,
+              "source": 0.5412
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.5483,
+              "source": 0.5648
+            },
+            "brightShare": {
+              "render": 0.4152,
+              "source": 0.4073
+            },
+            "nearWhiteShare": {
+              "render": 0.3333,
+              "source": 0.2873
+            },
+            "meanSaturation": {
+              "render": 0.2655,
+              "source": 0.2095
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0605,
+              "source": -0.0154
+            },
+            "strongEdgeShare": {
+              "render": 0.0922,
+              "source": 0.1001
+            },
+            "quietEdgeShare": {
+              "render": 0.7676,
+              "source": 0.756
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.585,
+          0.566,
+          0.292,
+          0.188
+        ],
+        [
+          0.606,
+          0.634,
+          0.394,
+          0.149
+        ],
+        [
+          0.015,
+          0.614,
+          0.458,
+          0.353
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 58290,
+          "meanChannelDelta": 0.0292,
+          "changedShare": 0.1105
+        },
+        "protected": {
+          "pixels": 178510,
+          "meanChannelDelta": 0.0137,
+          "changedShare": 0.0313
+        }
+      }
+    },
+    {
+      "candidate": "duet-matched-skin-and-brass-with-board.png",
+      "condition": "with-board",
+      "sha256": "f0e3671d3f248a8732dc13efbb65b393078dbcd5a4a924a2a0c4fc3a9ebb7b34",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Hanging hand and paint on the fingers",
+          "metrics": {
+            "p50": {
+              "render": 0.5647,
+              "source": 0.5765
+            },
+            "p90": {
+              "render": 0.8824,
+              "source": 0.949
+            },
+            "meanLuma": {
+              "render": 0.5315,
+              "source": 0.557
+            },
+            "brightShare": {
+              "render": 0.2715,
+              "source": 0.3666
+            },
+            "nearWhiteShare": {
+              "render": 0.0116,
+              "source": 0.102
+            },
+            "meanSaturation": {
+              "render": 0.4587,
+              "source": 0.3061
+            },
+            "meanBlueMinusRed": {
+              "render": -0.2456,
+              "source": -0.1282
+            },
+            "strongEdgeShare": {
+              "render": 0.0231,
+              "source": 0.0221
+            },
+            "quietEdgeShare": {
+              "render": 0.8778,
+              "source": 0.8736
+            }
+          }
+        },
+        {
+          "label": "Amber shadow on gold armrest",
+          "metrics": {
+            "p50": {
+              "render": 0.5765,
+              "source": 0.5137
+            },
+            "p90": {
+              "render": 0.8941,
+              "source": 0.8745
+            },
+            "meanLuma": {
+              "render": 0.5593,
+              "source": 0.527
+            },
+            "brightShare": {
+              "render": 0.2107,
+              "source": 0.2971
+            },
+            "nearWhiteShare": {
+              "render": 0.0563,
+              "source": 0.0464
+            },
+            "meanSaturation": {
+              "render": 0.566,
+              "source": 0.4519
+            },
+            "meanBlueMinusRed": {
+              "render": -0.3981,
+              "source": -0.2745
+            },
+            "strongEdgeShare": {
+              "render": 0.0319,
+              "source": 0.0245
+            },
+            "quietEdgeShare": {
+              "render": 0.878,
+              "source": 0.892
+            }
+          }
+        },
+        {
+          "label": "Skin planes and lower crop",
+          "metrics": {
+            "p50": {
+              "render": 0.5843,
+              "source": 0.5804
+            },
+            "p90": {
+              "render": 0.8039,
+              "source": 0.9451
+            },
+            "meanLuma": {
+              "render": 0.5205,
+              "source": 0.557
+            },
+            "brightShare": {
+              "render": 0.2046,
+              "source": 0.2891
+            },
+            "nearWhiteShare": {
+              "render": 0.0045,
+              "source": 0.0923
+            },
+            "meanSaturation": {
+              "render": 0.3753,
+              "source": 0.2831
+            },
+            "meanBlueMinusRed": {
+              "render": -0.1689,
+              "source": -0.1306
+            },
+            "strongEdgeShare": {
+              "render": 0.0314,
+              "source": 0.0222
+            },
+            "quietEdgeShare": {
+              "render": 0.8939,
+              "source": 0.9185
+            }
+          }
+        },
+        {
+          "label": "Both faces and print in context",
+          "metrics": {
+            "p50": {
+              "render": 0.5725,
+              "source": 0.5412
+            },
+            "p90": {
+              "render": 0.9961,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.5469,
+              "source": 0.5648
+            },
+            "brightShare": {
+              "render": 0.4111,
+              "source": 0.4073
+            },
+            "nearWhiteShare": {
+              "render": 0.3327,
+              "source": 0.2873
+            },
+            "meanSaturation": {
+              "render": 0.2655,
+              "source": 0.2095
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0595,
+              "source": -0.0154
+            },
+            "strongEdgeShare": {
+              "render": 0.0912,
+              "source": 0.1001
+            },
+            "quietEdgeShare": {
+              "render": 0.7712,
+              "source": 0.756
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.585,
+          0.566,
+          0.292,
+          0.188
+        ],
+        [
+          0.606,
+          0.634,
+          0.394,
+          0.149
+        ],
+        [
+          0.015,
+          0.614,
+          0.458,
+          0.353
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 58290,
+          "meanChannelDelta": 0.0285,
+          "changedShare": 0.105
+        },
+        "protected": {
+          "pixels": 178510,
+          "meanChannelDelta": 0.0173,
+          "changedShare": 0.0555
+        }
+      }
+    }
+  ]
+}

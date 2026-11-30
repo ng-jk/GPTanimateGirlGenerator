@@ -1209,6 +1209,18 @@ Two edits used the same generated cover and the same instructions for the lower 
 
 Both edits stayed within 0.07% of the source aspect ratio. The crop-guided edit changed 1.63% of sampled pixels outside the planned windows, compared with 1.86% with words alone. The new cover enters at its lowest review score of 77. The recorded shortlist average moves from 81.9 to 81.7 because the previous cover's recorded 79 came from an earlier review. Zero covers reach 100. The ledger holds 837 renders and 1,675 blind rechecks. [Frame, paint and drift measurements](warden-matched-ink-and-materials-measurements.json) · [Updated selection](reviews.json)
 
+## Comparing skin and brass paint on Duet
+
+Two edits retouched the hanging hand, brass arm and foreground leg on the same generated cover. One added three detail crops from the matching reference. Words alone scored 75, 78 and 76 for style, and the crop-guided edit scored 74, 76 and 74. The current cover scored 77, 81 and 79. The older folio version scored 68, 77 and 66. Reviewers preferred the current cover's continuous pink-edged brass reflection. The two retouches introduced isolated cream flashes and made the hand's joint shading more angular. Both missed the finish minimum in at least one review. [Exact prompts and board recipe](duet-matched-skin-and-brass-experiments.json) · [Blind comparisons](duet-matched-skin-and-brass-paired.json)
+
+The edits held the aspect ratio within 0.13% of the reference. The words-only edit changed 3.13% of sampled pixels outside the planned windows, compared with 5.55% for the crop-guided edit. [Frame, paint and drift measurements](duet-matched-skin-and-brass-measurements.json)
+
+## Refining Duet's foreground leg and seat overlap
+
+Both follow-ups used the same two skin crops and asked for a wide pale pink light with a shorter angular mauve shadow. The second also asked to lift the lowest part of the leg slightly to reveal more seat fabric. The paint-only trial scored 83, 79 and 80 for style. The paint-and-crop trial scored 83, 81 and 84, against 78, 75 and 75 for the previous selection. The paint-and-crop trial scored 94, 93 and 94 for illustration and 98, 98 and 96 for cover type. Reviewers saw a closer broad pale light and angular cast shadow. They still found the contour finer and the blue seat more smoothly painted than in the reference. [Exact prompts and board recipe](duet-foreground-leg-light-and-crop-experiments.json) · [Blind comparisons](duet-foreground-leg-light-and-crop-paired.json)
+
+Both held the aspect ratio within 0.07%. In the broad foreground leg sample, bright pixels rose from 20.58% to 31.91% with paint and crop, compared with 36.41% in the source. That edit changed 1.07% of sampled pixels outside the planned windows, compared with 10.22% for paint alone. The stronger edit joins at its lowest blind style score of 81. The ten-cover average remains 81.7, with zero at 100. The ledger holds 841 renders and 1,692 blind rechecks. [Frame, paint and drift measurements](duet-foreground-leg-light-and-crop-measurements.json) · [Updated selection](reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

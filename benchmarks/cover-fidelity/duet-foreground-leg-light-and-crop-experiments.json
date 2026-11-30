@@ -1,0 +1,16 @@
+{
+  "method": "Compare the same foreground leg repaint with and without one additional instruction to raise the bottom edge of the leg slightly. Both use the same two reference crops and edit the same selected cover. Compare in three independent blind groups.",
+  "origin": "generated-retouch",
+  "reference": "ref-18",
+  "anchor": "duet-face-ink-with-ink-board.png",
+  "target": "duet-face-ink-with-ink-board.png",
+  "sampling": "regions/duet-foreground-leg-light-and-crop.json",
+  "reviewRegions": "regions/duet-foreground-leg-light-and-crop.json",
+  "draft": "drafts/duet-foreground-leg-light-and-crop.json",
+  "matrix": "drafts/duet-foreground-leg-light-and-crop-matrix.json",
+  "board": {
+    "file": "duet-foreground-leg-light-and-crop-board.png",
+    "recipe": "boards/duet-foreground-leg-light-and-crop.json",
+    "sha256": "7f1a143653d734f508d6b2e9d43b42beb1534d1e19a88433e81dad70acaee192"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Refine only the foreground leg on the existing Duet manga volume with a broad pale paint plane and a smaller clearly turned edge.",
+  "focal": "The existing exchange of glances between the two original adult characters, supported by the forward-leg silhouette.",
+  "decisions": {
+    "moment": "Preserve the original reclining pose and knee bend.",
+    "values": "Use clear pale skin as a wide light mass against deep charcoal and violet near the seat.",
+    "light": "A wide soft turn from pale pink to rose and a short defined shadow edge by the garment.",
+    "space": "Keep the full original cover trim and all existing silhouettes outside the named leg.",
+    "color": "Blush-ivory, rose mauve and reflected cool violet.",
+    "material": "Smooth opaque skin paint with the source examples for the scale and edges of the major planes.",
+    "finish": "Keep the polished brass reflection continuous and retain all existing lettering exactly."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/duet-face-ink-with-ink-board.png",
+      "use": "This full original generated cover is the only artwork to edit. Its chair and hands and all other art remain as shown."
+    },
+    {
+      "id": "paint",
+      "role": "finish",
+      "file": "../reference-inputs/duet-foreground-leg-light-and-crop-board.png",
+      "use": "Examples of a large pale skin light and a small more defined rose edge near a dark garment. Use the scale and edge treatment of the light within Image 1’s original illustration."
+    }
+  ],
+  "change": [
+    "Repaint only the existing forward leg at lower left. Carry a broad uninterrupted pale blush-ivory light from the knee down the center of the exposed leg. Let it roll softly into a cooler rose-violet shadow on the outer side. Next to the dark clothing edge at the lower-right end of the leg, paint a small, more angular rose-mauve return that interrupts the otherwise soft transition. Keep the return narrower than the pale light and join it gently into the existing shadow below. Use clean smooth paint with only a short intentional edge near that garment. Keep the present knee bend, outfit and floor of the seat."
+  ],
+  "preserve": [
+    "Keep both adult characters and their identity and pose, exact 477:824 portrait trim, navy hair and clothing, white gap, exact fingers and hands, continuous original yellow-pink brass reflection, existing credits and halo, exact title, Japanese heading, issue 9 seal, and bottom imprint. Return a single complete cover."
+  ],
+  "exclude": [
+    "different pose",
+    "new fabric cutouts",
+    "skin grain",
+    "new brass marks",
+    "frame",
+    "new lettering"
+  ]
+}

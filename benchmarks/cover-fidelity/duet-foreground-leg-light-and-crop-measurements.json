@@ -1,0 +1,819 @@
+{
+  "reference": "ref-18",
+  "sourceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+  "anchor": "duet-face-ink-with-ink-board.png",
+  "anchorSha256": "fba1d1fc1d435e58119fc102175004134d6d71a1f91944a46d017da1b58fd86d",
+  "anchorFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1648
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.0607,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "target": "duet-face-ink-with-ink-board.png",
+  "targetSha256": "fba1d1fc1d435e58119fc102175004134d6d71a1f91944a46d017da1b58fd86d",
+  "sampling": "regions/duet-foreground-leg-light-and-crop.json",
+  "anchorPaint": [
+    {
+      "label": "Broad light on the forward leg",
+      "metrics": {
+        "p50": {
+          "render": 0.549,
+          "source": 0.6196
+        },
+        "p90": {
+          "render": 0.8196,
+          "source": 0.949
+        },
+        "meanLuma": {
+          "render": 0.4954,
+          "source": 0.6173
+        },
+        "brightShare": {
+          "render": 0.2058,
+          "source": 0.3641
+        },
+        "nearWhiteShare": {
+          "render": 0.0114,
+          "source": 0.1068
+        },
+        "meanSaturation": {
+          "render": 0.3923,
+          "source": 0.2568
+        },
+        "meanBlueMinusRed": {
+          "render": -0.1528,
+          "source": -0.1307
+        },
+        "strongEdgeShare": {
+          "render": 0.0418,
+          "source": 0.0297
+        },
+        "quietEdgeShare": {
+          "render": 0.8693,
+          "source": 0.9085
+        }
+      }
+    },
+    {
+      "label": "Firm rose edge at the garment",
+      "metrics": {
+        "p50": {
+          "render": 0.6157,
+          "source": 0.5922
+        },
+        "p90": {
+          "render": 0.7569,
+          "source": 0.949
+        },
+        "meanLuma": {
+          "render": 0.5119,
+          "source": 0.5944
+        },
+        "brightShare": {
+          "render": 0.1185,
+          "source": 0.3477
+        },
+        "nearWhiteShare": {
+          "render": 0,
+          "source": 0.1424
+        },
+        "meanSaturation": {
+          "render": 0.4043,
+          "source": 0.2493
+        },
+        "meanBlueMinusRed": {
+          "render": -0.2175,
+          "source": -0.1206
+        },
+        "strongEdgeShare": {
+          "render": 0.0018,
+          "source": 0.0056
+        },
+        "quietEdgeShare": {
+          "render": 0.9713,
+          "source": 0.9637
+        }
+      }
+    },
+    {
+      "label": "Leg and seat overlap at lower trim",
+      "metrics": {
+        "p50": {
+          "render": 0.5569,
+          "source": 0.5294
+        },
+        "p90": {
+          "render": 0.7569,
+          "source": 0.9961
+        },
+        "meanLuma": {
+          "render": 0.4839,
+          "source": 0.5696
+        },
+        "brightShare": {
+          "render": 0.1079,
+          "source": 0.3162
+        },
+        "nearWhiteShare": {
+          "render": 0.0679,
+          "source": 0.2367
+        },
+        "meanSaturation": {
+          "render": 0.4149,
+          "source": 0.2592
+        },
+        "meanBlueMinusRed": {
+          "render": -0.1685,
+          "source": -0.0988
+        },
+        "strongEdgeShare": {
+          "render": 0.0125,
+          "source": 0.0223
+        },
+        "quietEdgeShare": {
+          "render": 0.9465,
+          "source": 0.9259
+        }
+      }
+    },
+    {
+      "label": "Protected hand and brass reflection",
+      "metrics": {
+        "p50": {
+          "render": 0.5843,
+          "source": 0.5686
+        },
+        "p90": {
+          "render": 0.9922,
+          "source": 0.949
+        },
+        "meanLuma": {
+          "render": 0.5709,
+          "source": 0.569
+        },
+        "brightShare": {
+          "render": 0.3388,
+          "source": 0.3745
+        },
+        "nearWhiteShare": {
+          "render": 0.1598,
+          "source": 0.1077
+        },
+        "meanSaturation": {
+          "render": 0.4031,
+          "source": 0.3384
+        },
+        "meanBlueMinusRed": {
+          "render": -0.2305,
+          "source": -0.1895
+        },
+        "strongEdgeShare": {
+          "render": 0.0786,
+          "source": 0.0674
+        },
+        "quietEdgeShare": {
+          "render": 0.8058,
+          "source": 0.7584
+        }
+      }
+    }
+  ],
+  "targetPaint": [
+    {
+      "label": "Broad light on the forward leg",
+      "metrics": {
+        "p50": {
+          "render": 0.549,
+          "source": 0.6196
+        },
+        "p90": {
+          "render": 0.8196,
+          "source": 0.949
+        },
+        "meanLuma": {
+          "render": 0.4954,
+          "source": 0.6173
+        },
+        "brightShare": {
+          "render": 0.2058,
+          "source": 0.3641
+        },
+        "nearWhiteShare": {
+          "render": 0.0114,
+          "source": 0.1068
+        },
+        "meanSaturation": {
+          "render": 0.3923,
+          "source": 0.2568
+        },
+        "meanBlueMinusRed": {
+          "render": -0.1528,
+          "source": -0.1307
+        },
+        "strongEdgeShare": {
+          "render": 0.0418,
+          "source": 0.0297
+        },
+        "quietEdgeShare": {
+          "render": 0.8693,
+          "source": 0.9085
+        }
+      }
+    },
+    {
+      "label": "Firm rose edge at the garment",
+      "metrics": {
+        "p50": {
+          "render": 0.6157,
+          "source": 0.5922
+        },
+        "p90": {
+          "render": 0.7569,
+          "source": 0.949
+        },
+        "meanLuma": {
+          "render": 0.5119,
+          "source": 0.5944
+        },
+        "brightShare": {
+          "render": 0.1185,
+          "source": 0.3477
+        },
+        "nearWhiteShare": {
+          "render": 0,
+          "source": 0.1424
+        },
+        "meanSaturation": {
+          "render": 0.4043,
+          "source": 0.2493
+        },
+        "meanBlueMinusRed": {
+          "render": -0.2175,
+          "source": -0.1206
+        },
+        "strongEdgeShare": {
+          "render": 0.0018,
+          "source": 0.0056
+        },
+        "quietEdgeShare": {
+          "render": 0.9713,
+          "source": 0.9637
+        }
+      }
+    },
+    {
+      "label": "Leg and seat overlap at lower trim",
+      "metrics": {
+        "p50": {
+          "render": 0.5569,
+          "source": 0.5294
+        },
+        "p90": {
+          "render": 0.7569,
+          "source": 0.9961
+        },
+        "meanLuma": {
+          "render": 0.4839,
+          "source": 0.5696
+        },
+        "brightShare": {
+          "render": 0.1079,
+          "source": 0.3162
+        },
+        "nearWhiteShare": {
+          "render": 0.0679,
+          "source": 0.2367
+        },
+        "meanSaturation": {
+          "render": 0.4149,
+          "source": 0.2592
+        },
+        "meanBlueMinusRed": {
+          "render": -0.1685,
+          "source": -0.0988
+        },
+        "strongEdgeShare": {
+          "render": 0.0125,
+          "source": 0.0223
+        },
+        "quietEdgeShare": {
+          "render": 0.9465,
+          "source": 0.9259
+        }
+      }
+    },
+    {
+      "label": "Protected hand and brass reflection",
+      "metrics": {
+        "p50": {
+          "render": 0.5843,
+          "source": 0.5686
+        },
+        "p90": {
+          "render": 0.9922,
+          "source": 0.949
+        },
+        "meanLuma": {
+          "render": 0.5709,
+          "source": 0.569
+        },
+        "brightShare": {
+          "render": 0.3388,
+          "source": 0.3745
+        },
+        "nearWhiteShare": {
+          "render": 0.1598,
+          "source": 0.1077
+        },
+        "meanSaturation": {
+          "render": 0.4031,
+          "source": 0.3384
+        },
+        "meanBlueMinusRed": {
+          "render": -0.2305,
+          "source": -0.1895
+        },
+        "strongEdgeShare": {
+          "render": 0.0786,
+          "source": 0.0674
+        },
+        "quietEdgeShare": {
+          "render": 0.8058,
+          "source": 0.7584
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "duet-foreground-leg-light-and-crop-paint.png",
+      "condition": "paint",
+      "sha256": "db56487865a32b3392792d2f720052db564b0b38b26f3cf74d633a7ce9e87502",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Broad light on the forward leg",
+          "metrics": {
+            "p50": {
+              "render": 0.5647,
+              "source": 0.6196
+            },
+            "p90": {
+              "render": 0.9059,
+              "source": 0.949
+            },
+            "meanLuma": {
+              "render": 0.5364,
+              "source": 0.6173
+            },
+            "brightShare": {
+              "render": 0.3179,
+              "source": 0.3641
+            },
+            "nearWhiteShare": {
+              "render": 0.0108,
+              "source": 0.1068
+            },
+            "meanSaturation": {
+              "render": 0.3363,
+              "source": 0.2568
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0961,
+              "source": -0.1307
+            },
+            "strongEdgeShare": {
+              "render": 0.0426,
+              "source": 0.0297
+            },
+            "quietEdgeShare": {
+              "render": 0.873,
+              "source": 0.9085
+            }
+          }
+        },
+        {
+          "label": "Firm rose edge at the garment",
+          "metrics": {
+            "p50": {
+              "render": 0.6039,
+              "source": 0.5922
+            },
+            "p90": {
+              "render": 0.8902,
+              "source": 0.949
+            },
+            "meanLuma": {
+              "render": 0.5645,
+              "source": 0.5944
+            },
+            "brightShare": {
+              "render": 0.3803,
+              "source": 0.3477
+            },
+            "nearWhiteShare": {
+              "render": 0,
+              "source": 0.1424
+            },
+            "meanSaturation": {
+              "render": 0.3238,
+              "source": 0.2493
+            },
+            "meanBlueMinusRed": {
+              "render": -0.123,
+              "source": -0.1206
+            },
+            "strongEdgeShare": {
+              "render": 0.0026,
+              "source": 0.0056
+            },
+            "quietEdgeShare": {
+              "render": 0.9632,
+              "source": 0.9637
+            }
+          }
+        },
+        {
+          "label": "Leg and seat overlap at lower trim",
+          "metrics": {
+            "p50": {
+              "render": 0.549,
+              "source": 0.5294
+            },
+            "p90": {
+              "render": 0.8824,
+              "source": 0.9961
+            },
+            "meanLuma": {
+              "render": 0.5099,
+              "source": 0.5696
+            },
+            "brightShare": {
+              "render": 0.221,
+              "source": 0.3162
+            },
+            "nearWhiteShare": {
+              "render": 0.0675,
+              "source": 0.2367
+            },
+            "meanSaturation": {
+              "render": 0.3713,
+              "source": 0.2592
+            },
+            "meanBlueMinusRed": {
+              "render": -0.1142,
+              "source": -0.0988
+            },
+            "strongEdgeShare": {
+              "render": 0.0134,
+              "source": 0.0223
+            },
+            "quietEdgeShare": {
+              "render": 0.9466,
+              "source": 0.9259
+            }
+          }
+        },
+        {
+          "label": "Protected hand and brass reflection",
+          "metrics": {
+            "p50": {
+              "render": 0.6039,
+              "source": 0.5686
+            },
+            "p90": {
+              "render": 0.9922,
+              "source": 0.949
+            },
+            "meanLuma": {
+              "render": 0.5782,
+              "source": 0.569
+            },
+            "brightShare": {
+              "render": 0.3484,
+              "source": 0.3745
+            },
+            "nearWhiteShare": {
+              "render": 0.1565,
+              "source": 0.1077
+            },
+            "meanSaturation": {
+              "render": 0.4052,
+              "source": 0.3384
+            },
+            "meanBlueMinusRed": {
+              "render": -0.2385,
+              "source": -0.1895
+            },
+            "strongEdgeShare": {
+              "render": 0.078,
+              "source": 0.0674
+            },
+            "quietEdgeShare": {
+              "render": 0.8055,
+              "source": 0.7584
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0,
+          0.585,
+          0.48,
+          0.395
+        ],
+        [
+          0,
+          0.926,
+          0.55,
+          0.063
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 47168,
+          "meanChannelDelta": 0.057,
+          "changedShare": 0.3588
+        },
+        "protected": {
+          "pixels": 189632,
+          "meanChannelDelta": 0.0265,
+          "changedShare": 0.1022
+        }
+      }
+    },
+    {
+      "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "condition": "paint-and-crop",
+      "sha256": "0726225e9ddee74be85507d1d7dcde3f4e567126cd2eb2f85f74f39f2a53507f",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Broad light on the forward leg",
+          "metrics": {
+            "p50": {
+              "render": 0.5686,
+              "source": 0.6196
+            },
+            "p90": {
+              "render": 0.9059,
+              "source": 0.949
+            },
+            "meanLuma": {
+              "render": 0.5376,
+              "source": 0.6173
+            },
+            "brightShare": {
+              "render": 0.3191,
+              "source": 0.3641
+            },
+            "nearWhiteShare": {
+              "render": 0.0118,
+              "source": 0.1068
+            },
+            "meanSaturation": {
+              "render": 0.3407,
+              "source": 0.2568
+            },
+            "meanBlueMinusRed": {
+              "render": -0.1008,
+              "source": -0.1307
+            },
+            "strongEdgeShare": {
+              "render": 0.0421,
+              "source": 0.0297
+            },
+            "quietEdgeShare": {
+              "render": 0.8721,
+              "source": 0.9085
+            }
+          }
+        },
+        {
+          "label": "Firm rose edge at the garment",
+          "metrics": {
+            "p50": {
+              "render": 0.6235,
+              "source": 0.5922
+            },
+            "p90": {
+              "render": 0.8941,
+              "source": 0.949
+            },
+            "meanLuma": {
+              "render": 0.5673,
+              "source": 0.5944
+            },
+            "brightShare": {
+              "render": 0.4003,
+              "source": 0.3477
+            },
+            "nearWhiteShare": {
+              "render": 0,
+              "source": 0.1424
+            },
+            "meanSaturation": {
+              "render": 0.3328,
+              "source": 0.2493
+            },
+            "meanBlueMinusRed": {
+              "render": -0.1286,
+              "source": -0.1206
+            },
+            "strongEdgeShare": {
+              "render": 0.0024,
+              "source": 0.0056
+            },
+            "quietEdgeShare": {
+              "render": 0.9645,
+              "source": 0.9637
+            }
+          }
+        },
+        {
+          "label": "Leg and seat overlap at lower trim",
+          "metrics": {
+            "p50": {
+              "render": 0.5529,
+              "source": 0.5294
+            },
+            "p90": {
+              "render": 0.8902,
+              "source": 0.9961
+            },
+            "meanLuma": {
+              "render": 0.5136,
+              "source": 0.5696
+            },
+            "brightShare": {
+              "render": 0.2275,
+              "source": 0.3162
+            },
+            "nearWhiteShare": {
+              "render": 0.0679,
+              "source": 0.2367
+            },
+            "meanSaturation": {
+              "render": 0.3767,
+              "source": 0.2592
+            },
+            "meanBlueMinusRed": {
+              "render": -0.1227,
+              "source": -0.0988
+            },
+            "strongEdgeShare": {
+              "render": 0.0131,
+              "source": 0.0223
+            },
+            "quietEdgeShare": {
+              "render": 0.9459,
+              "source": 0.9259
+            }
+          }
+        },
+        {
+          "label": "Protected hand and brass reflection",
+          "metrics": {
+            "p50": {
+              "render": 0.5843,
+              "source": 0.5686
+            },
+            "p90": {
+              "render": 0.9922,
+              "source": 0.949
+            },
+            "meanLuma": {
+              "render": 0.5721,
+              "source": 0.569
+            },
+            "brightShare": {
+              "render": 0.3361,
+              "source": 0.3745
+            },
+            "nearWhiteShare": {
+              "render": 0.1594,
+              "source": 0.1077
+            },
+            "meanSaturation": {
+              "render": 0.4074,
+              "source": 0.3384
+            },
+            "meanBlueMinusRed": {
+              "render": -0.2364,
+              "source": -0.1895
+            },
+            "strongEdgeShare": {
+              "render": 0.0795,
+              "source": 0.0674
+            },
+            "quietEdgeShare": {
+              "render": 0.8016,
+              "source": 0.7584
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0,
+          0.585,
+          0.48,
+          0.395
+        ],
+        [
+          0,
+          0.926,
+          0.55,
+          0.063
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 47168,
+          "meanChannelDelta": 0.0573,
+          "changedShare": 0.3661
+        },
+        "protected": {
+          "pixels": 189632,
+          "meanChannelDelta": 0.0106,
+          "changedShare": 0.0107
+        }
+      }
+    }
+  ]
+}
