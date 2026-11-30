@@ -1479,6 +1479,16 @@ Throne's location-guided revision shortened the lower right cape reflection with
 
 The guided revisions replace both selected covers at their lowest matched style scores, 85 for Action and 84 for Throne. All four renders stayed within 0.13% of their reference aspect ratios. The ten-cover shortlist averages 83.6, with zero at 100. The ledger holds 923 renders and 2,208 blind rechecks. [Exact prompts, polygon guides, blind reviews and measurements](action-lining-and-throne-local-glint-study.json)
 
+## Testing Steel Warden's broad pale steel face and soft bevel light
+
+The first pair repainted the right foreground plate beneath the curved sword with identical wording. One attached two source paint crops. The crop-guided edit scored 85, 83 and 81 for style, four to five points above the selected control in all three matched reviews. Finish scored 90, 89 and 88. All three reviewers preferred its cool white steel face and found the interior blue band too sharply bounded. The words-only edit scored 79, 76 and 75 for style and 83, 84 and 86 for finish. Its white face looked warmer, with a harder blue step.
+
+A follow-up asked GPT Image to soften the crop-guided version's blue band and preserve the curved joint. It beat its input in all three fresh style comparisons at 84, 85 and 85. It won two of three against the selected cover, which scored 86, 83 and 82. The follow-up smoothed the reflection but erased the overlapping joint, and finish scored 85, 85 and 88. The earlier crop-guided version scored 82, 82 and 83 for style in that second panel, with two losses against the selection.
+
+In the matched crop, near-white coverage rose from 10.67% on the selection to 23.66% in the crop-guided edit and 27.15% in the follow-up. The source measured 17.00%. The crop-guided edit changed 1.55% of sampled pixels outside its planned window. The follow-up changed 4.32% outside its smaller window, and all three stayed within 0.13% of the source aspect ratio. The remaining correction calls for a moderate pale reflection with the plate division retained through the gem and the lower point.
+
+The shortlist remains at 83.6 for style, with zero at 100. The ledger contains 926 renders and 2,223 blind rechecks. [Exact prompts, source crop plans, blind scores and measurements](warden-pale-steel-and-feathered-bevel-study.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

@@ -42529,6 +42529,147 @@
       "nextCorrection": "Narrow the bright center so it follows the fold ridge.",
       "origin": "generated-retouch",
       "variant": "Throne shorter right cape reflection using the same written edit alone"
+    },
+    {
+      "candidate": "warden-wide-pale-steel-face-words.png",
+      "sha256": "944c000fe0f834b64b521f2562dd1c18f2772baf8694d2a68a8362d14201d1d8",
+      "references": [
+        "ref-19"
+      ],
+      "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+      "reviewer": "independent blind visual reviewer, Steel Warden pale metal face 1",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The hilt, curved blade and left volume stack echo the source, with extra white in the lower right."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Near-white is closer in mass, but the ivory is warmer and the blue more saturated."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The figure and contour details hold, with a plate kink that looks like a graphic marking."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "Flat cream meets a hard blue step instead of the gradual white-to-cool form."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The serif and credit hierarchy fit, with a small footer mark and roundel."
+        }
+      },
+      "quality": {
+        "score": 83,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
+      },
+      "type": {
+        "score": 90,
+        "evidence": "Blind recognition as a printed manga cover."
+      },
+      "nextCorrection": "Cool the cream and feather the blue-step boundary into the face.",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden pale right front-plate face using the same wording alone"
+    },
+    {
+      "candidate": "warden-wide-pale-steel-face-board.png",
+      "sha256": "0792ea4d5480030442d37887827eda24d66ccf5d7e34583edacefbef628ddb54",
+      "references": [
+        "ref-19"
+      ],
+      "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+      "reviewer": "independent blind visual reviewer, Steel Warden pale metal face 1",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "Saber sweep, hilt and left credit anchor carry over with more white in the lower right."
+        },
+        "values": {
+          "score": 18,
+          "evidence": "Pale cool steel and a restrained blue edge best match the palette."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "Silhouette and overlaps hold, though the blue shape curves more than the reference bevel."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "The soft pale surface is closer, though the blue wave separates too cleanly."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "Serif masthead, Japanese hierarchy and roundel remain recognizable, with a smaller, lower roundel."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
+      },
+      "type": {
+        "score": 92,
+        "evidence": "Blind recognition as a printed manga cover."
+      },
+      "nextCorrection": "Narrow and soften the blue band so it follows the bevel.",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden pale right front-plate face with two source paint crops"
+    },
+    {
+      "candidate": "warden-pale-steel-feathered-turn.png",
+      "sha256": "e2d118c142511c2ed8f8dbf6d582419b20253b31f4eabf5bf2314598658e7437",
+      "references": [
+        "ref-19"
+      ],
+      "referenceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+      "reviewer": "independent blind visual reviewer, Steel Warden pale metal bevel 1",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "Cropped masthead, high face, foreground sword and credits match the hierarchy, with an open bottom-right wedge."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Near-white plate and cool rolled edge are closest in values."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The uninterrupted outline flattens the overlap."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "The white-to-blue falloff fits, with a more uniformly airbrushed face."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "Serif masthead, Japanese credits, badge and imprint read as printed cover typography."
+        }
+      },
+      "quality": {
+        "score": 85,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
+      },
+      "type": {
+        "score": 90,
+        "evidence": "Blind recognition as a printed manga cover."
+      },
+      "nextCorrection": "Add a single inked overlap under the sword and carry the existing falloff across each plane.",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden local blue-gray feathering from the pale crop-guided plate"
     }
   ],
   "crossChecks": [
@@ -69029,6 +69170,171 @@
         "type": 95
       },
       "note": "Shorten and taper the extended pink tail into a red midtone."
+    },
+    {
+      "candidate": "warden-front-plate-overlap-words.png",
+      "reference": "ref-19",
+      "group": "warden-pale-steel-face-1",
+      "scores": {
+        "style": 80,
+        "quality": 89,
+        "type": 91
+      },
+      "note": "Lift the right plate face to near-white and fade brush grain into a muted blue bevel."
+    },
+    {
+      "candidate": "warden-wide-pale-steel-face-words.png",
+      "reference": "ref-19",
+      "group": "warden-pale-steel-face-2",
+      "scores": {
+        "style": 76,
+        "quality": 84,
+        "type": 91
+      },
+      "note": "Use cool lavender shade over a neutral-white face and keep the inked edges."
+    },
+    {
+      "candidate": "warden-wide-pale-steel-face-board.png",
+      "reference": "ref-19",
+      "group": "warden-pale-steel-face-2",
+      "scores": {
+        "style": 83,
+        "quality": 89,
+        "type": 93
+      },
+      "note": "Feather the blue border asymmetrically and keep the narrow rim highlight."
+    },
+    {
+      "candidate": "warden-front-plate-overlap-words.png",
+      "reference": "ref-19",
+      "group": "warden-pale-steel-face-2",
+      "scores": {
+        "style": 79,
+        "quality": 87,
+        "type": 92
+      },
+      "note": "Confine the brushing to the bevel and open a broad, smooth near-white highlight."
+    },
+    {
+      "candidate": "warden-wide-pale-steel-face-board.png",
+      "reference": "ref-19",
+      "group": "warden-pale-steel-face-3",
+      "scores": {
+        "style": 81,
+        "quality": 88,
+        "type": 95
+      },
+      "note": "Softly fade the inner edge of the blue reflection into the white plate."
+    },
+    {
+      "candidate": "warden-front-plate-overlap-words.png",
+      "reference": "ref-19",
+      "group": "warden-pale-steel-face-3",
+      "scores": {
+        "style": 77,
+        "quality": 87,
+        "type": 95
+      },
+      "note": "Replace the streaked face shading with a broad near-white highlight and keep blue near the bevel."
+    },
+    {
+      "candidate": "warden-wide-pale-steel-face-words.png",
+      "reference": "ref-19",
+      "group": "warden-pale-steel-face-3",
+      "scores": {
+        "style": 75,
+        "quality": 86,
+        "type": 95
+      },
+      "note": "Grade a cool near-white face continuously into blue-gray edge reflection."
+    },
+    {
+      "candidate": "warden-wide-pale-steel-face-board.png",
+      "reference": "ref-19",
+      "group": "warden-pale-steel-bevel-1",
+      "scores": {
+        "style": 82,
+        "quality": 82,
+        "type": 90
+      },
+      "note": "Turn the blue band into a gradual cool bevel reflection."
+    },
+    {
+      "candidate": "warden-front-plate-overlap-words.png",
+      "reference": "ref-19",
+      "group": "warden-pale-steel-bevel-1",
+      "scores": {
+        "style": 86,
+        "quality": 88,
+        "type": 91
+      },
+      "note": "Reduce brushed texture across the bright right face while preserving it near the bevel."
+    },
+    {
+      "candidate": "warden-wide-pale-steel-face-board.png",
+      "reference": "ref-19",
+      "group": "warden-pale-steel-bevel-2",
+      "scores": {
+        "style": 82,
+        "quality": 82,
+        "type": 94
+      },
+      "note": "Blend the wave into a short white-to-pale-blue transition and keep the dark join."
+    },
+    {
+      "candidate": "warden-front-plate-overlap-words.png",
+      "reference": "ref-19",
+      "group": "warden-pale-steel-bevel-2",
+      "scores": {
+        "style": 83,
+        "quality": 86,
+        "type": 94
+      },
+      "note": "Reduce streak contrast and restore a broad white highlight while keeping a narrow joint."
+    },
+    {
+      "candidate": "warden-pale-steel-feathered-turn.png",
+      "reference": "ref-19",
+      "group": "warden-pale-steel-bevel-2",
+      "scores": {
+        "style": 85,
+        "quality": 85,
+        "type": 94
+      },
+      "note": "Draw a slender dark plane break past the gem and toward the lower point while preserving the gradient."
+    },
+    {
+      "candidate": "warden-front-plate-overlap-words.png",
+      "reference": "ref-19",
+      "group": "warden-pale-steel-bevel-3",
+      "scores": {
+        "style": 82,
+        "quality": 90,
+        "type": 94
+      },
+      "note": "Reduce diagonal grain and broaden the pale reflection with the seam visible."
+    },
+    {
+      "candidate": "warden-pale-steel-feathered-turn.png",
+      "reference": "ref-19",
+      "group": "warden-pale-steel-bevel-3",
+      "scores": {
+        "style": 85,
+        "quality": 88,
+        "type": 94
+      },
+      "note": "Reintroduce a narrow blue-gray seam under the blade and past the gem while keeping the broad gradient."
+    },
+    {
+      "candidate": "warden-wide-pale-steel-face-board.png",
+      "reference": "ref-19",
+      "group": "warden-pale-steel-bevel-3",
+      "scores": {
+        "style": 83,
+        "quality": 87,
+        "type": 94
+      },
+      "note": "Feather the inner blue edge and retain the sharper physical bevel and seam."
     }
   ]
 }
