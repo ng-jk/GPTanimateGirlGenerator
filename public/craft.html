@@ -109,11 +109,12 @@
           <div class="field"><label for="quality">API quality</label><select id="quality"><option>high</option><option>medium</option><option>low</option><option>auto</option></select></div>
           <label class="check"><input type="checkbox" id="fit-canvas"> Fit nearest supported API size</label>
         </div>
-        <div class="field" id="omit-field" hidden><label for="omit">Comparison variant</label><select id="omit"><option value="">Keep all references</option></select></div>
+        <div class="field" id="omit-field" hidden><label for="omit">Single prompt attachments</label><select id="omit"><option value="">Keep all references</option></select></div>
         <div class="actions">
           <button class="button primary" type="submit" form="draft-form">Compile prompt <span aria-hidden="true">↗</span></button>
           <button class="button secondary" type="button" id="copy" disabled>Copy</button>
           <button class="button secondary" type="button" id="save-output" disabled>Download</button>
+          <a class="button secondary" id="experiment-jump" href="#experiment-panel">Compare variants</a>
         </div>
         <p id="craft-status" class="hint craft-status" role="status" aria-live="polite">Loading example draft…</p>
         <div class="field"><label for="compiled">Compiled output</label><textarea id="compiled" readonly rows="14" spellcheck="false"></textarea></div>
@@ -121,6 +122,36 @@
         <ul id="warnings" class="craft-warnings" hidden></ul>
       </section>
     </div>
+    <details class="craft-advanced craft-experiment" id="experiment-panel">
+      <summary>Matched experiments</summary>
+      <p class="hint" id="experiment-help">Use one draft and output format to compare changes in attachments, their order, or edit instructions.</p>
+      <div class="craft-experiment-grid">
+        <div>
+          <div class="field">
+            <label for="experiment-json">Experiment matrix JSON</label>
+            <textarea id="experiment-json" rows="11" spellcheck="false" aria-describedby="experiment-help"></textarea>
+          </div>
+          <div class="actions">
+            <button class="button secondary" id="experiment-starter" type="button" disabled>Use optional attachments</button>
+            <input id="experiment-file" type="file" accept=".json,application/json" hidden>
+            <button class="button secondary" id="experiment-open" type="button">Open matrix</button>
+            <button class="button primary" id="experiment-compile" type="button">Compile experiment</button>
+          </div>
+          <p id="experiment-status" class="hint craft-status" role="status" aria-live="polite"></p>
+        </div>
+        <div id="experiment-results" hidden>
+          <div class="field"><label for="experiment-variant">Variant</label><select id="experiment-variant"></select></div>
+          <ul id="experiment-delta" class="craft-warnings"></ul>
+          <div class="field"><label for="experiment-output">Variant output</label><textarea id="experiment-output" rows="9" readonly spellcheck="false"></textarea></div>
+          <div id="experiment-attachment-panel" hidden><h3>Attachment order</h3><ol id="experiment-attachments"></ol></div>
+          <ul id="experiment-warnings" class="craft-warnings" hidden></ul>
+          <div class="actions">
+            <button class="button secondary" id="experiment-copy" type="button">Copy variant</button>
+            <button class="button secondary" id="experiment-download" type="button">Download manifest</button>
+          </div>
+        </div>
+      </div>
+    </details>
   </main>
   <footer class="wrap"><span>GPT Image Prompt Craft</span><a href="/">Open Cover Studio ↗</a></footer>
 </body>

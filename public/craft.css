@@ -24,15 +24,22 @@
 .craft-history li { margin-bottom: 10px; overflow-wrap: anywhere; font-size: 14px; }
 .craft-history p { color: var(--muted); margin-top: 4px; }
 .craft-output { position: sticky; top: 18px; min-width: 0; }
-.craft-output textarea, #draft-json { font: 13px/1.52 ui-monospace, Consolas, monospace; }
+.craft-output textarea, #draft-json, .craft-experiment textarea { font: 13px/1.52 ui-monospace, Consolas, monospace; }
 .craft-output .actions, .craft-advanced .actions { gap: 8px; }
 .craft-api .check { display: flex; align-items: center; gap: 8px; }
 .craft-status { white-space: pre-wrap; overflow-wrap: anywhere; margin: 13px 0; }
 .craft-status[data-error] { color: var(--dark-red); }
-.craft-warnings, #attachments { padding-left: 22px; margin: 8px 0 0; color: var(--muted); font-size: 13px; overflow-wrap: anywhere; }
+.craft-warnings, #attachments, #experiment-attachments { padding-left: 22px; margin: 8px 0 0; color: var(--muted); font-size: 13px; overflow-wrap: anywhere; }
+.craft-experiment { margin-top: 32px; }
+.craft-experiment summary { font: 700 clamp(23px, 3vw, 38px)/1.2 var(--serif); }
+.craft-experiment-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 14px; }
+.craft-experiment textarea { resize: vertical; }
+#experiment-delta, #experiment-attachment-panel { margin-bottom: 12px; }
+#experiment-warnings { margin-bottom: 12px; }
 @media (max-width: 760px) {
   .craft-intro { align-items: flex-start; flex-direction: column; gap: 22px; padding-block: 38px 25px; }
   .craft-output { position: static; }
+  .craft-experiment-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
 }
 @media (max-width: 430px) {
   .craft-intro h1 { font-size: 52px; }

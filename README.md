@@ -14,6 +14,8 @@ Copy the [gpt-image-prompt-craft folder](skills/gpt-image-prompt-craft) into you
 
 Run `npm start` and open the Prompt Craft workspace. Edit the seven visual decisions, open or save a draft JSON, and compile to a ChatGPT prompt, Codex imagegen payload, or Image API manifest. Each is compiled in your browser with the same validation as the CLI. In **Image attachments**, set the file order, role, and visible contribution of each input image. Omit an optional attachment to compare prompt variants. Use the JSON editor for layout, exact text, and edit instructions. For a focused correction, select **Compact edit prompt** in the output panel. After reviewing a render, use **Revise from a visual review** to replace one decision and retain the observation and before-and-after wording in the downloaded draft. Browser exports keep the attachment paths you entered. Compilation needs no API key and sends no generation request. [Open Prompt Craft](http://127.0.0.1:4077/craft)
 
+In **Matched experiments**, paste or open a matrix JSON for the current draft. **Use optional attachments** starts a test with and without an optional image. Compile the experiment, then select a variant to inspect its changes, attachment order, and output. Download the full manifest to keep the baseline and all variant payloads together. The workspace uses the same matrix format as the CLI. [Example matrix](skills/gpt-image-prompt-craft/examples/reference-experiment.json)
+
 ### Command line
 
 Run these from the skill folder.

@@ -1,4 +1,5 @@
-import { applyCorrection, compile, referenceRoles, slots } from '/craft-core.mjs';
+import { applyCorrection, compile, referenceRoles, slots } from '/craft-compiler/core.mjs';
+import { compileExperiment } from '/craft-compiler/experiment.mjs';
 
 const $ = (id) => document.getElementById(id);
 const form = $('draft-form');
@@ -8,6 +9,7 @@ const labels = Object.entries(slots);
 let draft = { mode: 'generate', canvas: { width: 1024, height: 1536 }, decisions: {} };
 let compiledFormat;
 let jsonEdited = false;
+let experiment;
 
 for (const [key, description] of labels) {
   const row = document.createElement('div');
@@ -66,6 +68,7 @@ function useDraft(value, retainOmission = false) {
   showHistory(draft.history);
   $('correction-status').hidden = true;
   clearOutput();
+  invalidateExperiment();
 }
 
 function attachments() {
@@ -82,6 +85,7 @@ function refreshOmissions(omission = $('omit').value) {
   $('omit').replaceChildren(...choices);
   $('omit').value = choices.some(({ value }) => value === omission) ? omission : '';
   $('omit-field').hidden = choices.length < 2;
+  $('experiment-starter').disabled = choices.length < 2;
 }
 
 function renderReferences() {
@@ -117,6 +121,7 @@ function changeReferences(references) {
   refreshOmissions();
   $('draft-json').value = jsonFormat(currentDraft());
   clearOutput();
+  invalidateExperiment();
   announce('Attachments changed. Compile again to update the output.');
 }
 
@@ -172,6 +177,21 @@ function download(name, value, type) {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
+function compileSettings(input, target) {
+  return {
+    quality: $('quality').value,
+    fitCanvas: target === 'api' && $('fit-canvas').checked,
+    compactEdit: input.mode === 'edit' && $('compact-edit').checked,
+  };
+}
+
+function compilationPayload(result, format) {
+  if (format === 'chatgpt') return result.prompt;
+  if (format === 'api') return result.request;
+  const paths = result.references.map(({ file }) => file);
+  return { prompt: result.prompt, ...(paths.length ? { referenced_image_paths: paths } : {}) };
+}
+
 function compileDraft() {
   clearOutput();
   if (jsonEdited) {
@@ -182,28 +202,73 @@ function compileDraft() {
     const format = $('target').value;
     const input = currentDraft();
     const result = compile(input, {
-      quality: $('quality').value,
+      ...compileSettings(input, format),
       withoutReference: $('omit').value || undefined,
-      fitCanvas: format === 'api' && $('fit-canvas').checked,
-      compactEdit: input.mode === 'edit' && $('compact-edit').checked,
     });
-    const paths = result.references.map(({ file }) => file);
-    const encoded = {
-      chatgpt: () => result.prompt,
-      codex: () => jsonFormat({ prompt: result.prompt, ...(paths.length ? { referenced_image_paths: paths } : {}) }),
-      api: () => jsonFormat(result.request),
-    };
-    $('compiled').value = encoded[format]();
+    const payload = compilationPayload(result, format);
+    $('compiled').value = format === 'chatgpt' ? payload : jsonFormat(payload);
     compiledFormat = format;
     $('copy').disabled = false;
     $('save-output').disabled = false;
-    $('attachment-panel').hidden = paths.length === 0;
+    $('attachment-panel').hidden = result.references.length === 0;
     $('attachments').replaceChildren(...result.references.map(({ role, file }) => item(role + ' · ' + file)));
     $('warnings').hidden = result.warnings.length === 0;
     $('warnings').replaceChildren(...result.warnings.map(({ path, message }) => item(path + ' · ' + message)));
-    announce('Compiled. ' + (paths.length ? 'Attach the listed images in order.' : 'No image attachments required.'));
+    announce('Compiled. ' + (result.references.length ? 'Attach the listed images in order.' : 'No image attachments required.'));
   } catch (error) {
     announce(error.message, true);
+  }
+}
+
+function experimentStatus(message, error = false) {
+  $('experiment-status').textContent = message;
+  $('experiment-status').toggleAttribute('data-error', error);
+}
+
+function invalidateExperiment() {
+  if (experiment) experimentStatus('Inputs changed. Compile again to update the experiment.');
+  experiment = undefined;
+  $('experiment-results').hidden = true;
+}
+
+function showVariant() {
+  const variant = experiment?.variants.find(({ id }) => id === $('experiment-variant').value);
+  if (!variant) return;
+  const { id, changes, product } = variant;
+  const { references, warnings } = product;
+  const deltas = [];
+  for (const [property, label] of [['added', 'Added'], ['removed', 'Omitted'], ['replaced', 'Replaced']]) {
+    if (changes[property].length) deltas.push(label + ' ' + changes[property].join(', '));
+  }
+  if (changes.order) deltas.push('Order changed from ' + changes.order.before.join(', ') + ' to ' + changes.order.after.join(', '));
+  if (changes.instructions) deltas.push('Edit instructions changed.');
+  const summary = id === experiment.baseline ? ['Baseline'] : deltas.length ? deltas : ['Same inputs as the baseline.'];
+  $('experiment-delta').replaceChildren(...summary.map(item));
+  const payload = compilationPayload(product, experiment.target);
+  $('experiment-output').value = experiment.target === 'chatgpt' ? payload : jsonFormat(payload);
+  $('experiment-attachment-panel').hidden = references.length === 0;
+  $('experiment-attachments').replaceChildren(...references.map(({ role, file }) => item(role + ' · ' + file)));
+  $('experiment-warnings').hidden = warnings.length === 0;
+  $('experiment-warnings').replaceChildren(...warnings.map(({ path, message }) => item(path + ' · ' + message)));
+}
+
+function compileMatrix() {
+  invalidateExperiment();
+  try {
+    if (jsonEdited) throw new Error('Apply the edited draft JSON before compiling the experiment.');
+    const input = currentDraft();
+    const target = $('target').value;
+    const matrix = JSON.parse($('experiment-json').value);
+    experiment = { target, ...compileExperiment(input, matrix, compileSettings(input, target)) };
+    $('experiment-variant').replaceChildren(...experiment.variants.map(({ id }) =>
+      new Option(id === experiment.baseline ? id + ' (baseline)' : id, id)));
+    $('experiment-variant').value = experiment.baseline;
+    showVariant();
+    $('experiment-results').hidden = false;
+    experimentStatus('Compiled ' + experiment.variants.length + ' variants.');
+  } catch (error) {
+    invalidateExperiment();
+    experimentStatus(error.message, true);
   }
 }
 
@@ -236,6 +301,7 @@ form.addEventListener('input', (event) => {
   if (event.target.name === 'mode') $('compact-edit-options').hidden = event.target.value !== 'edit';
   if (!jsonEdited) $('draft-json').value = jsonFormat(currentDraft());
   clearOutput();
+  invalidateExperiment();
   announce('Draft changed. Compile again to update the output.');
 });
 referenceList.addEventListener('input', ({ target }) => {
@@ -280,6 +346,7 @@ $('draft-json').addEventListener('input', () => {
   jsonEdited = true;
   setReferenceEditingState();
   clearOutput();
+  invalidateExperiment();
   announce('Apply the edited draft JSON to update the form.');
 });
 $('load-example').addEventListener('click', loadExample);
@@ -314,9 +381,14 @@ $('save-draft').addEventListener('click', () => {
 });
 $('target').addEventListener('change', () => {
   $('api-options').hidden = $('target').value !== 'api';
+  invalidateExperiment();
   compileDraft();
 });
-for (const id of ['quality', 'fit-canvas', 'omit', 'compact-edit']) $(id).addEventListener('change', compileDraft);
+for (const id of ['quality', 'fit-canvas', 'compact-edit']) $(id).addEventListener('change', () => {
+  invalidateExperiment();
+  compileDraft();
+});
+$('omit').addEventListener('change', compileDraft);
 $('copy').addEventListener('click', async () => {
   try {
     await navigator.clipboard.writeText($('compiled').value);
@@ -331,6 +403,59 @@ $('save-output').addEventListener('click', () => {
   const plain = compiledFormat === 'chatgpt';
   download(plain ? 'gpt-image-prompt.txt' : 'gpt-image-' + compiledFormat + '.json', $('compiled').value,
     plain ? 'text/plain' : 'application/json');
+});
+
+$('experiment-jump').addEventListener('click', () => {
+  const panel = $('experiment-panel');
+  panel.open = true;
+  panel.querySelector('summary').focus({ preventScroll: true });
+});
+$('experiment-starter').addEventListener('click', () => {
+  const optional = [...$('omit').options].map(({ value }) => value).filter(Boolean);
+  if (!optional.length) return;
+  const without = $('omit').value || optional[0];
+  $('experiment-json').value = jsonFormat({ baseline: 'all-inputs', variants: [
+    { id: 'all-inputs' },
+    { id: 'without-reference', without: [without] },
+  ] });
+  compileMatrix();
+});
+$('experiment-open').addEventListener('click', () => $('experiment-file').click());
+$('experiment-file').addEventListener('change', async ({ target }) => {
+  const file = target.files[0];
+  if (!file) return;
+  try {
+    $('experiment-json').value = await file.text();
+    compileMatrix();
+  } catch (error) {
+    invalidateExperiment();
+    experimentStatus('Could not open matrix. ' + error.message, true);
+  } finally {
+    target.value = '';
+  }
+});
+$('experiment-json').addEventListener('input', invalidateExperiment);
+$('experiment-compile').addEventListener('click', compileMatrix);
+$('experiment-variant').addEventListener('change', showVariant);
+$('experiment-copy').addEventListener('click', async () => {
+  if (!experiment) return;
+  const output = $('experiment-output');
+  try {
+    await navigator.clipboard.writeText(output.value);
+    experimentStatus('Variant copied.');
+  } catch {
+    output.focus();
+    output.select();
+    experimentStatus('Variant output selected. Use your browser’s copy shortcut.');
+  }
+});
+$('experiment-download').addEventListener('click', () => {
+  if (!experiment) return;
+  const { target, baseline } = experiment;
+  const variants = experiment.variants.map(({ id, changes, product }) => ({
+    id, changes, references: product.references, payload: compilationPayload(product, target),
+  }));
+  download('gpt-image-experiment.json', jsonFormat({ target, baseline, variants }), 'application/json');
 });
 
 useDraft(draft);
