@@ -1,0 +1,491 @@
+{
+  "reference": "ref-19",
+  "sourceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+  "anchor": "warden-muted-hair-uniform-hair.png",
+  "anchorSha256": "e946328aeb12f14dd33db8dd4ed0de65b88b15258c9d7741a2ed3bd0991a0dba",
+  "anchorFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1648
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.0607,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "target": "warden-muted-hair-uniform-hair.png",
+  "targetSha256": "e946328aeb12f14dd33db8dd4ed0de65b88b15258c9d7741a2ed3bd0991a0dba",
+  "sampling": "regions/warden-tapered-tunic-ink.json",
+  "anchorPaint": [
+    {
+      "label": "Chest seam and localized cloth light",
+      "metrics": {
+        "p50": {
+          "render": 0.3529,
+          "source": 0.4667
+        },
+        "p90": {
+          "render": 0.8078,
+          "source": 0.8706
+        },
+        "meanLuma": {
+          "render": 0.4323,
+          "source": 0.463
+        },
+        "brightShare": {
+          "render": 0.1923,
+          "source": 0.1726
+        },
+        "nearWhiteShare": {
+          "render": 0.0474,
+          "source": 0.0297
+        },
+        "meanSaturation": {
+          "render": 0.4822,
+          "source": 0.3867
+        },
+        "meanBlueMinusRed": {
+          "render": 0.0465,
+          "source": 0.0194
+        },
+        "strongEdgeShare": {
+          "render": 0.0193,
+          "source": 0.0177
+        },
+        "quietEdgeShare": {
+          "render": 0.9148,
+          "source": 0.9018
+        }
+      }
+    },
+    {
+      "label": "Raised sword-arm cuff contact",
+      "metrics": {
+        "p50": {
+          "render": 0.3882,
+          "source": 0.651
+        },
+        "p90": {
+          "render": 0.8549,
+          "source": 0.9569
+        },
+        "meanLuma": {
+          "render": 0.4725,
+          "source": 0.6385
+        },
+        "brightShare": {
+          "render": 0.1933,
+          "source": 0.4447
+        },
+        "nearWhiteShare": {
+          "render": 0.0138,
+          "source": 0.1174
+        },
+        "meanSaturation": {
+          "render": 0.4408,
+          "source": 0.2947
+        },
+        "meanBlueMinusRed": {
+          "render": -0.0101,
+          "source": -0.0108
+        },
+        "strongEdgeShare": {
+          "render": 0.0364,
+          "source": 0.0453
+        },
+        "quietEdgeShare": {
+          "render": 0.8332,
+          "source": 0.8398
+        }
+      }
+    }
+  ],
+  "targetPaint": [
+    {
+      "label": "Chest seam and localized cloth light",
+      "metrics": {
+        "p50": {
+          "render": 0.3529,
+          "source": 0.4667
+        },
+        "p90": {
+          "render": 0.8078,
+          "source": 0.8706
+        },
+        "meanLuma": {
+          "render": 0.4323,
+          "source": 0.463
+        },
+        "brightShare": {
+          "render": 0.1923,
+          "source": 0.1726
+        },
+        "nearWhiteShare": {
+          "render": 0.0474,
+          "source": 0.0297
+        },
+        "meanSaturation": {
+          "render": 0.4822,
+          "source": 0.3867
+        },
+        "meanBlueMinusRed": {
+          "render": 0.0465,
+          "source": 0.0194
+        },
+        "strongEdgeShare": {
+          "render": 0.0193,
+          "source": 0.0177
+        },
+        "quietEdgeShare": {
+          "render": 0.9148,
+          "source": 0.9018
+        }
+      }
+    },
+    {
+      "label": "Raised sword-arm cuff contact",
+      "metrics": {
+        "p50": {
+          "render": 0.3882,
+          "source": 0.651
+        },
+        "p90": {
+          "render": 0.8549,
+          "source": 0.9569
+        },
+        "meanLuma": {
+          "render": 0.4725,
+          "source": 0.6385
+        },
+        "brightShare": {
+          "render": 0.1933,
+          "source": 0.4447
+        },
+        "nearWhiteShare": {
+          "render": 0.0138,
+          "source": 0.1174
+        },
+        "meanSaturation": {
+          "render": 0.4408,
+          "source": 0.2947
+        },
+        "meanBlueMinusRed": {
+          "render": -0.0101,
+          "source": -0.0108
+        },
+        "strongEdgeShare": {
+          "render": 0.0364,
+          "source": 0.0453
+        },
+        "quietEdgeShare": {
+          "render": 0.8332,
+          "source": 0.8398
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "warden-tapered-tunic-ink-ink.png",
+      "condition": "ink",
+      "sha256": "52737df6a0e3882eb670c0967b5d8983efa863246b66462838266a95bb01ab76",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0606,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Chest seam and localized cloth light",
+          "metrics": {
+            "p50": {
+              "render": 0.3765,
+              "source": 0.4667
+            },
+            "p90": {
+              "render": 0.8118,
+              "source": 0.8706
+            },
+            "meanLuma": {
+              "render": 0.4458,
+              "source": 0.463
+            },
+            "brightShare": {
+              "render": 0.1939,
+              "source": 0.1726
+            },
+            "nearWhiteShare": {
+              "render": 0.0478,
+              "source": 0.0297
+            },
+            "meanSaturation": {
+              "render": 0.4666,
+              "source": 0.3867
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0468,
+              "source": 0.0194
+            },
+            "strongEdgeShare": {
+              "render": 0.0196,
+              "source": 0.0177
+            },
+            "quietEdgeShare": {
+              "render": 0.9098,
+              "source": 0.9018
+            }
+          }
+        },
+        {
+          "label": "Raised sword-arm cuff contact",
+          "metrics": {
+            "p50": {
+              "render": 0.4078,
+              "source": 0.651
+            },
+            "p90": {
+              "render": 0.8588,
+              "source": 0.9569
+            },
+            "meanLuma": {
+              "render": 0.4837,
+              "source": 0.6385
+            },
+            "brightShare": {
+              "render": 0.1979,
+              "source": 0.4447
+            },
+            "nearWhiteShare": {
+              "render": 0.0173,
+              "source": 0.1174
+            },
+            "meanSaturation": {
+              "render": 0.432,
+              "source": 0.2947
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0003,
+              "source": -0.0108
+            },
+            "strongEdgeShare": {
+              "render": 0.0354,
+              "source": 0.0453
+            },
+            "quietEdgeShare": {
+              "render": 0.831,
+              "source": 0.8398
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.38,
+          0.365,
+          0.459,
+          0.203
+        ],
+        [
+          0.065,
+          0.229,
+          0.341,
+          0.145
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 34262,
+          "meanChannelDelta": 0.0238,
+          "changedShare": 0.0656
+        },
+        "protected": {
+          "pixels": 202538,
+          "meanChannelDelta": 0.0142,
+          "changedShare": 0.0171
+        }
+      }
+    },
+    {
+      "candidate": "warden-tapered-tunic-ink-ink-and-cloth.png",
+      "condition": "ink-and-cloth",
+      "sha256": "012e98dbd85fa47ec9b7fe0c4d85bcbecc4546077cd6381b55062d57dbbc00f1",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0606,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Chest seam and localized cloth light",
+          "metrics": {
+            "p50": {
+              "render": 0.3882,
+              "source": 0.4667
+            },
+            "p90": {
+              "render": 0.8078,
+              "source": 0.8706
+            },
+            "meanLuma": {
+              "render": 0.4497,
+              "source": 0.463
+            },
+            "brightShare": {
+              "render": 0.1915,
+              "source": 0.1726
+            },
+            "nearWhiteShare": {
+              "render": 0.0477,
+              "source": 0.0297
+            },
+            "meanSaturation": {
+              "render": 0.453,
+              "source": 0.3867
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0246,
+              "source": 0.0194
+            },
+            "strongEdgeShare": {
+              "render": 0.0192,
+              "source": 0.0177
+            },
+            "quietEdgeShare": {
+              "render": 0.9095,
+              "source": 0.9018
+            }
+          }
+        },
+        {
+          "label": "Raised sword-arm cuff contact",
+          "metrics": {
+            "p50": {
+              "render": 0.3961,
+              "source": 0.651
+            },
+            "p90": {
+              "render": 0.851,
+              "source": 0.9569
+            },
+            "meanLuma": {
+              "render": 0.4727,
+              "source": 0.6385
+            },
+            "brightShare": {
+              "render": 0.191,
+              "source": 0.4447
+            },
+            "nearWhiteShare": {
+              "render": 0.0166,
+              "source": 0.1174
+            },
+            "meanSaturation": {
+              "render": 0.4415,
+              "source": 0.2947
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0136,
+              "source": -0.0108
+            },
+            "strongEdgeShare": {
+              "render": 0.0352,
+              "source": 0.0453
+            },
+            "quietEdgeShare": {
+              "render": 0.837,
+              "source": 0.8398
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.38,
+          0.365,
+          0.459,
+          0.203
+        ],
+        [
+          0.065,
+          0.229,
+          0.341,
+          0.145
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 34262,
+          "meanChannelDelta": 0.0366,
+          "changedShare": 0.1522
+        },
+        "protected": {
+          "pixels": 202538,
+          "meanChannelDelta": 0.0144,
+          "changedShare": 0.0266
+        }
+      }
+    }
+  ]
+}

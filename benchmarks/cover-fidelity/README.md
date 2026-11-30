@@ -1133,6 +1133,12 @@ Both edits asked for two cool reflections separated by deep navy. One attached a
 
 The map edit changed 4.01% of sampled pixels outside the tunic window, compared with 2.80% for words alone. Both stayed within 0.13% of the source aspect ratio. The ten-cover shortlist averages 81.4, with zero at 100. The ledger holds 810 renders and 1,573 blind rechecks. [Frame, paint and drift measurements](warden-shaped-tunic-reflections-measurements.json)
 
+## Testing tapered seam ink on Steel Warden's tunic
+
+Both edits used the same two reference crops and asked for short tapered ink at the chest and cuff. The second also softened directional grain inside the chest lights. The ink-only edit scored 82, 79 and 77 for style. The combined edit scored 76, 77 and 73. The selected cover scored 83, 79 and 77 in the same groups. Each contender cleared the finish and cover-type thresholds in all three reviews. Reviewers saw clearer garment turns with ink alone. Softening the grain removed too much of the broken paint, and both variants still had cooler or dimmer cloth lights than the source. [Exact prompts and crop recipe](warden-tapered-tunic-ink-experiments.json) · [Blind comparisons](warden-tapered-tunic-ink-paired.json)
+
+Both renders stayed within 0.13% of the source aspect ratio. The ink-only edit changed 1.71% of sampled pixels outside the planned windows, compared with 2.66% for the combined edit. The ten-cover shortlist averages 81.4, with zero at 100. The ledger holds 812 renders and 1,580 blind rechecks. [Frame, paint and drift measurements](warden-tapered-tunic-ink-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

@@ -1,0 +1,44 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Place restrained, tapered drawing marks at the existing turns in the dark-blue tunic.",
+  "focal": "Eyes and blade first, with short garment marks restoring the use of ink in the lower shape.",
+  "decisions": {
+    "moment": "Hold the existing torso twist and reaching action.",
+    "values": "Deep slate-navy shadow with two separate muted steel-blue reflection shapes.",
+    "light": "One pale reflection immediately inside the red trim and a smaller slate half-tone on the opposite plane, both blended into blue-black only along their lower edges.",
+    "space": "Keep the two sides of the existing tunic divided by its red trim.",
+    "color": "Slate navy, gray-periwinkle, a warm gray reflection and restrained violet-blue shadow.",
+    "material": "Firm tapered fabric ink used selectively over soft slate-blue paint.",
+    "finish": "Preserve the entire cover, original drawing and exact trim."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/warden-muted-hair-uniform-hair.png",
+      "use": "Edit this original generated cover. Use its exact shapes and full layout."
+    },
+    {
+      "id": "ink",
+      "role": "finish",
+      "file": "../reference-inputs/warden-tapered-tunic-ink-board.png",
+      "use": "Use the drawing crops for variable ink weight and how each small dark seam fades into the painted blue cloth. Keep the reference shapes and decorations out of the output."
+    }
+  ],
+  "change": [
+    "On the existing dark tunic fabric, add one short curved black-indigo seam mark on the viewer-right chest between the red diagonal piping and the outer contour. Let the mark angle down and slightly right from the light area and taper quickly into blue-gray. Add one shorter tapered fold under the opposite collar and two sparse ink touches where the raised sword arm sleeve meets its red cuff. Limit the stronger ink to those actual cloth turns. Keep all exact garment, trim, cuff and button shapes. Do not add seams across the red piping or marks on the face."
+  ],
+  "preserve": [
+    "Keep the entire 477:824 cover, original adult character and eyes, facial contour, exact hair silhouette, both gloves, sword, armor, gold joints, all red piping, metal ink weights, existing paper gaps and all lettering and numbers. Edit only the named tunic surfaces. Return a single complete cover."
+  ],
+  "exclude": [
+    "new garment pieces",
+    "deep black continuous outline around the chest",
+    "new lettering",
+    "cover border"
+  ]
+}

@@ -1,0 +1,535 @@
+{
+  "anchor": "warden-muted-hair-uniform-hair.png",
+  "references": [
+    "ref-19"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, a",
+    "independent blind visual reviewer, b",
+    "independent blind visual reviewer, c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "warden-tapered-tunic-ink-ink-and-cloth.png",
+      "reviewed": 3,
+      "wins": 0,
+      "ties": 0,
+      "losses": 3,
+      "style": {
+        "minimum": 73,
+        "median": 76,
+        "maximum": 77
+      },
+      "pairedStyleDifference": {
+        "minimum": -7,
+        "median": -4,
+        "maximum": -2
+      },
+      "quality": {
+        "minimum": 90,
+        "median": 91,
+        "maximum": 92
+      },
+      "type": {
+        "minimum": 96,
+        "median": 96,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, a",
+          "anchorStyle": 83,
+          "style": 76,
+          "quality": 91,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, b",
+          "anchorStyle": 79,
+          "style": 77,
+          "quality": 90,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, c",
+          "anchorStyle": 77,
+          "style": 73,
+          "quality": 92,
+          "type": 96
+        }
+      ]
+    },
+    {
+      "candidate": "warden-tapered-tunic-ink-ink.png",
+      "reviewed": 3,
+      "wins": 0,
+      "ties": 2,
+      "losses": 1,
+      "style": {
+        "minimum": 77,
+        "median": 79,
+        "maximum": 82
+      },
+      "pairedStyleDifference": {
+        "minimum": -1,
+        "median": 0,
+        "maximum": 0
+      },
+      "quality": {
+        "minimum": 92,
+        "median": 92,
+        "maximum": 94
+      },
+      "type": {
+        "minimum": 96,
+        "median": 96,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, a",
+          "anchorStyle": 83,
+          "style": 82,
+          "quality": 92,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, b",
+          "anchorStyle": 79,
+          "style": 79,
+          "quality": 92,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, c",
+          "anchorStyle": 77,
+          "style": 77,
+          "quality": 94,
+          "type": 96
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "a": [
+      {
+        "candidate": "warden-tapered-tunic-ink-ink-and-cloth.png",
+        "sha256": "012e98dbd85fa47ec9b7fe0c4d85bcbecc4546077cd6381b55062d57dbbc00f1",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden tapered tunic ink, ink-and-cloth",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The sword sweep and rear arm establish the reference's depth, while the lower-right white wedge opens more space."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The tunic uses a soft, even violet gradient where the reference breaks from cream light into navy and cyan shadow."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The lash contours are crisp and fine, while the reference uses heavier, more variable ink around the eyes and folds."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "The smooth chest and sleeve gradients read as molded surfaces beside the reference's broken paint and sparse crease marks."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif title, stacked credits, and red volume badge fit the reference, while the footer imprint is smaller."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the chest and sleeve gradients with broad, uneven paint shapes that follow the folds."
+      },
+      {
+        "candidate": "warden-tapered-tunic-ink-ink.png",
+        "sha256": "52737df6a0e3882eb670c0967b5d8983efa863246b66462838266a95bb01ab76",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden tapered tunic ink, ink",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The sword crosses the figure at the reference's angle, with a wider pocket of white below its tip."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The deeper sleeve shadows give the arm more volume, while the chest light remains cooler and darker than the reference."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The sleeve and underarm creases approach the reference's ink treatment, while the eyelashes remain finer and more ornate."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Directional strokes suggest cloth, while the reflective brass button is more elaborate than the reference's flat gold discs."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The masthead overlaps the hair and the credit stack sits above the red badge, with a smaller footer imprint."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Raise the upper chest highlight to a pale warm tone and break its lower edge with a dark navy fold shadow."
+      },
+      {
+        "candidate": "warden-muted-hair-uniform-hair.png",
+        "sha256": "e946328aeb12f14dd33db8dd4ed0de65b88b15258c9d7741a2ed3bd0991a0dba",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden muted palette, hair",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The large sword sweep and overlapping foreground armor match the hierarchy, though the lower-right white wedge is wider."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Broken violet highlights and deep navy sleeve shadows come closer to the reference's value breaks, though the chest lacks its warm peak."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The pale chest crease and fine facial contours have less ink weight than the reference's dark seams and eye outlines."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Broad, broken brush strokes follow the sleeve and chest forms, while the buttons retain glossier metallic reflections."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The large serif wordmark and Japanese credit placement read as a volume cover, while the footer imprint is smaller."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Redraw the chest crease as a short, tapering dark ink stroke with a lighter broken tail."
+      }
+    ],
+    "b": [
+      {
+        "candidate": "warden-tapered-tunic-ink-ink-and-cloth.png",
+        "sha256": "012e98dbd85fa47ec9b7fe0c4d85bcbecc4546077cd6381b55062d57dbbc00f1",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden tapered tunic ink, ink-and-cloth",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The cropped masthead, forward sword arc, and open right margin match the reference’s hierarchy. The lower silhouette has fewer breaks."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The pale chest highlight comes close, while the hair highlights stay peach and the sleeve stays violet."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The narrowed eyes and foreshortened arm read clearly. The cheek and eyelids have finer, cleaner outlines than the reference."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The tunic is smoothly blended across broad areas, and the gold button has a glossy rim and several small reflections."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized serif masthead and circled volume number read at a glance. The creator credits occupy a tighter, lower stack."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the tunic’s broad blended highlight into a pale angular plane, a deep navy shadow, and a narrow blue reflected edge."
+      },
+      {
+        "candidate": "warden-tapered-tunic-ink-ink.png",
+        "sha256": "52737df6a0e3882eb670c0967b5d8983efa863246b66462838266a95bb01ab76",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden tapered tunic ink, ink",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The sword strongly separates the torso from the lower costume. The large shield panel simplifies the layered silhouette beneath it."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The tunic stays purple through both its light and shadow, while the reference moves from pale cream-gray into navy and cool blue."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The added sleeve and underarm creases give the ink more direction. The face still has finer lashes and a smoother cheek contour."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Fine diagonal marks give the tunic a cloth grain. The reference uses broader paint shapes and flatter gold buttons."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The black serif title and black-and-red subtitle fit the reference hierarchy. The credits and roundel sit farther down the cover."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Rebalance the tunic lighting with a brighter cream-gray chest plane and a distinct cool-blue reflected edge beneath the navy shadow."
+      },
+      {
+        "candidate": "warden-muted-hair-uniform-hair.png",
+        "sha256": "e946328aeb12f14dd33db8dd4ed0de65b88b15258c9d7741a2ed3bd0991a0dba",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden muted palette, hair",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The masthead and diagonal blade frame the face effectively. The broad lower panel leaves fewer small silhouette breaks than the reference."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The chest and sleeve highlights remain muted violet, while the reference gives both surfaces brighter neutral light and cooler blue shadows."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The eyes and foreshortened arm remain clear. The chest crease softens into paint where the reference uses a thin, broken ink line."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Broad brush shapes give the tunic more of the reference’s painted character. The long diagonal strokes across the chest are more conspicuous."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The compact credits, red volume roundel, and small bottom imprint read as manga cover lettering. The credit block falls lower than the reference."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the mid-violet chest streaks with one brighter, irregular cream-gray light shape that turns into deep navy and a narrow cyan-blue reflected edge."
+      }
+    ],
+    "c": [
+      {
+        "candidate": "warden-tapered-tunic-ink-ink-and-cloth.png",
+        "sha256": "012e98dbd85fa47ec9b7fe0c4d85bcbecc4546077cd6381b55062d57dbbc00f1",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden tapered tunic ink, ink-and-cloth",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The face and diagonal sword anchor the cover, with more open space beside the lower armor."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The navy, pink, and gold palette is close, with weaker cream highlights on the uniform and hair."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The narrow eyes and clean outer contours read sharply, while the sleeve has few internal ink marks."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The tunic uses smooth gradients and the gold fittings have bright, glassy reflections."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized cropped serif title, Japanese credits, and round volume badge establish the same hierarchy, with the credits slightly lower."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the broad tunic gradients into irregular painted planes, with a cream-lit upper edge and a cool blue reflected edge."
+      },
+      {
+        "candidate": "warden-tapered-tunic-ink-ink.png",
+        "sha256": "52737df6a0e3882eb670c0967b5d8983efa863246b66462838266a95bb01ab76",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden tapered tunic ink, ink",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The sword crosses the torso at a similar angle, and the lower-right silhouette leaves a wider white wedge."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The folds add dark navy accents, while the chest and sleeve highlights remain cooler and dimmer."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Tapered sleeve and side creases add ink definition, and the eyes are narrower with heavier upper lashes."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The cloth has visible brush grain and layered folds, while the buttons retain highly polished specular rings."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The large serif title and stacked credits match the hierarchy, with a lower and more compact badge."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Raise the sleeve rim and chest sheen to pale cream and add a narrow cool-blue reflected band beneath the chest."
+      },
+      {
+        "candidate": "warden-muted-hair-uniform-hair.png",
+        "sha256": "e946328aeb12f14dd33db8dd4ed0de65b88b15258c9d7741a2ed3bd0991a0dba",
+        "origin": "generated-retouch",
+        "variant": "Steel Warden muted palette, hair",
+        "references": [
+          "ref-19"
+        ],
+        "reviewer": "independent blind visual reviewer, c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The pink-haired face and sweeping sword dominate, with a broader continuous armor panel at lower right."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Broad violet light bands break up the navy, while the reference uses more luminous warm highlights."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The lash line is slick and heavy, and the painted chest planes obscure a seam that reads clearly in the reference."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The angular shoulder and chest brushwork approaches the reference's patchy paint, with long parallel strokes across the chest."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The cropped serif title, small Japanese header, and round badge read as volume typography, with more regular credit spacing."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Restore the broken, tapered ink seam across the chest highlight and carry a few short ink creases into the sleeve folds."
+      }
+    ]
+  }
+}
