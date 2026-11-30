@@ -38934,6 +38934,52 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Add a cyan reflected-light strip and a broken white highlight along the lower plate edge to give the armor a more articulated paint surface."
+    },
+    {
+      "candidate": "epee-archived-crown-left-lock.png",
+      "sha256": "541882f83e2ca4ff5cfd7038d387cfabb9e0ce1dea60f597b2e6e429b8f79f30",
+      "origin": "generated-retouch",
+      "variant": "Épée lighter-crown archive, tightened left lock and blue underside",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, epee-archived-crown-left-lock a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 19,
+          "evidence": "The arm, upright blade, and single tapered foreground lock preserve the source's main silhouette and open white areas."
+        },
+        "values": {
+          "score": 18,
+          "evidence": "Deep indigo shadows, a mauve chest highlight, and cobalt behind the figure give a similar value structure. The bangs are paler overall."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "Fine strands and selectively dark contours read close to the source. The face outline stays more even through the cheek and jaw."
+        },
+        "material": {
+          "score": 18,
+          "evidence": "Broken paint shapes on the hair and jacket give the folds similar weight. The brightest crown marks join into wider patches."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "Title overlap, stacked credits, and the magenta volume circle read in the same order. The credit column remains more compact."
+        }
+      },
+      "quality": {
+        "score": 97,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 99,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Break the broad pale highlight across the bangs into separated pink and warm-yellow patches, with violet gaps at the strand boundaries."
     }
   ],
   "crossChecks": [
@@ -60033,6 +60079,127 @@
         "type": 96
       },
       "note": "Widen the gold rim into a reflective bracket with a bright yellow highlight and an inked join."
+    },
+    {
+      "candidate": "epee-source-sibling-paint-language-same.png",
+      "reference": "ref-03",
+      "group": "epee-archived-crown-left-lock-a",
+      "scores": {
+        "style": 82,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Break the broad chest and sleeve shading into short, angular plum-to-indigo transitions, and carry the same shadow through the red piping."
+    },
+    {
+      "candidate": "epee-plane-cross-cover.png",
+      "reference": "ref-03",
+      "group": "epee-archived-crown-left-lock-a",
+      "scores": {
+        "style": 81,
+        "quality": 95,
+        "type": 99
+      },
+      "note": "Narrow the foreground lock into a single descending taper and close the white opening inside the curl."
+    },
+    {
+      "candidate": "epee-eye-steel.png",
+      "reference": "ref-03",
+      "group": "epee-archived-crown-left-lock-a",
+      "scores": {
+        "style": 84,
+        "quality": 97,
+        "type": 99
+      },
+      "note": "Slim the front curl from mid-chest down, letting it taper across the knee and reveal more jacket and belt."
+    },
+    {
+      "candidate": "epee-source-sibling-paint-language-same.png",
+      "reference": "ref-03",
+      "group": "epee-archived-crown-left-lock-b",
+      "scores": {
+        "style": 80,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Replace the continuous mauve chest gradient with a smaller broken light shape and a deeper indigo shadow beneath it."
+    },
+    {
+      "candidate": "epee-archived-crown-left-lock.png",
+      "reference": "ref-03",
+      "group": "epee-archived-crown-left-lock-b",
+      "scores": {
+        "style": 86,
+        "quality": 94,
+        "type": 96
+      },
+      "note": "Darken the upper crown to blue-violet and confine warm yellow flecks to the lower edge of the main pink reflection."
+    },
+    {
+      "candidate": "epee-eye-steel.png",
+      "reference": "ref-03",
+      "group": "epee-archived-crown-left-lock-b",
+      "scores": {
+        "style": 82,
+        "quality": 94,
+        "type": 96
+      },
+      "note": "Close the white opening in the foreground hair and narrow it into a diagonal lock that tapers toward the knee."
+    },
+    {
+      "candidate": "epee-plane-cross-cover.png",
+      "reference": "ref-03",
+      "group": "epee-archived-crown-left-lock-b",
+      "scores": {
+        "style": 80,
+        "quality": 93,
+        "type": 96
+      },
+      "note": "Break the yellow fringe band into staggered patches, with pale pink above it and small violet interruptions between patches."
+    },
+    {
+      "candidate": "epee-plane-cross-cover.png",
+      "reference": "ref-03",
+      "group": "epee-archived-crown-left-lock-c",
+      "scores": {
+        "style": 83,
+        "quality": 96,
+        "type": 99
+      },
+      "note": "Taper the front hair into a narrower diagonal lock so the large white opening at the waist closes."
+    },
+    {
+      "candidate": "epee-source-sibling-paint-language-same.png",
+      "reference": "ref-03",
+      "group": "epee-archived-crown-left-lock-c",
+      "scores": {
+        "style": 87,
+        "quality": 95,
+        "type": 99
+      },
+      "note": "Deepen the indigo shadow across the lower chest and carry it into the red piping where the fabric turns away from the light."
+    },
+    {
+      "candidate": "epee-archived-crown-left-lock.png",
+      "reference": "ref-03",
+      "group": "epee-archived-crown-left-lock-c",
+      "scores": {
+        "style": 91,
+        "quality": 97,
+        "type": 99
+      },
+      "note": "Break the broad crown highlight with several short indigo and ochre interruptions at individual strand boundaries."
+    },
+    {
+      "candidate": "epee-eye-steel.png",
+      "reference": "ref-03",
+      "group": "epee-archived-crown-left-lock-c",
+      "scores": {
+        "style": 88,
+        "quality": 97,
+        "type": 99
+      },
+      "note": "Divide the wide blue underside of the waist curl into two tapered strands with separate shadow edges."
     }
   ]
 }

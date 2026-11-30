@@ -1,0 +1,567 @@
+{
+  "reference": "ref-03",
+  "sourceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+  "candidate": "epee-archived-crown-left-lock.png",
+  "sha256": "541882f83e2ca4ff5cfd7038d387cfabb9e0ce1dea60f597b2e6e429b8f79f30",
+  "anchor": "epee-source-sibling-paint-language-same.png",
+  "target": "epee-eye-steel.png",
+  "archive": "epee-plane-cross-cover.png",
+  "priorDigests": {
+    "epee-source-sibling-paint-language-same.png": "2e14a45367fdd0e50460ffed8845bed63b1c8d9ab3570f603a3c8f121253dad7",
+    "epee-eye-steel.png": "efef0b3be584d70fb0c73e005aab37231a5b1bfaf928664622d1804b1f8c1ea9",
+    "epee-plane-cross-cover.png": "5160d7ea6e631dfabac01d4f68806eae68ada8054843006387609f25619bec40"
+  },
+  "frames": {
+    "epee-source-sibling-paint-language-same.png": {
+      "design": {
+        "width": 1060,
+        "height": 1830
+      },
+      "actual": {
+        "width": 954,
+        "height": 1648
+      },
+      "exactPixels": false,
+      "aspectChangePercent": -0.0607,
+      "tolerancePercent": 2,
+      "withinTolerance": true
+    },
+    "epee-eye-steel.png": {
+      "design": {
+        "width": 1060,
+        "height": 1830
+      },
+      "actual": {
+        "width": 954,
+        "height": 1649
+      },
+      "exactPixels": false,
+      "aspectChangePercent": -0.1213,
+      "tolerancePercent": 2,
+      "withinTolerance": true
+    },
+    "epee-plane-cross-cover.png": {
+      "design": {
+        "width": 1060,
+        "height": 1830
+      },
+      "actual": {
+        "width": 954,
+        "height": 1649
+      },
+      "exactPixels": false,
+      "aspectChangePercent": -0.1213,
+      "tolerancePercent": 2,
+      "withinTolerance": true
+    },
+    "epee-archived-crown-left-lock.png": {
+      "design": {
+        "width": 1060,
+        "height": 1830
+      },
+      "actual": {
+        "width": 954,
+        "height": 1649
+      },
+      "exactPixels": false,
+      "aspectChangePercent": -0.1213,
+      "tolerancePercent": 2,
+      "withinTolerance": true
+    }
+  },
+  "targetFrame": {
+    "design": {
+      "width": 954,
+      "height": 1649
+    },
+    "actual": {
+      "width": 954,
+      "height": 1649
+    },
+    "exactPixels": true,
+    "aspectChangePercent": 0,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "edgeBands": [],
+  "sampling": "regions/epee-archived-crown-left-lock.json",
+  "paint": {
+    "epee-source-sibling-paint-language-same.png": [
+      {
+        "label": "Left lock, chain and sleeve overlap",
+        "metrics": {
+          "p50": {
+            "render": 0.2627,
+            "source": 0.3294
+          },
+          "p90": {
+            "render": 0.8667,
+            "source": 0.8784
+          },
+          "meanLuma": {
+            "render": 0.3862,
+            "source": 0.3795
+          },
+          "brightShare": {
+            "render": 0.1781,
+            "source": 0.1901
+          },
+          "nearWhiteShare": {
+            "render": 0.0515,
+            "source": 0.0455
+          },
+          "meanSaturation": {
+            "render": 0.5241,
+            "source": 0.5643
+          },
+          "meanBlueMinusRed": {
+            "render": 0.0579,
+            "source": 0.0976
+          },
+          "strongEdgeShare": {
+            "render": 0.0889,
+            "source": 0.0628
+          }
+        }
+      },
+      {
+        "label": "Lower left lock crosses the knee",
+        "metrics": {
+          "p50": {
+            "render": 0.2431,
+            "source": 0.2706
+          },
+          "p90": {
+            "render": 0.8314,
+            "source": 0.7725
+          },
+          "meanLuma": {
+            "render": 0.3404,
+            "source": 0.3088
+          },
+          "brightShare": {
+            "render": 0.1177,
+            "source": 0.1113
+          },
+          "nearWhiteShare": {
+            "render": 0.0417,
+            "source": 0.0051
+          },
+          "meanSaturation": {
+            "render": 0.5592,
+            "source": 0.6357
+          },
+          "meanBlueMinusRed": {
+            "render": 0.084,
+            "source": 0.1295
+          },
+          "strongEdgeShare": {
+            "render": 0.0502,
+            "source": 0.025
+          }
+        }
+      },
+      {
+        "label": "Short reflected paint in the fringe",
+        "metrics": {
+          "p50": {
+            "render": 0.5176,
+            "source": 0.5255
+          },
+          "p90": {
+            "render": 0.8471,
+            "source": 0.902
+          },
+          "meanLuma": {
+            "render": 0.5146,
+            "source": 0.5572
+          },
+          "brightShare": {
+            "render": 0.1835,
+            "source": 0.2592
+          },
+          "nearWhiteShare": {
+            "render": 0.0367,
+            "source": 0.0387
+          },
+          "meanSaturation": {
+            "render": 0.4278,
+            "source": 0.3586
+          },
+          "meanBlueMinusRed": {
+            "render": 0.0181,
+            "source": 0.0172
+          },
+          "strongEdgeShare": {
+            "render": 0.0328,
+            "source": 0.0056
+          }
+        }
+      }
+    ],
+    "epee-eye-steel.png": [
+      {
+        "label": "Left lock, chain and sleeve overlap",
+        "metrics": {
+          "p50": {
+            "render": 0.3294,
+            "source": 0.3294
+          },
+          "p90": {
+            "render": 0.8706,
+            "source": 0.8784
+          },
+          "meanLuma": {
+            "render": 0.3907,
+            "source": 0.3795
+          },
+          "brightShare": {
+            "render": 0.1731,
+            "source": 0.1901
+          },
+          "nearWhiteShare": {
+            "render": 0.0498,
+            "source": 0.0455
+          },
+          "meanSaturation": {
+            "render": 0.5698,
+            "source": 0.5643
+          },
+          "meanBlueMinusRed": {
+            "render": 0.1139,
+            "source": 0.0976
+          },
+          "strongEdgeShare": {
+            "render": 0.082,
+            "source": 0.0628
+          }
+        }
+      },
+      {
+        "label": "Lower left lock crosses the knee",
+        "metrics": {
+          "p50": {
+            "render": 0.2667,
+            "source": 0.2706
+          },
+          "p90": {
+            "render": 0.7686,
+            "source": 0.7725
+          },
+          "meanLuma": {
+            "render": 0.3298,
+            "source": 0.3088
+          },
+          "brightShare": {
+            "render": 0.1057,
+            "source": 0.1113
+          },
+          "nearWhiteShare": {
+            "render": 0.0428,
+            "source": 0.0051
+          },
+          "meanSaturation": {
+            "render": 0.6312,
+            "source": 0.6357
+          },
+          "meanBlueMinusRed": {
+            "render": 0.133,
+            "source": 0.1295
+          },
+          "strongEdgeShare": {
+            "render": 0.0393,
+            "source": 0.025
+          }
+        }
+      },
+      {
+        "label": "Short reflected paint in the fringe",
+        "metrics": {
+          "p50": {
+            "render": 0.6627,
+            "source": 0.5255
+          },
+          "p90": {
+            "render": 0.9294,
+            "source": 0.902
+          },
+          "meanLuma": {
+            "render": 0.6644,
+            "source": 0.5572
+          },
+          "brightShare": {
+            "render": 0.3043,
+            "source": 0.2592
+          },
+          "nearWhiteShare": {
+            "render": 0.0585,
+            "source": 0.0387
+          },
+          "meanSaturation": {
+            "render": 0.2908,
+            "source": 0.3586
+          },
+          "meanBlueMinusRed": {
+            "render": -0.0089,
+            "source": 0.0172
+          },
+          "strongEdgeShare": {
+            "render": 0.0443,
+            "source": 0.0056
+          }
+        }
+      }
+    ],
+    "epee-plane-cross-cover.png": [
+      {
+        "label": "Left lock, chain and sleeve overlap",
+        "metrics": {
+          "p50": {
+            "render": 0.3255,
+            "source": 0.3294
+          },
+          "p90": {
+            "render": 0.8706,
+            "source": 0.8784
+          },
+          "meanLuma": {
+            "render": 0.3926,
+            "source": 0.3795
+          },
+          "brightShare": {
+            "render": 0.1698,
+            "source": 0.1901
+          },
+          "nearWhiteShare": {
+            "render": 0.049,
+            "source": 0.0455
+          },
+          "meanSaturation": {
+            "render": 0.5677,
+            "source": 0.5643
+          },
+          "meanBlueMinusRed": {
+            "render": 0.1116,
+            "source": 0.0976
+          },
+          "strongEdgeShare": {
+            "render": 0.0879,
+            "source": 0.0628
+          }
+        }
+      },
+      {
+        "label": "Lower left lock crosses the knee",
+        "metrics": {
+          "p50": {
+            "render": 0.2549,
+            "source": 0.2706
+          },
+          "p90": {
+            "render": 0.7686,
+            "source": 0.7725
+          },
+          "meanLuma": {
+            "render": 0.3289,
+            "source": 0.3088
+          },
+          "brightShare": {
+            "render": 0.1047,
+            "source": 0.1113
+          },
+          "nearWhiteShare": {
+            "render": 0.0424,
+            "source": 0.0051
+          },
+          "meanSaturation": {
+            "render": 0.63,
+            "source": 0.6357
+          },
+          "meanBlueMinusRed": {
+            "render": 0.1291,
+            "source": 0.1295
+          },
+          "strongEdgeShare": {
+            "render": 0.0444,
+            "source": 0.025
+          }
+        }
+      },
+      {
+        "label": "Short reflected paint in the fringe",
+        "metrics": {
+          "p50": {
+            "render": 0.549,
+            "source": 0.5255
+          },
+          "p90": {
+            "render": 0.8706,
+            "source": 0.902
+          },
+          "meanLuma": {
+            "render": 0.5346,
+            "source": 0.5572
+          },
+          "brightShare": {
+            "render": 0.172,
+            "source": 0.2592
+          },
+          "nearWhiteShare": {
+            "render": 0.0309,
+            "source": 0.0387
+          },
+          "meanSaturation": {
+            "render": 0.4137,
+            "source": 0.3586
+          },
+          "meanBlueMinusRed": {
+            "render": 0.0542,
+            "source": 0.0172
+          },
+          "strongEdgeShare": {
+            "render": 0.0479,
+            "source": 0.0056
+          }
+        }
+      }
+    ],
+    "epee-archived-crown-left-lock.png": [
+      {
+        "label": "Left lock, chain and sleeve overlap",
+        "metrics": {
+          "p50": {
+            "render": 0.2431,
+            "source": 0.3294
+          },
+          "p90": {
+            "render": 0.8353,
+            "source": 0.8784
+          },
+          "meanLuma": {
+            "render": 0.3433,
+            "source": 0.3795
+          },
+          "brightShare": {
+            "render": 0.1287,
+            "source": 0.1901
+          },
+          "nearWhiteShare": {
+            "render": 0.0335,
+            "source": 0.0455
+          },
+          "meanSaturation": {
+            "render": 0.6214,
+            "source": 0.5643
+          },
+          "meanBlueMinusRed": {
+            "render": 0.1218,
+            "source": 0.0976
+          },
+          "strongEdgeShare": {
+            "render": 0.0715,
+            "source": 0.0628
+          }
+        }
+      },
+      {
+        "label": "Lower left lock crosses the knee",
+        "metrics": {
+          "p50": {
+            "render": 0.2039,
+            "source": 0.2706
+          },
+          "p90": {
+            "render": 0.6824,
+            "source": 0.7725
+          },
+          "meanLuma": {
+            "render": 0.2892,
+            "source": 0.3088
+          },
+          "brightShare": {
+            "render": 0.0679,
+            "source": 0.1113
+          },
+          "nearWhiteShare": {
+            "render": 0.0188,
+            "source": 0.0051
+          },
+          "meanSaturation": {
+            "render": 0.6781,
+            "source": 0.6357
+          },
+          "meanBlueMinusRed": {
+            "render": 0.1384,
+            "source": 0.1295
+          },
+          "strongEdgeShare": {
+            "render": 0.035,
+            "source": 0.025
+          }
+        }
+      },
+      {
+        "label": "Short reflected paint in the fringe",
+        "metrics": {
+          "p50": {
+            "render": 0.6627,
+            "source": 0.5255
+          },
+          "p90": {
+            "render": 0.9216,
+            "source": 0.902
+          },
+          "meanLuma": {
+            "render": 0.6633,
+            "source": 0.5572
+          },
+          "brightShare": {
+            "render": 0.3078,
+            "source": 0.2592
+          },
+          "nearWhiteShare": {
+            "render": 0.0577,
+            "source": 0.0387
+          },
+          "meanSaturation": {
+            "render": 0.2954,
+            "source": 0.3586
+          },
+          "meanBlueMinusRed": {
+            "render": -0.0037,
+            "source": 0.0172
+          },
+          "strongEdgeShare": {
+            "render": 0.0427,
+            "source": 0.0056
+          }
+        }
+      }
+    ]
+  },
+  "editRegions": [
+    [
+      0,
+      0.35,
+      0.447,
+      0.607
+    ]
+  ],
+  "drift": {
+    "sample": {
+      "width": 370,
+      "height": 640,
+      "channelThreshold": 24
+    },
+    "edit": {
+      "pixels": 64574,
+      "meanChannelDelta": 0.1421,
+      "changedShare": 0.4334
+    },
+    "protected": {
+      "pixels": 172226,
+      "meanChannelDelta": 0.0156,
+      "changedShare": 0.0397
+    }
+  }
+}

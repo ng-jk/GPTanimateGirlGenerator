@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.7/100** for style, with a range of **77–83/100** in their recorded selection reviews. Those reviews put illustration at 92–94 and manga-cover type at 95–98. The latest Action and Steel Warden replacements met both finish and type minimums in all three of their matched reviews. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **82.1/100** for style, with a range of **77–86/100** in their recorded selection reviews. Those reviews put illustration at 92–94 and manga-cover type at 95–98. The latest Épée replacement scored 86, 90 and 91 for style and met both finish and type minimums in all three blind reviews. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -1238,6 +1238,12 @@ Both renders held the source aspect ratio within 0.13%. They changed 4.10% and 4
 Both GPT Image edits used the selected cover and the same prompt to refine the lower gold bracket, enamel and cloth. One reference board retained the detail of two source crops. The other reduced each tile to 14 × 14 color samples before enlarging it. The detail-board edit scored 70, 67 and 72 for style. The sampled-board edit scored 74, 70 and 74. The current cover scored 79, 79 and 81. Reviewers preferred the current cover's substantial gold bracket, cool inset and internal seams. The two new renders reduced the bracket to a narrow rim, and their finish scores ranged from 86 to 90. [Exact prompts and board recipes](warden-lower-value-plan-experiments.json) · [Blind comparisons](warden-lower-value-plan-paired.json)
 
 Both edits stayed within 0.07% of the source aspect ratio. The sampled board changed 2.12% of pixels outside the intended region, compared with 3.92% for the detail board. The gold and blue junction shifted farther from the source's warm-cool balance in both edits. The ten-cover style average remains 81.7, with zero covers at 100. The ledger holds 846 renders and 1,717 blind rechecks. [Frame, paint and drift measurements](warden-lower-value-plan-measurements.json)
+
+## Reworking the left hair sweep on an earlier Épée cover
+
+An earlier image with a lighter crown had scored 90 for style. GPT Image retouched its left hair sweep using two detail crops to close the white opening at the waist, extend the blue underside to the trim, and taper the pink lock toward the knee. Three blind reviews compared the edit, its immediate input, another older render, and the selected cover. The retouch won all three groups at 90, 86 and 91. The selected cover scored 82, 80 and 87, and the immediate input scored 84, 82 and 88. The retouch earned 97, 94 and 97 for illustration finish and 99, 96 and 99 for cover type. [Exact prompt and attachments](epee-archived-crown-left-lock-experiments.json) · [Blind comparisons](epee-archived-crown-left-lock-paired.json)
+
+The edit held the aspect ratio within 0.13% of the source and changed 3.97% of sampled pixels outside the planned window. Reviewers saw a closer silhouette and noted the broad continuous highlight on the crown. Near-white coverage across the left detail fell from 4.98% to 3.35%, compared with 4.55% in the source. The edit enters the shortlist at its lowest blind style score of 86, raising the ten-cover average from 81.7 to 82.1. Zero covers reach 100. The ledger holds 847 renders and 1,728 blind rechecks. [Frame, paint and drift](epee-archived-crown-left-lock-measurements.json) · [Updated selection](reviews.json)
 
 ## Run the benchmark
 
