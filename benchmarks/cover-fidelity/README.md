@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.3/100** for style, with a range of **77–83/100**. Illustration scores range from 90 to 94 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.7/100** for style, with a range of **77–87/100**. Illustration scores range from 90 to 94 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -908,6 +908,12 @@ Two new edits asked for medium blue bases across the existing folds, with and wi
 Two edits used the same directions for the violet sleeve and front of the uniform. The second added two close-ups of the source material. The board edit scored 87 and 86 for style, the words-only edit 85 and 82, and the starting cover 91 and 89. Both edits flattened the rounded mauve-to-indigo transition. The board also changed the cyan shading on the raised glove, which the draft asked to preserve. [Exact prompts and board recipe](epee-coat-brushwork-experiments.json) · [Blind comparisons](epee-coat-brushwork-paired.json)
 
 The sleeve-only follow-up kept the chest shading and concentrated light toward the upper rim. It scored 84 and 88 for style, compared with 85 and 86 for the starting cover, and scored 94 and 95 for finish. The sleeve crop's median luma fell from 0.428 to 0.322 against the source's 0.412. About 1.80% of sampled pixels outside the planned edit window changed above threshold. All three renders stayed within 0.13% of the reference ratio. The shortlist stays at 81.3, with zero of ten at 100. The ledger holds 732 complete covers and 1,291 blind rechecks. [Paint and frame measurements](epee-coat-brushwork-measurements.json)
+
+## Painting Épée's fringe with and without new lock angles
+
+Three edits used the same crown and fringe crops. The paint-only prompt kept the existing lock outline. The shape edit asked for two sharper points, and its matched version added a transparent guide with two open paths. The paint-only version scored 90 and 89 for style against the starting cover's 87 and 84. Its broken cream and pink shapes were closer, but its page was 3.44% narrower than the reference. The shape edit without the proof scored 85 and 82. Reviewers saw a broad cream band and fewer overlapping points. [Exact prompts and guide](epee-fringe-facets-experiments.json) · [Blind comparisons](epee-fringe-facets-paired.json)
+
+The proof-assisted edit scored 87 and 88 for style against 86 and 84 for the starting cover. Illustration finish was 94 and 93. It held the reference ratio within 0.07% and changed 5.78% of sampled pixels outside the planned window. It enters the shortlist at the lower blind score of 87. The main light still reads as one band in places, and the hair still sweeps wider around the waist. The ten-cover average rises to 81.7, with zero of ten at 100. The ledger holds 735 complete covers and 1,297 blind rechecks. [Paint, trim and drift](epee-fringe-facets-measurements.json) · [Current selection](reviews.json)
 
 ## Run the benchmark
 

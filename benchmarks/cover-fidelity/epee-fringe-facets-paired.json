@@ -1,0 +1,564 @@
+{
+  "anchor": "epee-archive-informed-text.png",
+  "references": [
+    "ref-03"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, epee fringe a",
+    "independent blind visual reviewer, epee fringe b",
+    "independent blind visual reviewer, epee fringe c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "epee-fringe-facets-facets-and-shape.png",
+      "reviewed": 2,
+      "wins": 0,
+      "ties": 0,
+      "losses": 2,
+      "style": {
+        "minimum": 82,
+        "median": 83.5,
+        "maximum": 85
+      },
+      "pairedStyleDifference": {
+        "minimum": -4,
+        "median": -3,
+        "maximum": -2
+      },
+      "quality": {
+        "minimum": 90,
+        "median": 92,
+        "maximum": 94
+      },
+      "type": {
+        "minimum": 98,
+        "median": 98,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, epee fringe a",
+          "anchorStyle": 87,
+          "style": 85,
+          "quality": 94,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, epee fringe b",
+          "anchorStyle": 86,
+          "style": 82,
+          "quality": 90,
+          "type": 98
+        }
+      ]
+    },
+    {
+      "candidate": "epee-fringe-facets-facets-only.png",
+      "reviewed": 2,
+      "wins": 2,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 89,
+        "median": 89.5,
+        "maximum": 90
+      },
+      "pairedStyleDifference": {
+        "minimum": 3,
+        "median": 4,
+        "maximum": 5
+      },
+      "quality": {
+        "minimum": 94,
+        "median": 95,
+        "maximum": 96
+      },
+      "type": {
+        "minimum": 97,
+        "median": 97.5,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, epee fringe a",
+          "anchorStyle": 87,
+          "style": 90,
+          "quality": 96,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, epee fringe c",
+          "anchorStyle": 84,
+          "style": 89,
+          "quality": 94,
+          "type": 97
+        }
+      ]
+    },
+    {
+      "candidate": "epee-fringe-facets-with-proof.png",
+      "reviewed": 2,
+      "wins": 2,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 87,
+        "median": 87.5,
+        "maximum": 88
+      },
+      "pairedStyleDifference": {
+        "minimum": 1,
+        "median": 2.5,
+        "maximum": 4
+      },
+      "quality": {
+        "minimum": 93,
+        "median": 93.5,
+        "maximum": 94
+      },
+      "type": {
+        "minimum": 97,
+        "median": 97.5,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, epee fringe b",
+          "anchorStyle": 86,
+          "style": 87,
+          "quality": 94,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, epee fringe c",
+          "anchorStyle": 84,
+          "style": 88,
+          "quality": 93,
+          "type": 97
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "epee-fringe-a": [
+      {
+        "candidate": "epee-fringe-facets-facets-and-shape.png",
+        "sha256": "f3c54d9cfa86a32636aed9f9230d68a1f38aeb27c48772f595db5b65c2a02335",
+        "origin": "generated-retouch",
+        "variant": "Épée fringe facets, facets-and-shape",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee fringe a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The overhead arm and upright blade frame the face, with a wider hair sweep across the knee."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Pink and navy dominate the fringe, with fewer yellow glints."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The center lock ends higher on the nose and has a heavier outline."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Broad, even highlight bands replace the smaller broken reflections on the source fringe."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The serif masthead and round volume badge align closely, while the credit block is smaller."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Extend and split the center lock, then break its cream highlight into short yellow and pink marks."
+      },
+      {
+        "candidate": "epee-archive-informed-text.png",
+        "sha256": "4578e53e86a1d63fb49343a3bfd27b1cf2998acdcdc9a90b26a1425e16f3395b",
+        "origin": "generated-retouch",
+        "variant": "archive-informed optics, text",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee fringe a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The glove, blade and chain sit close to their source positions, with a broader diagonal hair sweep."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Pale lilac lifts the fringe shadows and bright pink warms the crown."
+          },
+          "drawing": {
+            "score": 18,
+            "evidence": "Tapered fringe tips track across the nose, and the outer hair contours stay crisper than the source."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Fine, glossy strand streaks replace the source’s broader color patches."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The masthead, stacked credits and volume badge reproduce the source’s reading order at slightly smaller scale."
+          }
+        },
+        "quality": {
+          "score": 95,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Consolidate the fine fringe streaks into broader irregular lavender and navy shadow shapes with a few warm yellow glints."
+      },
+      {
+        "candidate": "epee-fringe-facets-facets-only.png",
+        "sha256": "7f638451d653db976ec49127e0afaa035d3dc8546402ab01d4a027fa181222c5",
+        "origin": "generated-retouch",
+        "variant": "Épée fringe facets, facets-only",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee fringe a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The overhead arm, vertical blade and bent knee form the same frame, with a wider foreground curl."
+          },
+          "values": {
+            "score": 18,
+            "evidence": "Deep blue crown shadows and warm yellow fringe glints closely track the source palette."
+          },
+          "drawing": {
+            "score": 18,
+            "evidence": "The nose-crossing fringe tapers well, though its center reads as one large lock."
+          },
+          "material": {
+            "score": 18,
+            "evidence": "The broken cream highlight is close, with smoother lavender transitions below it."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif title and circular volume badge hold the hierarchy, while the credits have more breathing room."
+          }
+        },
+        "quality": {
+          "score": 96,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Split the lower center fringe into two staggered tapered tips and carry the lavender shadow across them in irregular patches."
+      }
+    ],
+    "epee-fringe-b": [
+      {
+        "candidate": "epee-fringe-facets-with-proof.png",
+        "sha256": "e8b49b9ab4b82527368fde2dfd2ecdd1a526a483ed2f7bc613b9bf4162d14c71",
+        "origin": "generated-retouch",
+        "variant": "Épée fringe facets, with-proof",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee fringe b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised sleeve and sword frame the face, with a wider hair loop across the waist."
+          },
+          "values": {
+            "score": 18,
+            "evidence": "Navy cloth and jagged pink-to-yellow fringe highlights closely match the source palette."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "A single clean spike replaces the source’s overlapping central fringe points."
+          },
+          "material": {
+            "score": 18,
+            "evidence": "Broken cream glints echo the source hair, with smoother gradients on the uniform."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The giant serif title, stacked credits and red volume seal preserve the hierarchy."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Split the central bang into overlapping tapered points and add a fine secondary strand contour."
+      },
+      {
+        "candidate": "epee-archive-informed-text.png",
+        "sha256": "4578e53e86a1d63fb49343a3bfd27b1cf2998acdcdc9a90b26a1425e16f3395b",
+        "origin": "generated-retouch",
+        "variant": "archive-informed optics, text",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee fringe b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised arm and blade bracket the face, with a broader hair sweep across the waist."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The fringe is paler lavender with subtler yellow flashes."
+          },
+          "drawing": {
+            "score": 18,
+            "evidence": "Overlapping fringe points and dotted lower lashes closely echo the source."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Fine swept strokes replace the source’s larger broken paint shapes in the fringe."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The black serif wordmark sits behind the arm beside a compact stack of credits."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Merge the fine fringe streaks into larger irregular pink and cream shapes while retaining the overlapping tips."
+      },
+      {
+        "candidate": "epee-fringe-facets-facets-and-shape.png",
+        "sha256": "f3c54d9cfa86a32636aed9f9230d68a1f38aeb27c48772f595db5b65c2a02335",
+        "origin": "generated-retouch",
+        "variant": "Épée fringe facets, facets-and-shape",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee fringe b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised elbow, upright sword and right-side seal reproduce the main cover structure."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "A continuous cream strip replaces the source’s scattered yellow and pink flashes."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The fringe uses broad, cleanly outlined locks with fewer tapered overlaps."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The crown and bangs use flat color bands with sparse brush marks."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized serif masthead and bottom-right imprint read clearly at cover scale."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the continuous cream fringe band into uneven pink and yellow flecks that follow the strand contours."
+      }
+    ],
+    "epee-fringe-c": [
+      {
+        "candidate": "epee-archive-informed-text.png",
+        "sha256": "4578e53e86a1d63fb49343a3bfd27b1cf2998acdcdc9a90b26a1425e16f3395b",
+        "origin": "generated-retouch",
+        "variant": "archive-informed optics, text",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee fringe c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised arm and vertical blade frame the face, while a broad S-shaped lock sweeps across the waist."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Pale lavender and fine cream streaks dominate the fringe, softening the source’s dark violet and yellow contrast."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "Fine lash and glove contours are sharp, with rounder fringe shapes and a softer jaw."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Feathered hair glints and blended sleeve reflections soften the source’s angular paint edges."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "Black serif lettering, Japanese credits, a circular volume badge, and a bottom imprint follow the source hierarchy."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the fringe shine as a stepped pink band broken by small yellow glints and cool violet shadow facets."
+      },
+      {
+        "candidate": "epee-fringe-facets-with-proof.png",
+        "sha256": "e8b49b9ab4b82527368fde2dfd2ecdd1a526a483ed2f7bc613b9bf4162d14c71",
+        "origin": "generated-retouch",
+        "variant": "Épée fringe facets, with-proof",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee fringe c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The overhead grip, upright blade, and right credit column align closely, while the waist lock forms a larger loop."
+          },
+          "values": {
+            "score": 18,
+            "evidence": "The deep indigo crown arc and yellow fringe accents recover much of the source’s value separation."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The inked eyes and glove joints are crisp, with wider fringe locks and a larger exposed cheek."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "A broad pale pink band creates clean angular edges but reads as one continuous highlight across the fringe."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The black serif title sits behind the figure, with stacked credits and a ringed badge in the right margin."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the broad fringe highlight into staggered pink planes and isolated yellow dashes that follow individual locks."
+      },
+      {
+        "candidate": "epee-fringe-facets-facets-only.png",
+        "sha256": "7f638451d653db976ec49127e0afaa035d3dc8546402ab01d4a027fa181222c5",
+        "origin": "generated-retouch",
+        "variant": "Épée fringe facets, facets-only",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, epee fringe c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised sleeve and sword bracket the figure, while the foreground hair curls farther around the knee."
+          },
+          "values": {
+            "score": 18,
+            "evidence": "Broken plum and navy crown shadows sit under a cream rim, with stronger pink and yellow across the bangs."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "Pointed fringe tips and finely inked eyes read clearly, while the jaw and cheek retain a softer silhouette."
+          },
+          "material": {
+            "score": 18,
+            "evidence": "Jagged pink and yellow hair facets echo the source, while the lower hair retains broad blended blue strokes."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The cropped black serif title, red Japanese accent, ringed volume number, and outlined imprint form a clear print hierarchy."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Sharpen the lower blue hair into distinct teal and lavender planes and add thin strand lines along the major locks."
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "method": "Compare paint alone and paint with new fringe angles while holding the crop board fixed. Compare the same paint and shape edit with an added two-path proof.",
+  "origin": "generated-retouch",
+  "reference": "ref-03",
+  "anchor": "epee-archive-informed-text.png",
+  "sampling": "regions/epee-fringe-facets-polygons.json",
+  "reviewRegions": "regions/epee-fringe-facets.json",
+  "draft": "drafts/epee-fringe-facets.json",
+  "matrix": "drafts/epee-fringe-facets-matrix.json",
+  "board": {
+    "file": "epee-fringe-facets-board.png",
+    "recipe": "boards/epee-fringe-facets-board.json",
+    "sha256": "c3f5733e13e0040d85fe9772a7a9377931c6cfc59521cf3592947a1e7655b486"
+  },
+  "proof": {
+    "file": "epee-fringe-facets-proof.png",
+    "recipe": "drafts/epee-fringe-facets-proof.json",
+    "sha256": "eb58c23970a5e886dd6a3ec5752564b754f410e6cc23e1b0ee30a39649c45aaa"
+  },
+  "conditions": [
+    {
+      "candidate": "epee-fringe-facets-facets-and-shape.png",
+      "condition": "facets-and-shape",
+      "attachments": [
+        "epee-archive-informed-text.png",
+        "epee-fringe-facets-board.png"
+      ],
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nGive the pink fringe clearer painted facets with pale cream and a deep violet turn.\n\nChange only these elements:\n- Shape only the two front locks over the forehead. Keep their existing roots and silhouette width. Make the center lock taper into a short angular point, angled down and right, that ends on bare forehead above the existing space between the eyes. Make the neighboring right lock bend once into a sharper point just outside the right brow. Keep both eyes and exact face, lashes, nose and expression visible. Leave the crown silhouette, left sweep and long temple strands unchanged.\n- Use two connected broad cream-pink painted facets across the main lit ridge over the forehead. Give the left facet a pink step down and let the right facet end in a few small attached pale yellow catches. Let a dark matte blue-violet crescent remain above those facets between the crest and the bangs. Replace the many thin glossy highlights with those opaque paint shapes and a short violet transition where each lock changes plane. Keep a few fine tapered lines close to the actual overlap.\n\nPreserve these elements:\n- Keep the exact adult character and face, all of the raised arm and jacket shading, hand and grip, highlight on the blade, closed left hair loop, full pose and printed cover. Keep all lettering, credits, chains and full 106:183 trim. Return the full cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this exact full original cover as the edit target.\nImage 2 (finish): Use the two crops for the broad pale pink and cream paint and the blue-violet shadow curve. Carry the illustrated surfaces across the original character’s existing colors. Follow the full target cover for facial features and pose.\n\nKeep the image free of detached yellow dots, smooth parallel shine streaks, new lettering, borders.",
+      "changes": {
+        "added": [],
+        "removed": [],
+        "replaced": []
+      }
+    },
+    {
+      "candidate": "epee-fringe-facets-facets-only.png",
+      "condition": "facets-only",
+      "attachments": [
+        "epee-archive-informed-text.png",
+        "epee-fringe-facets-board.png"
+      ],
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nGive the pink fringe clearer painted facets with pale cream and a deep violet turn.\n\nChange only these elements:\n- Repaint the two existing broad pink locks over the forehead without moving any outline, root or tip. Keep both eyes and exact face, lashes, nose, expression, crown silhouette, left sweep and long temple strands precisely as drawn.\n- Use two connected broad cream-pink painted facets across the main lit ridge over the forehead. Give the left facet a pink step down and let the right facet end in a few small attached pale yellow catches. Let a dark matte blue-violet crescent remain above those facets between the crest and the bangs. Replace the many thin glossy highlights with those opaque paint shapes and a short violet transition where each lock changes plane. Keep a few fine tapered lines close to the actual overlap.\n\nPreserve these elements:\n- Keep the exact adult character and face, all of the raised arm and jacket shading, hand and grip, highlight on the blade, closed left hair loop, full pose and printed cover. Keep all lettering, credits, chains and full 106:183 trim. Return the full cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this exact full original cover as the edit target.\nImage 2 (finish): Use the two crops for the broad pale pink and cream paint and the blue-violet shadow curve. Carry the illustrated surfaces across the original character’s existing colors. Follow the full target cover for facial features and pose.\n\nKeep the image free of detached yellow dots, smooth parallel shine streaks, new lettering, borders.",
+      "changes": {
+        "added": [],
+        "removed": [],
+        "replaced": [],
+        "instructions": {
+          "before": [
+            "Shape only the two front locks over the forehead. Keep their existing roots and silhouette width. Make the center lock taper into a short angular point, angled down and right, that ends on bare forehead above the existing space between the eyes. Make the neighboring right lock bend once into a sharper point just outside the right brow. Keep both eyes and exact face, lashes, nose and expression visible. Leave the crown silhouette, left sweep and long temple strands unchanged.",
+            "Use two connected broad cream-pink painted facets across the main lit ridge over the forehead. Give the left facet a pink step down and let the right facet end in a few small attached pale yellow catches. Let a dark matte blue-violet crescent remain above those facets between the crest and the bangs. Replace the many thin glossy highlights with those opaque paint shapes and a short violet transition where each lock changes plane. Keep a few fine tapered lines close to the actual overlap."
+          ],
+          "after": [
+            "Repaint the two existing broad pink locks over the forehead without moving any outline, root or tip. Keep both eyes and exact face, lashes, nose, expression, crown silhouette, left sweep and long temple strands precisely as drawn.",
+            "Use two connected broad cream-pink painted facets across the main lit ridge over the forehead. Give the left facet a pink step down and let the right facet end in a few small attached pale yellow catches. Let a dark matte blue-violet crescent remain above those facets between the crest and the bangs. Replace the many thin glossy highlights with those opaque paint shapes and a short violet transition where each lock changes plane. Keep a few fine tapered lines close to the actual overlap."
+          ]
+        }
+      }
+    },
+    {
+      "candidate": "epee-fringe-facets-with-proof.png",
+      "condition": "with-proof",
+      "attachments": [
+        "epee-archive-informed-text.png",
+        "epee-fringe-facets-board.png",
+        "epee-fringe-facets-proof.png"
+      ],
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nGive the pink fringe clearer painted facets with pale cream and a deep violet turn.\n\nChange only these elements:\n- Shape only the two front locks over the forehead. Keep their existing roots and silhouette width. Make the center lock taper into a short angular point, angled down and right, that ends on bare forehead above the existing space between the eyes. Make the neighboring right lock bend once into a sharper point just outside the right brow. Keep both eyes and exact face, lashes, nose and expression visible. Leave the crown silhouette, left sweep and long temple strands unchanged.\n- Use two connected broad cream-pink painted facets across the main lit ridge over the forehead. Give the left facet a pink step down and let the right facet end in a few small attached pale yellow catches. Let a dark matte blue-violet crescent remain above those facets between the crest and the bangs. Replace the many thin glossy highlights with those opaque paint shapes and a short violet transition where each lock changes plane. Keep a few fine tapered lines close to the actual overlap.\n\nPreserve these elements:\n- Keep the exact adult character and face, all of the raised arm and jacket shading, hand and grip, highlight on the blade, closed left hair loop, full pose and printed cover. Keep all lettering, credits, chains and full 106:183 trim. Return the full cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this exact full original cover as the edit target.\nImage 2 (finish): Use the two crops for the broad pale pink and cream paint and the blue-violet shadow curve. Carry the illustrated surfaces across the original character’s existing colors. Follow the full target cover for facial features and pose.\nImage 3 (layout): Use the two open paths as rough directions for the existing fringe tips near the forehead. Render normal opaque curved hair locks with tapered ink. Keep all facial landmarks and everything outside the existing two front locks aligned to the target.\n\nKeep the image free of detached yellow dots, smooth parallel shine streaks, new lettering, borders.",
+      "changes": {
+        "added": [
+          "turns"
+        ],
+        "removed": [],
+        "replaced": []
+      }
+    }
+  ]
+}

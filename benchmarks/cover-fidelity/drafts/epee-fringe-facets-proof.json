@@ -1,0 +1,98 @@
+{
+  "mode": "generate",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Trace two intended lock turning directions using open paths.",
+  "focal": "A narrow angled center point and a separate rightward turn.",
+  "decisions": {
+    "moment": "Retain the original adult figure and gesture.",
+    "values": "Preserve the white field and comparable shape hierarchy.",
+    "light": "Keep light turns clear and varied at real overlaps.",
+    "space": "Keep the established trim, exact type and protected silhouettes.",
+    "color": "Use the existing color families with localized muted accents.",
+    "material": "Model with a few firm pigment shapes and softer internal transitions.",
+    "finish": "Return the full original unbordered printed cover."
+  },
+  "layout": [
+    {
+      "id": "center-lock-curve",
+      "kind": "object",
+      "box": [
+        0.351,
+        0.274,
+        0.118,
+        0.137
+      ],
+      "z": 0,
+      "description": "Center lock direction ending above the nose.",
+      "guide": {
+        "shape": "polyline",
+        "fill": "#C48AA5",
+        "strokeWidth": 0.035,
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.12,
+            0.24
+          ],
+          [
+            0.42,
+            0.52
+          ],
+          [
+            0.7,
+            0.82
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "right-lock-curve",
+      "kind": "object",
+      "box": [
+        0.457,
+        0.292,
+        0.139,
+        0.111
+      ],
+      "z": 1,
+      "description": "Adjacent lock turns to the outer brow.",
+      "guide": {
+        "shape": "polyline",
+        "fill": "#D6A0B7",
+        "strokeWidth": 0.027,
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.27,
+            0.23
+          ],
+          [
+            0.58,
+            0.55
+          ],
+          [
+            0.86,
+            0.77
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  ]
+}

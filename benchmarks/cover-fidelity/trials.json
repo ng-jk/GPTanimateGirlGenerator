@@ -33690,6 +33690,144 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Give the raised forearm a narrow pale rim above two broad, angular lavender planes that converge at the elbow folds."
+    },
+    {
+      "candidate": "epee-fringe-facets-facets-and-shape.png",
+      "sha256": "f3c54d9cfa86a32636aed9f9230d68a1f38aeb27c48772f595db5b65c2a02335",
+      "origin": "generated-retouch",
+      "variant": "Épée fringe facets, facets-and-shape",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, epee fringe a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "The overhead arm and upright blade frame the face, with a wider hair sweep across the knee."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Pink and navy dominate the fringe, with fewer yellow glints."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The center lock ends higher on the nose and has a heavier outline."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "Broad, even highlight bands replace the smaller broken reflections on the source fringe."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The serif masthead and round volume badge align closely, while the credit block is smaller."
+        }
+      },
+      "quality": {
+        "score": 94,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Extend and split the center lock, then break its cream highlight into short yellow and pink marks."
+    },
+    {
+      "candidate": "epee-fringe-facets-facets-only.png",
+      "sha256": "7f638451d653db976ec49127e0afaa035d3dc8546402ab01d4a027fa181222c5",
+      "origin": "generated-retouch",
+      "variant": "Épée fringe facets, facets-only",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, epee fringe a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "The overhead arm, vertical blade and bent knee form the same frame, with a wider foreground curl."
+        },
+        "values": {
+          "score": 18,
+          "evidence": "Deep blue crown shadows and warm yellow fringe glints closely track the source palette."
+        },
+        "drawing": {
+          "score": 18,
+          "evidence": "The nose-crossing fringe tapers well, though its center reads as one large lock."
+        },
+        "material": {
+          "score": 18,
+          "evidence": "The broken cream highlight is close, with smoother lavender transitions below it."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The oversized serif title and circular volume badge hold the hierarchy, while the credits have more breathing room."
+        }
+      },
+      "quality": {
+        "score": 96,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Split the lower center fringe into two staggered tapered tips and carry the lavender shadow across them in irregular patches."
+    },
+    {
+      "candidate": "epee-fringe-facets-with-proof.png",
+      "sha256": "e8b49b9ab4b82527368fde2dfd2ecdd1a526a483ed2f7bc613b9bf4162d14c71",
+      "origin": "generated-retouch",
+      "variant": "Épée fringe facets, with-proof",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, epee fringe b",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "The raised sleeve and sword frame the face, with a wider hair loop across the waist."
+        },
+        "values": {
+          "score": 18,
+          "evidence": "Navy cloth and jagged pink-to-yellow fringe highlights closely match the source palette."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "A single clean spike replaces the source’s overlapping central fringe points."
+        },
+        "material": {
+          "score": 18,
+          "evidence": "Broken cream glints echo the source hair, with smoother gradients on the uniform."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The giant serif title, stacked credits and red volume seal preserve the hierarchy."
+        }
+      },
+      "quality": {
+        "score": 94,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Split the central bang into overlapping tapered points and add a fine secondary strand contour."
     }
   ],
   "crossChecks": [
@@ -50103,6 +50241,72 @@
         "type": 97
       },
       "note": "Sharpen the fringe into fewer triangular locks and replace the fine shine streaks with broad cream and pink facets."
+    },
+    {
+      "candidate": "epee-archive-informed-text.png",
+      "reference": "ref-03",
+      "group": "epee-fringe-a",
+      "scores": {
+        "style": 87,
+        "quality": 95,
+        "type": 98
+      },
+      "note": "Consolidate the fine fringe streaks into broader irregular lavender and navy shadow shapes with a few warm yellow glints."
+    },
+    {
+      "candidate": "epee-archive-informed-text.png",
+      "reference": "ref-03",
+      "group": "epee-fringe-b",
+      "scores": {
+        "style": 86,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Merge the fine fringe streaks into larger irregular pink and cream shapes while retaining the overlapping tips."
+    },
+    {
+      "candidate": "epee-fringe-facets-facets-and-shape.png",
+      "reference": "ref-03",
+      "group": "epee-fringe-b",
+      "scores": {
+        "style": 82,
+        "quality": 90,
+        "type": 98
+      },
+      "note": "Break the continuous cream fringe band into uneven pink and yellow flecks that follow the strand contours."
+    },
+    {
+      "candidate": "epee-archive-informed-text.png",
+      "reference": "ref-03",
+      "group": "epee-fringe-c",
+      "scores": {
+        "style": 84,
+        "quality": 94,
+        "type": 97
+      },
+      "note": "Repaint the fringe shine as a stepped pink band broken by small yellow glints and cool violet shadow facets."
+    },
+    {
+      "candidate": "epee-fringe-facets-with-proof.png",
+      "reference": "ref-03",
+      "group": "epee-fringe-c",
+      "scores": {
+        "style": 88,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Break the broad fringe highlight into staggered pink planes and isolated yellow dashes that follow individual locks."
+    },
+    {
+      "candidate": "epee-fringe-facets-facets-only.png",
+      "reference": "ref-03",
+      "group": "epee-fringe-c",
+      "scores": {
+        "style": 89,
+        "quality": 94,
+        "type": 97
+      },
+      "note": "Sharpen the lower blue hair into distinct teal and lavender planes and add thin strand lines along the major locks."
     }
   ]
 }
