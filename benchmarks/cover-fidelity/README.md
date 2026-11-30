@@ -1043,6 +1043,12 @@ Both edits used the same chain crops and asked for pale silver faces with dark i
 
 Both edits held the 954 × 1648 canvas. The narrower edit changed 0.72% of sampled pixels outside the planned windows, compared with 1.34% for paint alone. Reviewers saw clearer silver edges and more white in the slimmer loops. The large diagonal still crossed the credit area, where the reference turns down the left edge before looping below the credits. The shortlist stays at 82.1, with zero at 100. The ledger holds 780 renders and 1,444 blind rechecks. [Frame, paint and drift measurements](action-chain-silver-rim-measurements.json)
 
+## Clearing Action's credits with two curved chain runs
+
+Both edits asked for a narrow chain along the left trim and a separate arc below the credits. The second attached a transparent plate marking the two centerlines. Both removed the old diagonal from the credit stack. Reviewers saw a higher waist arc with the plate and a more continuous run behind the arm toward the boot with words alone. The words-only edit scored 79, 78, 81 and 82 for style, while the plate scored 77, 79, 81 and 81. Both improved on the shortlist cover in its two groups and on the slim-link edit in its two groups. [Exact prompts and guide recipe](action-chain-credit-clearance-experiments.json) · [Four blind comparisons](action-chain-credit-clearance-paired.json)
+
+Both held the 954 × 1648 canvas. Words alone changed 1.08% of sampled pixels outside the planned windows, compared with 1.92% for the plate. Both finished below 90 in two of four reviews. Reviewers still saw strong cyan reflections, sharp gold glints and heavier facial contours than in the reference. The shortlist remains at 82.1, with zero at 100. The ledger holds 782 renders and 1,454 blind rechecks. [Frame, paint and drift measurements](action-chain-credit-clearance-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

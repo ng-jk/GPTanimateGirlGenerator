@@ -1,0 +1,138 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Keep the Action cover and repaint the lower-left chain in two curved runs so the creator credits sit in a clear white pocket.",
+  "focal": "The face and reaching hand lead, then the left trim chain frames the stacked credits.",
+  "decisions": {
+    "moment": "Retain the original reach and curved motion of the chain.",
+    "values": "Make the facing part pale, and confine dark teal-gray to inner bevels and overlaps.",
+    "light": "A narrow light broken at the turns, with deep occlusion where links meet.",
+    "space": "One silver curve follows the far-left trim under the rear arm. A small second arc begins below the credits and turns toward the waistband.",
+    "color": "Silver-blue gray, desaturated slate teal and near-white steel.",
+    "material": "Firm narrow ink near contacts and softly painted light inside each metal shape.",
+    "finish": "Preserve the complete cover and all original art and printing outside the steel."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/action-chain-silver-rim-silver-and-slim.png",
+      "use": "Use the full generated cover as the edit target. Keep its original lettering and artwork outside the lower-left chain runs."
+    },
+    {
+      "id": "route",
+      "role": "layout",
+      "file": "../reference-inputs/action-chain-credit-clearance-plate.png",
+      "use": "The two lines on the transparent plate mark only chain centerlines. Replace each line with linked, painted silver steel at that position. The blank area leaves the rest of the target art intact."
+    }
+  ],
+  "layout": [
+    {
+      "id": "left-edge-chain",
+      "kind": "object",
+      "box": [
+        0.018,
+        0.57,
+        0.306,
+        0.294
+      ],
+      "z": 1,
+      "description": "Centerline of the thin silver chain dropping beside the left trim and curling down-right toward the boot.",
+      "guide": {
+        "shape": "polyline",
+        "fill": "#69808A",
+        "strokeWidth": 0.045,
+        "points": [
+          [
+            0.18,
+            0
+          ],
+          [
+            0.09,
+            0.21
+          ],
+          [
+            0.13,
+            0.42
+          ],
+          [
+            0.23,
+            0.64
+          ],
+          [
+            0.51,
+            0.86
+          ],
+          [
+            0.77,
+            0.98
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "waist-loop-chain",
+      "kind": "object",
+      "box": [
+        0.29,
+        0.625,
+        0.386,
+        0.09
+      ],
+      "z": 2,
+      "description": "Centerline of the small return loop after the credits, rising briefly and disappearing behind the waistband.",
+      "guide": {
+        "shape": "polyline",
+        "fill": "#A5B7BF",
+        "strokeWidth": 0.1,
+        "points": [
+          [
+            0,
+            1
+          ],
+          [
+            0.2,
+            0.5
+          ],
+          [
+            0.41,
+            0.18
+          ],
+          [
+            0.6,
+            0.12
+          ],
+          [
+            0.81,
+            0.36
+          ],
+          [
+            1,
+            0.78
+          ]
+        ]
+      }
+    }
+  ],
+  "change": [
+    "Remove the broad rising diagonal of chain that currently runs through the lower-left creator credits. Rebuild only this portion as thin, individually interlocked silver-blue links. Start just below the far arm on the left. Let the first run drop nearly vertically close to the left trim, outside the black credit letters. Bend it gently down and right to meet the existing lower chain beside the bent boot. Leave clean paper through the credit stack.",
+    "Rebuild the small return loop below and to the right of the credits. Start the curve near the last credit, lift it into a shallow horizontal bow, and tuck it behind the right waistband. Use uneven elliptical link tilts and alternate clear front and back overlaps. The pale edge should be narrow, with a thin dark teal inner contour. Keep all rear links near the badge and the reaching hand untouched."
+  ],
+  "preserve": [
+    "Keep the full 106:183 trim, original character and proportions, face, hair, hands, boot and clothing color. Keep the existing upper links, masthead, volume circle, exact credit lettering and publisher imprint. Return a single complete cover."
+  ],
+  "exclude": [
+    "large white flares on the chain",
+    "new lettering",
+    "border",
+    "ghost of the old diagonal chain",
+    "graphic path lines on the printed cover"
+  ]
+}

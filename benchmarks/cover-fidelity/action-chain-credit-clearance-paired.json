@@ -1,0 +1,760 @@
+{
+  "archive": {
+    "anchor": "action-hair-grouping-full.png",
+    "references": [
+      "ref-08"
+    ],
+    "reviewers": [
+      "independent blind visual reviewer, archive a",
+      "independent blind visual reviewer, archive b"
+    ],
+    "comparisons": [
+      {
+        "candidate": "action-chain-credit-clearance-with-plate.png",
+        "reviewed": 2,
+        "wins": 2,
+        "ties": 0,
+        "losses": 0,
+        "style": {
+          "minimum": 77,
+          "median": 78,
+          "maximum": 79
+        },
+        "pairedStyleDifference": {
+          "minimum": 2,
+          "median": 5,
+          "maximum": 8
+        },
+        "quality": {
+          "minimum": 89,
+          "median": 89.5,
+          "maximum": 90
+        },
+        "type": {
+          "minimum": 97,
+          "median": 97,
+          "maximum": 97
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, archive a",
+            "anchorStyle": 75,
+            "style": 77,
+            "quality": 90,
+            "type": 97
+          },
+          {
+            "reviewer": "independent blind visual reviewer, archive b",
+            "anchorStyle": 71,
+            "style": 79,
+            "quality": 89,
+            "type": 97
+          }
+        ]
+      },
+      {
+        "candidate": "action-chain-credit-clearance-words.png",
+        "reviewed": 2,
+        "wins": 2,
+        "ties": 0,
+        "losses": 0,
+        "style": {
+          "minimum": 78,
+          "median": 78.5,
+          "maximum": 79
+        },
+        "pairedStyleDifference": {
+          "minimum": 4,
+          "median": 5.5,
+          "maximum": 7
+        },
+        "quality": {
+          "minimum": 88,
+          "median": 89.5,
+          "maximum": 91
+        },
+        "type": {
+          "minimum": 97,
+          "median": 97,
+          "maximum": 97
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, archive a",
+            "anchorStyle": 75,
+            "style": 79,
+            "quality": 91,
+            "type": 97
+          },
+          {
+            "reviewer": "independent blind visual reviewer, archive b",
+            "anchorStyle": 71,
+            "style": 78,
+            "quality": 88,
+            "type": 97
+          }
+        ]
+      }
+    ]
+  },
+  "immediate": {
+    "anchor": "action-chain-silver-rim-silver-and-slim.png",
+    "references": [
+      "ref-08"
+    ],
+    "reviewers": [
+      "independent blind visual reviewer, target a",
+      "independent blind visual reviewer, target b"
+    ],
+    "comparisons": [
+      {
+        "candidate": "action-chain-credit-clearance-with-plate.png",
+        "reviewed": 2,
+        "wins": 2,
+        "ties": 0,
+        "losses": 0,
+        "style": {
+          "minimum": 81,
+          "median": 81,
+          "maximum": 81
+        },
+        "pairedStyleDifference": {
+          "minimum": 4,
+          "median": 4.5,
+          "maximum": 5
+        },
+        "quality": {
+          "minimum": 88,
+          "median": 89.5,
+          "maximum": 91
+        },
+        "type": {
+          "minimum": 96,
+          "median": 97,
+          "maximum": 98
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, target a",
+            "anchorStyle": 77,
+            "style": 81,
+            "quality": 91,
+            "type": 98
+          },
+          {
+            "reviewer": "independent blind visual reviewer, target b",
+            "anchorStyle": 76,
+            "style": 81,
+            "quality": 88,
+            "type": 96
+          }
+        ]
+      },
+      {
+        "candidate": "action-chain-credit-clearance-words.png",
+        "reviewed": 2,
+        "wins": 2,
+        "ties": 0,
+        "losses": 0,
+        "style": {
+          "minimum": 81,
+          "median": 81.5,
+          "maximum": 82
+        },
+        "pairedStyleDifference": {
+          "minimum": 4,
+          "median": 5,
+          "maximum": 6
+        },
+        "quality": {
+          "minimum": 89,
+          "median": 90.5,
+          "maximum": 92
+        },
+        "type": {
+          "minimum": 97,
+          "median": 97.5,
+          "maximum": 98
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, target a",
+            "anchorStyle": 77,
+            "style": 81,
+            "quality": 92,
+            "type": 98
+          },
+          {
+            "reviewer": "independent blind visual reviewer, target b",
+            "anchorStyle": 76,
+            "style": 82,
+            "quality": 89,
+            "type": 97
+          }
+        ]
+      }
+    ]
+  },
+  "reviews": {
+    "archive-a": [
+      {
+        "candidate": "action-hair-grouping-full.png",
+        "sha256": "e3f5e3de356a2b62692ddb4ac63a80311632f1c898248978f2d6c976a1951f73",
+        "origin": "generated-retouch",
+        "variant": "hair grouping, full",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 13,
+            "evidence": "The figure creates a strong diagonal, but the large chain crosses the lower credit and fills much of the white opening."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The white ground, navy clothing, and red trim match the reference’s broad value pattern. The cyan fabric highlights and gold collar catchlights are brighter."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The narrower eyes and shaded open mouth approach the reference’s facial rendering. The palm has denser joint and crease lines."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "White streaks and dark bands give the chain a chrome finish. The reference uses softer blue-gray highlights."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The serif masthead, two-tone Japanese title, stacked credits, and round volume badge read clearly at cover scale. The masthead has more room at the side edges."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Route the large chain around the lower credit block so the author names sit in a continuous white opening."
+      },
+      {
+        "candidate": "action-chain-credit-clearance-with-plate.png",
+        "sha256": "24e31d9c5b5e03b71dd44908959492a70f25a7bfd3a3266e60f1ae20490a75bd",
+        "origin": "generated-retouch",
+        "variant": "Action chain beside the credits, with-plate",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "A narrow chain frames the left edge and gives the credits room. The cross-chain ends beside the lower credit, interrupting the sweep toward the skirt."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Deep navy shadows and violet hair reflections echo the reference. The bright cyan fabric and concentrated orange-gold highlights make the upper body more saturated."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The near eye is rounder and heavier around the upper lash, and the smile uses broader, flatter shapes than the reference."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The silver links use cool rims and subdued highlights close to the reference. The middle run has more uniform highlights and link spacing."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The title, credit stack, and volume badge establish the same reading order. The divider ornaments are wider and heavier than the reference’s."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Redraw the near eye with a narrower opening and taper the upper lash toward the inner corner."
+      },
+      {
+        "candidate": "action-chain-credit-clearance-words.png",
+        "sha256": "f16a00cba7f09174e883c377eb1e518ece714d67fd86ed7ec82d0504cdd104c2",
+        "origin": "generated-retouch",
+        "variant": "Action chain beside the credits, words",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The left chain turns behind the boot, and the rising waist chain passes below the lower credit, preserving a clear white pocket around the names."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The white ground, deep blue silhouette, and pink-to-violet hair ends follow the reference’s value grouping. The collar and cuff carry sharper highlights."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Layered hair locks and the forward arm give the pose depth. The near iris is rounder and the upper lash heavier than in the reference."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The cool steel rims and overlapping chain behind the boot convey depth. The skirt’s magenta reflection resolves into a smoother band than the reference’s broken color transitions."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The black serif masthead, red Japanese title accent, and outlined red volume badge read as a manga cover. The masthead sits farther inside the side edges."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Narrow the near eye and taper its outer lash so the expression reads with the reference’s finer line weight."
+      }
+    ],
+    "archive-b": [
+      {
+        "candidate": "action-chain-credit-clearance-words.png",
+        "sha256": "f16a00cba7f09174e883c377eb1e518ece714d67fd86ed7ec82d0504cdd104c2",
+        "origin": "generated-retouch",
+        "variant": "Action chain beside the credits, words",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The figure breaks across the masthead and exits the left and bottom edges as in the reference. The thin waist chain dips under the credits, leaving a wider white opening above the skirt."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The navy, magenta, red, and gold palette is close. The jacket concentrates much brighter cyan highlights than the reference."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The swept hair and foreshortened arm follow the reference. The cheek and jaw are longer, and the outstretched palm has more interior lines."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The skirt models broad fabric folds well. The collar braid and boot carry fragmented specular highlights where the reference groups its reflections into broader shapes."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif masthead, red Japanese title ending, round volume badge, stacked credits, and small imprint closely match the reference hierarchy. The masthead letters have a slight tonal gradient."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the gold collar braid as larger ribbed segments, with one broad highlight and one connected shadow per segment."
+      },
+      {
+        "candidate": "action-chain-credit-clearance-with-plate.png",
+        "sha256": "24e31d9c5b5e03b71dd44908959492a70f25a7bfd3a3266e60f1ae20490a75bd",
+        "origin": "generated-retouch",
+        "variant": "Action chain beside the credits, with-plate",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The waist chain arches above the skirt in the same part of the white opening as the reference, with a clear gap from the credits. The left chain still reads as a thin, upright border."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The pink skin shadows and blue-magenta separation in the hair are close. Brighter cyan on the jacket and hotter gold on the collar pull attention away from the face."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The angle of the pose and the rhythm of the hair silhouette are close. The outlined ear, palm creases, and squared jaw introduce more detail and harder edges."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The chain links show clean overlaps, but the collar and boot use small, sharp glints. The reference has broader highlight planes and softer transitions on the metal and fabric."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The serif masthead, Japanese title, badge, credits, and imprint establish nearly the same reading order. The flatter black fill and tighter edge crop of the reference masthead would bring it closer."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Simplify the collar braid into broader gold planes, retaining small white glints only on the uppermost ridges."
+      },
+      {
+        "candidate": "action-hair-grouping-full.png",
+        "sha256": "e3f5e3de356a2b62692ddb4ac63a80311632f1c898248978f2d6c976a1951f73",
+        "origin": "generated-retouch",
+        "variant": "hair grouping, full",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The figure and masthead establish the same top-heavy hierarchy. A large diagonal chain fills the left-middle breathing room and crowds the lower credit line."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The blue, pink, and red masses are familiar, but near-white highlights across the chain, eyes, mouth, and palm make the cover glossier and higher-contrast."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The silhouette and pose are coherent. Dense marks around both eyes and the wet highlights along the mouth compete with the simpler facial contours of the reference."
+          },
+          "material": {
+            "score": 11,
+            "evidence": "The chain uses broken mirror-like reflections across each link. The reference renders its links as muted blue-gray steel with a broad light face and dark inner edge."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The masthead, badge, and imprint read immediately. The chain runs directly behind the last characters of the lower credit and weakens their separation."
+          }
+        },
+        "quality": {
+          "score": 83,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the chain in muted blue-gray, giving each link one broad highlight and a dark inner edge in place of scattered white reflections."
+      }
+    ],
+    "target-a": [
+      {
+        "candidate": "action-chain-silver-rim-silver-and-slim.png",
+        "sha256": "a15e5cfd630e0ca67cbc7c2d0fe47345cbb6569939ee2e633f947a13b743b2c9",
+        "origin": "generated-retouch",
+        "variant": "Action pale steel chain, silver-and-slim",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 14,
+            "evidence": "The oversized title and outstretched figure establish the right hierarchy, but a large diagonal chain fills the white space below the credits where the reference uses an edge loop and a waist-level arc."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The navy, magenta, red, and gold palette matches the reference closely, with brighter cyan on the jacket and stronger orange highlights on the epaulet."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The sweeping hair and foreshortened arm read clearly. The eye and mouth outlines are heavier, and the hair highlights form larger angular shapes."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The chain has even tubular highlights and the skirt has broad polished gradients. The reference shows more irregular reflections and sharper changes across fold planes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized black serif title, red Japanese accent, and round number badge fit the reference. A thick link touches the last credit character."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Reroute the heavy diagonal chain into a loop along the left edge and a separate arc behind the waist, leaving clear space around the credits."
+      },
+      {
+        "candidate": "action-chain-credit-clearance-with-plate.png",
+        "sha256": "24e31d9c5b5e03b71dd44908959492a70f25a7bfd3a3266e60f1ae20490a75bd",
+        "origin": "generated-retouch",
+        "variant": "Action chain beside the credits, with-plate",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "A thin edge chain and a shallow waist-level arc restore the reference's white space around the credits. The lower-left links remain more widely spaced."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The deep blue shadows and pink hair ends carry the reference palette, with more saturated cyan across the bodice and a stronger gold highlight band."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The silhouette preserves the upward gaze and extended hand. Thick lash and mouth contours and broad stepped fringe highlights give the face and hair a different line rhythm."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The belt and epaulet have conspicuous glossy highlights, while the skirt resolves into long uninterrupted gradients. The reference has smaller light breaks along its folds."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The title overlap, stacked Japanese credits, and round badge read as a volume cover. The free end of the waist chain sits close to the final credit glyph."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Taper the eye and mouth outlines and divide the largest fringe highlights into thinner marks that follow individual locks."
+      },
+      {
+        "candidate": "action-chain-credit-clearance-words.png",
+        "sha256": "f16a00cba7f09174e883c377eb1e518ece714d67fd86ed7ec82d0504cdd104c2",
+        "origin": "generated-retouch",
+        "variant": "Action chain beside the credits, words",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The left edge chain runs behind the arm toward the boot and frames the credits clearly. The waist chain climbs on a low diagonal where the reference makes a higher arc."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The white field and warm skin against cool fabric match the reference's value hierarchy. The bodice has brighter blue reflections and the epaulet shifts farther toward orange."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The pose and facial expression are legible at cover size. The face has thicker ink around the eyes and open mouth, with larger angular highlight patches in the hair."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The chain, gold trim, and cloth each read clearly, but their highlights are more regular than the reference's uneven metallic reflections and broken fabric shading."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The title, subtitle accent, issue badge, and two-tier credits have similar scale and placement. The bottom imprint is smaller and sits closer to the trim edge."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the long skirt gradients into smaller fold planes, using narrow edge highlights and localized color shifts where the cloth turns."
+      }
+    ],
+    "target-b": [
+      {
+        "candidate": "action-chain-silver-rim-silver-and-slim.png",
+        "sha256": "a15e5cfd630e0ca67cbc7c2d0fe47345cbb6569939ee2e633f947a13b743b2c9",
+        "origin": "generated-retouch",
+        "variant": "Action pale steel chain, silver-and-slim",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 14,
+            "evidence": "The oversized masthead sits behind the tilted head as in the reference, but a broad diagonal chain crowds the credits and leaves the lower-left edge open."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The navy-to-magenta hair and pale arm preserve the reference's contrast, while brighter cyan cloth and orange-gold trim make the palette more saturated."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The swept hair and foreshortened arm are clearly drawn, with heavier eye contours and a wider open mouth than the reference."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Steel links have clear inner shadows and broad white reflections. The collar and skirt have stronger specular highlights and smoother gradients than the reference."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The high-contrast serif masthead, red volume badge, and stacked Japanese credits follow the reference's hierarchy. The chain runs behind the end of the lower credit."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the diagonal through the credits with an edge-hugging chain that turns inward below the lower credit."
+      },
+      {
+        "candidate": "action-chain-credit-clearance-with-plate.png",
+        "sha256": "24e31d9c5b5e03b71dd44908959492a70f25a7bfd3a3266e60f1ae20490a75bd",
+        "origin": "generated-retouch",
+        "variant": "Action chain beside the credits, with-plate",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "A narrow chain frames the left side of the credits, and a shallow arch fills the gap above the skirt. The reference uses more prominent chain silhouettes in both areas."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Navy shadows and pink hair ends echo the reference, but the cloth has more intense cyan highlights and the arm has a deeper pink shadow."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The tilted head, pointed locks, and reaching arm retain the reference's movement. The eyes are rounder and the mouth opens wider."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The small steel links show consistent bright rims and dark interiors. The polished gold collar and smooth skirt gradients are glossier than the reference."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The masthead overlap, red circular badge, and stacked credits read clearly. The badge sits higher and the publisher mark is finer than on the reference."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Soften the gold collar reflections and break the brightest areas into smaller brush-shaped highlights like those on the reference."
+      },
+      {
+        "candidate": "action-chain-credit-clearance-words.png",
+        "sha256": "f16a00cba7f09174e883c377eb1e518ece714d67fd86ed7ec82d0504cdd104c2",
+        "origin": "generated-retouch",
+        "variant": "Action chain beside the credits, words",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The left-hand chain continues behind the arm and curves toward the boot, restoring the reference's edge framing. The inner chain follows the skirt on a steeper diagonal."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Dark blue fabric and the pink hair tips establish a similar value pattern, though the brighter cyan and orange-gold accents shift attention toward the collar and jacket."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The hair silhouette and arm gesture match the reference's energy. The broad mouth shape and heavier upper lashes give the face a more exaggerated expression."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The chain links use clear dark cores and cool metallic rims. The sharp white glints on the collar and boot are harder-edged than the reference's painted reflections."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The title sits behind the head, the volume badge remains isolated, and both credits have clean white space. The publisher mark is smaller and tighter than the reference's."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Lower the brightness and saturation of the jacket's cyan highlights to bring the upper costume closer to the reference's blue-teal values."
+      }
+    ]
+  }
+}

@@ -35898,6 +35898,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Tighten the mouth opening and redraw the smile with a thinner light tooth band and a smaller, more sharply inked lower shape."
+    },
+    {
+      "candidate": "action-chain-credit-clearance-with-plate.png",
+      "sha256": "24e31d9c5b5e03b71dd44908959492a70f25a7bfd3a3266e60f1ae20490a75bd",
+      "origin": "generated-retouch",
+      "variant": "Action chain beside the credits, with-plate",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, archive a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 15,
+          "evidence": "A narrow chain frames the left edge and gives the credits room. The cross-chain ends beside the lower credit, interrupting the sweep toward the skirt."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Deep navy shadows and violet hair reflections echo the reference. The bright cyan fabric and concentrated orange-gold highlights make the upper body more saturated."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The near eye is rounder and heavier around the upper lash, and the smile uses broader, flatter shapes than the reference."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "The silver links use cool rims and subdued highlights close to the reference. The middle run has more uniform highlights and link spacing."
+        },
+        "typography": {
+          "score": 16,
+          "evidence": "The title, credit stack, and volume badge establish the same reading order. The divider ornaments are wider and heavier than the reference’s."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Redraw the near eye with a narrower opening and taper the upper lash toward the inner corner."
+    },
+    {
+      "candidate": "action-chain-credit-clearance-words.png",
+      "sha256": "f16a00cba7f09174e883c377eb1e518ece714d67fd86ed7ec82d0504cdd104c2",
+      "origin": "generated-retouch",
+      "variant": "Action chain beside the credits, words",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, archive a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The left chain turns behind the boot, and the rising waist chain passes below the lower credit, preserving a clear white pocket around the names."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The white ground, deep blue silhouette, and pink-to-violet hair ends follow the reference’s value grouping. The collar and cuff carry sharper highlights."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "Layered hair locks and the forward arm give the pose depth. The near iris is rounder and the upper lash heavier than in the reference."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "The cool steel rims and overlapping chain behind the boot convey depth. The skirt’s magenta reflection resolves into a smoother band than the reference’s broken color transitions."
+        },
+        "typography": {
+          "score": 16,
+          "evidence": "The black serif masthead, red Japanese title accent, and outlined red volume badge read as a manga cover. The masthead sits farther inside the side edges."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Narrow the near eye and taper its outer lash so the expression reads with the reference’s finer line weight."
     }
   ],
   "crossChecks": [
@@ -53994,6 +54086,116 @@
         "type": 97
       },
       "note": "Round and subtly shorten the angular chin beneath the smile, using a finer peach-toned contour at the cheek-to-jaw transition."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "archive-a",
+      "scores": {
+        "style": 75,
+        "quality": 88,
+        "type": 96
+      },
+      "note": "Route the large chain around the lower credit block so the author names sit in a continuous white opening."
+    },
+    {
+      "candidate": "action-chain-credit-clearance-words.png",
+      "reference": "ref-08",
+      "group": "archive-b",
+      "scores": {
+        "style": 78,
+        "quality": 88,
+        "type": 97
+      },
+      "note": "Repaint the gold collar braid as larger ribbed segments, with one broad highlight and one connected shadow per segment."
+    },
+    {
+      "candidate": "action-chain-credit-clearance-with-plate.png",
+      "reference": "ref-08",
+      "group": "archive-b",
+      "scores": {
+        "style": 79,
+        "quality": 89,
+        "type": 97
+      },
+      "note": "Simplify the collar braid into broader gold planes, retaining small white glints only on the uppermost ridges."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "archive-b",
+      "scores": {
+        "style": 71,
+        "quality": 83,
+        "type": 95
+      },
+      "note": "Repaint the chain in muted blue-gray, giving each link one broad highlight and a dark inner edge in place of scattered white reflections."
+    },
+    {
+      "candidate": "action-chain-silver-rim-silver-and-slim.png",
+      "reference": "ref-08",
+      "group": "target-a",
+      "scores": {
+        "style": 77,
+        "quality": 88,
+        "type": 96
+      },
+      "note": "Reroute the heavy diagonal chain into a loop along the left edge and a separate arc behind the waist, leaving clear space around the credits."
+    },
+    {
+      "candidate": "action-chain-credit-clearance-with-plate.png",
+      "reference": "ref-08",
+      "group": "target-a",
+      "scores": {
+        "style": 81,
+        "quality": 91,
+        "type": 98
+      },
+      "note": "Taper the eye and mouth outlines and divide the largest fringe highlights into thinner marks that follow individual locks."
+    },
+    {
+      "candidate": "action-chain-credit-clearance-words.png",
+      "reference": "ref-08",
+      "group": "target-a",
+      "scores": {
+        "style": 81,
+        "quality": 92,
+        "type": 98
+      },
+      "note": "Break the long skirt gradients into smaller fold planes, using narrow edge highlights and localized color shifts where the cloth turns."
+    },
+    {
+      "candidate": "action-chain-silver-rim-silver-and-slim.png",
+      "reference": "ref-08",
+      "group": "target-b",
+      "scores": {
+        "style": 76,
+        "quality": 86,
+        "type": 94
+      },
+      "note": "Replace the diagonal through the credits with an edge-hugging chain that turns inward below the lower credit."
+    },
+    {
+      "candidate": "action-chain-credit-clearance-with-plate.png",
+      "reference": "ref-08",
+      "group": "target-b",
+      "scores": {
+        "style": 81,
+        "quality": 88,
+        "type": 96
+      },
+      "note": "Soften the gold collar reflections and break the brightest areas into smaller brush-shaped highlights like those on the reference."
+    },
+    {
+      "candidate": "action-chain-credit-clearance-words.png",
+      "reference": "ref-08",
+      "group": "target-b",
+      "scores": {
+        "style": 82,
+        "quality": 89,
+        "type": 97
+      },
+      "note": "Lower the brightness and saturation of the jacket's cyan highlights to bring the upper costume closer to the reference's blue-teal values."
     }
   ]
 }
