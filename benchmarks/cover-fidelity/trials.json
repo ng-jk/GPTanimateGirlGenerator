@@ -37370,6 +37370,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Raise the upper chest highlight to a pale warm tone and break its lower edge with a dark navy fold shadow."
+    },
+    {
+      "candidate": "warden-overlapping-lower-facets-words.png",
+      "sha256": "e74c4d3b69dfcbb47603cc57eb4a20aa1f0035a1ba3d61296451d2bf0cb37c5e",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden overlapping lower facets, words",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 15,
+          "evidence": "The sweeping blade leads across the face and torso, while the lower-right plate reads as one broad silhouette."
+        },
+        "values": {
+          "score": 14,
+          "evidence": "Lavender and navy midtones dominate where the source alternates near-white reflections with deeper blue shadows."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "The foreshortened pose and red-eyed stare read clearly, with smoother hair contours and finer eyelid lines than the source."
+        },
+        "material": {
+          "score": 12,
+          "evidence": "Long feathered reflections and a thin gold sliver give the plate fewer distinct surfaces than the source armor."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The oversized serif title, stacked credits, red volume roundel, and bottom imprint establish the hierarchy, with more clearance than in the source."
+        }
+      },
+      "quality": {
+        "score": 88,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 95,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Break the lower-right plate into separately shaded metal faces with a near-white reflection on the foremost face and a visibly projecting gold return."
+    },
+    {
+      "candidate": "warden-overlapping-lower-facets-with-plate.png",
+      "sha256": "06df9745b76628b20e03704bdbffda2eaa5ff82b27a347b59e95a74c12d1ba69",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden overlapping lower facets, with-plate",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The stepped plate and visible gold band sharpen the lower silhouette, though the uniform diagonal hem leaves a larger white wedge than the source."
+        },
+        "values": {
+          "score": 14,
+          "evidence": "Cool blue shadows are visible on the plate, but violet midtones and an even diagonal highlight soften the source's bright-to-dark jumps."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "The face and forward arm hold the action pose, with smoother facial shading and cleaner contour transitions than the source."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "Oblique reflection streaks and a narrow gold strip leave the lower armor reading as a polished sheet with little edge thickness."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The giant serif title and smaller volume furniture support the manga-cover hierarchy, with more open space around the credits and imprint."
+        }
+      },
+      "quality": {
+        "score": 89,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 95,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Replace the continuous diagonal reflection on the lower plate with two hard-edged light planes and a short near-white edge highlight."
     }
   ],
   "crossChecks": [
@@ -56962,6 +57054,83 @@
         "type": 96
       },
       "note": "Restore the broken, tapered ink seam across the chest highlight and carry a few short ink creases into the sleeve folds."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair.png",
+      "reference": "ref-19",
+      "group": "a",
+      "scores": {
+        "style": 78,
+        "quality": 90,
+        "type": 95
+      },
+      "note": "Vary the ink weight around the fringe and near eye, thickening overlap edges and tapering individual strand ends."
+    },
+    {
+      "candidate": "warden-overlapping-lower-facets-words.png",
+      "reference": "ref-19",
+      "group": "b",
+      "scores": {
+        "style": 71,
+        "quality": 90,
+        "type": 95
+      },
+      "note": "Repaint the lower armor with broad near-white reflections, dark inked seams, and cyan and yellow light reflected from adjacent pieces."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair.png",
+      "reference": "ref-19",
+      "group": "b",
+      "scores": {
+        "style": 76,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Thicken and vary the upper eyelids and fringe contours to recover the source’s irregular ink rhythm."
+    },
+    {
+      "candidate": "warden-overlapping-lower-facets-with-plate.png",
+      "reference": "ref-19",
+      "group": "b",
+      "scores": {
+        "style": 72,
+        "quality": 91,
+        "type": 95
+      },
+      "note": "Break the parallel plate highlights into irregular near-white planes divided by dark seams and narrow cyan reflections."
+    },
+    {
+      "candidate": "warden-overlapping-lower-facets-words.png",
+      "reference": "ref-19",
+      "group": "c",
+      "scores": {
+        "style": 73,
+        "quality": 88,
+        "type": 94
+      },
+      "note": "Add a near-white armor plane beside a deep blue facet and break up their boundary with irregular paint edges."
+    },
+    {
+      "candidate": "warden-overlapping-lower-facets-with-plate.png",
+      "reference": "ref-19",
+      "group": "c",
+      "scores": {
+        "style": 76,
+        "quality": 89,
+        "type": 94
+      },
+      "note": "Give the main plate and its side face different paint treatments, with a broad white reflection on the main face and a softer blue gradient on the side."
+    },
+    {
+      "candidate": "warden-muted-hair-uniform-hair.png",
+      "reference": "ref-19",
+      "group": "c",
+      "scores": {
+        "style": 79,
+        "quality": 91,
+        "type": 94
+      },
+      "note": "Vary the ink weight around the jaw and fringe, using heavier lines at overlaps and tapering them along the lit edges."
     }
   ]
 }

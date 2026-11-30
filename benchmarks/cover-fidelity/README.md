@@ -1139,6 +1139,12 @@ Both edits used the same two reference crops and asked for short tapered ink at 
 
 Both renders stayed within 0.13% of the source aspect ratio. The ink-only edit changed 1.71% of sampled pixels outside the planned windows, compared with 2.66% for the combined edit. The ten-cover shortlist averages 81.4, with zero at 100. The ledger holds 812 renders and 1,580 blind rechecks. [Frame, paint and drift measurements](warden-tapered-tunic-ink-measurements.json)
 
+## Comparing overlapping lower armor faces on Steel Warden
+
+Both edits broke the broad plate into a pale front face, darker return and warm metal underneath. The second attached a transparent placement plan. The plan scored 74, 72 and 76 for style, ahead of words alone at 72, 71 and 73. The selected cover scored 78, 76 and 79 in the same groups and kept its place. Reviewers saw clearer steps in the plate edge with the plan, while the redraw reduced the color separation between the steel and gold and made the right-side opening read as a broad wedge. [Exact prompts and placement recipe](warden-overlapping-lower-facets-experiments.json) · [Blind comparisons](warden-overlapping-lower-facets-paired.json)
+
+In the sampled gold-and-paper window, the share of bright pixels rose from 48.45% to 59.64% with words and to 53.93% with the plan. The source measured 48.06%. Both renders stayed within 0.07% of the source ratio. The plan changed 2.30% of sampled pixels outside the planned armor window, compared with 0.86% for words alone. The ten-cover shortlist averages 81.4, with zero at 100. The ledger holds 814 renders and 1,587 blind rechecks. [Frame, paint and drift measurements](warden-overlapping-lower-facets-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
