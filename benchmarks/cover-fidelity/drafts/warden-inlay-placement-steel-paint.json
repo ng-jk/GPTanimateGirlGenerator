@@ -1,0 +1,45 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Repaint only the large silver face next to the two existing cyan inlays.",
+  "focal": "Broad, softly painted blue-steel faces surround two sharply inked insets.",
+  "decisions": {
+    "moment": "Preserve the original adult pose and action.",
+    "values": "Use broad and clearly related dark and light planes.",
+    "light": "Place short local reflections where the material turns.",
+    "space": "Preserve the rest of the complete cover and its edge contacts.",
+    "color": "Use the same calm cool pale paint across visually related surfaces.",
+    "material": "Use short contact ink and controlled edge softness.",
+    "finish": "Preserve the complete original editorial and paint system."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/warden-inlay-placement-with-example.png",
+      "use": "Use this exact complete generated cover for the edit."
+    },
+    {
+      "id": "finish",
+      "role": "finish",
+      "file": "../reference-inputs/warden-inlay-placement-finish.png",
+      "use": "Use the close-ups for broad silver and blue-gray paint, a narrow cyan inlay, the navy rim and small warm accents. Keep the art and editorial forms of the complete first image."
+    }
+  ],
+  "change": [
+    "Keep the sword and both cyan inlays exactly as drawn, along with their ink contours and the narrow silver bridge between them. Repaint only the broad silver face around those two inlays to the right of the gold bracket. Combine the long white streaks into one broad softly lit pale silver-blue plane and two slightly darker blue-gray facets that follow the real stepped panel. Give the lower-right facet a soft triangular turn into periwinkle.",
+    "Keep the white light short at the point where the silver changes angle. Let one small brush accent echo each inlay bend. Keep the existing panel seam firm and thin, with broad quiet paint on both sides. Leave the gold and all blades, jacket, hands, face and text untouched. Hold the complete crop and page ratio."
+  ],
+  "preserve": [
+    "Keep the original adult figure, face, pose, pink hair, guard, both swords, silhouette, white opening, shoulder and plate outlines, left credits and volume badge. Preserve existing steel paint outside the two openings, every printed word, and the exact full-bleed 106:183 page. Return the whole cover."
+  ],
+  "exclude": [
+    "extra studs",
+    "glow outside the inlay",
+    "new lettering",
+    "border"
+  ]
+}

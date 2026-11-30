@@ -1,0 +1,551 @@
+{
+  "reference": "ref-19",
+  "sourceSha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+  "anchor": "blade-material-continuity-one.png",
+  "anchorSha256": "38ce306cb7708b5d127111c419c45f004200f6049988d87b32bb5097b8522805",
+  "anchorFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1648
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.0607,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "sampling": "regions/warden-inlay-placement.json",
+  "anchorPaint": [
+    {
+      "label": "Sword contact and upper inlay",
+      "metrics": {
+        "p50": {
+          "render": 0.8431,
+          "source": 0.7725
+        },
+        "p90": {
+          "render": 0.9725,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.7571,
+          "source": 0.7101
+        },
+        "brightShare": {
+          "render": 0.6899,
+          "source": 0.5302
+        },
+        "nearWhiteShare": {
+          "render": 0.1483,
+          "source": 0.2834
+        },
+        "meanSaturation": {
+          "render": 0.2742,
+          "source": 0.2231
+        },
+        "meanBlueMinusRed": {
+          "render": 0.0627,
+          "source": 0.1015
+        },
+        "strongEdgeShare": {
+          "render": 0.0371,
+          "source": 0.0475
+        },
+        "quietEdgeShare": {
+          "render": 0.8986,
+          "source": 0.8602
+        }
+      }
+    },
+    {
+      "label": "Lower channel and gold bracket",
+      "metrics": {
+        "p50": {
+          "render": 0.7922,
+          "source": 0.6314
+        },
+        "p90": {
+          "render": 0.9569,
+          "source": 0.9412
+        },
+        "meanLuma": {
+          "render": 0.7071,
+          "source": 0.5933
+        },
+        "brightShare": {
+          "render": 0.5678,
+          "source": 0.2887
+        },
+        "nearWhiteShare": {
+          "render": 0.1086,
+          "source": 0.0878
+        },
+        "meanSaturation": {
+          "render": 0.3233,
+          "source": 0.3924
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1483,
+          "source": 0.1154
+        },
+        "strongEdgeShare": {
+          "render": 0.0442,
+          "source": 0.0592
+        },
+        "quietEdgeShare": {
+          "render": 0.8722,
+          "source": 0.8051
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "warden-inlay-placement-source-crops.png",
+      "condition": "source-crops",
+      "sha256": "fcb696bb47fafc7d8583eef98ce31cb0a5333f2fc57fa76fd37c284c0218d51c",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Sword contact and upper inlay",
+          "metrics": {
+            "p50": {
+              "render": 0.8471,
+              "source": 0.7725
+            },
+            "p90": {
+              "render": 0.9765,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.7553,
+              "source": 0.7101
+            },
+            "brightShare": {
+              "render": 0.7008,
+              "source": 0.5302
+            },
+            "nearWhiteShare": {
+              "render": 0.1519,
+              "source": 0.2834
+            },
+            "meanSaturation": {
+              "render": 0.2765,
+              "source": 0.2231
+            },
+            "meanBlueMinusRed": {
+              "render": 0.06,
+              "source": 0.1015
+            },
+            "strongEdgeShare": {
+              "render": 0.0362,
+              "source": 0.0475
+            },
+            "quietEdgeShare": {
+              "render": 0.8989,
+              "source": 0.8602
+            }
+          }
+        },
+        {
+          "label": "Lower channel and gold bracket",
+          "metrics": {
+            "p50": {
+              "render": 0.7882,
+              "source": 0.6314
+            },
+            "p90": {
+              "render": 0.9529,
+              "source": 0.9412
+            },
+            "meanLuma": {
+              "render": 0.6829,
+              "source": 0.5933
+            },
+            "brightShare": {
+              "render": 0.5547,
+              "source": 0.2887
+            },
+            "nearWhiteShare": {
+              "render": 0.1003,
+              "source": 0.0878
+            },
+            "meanSaturation": {
+              "render": 0.343,
+              "source": 0.3924
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1519,
+              "source": 0.1154
+            },
+            "strongEdgeShare": {
+              "render": 0.039,
+              "source": 0.0592
+            },
+            "quietEdgeShare": {
+              "render": 0.8795,
+              "source": 0.8051
+            }
+          }
+        }
+      ],
+      "target": "blade-material-continuity-one.png",
+      "editRegions": [
+        [
+          0.206,
+          0.607,
+          0.247,
+          0.239
+        ],
+        [
+          0.413,
+          0.652,
+          0.587,
+          0.348
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 60782,
+          "meanChannelDelta": 0.0639,
+          "changedShare": 0.2182
+        },
+        "protected": {
+          "pixels": 176018,
+          "meanChannelDelta": 0.016,
+          "changedShare": 0.0383
+        }
+      }
+    },
+    {
+      "candidate": "warden-inlay-placement-with-example.png",
+      "condition": "with-example",
+      "sha256": "9b72c4fed4c40ad1df796e166fbae1fda0611a96e1a10d91a1865b2a27c78805",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Sword contact and upper inlay",
+          "metrics": {
+            "p50": {
+              "render": 0.8549,
+              "source": 0.7725
+            },
+            "p90": {
+              "render": 0.9765,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.7483,
+              "source": 0.7101
+            },
+            "brightShare": {
+              "render": 0.691,
+              "source": 0.5302
+            },
+            "nearWhiteShare": {
+              "render": 0.1538,
+              "source": 0.2834
+            },
+            "meanSaturation": {
+              "render": 0.288,
+              "source": 0.2231
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0614,
+              "source": 0.1015
+            },
+            "strongEdgeShare": {
+              "render": 0.0421,
+              "source": 0.0475
+            },
+            "quietEdgeShare": {
+              "render": 0.8846,
+              "source": 0.8602
+            }
+          }
+        },
+        {
+          "label": "Lower channel and gold bracket",
+          "metrics": {
+            "p50": {
+              "render": 0.7843,
+              "source": 0.6314
+            },
+            "p90": {
+              "render": 0.9569,
+              "source": 0.9412
+            },
+            "meanLuma": {
+              "render": 0.682,
+              "source": 0.5933
+            },
+            "brightShare": {
+              "render": 0.5468,
+              "source": 0.2887
+            },
+            "nearWhiteShare": {
+              "render": 0.1063,
+              "source": 0.0878
+            },
+            "meanSaturation": {
+              "render": 0.3477,
+              "source": 0.3924
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1476,
+              "source": 0.1154
+            },
+            "strongEdgeShare": {
+              "render": 0.0429,
+              "source": 0.0592
+            },
+            "quietEdgeShare": {
+              "render": 0.8738,
+              "source": 0.8051
+            }
+          }
+        }
+      ],
+      "target": "blade-material-continuity-one.png",
+      "editRegions": [
+        [
+          0.206,
+          0.607,
+          0.247,
+          0.239
+        ],
+        [
+          0.413,
+          0.652,
+          0.587,
+          0.348
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 60782,
+          "meanChannelDelta": 0.0578,
+          "changedShare": 0.1762
+        },
+        "protected": {
+          "pixels": 176018,
+          "meanChannelDelta": 0.018,
+          "changedShare": 0.0448
+        }
+      }
+    },
+    {
+      "candidate": "warden-inlay-placement-steel-paint.png",
+      "condition": "steel-paint",
+      "sha256": "321bb3ba5ac901a3a6e95360e446f9fc744efbbe8a24a1255288439c50642975",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Sword contact and upper inlay",
+          "metrics": {
+            "p50": {
+              "render": 0.8314,
+              "source": 0.7725
+            },
+            "p90": {
+              "render": 0.9569,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.7365,
+              "source": 0.7101
+            },
+            "brightShare": {
+              "render": 0.6455,
+              "source": 0.5302
+            },
+            "nearWhiteShare": {
+              "render": 0.1091,
+              "source": 0.2834
+            },
+            "meanSaturation": {
+              "render": 0.2972,
+              "source": 0.2231
+            },
+            "meanBlueMinusRed": {
+              "render": 0.068,
+              "source": 0.1015
+            },
+            "strongEdgeShare": {
+              "render": 0.0403,
+              "source": 0.0475
+            },
+            "quietEdgeShare": {
+              "render": 0.8959,
+              "source": 0.8602
+            }
+          }
+        },
+        {
+          "label": "Lower channel and gold bracket",
+          "metrics": {
+            "p50": {
+              "render": 0.702,
+              "source": 0.6314
+            },
+            "p90": {
+              "render": 0.9255,
+              "source": 0.9412
+            },
+            "meanLuma": {
+              "render": 0.6526,
+              "source": 0.5933
+            },
+            "brightShare": {
+              "render": 0.4147,
+              "source": 0.2887
+            },
+            "nearWhiteShare": {
+              "render": 0.0621,
+              "source": 0.0878
+            },
+            "meanSaturation": {
+              "render": 0.373,
+              "source": 0.3924
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1685,
+              "source": 0.1154
+            },
+            "strongEdgeShare": {
+              "render": 0.041,
+              "source": 0.0592
+            },
+            "quietEdgeShare": {
+              "render": 0.8858,
+              "source": 0.8051
+            }
+          }
+        }
+      ],
+      "target": "warden-inlay-placement-with-example.png",
+      "editRegions": [
+        [
+          0.42,
+          0.67,
+          0.58,
+          0.33
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 45580,
+          "meanChannelDelta": 0.0625,
+          "changedShare": 0.3818
+        },
+        "protected": {
+          "pixels": 191220,
+          "meanChannelDelta": 0.0134,
+          "changedShare": 0.0176
+        }
+      }
+    }
+  ]
+}

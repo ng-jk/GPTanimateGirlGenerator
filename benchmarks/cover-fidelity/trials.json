@@ -34058,6 +34058,144 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Collapse the waist loop into one narrowing sweep with two pointed tips beside the knee."
+    },
+    {
+      "candidate": "warden-inlay-placement-source-crops.png",
+      "sha256": "fcb696bb47fafc7d8583eef98ce31cb0a5333f2fc57fa76fd37c284c0218d51c",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden inlay, source-crops",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, warden inlay a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The diagonal sword and left-side credits align, while the pale foreground plate fills more of the lower cover."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "Lilac and navy dominate where the source has brighter white and yellow breaks."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "The long cyan inlay echoes the source motif with slimmer, more uniform outlines."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "Fine parallel brushing covers the plate where the source uses broader shadow planes."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The large serif masthead, stacked Japanese credits, and ringed volume badge preserve the hierarchy."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Repaint the foreground plate with two or three broad blue shadow shapes and confine fine brushing to the brightest bevels."
+    },
+    {
+      "candidate": "warden-inlay-placement-with-example.png",
+      "sha256": "9b72c4fed4c40ad1df796e166fbae1fda0611a96e1a10d91a1865b2a27c78805",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden inlay, with-example",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, warden inlay a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The sword arc and lower-right inlay carry the same visual flow, while the foreground plate occupies more space."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The main palette matches, with cooler steel and less of the source’s strong yellow and dark green contrast."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "Paired angular inlays echo the source geometry, though the surrounding seams are more even."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The fine satin grain across the plate is more uniform than the source’s broad, sharp-edged highlights."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The upper serif title, Japanese rubric, stacked credits, and volume badge retain the source’s reading order."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Strengthen the dark contours around the paired inlays and break the adjacent shine into larger, hard-edged facets."
+    },
+    {
+      "candidate": "warden-inlay-placement-steel-paint.png",
+      "sha256": "321bb3ba5ac901a3a6e95360e446f9fc744efbbe8a24a1255288439c50642975",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden inlay, steel-paint",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, warden steel a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The diagonal sword and forward pose align, but the lower-right plate occupies more of the frame."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The pink and navy palette is close, while saturated blue replaces much of the source’s white space."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "The hair and sleeve contours are busier, and the plate outlines are more mechanically even."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "The sword and plate fade through smooth blue-white gradients where the source uses abrupt, narrow reflections."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The oversized serif masthead and numbered seal read clearly, with the credit stack sitting lower."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Widen the dark sword bevel and cut the adjacent white reflection into two hard-edged bands."
     }
   ],
   "crossChecks": [
@@ -50647,6 +50785,105 @@
         "type": 98
       },
       "note": "Narrow the lower pink sweep and lift it off the knee to restore the open gap around the belt."
+    },
+    {
+      "candidate": "blade-material-continuity-one.png",
+      "reference": "ref-19",
+      "group": "warden-inlay-a",
+      "scores": {
+        "style": 75,
+        "quality": 88,
+        "type": 95
+      },
+      "note": "Move the cyan accent onto the foreground plate and shape it around a dark, irregular split."
+    },
+    {
+      "candidate": "blade-material-continuity-one.png",
+      "reference": "ref-19",
+      "group": "warden-inlay-b",
+      "scores": {
+        "style": 77,
+        "quality": 86,
+        "type": 95
+      },
+      "note": "Move the cyan gem from the credit-side trim onto the shield face and shape it into two angular insets."
+    },
+    {
+      "candidate": "warden-inlay-placement-source-crops.png",
+      "reference": "ref-19",
+      "group": "warden-inlay-b",
+      "scores": {
+        "style": 80,
+        "quality": 88,
+        "type": 95
+      },
+      "note": "Repaint the shield as distinct light and mid-blue facets, keeping brushed highlights near the edges and inlay."
+    },
+    {
+      "candidate": "warden-inlay-placement-with-example.png",
+      "reference": "ref-19",
+      "group": "warden-inlay-b",
+      "scores": {
+        "style": 80,
+        "quality": 89,
+        "type": 95
+      },
+      "note": "Lengthen the lower cyan inset toward the shield tip and vary its dark outline weight at each bend."
+    },
+    {
+      "candidate": "blade-material-continuity-one.png",
+      "reference": "ref-19",
+      "group": "warden-steel-a",
+      "scores": {
+        "style": 76,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Move the bright cyan crest onto the lower-right plate so it supports the foreground without competing with the credits."
+    },
+    {
+      "candidate": "warden-inlay-placement-with-example.png",
+      "reference": "ref-19",
+      "group": "warden-steel-a",
+      "scores": {
+        "style": 78,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Replace the feathery plate streaks with a few hard-edged white facets that follow its bends."
+    },
+    {
+      "candidate": "warden-inlay-placement-with-example.png",
+      "reference": "ref-19",
+      "group": "warden-steel-b",
+      "scores": {
+        "style": 77,
+        "quality": 89,
+        "type": 97
+      },
+      "note": "Break the shield’s broad white streaks into short, irregular highlights that stop at each panel edge."
+    },
+    {
+      "candidate": "warden-inlay-placement-steel-paint.png",
+      "reference": "ref-19",
+      "group": "warden-steel-b",
+      "scores": {
+        "style": 80,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Widen the blade’s dark spine through the central arc and interrupt its even grain with a few short blue-white edge streaks."
+    },
+    {
+      "candidate": "blade-material-continuity-one.png",
+      "reference": "ref-19",
+      "group": "warden-steel-b",
+      "scores": {
+        "style": 77,
+        "quality": 88,
+        "type": 97
+      },
+      "note": "Set the cyan shape into the shield face and use a dark ink border to separate it from the surrounding blue-gray planes."
     }
   ]
 }

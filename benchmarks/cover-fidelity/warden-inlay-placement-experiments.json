@@ -1,0 +1,72 @@
+{
+  "method": "Compare a paired silver inlay edit with source crops alone and an added generated placement precedent. Follow up by repainting only the surrounding plate.",
+  "origin": "generated-retouch",
+  "reference": "ref-19",
+  "anchor": "blade-material-continuity-one.png",
+  "sampling": "regions/warden-inlay-placement.json",
+  "reviewRegions": "regions/warden-inlay-placement.json",
+  "draft": "drafts/warden-inlay-placement.json",
+  "matrix": "drafts/warden-inlay-placement-matrix.json",
+  "followUpDraft": "drafts/warden-inlay-placement-steel-paint.json",
+  "boards": [
+    {
+      "file": "warden-inlay-placement-finish.png",
+      "recipe": "boards/warden-inlay-placement-finish.json",
+      "sha256": "f907e9aa7e91e52845a6206d3b3b5546cb95e743b4a62bd282b16b2410ab4a18"
+    },
+    {
+      "file": "warden-inlay-placement-example.png",
+      "recipe": "boards/warden-inlay-placement-example.json",
+      "sha256": "3a89d41cace08dbb36964bfa3e61c12d4c90daadb0741351826c75ce5638d64f"
+    }
+  ],
+  "historicalExample": {
+    "file": "blade-lower-geometry-blade-contact.png",
+    "sha256": "7a1f31426f3be45e3acd7b903d59fd3390250e6870a849ed83d04690b30f9b5e"
+  },
+  "conditions": [
+    {
+      "candidate": "warden-inlay-placement-source-crops.png",
+      "condition": "source-crops",
+      "attachments": [
+        "blade-material-continuity-one.png",
+        "warden-inlay-placement-finish.png"
+      ],
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nSeat two separate pale-blue inlay shapes inside the large silver armor plate.\n\nChange only these elements:\n- Move the small ice-blue ornament currently attached to the cloth left of the gold bracket into the face of the large lower silver plate. Fit its upper part as one narrow tilted pale-blue lozenge just below the curved foreground blade at about three fifths across the page. The blade overlaps its tip in front. Leave a short smooth silver bridge below the lozenge. Below that bridge seat a separate narrow cyan-gray channel, with one hooked step bending down-left into the center of the same silver face.\n- Make both inlays recessed within the same existing metal. Use a thin dark-blue contact edge, a short pale-blue inner face, and restrained cream reflections. Continue the surrounding silver brushwork naturally around the openings. Keep the original gold bracket separate on the left. Restore dark blue cloth where the old small ice-blue ornament was. Keep the original red piping and two blade silhouettes exactly as drawn. Avoid neon bloom and new jewelry.\n\nPreserve these elements:\n- Keep the original adult figure, face, pose, pink hair, guard, both swords, silhouette, white opening, shoulder and plate outlines, left credits and volume badge. Preserve existing steel paint outside the two openings, every printed word, and the exact full-bleed 106:183 page. Return the whole cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this exact complete generated cover for the edit.\nImage 2 (finish): Use the close-ups for broad silver and blue-gray paint, a narrow cyan inlay, the navy rim and small warm accents. Keep the art and editorial forms of the complete first image.\n\nKeep the image free of extra studs, glow outside the inlay, new lettering, border.",
+      "changes": {
+        "added": [],
+        "removed": [],
+        "replaced": []
+      },
+      "target": "blade-material-continuity-one.png"
+    },
+    {
+      "candidate": "warden-inlay-placement-with-example.png",
+      "condition": "with-example",
+      "attachments": [
+        "blade-material-continuity-one.png",
+        "warden-inlay-placement-finish.png",
+        "warden-inlay-placement-example.png"
+      ],
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nSeat two separate pale-blue inlay shapes inside the large silver armor plate.\n\nChange only these elements:\n- Move the small ice-blue ornament currently attached to the cloth left of the gold bracket into the face of the large lower silver plate. Fit its upper part as one narrow tilted pale-blue lozenge just below the curved foreground blade at about three fifths across the page. The blade overlaps its tip in front. Leave a short smooth silver bridge below the lozenge. Below that bridge seat a separate narrow cyan-gray channel, with one hooked step bending down-left into the center of the same silver face.\n- Make both inlays recessed within the same existing metal. Use a thin dark-blue contact edge, a short pale-blue inner face, and restrained cream reflections. Continue the surrounding silver brushwork naturally around the openings. Keep the original gold bracket separate on the left. Restore dark blue cloth where the old small ice-blue ornament was. Keep the original red piping and two blade silhouettes exactly as drawn. Avoid neon bloom and new jewelry.\n\nPreserve these elements:\n- Keep the original adult figure, face, pose, pink hair, guard, both swords, silhouette, white opening, shoulder and plate outlines, left credits and volume badge. Preserve existing steel paint outside the two openings, every printed word, and the exact full-bleed 106:183 page. Return the whole cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this exact complete generated cover for the edit.\nImage 2 (finish): Use the close-ups for broad silver and blue-gray paint, a narrow cyan inlay, the navy rim and small warm accents. Keep the art and editorial forms of the complete first image.\nImage 3 (layout): This earlier generated crop demonstrates the small upper shape disappearing under the curved sword and the separate stepped lower channel. Place both farther inside the silver face at the location described in the prompt. Keep the exact blade and all other art from Image 1.\n\nKeep the image free of extra studs, glow outside the inlay, new lettering, border.",
+      "changes": {
+        "added": [
+          "example"
+        ],
+        "removed": [],
+        "replaced": []
+      },
+      "target": "blade-material-continuity-one.png"
+    },
+    {
+      "candidate": "warden-inlay-placement-steel-paint.png",
+      "condition": "steel-paint",
+      "attachments": [
+        "warden-inlay-placement-with-example.png",
+        "warden-inlay-placement-finish.png"
+      ],
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRepaint only the large silver face next to the two existing cyan inlays.\n\nChange only these elements:\n- Keep the sword and both cyan inlays exactly as drawn, along with their ink contours and the narrow silver bridge between them. Repaint only the broad silver face around those two inlays to the right of the gold bracket. Combine the long white streaks into one broad softly lit pale silver-blue plane and two slightly darker blue-gray facets that follow the real stepped panel. Give the lower-right facet a soft triangular turn into periwinkle.\n- Keep the white light short at the point where the silver changes angle. Let one small brush accent echo each inlay bend. Keep the existing panel seam firm and thin, with broad quiet paint on both sides. Leave the gold and all blades, jacket, hands, face and text untouched. Hold the complete crop and page ratio.\n\nPreserve these elements:\n- Keep the original adult figure, face, pose, pink hair, guard, both swords, silhouette, white opening, shoulder and plate outlines, left credits and volume badge. Preserve existing steel paint outside the two openings, every printed word, and the exact full-bleed 106:183 page. Return the whole cover.\n\nImage inputs in attachment order:\nImage 1 (target): Use this exact complete generated cover for the edit.\nImage 2 (finish): Use the close-ups for broad silver and blue-gray paint, a narrow cyan inlay, the navy rim and small warm accents. Keep the art and editorial forms of the complete first image.\n\nKeep the image free of extra studs, glow outside the inlay, new lettering, border.",
+      "target": "warden-inlay-placement-with-example.png"
+    }
+  ]
+}

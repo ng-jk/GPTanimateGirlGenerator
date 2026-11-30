@@ -927,6 +927,12 @@ Both variants used the same paint directions and two source crops. One kept the 
 
 The narrowed lock scored 90 and 87 for style, compared with 84 and 82 for paint alone and 81 and 80 for the starting cover. Its finish scores were 94 and 95. Both reviewers saw a clearer diagonal across the waist. One still saw too many parallel strand lines and a smooth highlight. Both edits held the original 954 × 1648 dimensions. The narrowed version changed 1.83% of sampled pixels outside the planned window, compared with 2.30% for paint alone. It enters the shortlist at 87, keeping the ten-cover average at 81.7. Zero covers meet 100 for style. The ledger holds 740 complete covers and 1,307 blind rechecks. [Blind comparisons](epee-waist-lock-paired.json) · [Frame and paint measurements](epee-waist-lock-measurements.json)
 
+## Moving Steel Warden's cyan inlay onto the plate
+
+Two edits moved the cyan ornament off the left cloth and formed two separate inlays in the silver plate. The first used the original source crops. The second added a crop from an earlier generated cover showing the sword overlap. Both beat the selected cover in their first two matched style reviews. The source-crop edit scored 77 and 80 for style, with finish scores of 90 and 88. The generated-example edit scored 78 and 80 for style, with finish scores of 91 and 89. Reviewers still saw too much even grain and sheen across the plate. [Exact prompts and crop recipes](warden-inlay-placement-experiments.json) · [Blind comparisons](warden-inlay-placement-paired.json)
+
+The follow-up reduced the plate sheen while preserving the new inlays. The median luminance of the lower detail crop fell from 0.784 to 0.702 against 0.631 in the source. It met the finish minimum in both reviews, but its style scores split against the selected cover at 75 to 76 and 80 to 77. All three renders stayed within 0.07% of the reference ratio. The shortlist remains at 81.7 with zero of ten at 100. The ledger holds 743 complete covers and 1,316 blind rechecks. [Frame, paint and drift measurements](warden-inlay-placement-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

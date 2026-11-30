@@ -1,0 +1,51 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Seat two separate pale-blue inlay shapes inside the large silver armor plate.",
+  "focal": "An inset face beginning under the curved sword and a separate stepped channel below.",
+  "decisions": {
+    "moment": "Preserve the original adult pose and action.",
+    "values": "Use broad and clearly related dark and light planes.",
+    "light": "Place short local reflections where the material turns.",
+    "space": "Preserve the rest of the complete cover and its edge contacts.",
+    "color": "Use the same calm cool pale paint across visually related surfaces.",
+    "material": "Use short contact ink and controlled edge softness.",
+    "finish": "Preserve the complete original editorial and paint system."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/blade-material-continuity-one.png",
+      "use": "Use this exact complete generated cover for the edit."
+    },
+    {
+      "id": "finish",
+      "role": "finish",
+      "file": "../reference-inputs/warden-inlay-placement-finish.png",
+      "use": "Use the close-ups for broad silver and blue-gray paint, a narrow cyan inlay, the navy rim and small warm accents. Keep the art and editorial forms of the complete first image."
+    },
+    {
+      "id": "example",
+      "role": "layout",
+      "file": "../reference-inputs/warden-inlay-placement-example.png",
+      "use": "This earlier generated crop demonstrates the small upper shape disappearing under the curved sword and the separate stepped lower channel. Place both farther inside the silver face at the location described in the prompt. Keep the exact blade and all other art from Image 1."
+    }
+  ],
+  "change": [
+    "Move the small ice-blue ornament currently attached to the cloth left of the gold bracket into the face of the large lower silver plate. Fit its upper part as one narrow tilted pale-blue lozenge just below the curved foreground blade at about three fifths across the page. The blade overlaps its tip in front. Leave a short smooth silver bridge below the lozenge. Below that bridge seat a separate narrow cyan-gray channel, with one hooked step bending down-left into the center of the same silver face.",
+    "Make both inlays recessed within the same existing metal. Use a thin dark-blue contact edge, a short pale-blue inner face, and restrained cream reflections. Continue the surrounding silver brushwork naturally around the openings. Keep the original gold bracket separate on the left. Restore dark blue cloth where the old small ice-blue ornament was. Keep the original red piping and two blade silhouettes exactly as drawn. Avoid neon bloom and new jewelry."
+  ],
+  "preserve": [
+    "Keep the original adult figure, face, pose, pink hair, guard, both swords, silhouette, white opening, shoulder and plate outlines, left credits and volume badge. Preserve existing steel paint outside the two openings, every printed word, and the exact full-bleed 106:183 page. Return the whole cover."
+  ],
+  "exclude": [
+    "extra studs",
+    "glow outside the inlay",
+    "new lettering",
+    "border"
+  ]
+}
