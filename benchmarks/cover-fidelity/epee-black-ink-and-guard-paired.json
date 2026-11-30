@@ -1,0 +1,535 @@
+{
+  "anchor": "epee-rear-hair-paint-planes-words.png",
+  "references": [
+    "ref-03"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, a",
+    "independent blind visual reviewer, b",
+    "independent blind visual reviewer, c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "epee-black-ink-and-guard-ink-and-guard.png",
+      "reviewed": 3,
+      "wins": 3,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 83,
+        "median": 85,
+        "maximum": 86
+      },
+      "pairedStyleDifference": {
+        "minimum": 4,
+        "median": 4,
+        "maximum": 4
+      },
+      "quality": {
+        "minimum": 89,
+        "median": 92,
+        "maximum": 94
+      },
+      "type": {
+        "minimum": 96,
+        "median": 97,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, a",
+          "anchorStyle": 81,
+          "style": 85,
+          "quality": 92,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, b",
+          "anchorStyle": 82,
+          "style": 86,
+          "quality": 89,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, c",
+          "anchorStyle": 79,
+          "style": 83,
+          "quality": 94,
+          "type": 97
+        }
+      ]
+    },
+    {
+      "candidate": "epee-black-ink-and-guard-ink.png",
+      "reviewed": 3,
+      "wins": 3,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 80,
+        "median": 83,
+        "maximum": 84
+      },
+      "pairedStyleDifference": {
+        "minimum": 1,
+        "median": 2,
+        "maximum": 2
+      },
+      "quality": {
+        "minimum": 88,
+        "median": 92,
+        "maximum": 94
+      },
+      "type": {
+        "minimum": 96,
+        "median": 97,
+        "maximum": 98
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, a",
+          "anchorStyle": 81,
+          "style": 83,
+          "quality": 92,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, b",
+          "anchorStyle": 82,
+          "style": 84,
+          "quality": 88,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, c",
+          "anchorStyle": 79,
+          "style": 80,
+          "quality": 94,
+          "type": 97
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "a": [
+      {
+        "candidate": "epee-black-ink-and-guard-ink-and-guard.png",
+        "sha256": "6ce28fa5dc67534bdaa1f02b282283598ae7fd9b9e2faac94782b327b3a417c4",
+        "origin": "generated-retouch",
+        "variant": "Épée black masthead ink and sword guard, ink-and-guard",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised arm frames the face, the blade divides the cover, and the credits occupy a clear pocket of white."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The indigo shadows and pink highlights are close, though the hair has fewer yellow rim flashes."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The upper lashes and fingertips have heavier, more uniform black contours than the reference."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The olive-gold guard is close in hue, with a deeper recessed rim and more finely resolved ornament."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The flat black serif title and stacked credits match the print hierarchy. The lower wordmark reads wider and lighter."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Taper the black contour around the upper glove's fingertips, keeping full weight where the fingers overlap the handle."
+      },
+      {
+        "candidate": "epee-rear-hair-paint-planes-words.png",
+        "sha256": "6484fb584e5ead67fd1c11ca22be628aaa2487c4c3a8a51348a81c73e5e8564c",
+        "origin": "generated-retouch",
+        "variant": "Épée rear hair paint planes, words",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The arm, blade, and chains preserve the foreground-to-background layering and the white space around the badge."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The blue blade and violet uniform are close, while the guard reads orange and the side lighting on the hair is less yellow."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The angular eyes and pointed chin fit the reference, with stronger black line weight around the lashes and hands."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The orange guard has a deep polished bevel and a row of bright glints. The reference uses broader, softer metal reflections."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The credits and volume badge sit in familiar positions. Purple and gray shading makes the oversized serif title look glossy."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the guard's front bevel as a shallow olive-gold band with one broad yellow reflection."
+      },
+      {
+        "candidate": "epee-black-ink-and-guard-ink.png",
+        "sha256": "243e99a1d77070a11904bad50108f340516ed9481bfb1a5aa91e961ef4d3b046",
+        "origin": "generated-retouch",
+        "variant": "Épée black masthead ink and sword guard, ink",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The face, raised sleeve, and blade create a similar silhouette, with a slight increase in white space along the lower right."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The pink-violet hair and cyan steel carry the reference palette, while the uniform midtones are cooler and the guard is warmer."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The sharp eyes and smirk are close, though the fingers have firmer black edges and the bangs are split into more fine strands."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The copper-orange guard is rendered with a deep bevel and small specular dots that make it look more polished than the reference."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The flat black serif title, red script, and round numeral form a close hierarchy. The bottom imprint is thinner and wider."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the row of point highlights on the guard with a single uneven yellow-gold brushstroke across the front edge."
+      }
+    ],
+    "b": [
+      {
+        "candidate": "epee-rear-hair-paint-planes-words.png",
+        "sha256": "6484fb584e5ead67fd1c11ca22be628aaa2487c4c3a8a51348a81c73e5e8564c",
+        "origin": "generated-retouch",
+        "variant": "Épée rear hair paint planes, words",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised arm and vertical blade frame the face, with more open space around the lower hair."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The violet sleeve shadows are lighter and the pale highlights are pinker."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The narrowed eyes and angular bangs echo the reference, while the glove fingers have heavier contours."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The guard has a row of sharp orange glints, and directional brush marks are conspicuous across the cloth."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The credits, badge, and imprint sit in familiar positions, while the plum gradient softens the oversized masthead."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the sword guard as a flatter olive-gold disc with a broad yellow edge light and a small rust-red reflection."
+      },
+      {
+        "candidate": "epee-black-ink-and-guard-ink.png",
+        "sha256": "243e99a1d77070a11904bad50108f340516ed9481bfb1a5aa91e961ef4d3b046",
+        "origin": "generated-retouch",
+        "variant": "Épée black masthead ink and sword guard, ink",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The arm, blade, and chain establish the reference's layering, with wider white wedges between the lower hair shapes."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The gloves and blade carry the cyan bounce, but the purple uniform shadows are shallower."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The slanted eyelids and overlapping bangs are close to the reference, while the lower glove has more segmented finger lines."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The orange guard has a deep polished rim and a string of pinpoints, and the cloth shows broad brush streaks."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The solid black serif masthead and stacked Japanese credits fit the reference, while the wider imprint reaches left of the blade."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Flatten the sword guard's recessed rim and replace the string of orange glints with two broader yellow and rust color masses."
+      },
+      {
+        "candidate": "epee-black-ink-and-guard-ink-and-guard.png",
+        "sha256": "6ce28fa5dc67534bdaa1f02b282283598ae7fd9b9e2faac94782b327b3a417c4",
+        "origin": "generated-retouch",
+        "variant": "Épée black masthead ink and sword guard, ink-and-guard",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The arm and blade reproduce the face opening and the title overlap, with more white breaking up the lower hair."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The yellow-olive guard and cyan blade are close to the reference palette, while the uniform shadows stay brighter."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The sharp lids and pointed fringe match the expression, while the glove contours are thicker and more segmented."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The guard's muted gold is closer to the reference, though the hard flare and even brush streaks across the uniform remain prominent."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The flat black masthead and compact right-side credits read well, while the longer footer imprint spans more of the cover."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the raised sleeve and chest with broader, smoother shadow masses and reserve crisp painted accents for the fold edges."
+      }
+    ],
+    "c": [
+      {
+        "candidate": "epee-rear-hair-paint-planes-words.png",
+        "sha256": "6484fb584e5ead67fd1c11ca22be628aaa2487c4c3a8a51348a81c73e5e8564c",
+        "origin": "generated-retouch",
+        "variant": "Épée rear hair paint planes, words",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The raised sleeve, vertical blade and chain preserve the main hierarchy. The bent knee and sweeping fabric fill more of the lower crop."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The bodice stays bright violet where the source falls into deep blue-black, and the hair carries fewer yellow reflections."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The sharp eyes and smirk are close. The fringe reads as a broad sheet, and the thick glove contour separates it more strongly from the title."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The orange guard has a deep black rim and a row of bright specular dots. The source uses flatter yellow-green metal with broader highlights."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title, credits, badge and footer occupy corresponding positions. A purple sheen interrupts the source’s solid black masthead."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the sword guard in muted yellow-green gold with a thin outline and broad, broken highlights."
+      },
+      {
+        "candidate": "epee-black-ink-and-guard-ink-and-guard.png",
+        "sha256": "6ce28fa5dc67534bdaa1f02b282283598ae7fd9b9e2faac94782b327b3a417c4",
+        "origin": "generated-retouch",
+        "variant": "Épée black masthead ink and sword guard, ink-and-guard",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The raised arm crosses the oversized title at a similar angle, and the blade separates the face from the credits. The lower fabric fans out more broadly."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The subdued yellow guard approaches the source palette. The bodice and fringe still have lighter, more even violet midtones."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The face preserves the angled gaze and slight smile. The fringe is broader and less divided, and the glove grip has heavier black edges."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Broad gold reflections bring the guard closer to the source. The blue inset and its surrounding recess still read as polished jewelry."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The solid black masthead and right-hand credits reproduce the source hierarchy. The longer footer begins farther left and spans a white gap."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Deepen the bodice shadows to blue-black beneath the raised arm and across the lower chest, keeping the pink-violet light on the upper-facing fabric."
+      },
+      {
+        "candidate": "epee-black-ink-and-guard-ink.png",
+        "sha256": "243e99a1d77070a11904bad50108f340516ed9481bfb1a5aa91e961ef4d3b046",
+        "origin": "generated-retouch",
+        "variant": "Épée black masthead ink and sword guard, ink",
+        "references": [
+          "ref-03"
+        ],
+        "reviewer": "independent blind visual reviewer, c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The sword, raised sleeve and peripheral chain create the same depth order. The knee and fabric are larger shapes along the lower edge."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The cool cyan blade and pink glove lighting are close. The vivid orange guard and bright purple bodice shift the palette warmer and lighter."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The narrowed eyes, pink irises and smile follow the source expression. The large connected fringe and strongly outlined glove fingers look more uniform."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The guard’s black recess and pinpoints of white give it a glossy, machined finish. The source guard looks flatter and less reflective."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The near-black masthead and upper Japanese line establish a close title hierarchy. The footer crosses the blade and white field."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Flatten the guard’s recess and replace the bright orange edge and pinpoint reflections with a muted ochre rim and a few broad yellow highlights."
+      }
+    ]
+  }
+}

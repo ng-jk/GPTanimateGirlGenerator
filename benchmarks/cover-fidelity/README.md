@@ -1109,6 +1109,12 @@ Both edits asked for solid near-black masthead ink, wider side bleed and a conde
 
 The words-only edit changed 1.05% of sampled pixels outside the two print windows, compared with 3.60% for the proof. The original stays in the selection at a ten-cover average of 81.2, with zero at 100. The ledger holds 802 renders and 1,539 blind rechecks. [Frame and drift measurements](epee-masthead-and-imprint-measurements.json)
 
+## Restoring black ink and simplifying Épée's gold guard
+
+Both edits neutralized the original masthead ink while preserving its shapes and the widely tracked footer. The second also replaced the guard's row of pinpoint glints with broader yellow-gold and olive paint. The combined edit won all three style comparisons against both other covers, scoring 85, 86 and 83. The ink-only edit scored 83, 84 and 80. The selected cover scored 81, 82 and 79. The combined edit scored 92, 89 and 94 for finish. Reviewers still saw a deep recessed guard, heavy glove ink and brighter violet cloth shadows than in the reference. [Exact prompts and crop recipe](epee-black-ink-and-guard-experiments.json) · [Blind comparisons](epee-black-ink-and-guard-paired.json)
+
+Both stayed within 0.13% of the source ratio. The combined edit changed 1.81% of sampled pixels outside the planned windows, compared with 1.72% for ink alone. Each received one finish score below 90. The ten-cover shortlist averages 81.2, with zero at 100. The ledger holds 804 renders and 1,546 blind rechecks. [Frame, paint and drift measurements](epee-black-ink-and-guard-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
