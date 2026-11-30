@@ -1,0 +1,45 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Retouch one fold of dark blue cloth at the hip on the existing original Profile Runner manga volume.",
+  "focal": "The existing look back over the shoulder, with a smaller blue reflected light below.",
+  "decisions": {
+    "moment": "The adult courier looks back and keeps her original book and gloves.",
+    "values": "Keep the large charcoal teal shadow and paint one short intermediate-blue patch.",
+    "light": "A firm light-facing edge at one fold, then a slower falloff toward the nearby shadow.",
+    "space": "Preserve the current waist and hip contours and their overlaps with the glove and white paper.",
+    "color": "Muted petrol blue over deep blue-green, with slightly blue-gray edges in the light.",
+    "material": "Smooth opaque fabric paint, with one angular break inside the large soft plane.",
+    "finish": "Keep exact editorial layers, outline and trim."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/profile-fold-pass-combined.png",
+      "use": "This whole generated cover is the one image to retouch. Preserve all areas outside the single hip panel."
+    },
+    {
+      "id": "paint",
+      "role": "finish",
+      "file": "../reference-inputs/profile-hip-fold-edged-light-board.png",
+      "use": "Use the left crop for its compact angular light that stops at a dark fold. The right crop shows how opaque blue and navy step into one another. Apply only that paint treatment to the existing hip contour and original folds of Image 1."
+    }
+  ],
+  "change": [
+    "On the existing hip just below the waist seam and beside the glove, condense its large diffuse teal highlight into one small, low-contrast, angled blue plane. Begin at the existing diagonal fold with a firm slightly uneven upper edge and let the patch fade into deep navy in the lower half. Keep the broader surrounding cloth in quiet blue-green shadow. Leave the narrow dark fold beneath the reflection readable with a short dark blue edge. Use the same shape and color family as the existing costume. Keep both outer contours of the hip, the exact waist and leg shapes, and the glove and cuff overlaps intact."
+  ],
+  "preserve": [
+    "Retain the full 477:824 portrait cover, exact original adult character, hair color and locks, face, pose, jacket sleeve and stripe, pink inset, cuffs, hands, book at the right trim, white paper, exact masthead, Japanese text, volume 4 and imprint."
+  ],
+  "exclude": [
+    "bright cyan streak",
+    "grain",
+    "changed silhouette",
+    "border",
+    "new lettering"
+  ]
+}

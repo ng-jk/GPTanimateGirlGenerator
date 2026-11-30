@@ -38704,6 +38704,52 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Broaden the angular cast shadow beside the skirt and give its lower turn a steeper diagonal."
+    },
+    {
+      "candidate": "profile-hip-fold-edged-light.png",
+      "sha256": "78cf85f5ed6c88c9520d1b7cae62818aa24cd3b6a51a1f7d1c74a7219f4aebbc",
+      "origin": "generated-retouch",
+      "variant": "Profile Runner hip fold paint, board",
+      "references": [
+        "ref-15"
+      ],
+      "reviewer": "independent blind visual reviewer, profile-hip-fold-edged-light a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "The backward lean, sweeping hair, low hand, and cropped book preserve the source’s silhouette. The head sits slightly lower."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The navy, pink, white, and red relationships read clearly. The suit runs darker and more teal, with less value separation at the hip."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "The contours are clean. The glove, fabric creases, and hair interiors have softer line accents and fewer angular breaks."
+        },
+        "material": {
+          "score": 12,
+          "evidence": "The glove and hair have continuous gloss. The hip has a broad smooth gradient where the source shows layered color planes."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The oversized serif masthead, Japanese title, volume badge, stacked credits, and footer reproduce the hierarchy closely. The footer lettering is smaller."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Add one broad, angular blue midtone to the upper hip, with a crisp break just behind the cuff and a softer edge toward the thigh."
     }
   ],
   "crossChecks": [
@@ -59528,6 +59574,61 @@
         "type": 96
       },
       "note": "Replace the soft thigh crease with a single angular mauve cast shadow beside a pale pink highlight."
+    },
+    {
+      "candidate": "profile-fold-pass-combined.png",
+      "reference": "ref-15",
+      "group": "profile-hip-fold-edged-light-a",
+      "scores": {
+        "style": 79,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Reshape the long diagonal hip highlight into a wider, shorter blue fold with a broken edge at the side seam."
+    },
+    {
+      "candidate": "profile-hip-fold-edged-light.png",
+      "reference": "ref-15",
+      "group": "profile-hip-fold-edged-light-b",
+      "scores": {
+        "style": 74,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Add a broad, angular mid-blue cloth plane below the upper hip seam and taper it toward the glove-side fold."
+    },
+    {
+      "candidate": "profile-fold-pass-combined.png",
+      "reference": "ref-15",
+      "group": "profile-hip-fold-edged-light-b",
+      "scores": {
+        "style": 77,
+        "quality": 93,
+        "type": 96
+      },
+      "note": "Break the long, soft hip highlight into two wider, angular painted planes that follow the upper fold and outer contour."
+    },
+    {
+      "candidate": "profile-fold-pass-combined.png",
+      "reference": "ref-15",
+      "group": "profile-hip-fold-edged-light-c",
+      "scores": {
+        "style": 77,
+        "quality": 96,
+        "type": 97
+      },
+      "note": "Replace the soft outer-hip gradient with a broad angular blue highlight beside the cuff and two stepped teal shadow planes following the diagonal seam."
+    },
+    {
+      "candidate": "profile-hip-fold-edged-light.png",
+      "reference": "ref-15",
+      "group": "profile-hip-fold-edged-light-c",
+      "scores": {
+        "style": 75,
+        "quality": 95,
+        "type": 97
+      },
+      "note": "Widen the blue accent upward from the cuff into a faceted midtone across the upper hip, with a softer secondary plane toward the outer contour."
     }
   ]
 }

@@ -1,0 +1,347 @@
+{
+  "anchor": "profile-fold-pass-combined.png",
+  "references": [
+    "ref-15"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, profile-hip-fold-edged-light a",
+    "independent blind visual reviewer, profile-hip-fold-edged-light b",
+    "independent blind visual reviewer, profile-hip-fold-edged-light c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "profile-hip-fold-edged-light.png",
+      "reviewed": 3,
+      "wins": 0,
+      "ties": 0,
+      "losses": 3,
+      "style": {
+        "minimum": 74,
+        "median": 75,
+        "maximum": 77
+      },
+      "pairedStyleDifference": {
+        "minimum": -3,
+        "median": -2,
+        "maximum": -2
+      },
+      "quality": {
+        "minimum": 92,
+        "median": 92,
+        "maximum": 95
+      },
+      "type": {
+        "minimum": 96,
+        "median": 97,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, profile-hip-fold-edged-light a",
+          "anchorStyle": 79,
+          "style": 77,
+          "quality": 92,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, profile-hip-fold-edged-light b",
+          "anchorStyle": 77,
+          "style": 74,
+          "quality": 92,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, profile-hip-fold-edged-light c",
+          "anchorStyle": 77,
+          "style": 75,
+          "quality": 95,
+          "type": 97
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "a": [
+      {
+        "candidate": "profile-hip-fold-edged-light.png",
+        "sha256": "78cf85f5ed6c88c9520d1b7cae62818aa24cd3b6a51a1f7d1c74a7219f4aebbc",
+        "origin": "generated-retouch",
+        "variant": "Profile Runner hip fold paint, board",
+        "references": [
+          "ref-15"
+        ],
+        "reviewer": "independent blind visual reviewer, profile-hip-fold-edged-light a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The backward lean, sweeping hair, low hand, and cropped book preserve the source’s silhouette. The head sits slightly lower."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The navy, pink, white, and red relationships read clearly. The suit runs darker and more teal, with less value separation at the hip."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The contours are clean. The glove, fabric creases, and hair interiors have softer line accents and fewer angular breaks."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "The glove and hair have continuous gloss. The hip has a broad smooth gradient where the source shows layered color planes."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif masthead, Japanese title, volume badge, stacked credits, and footer reproduce the hierarchy closely. The footer lettering is smaller."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add one broad, angular blue midtone to the upper hip, with a crisp break just behind the cuff and a softer edge toward the thigh."
+      },
+      {
+        "candidate": "profile-fold-pass-combined.png",
+        "sha256": "4e5a0a8ae0e54dbeb608a012bd3e5802abc956895d172db3022112d6f0c83e13",
+        "origin": "generated-retouch",
+        "variant": "fold pass order, combined",
+        "references": [
+          "ref-15"
+        ],
+        "reviewer": "independent blind visual reviewer, profile-hip-fold-edged-light a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The pose, crop, and look-back silhouette closely follow the source. The hair spreads farther horizontally below the masthead."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The brighter hip accents bring the value separation closer to the source. The surrounding suit still reads darker and more teal."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The dress outline tracks the source closely. The glove seams and fabric folds have fewer crisp, angular accents."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The added hip folds give the cloth more structure. Their long, soft highlights still differ from the source’s wider, stepped patches of blue."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The masthead and left-side badge and credits preserve the source’s reading order. The imprint is more finely lettered."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Reshape the long diagonal hip highlight into a wider, shorter blue fold with a broken edge at the side seam."
+      }
+    ],
+    "b": [
+      {
+        "candidate": "profile-hip-fold-edged-light.png",
+        "sha256": "78cf85f5ed6c88c9520d1b7cae62818aa24cd3b6a51a1f7d1c74a7219f4aebbc",
+        "origin": "generated-retouch",
+        "variant": "Profile Runner hip fold paint, board",
+        "references": [
+          "ref-15"
+        ],
+        "reviewer": "independent blind visual reviewer, profile-hip-fold-edged-light b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The backward glance and cropped figure follow the source. The hair fans lower and the lower torso reads broader."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The teal, pink and red relationships carry over. Cooler hair and a darker hip reduce the source’s warm and midtone accents."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The seams and contours are well placed. Glove creases and cuff edges use cleaner, more uniform lines."
+          },
+          "material": {
+            "score": 11,
+            "evidence": "The hip has a continuous dark gradient and a narrow blue accent. The source uses a broad, angular light patch and distinct fold planes."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The black masthead, red Japanese line and green volume seal preserve the hierarchy. The bottom imprint is smaller and lighter."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Add a broad, angular mid-blue cloth plane below the upper hip seam and taper it toward the glove-side fold."
+      },
+      {
+        "candidate": "profile-fold-pass-combined.png",
+        "sha256": "4e5a0a8ae0e54dbeb608a012bd3e5802abc956895d172db3022112d6f0c83e13",
+        "origin": "generated-retouch",
+        "variant": "fold pass order, combined",
+        "references": [
+          "ref-15"
+        ],
+        "reviewer": "independent blind visual reviewer, profile-hip-fold-edged-light b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The silhouette and title overlap follow the source cover structure. The hair sweeps lower and the hip has a rounder outer arc."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The blue hip highlights recover some midtone separation. Rose-silver hair keeps the cover cooler overall."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The fine contours and long seam echo the source. The softened glove creases and polished cuff show less variation in line weight."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "A rim highlight and lit crease clarify the hip folds. The long reflected streak is smoother and more continuous than the source’s angular paint shapes."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The masthead, stacked credits and circular volume mark preserve the reading order. The bottom imprint carries less weight."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the long, soft hip highlight into two wider, angular painted planes that follow the upper fold and outer contour."
+      }
+    ],
+    "c": [
+      {
+        "candidate": "profile-fold-pass-combined.png",
+        "sha256": "4e5a0a8ae0e54dbeb608a012bd3e5802abc956895d172db3022112d6f0c83e13",
+        "origin": "generated-retouch",
+        "variant": "fold pass order, combined",
+        "references": [
+          "ref-15"
+        ],
+        "reviewer": "independent blind visual reviewer, profile-hip-fold-edged-light c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The arched pose, over-the-shoulder gaze, and white framing are close. The hair spreads wider and hangs lower."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Teal, pink, and white preserve the source’s color relationships. The hip uses a narrower, softer range of dark teal."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The eye and garment seam are crisp. Contours are thinner and the glove has fewer crease marks."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Hair and glove have smooth highlights. The hip has a broad gradient where the source shows angular folds and layered blue facets."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif backdrop, red Japanese title accent, volume circle, stacked credits, and bottom imprint closely match the hierarchy."
+          }
+        },
+        "quality": {
+          "score": 96,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the soft outer-hip gradient with a broad angular blue highlight beside the cuff and two stepped teal shadow planes following the diagonal seam."
+      },
+      {
+        "candidate": "profile-hip-fold-edged-light.png",
+        "sha256": "78cf85f5ed6c88c9520d1b7cae62818aa24cd3b6a51a1f7d1c74a7219f4aebbc",
+        "origin": "generated-retouch",
+        "variant": "Profile Runner hip fold paint, board",
+        "references": [
+          "ref-15"
+        ],
+        "reviewer": "independent blind visual reviewer, profile-hip-fold-edged-light c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The figure crop and over-the-shoulder pose are close. The swept hair is fuller and extends farther down the back."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The dark teal hip is more uniform than in the source. The blue accent beside the cuff is smaller and more saturated."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The outer contour and hip seam are thin and even. The source varies line weight more and shows more glove creases."
+          },
+          "material": {
+            "score": 12,
+            "evidence": "A small angular reflection breaks the fabric gradient near the glove. The remaining hip area loses the source’s layered fold planes."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The serif backdrop, Japanese title, volume circle, stacked credits, and bottom imprint preserve the source’s reading order."
+          }
+        },
+        "quality": {
+          "score": 95,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Widen the blue accent upward from the cuff into a faceted midtone across the upper hip, with a softer secondary plane toward the outer contour."
+      }
+    ]
+  }
+}

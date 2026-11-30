@@ -1221,6 +1221,12 @@ Both follow-ups used the same two skin crops and asked for a wide pale pink ligh
 
 Both held the aspect ratio within 0.07%. In the broad foreground leg sample, bright pixels rose from 20.58% to 31.91% with paint and crop, compared with 36.41% in the source. That edit changed 1.07% of sampled pixels outside the planned windows, compared with 10.22% for paint alone. The stronger edit joins at its lowest blind style score of 81. The ten-cover average remains 81.7, with zero at 100. The ledger holds 841 renders and 1,692 blind rechecks. [Frame, paint and drift measurements](duet-foreground-leg-light-and-crop-measurements.json) · [Updated selection](reviews.json)
 
+## Testing an angled hip reflection on Profile Runner
+
+The edit used two matching cloth crops and condensed the existing hip light into a smaller angled patch. It scored 77, 74 and 75 for style, against 79, 77 and 77 for the selected cover. Its finish scores were 92, 92 and 95, and its cover-type scores were 97, 96 and 97. Reviewers saw a clean blue accent beside the cuff, with insufficient light across the rest of the hip to match the source's layered fold planes. [Exact prompt and board recipe](profile-hip-fold-edged-light-experiments.json) · [Blind comparisons](profile-hip-fold-edged-light-paired.json)
+
+The render held the source aspect ratio within 0.13%, and 6.98% of sampled pixels outside the hip window changed above threshold. Bright coverage in the hip sample stayed at about 12% in both covers, compared with 18.27% in the source. The shortlist remains at 81.7 for style, with zero at 100. The ledger holds 842 renders and 1,697 blind rechecks. [Frame, paint and drift measurements](profile-hip-fold-edged-light-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
