@@ -1,0 +1,2128 @@
+{
+  "studies": {
+    "action": {
+      "reference": "ref-08",
+      "referenceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+      "anchor": "action-matched-material-details-with-board.png",
+      "anchorSha256": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
+      "controlPaint": [
+        {
+          "label": "Skirt folds and turned lining",
+          "features": {
+            "meanLuma": {
+              "observed": 0.4248,
+              "min": 0.4615,
+              "max": 0.4615,
+              "median": 0.4615,
+              "delta": -0.0367,
+              "outside": -0.0367
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.1364,
+              "min": 0.1771,
+              "max": 0.1771,
+              "median": 0.1771,
+              "delta": -0.0407,
+              "outside": -0.0407
+            },
+            "nearWhiteShare": {
+              "observed": 0.1313,
+              "min": 0.1311,
+              "max": 0.1311,
+              "median": 0.1311,
+              "delta": 0.0002,
+              "outside": 0.0002
+            },
+            "strongEdgeShare": {
+              "observed": 0.0493,
+              "min": 0.0395,
+              "max": 0.0395,
+              "median": 0.0395,
+              "delta": 0.0098,
+              "outside": 0.0098
+            }
+          }
+        },
+        {
+          "label": "Lining, boot and paper opening",
+          "features": {
+            "meanLuma": {
+              "observed": 0.4307,
+              "min": 0.6178,
+              "max": 0.6178,
+              "median": 0.6178,
+              "delta": -0.1871,
+              "outside": -0.1871
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.1446,
+              "min": 0.1266,
+              "max": 0.1266,
+              "median": 0.1266,
+              "delta": 0.018,
+              "outside": 0.018
+            },
+            "nearWhiteShare": {
+              "observed": 0.2572,
+              "min": 0.2448,
+              "max": 0.2448,
+              "median": 0.2448,
+              "delta": 0.0124,
+              "outside": 0.0124
+            },
+            "strongEdgeShare": {
+              "observed": 0.0348,
+              "min": 0.0292,
+              "max": 0.0292,
+              "median": 0.0292,
+              "delta": 0.0056,
+              "outside": 0.0056
+            }
+          }
+        },
+        {
+          "label": "Arm, jacket and cover lettering",
+          "features": {
+            "meanLuma": {
+              "observed": 0.5559,
+              "min": 0.6128,
+              "max": 0.6128,
+              "median": 0.6128,
+              "delta": -0.0569,
+              "outside": -0.0569
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0126,
+              "min": 0.0243,
+              "max": 0.0243,
+              "median": 0.0243,
+              "delta": -0.0117,
+              "outside": -0.0117
+            },
+            "nearWhiteShare": {
+              "observed": 0.2635,
+              "min": 0.2526,
+              "max": 0.2526,
+              "median": 0.2526,
+              "delta": 0.0109,
+              "outside": 0.0109
+            },
+            "strongEdgeShare": {
+              "observed": 0.0971,
+              "min": 0.0897,
+              "max": 0.0897,
+              "median": 0.0897,
+              "delta": 0.0074,
+              "outside": 0.0074
+            }
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "candidate": "action-pale-cyan-skirt-lining-overlay.png",
+          "sha256": "618c30d658be5cd4d1d3d6f42f464bc7f5fe6422f13155899e5ce13dcec68550",
+          "target": "action-matched-material-details-with-board.png",
+          "targetSha256": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
+          "origin": "generated-retouch",
+          "draft": "drafts/action-pale-cyan-skirt-lining.json",
+          "overlayPolygon": "regions/action-pale-cyan-skirt-lining-polygon.json",
+          "regions": "regions/action-pale-cyan-skirt-lining.json",
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nLighten only the visible underside of the dark blue skirt where the fabric turns above the cropped boot.\n\nChange only these elements:\n- Repaint the small violet-lit fabric lining at the far-left curling skirt hem immediately above the returning dark boot. Keep the curved seam, light direction, and all boundaries of this existing interior face. Change its broad lavender part to muted pale slate cyan, brightest near the middle of the existing lavender light. Keep the narrow deepest indigo at the hem contact so the dark outer fabric clearly overlaps the light blue reverse. Leave the dark front skirt face and its original highlights untouched. Maintain the original thickness of the rim and the gap between fabric and boot.\n\nPreserve these elements:\n- Return the full original 477:824 portrait. Keep the same fold lines, entire outer skirt, boot, dark rim and cut, belt, hands, jacket, chains, crop and all existing text.\n\nImage inputs in attachment order:\nImage 1 (target): Edit the full generated first image in place. Preserve the original art outside the small paint detail.\nImage 2 (layout): The bright outline on the second, transparent image marks the approximate position on Image 1. Use only the position. Return a clean painted cover free of the outline.\n\nKeep the image free of annotation marks, new lettering, new linework, shifted trim.",
+          "attachments": [
+            "action-matched-material-details-with-board.png",
+            "action-pale-cyan-skirt-lining-overlay.png"
+          ],
+          "attachmentDigests": {
+            "action-matched-material-details-with-board.png": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
+            "action-pale-cyan-skirt-lining-overlay.png": "7931ec99f3bcc2dfdc7ec0e9e2b21544c04752f67ac78fec33091affa79d0502"
+          },
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 0.13,
+            "withinTolerance": true
+          },
+          "targetFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "draftFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 0.13,
+            "withinTolerance": true
+          },
+          "editRegions": [
+            [
+              0.177,
+              0.822,
+              0.19,
+              0.088
+            ]
+          ],
+          "drift": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 4047,
+              "meanChannelDelta": 0.0573,
+              "changedShare": 0.2775
+            },
+            "protected": {
+              "pixels": 232753,
+              "meanChannelDelta": 0.0143,
+              "changedShare": 0.0228
+            }
+          },
+          "paint": [
+            {
+              "label": "Skirt folds and turned lining",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.4341,
+                  "min": 0.4615,
+                  "max": 0.4615,
+                  "median": 0.4615,
+                  "delta": -0.0274,
+                  "outside": -0.0274
+                },
+                "meanBlueMinusRed": {
+                  "observed": 0.143,
+                  "min": 0.1771,
+                  "max": 0.1771,
+                  "median": 0.1771,
+                  "delta": -0.0341,
+                  "outside": -0.0341
+                },
+                "nearWhiteShare": {
+                  "observed": 0.1311,
+                  "min": 0.1311,
+                  "max": 0.1311,
+                  "median": 0.1311,
+                  "delta": 0,
+                  "outside": 0
+                },
+                "strongEdgeShare": {
+                  "observed": 0.05,
+                  "min": 0.0395,
+                  "max": 0.0395,
+                  "median": 0.0395,
+                  "delta": 0.0105,
+                  "outside": 0.0105
+                }
+              }
+            },
+            {
+              "label": "Lining, boot and paper opening",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.444,
+                  "min": 0.6178,
+                  "max": 0.6178,
+                  "median": 0.6178,
+                  "delta": -0.1738,
+                  "outside": -0.1738
+                },
+                "meanBlueMinusRed": {
+                  "observed": 0.1508,
+                  "min": 0.1266,
+                  "max": 0.1266,
+                  "median": 0.1266,
+                  "delta": 0.0242,
+                  "outside": 0.0242
+                },
+                "nearWhiteShare": {
+                  "observed": 0.256,
+                  "min": 0.2448,
+                  "max": 0.2448,
+                  "median": 0.2448,
+                  "delta": 0.0112,
+                  "outside": 0.0112
+                },
+                "strongEdgeShare": {
+                  "observed": 0.0356,
+                  "min": 0.0292,
+                  "max": 0.0292,
+                  "median": 0.0292,
+                  "delta": 0.0064,
+                  "outside": 0.0064
+                }
+              }
+            },
+            {
+              "label": "Arm, jacket and cover lettering",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.5649,
+                  "min": 0.6128,
+                  "max": 0.6128,
+                  "median": 0.6128,
+                  "delta": -0.0479,
+                  "outside": -0.0479
+                },
+                "meanBlueMinusRed": {
+                  "observed": 0.0168,
+                  "min": 0.0243,
+                  "max": 0.0243,
+                  "median": 0.0243,
+                  "delta": -0.0075,
+                  "outside": -0.0075
+                },
+                "nearWhiteShare": {
+                  "observed": 0.2635,
+                  "min": 0.2526,
+                  "max": 0.2526,
+                  "median": 0.2526,
+                  "delta": 0.0109,
+                  "outside": 0.0109
+                },
+                "strongEdgeShare": {
+                  "observed": 0.0972,
+                  "min": 0.0897,
+                  "max": 0.0897,
+                  "median": 0.0897,
+                  "delta": 0.0075,
+                  "outside": 0.0075
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "action-pale-cyan-skirt-lining-words.png",
+          "sha256": "10529e6736094a56d0596562e45e360545b6c50dfd90804995f8f68f929635fd",
+          "target": "action-matched-material-details-with-board.png",
+          "targetSha256": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
+          "origin": "generated-retouch",
+          "draft": "drafts/action-pale-cyan-skirt-lining.json",
+          "regions": "regions/action-pale-cyan-skirt-lining.json",
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nLighten only the visible underside of the dark blue skirt where the fabric turns above the cropped boot.\n\nChange only these elements:\n- Repaint the small violet-lit fabric lining at the far-left curling skirt hem immediately above the returning dark boot. Keep the curved seam, light direction, and all boundaries of this existing interior face. Change its broad lavender part to muted pale slate cyan, brightest near the middle of the existing lavender light. Keep the narrow deepest indigo at the hem contact so the dark outer fabric clearly overlaps the light blue reverse. Leave the dark front skirt face and its original highlights untouched. Maintain the original thickness of the rim and the gap between fabric and boot.\n\nPreserve these elements:\n- Return the full original 477:824 portrait. Keep the same fold lines, entire outer skirt, boot, dark rim and cut, belt, hands, jacket, chains, crop and all existing text.\n\nImage inputs in attachment order:\nImage 1 (target): Edit the full generated first image in place. Preserve the original art outside the small paint detail.\n\nKeep the image free of annotation marks, new lettering, new linework, shifted trim.",
+          "attachments": [
+            "action-matched-material-details-with-board.png"
+          ],
+          "attachmentDigests": {
+            "action-matched-material-details-with-board.png": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b"
+          },
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0607,
+            "tolerancePercent": 0.13,
+            "withinTolerance": true
+          },
+          "targetFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "draftFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1648
+            },
+            "exactPixels": true,
+            "aspectChangePercent": 0,
+            "tolerancePercent": 0.13,
+            "withinTolerance": true
+          },
+          "editRegions": [
+            [
+              0.177,
+              0.822,
+              0.19,
+              0.088
+            ]
+          ],
+          "drift": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 4047,
+              "meanChannelDelta": 0.0493,
+              "changedShare": 0.2313
+            },
+            "protected": {
+              "pixels": 232753,
+              "meanChannelDelta": 0.014,
+              "changedShare": 0.014
+            }
+          },
+          "paint": [
+            {
+              "label": "Skirt folds and turned lining",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.4399,
+                  "min": 0.4615,
+                  "max": 0.4615,
+                  "median": 0.4615,
+                  "delta": -0.0216,
+                  "outside": -0.0216
+                },
+                "meanBlueMinusRed": {
+                  "observed": 0.1415,
+                  "min": 0.1771,
+                  "max": 0.1771,
+                  "median": 0.1771,
+                  "delta": -0.0356,
+                  "outside": -0.0356
+                },
+                "nearWhiteShare": {
+                  "observed": 0.1313,
+                  "min": 0.1311,
+                  "max": 0.1311,
+                  "median": 0.1311,
+                  "delta": 0.0002,
+                  "outside": 0.0002
+                },
+                "strongEdgeShare": {
+                  "observed": 0.0497,
+                  "min": 0.0395,
+                  "max": 0.0395,
+                  "median": 0.0395,
+                  "delta": 0.0102,
+                  "outside": 0.0102
+                }
+              }
+            },
+            {
+              "label": "Lining, boot and paper opening",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.4495,
+                  "min": 0.6178,
+                  "max": 0.6178,
+                  "median": 0.6178,
+                  "delta": -0.1683,
+                  "outside": -0.1683
+                },
+                "meanBlueMinusRed": {
+                  "observed": 0.1494,
+                  "min": 0.1266,
+                  "max": 0.1266,
+                  "median": 0.1266,
+                  "delta": 0.0228,
+                  "outside": 0.0228
+                },
+                "nearWhiteShare": {
+                  "observed": 0.2571,
+                  "min": 0.2448,
+                  "max": 0.2448,
+                  "median": 0.2448,
+                  "delta": 0.0123,
+                  "outside": 0.0123
+                },
+                "strongEdgeShare": {
+                  "observed": 0.0345,
+                  "min": 0.0292,
+                  "max": 0.0292,
+                  "median": 0.0292,
+                  "delta": 0.0053,
+                  "outside": 0.0053
+                }
+              }
+            },
+            {
+              "label": "Arm, jacket and cover lettering",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.5664,
+                  "min": 0.6128,
+                  "max": 0.6128,
+                  "median": 0.6128,
+                  "delta": -0.0464,
+                  "outside": -0.0464
+                },
+                "meanBlueMinusRed": {
+                  "observed": 0.0167,
+                  "min": 0.0243,
+                  "max": 0.0243,
+                  "median": 0.0243,
+                  "delta": -0.0076,
+                  "outside": -0.0076
+                },
+                "nearWhiteShare": {
+                  "observed": 0.2642,
+                  "min": 0.2526,
+                  "max": 0.2526,
+                  "median": 0.2526,
+                  "delta": 0.0116,
+                  "outside": 0.0116
+                },
+                "strongEdgeShare": {
+                  "observed": 0.0967,
+                  "min": 0.0897,
+                  "max": 0.0897,
+                  "median": 0.0897,
+                  "delta": 0.007,
+                  "outside": 0.007
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "reviews": [
+        [
+          {
+            "candidate": "action-matched-material-details-with-board.png",
+            "sha256": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
+            "references": [
+              "ref-08"
+            ],
+            "referenceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+            "reviewer": "independent blind visual reviewer, Action pale cyan skirt lining 1",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "The white field, diagonal reach and chain flow carry over with a fuller skirt crop."
+              },
+              "values": {
+                "score": 15,
+                "evidence": "The blue, red and gold fit, but the skirt lining remains violet."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "Clean contours enclose less angular folds."
+              },
+              "material": {
+                "score": 15,
+                "evidence": "Smooth continuing gradients and the glossy boot depart from the source's flatter planes."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "The large serif, Japanese header and round badge establish the hierarchy."
+              }
+            },
+            "quality": {
+              "score": 90,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 94,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Carry a muted pale cyan from the left edge into the lining fold.",
+            "origin": "generated-retouch",
+            "variant": "Action localized skin, satin, and steel retouch, with-board"
+          },
+          {
+            "candidate": "action-pale-cyan-skirt-lining-overlay.png",
+            "sha256": "618c30d658be5cd4d1d3d6f42f464bc7f5fe6422f13155899e5ce13dcec68550",
+            "references": [
+              "ref-08"
+            ],
+            "referenceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+            "reviewer": "independent blind visual reviewer, Action pale cyan skirt lining 1",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "The diagonal reach, chains and tight right crop carry over."
+              },
+              "values": {
+                "score": 17,
+                "evidence": "Muted pale cyan brings the underside closest to the source."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "The hem overlap is clear, with softer folds."
+              },
+              "material": {
+                "score": 17,
+                "evidence": "The cyan falloff reads as cloth against deep blue."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "The masthead, badge and byline preserve the hierarchy."
+              }
+            },
+            "quality": {
+              "score": 92,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 94,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Firm up the break between the cyan plane and the navy return.",
+            "origin": "generated-retouch",
+            "variant": "Action pale cyan skirt lining with a transparent location guide"
+          },
+          {
+            "candidate": "action-pale-cyan-skirt-lining-words.png",
+            "sha256": "10529e6736094a56d0596562e45e360545b6c50dfd90804995f8f68f929635fd",
+            "references": [
+              "ref-08"
+            ],
+            "referenceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+            "reviewer": "independent blind visual reviewer, Action pale cyan skirt lining 1",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "The diagonal reach and chain movement carry over."
+              },
+              "values": {
+                "score": 16,
+                "evidence": "The cyan lining is closer than violet, with a brighter, cooler center than in the source."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "The traced hem and overlapping folds remain clear."
+              },
+              "material": {
+                "score": 16,
+                "evidence": "The rounded central sheen looks polished and less planar."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Masthead, badge and spaced credits remain clear."
+              }
+            },
+            "quality": {
+              "score": 91,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 94,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Lower the pale center to a moderately lit cyan.",
+            "origin": "generated-retouch",
+            "variant": "Action pale cyan skirt lining using the same written edit alone"
+          }
+        ],
+        [
+          {
+            "candidate": "action-pale-cyan-skirt-lining-overlay.png",
+            "sha256": "618c30d658be5cd4d1d3d6f42f464bc7f5fe6422f13155899e5ce13dcec68550",
+            "references": [
+              "ref-08"
+            ],
+            "referenceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+            "reviewer": "independent blind visual reviewer, Action pale cyan skirt lining 2",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "The diagonal pose and chain routes hold, with more area devoted to the skirt."
+              },
+              "values": {
+                "score": 18,
+                "evidence": "Cool muted cyan restores the warm-to-cool separation."
+              },
+              "drawing": {
+                "score": 17,
+                "evidence": "Hand, seams and flared folds read crisply, with broader curves."
+              },
+              "material": {
+                "score": 18,
+                "evidence": "The broad soft lining tint is restrained beside the glossier boot."
+              },
+              "typography": {
+                "score": 17,
+                "evidence": "The black serif, numeral and credits communicate the hierarchy, though the credits sit close to a chain."
+              }
+            },
+            "quality": {
+              "score": 91,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 92,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Add a faint mint tint to the outer lining lip.",
+            "origin": "generated-retouch",
+            "variant": "Action pale cyan skirt lining with a transparent location guide"
+          },
+          {
+            "candidate": "action-pale-cyan-skirt-lining-words.png",
+            "sha256": "10529e6736094a56d0596562e45e360545b6c50dfd90804995f8f68f929635fd",
+            "references": [
+              "ref-08"
+            ],
+            "referenceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+            "reviewer": "independent blind visual reviewer, Action pale cyan skirt lining 2",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "Diagonal gesture and chains carry the same rhythm, with a broader skirt."
+              },
+              "values": {
+                "score": 18,
+                "evidence": "Icy cyan is close in hue but brighter through the center."
+              },
+              "drawing": {
+                "score": 17,
+                "evidence": "Curved hem and fingertips stay sharply delineated."
+              },
+              "material": {
+                "score": 17,
+                "evidence": "A rounded bright center looks slick beside the source's diffuse lining."
+              },
+              "typography": {
+                "score": 17,
+                "evidence": "Serif title, volume medallion and credits print convincingly."
+              }
+            },
+            "quality": {
+              "score": 90,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 92,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Diffuse and lower the lining hotspot.",
+            "origin": "generated-retouch",
+            "variant": "Action pale cyan skirt lining using the same written edit alone"
+          },
+          {
+            "candidate": "action-matched-material-details-with-board.png",
+            "sha256": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
+            "references": [
+              "ref-08"
+            ],
+            "referenceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+            "reviewer": "independent blind visual reviewer, Action pale cyan skirt lining 2",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "The same sweep gives more area to the skirt."
+              },
+              "values": {
+                "score": 16,
+                "evidence": "Lavender lining echoes the purple outer accents and loses the cyan contrast."
+              },
+              "drawing": {
+                "score": 17,
+                "evidence": "Edge and fold construction stay crisp."
+              },
+              "material": {
+                "score": 17,
+                "evidence": "The underside groups with the glossy cobalt outer cloth."
+              },
+              "typography": {
+                "score": 17,
+                "evidence": "The masthead, credits and numeral retain the hierarchy."
+              }
+            },
+            "quality": {
+              "score": 90,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 92,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Move the lining toward muted cyan-green while preserving its shadow.",
+            "origin": "generated-retouch",
+            "variant": "Action localized skin, satin, and steel retouch, with-board"
+          }
+        ],
+        [
+          {
+            "candidate": "action-pale-cyan-skirt-lining-words.png",
+            "sha256": "10529e6736094a56d0596562e45e360545b6c50dfd90804995f8f68f929635fd",
+            "references": [
+              "ref-08"
+            ],
+            "referenceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+            "reviewer": "independent blind visual reviewer, Action pale cyan skirt lining 3",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "White field, reach diagonal and looping chains carry the layout."
+              },
+              "values": {
+                "score": 17,
+                "evidence": "Icy blue restores the light underside with a near-white center and less green than the source."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "The contours are crisp and the pleats deeper and rounder."
+              },
+              "material": {
+                "score": 16,
+                "evidence": "Polished outer satin meets a very soft inner gradient."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Oversized serif, credits and badge give the right hierarchy."
+              }
+            },
+            "quality": {
+              "score": 90,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 96,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Tint the pale lining peak lightly cyan-green.",
+            "origin": "generated-retouch",
+            "variant": "Action pale cyan skirt lining using the same written edit alone"
+          },
+          {
+            "candidate": "action-matched-material-details-with-board.png",
+            "sha256": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
+            "references": [
+              "ref-08"
+            ],
+            "referenceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+            "reviewer": "independent blind visual reviewer, Action pale cyan skirt lining 3",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "The white field and diagonal action with chains carry over."
+              },
+              "values": {
+                "score": 16,
+                "evidence": "Purple underside merges into lavender surface reflections."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "The curled hem is clean and the pleats rounder."
+              },
+              "material": {
+                "score": 15,
+                "evidence": "Dark lining gives weaker separation of the two cloth faces."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Serif, credits and badge preserve the structure."
+              }
+            },
+            "quality": {
+              "score": 89,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 96,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Shift the inward-facing pleat from violet to pale green-cyan.",
+            "origin": "generated-retouch",
+            "variant": "Action localized skin, satin, and steel retouch, with-board"
+          },
+          {
+            "candidate": "action-pale-cyan-skirt-lining-overlay.png",
+            "sha256": "618c30d658be5cd4d1d3d6f42f464bc7f5fe6422f13155899e5ce13dcec68550",
+            "references": [
+              "ref-08"
+            ],
+            "referenceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+            "reviewer": "independent blind visual reviewer, Action pale cyan skirt lining 3",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "The white field and diagonal chain framing hold."
+              },
+              "values": {
+                "score": 18,
+                "evidence": "A broad cyan underside is closest to the source's green-blue grouping."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "The curled hem and rounder seams retain the motion."
+              },
+              "material": {
+                "score": 17,
+                "evidence": "The lining stays distinct under the satin with a coherent shadow at the roll."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "The serif, credit stack and badge hold their roles."
+              }
+            },
+            "quality": {
+              "score": 91,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 96,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Add a small warmer green tint at the outer end of the lining.",
+            "origin": "generated-retouch",
+            "variant": "Action pale cyan skirt lining with a transparent location guide"
+          }
+        ]
+      ],
+      "comparisons": {
+        "anchor": "action-matched-material-details-with-board.png",
+        "references": [
+          "ref-08"
+        ],
+        "reviewers": [
+          "independent blind visual reviewer, Action pale cyan skirt lining 1",
+          "independent blind visual reviewer, Action pale cyan skirt lining 2",
+          "independent blind visual reviewer, Action pale cyan skirt lining 3"
+        ],
+        "comparisons": [
+          {
+            "candidate": "action-pale-cyan-skirt-lining-overlay.png",
+            "reviewed": 3,
+            "wins": 3,
+            "ties": 0,
+            "losses": 0,
+            "style": {
+              "minimum": 85,
+              "median": 87,
+              "maximum": 87
+            },
+            "pairedStyleDifference": {
+              "minimum": 3,
+              "median": 4,
+              "maximum": 4
+            },
+            "quality": {
+              "minimum": 91,
+              "median": 91,
+              "maximum": 92
+            },
+            "type": {
+              "minimum": 92,
+              "median": 94,
+              "maximum": 96
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, Action pale cyan skirt lining 1",
+                "anchorStyle": 81,
+                "style": 85,
+                "quality": 92,
+                "type": 94
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Action pale cyan skirt lining 2",
+                "anchorStyle": 84,
+                "style": 87,
+                "quality": 91,
+                "type": 92
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Action pale cyan skirt lining 3",
+                "anchorStyle": 83,
+                "style": 87,
+                "quality": 91,
+                "type": 96
+              }
+            ]
+          },
+          {
+            "candidate": "action-pale-cyan-skirt-lining-words.png",
+            "reviewed": 3,
+            "wins": 3,
+            "ties": 0,
+            "losses": 0,
+            "style": {
+              "minimum": 83,
+              "median": 85,
+              "maximum": 86
+            },
+            "pairedStyleDifference": {
+              "minimum": 2,
+              "median": 2,
+              "maximum": 2
+            },
+            "quality": {
+              "minimum": 90,
+              "median": 90,
+              "maximum": 91
+            },
+            "type": {
+              "minimum": 92,
+              "median": 94,
+              "maximum": 96
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, Action pale cyan skirt lining 1",
+                "anchorStyle": 81,
+                "style": 83,
+                "quality": 91,
+                "type": 94
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Action pale cyan skirt lining 2",
+                "anchorStyle": 84,
+                "style": 86,
+                "quality": 90,
+                "type": 92
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Action pale cyan skirt lining 3",
+                "anchorStyle": 83,
+                "style": 85,
+                "quality": 90,
+                "type": 96
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "throne": {
+      "reference": "ref-14",
+      "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+      "anchor": "throne-cape-open-vermilion-planes.png",
+      "anchorSha256": "8abc5c8848ff604a879e663522caa8e319e3384341183e280c8f0f45e850caec",
+      "controlPaint": [
+        {
+          "label": "Right shoulder cape fan",
+          "features": {
+            "meanLuma": {
+              "observed": 0.2597,
+              "min": 0.2589,
+              "max": 0.2589,
+              "median": 0.2589,
+              "delta": 0.0008,
+              "outside": 0.0008
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.4178,
+              "min": -0.368,
+              "max": -0.368,
+              "median": -0.368,
+              "delta": -0.0498,
+              "outside": -0.0498
+            },
+            "nearWhiteShare": {
+              "observed": 0.0435,
+              "min": 0.0077,
+              "max": 0.0077,
+              "median": 0.0077,
+              "delta": 0.0358,
+              "outside": 0.0358
+            },
+            "strongEdgeShare": {
+              "observed": 0.0125,
+              "min": 0.0033,
+              "max": 0.0033,
+              "median": 0.0033,
+              "delta": 0.0092,
+              "outside": 0.0092
+            }
+          }
+        },
+        {
+          "label": "Right mid-cape crest",
+          "features": {
+            "meanLuma": {
+              "observed": 0.2208,
+              "min": 0.2072,
+              "max": 0.2072,
+              "median": 0.2072,
+              "delta": 0.0136,
+              "outside": 0.0136
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.5266,
+              "min": -0.4164,
+              "max": -0.4164,
+              "median": -0.4164,
+              "delta": -0.1102,
+              "outside": -0.1102
+            },
+            "nearWhiteShare": {
+              "observed": 0,
+              "min": 0,
+              "max": 0,
+              "median": 0,
+              "delta": 0,
+              "outside": 0
+            },
+            "strongEdgeShare": {
+              "observed": 0.0001,
+              "min": 0,
+              "max": 0,
+              "median": 0,
+              "delta": 0.0001,
+              "outside": 0.0001
+            }
+          }
+        },
+        {
+          "label": "Face, glove and printed evidence",
+          "features": {
+            "meanLuma": {
+              "observed": 0.3965,
+              "min": 0.4158,
+              "max": 0.4158,
+              "median": 0.4158,
+              "delta": -0.0193,
+              "outside": -0.0193
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0859,
+              "min": -0.0849,
+              "max": -0.0849,
+              "median": -0.0849,
+              "delta": -0.001,
+              "outside": -0.001
+            },
+            "nearWhiteShare": {
+              "observed": 0.0754,
+              "min": 0.0859,
+              "max": 0.0859,
+              "median": 0.0859,
+              "delta": -0.0105,
+              "outside": -0.0105
+            },
+            "strongEdgeShare": {
+              "observed": 0.0872,
+              "min": 0.0841,
+              "max": 0.0841,
+              "median": 0.0841,
+              "delta": 0.0031,
+              "outside": 0.0031
+            }
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "candidate": "throne-right-cape-local-reflection-overlay.png",
+          "sha256": "380152a95f1a35394044910e2af8587c61565d37e726ac00d0386abf72172cc6",
+          "target": "throne-cape-open-vermilion-planes.png",
+          "targetSha256": "8abc5c8848ff604a879e663522caa8e319e3384341183e280c8f0f45e850caec",
+          "origin": "generated-retouch",
+          "draft": "drafts/throne-right-cape-local-reflection.json",
+          "overlayPolygon": "regions/throne-right-cape-local-reflection-polygon.json",
+          "regions": "regions/throne-right-cape-local-reflection.json",
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nShorten the long low pink reflection on the right cape without repainting the shoulder or the other folds.\n\nChange only these elements:\n- Shorten just the lowest long pink glint that bends across the viewer-right cape, above the white cuff and below the other two right shoulder reflections. Keep the little pale curved turn just left of its middle; taper that pale pink to neighboring warm scarlet on both sides. Take the long section toward the right paper edge down to the same warm scarlet as the lit plane it touches. Keep the dark red crease immediately below the stripe and keep the right shoulder fan exactly drawn. Match neighboring red in those narrow tails so the large red cloth face keeps its current value distribution and crease depth.\n\nPreserve these elements:\n- Return the full original 477:824 portrait. Preserve the other right cape highlights, left cape, silhouette and linework, and all existing art and text outside this one reflected ribbon.\n\nImage inputs in attachment order:\nImage 1 (target): Edit the full generated first image in place. Preserve the original art outside the small paint detail.\nImage 2 (layout): The bright outline on the second, transparent image marks the approximate position on Image 1. Use only the position. Return a clean painted cover free of the outline.\n\nKeep the image free of annotation marks, new lettering, new linework, shifted trim.",
+          "attachments": [
+            "throne-cape-open-vermilion-planes.png",
+            "throne-right-cape-local-reflection-overlay.png"
+          ],
+          "attachmentDigests": {
+            "throne-cape-open-vermilion-planes.png": "8abc5c8848ff604a879e663522caa8e319e3384341183e280c8f0f45e850caec",
+            "throne-right-cape-local-reflection-overlay.png": "49512b59cbec21754a59ea1c5bfed429fbd0dd672ff5c0685a5ce0a3ac2c8d15"
+          },
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 0.13,
+            "withinTolerance": true
+          },
+          "targetFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0606,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "draftFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0606,
+            "tolerancePercent": 0.13,
+            "withinTolerance": true
+          },
+          "editRegions": [
+            [
+              0.773,
+              0.508,
+              0.219,
+              0.067
+            ]
+          ],
+          "drift": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 3526,
+              "meanChannelDelta": 0.0352,
+              "changedShare": 0.2141
+            },
+            "protected": {
+              "pixels": 233274,
+              "meanChannelDelta": 0.0144,
+              "changedShare": 0.0124
+            }
+          },
+          "paint": [
+            {
+              "label": "Right shoulder cape fan",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.2599,
+                  "min": 0.2589,
+                  "max": 0.2589,
+                  "median": 0.2589,
+                  "delta": 0.001,
+                  "outside": 0.001
+                },
+                "meanBlueMinusRed": {
+                  "observed": -0.4244,
+                  "min": -0.368,
+                  "max": -0.368,
+                  "median": -0.368,
+                  "delta": -0.0564,
+                  "outside": -0.0564
+                },
+                "nearWhiteShare": {
+                  "observed": 0.0436,
+                  "min": 0.0077,
+                  "max": 0.0077,
+                  "median": 0.0077,
+                  "delta": 0.0359,
+                  "outside": 0.0359
+                },
+                "strongEdgeShare": {
+                  "observed": 0.0115,
+                  "min": 0.0033,
+                  "max": 0.0033,
+                  "median": 0.0033,
+                  "delta": 0.0082,
+                  "outside": 0.0082
+                }
+              }
+            },
+            {
+              "label": "Right mid-cape crest",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.2085,
+                  "min": 0.2072,
+                  "max": 0.2072,
+                  "median": 0.2072,
+                  "delta": 0.0013,
+                  "outside": 0.0013
+                },
+                "meanBlueMinusRed": {
+                  "observed": -0.5238,
+                  "min": -0.4164,
+                  "max": -0.4164,
+                  "median": -0.4164,
+                  "delta": -0.1074,
+                  "outside": -0.1074
+                },
+                "nearWhiteShare": {
+                  "observed": 0,
+                  "min": 0,
+                  "max": 0,
+                  "median": 0,
+                  "delta": 0,
+                  "outside": 0
+                },
+                "strongEdgeShare": {
+                  "observed": 0,
+                  "min": 0,
+                  "max": 0,
+                  "median": 0,
+                  "delta": 0,
+                  "outside": 0
+                }
+              }
+            },
+            {
+              "label": "Face, glove and printed evidence",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.4012,
+                  "min": 0.4158,
+                  "max": 0.4158,
+                  "median": 0.4158,
+                  "delta": -0.0146,
+                  "outside": -0.0146
+                },
+                "meanBlueMinusRed": {
+                  "observed": -0.0881,
+                  "min": -0.0849,
+                  "max": -0.0849,
+                  "median": -0.0849,
+                  "delta": -0.0032,
+                  "outside": -0.0032
+                },
+                "nearWhiteShare": {
+                  "observed": 0.0758,
+                  "min": 0.0859,
+                  "max": 0.0859,
+                  "median": 0.0859,
+                  "delta": -0.0101,
+                  "outside": -0.0101
+                },
+                "strongEdgeShare": {
+                  "observed": 0.0866,
+                  "min": 0.0841,
+                  "max": 0.0841,
+                  "median": 0.0841,
+                  "delta": 0.0025,
+                  "outside": 0.0025
+                }
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "throne-right-cape-local-reflection-words.png",
+          "sha256": "7b590fbd5b5bb69f76c71a243ea164f1995aca765a55c5f7840d322bdee618cc",
+          "target": "throne-cape-open-vermilion-planes.png",
+          "targetSha256": "8abc5c8848ff604a879e663522caa8e319e3384341183e280c8f0f45e850caec",
+          "origin": "generated-retouch",
+          "draft": "drafts/throne-right-cape-local-reflection.json",
+          "regions": "regions/throne-right-cape-local-reflection.json",
+          "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nShorten the long low pink reflection on the right cape without repainting the shoulder or the other folds.\n\nChange only these elements:\n- Shorten just the lowest long pink glint that bends across the viewer-right cape, above the white cuff and below the other two right shoulder reflections. Keep the little pale curved turn just left of its middle; taper that pale pink to neighboring warm scarlet on both sides. Take the long section toward the right paper edge down to the same warm scarlet as the lit plane it touches. Keep the dark red crease immediately below the stripe and keep the right shoulder fan exactly drawn. Match neighboring red in those narrow tails so the large red cloth face keeps its current value distribution and crease depth.\n\nPreserve these elements:\n- Return the full original 477:824 portrait. Preserve the other right cape highlights, left cape, silhouette and linework, and all existing art and text outside this one reflected ribbon.\n\nImage inputs in attachment order:\nImage 1 (target): Edit the full generated first image in place. Preserve the original art outside the small paint detail.\n\nKeep the image free of annotation marks, new lettering, new linework, shifted trim.",
+          "attachments": [
+            "throne-cape-open-vermilion-planes.png"
+          ],
+          "attachmentDigests": {
+            "throne-cape-open-vermilion-planes.png": "8abc5c8848ff604a879e663522caa8e319e3384341183e280c8f0f45e850caec"
+          },
+          "frame": {
+            "design": {
+              "width": 1060,
+              "height": 1830
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.1213,
+            "tolerancePercent": 0.13,
+            "withinTolerance": true
+          },
+          "targetFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0606,
+            "tolerancePercent": 2,
+            "withinTolerance": true
+          },
+          "draftFrame": {
+            "design": {
+              "width": 954,
+              "height": 1648
+            },
+            "actual": {
+              "width": 954,
+              "height": 1649
+            },
+            "exactPixels": false,
+            "aspectChangePercent": -0.0606,
+            "tolerancePercent": 0.13,
+            "withinTolerance": true
+          },
+          "editRegions": [
+            [
+              0.773,
+              0.508,
+              0.219,
+              0.067
+            ]
+          ],
+          "drift": {
+            "sample": {
+              "width": 370,
+              "height": 640,
+              "channelThreshold": 24
+            },
+            "edit": {
+              "pixels": 3526,
+              "meanChannelDelta": 0.0382,
+              "changedShare": 0.1999
+            },
+            "protected": {
+              "pixels": 233274,
+              "meanChannelDelta": 0.0102,
+              "changedShare": 0.0086
+            }
+          },
+          "paint": [
+            {
+              "label": "Right shoulder cape fan",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.2579,
+                  "min": 0.2589,
+                  "max": 0.2589,
+                  "median": 0.2589,
+                  "delta": -0.001,
+                  "outside": -0.001
+                },
+                "meanBlueMinusRed": {
+                  "observed": -0.4188,
+                  "min": -0.368,
+                  "max": -0.368,
+                  "median": -0.368,
+                  "delta": -0.0508,
+                  "outside": -0.0508
+                },
+                "nearWhiteShare": {
+                  "observed": 0.0437,
+                  "min": 0.0077,
+                  "max": 0.0077,
+                  "median": 0.0077,
+                  "delta": 0.036,
+                  "outside": 0.036
+                },
+                "strongEdgeShare": {
+                  "observed": 0.0121,
+                  "min": 0.0033,
+                  "max": 0.0033,
+                  "median": 0.0033,
+                  "delta": 0.0088,
+                  "outside": 0.0088
+                }
+              }
+            },
+            {
+              "label": "Right mid-cape crest",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.204,
+                  "min": 0.2072,
+                  "max": 0.2072,
+                  "median": 0.2072,
+                  "delta": -0.0032,
+                  "outside": -0.0032
+                },
+                "meanBlueMinusRed": {
+                  "observed": -0.5204,
+                  "min": -0.4164,
+                  "max": -0.4164,
+                  "median": -0.4164,
+                  "delta": -0.104,
+                  "outside": -0.104
+                },
+                "nearWhiteShare": {
+                  "observed": 0,
+                  "min": 0,
+                  "max": 0,
+                  "median": 0,
+                  "delta": 0,
+                  "outside": 0
+                },
+                "strongEdgeShare": {
+                  "observed": 0,
+                  "min": 0,
+                  "max": 0,
+                  "median": 0,
+                  "delta": 0,
+                  "outside": 0
+                }
+              }
+            },
+            {
+              "label": "Face, glove and printed evidence",
+              "features": {
+                "meanLuma": {
+                  "observed": 0.3974,
+                  "min": 0.4158,
+                  "max": 0.4158,
+                  "median": 0.4158,
+                  "delta": -0.0184,
+                  "outside": -0.0184
+                },
+                "meanBlueMinusRed": {
+                  "observed": -0.0875,
+                  "min": -0.0849,
+                  "max": -0.0849,
+                  "median": -0.0849,
+                  "delta": -0.0026,
+                  "outside": -0.0026
+                },
+                "nearWhiteShare": {
+                  "observed": 0.0756,
+                  "min": 0.0859,
+                  "max": 0.0859,
+                  "median": 0.0859,
+                  "delta": -0.0103,
+                  "outside": -0.0103
+                },
+                "strongEdgeShare": {
+                  "observed": 0.0876,
+                  "min": 0.0841,
+                  "max": 0.0841,
+                  "median": 0.0841,
+                  "delta": 0.0035,
+                  "outside": 0.0035
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "reviews": [
+        [
+          {
+            "candidate": "throne-right-cape-local-reflection-overlay.png",
+            "sha256": "380152a95f1a35394044910e2af8587c61565d37e726ac00d0386abf72172cc6",
+            "references": [
+              "ref-14"
+            ],
+            "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+            "reviewer": "independent blind visual reviewer, Throne shorter right cape reflection 1",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "Centered head, rails and crossed legs carry the framing with a more dominant knee."
+              },
+              "values": {
+                "score": 17,
+                "evidence": "Crimson, navy and gold stay balanced with a subdued lower pink accent."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "The cape folds are legible but rounder than the source."
+              },
+              "material": {
+                "score": 16,
+                "evidence": "Continuous satin modeling softens the distinction between fold planes."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "The large serif and stacked credits preserve the hierarchy."
+              }
+            },
+            "quality": {
+              "score": 92,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 95,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Give the lower glint a firmer entry edge before it tapers.",
+            "origin": "generated-retouch",
+            "variant": "Throne shorter right cape reflection with a transparent location guide"
+          },
+          {
+            "candidate": "throne-cape-open-vermilion-planes.png",
+            "sha256": "8abc5c8848ff604a879e663522caa8e319e3384341183e280c8f0f45e850caec",
+            "references": [
+              "ref-14"
+            ],
+            "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+            "reviewer": "independent blind visual reviewer, Throne shorter right cape reflection 1",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "Symmetrical throne framing and silhouette carry over."
+              },
+              "values": {
+                "score": 16,
+                "evidence": "The extended pink band takes weight from the red shadows."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "The fold geometry stays legible."
+              },
+              "material": {
+                "score": 15,
+                "evidence": "The long stripe smooths several planes into one glossy run."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "The number and credits remain legible."
+              }
+            },
+            "quality": {
+              "score": 90,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 95,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Shorten the pink tail so the deep red resumes sooner.",
+            "origin": "generated-retouch",
+            "variant": "Throne broad warm vermilion cape midtones with shorter dark fold troughs"
+          },
+          {
+            "candidate": "throne-right-cape-local-reflection-words.png",
+            "sha256": "7b590fbd5b5bb69f76c71a243ea164f1995aca765a55c5f7840d322bdee618cc",
+            "references": [
+              "ref-14"
+            ],
+            "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+            "reviewer": "independent blind visual reviewer, Throne shorter right cape reflection 1",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 17,
+                "evidence": "Centered portrait, rails and a large crossed knee retain the structure."
+              },
+              "values": {
+                "score": 17,
+                "evidence": "A brighter pink accent stays confined within the red."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "The underlying folds are clearly readable."
+              },
+              "material": {
+                "score": 17,
+                "evidence": "The local glint peaks and fades before the outer edge, closer to the source."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Serif masthead, left badge and stacked credits hold their hierarchy."
+              }
+            },
+            "quality": {
+              "score": 93,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 95,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Narrow the bright center so it follows the fold ridge.",
+            "origin": "generated-retouch",
+            "variant": "Throne shorter right cape reflection using the same written edit alone"
+          }
+        ],
+        [
+          {
+            "candidate": "throne-cape-open-vermilion-planes.png",
+            "sha256": "8abc5c8848ff604a879e663522caa8e319e3384341183e280c8f0f45e850caec",
+            "references": [
+              "ref-14"
+            ],
+            "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+            "reviewer": "independent blind visual reviewer, Throne shorter right cape reflection 2",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "Crossed legs, throne and side credits carry the formal structure."
+              },
+              "values": {
+                "score": 17,
+                "evidence": "Scarlet, gold and navy align, but continuous pink expands the light area."
+              },
+              "drawing": {
+                "score": 17,
+                "evidence": "Cape pleats read with smoother contours and a larger-feeling face-to-knee gap."
+              },
+              "material": {
+                "score": 16,
+                "evidence": "The long lower reflection reads as lacquer."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Masthead, volume number, credits and footer scale convincingly."
+              }
+            },
+            "quality": {
+              "score": 89,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 94,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Shorten the reflection at the bend and let the tail return to red.",
+            "origin": "generated-retouch",
+            "variant": "Throne broad warm vermilion cape midtones with shorter dark fold troughs"
+          },
+          {
+            "candidate": "throne-right-cape-local-reflection-words.png",
+            "sha256": "7b590fbd5b5bb69f76c71a243ea164f1995aca765a55c5f7840d322bdee618cc",
+            "references": [
+              "ref-14"
+            ],
+            "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+            "reviewer": "independent blind visual reviewer, Throne shorter right cape reflection 2",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "Frontal framing and the opening cape closely match the source structure."
+              },
+              "values": {
+                "score": 18,
+                "evidence": "The bright pink stays at the bend against scarlet and oxblood."
+              },
+              "drawing": {
+                "score": 17,
+                "evidence": "Formal pose and shoulder-led folds read with softer curves than the source."
+              },
+              "material": {
+                "score": 18,
+                "evidence": "The bounded reflection and adjacent shadow describe a cloth ridge."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Badge and compact credits support the black masthead."
+              }
+            },
+            "quality": {
+              "score": 92,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 94,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Sharpen a small red creaseline immediately below the reflection.",
+            "origin": "generated-retouch",
+            "variant": "Throne shorter right cape reflection using the same written edit alone"
+          },
+          {
+            "candidate": "throne-right-cape-local-reflection-overlay.png",
+            "sha256": "380152a95f1a35394044910e2af8587c61565d37e726ac00d0386abf72172cc6",
+            "references": [
+              "ref-14"
+            ],
+            "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+            "reviewer": "independent blind visual reviewer, Throne shorter right cape reflection 2",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "The central frame and white around the masthead carry over."
+              },
+              "values": {
+                "score": 18,
+                "evidence": "The shortened pink accent preserves the dark red grouping."
+              },
+              "drawing": {
+                "score": 17,
+                "evidence": "Clean glove, face and fold construction show smoother bends."
+              },
+              "material": {
+                "score": 17,
+                "evidence": "The lower reflection fades into a broad soft red tail."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Masthead, badge and credits retain the hierarchy."
+              }
+            },
+            "quality": {
+              "score": 91,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 94,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Tighten the diffuse tail and define its transition into the maroon trough.",
+            "origin": "generated-retouch",
+            "variant": "Throne shorter right cape reflection with a transparent location guide"
+          }
+        ],
+        [
+          {
+            "candidate": "throne-right-cape-local-reflection-words.png",
+            "sha256": "7b590fbd5b5bb69f76c71a243ea164f1995aca765a55c5f7840d322bdee618cc",
+            "references": [
+              "ref-14"
+            ],
+            "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+            "reviewer": "independent blind visual reviewer, Throne shorter right cape reflection 3",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "Frontal throne and crossed knee keep the silhouette."
+              },
+              "values": {
+                "score": 17,
+                "evidence": "Scarlet and maroon group around a tightly localized pink crest."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "Shoulder-to-wrist folds read with more rounded turns."
+              },
+              "material": {
+                "score": 16,
+                "evidence": "Satin is polished but the lower fold interior is quiet."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "The serif masthead, left badge and right credits read as a cover."
+              }
+            },
+            "quality": {
+              "score": 89,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 95,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Add a restrained red bounce to the lower fold interior.",
+            "origin": "generated-retouch",
+            "variant": "Throne shorter right cape reflection using the same written edit alone"
+          },
+          {
+            "candidate": "throne-right-cape-local-reflection-overlay.png",
+            "sha256": "380152a95f1a35394044910e2af8587c61565d37e726ac00d0386abf72172cc6",
+            "references": [
+              "ref-14"
+            ],
+            "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+            "reviewer": "independent blind visual reviewer, Throne shorter right cape reflection 3",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "Symmetry, chin-up pose and raised knee anchor the cover."
+              },
+              "values": {
+                "score": 18,
+                "evidence": "Deep red shadow balances the pink ridge and low red bounce."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "The radiating folds have clear boundaries with softer turns."
+              },
+              "material": {
+                "score": 17,
+                "evidence": "The subordinate reflection helps turn the cape plane."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "Masthead, badge and credit placement remain coherent."
+              }
+            },
+            "quality": {
+              "score": 90,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 95,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Sharpen one small section of the main pink reflection.",
+            "origin": "generated-retouch",
+            "variant": "Throne shorter right cape reflection with a transparent location guide"
+          },
+          {
+            "candidate": "throne-cape-open-vermilion-planes.png",
+            "sha256": "8abc5c8848ff604a879e663522caa8e319e3384341183e280c8f0f45e850caec",
+            "references": [
+              "ref-14"
+            ],
+            "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
+            "reviewer": "independent blind visual reviewer, Throne shorter right cape reflection 3",
+            "method": "independent-visual",
+            "scales": {
+              "thumbnail": true,
+              "detail": true
+            },
+            "axes": {
+              "layout": {
+                "score": 18,
+                "evidence": "Frontal throne, vertical backdrop and crossed knee carry over."
+              },
+              "values": {
+                "score": 16,
+                "evidence": "The longer pink stripe lifts too much of the lower cape."
+              },
+              "drawing": {
+                "score": 16,
+                "evidence": "The sound contours are softer than the source."
+              },
+              "material": {
+                "score": 15,
+                "evidence": "The sustained specular strip looks slicker and less localized."
+              },
+              "typography": {
+                "score": 18,
+                "evidence": "The serif, badge and credit stack remain strong."
+              }
+            },
+            "quality": {
+              "score": 87,
+              "evidence": "Blind visual assessment of illustration finish across the whole cover."
+            },
+            "type": {
+              "score": 95,
+              "evidence": "Blind recognition as a printed manga cover."
+            },
+            "nextCorrection": "Shorten and taper the extended pink tail into a red midtone.",
+            "origin": "generated-retouch",
+            "variant": "Throne broad warm vermilion cape midtones with shorter dark fold troughs"
+          }
+        ]
+      ],
+      "comparisons": {
+        "anchor": "throne-cape-open-vermilion-planes.png",
+        "references": [
+          "ref-14"
+        ],
+        "reviewers": [
+          "independent blind visual reviewer, Throne shorter right cape reflection 1",
+          "independent blind visual reviewer, Throne shorter right cape reflection 2",
+          "independent blind visual reviewer, Throne shorter right cape reflection 3"
+        ],
+        "comparisons": [
+          {
+            "candidate": "throne-right-cape-local-reflection-overlay.png",
+            "reviewed": 3,
+            "wins": 3,
+            "ties": 0,
+            "losses": 0,
+            "style": {
+              "minimum": 84,
+              "median": 87,
+              "maximum": 88
+            },
+            "pairedStyleDifference": {
+              "minimum": 2,
+              "median": 2,
+              "maximum": 4
+            },
+            "quality": {
+              "minimum": 90,
+              "median": 91,
+              "maximum": 92
+            },
+            "type": {
+              "minimum": 94,
+              "median": 95,
+              "maximum": 95
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, Throne shorter right cape reflection 1",
+                "anchorStyle": 82,
+                "style": 84,
+                "quality": 92,
+                "type": 95
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Throne shorter right cape reflection 2",
+                "anchorStyle": 86,
+                "style": 88,
+                "quality": 91,
+                "type": 94
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Throne shorter right cape reflection 3",
+                "anchorStyle": 83,
+                "style": 87,
+                "quality": 90,
+                "type": 95
+              }
+            ]
+          },
+          {
+            "candidate": "throne-right-cape-local-reflection-words.png",
+            "reviewed": 3,
+            "wins": 3,
+            "ties": 0,
+            "losses": 0,
+            "style": {
+              "minimum": 85,
+              "median": 85,
+              "maximum": 89
+            },
+            "pairedStyleDifference": {
+              "minimum": 2,
+              "median": 3,
+              "maximum": 3
+            },
+            "quality": {
+              "minimum": 89,
+              "median": 92,
+              "maximum": 93
+            },
+            "type": {
+              "minimum": 94,
+              "median": 95,
+              "maximum": 95
+            },
+            "evidence": [
+              {
+                "reviewer": "independent blind visual reviewer, Throne shorter right cape reflection 1",
+                "anchorStyle": 82,
+                "style": 85,
+                "quality": 93,
+                "type": 95
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Throne shorter right cape reflection 2",
+                "anchorStyle": 86,
+                "style": 89,
+                "quality": 92,
+                "type": 94
+              },
+              {
+                "reviewer": "independent blind visual reviewer, Throne shorter right cape reflection 3",
+                "anchorStyle": 83,
+                "style": 85,
+                "quality": 89,
+                "type": 95
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "selectionChanges": [
+    "action-pale-cyan-skirt-lining-overlay.png",
+    "throne-right-cape-local-reflection-overlay.png"
+  ]
+}

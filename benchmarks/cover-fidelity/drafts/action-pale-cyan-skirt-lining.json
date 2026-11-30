@@ -1,0 +1,44 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Lighten only the visible underside of the dark blue skirt where the fabric turns above the cropped boot.",
+  "focal": "The dark skirt, unchanged along both main faces, turns back to show a muted light blue lining.",
+  "decisions": {
+    "moment": "Preserve the original adult character turning and reaching into the left edge.",
+    "values": "Raise the exposed violet lining to a cool medium-light value, keeping its tucked contact dark.",
+    "light": "A quiet broad light on the interior lining rolls quickly into the dark rim.",
+    "space": "Confine the repaint to the small existing lining crescent between the outer blue skirt and the black-blue boot, with every outline retained.",
+    "color": "Muted pale cyan on the broad exposed reverse and deep cool indigo in the old contact.",
+    "material": "A single small turned satin face in two values, integrated into the original fold.",
+    "finish": "Keep the entire cover and leave the rest of its art and lettering in place."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/action-matched-material-details-with-board.png",
+      "use": "Edit the full generated first image in place. Preserve the original art outside the small paint detail."
+    },
+    {
+      "id": "position",
+      "role": "layout",
+      "file": "../reference-inputs/action-pale-cyan-skirt-lining-overlay.png",
+      "use": "The bright outline on the second, transparent image marks the approximate position on Image 1. Use only the position. Return a clean painted cover free of the outline."
+    }
+  ],
+  "change": [
+    "Repaint the small violet-lit fabric lining at the far-left curling skirt hem immediately above the returning dark boot. Keep the curved seam, light direction, and all boundaries of this existing interior face. Change its broad lavender part to muted pale slate cyan, brightest near the middle of the existing lavender light. Keep the narrow deepest indigo at the hem contact so the dark outer fabric clearly overlaps the light blue reverse. Leave the dark front skirt face and its original highlights untouched. Maintain the original thickness of the rim and the gap between fabric and boot."
+  ],
+  "preserve": [
+    "Return the full original 477:824 portrait. Keep the same fold lines, entire outer skirt, boot, dark rim and cut, belt, hands, jacket, chains, crop and all existing text."
+  ],
+  "exclude": [
+    "annotation marks",
+    "new lettering",
+    "new linework",
+    "shifted trim"
+  ]
+}

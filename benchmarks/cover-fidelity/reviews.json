@@ -2,14 +2,13 @@
   "requested": 10,
   "reviews": [
     {
-      "candidate": "action-matched-material-details-with-board.png",
-      "sha256": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
-      "origin": "generated-retouch",
-      "variant": "Action localized skin, satin, and steel retouch, with-board",
+      "candidate": "action-pale-cyan-skirt-lining-overlay.png",
+      "sha256": "618c30d658be5cd4d1d3d6f42f464bc7f5fe6422f13155899e5ce13dcec68550",
       "references": [
         "ref-08"
       ],
-      "reviewer": "independent blind visual reviewer, action-matched-material-details a",
+      "referenceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+      "reviewer": "independent blind visual reviewer, Action pale cyan skirt lining 1",
       "method": "independent-visual",
       "scales": {
         "thumbnail": true,
@@ -17,44 +16,46 @@
       },
       "axes": {
         "layout": {
-          "score": 16,
-          "evidence": "The arm sweep and circular badge land similarly, with a taller skirt flare and lower crown."
+          "score": 17,
+          "evidence": "The diagonal reach, chains and tight right crop carry over."
         },
         "values": {
           "score": 17,
-          "evidence": "The peach and rose skin bands fit. The navy masses run darker and the cool gleams are muted."
+          "evidence": "Muted pale cyan brings the underside closest to the source."
         },
         "drawing": {
           "score": 16,
-          "evidence": "The sparse palm creases suit the source. The hair separates into broad outlined ribbons."
+          "evidence": "The hem overlap is clear, with softer folds."
         },
         "material": {
-          "score": 16,
-          "evidence": "The coat has a soft sheen with less irregular color mixing across the teal fold."
+          "score": 17,
+          "evidence": "The cyan falloff reads as cloth against deep blue."
         },
         "typography": {
           "score": 18,
-          "evidence": "The serif wordmark, Japanese title, badge and imprint establish the same reading order. A diagonal chain intersects the credits."
+          "evidence": "The masthead, badge and byline preserve the hierarchy."
         }
       },
       "quality": {
-        "score": 93,
-        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
       },
       "type": {
-        "score": 97,
-        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        "score": 94,
+        "evidence": "Blind recognition as a printed manga cover."
       },
-      "nextCorrection": "Open up the main jacket fold into a broader slate-teal midtone with an uneven lilac reflection."
+      "nextCorrection": "Firm up the break between the cyan plane and the navy return.",
+      "origin": "generated-retouch",
+      "variant": "Action pale cyan skirt lining with a transparent location guide"
     },
     {
-      "candidate": "throne-cape-open-vermilion-planes.png",
-      "sha256": "8abc5c8848ff604a879e663522caa8e319e3384341183e280c8f0f45e850caec",
+      "candidate": "throne-right-cape-local-reflection-overlay.png",
+      "sha256": "380152a95f1a35394044910e2af8587c61565d37e726ac00d0386abf72172cc6",
       "references": [
         "ref-14"
       ],
       "referenceSha256": "1b241304062a9e6b865de3dc752dfba182a8e3b19725d797a7d31daf7e1cd9cf",
-      "reviewer": "independent blind visual reviewer, Throne vermilion cape b",
+      "reviewer": "independent blind visual reviewer, Throne shorter right cape reflection 1",
       "method": "independent-visual",
       "scales": {
         "thumbnail": true,
@@ -63,36 +64,36 @@
       "axes": {
         "layout": {
           "score": 17,
-          "evidence": "The central figure and print hierarchy align with a larger cape and higher title."
+          "evidence": "Centered head, rails and crossed legs carry the framing with a more dominant knee."
         },
         "values": {
           "score": 17,
-          "evidence": "Red, navy and white groupings are closer at thumbnail scale."
+          "evidence": "Crimson, navy and gold stay balanced with a subdued lower pink accent."
         },
         "drawing": {
           "score": 16,
-          "evidence": "Fine hair, long fingers and more faceted shading still depart."
+          "evidence": "The cape folds are legible but rounder than the source."
         },
         "material": {
-          "score": 17,
-          "evidence": "Pink satin sheen is closer but spreads along the left diagonal."
+          "score": 16,
+          "evidence": "Continuous satin modeling softens the distinction between fold planes."
         },
         "typography": {
-          "score": 17,
-          "evidence": "The giant black serif and stacked credits follow the source, with a white imprint band."
+          "score": 18,
+          "evidence": "The large serif and stacked credits preserve the hierarchy."
         }
       },
       "quality": {
-        "score": 90,
-        "evidence": "Blind visual assessment of illustration finish across the full cover."
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
       },
       "type": {
-        "score": 93,
-        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        "score": 95,
+        "evidence": "Blind recognition as a printed manga cover."
       },
-      "nextCorrection": "Contract the left diagonal reflection to the middle of the crest.",
+      "nextCorrection": "Give the lower glint a firmer entry edge before it tapers.",
       "origin": "generated-retouch",
-      "variant": "Throne broad warm vermilion cape midtones with shorter dark fold troughs"
+      "variant": "Throne shorter right cape reflection with a transparent location guide"
     },
     {
       "candidate": "profile-fold-pass-combined.png",

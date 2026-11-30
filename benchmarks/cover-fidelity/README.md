@@ -1469,6 +1469,16 @@ The crop-guided Throne cape scored 83, 89 and 88 for style, against 89, 88 and 8
 
 All four renders stayed within 0.13% of the source aspect ratio. Both crop-guided edits won two out of three matched style comparisons and received a finish score of 89 in the remaining review. The ten selected covers still average 83.4 for style, with zero at 100. The ledger holds 919 renders and 2,194 blind rechecks. [Exact prompts, crops, rotated reviews and measurements](action-skirt-and-throne-satin-study.json)
 
+## Isolating Action's lining and one Throne cape glint
+
+Both follow-up edits kept the selected cover as their starting image. Each used the same written instructions with and without a transparent polygon marking the intended paint area. Three fresh reviewers saw each candidate and its selected control at cover and detail scale, with every candidate rotating through A, B and C.
+
+Action's location-guided revision changed the skirt lining to muted pale cyan while retaining the dark rim and the outer cloth planes. It won all three comparisons with style scores of 85, 87 and 87, against 81, 84 and 83 for the selected cover. Illustration finish scored 92, 91 and 91, and printed-cover recognition scored 94, 92 and 96. The words-only version also won all three comparisons, at 83, 86 and 85. All three reviewers gave it a lower style score than the guided revision. They found its brighter center glossier than the reference and preferred the guide's softer falloff. The guided version changed 2.28% of sampled pixels outside the planned lining window.
+
+Throne's location-guided revision shortened the lower right cape reflection without the broad smoothing of the previous cape repaint. It won all three comparisons with style scores of 84, 88 and 87, against 82, 86 and 83 for the selected cover. Illustration finish scored 92, 91 and 90, and printed-cover recognition scored 95, 94 and 95. The words-only version scored 85, 89 and 85 for style and 93, 92 and 89 for finish. In the right crest crop, mean luminance moved from 0.221 to 0.209 for the guided revision, against 0.207 in the reference. It changed 1.24% of sampled pixels outside the planned reflection window. Reviewers still saw softer folds and a less defined transition into the maroon trough.
+
+The guided revisions replace both selected covers at their lowest matched style scores, 85 for Action and 84 for Throne. All four renders stayed within 0.13% of their reference aspect ratios. The ten-cover shortlist averages 83.6, with zero at 100. The ledger holds 923 renders and 2,208 blind rechecks. [Exact prompts, polygon guides, blind reviews and measurements](action-lining-and-throne-local-glint-study.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
