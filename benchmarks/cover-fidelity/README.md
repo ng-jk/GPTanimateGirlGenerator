@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.8/100** for style, with a range of **79–84/100** in their recorded selection reviews. Those reviews put illustration at 90–95 and manga-cover type at 95–98. Later comparisons put the selected Action cover's finish below 90. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.5/100** for style, with a range of **79–83/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. Later comparisons put the selected Action cover's finish below 90. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -1084,6 +1084,12 @@ The combined version kept the 954 × 1648 canvas and changed 2.83% of sampled pi
 Both edits shortened the lower face, simplified the smile and tapered the upper eyelids. The second attached source crops. The crop-assisted edit scored 84, 83 and 82 for style and 92, 94 and 90 for finish. The words-only edit scored 82, 81 and 80 for style, with one finish score of 88. The selected cover scored 83, 84 and 83 for style in the same groups. Reviewers saw a more compact smirk with the crops. They also saw heavier lids, narrower eyes and less warm reflected light around the face. [Exact prompts and crop recipe](epee-lower-face-ink-experiments.json) · [Blind comparisons](epee-lower-face-ink-paired.json)
 
 The crop-assisted edit changed 1.41% of sampled pixels outside the face window, compared with 13.33% for words alone. Both stayed within 0.13% of the source aspect ratio. The crop-assisted face won one of three comparisons against the selection. The ten-cover average is 81.8, with zero at 100. The ledger holds 794 renders and 1,508 blind rechecks. [Frame, paint and drift measurements](epee-lower-face-ink-measurements.json)
+
+## Matching the cheek light and gaze on Épée
+
+Both edits added warm light along the cheek and jaw of the crop-assisted face. The second also asked for a slightly larger eye opening and lighter lash ink. The combined edit scored 81 and 83 against the selected cover's 78 and 82, then 83 and 85 against the immediate target's 81 and 83. Its finish scores were 94, 91, 91 and 94. The rim-only edit scored 80, 82, 82 and 86 for style. Reviewers described the combined edit's cheek light as pale cream and closer to the source. They still saw heavier lashes, too little yellow in the adjacent hair and too many small reflections on the gold guard. [Exact prompts and crop recipe](epee-warm-rim-and-open-gaze-experiments.json) · [Four blind comparisons](epee-warm-rim-and-open-gaze-paired.json)
+
+The combined edit returned at 954 × 1649, within 0.13% of the source aspect ratio. It changed 10.14% of sampled pixels outside the face window, compared with 1.29% for light alone. The combined edit enters the selection at its lowest score of 81. The ten-cover average moves from 81.8 to 81.5 because the outgoing cover's 84 came from an earlier review. Zero covers reach 100. The ledger holds 796 renders and 1,518 blind rechecks. [Frame, paint and drift measurements](epee-warm-rim-and-open-gaze-measurements.json) · [Updated selection](reviews.json)
 
 ## Run the benchmark
 

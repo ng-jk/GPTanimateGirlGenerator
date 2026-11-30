@@ -36542,6 +36542,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Add a narrow lemon-yellow rim along the lit cheek, adjacent inner hair, and upper fingertips."
+    },
+    {
+      "candidate": "epee-warm-rim-and-open-gaze-rim-and-gaze.png",
+      "sha256": "a60e171e287606ab3db5fbab845d0d5aeb79d0fe9a3db39ce7f18fe893313229",
+      "origin": "generated-retouch",
+      "variant": "Épée cheek rim and gaze, rim-and-gaze",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, archive a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The raised arm, blade, and chain preserve the cover’s depth cues, while the blue fabric fills more of the lower-right corner."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The pale yellow jaw light is close, though the warmer cheek and pink-purple rear lock reduce the source’s cool-shadow and yellow-backlight contrast."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The narrowed eyes and angular chin are closer to the source, while the connected lower lashes look heavier than its dotted marks."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "The gloves and hair carry similar glossy highlights, but the decorated guard and brushed blade reflection are finer and smoother."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The oversized serif lettering, stacked credits, and circular numeral preserve the hierarchy, with a smaller bottom imprint."
+        }
+      },
+      "quality": {
+        "score": 94,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Group the blade’s softly brushed reflection into two or three sharply bounded cyan and navy shapes."
+    },
+    {
+      "candidate": "epee-warm-rim-and-open-gaze-rim.png",
+      "sha256": "4e5dbd8fc8e5c60b4927217080d4fcafe36703c3b180788e7f3b8a6cb6708804",
+      "origin": "generated-retouch",
+      "variant": "Épée cheek rim and gaze, rim",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, archive a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The figure overlaps the masthead and chain at similar heights, while the lower-right fabric forms a larger block of saturated blue."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The cheek edge reads as a thin orange glow, while the source carries pale yellow light across the jaw and into the strand behind it."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The slanted eyes and pointed chin fit the source’s expression, though the upper lids are heavier and the lower lashes more continuous."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "The hair preserves broken pink highlight shapes, while the jewel-set guard and smooth blade gradient have a more polished surface."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The red Japanese title and ringed volume number anchor the same areas, while the smaller credit and imprint text carry less weight."
+        }
+      },
+      "quality": {
+        "score": 94,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Broaden and soften the orange jaw edge into pale yellow, then carry that light into the lock directly behind the cheek."
     }
   ],
   "crossChecks": [
@@ -55342,6 +55434,116 @@
         "type": 99
       },
       "note": "Simplify the sword guard into a broad warm-gold top plane and a dark olive underside, reserving the brightest accents for the rim."
+    },
+    {
+      "candidate": "epee-blade-reflection-flow-blade-and-glove.png",
+      "reference": "ref-03",
+      "group": "archive-a",
+      "scores": {
+        "style": 78,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Narrow the eyes with straighter upper lids and replace the continuous lower-lash line with spaced ink dots."
+    },
+    {
+      "candidate": "epee-warm-rim-and-open-gaze-rim.png",
+      "reference": "ref-03",
+      "group": "archive-b",
+      "scores": {
+        "style": 82,
+        "quality": 90,
+        "type": 98
+      },
+      "note": "Broaden the orange jaw rim into a warm yellow light plane that continues into the adjacent hair."
+    },
+    {
+      "candidate": "epee-warm-rim-and-open-gaze-rim-and-gaze.png",
+      "reference": "ref-03",
+      "group": "archive-b",
+      "scores": {
+        "style": 83,
+        "quality": 91,
+        "type": 98
+      },
+      "note": "Replace the guard's row of pinprick highlights with a single broken gold reflection."
+    },
+    {
+      "candidate": "epee-blade-reflection-flow-blade-and-glove.png",
+      "reference": "ref-03",
+      "group": "archive-b",
+      "scores": {
+        "style": 82,
+        "quality": 89,
+        "type": 98
+      },
+      "note": "Paint a pale yellow rim light along the right cheek and carry it into the hair behind the jaw."
+    },
+    {
+      "candidate": "epee-warm-rim-and-open-gaze-rim.png",
+      "reference": "ref-03",
+      "group": "target-a",
+      "scores": {
+        "style": 82,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Reduce the gold fittings to broad warm highlights, darker orange planes, and a few edge glints."
+    },
+    {
+      "candidate": "epee-warm-rim-and-open-gaze-rim-and-gaze.png",
+      "reference": "ref-03",
+      "group": "target-a",
+      "scores": {
+        "style": 83,
+        "quality": 91,
+        "type": 97
+      },
+      "note": "Consolidate the sleeve and skirt streaks into broad indigo and violet fold shapes, and keep the narrow highlights at the bends."
+    },
+    {
+      "candidate": "epee-lower-face-ink-with-board.png",
+      "reference": "ref-03",
+      "group": "target-a",
+      "scores": {
+        "style": 81,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Lay a pale yellow rim along the lit cheek and jaw, taper it at the chin, and carry the same warmth into the inner hair strand."
+    },
+    {
+      "candidate": "epee-warm-rim-and-open-gaze-rim-and-gaze.png",
+      "reference": "ref-03",
+      "group": "target-b",
+      "scores": {
+        "style": 85,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Simplify the guard to broad gold and olive reflections and suppress the row of pinpoint highlights."
+    },
+    {
+      "candidate": "epee-lower-face-ink-with-board.png",
+      "reference": "ref-03",
+      "group": "target-b",
+      "scores": {
+        "style": 83,
+        "quality": 93,
+        "type": 98
+      },
+      "note": "Add a narrow, softly fading yellow rim along the viewer-right cheek and jaw, carrying the same light into the adjacent hair."
+    },
+    {
+      "candidate": "epee-warm-rim-and-open-gaze-rim.png",
+      "reference": "ref-03",
+      "group": "target-b",
+      "scores": {
+        "style": 86,
+        "quality": 95,
+        "type": 98
+      },
+      "note": "Repaint the chain links with fewer hard white reflections and broader blue-gray shadow shapes."
     }
   ]
 }
