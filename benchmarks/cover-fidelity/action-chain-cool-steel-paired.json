@@ -1,0 +1,760 @@
+{
+  "archive": {
+    "anchor": "action-hair-grouping-full.png",
+    "references": [
+      "ref-08"
+    ],
+    "reviewers": [
+      "independent blind visual reviewer, archive a",
+      "independent blind visual reviewer, archive b"
+    ],
+    "comparisons": [
+      {
+        "candidate": "action-chain-cool-steel-with-board.png",
+        "reviewed": 2,
+        "wins": 1,
+        "ties": 1,
+        "losses": 0,
+        "style": {
+          "minimum": 78,
+          "median": 78.5,
+          "maximum": 79
+        },
+        "pairedStyleDifference": {
+          "minimum": 0,
+          "median": 1,
+          "maximum": 2
+        },
+        "quality": {
+          "minimum": 89,
+          "median": 90.5,
+          "maximum": 92
+        },
+        "type": {
+          "minimum": 96,
+          "median": 96.5,
+          "maximum": 97
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, archive a",
+            "anchorStyle": 77,
+            "style": 79,
+            "quality": 89,
+            "type": 96
+          },
+          {
+            "reviewer": "independent blind visual reviewer, archive b",
+            "anchorStyle": 78,
+            "style": 78,
+            "quality": 92,
+            "type": 97
+          }
+        ]
+      },
+      {
+        "candidate": "action-chain-cool-steel-words.png",
+        "reviewed": 2,
+        "wins": 0,
+        "ties": 1,
+        "losses": 1,
+        "style": {
+          "minimum": 76,
+          "median": 76.5,
+          "maximum": 77
+        },
+        "pairedStyleDifference": {
+          "minimum": -2,
+          "median": -1,
+          "maximum": 0
+        },
+        "quality": {
+          "minimum": 88,
+          "median": 89.5,
+          "maximum": 91
+        },
+        "type": {
+          "minimum": 96,
+          "median": 96.5,
+          "maximum": 97
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, archive a",
+            "anchorStyle": 77,
+            "style": 77,
+            "quality": 88,
+            "type": 96
+          },
+          {
+            "reviewer": "independent blind visual reviewer, archive b",
+            "anchorStyle": 78,
+            "style": 76,
+            "quality": 91,
+            "type": 97
+          }
+        ]
+      }
+    ]
+  },
+  "immediate": {
+    "anchor": "action-forearm-palm-paint-forearm-and-palm.png",
+    "references": [
+      "ref-08"
+    ],
+    "reviewers": [
+      "independent blind visual reviewer, target a",
+      "independent blind visual reviewer, target b"
+    ],
+    "comparisons": [
+      {
+        "candidate": "action-chain-cool-steel-words.png",
+        "reviewed": 2,
+        "wins": 0,
+        "ties": 0,
+        "losses": 2,
+        "style": {
+          "minimum": 76,
+          "median": 78.5,
+          "maximum": 81
+        },
+        "pairedStyleDifference": {
+          "minimum": -2,
+          "median": -2,
+          "maximum": -2
+        },
+        "quality": {
+          "minimum": 88,
+          "median": 89,
+          "maximum": 90
+        },
+        "type": {
+          "minimum": 96,
+          "median": 97.5,
+          "maximum": 99
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, target a",
+            "anchorStyle": 78,
+            "style": 76,
+            "quality": 90,
+            "type": 99
+          },
+          {
+            "reviewer": "independent blind visual reviewer, target b",
+            "anchorStyle": 83,
+            "style": 81,
+            "quality": 88,
+            "type": 96
+          }
+        ]
+      },
+      {
+        "candidate": "action-chain-cool-steel-with-board.png",
+        "reviewed": 2,
+        "wins": 2,
+        "ties": 0,
+        "losses": 0,
+        "style": {
+          "minimum": 81,
+          "median": 82.5,
+          "maximum": 84
+        },
+        "pairedStyleDifference": {
+          "minimum": 1,
+          "median": 2,
+          "maximum": 3
+        },
+        "quality": {
+          "minimum": 89,
+          "median": 91,
+          "maximum": 93
+        },
+        "type": {
+          "minimum": 96,
+          "median": 97.5,
+          "maximum": 99
+        },
+        "evidence": [
+          {
+            "reviewer": "independent blind visual reviewer, target a",
+            "anchorStyle": 78,
+            "style": 81,
+            "quality": 93,
+            "type": 99
+          },
+          {
+            "reviewer": "independent blind visual reviewer, target b",
+            "anchorStyle": 83,
+            "style": 84,
+            "quality": 89,
+            "type": 96
+          }
+        ]
+      }
+    ]
+  },
+  "reviews": {
+    "archive-a": [
+      {
+        "candidate": "action-hair-grouping-full.png",
+        "sha256": "e3f5e3de356a2b62692ddb4ac63a80311632f1c898248978f2d6c976a1951f73",
+        "origin": "generated-retouch",
+        "variant": "hair grouping, full",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The overlaid head, outstretched arm, and white field reproduce the main hierarchy, while the large diagonal chain crossings leave fewer small pockets of white around the torso."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The navy, magenta, red, and gold relationships are close, but the chrome reflections and cyan jacket lights produce brighter local peaks."
+          },
+          "drawing": {
+            "score": 13,
+            "evidence": "The red eyes and outlined silhouette fit the reference, while the densely articulated palm, wet eye highlights, and angular jaw make the drawing more anatomical."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The chain reads as silver, but its broken white reflections and noisy dark bands are busier than the reference’s narrow, controlled edge highlights."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The black serif masthead, red Japanese accent, round volume numeral, stacked credits, and lower-left imprint closely match the cover hierarchy. The badge rings are proportionally thicker."
+          }
+        },
+        "quality": {
+          "score": 86,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Simplify the foreground palm into two or three shading shapes and keep only the major finger-joint lines."
+      },
+      {
+        "candidate": "action-chain-cool-steel-with-board.png",
+        "sha256": "981aafa98e1dec4428d413b92d6a04187ad6d39adf1557da69d080fe2eda9fcb",
+        "origin": "generated-retouch",
+        "variant": "Action cool steel chain, with-board",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The cover preserves the masthead overlap and sweeping arm silhouette, while the broad diagonal chain makes the left-hand credit area denser."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The cool navy and pink skin preserve the palette, but the dark teal chain adds more visual weight than the pale steel in the reference."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "Crisp lashes, clearly shaped red irises, and a restrained palm contour approach the reference’s ink treatment, while the chin and open smile remain more angular."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The links have clean modeled edges, but their broad pale bands and uniformly round cross sections feel softer and heavier than the reference’s slim metallic contours."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The masthead, Japanese title, credit stack, badge, and imprint read in the same sequence. The yellow badge ring is thicker than the reference’s."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Narrow the chain’s highlight bands and shift them toward cool silver, with a finer dark contour on the inner edge."
+      },
+      {
+        "candidate": "action-chain-cool-steel-words.png",
+        "sha256": "04bfcde0906856dfeae28ac647863ba167b4e792f53b4037d3bb079ed94864fb",
+        "origin": "generated-retouch",
+        "variant": "Action cool steel chain, words",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The large overlapping figure and top-right badge preserve the cover hierarchy, while the darker chain sweeps divide the white space more strongly."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The red badge and blue-pink costume retain the source palette, but the muted teal chain sits appreciably lower in value than the reference steel."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The inked eyelids, simplified palm planes, and angular hair tips sit close to the reference, while the lower jaw and ear retain more anatomical modeling."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The rounded links have broad, diffuse highlights and deep green interiors, giving the steel a soft surface compared with the reference’s sharper silver edge accents."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The Japanese title, oversized serif masthead, ringed numeral, credits, and compact imprint are all legible at cover scale. The solid yellow and green bands are heavier."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the chain links with pale gray-blue faces, thin teal inner shadows, and narrow edge reflections."
+      }
+    ],
+    "archive-b": [
+      {
+        "candidate": "action-hair-grouping-full.png",
+        "sha256": "e3f5e3de356a2b62692ddb4ac63a80311632f1c898248978f2d6c976a1951f73",
+        "origin": "generated-retouch",
+        "variant": "hair grouping, full",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The face overlaps the oversized masthead and the arm sweeps across the left edge. The source places the head higher and leaves more open white space around the waist."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The pale upper arm and flat mauve underside closely echo the source. The chain introduces much brighter white reflections."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The cheek and jaw have a darker contour, and the palm has more knuckle and crease lines than the source's drawn hand."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Broad, irregular chrome reflections break up the chain surface. The source uses thinner links with a narrow highlight that follows each curve."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The black serif masthead, Japanese subtitle, stacked credits, volume roundel and bottom imprint reproduce the cover's lettering hierarchy. The roundel sits slightly higher."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Narrow the chain links and replace the irregular white patches with a continuous pale rim highlight over a cool gray body."
+      },
+      {
+        "candidate": "action-chain-cool-steel-with-board.png",
+        "sha256": "981aafa98e1dec4428d413b92d6a04187ad6d39adf1557da69d080fe2eda9fcb",
+        "origin": "generated-retouch",
+        "variant": "Action cool steel chain, with-board",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The tilted figure and masthead anchor the cover. The heavy diagonal chain crowds the white space behind the lower credits."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The saturated blue and red clothing preserves the palette. The arm shadow fades more gradually and the dark teal links increase the contrast against the white ground."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The simplified palm creases sit closer to the source's economy of line. The visible eye is rounder and the cheek and jaw outlines are heavier."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The links carry coherent curved highlights, but the broad blue-green surfaces read darker and thicker than the source's pale steel."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized masthead and cover labels closely match the source's hierarchy. The bottom imprint is smaller and sits closer to the trim."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Reduce the link thickness and lift the upper face of each link toward pale blue-gray, keeping dark teal inside the curves."
+      },
+      {
+        "candidate": "action-chain-cool-steel-words.png",
+        "sha256": "04bfcde0906856dfeae28ac647863ba167b4e792f53b4037d3bb079ed94864fb",
+        "origin": "generated-retouch",
+        "variant": "Action cool steel chain, words",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, archive b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The arm, head and skirt form the same sweeping diagonal. The dark chain running behind the credits makes this part of the cover denser than the source."
+          },
+          "values": {
+            "score": 14,
+            "evidence": "The pink skin, blue jacket and magenta hair tips echo the source palette. The green chain shadows and soft arm gradient depart from its lighter steel and firmer skin-shadow break."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The sparse palm lines fit the source better than the more articulated hand in A. The face retains a wider eye and stronger chin outline than the source."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "Soft, mottled reflections obscure the chain profile. The source separates the pale outer surface from its dark inner edge more crisply."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The masthead, Japanese supporting type and red numbered roundel preserve the printed hierarchy. The roundel sits slightly higher and the bottom imprint is smaller."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the mottled green chain rendering with a cool gray surface, a crisp narrow rim light and a dark inner contour."
+      }
+    ],
+    "target-a": [
+      {
+        "candidate": "action-forearm-palm-paint-forearm-and-palm.png",
+        "sha256": "5587031f91207b2361f5141cafafefc1064d9a974c4544ca3ded8529569108e9",
+        "origin": "generated-retouch",
+        "variant": "Action forearm and palm paint, forearm-and-palm",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The headline, outstretched arm and swinging skirt create a similar diagonal, with a wider thigh and a higher waist changing the lower silhouette."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The peach skin, blue uniform and magenta hair retain the reference palette. Near-white chain reflections pull attention from the face."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The red eyes and swept hair have a similar manga treatment. Heavier outer contours and broader hair locks simplify the drawing."
+          },
+          "material": {
+            "score": 13,
+            "evidence": "The chain has irregular mirror-like reflections, while the reference models its links with narrow, continuous highlight bands."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized black serif, Japanese title line and ringed badge reproduce the cover hierarchy. The badge sits higher and uses a deeper red."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 99,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the chain’s mottled white reflections with narrow, continuous blue-gray highlights that follow each link."
+      },
+      {
+        "candidate": "action-chain-cool-steel-words.png",
+        "sha256": "04bfcde0906856dfeae28ac647863ba167b4e792f53b4037d3bb079ed94864fb",
+        "origin": "generated-retouch",
+        "variant": "Action cool steel chain, words",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 14,
+            "evidence": "The face and reaching arm form the same focal diagonal. Wide, dark links crowd the left credits and take up more of the white space."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The skin and uniform preserve the warm-cool balance. The chain’s deep green shadows make the background darker around the figure."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The wide grin, grouped hair locks and thick outer line give the face and arm a bolder treatment than the reference’s finer contours."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "Broad, soft highlights make the chain look satin-finished. The reference gives each link a sharper, paler edge."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The Japanese line, oversized black serif and circular volume number preserve the hierarchy. The lower imprint is smaller and tighter."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 99,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Reduce the stroke thickness of the links behind and below the credits to reopen the white space around that block."
+      },
+      {
+        "candidate": "action-chain-cool-steel-with-board.png",
+        "sha256": "981aafa98e1dec4428d413b92d6a04187ad6d39adf1557da69d080fe2eda9fcb",
+        "origin": "generated-retouch",
+        "variant": "Action cool steel chain, with-board",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The black headline frames the head and the skirt carries the diagonal into the bottom of the cover. Thick chain links still fill more space around the credits."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The cool gray-blue highlights and dark teal undersides bring the chain closer to the reference palette. The larger links still darken the left half."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The red eyes, angled brows and layered hair hold the likeness in drawing style. The hair uses broader groupings and the arm contour has less variation in weight."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Continuous pale streaks describe the rounded links. The brightest streaks spread farther across the metal than the reference’s thin rim accents."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The masthead scale, red Japanese accent and ringed badge closely match the hierarchy. The English title sits slightly higher and the imprint is more compact."
+          }
+        },
+        "quality": {
+          "score": 93,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 99,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break up the broad hair locks with finer tapered ink strands at the crown and along the magenta tips."
+      }
+    ],
+    "target-b": [
+      {
+        "candidate": "action-chain-cool-steel-words.png",
+        "sha256": "04bfcde0906856dfeae28ac647863ba167b4e792f53b4037d3bb079ed94864fb",
+        "origin": "generated-retouch",
+        "variant": "Action cool steel chain, words",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The face overlaps the oversized masthead and the outstretched arm opens a white pocket below it. Thick diagonal chains and a broad skirt fill more of the lower cover than the reference."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Navy, magenta, warm pink and red echo the reference palette. The chain stays dark teal, and the jacket highlights are more saturated cyan."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The swept hair and wide red eyes echo the reference silhouette. Heavier outlines on the hand and more modeled ear folds give the figure a different ink finish."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The chain reads as rounded teal tubing. The reference links have flatter silver-gray faces, thin dark inset contours and narrower highlights."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The black-and-red Japanese title, oversized serif word, number roundel and credit stack follow the reference hierarchy. The masthead has a soft charcoal gradient where the reference uses flat black."
+          }
+        },
+        "quality": {
+          "score": 88,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Repaint the chain with broad silver-gray faces and narrow dark teal inner contours to give the links the reference's flatter steel profile."
+      },
+      {
+        "candidate": "action-forearm-palm-paint-forearm-and-palm.png",
+        "sha256": "5587031f91207b2361f5141cafafefc1064d9a974c4544ca3ded8529569108e9",
+        "origin": "generated-retouch",
+        "variant": "Action forearm and palm paint, forearm-and-palm",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The tilted face, arm and skirt carry the diagonals of the reference. One thick chain sweeps across the lower credit line where the reference has several smaller crossings."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The silver reflections move the chain toward the reference palette. Near-white flashes and dark pockets make the chain compete with the face and number roundel."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The red eyes and swept hair retain the expression and motion of the reference. The open palm has deeper crease lines, and the jaw ends in a squarer corner."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The metal is recognizable as silver. Broken white flashes and irregular dark patches make the links look more like polished chrome than the reference's evenly painted steel."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The large serif masthead, Japanese title and ringed number establish the same order of reading. The green ring is darker, and the yellow ring is more orange than the reference."
+          }
+        },
+        "quality": {
+          "score": 87,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the broken chrome flashes on each link with a single continuous blue-gray face highlight and a narrow dark inner contour."
+      },
+      {
+        "candidate": "action-chain-cool-steel-with-board.png",
+        "sha256": "981aafa98e1dec4428d413b92d6a04187ad6d39adf1557da69d080fe2eda9fcb",
+        "origin": "generated-retouch",
+        "variant": "Action cool steel chain, with-board",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, target b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The masthead and figure overlap convincingly, and the white field separates the hand, hair and chains. The broad lower skirt and enlarged links leave fewer small gaps than the reference."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The blue-gray strips on the chain sit closer to the reference's cool steel values than the darker teal body does. Bright cyan jacket accents remain stronger than in the reference."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "Jagged lavender hair highlights and red irises carry over the reference's drawing cues. The hand outline is more uniform, and the ear and palm have denser internal modeling."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The controlled highlights follow the curve of each link. Teal still fills most of the link surface, and the cross-section looks rounder and thicker than the reference steel."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The volume badge, stacked credits and publisher line are legible in the expected places. The masthead retains slight shading and more inset side bearings than the reference."
+          }
+        },
+        "quality": {
+          "score": 89,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Widen the pale blue-gray face of each chain link and confine the teal to the inner bevel and underside."
+      }
+    ]
+  }
+}

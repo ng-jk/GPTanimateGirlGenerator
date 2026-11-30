@@ -1,0 +1,47 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Repaint the existing chain links as cool gray-green painted steel with narrow, controlled reflections.",
+  "focal": "The existing chain loops frame the arm and skirt, with enough light to see each crossing.",
+  "decisions": {
+    "moment": "Retain the original reach and curved motion of the chain.",
+    "values": "Pale cool gray on the outward bend and darker teal-gray at the overlaps.",
+    "light": "A narrow light broken at the turns, with deep occlusion where links meet.",
+    "space": "Keep every link, crossing, open interior and trim contact in the same place.",
+    "color": "Blue-green gray, muted dark teal and short cool-ivory reflections.",
+    "material": "Firm narrow ink near contacts and softly painted light inside each metal shape.",
+    "finish": "Preserve the complete cover and all original art and printing outside the steel."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/action-forearm-palm-paint-forearm-and-palm.png",
+      "use": "Use the full generated manga cover as the only edit target."
+    },
+    {
+      "id": "metal-board",
+      "role": "finish",
+      "file": "../reference-inputs/action-chain-cool-steel-board.png",
+      "optional": true,
+      "use": "Use the reference crops only for compact cool-gray strokes, gray-green midtone and the narrow dark teal joint shadow. Keep the first image’s actual chain shapes, locations, crossings and all other art."
+    }
+  ],
+  "change": [
+    "Repaint the visible steel chain everywhere it already appears: behind the shoulder near the badge, to the left of the reaching arm, behind the waist, and around the low boot. Keep the number, width, curve and silhouette of every individual link and its exact patch of enclosed white. Replace the long mirror-bright streaks and jet-black cores on the link faces with an even muted gray-green steel base and a short pale ice-gray brush mark on each outward bend that faces up. Leave a wider blue-green midtone beside it. Use a firmer dark teal accent only at each actual contact between links, then let it soften into the rest of the ring. The original links stay visibly separate at crossings and keep their different edge thicknesses.",
+    "Use a single narrow pale rim at a few strongest turns, with small gaps between light marks. Keep the linking sections around the badge mainly slate teal and quieter than the eye and print. Leave paint on the hand, arm, wrist, clothes, hair and page untouched. Keep the original white openings and all crossings exactly where they are."
+  ],
+  "preserve": [
+    "Hold the original adult character, face, palm and forearm paint, hairstyle, red and gold jacket, skirt and boot shapes, all actual chain contours and intersections, exact lettering and full 106:183 trim. Return the entire cover."
+  ],
+  "exclude": [
+    "new chain links",
+    "polished chrome glare",
+    "changes to colors outside the metal",
+    "new lettering",
+    "border"
+  ]
+}

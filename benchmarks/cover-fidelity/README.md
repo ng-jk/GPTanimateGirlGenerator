@@ -1031,6 +1031,12 @@ Both edits started from the crop-assisted expression cover. The prompts shared t
 
 The combined edit reduced palm gloss and changed 1.27% of sampled pixels outside the planned window. The forearm-only edit changed 1.68% outside that window. Both held the full 954 × 1648 canvas. Reviewers found that the combined edit softened the long transition more than the reference does and still left heavy eye contours and bright chain reflections. The shortlist retains its recorded 82.1 average, with zero at 100. The ledger holds 776 renders and 1,424 blind rechecks. [Frame and paint measurements](action-forearm-palm-paint-measurements.json)
 
+## Comparing quieter steel on Action's chain links
+
+Both edits started from the same forearm and palm repaint and used the same chain instructions. One also used two source crops. The crop-assisted edit scored 79 and 78 against the shortlist cover's 77 and 78, and 81 and 84 against the immediate edit target's 78 and 83. It beat the words-only edit in all four groups. It received finish scores of 89, 92, 93 and 89. [Exact prompts and crop recipe](action-chain-cool-steel-experiments.json) · [Four blind comparisons](action-chain-cool-steel-paired.json)
+
+Both edits held the 954 × 1648 canvas. The crop-assisted edit changed 0.91% of sampled pixels outside the planned windows, compared with 1.28% for words alone. The two edits subdued the chrome reflections. All three sampled regions remained darker on average than the reference. The ten-cover shortlist stays at 82.1, with zero at 100. The ledger holds 778 renders and 1,434 blind rechecks. [Frame, paint and drift measurements](action-chain-cool-steel-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

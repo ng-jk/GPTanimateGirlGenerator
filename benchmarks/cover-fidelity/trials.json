@@ -35714,6 +35714,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Simplify the near eye with a tapered lash line and an irregular grouping of smaller catchlights."
+    },
+    {
+      "candidate": "action-chain-cool-steel-with-board.png",
+      "sha256": "981aafa98e1dec4428d413b92d6a04187ad6d39adf1557da69d080fe2eda9fcb",
+      "origin": "generated-retouch",
+      "variant": "Action cool steel chain, with-board",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, archive a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The cover preserves the masthead overlap and sweeping arm silhouette, while the broad diagonal chain makes the left-hand credit area denser."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The cool navy and pink skin preserve the palette, but the dark teal chain adds more visual weight than the pale steel in the reference."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "Crisp lashes, clearly shaped red irises, and a restrained palm contour approach the reference’s ink treatment, while the chin and open smile remain more angular."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The links have clean modeled edges, but their broad pale bands and uniformly round cross sections feel softer and heavier than the reference’s slim metallic contours."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The masthead, Japanese title, credit stack, badge, and imprint read in the same sequence. The yellow badge ring is thicker than the reference’s."
+        }
+      },
+      "quality": {
+        "score": 89,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Narrow the chain’s highlight bands and shift them toward cool silver, with a finer dark contour on the inner edge."
+    },
+    {
+      "candidate": "action-chain-cool-steel-words.png",
+      "sha256": "04bfcde0906856dfeae28ac647863ba167b4e792f53b4037d3bb079ed94864fb",
+      "origin": "generated-retouch",
+      "variant": "Action cool steel chain, words",
+      "references": [
+        "ref-08"
+      ],
+      "reviewer": "independent blind visual reviewer, archive a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The large overlapping figure and top-right badge preserve the cover hierarchy, while the darker chain sweeps divide the white space more strongly."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The red badge and blue-pink costume retain the source palette, but the muted teal chain sits appreciably lower in value than the reference steel."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The inked eyelids, simplified palm planes, and angular hair tips sit close to the reference, while the lower jaw and ear retain more anatomical modeling."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "The rounded links have broad, diffuse highlights and deep green interiors, giving the steel a soft surface compared with the reference’s sharper silver edge accents."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The Japanese title, oversized serif masthead, ringed numeral, credits, and compact imprint are all legible at cover scale. The solid yellow and green bands are heavier."
+        }
+      },
+      "quality": {
+        "score": 88,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Repaint the chain links with pale gray-blue faces, thin teal inner shadows, and narrow edge reflections."
     }
   ],
   "crossChecks": [
@@ -53590,6 +53682,116 @@
         "type": 98
       },
       "note": "Repaint the reaching arm with a broad pale light plane above a single rose shadow and a thin warm rim."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "archive-a",
+      "scores": {
+        "style": 77,
+        "quality": 86,
+        "type": 95
+      },
+      "note": "Simplify the foreground palm into two or three shading shapes and keep only the major finger-joint lines."
+    },
+    {
+      "candidate": "action-hair-grouping-full.png",
+      "reference": "ref-08",
+      "group": "archive-b",
+      "scores": {
+        "style": 78,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Narrow the chain links and replace the irregular white patches with a continuous pale rim highlight over a cool gray body."
+    },
+    {
+      "candidate": "action-chain-cool-steel-with-board.png",
+      "reference": "ref-08",
+      "group": "archive-b",
+      "scores": {
+        "style": 78,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Reduce the link thickness and lift the upper face of each link toward pale blue-gray, keeping dark teal inside the curves."
+    },
+    {
+      "candidate": "action-chain-cool-steel-words.png",
+      "reference": "ref-08",
+      "group": "archive-b",
+      "scores": {
+        "style": 76,
+        "quality": 91,
+        "type": 97
+      },
+      "note": "Replace the mottled green chain rendering with a cool gray surface, a crisp narrow rim light and a dark inner contour."
+    },
+    {
+      "candidate": "action-forearm-palm-paint-forearm-and-palm.png",
+      "reference": "ref-08",
+      "group": "target-a",
+      "scores": {
+        "style": 78,
+        "quality": 91,
+        "type": 99
+      },
+      "note": "Replace the chain’s mottled white reflections with narrow, continuous blue-gray highlights that follow each link."
+    },
+    {
+      "candidate": "action-chain-cool-steel-words.png",
+      "reference": "ref-08",
+      "group": "target-a",
+      "scores": {
+        "style": 76,
+        "quality": 90,
+        "type": 99
+      },
+      "note": "Reduce the stroke thickness of the links behind and below the credits to reopen the white space around that block."
+    },
+    {
+      "candidate": "action-chain-cool-steel-with-board.png",
+      "reference": "ref-08",
+      "group": "target-a",
+      "scores": {
+        "style": 81,
+        "quality": 93,
+        "type": 99
+      },
+      "note": "Break up the broad hair locks with finer tapered ink strands at the crown and along the magenta tips."
+    },
+    {
+      "candidate": "action-chain-cool-steel-words.png",
+      "reference": "ref-08",
+      "group": "target-b",
+      "scores": {
+        "style": 81,
+        "quality": 88,
+        "type": 96
+      },
+      "note": "Repaint the chain with broad silver-gray faces and narrow dark teal inner contours to give the links the reference's flatter steel profile."
+    },
+    {
+      "candidate": "action-forearm-palm-paint-forearm-and-palm.png",
+      "reference": "ref-08",
+      "group": "target-b",
+      "scores": {
+        "style": 83,
+        "quality": 87,
+        "type": 96
+      },
+      "note": "Replace the broken chrome flashes on each link with a single continuous blue-gray face highlight and a narrow dark inner contour."
+    },
+    {
+      "candidate": "action-chain-cool-steel-with-board.png",
+      "reference": "ref-08",
+      "group": "target-b",
+      "scores": {
+        "style": 84,
+        "quality": 89,
+        "type": 96
+      },
+      "note": "Widen the pale blue-gray face of each chain link and confine the teal to the inner bevel and underside."
     }
   ]
 }
