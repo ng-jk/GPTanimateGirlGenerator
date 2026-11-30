@@ -39854,6 +39854,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Sharpen the short outer shoulder highlight into one pale hooked edge to match the reference’s fold turn."
+    },
+    {
+      "candidate": "warden-segmented-blue-backing.png",
+      "sha256": "25774a0c7781fc0ffdf930417939881bfafb6ce1d0107af8f2a8f8520f74cdc9",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden segmented blue backing and opaque shield faces",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, warden armor planes warden-a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "Overlapping plates restore depth, while broad faces and a white wedge leave more quiet space."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Cool plates and bounded lights bring the base closer, with larger value fields and soft torso values."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "Stepped plate outlines recover some construction, with unchanged face and regular contours."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "Armor surfaces separate clearly, while clean bevels and sparse seams simplify the finish."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "Hierarchy holds, with more contained title and a warmer badge."
+        }
+      },
+      "quality": {
+        "score": 89,
+        "evidence": "Blind visual assessment of illustration finish across the full cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Break up lower borders with inset seams, varied contour weight and cool reflections."
+    },
+    {
+      "candidate": "warden-lower-plate-local-seam.png",
+      "sha256": "acbdc2176bc1d9cc408c2d225e8c4dc5e8061875fe8a3204669de100f4835065",
+      "origin": "generated-retouch",
+      "variant": "Steel Warden segmented backing with local cyan highlights and short seams",
+      "references": [
+        "ref-19"
+      ],
+      "reviewer": "independent blind visual reviewer, warden armor planes finish-a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "Crossed blades and title preserve hierarchy with a wider face and large empty wedge."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Cyan bounce recalls the source; navy is darker and cream glints are dimmer."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "Narrower eyes and fine strands differ from larger eyes and variable source ink."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "Seams and blue bounce restore metal layering, with long bevels and glossy fittings."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "Masthead and badge structure hold; larger credits and thin imprint plus differ."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish across the full cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Break the straight bevel beneath the foreground plate into two stepped planes with dark edges."
     }
   ],
   "crossChecks": [
@@ -62680,6 +62772,149 @@
         "type": 97
       },
       "note": "Lift the red midtones on the broad outer folds, keeping the current narrow glints and deep shadows at the gathers."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-with-board.png",
+      "reference": "ref-19",
+      "group": "warden-armor-planes-warden-a",
+      "scores": {
+        "style": 82,
+        "quality": 91,
+        "type": 98
+      },
+      "note": "Replace continuous drapery with overlapping cool-blue and white armor planes."
+    },
+    {
+      "candidate": "warden-segmented-blue-backing.png",
+      "reference": "ref-19",
+      "group": "warden-armor-planes-warden-b",
+      "scores": {
+        "style": 82,
+        "quality": 89,
+        "type": 97
+      },
+      "note": "Break lower-left slabs into overlapping blue-white panels with tapered seams and cyan highlights."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-with-board.png",
+      "reference": "ref-19",
+      "group": "warden-armor-planes-warden-b",
+      "scores": {
+        "style": 82,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Regroup lower folds into shorter planes with localized hard shadow breaks."
+    },
+    {
+      "candidate": "warden-segmented-blue-backing.png",
+      "reference": "ref-19",
+      "group": "warden-armor-planes-warden-c",
+      "scores": {
+        "style": 82,
+        "quality": 87,
+        "type": 98
+      },
+      "note": "Break the lower-left mass into articulated folds with seams and cyan-lit edges."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-with-board.png",
+      "reference": "ref-19",
+      "group": "warden-armor-planes-warden-c",
+      "scores": {
+        "style": 84,
+        "quality": 89,
+        "type": 98
+      },
+      "note": "Shorten the pearly ridges into angular highlights with dark seams and cyan reflections."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-with-board.png",
+      "reference": "ref-19",
+      "group": "warden-armor-planes-finish-a",
+      "scores": {
+        "style": 77,
+        "quality": 90,
+        "type": 97
+      },
+      "note": "Turn the largest lower-left folds into three overlapping steel-blue planes."
+    },
+    {
+      "candidate": "warden-segmented-blue-backing.png",
+      "reference": "ref-19",
+      "group": "warden-armor-planes-finish-a",
+      "scores": {
+        "style": 78,
+        "quality": 88,
+        "type": 97
+      },
+      "note": "Put short cyan reflections along the broad navy band beneath the silver plate."
+    },
+    {
+      "candidate": "warden-segmented-blue-backing.png",
+      "reference": "ref-19",
+      "group": "warden-armor-planes-finish-b",
+      "scores": {
+        "style": 80,
+        "quality": 89,
+        "type": 97
+      },
+      "note": "Split the lower-left blue plane into two dark-edged plates with narrow cyan rims."
+    },
+    {
+      "candidate": "warden-lower-plate-local-seam.png",
+      "reference": "ref-19",
+      "group": "warden-armor-planes-finish-b",
+      "scores": {
+        "style": 83,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Add a stepped overlap, ink edge and bright rim in the frontal plate below the sword."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-with-board.png",
+      "reference": "ref-19",
+      "group": "warden-armor-planes-finish-b",
+      "scores": {
+        "style": 77,
+        "quality": 87,
+        "type": 97
+      },
+      "note": "Turn lower-left cloth beneath the badge into two rigid blue plates with short rim highlights."
+    },
+    {
+      "candidate": "warden-lower-plate-local-seam.png",
+      "reference": "ref-19",
+      "group": "warden-armor-planes-finish-c",
+      "scores": {
+        "style": 81,
+        "quality": 80,
+        "type": 96
+      },
+      "note": "Divide the broad pale plate into two overlapping pieces with a tapered seam and narrow reflected edge."
+    },
+    {
+      "candidate": "warden-matched-ink-and-materials-with-board.png",
+      "reference": "ref-19",
+      "group": "warden-armor-planes-finish-c",
+      "scores": {
+        "style": 77,
+        "quality": 75,
+        "type": 96
+      },
+      "note": "Redraw the fold fan as overlapping plates with weighted seams and cyan edges."
+    },
+    {
+      "candidate": "warden-segmented-blue-backing.png",
+      "reference": "ref-19",
+      "group": "warden-armor-planes-finish-c",
+      "scores": {
+        "style": 79,
+        "quality": 77,
+        "type": 96
+      },
+      "note": "Add a short cyan reflection along the lower-right seam and taper its outline."
     }
   ]
 }

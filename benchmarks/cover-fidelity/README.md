@@ -1337,6 +1337,14 @@ The edit added restrained highlights to the broader crimson folds. It scored 84,
 
 The two replacements bring the ten-cover recorded mean to 81.9. Zero covers reach 100. The ledger holds 866 renders and 1,874 blind rechecks. [Updated selection](reviews.json)
 
+## Rebuilding Steel Warden's lower armor planes
+
+The first GPT Image edit replaced the continuous navy drapery with layered blue plates. It scored 85, 82 and 82 for style and 89, 89 and 87 for finish. The matched comparisons against the selected cover produced one win, one tie and one loss. Reviewers saw more distinct cool armor planes and found the large bevels and seams too uniform.
+
+A second edit added localized cyan reflections and separated the lower-left overlap. Three fresh blind reviewers scored it 80, 83 and 81 for style, three to six points above the current selection in the same reviews. Finish scored 92, 92 and 80. Cover type scored 97, 97 and 96. The remaining broad frontal plate needs a more distinct overlap with a tapered dark seam and short reflected edge. Both revisions stayed within 0.07% of the source aspect ratio. The second changed 1.47% of sampled pixels outside its planned edit area. [Drafts, crops, measurements and blind reviews](warden-armor-plane-and-seam-study.json)
+
+The latest variant missed the finish minimum in one review. The selected covers still average 81.9 for style, with zero at 100. The ledger holds 868 renders and 1,887 blind rechecks. [Current selection](reviews.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

@@ -1,0 +1,36 @@
+{
+  "mode": "edit",
+  "canvas": { "width": 954, "height": 1648 },
+  "brief": "Refine the existing Steel Warden manga cover by giving the lower backing a distinct blue armor silhouette and broad areas of opaque color.",
+  "focal": "The upper gaze and crossed blades stay the focal point, with lower armor forming a quieter, readable group of interlocking shapes.",
+  "decisions": {
+    "moment": "Keep the existing forward turn and both blade arcs.",
+    "values": "Set the cool mid-value backing against the bright blade and frontal plate in four broad masses.",
+    "light": "Short cool rim reflections turn into blue-gray faces and a handful of deep seams.",
+    "space": "Make the new facets sit behind the shield plate, under the blade, and extend through the lower trim.",
+    "color": "Muted cobalt, periwinkle and blue-gray, with an ochre return under the pale plate.",
+    "material": "Use large opaque paint planes with occasional tapered ink and dry, short glints.",
+    "finish": "Keep the existing cover type, badge, crop and printing."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/warden-matched-ink-and-materials-with-board.png",
+      "use": "Edit this entire first image and return its full existing artwork. Keep the upper image, character, front blade and lettering."
+    },
+    {
+      "id": "panel-paint",
+      "role": "finish",
+      "file": "../reference-inputs/warden-segmented-blue-backing-finish.png",
+      "use": "Read only the lower metal rendering here: the number and size of the color planes, irregular blue seams, the cool shadow faces, and where warm gold turns under the plate. Design new facets suited to Image 1."
+    }
+  ],
+  "change": [
+    "Rework the continuous dark navy area BEHIND the existing lower shield into overlapping painted steel and enamel. Start at the lower edge of the crossed sword. Below the badge, let one wide periwinkle-blue plate enter from the left edge and turn inward into a sliver of lighter steel. At bottom center, show two offset shallow cobalt plates receding under the existing shield point. Give each panel one broad blue-gray face and one darker facing plane. Draw a few short irregular dark-blue joints where those planes meet. Where the large pale shield meets the lower-right margin, extend an ochre underside as a small angular return with a matte light-blue edge. Retain a small clean white opening right at the existing trim. On the large pale shield itself, soften its long diagonal brushed-metal grain into two distinct broad opaque faces, ivory near the crossed blade and midvalue blue toward its right edge. Keep its outline and its existing cyan diamond. Make this lower half read as assembled painted shapes, with localized satin reflections and minimal fine streaks."
+  ],
+  "preserve": [
+    "Keep the whole adult swordswoman above the curved blade, its exact silhouette and white cutting edge, the second blade, title, volume badge, all credits, page trim, and existing overall colors. Keep the shapes and reading order of the lower-front shield and vertical gold bracket. Return the full portrait cover at 477:824."
+  ],
+  "exclude": ["wet chrome gloss", "a continuous dark cape below the blade", "parallel machine-brushed texture", "extra insignia", "changes to printing", "border"]
+}
