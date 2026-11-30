@@ -1,0 +1,2221 @@
+{
+  "reference": "ref-03",
+  "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+  "anchor": "epee-crown-separated-reflections.png",
+  "anchorSha256": "59bf05f0ed8b0a82720da07985a871994fc3b743ff50c20d2be9200a8a3bdca7",
+  "evidence": [
+    {
+      "candidate": "epee-blade-reflection-narrow-refit-guide.png",
+      "sha256": "fc5da9141b38a01ab68c0f2a5abb01a295707e79dd8f195bf2c699c0175b306b",
+      "target": "epee-bounded-blade-reflection-board.png",
+      "targetSha256": "b3def8df89ff4f69b8ed56fba6e7fe855bb76b67aa5011f47134b10fa2f4ac7f",
+      "origin": "generated-retouch",
+      "draft": "drafts/epee-blade-reflection-narrow-refit.json",
+      "recipe": "regions/epee-blade-reflection-narrow-refit.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRefit the blade repaint into the original tall printed page, 477 parts wide by 824 parts tall.\n\nChange only these elements:\n- Restore a narrow page of 477 parts wide by 824 parts tall. Reduce the width relative to the height by about seven percent while retaining the full height and center of the existing composition. Visually tighten the available paper near the side edges and let the outer hair and chains meet those edges naturally. Maintain the silhouette and scale of the face, arms and hands. Keep the long blade reaching the top and bottom trim and its cyan reflection below the guard exactly as painted in Image 1. Preserve the oversized masthead and the existing red and black Japanese wording, side credits, circled numeral and complete lower-right imprint. Bring the outer page back to a single continuous narrow portrait without a frame.\n\nPreserve these elements:\n- Return the full original illustration at the specified 477:824 portrait ratio, keeping the guard, chains, angled forelock, near knee, typography, colors and exact cyan blade reflection.\n\nImage inputs in attachment order:\nImage 1 (target): Use this entire generated cover as the artwork to refit. Keep its current cyan blade break and all original character, color and lettering.\nImage 2 (layout): Use this earlier generated cover only for the outer page proportions and the narrow margins at the scale of the whole cover. Carry the blade paint and all art from Image 1.\n\nKeep the image free of stretched faces or hands, widened page, added border or paper strips, new art or words, different blade glints.",
+      "attachments": [
+        "epee-bounded-blade-reflection-board.png",
+        "epee-crown-separated-reflections.png"
+      ],
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 0.13,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 988,
+          "height": 1591
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -6.8375,
+        "tolerancePercent": 2,
+        "withinTolerance": false
+      },
+      "draftFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0606,
+        "tolerancePercent": 0.13,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Guard, shaft and lower hand",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6566,
+              "min": 0.6667,
+              "max": 0.6667,
+              "median": 0.6667,
+              "delta": -0.0101,
+              "outside": -0.0101
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0063,
+              "min": -0.0084,
+              "max": -0.0084,
+              "median": -0.0084,
+              "delta": 0.0147,
+              "outside": 0.0147
+            },
+            "nearWhiteShare": {
+              "observed": 0.4259,
+              "min": 0.3899,
+              "max": 0.3899,
+              "median": 0.3899,
+              "delta": 0.036,
+              "outside": 0.036
+            },
+            "strongEdgeShare": {
+              "observed": 0.1224,
+              "min": 0.1125,
+              "max": 0.1125,
+              "median": 0.1125,
+              "delta": 0.0099,
+              "outside": 0.0099
+            }
+          }
+        },
+        {
+          "label": "Face, cut title and credit column",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6321,
+              "min": 0.6057,
+              "max": 0.6057,
+              "median": 0.6057,
+              "delta": 0.0264,
+              "outside": 0.0264
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0027,
+              "min": -0.0156,
+              "max": -0.0156,
+              "median": -0.0156,
+              "delta": 0.0129,
+              "outside": 0.0129
+            },
+            "nearWhiteShare": {
+              "observed": 0.3919,
+              "min": 0.3196,
+              "max": 0.3196,
+              "median": 0.3196,
+              "delta": 0.0723,
+              "outside": 0.0723
+            },
+            "strongEdgeShare": {
+              "observed": 0.0953,
+              "min": 0.0917,
+              "max": 0.0917,
+              "median": 0.0917,
+              "delta": 0.0036,
+              "outside": 0.0036
+            }
+          }
+        },
+        {
+          "label": "Long lock and footer near trim",
+          "features": {
+            "meanLuma": {
+              "observed": 0.3673,
+              "min": 0.3541,
+              "max": 0.3541,
+              "median": 0.3541,
+              "delta": 0.0132,
+              "outside": 0.0132
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.1904,
+              "min": 0.1424,
+              "max": 0.1424,
+              "median": 0.1424,
+              "delta": 0.048,
+              "outside": 0.048
+            },
+            "nearWhiteShare": {
+              "observed": 0.0464,
+              "min": 0.039,
+              "max": 0.039,
+              "median": 0.039,
+              "delta": 0.0074,
+              "outside": 0.0074
+            },
+            "strongEdgeShare": {
+              "observed": 0.0572,
+              "min": 0.0578,
+              "max": 0.0578,
+              "median": 0.0578,
+              "delta": -0.0006,
+              "outside": -0.0006
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "epee-blade-reflection-narrow-refit-words.png",
+      "sha256": "39e799a0a744d89082f803a0f7faf5cc77f939c78728076823cbab67403ab847",
+      "target": "epee-bounded-blade-reflection-board.png",
+      "targetSha256": "b3def8df89ff4f69b8ed56fba6e7fe855bb76b67aa5011f47134b10fa2f4ac7f",
+      "origin": "generated-retouch",
+      "draft": "drafts/epee-blade-reflection-narrow-refit.json",
+      "recipe": "regions/epee-blade-reflection-narrow-refit.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRefit the blade repaint into the original tall printed page, 477 parts wide by 824 parts tall.\n\nChange only these elements:\n- Restore a narrow page of 477 parts wide by 824 parts tall. Reduce the width relative to the height by about seven percent while retaining the full height and center of the existing composition. Visually tighten the available paper near the side edges and let the outer hair and chains meet those edges naturally. Maintain the silhouette and scale of the face, arms and hands. Keep the long blade reaching the top and bottom trim and its cyan reflection below the guard exactly as painted in Image 1. Preserve the oversized masthead and the existing red and black Japanese wording, side credits, circled numeral and complete lower-right imprint. Bring the outer page back to a single continuous narrow portrait without a frame.\n\nPreserve these elements:\n- Return the full original illustration at the specified 477:824 portrait ratio, keeping the guard, chains, angled forelock, near knee, typography, colors and exact cyan blade reflection.\n\nImage inputs in attachment order:\nImage 1 (target): Use this entire generated cover as the artwork to refit. Keep its current cyan blade break and all original character, color and lettering.\n\nKeep the image free of stretched faces or hands, widened page, added border or paper strips, new art or words, different blade glints.",
+      "attachments": [
+        "epee-bounded-blade-reflection-board.png"
+      ],
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 0.13,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 988,
+          "height": 1591
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -6.781,
+        "tolerancePercent": 2,
+        "withinTolerance": false
+      },
+      "draftFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 0.13,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Guard, shaft and lower hand",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6549,
+              "min": 0.6667,
+              "max": 0.6667,
+              "median": 0.6667,
+              "delta": -0.0118,
+              "outside": -0.0118
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0016,
+              "min": -0.0084,
+              "max": -0.0084,
+              "median": -0.0084,
+              "delta": 0.01,
+              "outside": 0.01
+            },
+            "nearWhiteShare": {
+              "observed": 0.4308,
+              "min": 0.3899,
+              "max": 0.3899,
+              "median": 0.3899,
+              "delta": 0.0409,
+              "outside": 0.0409
+            },
+            "strongEdgeShare": {
+              "observed": 0.1233,
+              "min": 0.1125,
+              "max": 0.1125,
+              "median": 0.1125,
+              "delta": 0.0108,
+              "outside": 0.0108
+            }
+          }
+        },
+        {
+          "label": "Face, cut title and credit column",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6287,
+              "min": 0.6057,
+              "max": 0.6057,
+              "median": 0.6057,
+              "delta": 0.023,
+              "outside": 0.023
+            },
+            "meanBlueMinusRed": {
+              "observed": -0.0021,
+              "min": -0.0156,
+              "max": -0.0156,
+              "median": -0.0156,
+              "delta": 0.0135,
+              "outside": 0.0135
+            },
+            "nearWhiteShare": {
+              "observed": 0.3906,
+              "min": 0.3196,
+              "max": 0.3196,
+              "median": 0.3196,
+              "delta": 0.071,
+              "outside": 0.071
+            },
+            "strongEdgeShare": {
+              "observed": 0.0949,
+              "min": 0.0917,
+              "max": 0.0917,
+              "median": 0.0917,
+              "delta": 0.0032,
+              "outside": 0.0032
+            }
+          }
+        },
+        {
+          "label": "Long lock and footer near trim",
+          "features": {
+            "meanLuma": {
+              "observed": 0.3623,
+              "min": 0.3541,
+              "max": 0.3541,
+              "median": 0.3541,
+              "delta": 0.0082,
+              "outside": 0.0082
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.19,
+              "min": 0.1424,
+              "max": 0.1424,
+              "median": 0.1424,
+              "delta": 0.0476,
+              "outside": 0.0476
+            },
+            "nearWhiteShare": {
+              "observed": 0.0455,
+              "min": 0.039,
+              "max": 0.039,
+              "median": 0.039,
+              "delta": 0.0065,
+              "outside": 0.0065
+            },
+            "strongEdgeShare": {
+              "observed": 0.0587,
+              "min": 0.0578,
+              "max": 0.0578,
+              "median": 0.0578,
+              "delta": 0.0009,
+              "outside": 0.0009
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "epee-short-break-in-steel-light.png",
+      "sha256": "4e0e7bd35983997d6ef149b84464cf8c4311996c975b5d06beb0d0eee89bf199",
+      "target": "epee-crown-separated-reflections.png",
+      "targetSha256": "59bf05f0ed8b0a82720da07985a871994fc3b743ff50c20d2be9200a8a3bdca7",
+      "origin": "generated-retouch",
+      "draft": "drafts/epee-short-break-in-steel-light.json",
+      "recipe": "regions/epee-short-break-in-steel-light.json",
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nKeep the 477:824 printed cover and make one small blue break in the existing bright blade reflection.\n\nChange only these elements:\n- Keep the original narrow 477:824 full-bleed cover, with the existing top and bottom contacts of the sword and all words preserved. On the exposed straight blade between the upper brass guard and the lower glove, modify only the palest center of the short blue-white reflection halfway down. Make a very small break filled with cool steel-blue, slightly darker than the neighboring cyan. Give the small break a firm leading edge that follows the angled metal face and a softer tail. Leave the rest of the pale reflections and dark-to-light color variations above and below it intact. Keep the thin bright edge of the blade, all outer metal edges, brass, lower blade, hands, chain, silhouette, colors and print unchanged.\n\nPreserve these elements:\n- Return the complete 477:824 cover with no change in canvas shape, pose, hair, iris, outfit, both grips, chain, lettering, credits, volume badge, imprint or trim.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this full existing generated cover. Keep its entire drawing and the exact 477 parts wide by 824 parts tall silhouette. Change only one small part of the upper blade reflection.\n\nKeep the image free of a new light spanning the whole blade, uniform blue repaint, new margins or wider crop, added symbols or text.",
+      "attachments": [
+        "epee-crown-separated-reflections.png"
+      ],
+      "frame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.1213,
+        "tolerancePercent": 0.13,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1649
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "draftFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1649
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0606,
+        "tolerancePercent": 0.13,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "editRegions": [
+        [
+          0.645,
+          0.334,
+          0.06,
+          0.115
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 1725,
+          "meanChannelDelta": 0.0395,
+          "changedShare": 0.1814
+        },
+        "protected": {
+          "pixels": 235075,
+          "meanChannelDelta": 0.0106,
+          "changedShare": 0.0097
+        }
+      },
+      "paint": [
+        {
+          "label": "Existing silver and cyan blade light",
+          "features": {
+            "meanLuma": {
+              "observed": 0.7344,
+              "min": 0.7271,
+              "max": 0.7271,
+              "median": 0.7271,
+              "delta": 0.0073,
+              "outside": 0.0073
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0196,
+              "min": 0.0042,
+              "max": 0.0042,
+              "median": 0.0042,
+              "delta": 0.0154,
+              "outside": 0.0154
+            },
+            "nearWhiteShare": {
+              "observed": 0.4976,
+              "min": 0.4585,
+              "max": 0.4585,
+              "median": 0.4585,
+              "delta": 0.0391,
+              "outside": 0.0391
+            },
+            "strongEdgeShare": {
+              "observed": 0.1087,
+              "min": 0.0982,
+              "max": 0.0982,
+              "median": 0.0982,
+              "delta": 0.0105,
+              "outside": 0.0105
+            }
+          }
+        },
+        {
+          "label": "Guard, eyes and printed details",
+          "features": {
+            "meanLuma": {
+              "observed": 0.6257,
+              "min": 0.6081,
+              "max": 0.6081,
+              "median": 0.6081,
+              "delta": 0.0176,
+              "outside": 0.0176
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.0252,
+              "min": 0.0017,
+              "max": 0.0017,
+              "median": 0.0017,
+              "delta": 0.0235,
+              "outside": 0.0235
+            },
+            "nearWhiteShare": {
+              "observed": 0.3507,
+              "min": 0.295,
+              "max": 0.295,
+              "median": 0.295,
+              "delta": 0.0557,
+              "outside": 0.0557
+            },
+            "strongEdgeShare": {
+              "observed": 0.1078,
+              "min": 0.0871,
+              "max": 0.0871,
+              "median": 0.0871,
+              "delta": 0.0207,
+              "outside": 0.0207
+            }
+          }
+        },
+        {
+          "label": "Blade, lower glove and imprint",
+          "features": {
+            "meanLuma": {
+              "observed": 0.489,
+              "min": 0.4581,
+              "max": 0.4581,
+              "median": 0.4581,
+              "delta": 0.0309,
+              "outside": 0.0309
+            },
+            "meanBlueMinusRed": {
+              "observed": 0.1503,
+              "min": 0.0837,
+              "max": 0.0837,
+              "median": 0.0837,
+              "delta": 0.0666,
+              "outside": 0.0666
+            },
+            "nearWhiteShare": {
+              "observed": 0.1649,
+              "min": 0.1343,
+              "max": 0.1343,
+              "median": 0.1343,
+              "delta": 0.0306,
+              "outside": 0.0306
+            },
+            "strongEdgeShare": {
+              "observed": 0.0786,
+              "min": 0.0779,
+              "max": 0.0779,
+              "median": 0.0779,
+              "delta": 0.0007,
+              "outside": 0.0007
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "refit": {
+      "1": [
+        {
+          "candidate": "epee-bounded-blade-reflection-board.png",
+          "sha256": "b3def8df89ff4f69b8ed56fba6e7fe855bb76b67aa5011f47134b10fa2f4ac7f",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel refit-1",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Wider crop gives more room beside arm and title."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Violet, pink and gold fit with a wide white blade flash."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Hair tapers and grip curls clearly, with soft sleeve and lock."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Blue steel reads but the diagonal looks cut out."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Serif, Japanese heading and issue circle align."
+            }
+          },
+          "quality": {
+            "score": 87,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 92,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Connect the diagonal white flash to a thinner tapered edge light.",
+          "origin": "generated-retouch",
+          "variant": "Épée compact cyan blade facet with a reference crop"
+        },
+        {
+          "candidate": "epee-blade-reflection-narrow-refit-guide.png",
+          "sha256": "fc5da9141b38a01ab68c0f2a5abb01a295707e79dd8f195bf2c699c0175b306b",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel refit-1",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Compact crop restores arm, face, glove and badge relationships."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Deep indigo and cyan-yellow reproduce contrast."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Eyes and grip hold with fewer hair planes."
+            },
+            "material": {
+              "score": 17,
+              "evidence": "Dark steel and brass differ, with an abrupt white wedge."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Credits and badge read in a narrow column."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Insert a short angled steel midtone at the white wedge.",
+          "origin": "generated-retouch",
+          "variant": "Épée narrow refit of the painted blade using an earlier full-cover format reference"
+        },
+        {
+          "candidate": "epee-crown-separated-reflections.png",
+          "sha256": "59bf05f0ed8b0a82720da07985a871994fc3b743ff50c20d2be9200a8a3bdca7",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel refit-1",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Hair, torso, shaft and credits keep the diagonal-to-vertical read."
+            },
+            "values": {
+              "score": 18,
+              "evidence": "Silver and blue under the chin give closer steel tones."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Lashes and gloves are clear, with smoother contours."
+            },
+            "material": {
+              "score": 18,
+              "evidence": "Uneven reflection and bright rim separate steel, satin and gold."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Title overlap, dividers and red badge align."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Use a brief narrow edge catch on the blade through the chain crossing.",
+          "origin": "generated-retouch",
+          "variant": "Épée separate cream crown light and short warm fringe reflections"
+        },
+        {
+          "candidate": "epee-blade-reflection-narrow-refit-words.png",
+          "sha256": "39e799a0a744d89082f803a0f7faf5cc77f939c78728076823cbab67403ab847",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel refit-1",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Face and badge align beneath the arched arm and serif."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Violet and red fit with intense cyan below the guard."
+            },
+            "drawing": {
+              "score": 16,
+              "evidence": "Hair and sleeve read with stronger red seams."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Brass and grip have different textures, with a uniform lower shaft."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Masthead, credits and imprint hold."
+            }
+          },
+          "quality": {
+            "score": 88,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Break the lower blade into a dark face and one short reflection.",
+          "origin": "generated-retouch",
+          "variant": "Épée narrow refit of the painted blade with the same wording alone"
+        }
+      ],
+      "2": [
+        {
+          "candidate": "epee-blade-reflection-narrow-refit-guide.png",
+          "sha256": "fc5da9141b38a01ab68c0f2a5abb01a295707e79dd8f195bf2c699c0175b306b",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel refit-2",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Raised arm cuts the title and leaves a credit pocket."
+            },
+            "values": {
+              "score": 18,
+              "evidence": "Cream-pink and violet read on white."
+            },
+            "drawing": {
+              "score": 18,
+              "evidence": "Tapered eyes and finger overlap are crisp."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Gold and chain separate, with a graphic-looking cyan diagonal."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Print hierarchy holds with a broad footer halo."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 89,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Soften the diagonal and carry a small edge reflection through it.",
+          "origin": "generated-retouch",
+          "variant": "Épée narrow refit of the painted blade using an earlier full-cover format reference"
+        },
+        {
+          "candidate": "epee-crown-separated-reflections.png",
+          "sha256": "59bf05f0ed8b0a82720da07985a871994fc3b743ff50c20d2be9200a8a3bdca7",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel refit-2",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Blade and arched arm organize the cover."
+            },
+            "values": {
+              "score": 18,
+              "evidence": "Icy blade light offsets violet and pink."
+            },
+            "drawing": {
+              "score": 18,
+              "evidence": "Cheek and eyes read and fingers stack clearly."
+            },
+            "material": {
+              "score": 18,
+              "evidence": "Graduated diagonal and narrow edge read as steel beside warm gold."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Title, credits and badge differ clearly, with footer rule tight to edge."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 90,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Inset the footer line and red mark together.",
+          "origin": "generated-retouch",
+          "variant": "Épée separate cream crown light and short warm fringe reflections"
+        },
+        {
+          "candidate": "epee-blade-reflection-narrow-refit-words.png",
+          "sha256": "39e799a0a744d89082f803a0f7faf5cc77f939c78728076823cbab67403ab847",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel refit-2",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Compact frame keeps credits clear of hair."
+            },
+            "values": {
+              "score": 18,
+              "evidence": "Navy, red, pink and yellow fit the source."
+            },
+            "drawing": {
+              "score": 18,
+              "evidence": "Lashes, locks and upper grip are clear."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Guard has depth, but the blade’s bright diagonal is abrupt."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Title overlap, credits and badge hold with an outlined footer."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 89,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Reduce the value jump at the blade’s diagonal reflection.",
+          "origin": "generated-retouch",
+          "variant": "Épée narrow refit of the painted blade with the same wording alone"
+        },
+        {
+          "candidate": "epee-bounded-blade-reflection-board.png",
+          "sha256": "b3def8df89ff4f69b8ed56fba6e7fe855bb76b67aa5011f47134b10fa2f4ac7f",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel refit-2",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Wider frame loosens the reference’s crop."
+            },
+            "values": {
+              "score": 18,
+              "evidence": "White field and saturated purple, blue and gold hold."
+            },
+            "drawing": {
+              "score": 18,
+              "evidence": "Face and fingers read with clear sleeve and chain overlap."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Glove, steel and guard separate, while the light reads as a strip."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Credit rules, volume and imprint read with a halo."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 88,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Tighten horizontal framing and keep clearance around print.",
+          "origin": "generated-retouch",
+          "variant": "Épée compact cyan blade facet with a reference crop"
+        }
+      ],
+      "3": [
+        {
+          "candidate": "epee-crown-separated-reflections.png",
+          "sha256": "59bf05f0ed8b0a82720da07985a871994fc3b743ff50c20d2be9200a8a3bdca7",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel refit-3",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Arm and white credit pocket hold, with extra face-to-sword gap."
+            },
+            "values": {
+              "score": 18,
+              "evidence": "Violet, pink and cyan fit with paler blade."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Face and gloves read with a parallel shaft."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Silver-blue-ripple shading looks cloudy next to thick brass."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Serif, credits and badge align with a tight footer dash."
+            }
+          },
+          "quality": {
+            "score": 88,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Condense the steel light into a crisp bevel and a broken reflection.",
+          "origin": "generated-retouch",
+          "variant": "Épée separate cream crown light and short warm fringe reflections"
+        },
+        {
+          "candidate": "epee-blade-reflection-narrow-refit-words.png",
+          "sha256": "39e799a0a744d89082f803a0f7faf5cc77f939c78728076823cbab67403ab847",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel refit-3",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Arm arch, knee crop and credit pocket align, with a stronger shaft division."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Violet, pink and gold fit with an abrupt blue-white hit."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "The two grip contours are clear."
+            },
+            "material": {
+              "score": 17,
+              "evidence": "Bevel reads, while the light has a pasted-on edge."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Title, credits and full footer hold."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Break up the upper edge of the triangular light.",
+          "origin": "generated-retouch",
+          "variant": "Épée narrow refit of the painted blade with the same wording alone"
+        },
+        {
+          "candidate": "epee-bounded-blade-reflection-board.png",
+          "sha256": "b3def8df89ff4f69b8ed56fba6e7fe855bb76b67aa5011f47134b10fa2f4ac7f",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel refit-3",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Edge framing and upper title overlap are convincing."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Purple, cyan and pink fit with a dark shaft."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Glove fingers and face are clean with a large guard."
+            },
+            "material": {
+              "score": 17,
+              "evidence": "Gold and narrow bevel read, with an angular bright block."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Credits, badge and intact footer hold."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Narrow the gold guard at the hand and head junction.",
+          "origin": "generated-retouch",
+          "variant": "Épée compact cyan blade facet with a reference crop"
+        },
+        {
+          "candidate": "epee-blade-reflection-narrow-refit-guide.png",
+          "sha256": "fc5da9141b38a01ab68c0f2a5abb01a295707e79dd8f195bf2c699c0175b306b",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel refit-3",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Arm and title overlap hold, with a straight shaft and open credits."
+            },
+            "values": {
+              "score": 18,
+              "evidence": "Graduated navy-to-cyan fits pink hair and violet sleeve."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Face and grip outlines read."
+            },
+            "material": {
+              "score": 18,
+              "evidence": "Bevel and graduated light are coherent but even lower down."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Credits and intact footer are crisp."
+            }
+          },
+          "quality": {
+            "score": 93,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Interrupt the lower edge sheen with one short reflected break.",
+          "origin": "generated-retouch",
+          "variant": "Épée narrow refit of the painted blade using an earlier full-cover format reference"
+        }
+      ],
+      "4": [
+        {
+          "candidate": "epee-blade-reflection-narrow-refit-words.png",
+          "sha256": "39e799a0a744d89082f803a0f7faf5cc77f939c78728076823cbab67403ab847",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel refit-4",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Tall crop and right-side credits align."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Violet, pink and cyan fit with a darker upper blade."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Face and hand are clean with simplified sword hardware."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Gold reads with harder geometric blade turns."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Title, badge and imprint hold with a wider footer."
+            }
+          },
+          "quality": {
+            "score": 91,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 93,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Taper the cyan edge with a shorter blue falloff.",
+          "origin": "generated-retouch",
+          "variant": "Épée narrow refit of the painted blade with the same wording alone"
+        },
+        {
+          "candidate": "epee-bounded-blade-reflection-board.png",
+          "sha256": "b3def8df89ff4f69b8ed56fba6e7fe855bb76b67aa5011f47134b10fa2f4ac7f",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel refit-4",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 16,
+              "evidence": "Wider crop shifts the blade away from the edge."
+            },
+            "values": {
+              "score": 16,
+              "evidence": "Red and violet hold while blade navy is heavy."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Face and glove have sharp outlines with simplified fittings."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Abrupt diagonal reads as a flat break."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Serif and badge still read immediately."
+            }
+          },
+          "quality": {
+            "score": 89,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 91,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Use softer lengthwise cyan-white reflection through the mid-blade.",
+          "origin": "generated-retouch",
+          "variant": "Épée compact cyan blade facet with a reference crop"
+        },
+        {
+          "candidate": "epee-blade-reflection-narrow-refit-guide.png",
+          "sha256": "fc5da9141b38a01ab68c0f2a5abb01a295707e79dd8f195bf2c699c0175b306b",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel refit-4",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Tall crop and blade-to-credit spacing fit."
+            },
+            "values": {
+              "score": 18,
+              "evidence": "Magenta, violet, cyan and gold fit."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Face and hand hold with a simpler weapon silhouette."
+            },
+            "material": {
+              "score": 17,
+              "evidence": "Bright bevel models steel with sharply faceted reflection."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Bold serif and red accent register at thumbnail size."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Break and soften the geometric edge beside the chain.",
+          "origin": "generated-retouch",
+          "variant": "Épée narrow refit of the painted blade using an earlier full-cover format reference"
+        },
+        {
+          "candidate": "epee-crown-separated-reflections.png",
+          "sha256": "59bf05f0ed8b0a82720da07985a871994fc3b743ff50c20d2be9200a8a3bdca7",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel refit-4",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Narrow silhouette and sword spacing match the type overlap."
+            },
+            "values": {
+              "score": 18,
+              "evidence": "Cool light offsets violet and red, with a bright blade."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Face, braid and hand are crisp with simplified fittings."
+            },
+            "material": {
+              "score": 19,
+              "evidence": "Irregular white-blue light, dark edge and shaded brass are closest."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Serif, credits, roundel and imprint hold."
+            }
+          },
+          "quality": {
+            "score": 94,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Narrow the white blade reflection and interrupt it above the lower glove.",
+          "origin": "generated-retouch",
+          "variant": "Épée separate cream crown light and short warm fringe reflections"
+        }
+      ]
+    },
+    "short": {
+      "1": [
+        {
+          "candidate": "epee-blade-reflection-narrow-refit-guide.png",
+          "sha256": "fc5da9141b38a01ab68c0f2a5abb01a295707e79dd8f195bf2c699c0175b306b",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel short-1",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Arm and blade frame the face with inset credits."
+            },
+            "values": {
+              "score": 18,
+              "evidence": "Violet, pink and cyan fit with abrupt navy-to-cyan on steel."
+            },
+            "drawing": {
+              "score": 18,
+              "evidence": "Eyes and glove read with more uniform contours."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Gold and glove read, but flat lower blade and sharp cyan feel pasted on."
+            },
+            "typography": {
+              "score": 19,
+              "evidence": "Serif, credits and badge align."
+            }
+          },
+          "quality": {
+            "score": 88,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Soften the bright facet’s diagonal edge into a short tapered reflection.",
+          "origin": "generated-retouch",
+          "variant": "Épée narrow refit of the painted blade using an earlier full-cover format reference"
+        },
+        {
+          "candidate": "epee-crown-separated-reflections.png",
+          "sha256": "59bf05f0ed8b0a82720da07985a871994fc3b743ff50c20d2be9200a8a3bdca7",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel short-1",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Arm, face, blade and badge form the same compact arrangement."
+            },
+            "values": {
+              "score": 19,
+              "evidence": "Dark blue, cyan and silver fit the surrounding tones."
+            },
+            "drawing": {
+              "score": 18,
+              "evidence": "Hair, eyes and gloves stay crisp with a more uniform sleeve outline."
+            },
+            "material": {
+              "score": 19,
+              "evidence": "Concentrated reflection and dark side plane model the blade."
+            },
+            "typography": {
+              "score": 19,
+              "evidence": "Masthead, credits, badge and footer read cleanly."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Add a narrow violet reflection below the lower glove.",
+          "origin": "generated-retouch",
+          "variant": "Épée separate cream crown light and short warm fringe reflections"
+        },
+        {
+          "candidate": "epee-short-break-in-steel-light.png",
+          "sha256": "4e0e7bd35983997d6ef149b84464cf8c4311996c975b5d06beb0d0eee89bf199",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel short-1",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Upper overlap and right-side badge track the silhouette."
+            },
+            "values": {
+              "score": 18,
+              "evidence": "Pink and blue work with brighter steel streaks."
+            },
+            "drawing": {
+              "score": 18,
+              "evidence": "Fringe and gloves hold with regular fold outlines."
+            },
+            "material": {
+              "score": 18,
+              "evidence": "Blade reads as metal, while broad lower white softens the edge."
+            },
+            "typography": {
+              "score": 19,
+              "evidence": "Right credit stack and ringed badge hold."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Narrow the low white reflection and show a darker blue side plane.",
+          "origin": "generated-retouch",
+          "variant": "Épée narrow steel-blue interruption through the brightest blade reflection"
+        }
+      ],
+      "2": [
+        {
+          "candidate": "epee-crown-separated-reflections.png",
+          "sha256": "59bf05f0ed8b0a82720da07985a871994fc3b743ff50c20d2be9200a8a3bdca7",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel short-2",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 19,
+              "evidence": "Sleeve and blade frame the face and leave a clear credit column."
+            },
+            "values": {
+              "score": 18,
+              "evidence": "Cream-pink and navy fit, with silky blade glints drawing focus."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Eyelids and grips read with rounder face and extra wisps."
+            },
+            "material": {
+              "score": 16,
+              "evidence": "Brass and chain separate, but diffuse shaft streaks resemble satin."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Serif, title line, badge and footer align."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Make one defined cyan reflection beneath the guard.",
+          "origin": "generated-retouch",
+          "variant": "Épée separate cream crown light and short warm fringe reflections"
+        },
+        {
+          "candidate": "epee-short-break-in-steel-light.png",
+          "sha256": "4e0e7bd35983997d6ef149b84464cf8c4311996c975b5d06beb0d0eee89bf199",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel short-2",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 19,
+              "evidence": "Pose and title overlap align with right print."
+            },
+            "values": {
+              "score": 18,
+              "evidence": "Violet, cream-pink, red and gold match contrast."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Strong grips and eyelids with softer cheek and nose."
+            },
+            "material": {
+              "score": 18,
+              "evidence": "A short oblique facet gives steel depth while preserving neighboring light."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Fine rule, roundel and imprint align neatly."
+            }
+          },
+          "quality": {
+            "score": 92,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 96,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Reduce the milky highlight below the hand toward deeper blue.",
+          "origin": "generated-retouch",
+          "variant": "Épée narrow steel-blue interruption through the brightest blade reflection"
+        },
+        {
+          "candidate": "epee-blade-reflection-narrow-refit-guide.png",
+          "sha256": "fc5da9141b38a01ab68c0f2a5abb01a295707e79dd8f195bf2c699c0175b306b",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel short-2",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 19,
+              "evidence": "Good silhouette and right text pocket with inset blade and credits."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Pigment family fits, but cyan wedge is more abrupt."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Grips and eyes are clear with heavy sleeve and cheek ink."
+            },
+            "material": {
+              "score": 17,
+              "evidence": "Brass, chains and glove read, while wedge feels overlaid."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Title and badge hold with a larger haloed footer."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 94,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Soften and taper the bright wedge within the blue plane.",
+          "origin": "generated-retouch",
+          "variant": "Épée narrow refit of the painted blade using an earlier full-cover format reference"
+        }
+      ],
+      "3": [
+        {
+          "candidate": "epee-short-break-in-steel-light.png",
+          "sha256": "4e0e7bd35983997d6ef149b84464cf8c4311996c975b5d06beb0d0eee89bf199",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel short-3",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Arm frames the face and blade divides the print with footer at crop."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Violet, pink, steel and gold hold with a strong pale blade glare."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Eyes and fingers are crisp with uniform outer ink."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Gold and chain read, with hazy silver on the blade."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Serif, red title, credits and badge align, with clipped footer dash."
+            }
+          },
+          "quality": {
+            "score": 86,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 93,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Narrow the broad silver into a thin bevel light.",
+          "origin": "generated-retouch",
+          "variant": "Épée narrow steel-blue interruption through the brightest blade reflection"
+        },
+        {
+          "candidate": "epee-blade-reflection-narrow-refit-guide.png",
+          "sha256": "fc5da9141b38a01ab68c0f2a5abb01a295707e79dd8f195bf2c699c0175b306b",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel short-3",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 18,
+              "evidence": "Arm, blade and face frame inset credits and full footer."
+            },
+            "values": {
+              "score": 18,
+              "evidence": "Navy and selective cyan contrast with warm skin."
+            },
+            "drawing": {
+              "score": 18,
+              "evidence": "Eyes, hair and grips are clear at overview scale."
+            },
+            "material": {
+              "score": 17,
+              "evidence": "Sharp cyan break feels faceted and materials remain distinct."
+            },
+            "typography": {
+              "score": 18,
+              "evidence": "Japanese title, rules and full imprint hold, with some halo."
+            }
+          },
+          "quality": {
+            "score": 90,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 95,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Soften the brightest edge without losing the facet break.",
+          "origin": "generated-retouch",
+          "variant": "Épée narrow refit of the painted blade using an earlier full-cover format reference"
+        },
+        {
+          "candidate": "epee-crown-separated-reflections.png",
+          "sha256": "59bf05f0ed8b0a82720da07985a871994fc3b743ff50c20d2be9200a8a3bdca7",
+          "references": [
+            "ref-03"
+          ],
+          "referenceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+          "reviewer": "independent blind visual reviewer, Épée trim and steel short-3",
+          "method": "independent-visual",
+          "scales": {
+            "thumbnail": true,
+            "detail": true
+          },
+          "axes": {
+            "layout": {
+              "score": 17,
+              "evidence": "Arm, blade and chain align with footer reaching trim."
+            },
+            "values": {
+              "score": 17,
+              "evidence": "Violet and pink hold while the pale blade competes with face."
+            },
+            "drawing": {
+              "score": 17,
+              "evidence": "Eye and strand edges read, with a heavy glove silhouette."
+            },
+            "material": {
+              "score": 15,
+              "evidence": "Chain and brass reflect differently, while blade light looks diffuse."
+            },
+            "typography": {
+              "score": 17,
+              "evidence": "Serif and badge hold, with clipped red dash and footer glow."
+            }
+          },
+          "quality": {
+            "score": 86,
+            "evidence": "Blind visual assessment of illustration finish across the whole cover."
+          },
+          "type": {
+            "score": 93,
+            "evidence": "Blind recognition as a printed manga cover."
+          },
+          "nextCorrection": "Move the imprint inward enough for the full red control mark to show.",
+          "origin": "generated-retouch",
+          "variant": "Épée separate cream crown light and short warm fringe reflections"
+        }
+      ]
+    }
+  },
+  "comparisons": {
+    "refit": {
+      "anchor": "epee-crown-separated-reflections.png",
+      "references": [
+        "ref-03"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, Épée trim and steel refit-1",
+        "independent blind visual reviewer, Épée trim and steel refit-2",
+        "independent blind visual reviewer, Épée trim and steel refit-3",
+        "independent blind visual reviewer, Épée trim and steel refit-4"
+      ],
+      "comparisons": [
+        {
+          "candidate": "epee-bounded-blade-reflection-board.png",
+          "reviewed": 4,
+          "wins": 1,
+          "ties": 0,
+          "losses": 3,
+          "style": {
+            "minimum": 82,
+            "median": 84,
+            "maximum": 87
+          },
+          "pairedStyleDifference": {
+            "minimum": -8,
+            "median": -3.5,
+            "maximum": 3
+          },
+          "quality": {
+            "minimum": 87,
+            "median": 89.5,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 88,
+            "median": 91.5,
+            "maximum": 95
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-1",
+              "anchorStyle": 86,
+              "style": 82,
+              "quality": 87,
+              "type": 92
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-2",
+              "anchorStyle": 89,
+              "style": 86,
+              "quality": 90,
+              "type": 88
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-3",
+              "anchorStyle": 84,
+              "style": 87,
+              "quality": 91,
+              "type": 95
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-4",
+              "anchorStyle": 90,
+              "style": 82,
+              "quality": 89,
+              "type": 91
+            }
+          ]
+        },
+        {
+          "candidate": "epee-blade-reflection-narrow-refit-guide.png",
+          "reviewed": 4,
+          "wins": 1,
+          "ties": 0,
+          "losses": 3,
+          "style": {
+            "minimum": 84,
+            "median": 87.5,
+            "maximum": 88
+          },
+          "pairedStyleDifference": {
+            "minimum": -2,
+            "median": -2,
+            "maximum": 4
+          },
+          "quality": {
+            "minimum": 89,
+            "median": 91.5,
+            "maximum": 93
+          },
+          "type": {
+            "minimum": 89,
+            "median": 94,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-1",
+              "anchorStyle": 86,
+              "style": 84,
+              "quality": 89,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-2",
+              "anchorStyle": 89,
+              "style": 87,
+              "quality": 91,
+              "type": 89
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-3",
+              "anchorStyle": 84,
+              "style": 88,
+              "quality": 93,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-4",
+              "anchorStyle": 90,
+              "style": 88,
+              "quality": 92,
+              "type": 94
+            }
+          ]
+        },
+        {
+          "candidate": "epee-blade-reflection-narrow-refit-words.png",
+          "reviewed": 4,
+          "wins": 1,
+          "ties": 0,
+          "losses": 3,
+          "style": {
+            "minimum": 83,
+            "median": 86,
+            "maximum": 87
+          },
+          "pairedStyleDifference": {
+            "minimum": -4,
+            "median": -2.5,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 88,
+            "median": 91,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 89,
+            "median": 93.5,
+            "maximum": 95
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-1",
+              "anchorStyle": 86,
+              "style": 83,
+              "quality": 88,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-2",
+              "anchorStyle": 89,
+              "style": 87,
+              "quality": 91,
+              "type": 89
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-3",
+              "anchorStyle": 84,
+              "style": 86,
+              "quality": 91,
+              "type": 95
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-4",
+              "anchorStyle": 90,
+              "style": 86,
+              "quality": 91,
+              "type": 93
+            }
+          ]
+        }
+      ]
+    },
+    "short": {
+      "anchor": "epee-crown-separated-reflections.png",
+      "references": [
+        "ref-03"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, Épée trim and steel short-1",
+        "independent blind visual reviewer, Épée trim and steel short-2",
+        "independent blind visual reviewer, Épée trim and steel short-3"
+      ],
+      "comparisons": [
+        {
+          "candidate": "epee-blade-reflection-narrow-refit-guide.png",
+          "reviewed": 3,
+          "wins": 1,
+          "ties": 0,
+          "losses": 2,
+          "style": {
+            "minimum": 87,
+            "median": 89,
+            "maximum": 89
+          },
+          "pairedStyleDifference": {
+            "minimum": -4,
+            "median": -1,
+            "maximum": 6
+          },
+          "quality": {
+            "minimum": 88,
+            "median": 90,
+            "maximum": 90
+          },
+          "type": {
+            "minimum": 94,
+            "median": 94,
+            "maximum": 95
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel short-1",
+              "anchorStyle": 93,
+              "style": 89,
+              "quality": 88,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel short-2",
+              "anchorStyle": 88,
+              "style": 87,
+              "quality": 90,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel short-3",
+              "anchorStyle": 83,
+              "style": 89,
+              "quality": 90,
+              "type": 95
+            }
+          ]
+        },
+        {
+          "candidate": "epee-short-break-in-steel-light.png",
+          "reviewed": 3,
+          "wins": 1,
+          "ties": 1,
+          "losses": 1,
+          "style": {
+            "minimum": 83,
+            "median": 90,
+            "maximum": 91
+          },
+          "pairedStyleDifference": {
+            "minimum": -2,
+            "median": 0,
+            "maximum": 2
+          },
+          "quality": {
+            "minimum": 86,
+            "median": 90,
+            "maximum": 92
+          },
+          "type": {
+            "minimum": 93,
+            "median": 94,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel short-1",
+              "anchorStyle": 93,
+              "style": 91,
+              "quality": 90,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel short-2",
+              "anchorStyle": 88,
+              "style": 90,
+              "quality": 92,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel short-3",
+              "anchorStyle": 83,
+              "style": 83,
+              "quality": 86,
+              "type": 93
+            }
+          ]
+        }
+      ]
+    },
+    "wide": {
+      "anchor": "epee-bounded-blade-reflection-board.png",
+      "references": [
+        "ref-03"
+      ],
+      "reviewers": [
+        "independent blind visual reviewer, Épée trim and steel refit-1",
+        "independent blind visual reviewer, Épée trim and steel refit-2",
+        "independent blind visual reviewer, Épée trim and steel refit-3",
+        "independent blind visual reviewer, Épée trim and steel refit-4"
+      ],
+      "comparisons": [
+        {
+          "candidate": "epee-blade-reflection-narrow-refit-guide.png",
+          "reviewed": 4,
+          "wins": 4,
+          "ties": 0,
+          "losses": 0,
+          "style": {
+            "minimum": 84,
+            "median": 87.5,
+            "maximum": 88
+          },
+          "pairedStyleDifference": {
+            "minimum": 1,
+            "median": 1.5,
+            "maximum": 6
+          },
+          "quality": {
+            "minimum": 89,
+            "median": 91.5,
+            "maximum": 93
+          },
+          "type": {
+            "minimum": 89,
+            "median": 94,
+            "maximum": 96
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-1",
+              "anchorStyle": 82,
+              "style": 84,
+              "quality": 89,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-2",
+              "anchorStyle": 86,
+              "style": 87,
+              "quality": 91,
+              "type": 89
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-3",
+              "anchorStyle": 87,
+              "style": 88,
+              "quality": 93,
+              "type": 96
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-4",
+              "anchorStyle": 82,
+              "style": 88,
+              "quality": 92,
+              "type": 94
+            }
+          ]
+        },
+        {
+          "candidate": "epee-crown-separated-reflections.png",
+          "reviewed": 4,
+          "wins": 3,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 84,
+            "median": 87.5,
+            "maximum": 90
+          },
+          "pairedStyleDifference": {
+            "minimum": -3,
+            "median": 3.5,
+            "maximum": 8
+          },
+          "quality": {
+            "minimum": 88,
+            "median": 91.5,
+            "maximum": 94
+          },
+          "type": {
+            "minimum": 90,
+            "median": 94,
+            "maximum": 94
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-1",
+              "anchorStyle": 82,
+              "style": 86,
+              "quality": 91,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-2",
+              "anchorStyle": 86,
+              "style": 89,
+              "quality": 92,
+              "type": 90
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-3",
+              "anchorStyle": 87,
+              "style": 84,
+              "quality": 88,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-4",
+              "anchorStyle": 82,
+              "style": 90,
+              "quality": 94,
+              "type": 94
+            }
+          ]
+        },
+        {
+          "candidate": "epee-blade-reflection-narrow-refit-words.png",
+          "reviewed": 4,
+          "wins": 3,
+          "ties": 0,
+          "losses": 1,
+          "style": {
+            "minimum": 83,
+            "median": 86,
+            "maximum": 87
+          },
+          "pairedStyleDifference": {
+            "minimum": -1,
+            "median": 1,
+            "maximum": 4
+          },
+          "quality": {
+            "minimum": 88,
+            "median": 91,
+            "maximum": 91
+          },
+          "type": {
+            "minimum": 89,
+            "median": 93.5,
+            "maximum": 95
+          },
+          "evidence": [
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-1",
+              "anchorStyle": 82,
+              "style": 83,
+              "quality": 88,
+              "type": 94
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-2",
+              "anchorStyle": 86,
+              "style": 87,
+              "quality": 91,
+              "type": 89
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-3",
+              "anchorStyle": 87,
+              "style": 86,
+              "quality": 91,
+              "type": 95
+            },
+            {
+              "reviewer": "independent blind visual reviewer, Épée trim and steel refit-4",
+              "anchorStyle": 82,
+              "style": 86,
+              "quality": 91,
+              "type": 93
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

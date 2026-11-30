@@ -1451,6 +1451,14 @@ The earlier Profile hip correction scored 86, 92 and 90 in its archive recheck, 
 
 The ten-cover selection remains at 83.4 for recorded style, with zero at 100. The ledger contains 912 renders and 2,158 blind rechecks. [Archive ranking criteria, exact prompts, and matched reviews](epee-profile-archive-and-local-finish-study.json)
 
+## Restoring Épée’s tall frame and keeping the varied steel reflections
+
+Both refits started from the previous 988 × 1591 blade repaint and asked for the original 477:824 portrait ratio. One attached the selected narrow cover as a format guide. It returned 954 × 1649. The same wording without the guide returned the exact requested 954 × 1648. Neither had a detected neutral edge strip. The guided refit scored 84, 87, 88 and 88 for style and the words-only refit scored 83, 87, 86 and 86. The selected cover scored 86, 89, 84 and 90 in the same panel. Most reviewers preferred the selected blade’s irregular light changes to the new abrupt cyan wedge.
+
+A smaller edit started from the selected cover itself and put a short blue break in its brightest reflection while keeping the surrounding sheen. It returned 954 × 1649 and changed 0.97% of sampled pixels outside the specified blade window. The three style scores were 91, 90 and 83, against 93, 88 and 83 for the selected cover. The new edit’s illustration finish scores were 90, 92 and 86. The remaining differences include how sharply the highlight turns across the bevel and how the red imprint mark meets the trim.
+
+Each group rotated every candidate through every letter position. The shortlist remains at 83.4 for recorded style, with zero at 100. The ledger contains 915 renders and 2,180 blind rechecks. [Drafts, exact prompts, rotated reviews, and measurements](epee-narrow-refit-and-steel-light-study.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
