@@ -38060,6 +38060,144 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Thin the outer upper eyelids and replace the pointed lash extensions with a short taper and a few fine lower-lash marks."
+    },
+    {
+      "candidate": "epee-fringe-yellow-and-lash-weight-hair-and-eyes.png",
+      "sha256": "01e3e7b3e39ddc56d296ba668116b22c19c331c83a8c45cb72f9606eb034c4f3",
+      "origin": "generated-retouch",
+      "variant": "Épée hair light and eyelid line weight, hair-and-eyes",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, epee-fringe-yellow-and-lash-weight a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "Raised arm and vertical sword echo the source, with a fuller torso and knee."
+        },
+        "values": {
+          "score": 14,
+          "evidence": "Hard yellow streaks in the fringe and a muted blue glove shadow shift the lighting."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "Heavy upper lashes and sharply outlined fingers are bolder than the source."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "Long, tapered hair strokes replace the source’s short, irregular highlight patches."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The masthead overlap and credit placement match closely. The volume badge is more saturated red."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Break the yellow fringe streaks into short, uneven flecks along the violet shadow boundary."
+    },
+    {
+      "candidate": "epee-fringe-yellow-and-lash-weight-eyes.png",
+      "sha256": "8a761dc7eef801b2eda590e4dafd98f9ee7f68413b3068b3d82bcf64b0e5ce97",
+      "origin": "generated-retouch",
+      "variant": "Épée hair light and eyelid line weight, eyes",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, epee-fringe-yellow-and-lash-weight a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The arm and sword frame the face closely, though the upper body occupies more of the cover."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The stronger cyan palm shadow reads well against the pink glove light, though the irises skew red."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "The eye outline is uniformly black and the lower lash accents are longer than in the source."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "The irregular fringe highlight and glove sheen approach the source, while the side lock has a smoother finish."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The masthead and credits align closely with the source hierarchy. The imprint has less visual weight."
+        }
+      },
+      "quality": {
+        "score": 93,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Thin the upper lash line toward each inner corner and use smaller, separated lower lash accents."
+    },
+    {
+      "candidate": "epee-fringe-yellow-and-lash-weight-hair.png",
+      "sha256": "38f414aa40e9a64f85bf6a3034afaad3b5737337cd2628b19c39c15ed1792629",
+      "origin": "generated-retouch",
+      "variant": "Épée hair light and eyelid line weight, hair",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, epee-fringe-yellow-and-lash-weight a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The diagonal arm and upright blade carry the same silhouette rhythm, with a larger foreground figure."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Yellow reflections on the fringe and side lock restore warmth, though each occupies a broad solid area."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "Bold lashes and clean dark contours remain heavier than the source."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The yellow side-lock reflection reads as a single stripe where the source shifts through several short bands."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The large serif masthead, right-hand credits, and round volume badge establish the same reading order."
+        }
+      },
+      "quality": {
+        "score": 93,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 98,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Split the side-lock reflection into uneven warm patches with a narrow blue-violet band between them."
     }
   ],
   "crossChecks": [
@@ -58246,6 +58384,138 @@
         "type": 98
       },
       "note": "Merge the scattered highlights on the raised glove into one broad pink-to-cyan band across the knuckles, with a smaller highlight on each fingertip."
+    },
+    {
+      "candidate": "epee-clean-lash-contacts-eyes-and-glove.png",
+      "reference": "ref-03",
+      "group": "epee-fringe-yellow-and-lash-weight-a",
+      "scores": {
+        "style": 78,
+        "quality": 93,
+        "type": 98
+      },
+      "note": "Place a few separate saturated yellow dabs at the transition from pink highlight to purple shadow in the fringe."
+    },
+    {
+      "candidate": "epee-fringe-yellow-and-lash-weight-hair-and-eyes.png",
+      "reference": "ref-03",
+      "group": "epee-fringe-yellow-and-lash-weight-b",
+      "scores": {
+        "style": 75,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Break the long yellow fringe streaks into several small, irregular reflections with muted pink and lavender between them."
+    },
+    {
+      "candidate": "epee-fringe-yellow-and-lash-weight-eyes.png",
+      "reference": "ref-03",
+      "group": "epee-fringe-yellow-and-lash-weight-b",
+      "scores": {
+        "style": 77,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Add a broken yellow reflected-light patch along the midsection of the far-side lock, fading to violet at its edges."
+    },
+    {
+      "candidate": "epee-clean-lash-contacts-eyes-and-glove.png",
+      "reference": "ref-03",
+      "group": "epee-fringe-yellow-and-lash-weight-b",
+      "scores": {
+        "style": 80,
+        "quality": 94,
+        "type": 97
+      },
+      "note": "Add two small gold-edged catchlights inside the existing rose irises, keeping their white highlights and black lid shapes."
+    },
+    {
+      "candidate": "epee-fringe-yellow-and-lash-weight-hair.png",
+      "reference": "ref-03",
+      "group": "epee-fringe-yellow-and-lash-weight-b",
+      "scores": {
+        "style": 80,
+        "quality": 94,
+        "type": 97
+      },
+      "note": "Split the large yellow fringe patch into uneven cream and gold facets with a few narrow violet gaps."
+    },
+    {
+      "candidate": "epee-fringe-yellow-and-lash-weight-hair.png",
+      "reference": "ref-03",
+      "group": "epee-fringe-yellow-and-lash-weight-c",
+      "scores": {
+        "style": 80,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Break the broad fringe reflection into staggered cream and pink patches with small purple interruptions."
+    },
+    {
+      "candidate": "epee-clean-lash-contacts-eyes-and-glove.png",
+      "reference": "ref-03",
+      "group": "epee-fringe-yellow-and-lash-weight-c",
+      "scores": {
+        "style": 81,
+        "quality": 95,
+        "type": 98
+      },
+      "note": "Add short cream-yellow and cyan reflection patches to the face-side lock, separated by purple shadow."
+    },
+    {
+      "candidate": "epee-fringe-yellow-and-lash-weight-eyes.png",
+      "reference": "ref-03",
+      "group": "epee-fringe-yellow-and-lash-weight-c",
+      "scores": {
+        "style": 80,
+        "quality": 95,
+        "type": 98
+      },
+      "note": "Shift the irises toward pink-magenta and place one small warm yellow glint inside each iris."
+    },
+    {
+      "candidate": "epee-fringe-yellow-and-lash-weight-hair-and-eyes.png",
+      "reference": "ref-03",
+      "group": "epee-fringe-yellow-and-lash-weight-c",
+      "scores": {
+        "style": 80,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Split the long yellow fringe wedges into uneven chips, with some crossing strand boundaries and others fading into pink."
+    },
+    {
+      "candidate": "epee-clean-lash-contacts-eyes-and-glove.png",
+      "reference": "ref-03",
+      "group": "epee-blind-review-controls-a",
+      "scores": {
+        "style": 86,
+        "quality": 94,
+        "type": 99
+      },
+      "note": "Break the pale highlight across the fringe into short, irregular yellow-white patches that follow individual locks."
+    },
+    {
+      "candidate": "epee-clean-lash-contacts-eyes-and-glove.png",
+      "reference": "ref-03",
+      "group": "epee-blind-review-controls-b",
+      "scores": {
+        "style": 84,
+        "quality": 94,
+        "type": 99
+      },
+      "note": "Break the wide pink highlight on the bangs into irregular cream-yellow marks bordered by narrow violet shadows."
+    },
+    {
+      "candidate": "epee-clean-lash-contacts-eyes-and-glove.png",
+      "reference": "ref-03",
+      "group": "epee-blind-review-controls-c",
+      "scores": {
+        "style": 83,
+        "quality": 92,
+        "type": 98
+      },
+      "note": "Break the broad pink fringe highlights into smaller cream-yellow and blue-violet reflections that follow individual locks."
     }
   ]
 }

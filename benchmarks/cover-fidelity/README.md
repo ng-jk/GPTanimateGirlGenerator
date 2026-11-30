@@ -1179,6 +1179,18 @@ Two edits retained the selected cover's framing and retouched the tapered upper 
 
 Both edits held the source aspect ratio within 0.13%. The sampled area outside the two windows showed 0.92% changed pixels for eyes only and 5.83% for the combined retouch. The combined edit enters the shortlist at its lowest blind style score of 80. The recorded ten-cover average remains 81.4, with zero at 100. The ledger holds 827 renders and 1,634 blind rechecks. [Frame, paint and drift measurements](epee-clean-lash-contacts-measurements.json) · [Updated selection](reviews.json)
 
+## Testing warm fringe light and lighter eyelid ink
+
+Three edits used the same Épée cover, with yellow reflections alone, a lighter eyelid line alone, and both together. The styles scored 78, 80 and 80 for yellow alone, 79, 77 and 80 for eyelids alone, and 75, 75 and 80 for both. The selected cover scored 78, 80 and 81 in the same groups and kept its place. All three revisions cleared the illustration and cover-type minimums. Reviewers saw more of the reference's yellow in the hair-only edit, with highlights that stayed too long and regular. Upper-lid weight remained a concern in each variant. [Exact prompts](epee-fringe-yellow-and-lash-weight-experiments.json) · [Blind comparisons](epee-fringe-yellow-and-lash-weight-paired.json)
+
+All three stayed within 0.13% of the reference aspect ratio. Outside the same three planned windows, 3.87% of sampled pixels changed with yellow alone, 2.66% with eyelids alone, and 2.94% with both. [Frame, paint and drift measurements](epee-fringe-yellow-and-lash-weight-measurements.json)
+
+## Calibrating Épée's blind reviews against published artwork
+
+Three fresh reviewers scored shuffled packs containing an exact copy of the archive reference, another volume cover from the same series, and the selected GPT Image Épée. The exact copy scored 100 for style in all three reviews. The other volume scored 78–80 overall, 18–19 out of 20 for drawing, and 17–18 for materials. Reviewers gave its different pose and crossed-sword layout 10–11 for composition. The generated cover scored 83–86 overall, 16 for drawing and 15–16 for materials. Its new finish scores were 92–94 and type scores were 98–99. The comparison shows how much the aggregate reflects the match to a particular cover composition. It also isolates ink and paint gaps in the generated art. [Blind review controls and all scores](epee-blind-review-controls.json)
+
+The ten-cover shortlist still averages 81.4 across its recorded selection reviews, with zero generated covers at 100. The benchmark keeps its existing rubric and counts only the generated cover's rechecks from these packs. The ledger holds 830 renders and 1,646 blind rechecks. [Selection](reviews.json) · [Trial ledger](trials.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

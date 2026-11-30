@@ -1,0 +1,446 @@
+{
+  "reference": "ref-03",
+  "sourceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+  "requestedStyle": 100,
+  "method": "Three fresh reviewers score three shuffled candidate images against the same reference. The pack contains an exact copy of the reference, another cover from the series, and the current generated Épée cover. All reviewers use the same five axes and separate finish and cover-type ratings. The scoring threshold and selection rule stay in effect.",
+  "selection": "Only the generated cover supplies benchmark rechecks. The original artwork supplies controls for the review.",
+  "scores": {
+    "exact-reference-control": [
+      {
+        "style": 100,
+        "quality": 98,
+        "type": 100
+      },
+      {
+        "style": 100,
+        "quality": 98,
+        "type": 100
+      },
+      {
+        "style": 100,
+        "quality": 99,
+        "type": 99
+      }
+    ],
+    "same-series-control": [
+      {
+        "style": 80,
+        "quality": 98,
+        "type": 100
+      },
+      {
+        "style": 78,
+        "quality": 98,
+        "type": 100
+      },
+      {
+        "style": 79,
+        "quality": 97,
+        "type": 99
+      }
+    ],
+    "generated-retouch": [
+      {
+        "style": 86,
+        "quality": 94,
+        "type": 99
+      },
+      {
+        "style": 84,
+        "quality": 94,
+        "type": 99
+      },
+      {
+        "style": 83,
+        "quality": 92,
+        "type": 98
+      }
+    ]
+  },
+  "reviews": {
+    "a": [
+      {
+        "id": "A",
+        "candidate": "unchanged-reference.png",
+        "role": "exact-reference-control",
+        "sha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+        "axes": {
+          "layout": {
+            "score": 20,
+            "evidence": "The raised arm, sword, face and trailing hair occupy the same proportions and positions."
+          },
+          "values": {
+            "score": 20,
+            "evidence": "The same violet shadows, pink midtones and yellow-cyan highlights shape the figure."
+          },
+          "drawing": {
+            "score": 20,
+            "evidence": "The eyes, fringe and glove show the same contours and line-weight changes."
+          },
+          "material": {
+            "score": 20,
+            "evidence": "Hair, cloth, steel and gold show the same highlights and edge transitions."
+          },
+          "typography": {
+            "score": 20,
+            "evidence": "The masthead, credits, volume badge and imprint match in scale and position."
+          }
+        },
+        "quality": {
+          "score": 98,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 100,
+          "evidence": "Blind assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": null,
+        "score": {
+          "style": 100,
+          "quality": 98,
+          "type": 100
+        }
+      },
+      {
+        "id": "B",
+        "candidate": "ref-19.png",
+        "role": "same-series-control",
+        "sha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "axes": {
+          "layout": {
+            "score": 10,
+            "evidence": "The foreshortened lunge and crossed blades create a broad diagonal silhouette."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Pink hair, indigo and gold carry through, with more pale blue and gray across the figure."
+          },
+          "drawing": {
+            "score": 19,
+            "evidence": "The tapered contours and small internal marks closely match around the eyes and hair."
+          },
+          "material": {
+            "score": 18,
+            "evidence": "Broken hair highlights and layered gold reflections are close. Bright steel dominates the foreground."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The masthead and volume badge closely match. The credits, badge and imprint sit on the left."
+          }
+        },
+        "quality": {
+          "score": 98,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 100,
+          "evidence": "Blind assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the crossed foreground diagonals with one upright sword just right of the face.",
+        "score": {
+          "style": 80,
+          "quality": 98,
+          "type": 100
+        }
+      },
+      {
+        "id": "C",
+        "candidate": "epee-clean-lash-contacts-eyes-and-glove.png",
+        "role": "generated-retouch",
+        "sha256": "3da3e99f0930b86f83a95294d5ed8f0a7b6c28e35caa7aa10300b8a6e27fd1e2",
+        "axes": {
+          "layout": {
+            "score": 19,
+            "evidence": "The raised elbow, upright blade and chain placement closely match. The larger guard and fuller sleeve change the silhouette."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The indigo and pink are close. Yellow rim highlights are weaker, and the red trim is brighter."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The face and glove have heavier, more even outlines, with fewer fine marks around the eyes."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The hair highlights form broader streaks, and the glove and chain have smoother shading."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif title, compact credits and round badge preserve the hierarchy. The badge is red and the imprint is smaller."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 99,
+          "evidence": "Blind assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the pale highlight across the fringe into short, irregular yellow-white patches that follow individual locks.",
+        "score": {
+          "style": 86,
+          "quality": 94,
+          "type": 99
+        }
+      }
+    ],
+    "b": [
+      {
+        "id": "A",
+        "candidate": "epee-clean-lash-contacts-eyes-and-glove.png",
+        "role": "generated-retouch",
+        "sha256": "3da3e99f0930b86f83a95294d5ed8f0a7b6c28e35caa7aa10300b8a6e27fd1e2",
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The raised arm, upright sword and sweeping hair closely match the source silhouette. The torso takes up more of the lower cover."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The navy, cyan, pink and gold palette tracks the source, with gentler dark-to-light shifts in the hair and less yellow rim light around the face."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The face and glove have cleaner, more continuous contours. The source varies line weight more around the eyes and between overlapping locks."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The cloth and glove use broader gradients, while the source breaks highlights into smaller patches of violet, cyan and warm yellow."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif title, Japanese heading and right-side credit stack preserve the hierarchy. The red volume marker and tiny imprint have a different visual weight."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 99,
+          "evidence": "Blind assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the wide pink highlight on the bangs into irregular cream-yellow marks bordered by narrow violet shadows.",
+        "score": {
+          "style": 84,
+          "quality": 94,
+          "type": 99
+        }
+      },
+      {
+        "id": "B",
+        "candidate": "unchanged-reference.png",
+        "role": "exact-reference-control",
+        "sha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+        "axes": {
+          "layout": {
+            "score": 20,
+            "evidence": "The silhouette, sword position, chains and edge cropping match the source."
+          },
+          "values": {
+            "score": 20,
+            "evidence": "The violet shadows, cyan reflections and warm yellow highlights match the source in placement and intensity."
+          },
+          "drawing": {
+            "score": 20,
+            "evidence": "The contours, tapered hair strands and facial line weights appear identical in the reviewed crops."
+          },
+          "material": {
+            "score": 20,
+            "evidence": "The irregular highlights on hair, cloth and glove and the reflections on metal match the source."
+          },
+          "typography": {
+            "score": 20,
+            "evidence": "The title overlaps, credit placement, volume marker and imprint match the source."
+          }
+        },
+        "quality": {
+          "score": 98,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 100,
+          "evidence": "Blind assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": null,
+        "score": {
+          "style": 100,
+          "quality": 98,
+          "type": 100
+        }
+      },
+      {
+        "id": "C",
+        "candidate": "ref-19.png",
+        "role": "same-series-control",
+        "sha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "axes": {
+          "layout": {
+            "score": 11,
+            "evidence": "The lunging figure and crossed blades form a strong diagonal silhouette. The source is anchored by a vertical sword and an arm that frames the face."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "Pink hair, navy fabric and gold hardware carry over, with brighter cream lights, a cooler lower half and less deep violet."
+          },
+          "drawing": {
+            "score": 18,
+            "evidence": "The tapered facial lines, fine hair strands and varying contour weights read close to the source. The armor introduces longer, sharper edges."
+          },
+          "material": {
+            "score": 18,
+            "evidence": "Broken hair highlights and colored fabric reflections match the source closely. Large pale metal surfaces shift the balance of materials."
+          },
+          "typography": {
+            "score": 16,
+            "evidence": "The giant serif title, Japanese heading and circular number are recognizable. Moving the credits, number and imprint to the left changes the reading order."
+          }
+        },
+        "quality": {
+          "score": 98,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 100,
+          "evidence": "Blind assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Rebuild the pose around a near-vertical blade beside the face, with the gripping forearm arching over the head.",
+        "score": {
+          "style": 78,
+          "quality": 98,
+          "type": 100
+        }
+      }
+    ],
+    "c": [
+      {
+        "id": "A",
+        "candidate": "ref-19.png",
+        "role": "same-series-control",
+        "sha256": "512c8e090f093f05516a885201f01711cc9fdd174437e942109614592058dd3f",
+        "axes": {
+          "layout": {
+            "score": 10,
+            "evidence": "The figure overlaps the masthead in both covers. The lunge and crossing blades give A a much more diagonal silhouette."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Pink hair, red eyes and gold accents recur. A has more pale blue-gray and fewer violet shadows and warm yellow reflections."
+          },
+          "drawing": {
+            "score": 18,
+            "evidence": "Tapered eye contours, fine strand marks and varied outline weight closely match the source."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Broken hair strokes and sharply banded metal are close. The uniform and steel carry broader cool highlights."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif masthead, red Japanese title and volume seal feel consistent. The credits, seal and imprint move to the left."
+          }
+        },
+        "quality": {
+          "score": 97,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 99,
+          "evidence": "Blind assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Frame the face with a bent overhead arm and a single upright blade, leaving white space for the credits on the right.",
+        "score": {
+          "style": 79,
+          "quality": 97,
+          "type": 99
+        }
+      },
+      {
+        "id": "B",
+        "candidate": "epee-clean-lash-contacts-eyes-and-glove.png",
+        "role": "generated-retouch",
+        "sha256": "3da3e99f0930b86f83a95294d5ed8f0a7b6c28e35caa7aa10300b8a6e27fd1e2",
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "The overhead arm, upright blade, diagonal hair and chain preserve the focal arrangement. The blade is broader and the face sits lower."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Deep violet, blue steel and red trim are close. The hair and skin have more uniform pinks and fewer warm yellow reflections."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Crisp contours and narrow eyes are close. The upper lashes are heavier, and the jaw and strand tips are sharper."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "Broad purple gradients and clean specular highlights give the cloth and hair a smoother finish than the source’s broken brushwork."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The cropped black masthead, red Japanese title, stacked right-hand credits, issue circle and footer closely follow the source hierarchy."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the broad pink fringe highlights into smaller cream-yellow and blue-violet reflections that follow individual locks.",
+        "score": {
+          "style": 83,
+          "quality": 92,
+          "type": 98
+        }
+      },
+      {
+        "id": "C",
+        "candidate": "unchanged-reference.png",
+        "role": "exact-reference-control",
+        "sha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+        "axes": {
+          "layout": {
+            "score": 20,
+            "evidence": "The sword, overhead arm, face and hair match in placement and silhouette."
+          },
+          "values": {
+            "score": 20,
+            "evidence": "The violet shadows, warm hair reflections, red trim and cyan blade match."
+          },
+          "drawing": {
+            "score": 20,
+            "evidence": "The eye contours, fringe lines, glove edges and chain marks match at detail scale."
+          },
+          "material": {
+            "score": 20,
+            "evidence": "The broken hair highlights, cloth glazes and banded metal reflections match."
+          },
+          "typography": {
+            "score": 20,
+            "evidence": "The masthead, Japanese title, credits, issue circle and footer match."
+          }
+        },
+        "quality": {
+          "score": 99,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 99,
+          "evidence": "Blind assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": null,
+        "score": {
+          "style": 100,
+          "quality": 99,
+          "type": 99
+        }
+      }
+    ]
+  }
+}
