@@ -1,0 +1,535 @@
+{
+  "anchor": "action-matched-material-details-with-board.png",
+  "references": [
+    "ref-08"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, action-archived-collar-chain-weight a",
+    "independent blind visual reviewer, action-archived-collar-chain-weight b",
+    "independent blind visual reviewer, action-archived-collar-chain-weight c"
+  ],
+  "comparisons": [
+    {
+      "candidate": "action-archived-collar-chain-weight.png",
+      "reviewed": 3,
+      "wins": 2,
+      "ties": 0,
+      "losses": 1,
+      "style": {
+        "minimum": 86,
+        "median": 86,
+        "maximum": 87
+      },
+      "pairedStyleDifference": {
+        "minimum": -1,
+        "median": 5,
+        "maximum": 7
+      },
+      "quality": {
+        "minimum": 94,
+        "median": 94,
+        "maximum": 94
+      },
+      "type": {
+        "minimum": 98,
+        "median": 98,
+        "maximum": 99
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, action-archived-collar-chain-weight a",
+          "anchorStyle": 80,
+          "style": 87,
+          "quality": 94,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, action-archived-collar-chain-weight b",
+          "anchorStyle": 87,
+          "style": 86,
+          "quality": 94,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, action-archived-collar-chain-weight c",
+          "anchorStyle": 81,
+          "style": 86,
+          "quality": 94,
+          "type": 99
+        }
+      ]
+    },
+    {
+      "candidate": "action-collar-jacket-light-collar.png",
+      "reviewed": 3,
+      "wins": 2,
+      "ties": 0,
+      "losses": 1,
+      "style": {
+        "minimum": 83,
+        "median": 85,
+        "maximum": 86
+      },
+      "pairedStyleDifference": {
+        "minimum": -4,
+        "median": 4,
+        "maximum": 6
+      },
+      "quality": {
+        "minimum": 92,
+        "median": 94,
+        "maximum": 94
+      },
+      "type": {
+        "minimum": 97,
+        "median": 98,
+        "maximum": 99
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, action-archived-collar-chain-weight a",
+          "anchorStyle": 80,
+          "style": 86,
+          "quality": 94,
+          "type": 98
+        },
+        {
+          "reviewer": "independent blind visual reviewer, action-archived-collar-chain-weight b",
+          "anchorStyle": 87,
+          "style": 83,
+          "quality": 92,
+          "type": 97
+        },
+        {
+          "reviewer": "independent blind visual reviewer, action-archived-collar-chain-weight c",
+          "anchorStyle": 81,
+          "style": 85,
+          "quality": 94,
+          "type": 99
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "a": [
+      {
+        "candidate": "action-matched-material-details-with-board.png",
+        "sha256": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
+        "origin": "generated-retouch",
+        "variant": "Action localized skin, satin, and steel retouch, with-board",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action-archived-collar-chain-weight a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The open hand and broad skirt sweep make the figure read wider, and the chain crowds the credits."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The navy shadows are close, while cyan and violet reflections in the cloth are subdued."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The palm and garment contours are smoother and more uniform than in the reference."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "The metallic links read well, while the large cloth folds have softer, longer transitions."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized masthead and right-hand volume roundel match the hierarchy, with a smaller footer imprint."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Route a large-link chain down the left edge of the credit block and behind the skirt so the author names sit over clear white."
+      },
+      {
+        "candidate": "action-archived-collar-chain-weight.png",
+        "sha256": "2171937eba9e523c82b00c2ced674c6e5b1194c972f865cf82953ce870640d78",
+        "origin": "generated-retouch",
+        "variant": "Action earlier collar repaint with heavier left chain and waist return",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action-archived-collar-chain-weight a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The left chain and waist loop balance the reaching arm and billowing hem in the reference's arrangement."
+          },
+          "values": {
+            "score": 18,
+            "evidence": "Cyan fold lights and violet reflected color are close, with a slightly brighter scarlet trim."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The hair groups and tapered fold lines read well, while finger creases are more explicit."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "The cloth has strong angular planes and mixed-color highlights, with smoother transitions across the skirt."
+          },
+          "typography": {
+            "score": 19,
+            "evidence": "The title overlap, volume roundel and readable left credit block reproduce the print hierarchy closely."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Give the front skirt fold a shorter, sharper cyan highlight with an abrupt break where the fabric turns into shadow."
+      },
+      {
+        "candidate": "action-collar-jacket-light-collar.png",
+        "sha256": "9498f0ebee48a203242980f999b29fe69a7089395228881254d8b02e16a91326",
+        "origin": "generated-retouch",
+        "variant": "Action collar and jacket light, collar",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action-archived-collar-chain-weight a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The pose and silhouette retain the diagonal sweep, while the fine left chain weakens the frame around the figure."
+          },
+          "values": {
+            "score": 18,
+            "evidence": "Teal and violet reflections are close, with more saturated scarlet and magenta accents."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Thin, consistent outlines give the hand and clothing a cleaner edge than the reference."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "The angular jacket folds and gold buttons read clearly, while the fine chain carries less visual weight."
+          },
+          "typography": {
+            "score": 19,
+            "evidence": "The oversized serif, Japanese title line and volume roundel have the right relationships."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Enlarge the left-edge chain links to roughly the scale of the links behind the head."
+      }
+    ],
+    "b": [
+      {
+        "candidate": "action-collar-jacket-light-collar.png",
+        "sha256": "9498f0ebee48a203242980f999b29fe69a7089395228881254d8b02e16a91326",
+        "origin": "generated-retouch",
+        "variant": "Action collar and jacket light, collar",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action-archived-collar-chain-weight b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The reaching pose and flared skirt align well. The thin chain leaves the left edge visually light."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Teal, violet and vermilion sit close to the reference, with brighter blue highlights on the jacket."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Crisp contours and segmented hair fit the style. The palm has denser crease marks."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Satin folds and steel reflections read clearly. The skirt shading is smoother across broad areas."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The cropped serif title, round volume badge and stacked credits establish a similar hierarchy."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Increase the link size on the left and waist chains so they carry more visual weight at cover size."
+      },
+      {
+        "candidate": "action-matched-material-details-with-board.png",
+        "sha256": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
+        "origin": "generated-retouch",
+        "variant": "Action localized skin, satin, and steel retouch, with-board",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action-archived-collar-chain-weight b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The reaching pose and heavier chain give the figure similar weight. The steep chain diagonal crowds the credits."
+          },
+          "values": {
+            "score": 18,
+            "evidence": "Deep navy folds and warm gold edge light closely echo the reference."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "Simpler palm marks and angular fold contours come close to the reference's ink rhythm."
+          },
+          "material": {
+            "score": 18,
+            "evidence": "The localized teal sheen and warm cloth edges give the jacket a similar material finish."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The masthead and badge match the hierarchy well. Bright chain links compete with the lower credit line."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Lower the large diagonal chain enough to leave a white gap around the lower credit line."
+      },
+      {
+        "candidate": "action-archived-collar-chain-weight.png",
+        "sha256": "2171937eba9e523c82b00c2ced674c6e5b1194c972f865cf82953ce870640d78",
+        "origin": "generated-retouch",
+        "variant": "Action earlier collar repaint with heavier left chain and waist return",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action-archived-collar-chain-weight b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 18,
+            "evidence": "Prominent links on the left and behind the waist frame the open pose and flared skirt."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The blue, red and purple palette aligns closely. The jacket carries a stronger cyan accent."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The main contour remains clear at cover size. The palm creases are finer and busier than the reference's."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "The steel links have a convincing gloss. The broad fabric sheen is more even than in the reference."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif masthead, outlined number badge and clean credit space anchor the page."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the cluster of fine palm creases with a few broader angular shadow shapes."
+      }
+    ],
+    "c": [
+      {
+        "candidate": "action-matched-material-details-with-board.png",
+        "sha256": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
+        "origin": "generated-retouch",
+        "variant": "Action localized skin, satin, and steel retouch, with-board",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action-archived-collar-chain-weight c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 15,
+            "evidence": "The outstretched silhouette and white field match, with a larger lower skirt sweep and a heavy diagonal chain beside the credits."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "Navy, teal, and red align closely, with darker cloth and more intense gold edge light."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "Angular hair and folds read similarly, with finer, more even contours and a more open grin."
+          },
+          "material": {
+            "score": 16,
+            "evidence": "Colored fabric reflections carry through, while the gold ridge and silver links have harder specular edges."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif, red subtitle accent, round volume marker, and stacked credits read immediately. The publisher mark is undersized."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 98,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Replace the oversized diagonal chain near the credits with a curved run of medium-weight links behind the figure."
+      },
+      {
+        "candidate": "action-archived-collar-chain-weight.png",
+        "sha256": "2171937eba9e523c82b00c2ced674c6e5b1194c972f865cf82953ce870640d78",
+        "origin": "generated-retouch",
+        "variant": "Action earlier collar repaint with heavier left chain and waist return",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action-archived-collar-chain-weight c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The left vertical chain and looping run behind the waist echo the reference. The swept skirt and exposed thigh enlarge the lower silhouette."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Cyan and violet cloth reflections sit close to the reference, with deeper navy shadows and brighter red trim."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The sharp hair locks and angular cloth planes are close, with cleaner contours and more explicit palm creases."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "Soft blue fabric reflections and broad silver-link modeling are close, with denser highlights on the gold collar."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The title and volume marker preserve the white-space hierarchy. The publisher mark remains small."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 99,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Lift the navy skirt shadows and widen its cyan highlight into a broad, angular fold plane."
+      },
+      {
+        "candidate": "action-collar-jacket-light-collar.png",
+        "sha256": "9498f0ebee48a203242980f999b29fe69a7089395228881254d8b02e16a91326",
+        "origin": "generated-retouch",
+        "variant": "Action collar and jacket light, collar",
+        "references": [
+          "ref-08"
+        ],
+        "reviewer": "independent blind visual reviewer, action-archived-collar-chain-weight c",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 16,
+            "evidence": "The figure keeps its diagonal swing. The narrow chain at left and finer links across the waist reduce the reference’s framing weight."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "Pink hair, teal sheen, and red trim sit close, with more concentrated saturation in the blue folds."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "Sharp folds and detailed hair fit the reference, with smoother skin contours and more conspicuous palm lines."
+          },
+          "material": {
+            "score": 17,
+            "evidence": "The cloth has a convincing blue-violet sheen. Small chain links read more crisply than the reference’s broad metal reflections."
+          },
+          "typography": {
+            "score": 18,
+            "evidence": "The oversized serif and round counter dominate as expected. The credit block is compact and the publisher mark is small."
+          }
+        },
+        "quality": {
+          "score": 94,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 99,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Increase the left chain links to a medium gauge and give the links broader silver highlights."
+      }
+    ]
+  }
+}

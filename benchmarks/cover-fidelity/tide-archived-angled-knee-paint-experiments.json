@@ -1,0 +1,22 @@
+{
+  "method": "Repaint the foreground knee on the archival angled-leg version while holding its geometry. Compare the new paint, its input and the selected cover.",
+  "origin": "generated-retouch",
+  "reference": "ref-07",
+  "anchor": "tide-shape-junction-folded-binding.png",
+  "target": "tide-lower-geometry-guide.png",
+  "candidate": "tide-archived-angled-knee-paint.png",
+  "sampling": "regions/tide-archived-angled-knee-paint.json",
+  "reviewRegions": "regions/tide-archived-angled-knee-paint.json",
+  "draft": "drafts/tide-archived-angled-knee-paint.json",
+  "targetSha256": "2b5f4f720cf44087796514e1406ec2951fa827856be015cb7cc4bfe73d4e38ce",
+  "board": {
+    "file": "tide-archived-angled-knee-paint-board.png",
+    "recipe": "boards/tide-archived-angled-knee-paint.json",
+    "sha256": "86e49a781e1318fe2d80f9a728a56ea61beb165a14bc05bfc56c7c5e7a8209d8"
+  },
+  "attachments": [
+    "tide-lower-geometry-guide.png",
+    "tide-archived-angled-knee-paint-board.png"
+  ],
+  "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nRefine the paint on the existing high, angled foreground knee and keep the blue cuff and red binding.\n\nChange only these elements:\n- Only below the angled blue cuff, repaint the large dark panel of the raised knee. Keep the high diagonal knee, full shape of the blue cuff, red binding, connecting clasp and crossing sleeve exactly as drawn. Replace the fine embossed pattern and broad dark royal-blue grade with a brighter, more muted cobalt-blue plane, carrying a broad low-contrast cyan reflection close to the raised upper-right edge. Interrupt the reflection at a short dark violet crease curving down-left from below the cuff and a second softer, shorter fold near the edge. Use a deep blue-violet underside with a soft transition into the larger painted plane. Keep the skin, glove, belt and all art beyond the blue fabric intact.\n\nPreserve these elements:\n- Return the exact existing 477:824 full-bleed cover. Preserve all outline, high tilted knee, cuff, piping, face, uniform, gold epaulettes, title, issue 3 badge, credit stack and publisher imprint.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this full original generated artwork in place. Retain its character identities, print design, and everything outside the named change.\nImage 2 (finish): The close-ups show how the fabric turns from a pale broad reflection into a darker blue on the interior of the bent leg. Match the interrupted reflection and short tapered crease, inside the existing angled knee and bound cuff of Image 1.\n\nKeep the image free of repeating grain or embroidery, flat white stripe, lower knee, new lettering or border."
+}

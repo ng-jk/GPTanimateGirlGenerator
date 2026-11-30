@@ -1,0 +1,444 @@
+{
+  "reference": "ref-08",
+  "sourceSha256": "821457c7cdb2bd108dc065f9209124263c74009e5175065bbc77591f6d4d9061",
+  "candidate": "action-archived-collar-chain-weight.png",
+  "sha256": "2171937eba9e523c82b00c2ced674c6e5b1194c972f865cf82953ce870640d78",
+  "anchor": "action-matched-material-details-with-board.png",
+  "target": "action-collar-jacket-light-collar.png",
+  "priorDigests": {
+    "action-matched-material-details-with-board.png": "99a8f9f089446e3ec0f327f517958b0183c7fed2d538ea7c5a847ae0fb67d93b",
+    "action-collar-jacket-light-collar.png": "9498f0ebee48a203242980f999b29fe69a7089395228881254d8b02e16a91326"
+  },
+  "frames": {
+    "action-matched-material-details-with-board.png": {
+      "design": {
+        "width": 1060,
+        "height": 1830
+      },
+      "actual": {
+        "width": 954,
+        "height": 1648
+      },
+      "exactPixels": false,
+      "aspectChangePercent": -0.0607,
+      "tolerancePercent": 2,
+      "withinTolerance": true
+    },
+    "action-collar-jacket-light-collar.png": {
+      "design": {
+        "width": 1060,
+        "height": 1830
+      },
+      "actual": {
+        "width": 954,
+        "height": 1648
+      },
+      "exactPixels": false,
+      "aspectChangePercent": -0.0607,
+      "tolerancePercent": 2,
+      "withinTolerance": true
+    },
+    "action-archived-collar-chain-weight.png": {
+      "design": {
+        "width": 1060,
+        "height": 1830
+      },
+      "actual": {
+        "width": 954,
+        "height": 1648
+      },
+      "exactPixels": false,
+      "aspectChangePercent": -0.0607,
+      "tolerancePercent": 2,
+      "withinTolerance": true
+    }
+  },
+  "targetFrame": {
+    "design": {
+      "width": 954,
+      "height": 1648
+    },
+    "actual": {
+      "width": 954,
+      "height": 1648
+    },
+    "exactPixels": true,
+    "aspectChangePercent": 0,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "edgeBands": [],
+  "sampling": "regions/action-archived-collar-chain-weight.json",
+  "paint": {
+    "action-matched-material-details-with-board.png": [
+      {
+        "label": "Left-trim chain and forearm",
+        "metrics": {
+          "p50": {
+            "render": 0.9451,
+            "source": 0.8078
+          },
+          "p90": {
+            "render": 0.9961,
+            "source": 0.9961
+          },
+          "meanLuma": {
+            "render": 0.7486,
+            "source": 0.7036
+          },
+          "brightShare": {
+            "render": 0.6178,
+            "source": 0.5241
+          },
+          "nearWhiteShare": {
+            "render": 0.4901,
+            "source": 0.38
+          },
+          "meanSaturation": {
+            "render": 0.151,
+            "source": 0.2076
+          },
+          "meanBlueMinusRed": {
+            "render": -0.0255,
+            "source": -0.0064
+          },
+          "strongEdgeShare": {
+            "render": 0.1092,
+            "source": 0.1077
+          }
+        }
+      },
+      {
+        "label": "Chain return above the skirt",
+        "metrics": {
+          "p50": {
+            "render": 0.3255,
+            "source": 0.6431
+          },
+          "p90": {
+            "render": 0.9961,
+            "source": 0.9961
+          },
+          "meanLuma": {
+            "render": 0.5122,
+            "source": 0.6082
+          },
+          "brightShare": {
+            "render": 0.3589,
+            "source": 0.4324
+          },
+          "nearWhiteShare": {
+            "render": 0.3293,
+            "source": 0.3916
+          },
+          "meanSaturation": {
+            "render": 0.4048,
+            "source": 0.3162
+          },
+          "meanBlueMinusRed": {
+            "render": 0.1239,
+            "source": 0.0668
+          },
+          "strongEdgeShare": {
+            "render": 0.0731,
+            "source": 0.0762
+          }
+        }
+      },
+      {
+        "label": "Preserved blue and lilac jacket",
+        "metrics": {
+          "p50": {
+            "render": 0.3059,
+            "source": 0.3961
+          },
+          "p90": {
+            "render": 0.898,
+            "source": 0.9373
+          },
+          "meanLuma": {
+            "render": 0.3912,
+            "source": 0.4322
+          },
+          "brightShare": {
+            "render": 0.152,
+            "source": 0.144
+          },
+          "nearWhiteShare": {
+            "render": 0.0874,
+            "source": 0.0846
+          },
+          "meanSaturation": {
+            "render": 0.6578,
+            "source": 0.5759
+          },
+          "meanBlueMinusRed": {
+            "render": 0.1226,
+            "source": 0.1547
+          },
+          "strongEdgeShare": {
+            "render": 0.0422,
+            "source": 0.0341
+          }
+        }
+      }
+    ],
+    "action-collar-jacket-light-collar.png": [
+      {
+        "label": "Left-trim chain and forearm",
+        "metrics": {
+          "p50": {
+            "render": 0.9686,
+            "source": 0.8078
+          },
+          "p90": {
+            "render": 0.9961,
+            "source": 0.9961
+          },
+          "meanLuma": {
+            "render": 0.773,
+            "source": 0.7036
+          },
+          "brightShare": {
+            "render": 0.6523,
+            "source": 0.5241
+          },
+          "nearWhiteShare": {
+            "render": 0.5204,
+            "source": 0.38
+          },
+          "meanSaturation": {
+            "render": 0.1521,
+            "source": 0.2076
+          },
+          "meanBlueMinusRed": {
+            "render": -0.0274,
+            "source": -0.0064
+          },
+          "strongEdgeShare": {
+            "render": 0.1076,
+            "source": 0.1077
+          }
+        }
+      },
+      {
+        "label": "Chain return above the skirt",
+        "metrics": {
+          "p50": {
+            "render": 0.4118,
+            "source": 0.6431
+          },
+          "p90": {
+            "render": 0.9961,
+            "source": 0.9961
+          },
+          "meanLuma": {
+            "render": 0.5824,
+            "source": 0.6082
+          },
+          "brightShare": {
+            "render": 0.4329,
+            "source": 0.4324
+          },
+          "nearWhiteShare": {
+            "render": 0.4128,
+            "source": 0.3916
+          },
+          "meanSaturation": {
+            "render": 0.3833,
+            "source": 0.3162
+          },
+          "meanBlueMinusRed": {
+            "render": 0.1519,
+            "source": 0.0668
+          },
+          "strongEdgeShare": {
+            "render": 0.0576,
+            "source": 0.0762
+          }
+        }
+      },
+      {
+        "label": "Preserved blue and lilac jacket",
+        "metrics": {
+          "p50": {
+            "render": 0.3529,
+            "source": 0.3961
+          },
+          "p90": {
+            "render": 0.9333,
+            "source": 0.9373
+          },
+          "meanLuma": {
+            "render": 0.4202,
+            "source": 0.4322
+          },
+          "brightShare": {
+            "render": 0.1553,
+            "source": 0.144
+          },
+          "nearWhiteShare": {
+            "render": 0.0968,
+            "source": 0.0846
+          },
+          "meanSaturation": {
+            "render": 0.6777,
+            "source": 0.5759
+          },
+          "meanBlueMinusRed": {
+            "render": 0.1829,
+            "source": 0.1547
+          },
+          "strongEdgeShare": {
+            "render": 0.038,
+            "source": 0.0341
+          }
+        }
+      }
+    ],
+    "action-archived-collar-chain-weight.png": [
+      {
+        "label": "Left-trim chain and forearm",
+        "metrics": {
+          "p50": {
+            "render": 0.949,
+            "source": 0.8078
+          },
+          "p90": {
+            "render": 0.9961,
+            "source": 0.9961
+          },
+          "meanLuma": {
+            "render": 0.7664,
+            "source": 0.7036
+          },
+          "brightShare": {
+            "render": 0.637,
+            "source": 0.5241
+          },
+          "nearWhiteShare": {
+            "render": 0.4987,
+            "source": 0.38
+          },
+          "meanSaturation": {
+            "render": 0.1548,
+            "source": 0.2076
+          },
+          "meanBlueMinusRed": {
+            "render": -0.0251,
+            "source": -0.0064
+          },
+          "strongEdgeShare": {
+            "render": 0.1079,
+            "source": 0.1077
+          }
+        }
+      },
+      {
+        "label": "Chain return above the skirt",
+        "metrics": {
+          "p50": {
+            "render": 0.4157,
+            "source": 0.6431
+          },
+          "p90": {
+            "render": 0.9961,
+            "source": 0.9961
+          },
+          "meanLuma": {
+            "render": 0.5839,
+            "source": 0.6082
+          },
+          "brightShare": {
+            "render": 0.4272,
+            "source": 0.4324
+          },
+          "nearWhiteShare": {
+            "render": 0.4043,
+            "source": 0.3916
+          },
+          "meanSaturation": {
+            "render": 0.3775,
+            "source": 0.3162
+          },
+          "meanBlueMinusRed": {
+            "render": 0.1522,
+            "source": 0.0668
+          },
+          "strongEdgeShare": {
+            "render": 0.0583,
+            "source": 0.0762
+          }
+        }
+      },
+      {
+        "label": "Preserved blue and lilac jacket",
+        "metrics": {
+          "p50": {
+            "render": 0.3608,
+            "source": 0.3961
+          },
+          "p90": {
+            "render": 0.9333,
+            "source": 0.9373
+          },
+          "meanLuma": {
+            "render": 0.4268,
+            "source": 0.4322
+          },
+          "brightShare": {
+            "render": 0.1549,
+            "source": 0.144
+          },
+          "nearWhiteShare": {
+            "render": 0.0974,
+            "source": 0.0846
+          },
+          "meanSaturation": {
+            "render": 0.6753,
+            "source": 0.5759
+          },
+          "meanBlueMinusRed": {
+            "render": 0.1887,
+            "source": 0.1547
+          },
+          "strongEdgeShare": {
+            "render": 0.0389,
+            "source": 0.0341
+          }
+        }
+      }
+    ]
+  },
+  "editRegions": [
+    [
+      0,
+      0.342,
+      0.282,
+      0.613
+    ],
+    [
+      0.18,
+      0.634,
+      0.468,
+      0.113
+    ]
+  ],
+  "drift": {
+    "sample": {
+      "width": 370,
+      "height": 640,
+      "channelThreshold": 24
+    },
+    "edit": {
+      "pixels": 51360,
+      "meanChannelDelta": 0.0531,
+      "changedShare": 0.1386
+    },
+    "protected": {
+      "pixels": 185440,
+      "meanChannelDelta": 0.0108,
+      "changedShare": 0.01
+    }
+  }
+}

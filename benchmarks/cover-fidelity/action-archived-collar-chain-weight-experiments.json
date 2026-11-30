@@ -1,0 +1,22 @@
+{
+  "method": "Strengthen the two thinner chain runs on the earlier collar repaint. Compare the edit, its input and the selected cover.",
+  "origin": "generated-retouch",
+  "reference": "ref-08",
+  "anchor": "action-matched-material-details-with-board.png",
+  "target": "action-collar-jacket-light-collar.png",
+  "candidate": "action-archived-collar-chain-weight.png",
+  "sampling": "regions/action-archived-collar-chain-weight.json",
+  "reviewRegions": "regions/action-archived-collar-chain-weight.json",
+  "draft": "drafts/action-archived-collar-chain-weight.json",
+  "targetSha256": "9498f0ebee48a203242980f999b29fe69a7089395228881254d8b02e16a91326",
+  "board": {
+    "file": "action-archived-collar-chain-weight-board.png",
+    "recipe": "boards/action-archived-collar-chain-weight.json",
+    "sha256": "431ffe48a259050cd25ca0fe437db9dea0a36f85d0306d7ab49362b38b3272c2"
+  },
+  "attachments": [
+    "action-collar-jacket-light-collar.png",
+    "action-archived-collar-chain-weight-board.png"
+  ],
+  "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nStrengthen the existing chain framing at the left edge of the original Action manga cover.\n\nChange only these elements:\n- Replace the very small links on the existing chain that drops along the left trim below the extended hand with a few moderately larger pale silver-blue ovals. Keep them close to the left edge. Turn one clearly visible link behind the forearm where the chain first passes it, and let another partially cut off at the trim. On the thin curved return above the skirt and just beneath the credits, use several slightly larger tilted links with open centers and a short dark edge at each overlap. Connect all links along their established directions. Preserve a clear white gap around the credits. Keep the exact foreground boot and kick, face, eyes, hair, torso, gold collar, translucent lilac and cyan jacket folds, background links behind the head, masthead and all lettering.\n\nPreserve these elements:\n- Return the original exact 477:824 full-bleed page. Change only those two existing chain sections. Preserve every lettering position, issue 1 badge and imprint, face, costume, all limbs and tips and existing light.\n\nImage inputs in attachment order:\nImage 1 (target): Edit this full original generated artwork in place. Retain its character identities, print design, and everything outside the named change.\nImage 2 (finish): These two crops show the medium-size turns in a pale blue-silver chain and the clear separation between each link. Match the proportion and paint. Route the existing left and waist chain in Image 1 so it remains part of that illustration and preserves the print.\n\nKeep the image free of chain covering any letter, uniform grid of links, oversize links that fill white paper, rough steel texture, new marks or border."
+}

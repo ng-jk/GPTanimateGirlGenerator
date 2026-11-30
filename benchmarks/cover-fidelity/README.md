@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.8/100** for style, with a range of **77–86/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. The latest Reaching Cartographer replacement beat the outgoing cover in all three matched style reviews and scored 90–94 for finish. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **81.9/100** for style, with a range of **77–86/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 95–98. The latest Tide replacement beat the outgoing cover in all three matched style reviews and scored 92–93 for finish. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -1286,6 +1286,16 @@ GPT Image widened the slate-teal reflection and added a lilac turn to the jacket
 The new crease scored 84, 80 and 73 for style, against 85, 80 and 74 for the selected cover. It held the source aspect ratio within 0.07% and changed 1.19% of sampled pixels outside the knee window. The earlier lower-geometry render scored 81, 86 and 78 with finish scores of 92, 94 and 90. Two reviewers preferred its angled leg shape and more visible red-edged cuff, and identified repetitive grain and darker blue than in the source. The new local edit retained the broad horizontal foreground. [Prompt and crop recipe](tide-knee-angled-fold-under-binding-experiments.json) · [Blind comparisons](tide-knee-angled-fold-under-binding-paired.json) · [Measurements](tide-knee-angled-fold-under-binding-measurements.json)
 
 The ten-cover shortlist averages 81.8 for recorded style, with zero at 100. The ledger holds 856 renders and 1,794 blind rechecks. [Current selection](reviews.json)
+
+## Strengthening the chain on an earlier Action cover
+
+GPT Image enlarged the links at the left trim and along the return above the skirt on the earlier collar repaint. The edit scored 87, 86 and 86 for style and 94 for illustration finish in all three reviews. Its starting cover scored 86, 83 and 85 for style. The selected cover scored 80, 87 and 81, keeping its place after the split result. Reviewers saw stronger chain framing and clearer credit space. They still found the palm lines or skirt paint farther from the printed reference. The edit held the aspect ratio within 0.07% and changed 1.00% of sampled pixels outside the planned windows. [Prompt and crop recipe](action-archived-collar-chain-weight-experiments.json) · [Blind comparisons](action-archived-collar-chain-weight-paired.json) · [Measurements](action-archived-collar-chain-weight-measurements.json)
+
+## Repainting the raised knee on an earlier Tide cover
+
+The edit kept the older render's angled knee and blue cuff and repainted the knee in cooler, lighter tones. It scored 84, 85 and 84 for style against 81, 84 and 78 for the selected cover and 82, 83 and 83 for its starting image. Illustration finish was 92, 93 and 93 and cover type was 98, 98 and 99. Reviewers preferred the knee silhouette and muted light. They noted the remaining broad smooth gradient and asked for smaller distinct reflection shapes. [Prompt and crop recipe](tide-archived-angled-knee-paint-experiments.json) · [Blind comparisons](tide-archived-angled-knee-paint-paired.json)
+
+In the piping and pale-blue turn crop, mean luminance rose from 0.428 to 0.526, against 0.529 in the reference. The render held the reference ratio within 0.07% and changed 2.60% of sampled pixels outside the planned window. It enters the shortlist at its lowest style score of 84, raising the ten-cover average from 81.8 to 81.9. Zero covers reach 100. The ledger holds 858 renders and 1,810 blind rechecks. [Measurements](tide-archived-angled-knee-paint-measurements.json) · [Updated selection](reviews.json)
 
 ## Run the benchmark
 

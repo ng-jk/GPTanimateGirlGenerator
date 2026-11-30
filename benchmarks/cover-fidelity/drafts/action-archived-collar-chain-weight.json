@@ -1,0 +1,45 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Strengthen the existing chain framing at the left edge of the original Action manga cover.",
+  "focal": "The open palm and jacket sweep retain the lead, with pale steel links below and behind the extended arm.",
+  "decisions": {
+    "moment": "The existing adult character looks upward as one open palm reaches through the left edge.",
+    "values": "Pale blue-silver facing light and sparse dark contact marks on the existing chain.",
+    "light": "Cool gray-blue reflections wrap around each link in a broad band.",
+    "space": "Keep a narrow left-trim drop, a curved return above the skirt, and open paper around the credits.",
+    "color": "Pale pink and cool rose for skin, teal and dusty lilac on indigo cloth, and a low-saturation green-blue reflection in silver.",
+    "material": "Irregular oval links alternate broad and narrow profiles and meet at tapered dark contact marks.",
+    "finish": "Retain the original drawing, broad color masses and clear printed lettering."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/action-collar-jacket-light-collar.png",
+      "use": "Edit this full original generated artwork in place. Retain its character identities, print design, and everything outside the named change."
+    },
+    {
+      "id": "detail",
+      "role": "finish",
+      "file": "../reference-inputs/action-archived-collar-chain-weight-board.png",
+      "use": "These two crops show the medium-size turns in a pale blue-silver chain and the clear separation between each link. Match the proportion and paint. Route the existing left and waist chain in Image 1 so it remains part of that illustration and preserves the print."
+    }
+  ],
+  "change": [
+    "Replace the very small links on the existing chain that drops along the left trim below the extended hand with a few moderately larger pale silver-blue ovals. Keep them close to the left edge. Turn one clearly visible link behind the forearm where the chain first passes it, and let another partially cut off at the trim. On the thin curved return above the skirt and just beneath the credits, use several slightly larger tilted links with open centers and a short dark edge at each overlap. Connect all links along their established directions. Preserve a clear white gap around the credits. Keep the exact foreground boot and kick, face, eyes, hair, torso, gold collar, translucent lilac and cyan jacket folds, background links behind the head, masthead and all lettering."
+  ],
+  "preserve": [
+    "Return the original exact 477:824 full-bleed page. Change only those two existing chain sections. Preserve every lettering position, issue 1 badge and imprint, face, costume, all limbs and tips and existing light."
+  ],
+  "exclude": [
+    "chain covering any letter",
+    "uniform grid of links",
+    "oversize links that fill white paper",
+    "rough steel texture",
+    "new marks or border"
+  ]
+}
