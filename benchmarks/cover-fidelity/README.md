@@ -1393,6 +1393,10 @@ Two navy cloth edits started from the eye-only version. Short angular blue-gray 
 
 Across nine reviewers, the eye-only version won eight matched style comparisons and scored 80–84 for style. The later finish scores went as low as 88, so the benchmark retains the current selection. The ten-cover mean is 82.8, with zero at 100. The ledger holds 888 renders and 1,999 blind rechecks. [Drafts, matched reviews and measurements](warden-eye-ink-and-navy-cloth-study.json)
 
+## Locating Profile Runner’s cuff-side cloth with an outline
+
+Both edits used the same muted teal cloth directions and source crop. One added a transparent polygon outline as an extra reference in Codex. The outline edit scored 83, 85 and 82 for style versus 79, 83 and 77 without it. The selected cover scored 84, 86 and 81 in those same reviews and stays in the shortlist. Reviewers found the outline edit’s cloth plane easier to read, with a broad highlight that still reads too bright or glossy. The outline edit changed 8.03% of protected-area samples above the color-change threshold, compared with 2.07% for the unguided edit. The batch now has 890 renders and 2,006 blind rechecks. The shortlist mean remains 82.8, with zero at 100. [Draft](drafts/profile-muted-hip-markup.json) · [Exact prompts, matched reviews, and measurements](profile-muted-hip-markup-study.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

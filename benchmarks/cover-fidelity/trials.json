@@ -40884,6 +40884,100 @@
       "nextCorrection": "Add a restrained blue-gray turning plane beside the red trim.",
       "origin": "generated-retouch",
       "variant": "Steel Warden broad blue-gray turning cloth midtone over cleaned eye ink"
+    },
+    {
+      "candidate": "profile-muted-hip-markup-control.png",
+      "sha256": "08aae55ddbfb76ade4f4d4e9157d91602d1a71e0e77aff431df195098fd4f650",
+      "references": [
+        "ref-15"
+      ],
+      "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+      "reviewer": "independent blind visual reviewer, Profile Runner muted hip a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 19,
+          "evidence": "White field, oversize masthead, left badge and lower-right anchors align."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "Dark blue, pink and ice accents align. Warmer peach skin and cool taupe hair shift the balance."
+        },
+        "drawing": {
+          "score": 14,
+          "evidence": "Detailed eyes and hands with thinner contours. The hip crease is hard to read."
+        },
+        "material": {
+          "score": 12,
+          "evidence": "Rounded skin, glove and hair modeling. The hip fades through a gradient where the source has polygonal light."
+        },
+        "typography": {
+          "score": 19,
+          "evidence": "Stacked Japanese title and credits, serif background and imprint align, with tighter credit spacing."
+        }
+      },
+      "quality": {
+        "score": 88,
+        "evidence": "Blind visual review of full-cover illustration finish."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual recognition as a printed manga volume."
+      },
+      "nextCorrection": "Draw the long tapered hip crease and group two to three discrete blue shapes around it.",
+      "origin": "generated-retouch",
+      "variant": "Profile Runner muted blue-green cloth with the finish crop"
+    },
+    {
+      "candidate": "profile-muted-hip-markup-overlay.png",
+      "sha256": "67e28197a7ea6ef4b52f26f937350c48481238f956812b38cb0d2d6b267d30ec",
+      "references": [
+        "ref-15"
+      ],
+      "referenceSha256": "33800606079094495ddb86e11d70abeb0908690b49aa2e56df61e619710a1844",
+      "reviewer": "independent blind visual reviewer, Profile Runner muted hip a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 19,
+          "evidence": "Portrait crop and white pockets for the badge and imprint carry through."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Dark teal and bright pink align. The cuff accent restores contrast but pools into a rounded patch."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "There is a visible taper to the hip line. Face and glove contours are finer and more uniform."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The cuff and hip separate more clearly. Broad sheen and glossy hair and glove soften the look."
+        },
+        "typography": {
+          "score": 19,
+          "evidence": "Black serif type, red title accent, Japanese credits and spaced imprint keep the reference hierarchy."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual review of full-cover illustration finish."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual recognition as a printed manga volume."
+      },
+      "nextCorrection": "Break the cuff highlight into an angular light plane and a smaller adjacent shadow.",
+      "origin": "generated-retouch",
+      "variant": "Profile Runner muted blue-green cloth with the same crop and transparent outline"
     }
   ],
   "crossChecks": [
@@ -65085,6 +65179,83 @@
         "type": 92
       },
       "note": "Add a narrow cool midtone and short crease near the red trim."
+    },
+    {
+      "candidate": "profile-fold-pass-combined.png",
+      "reference": "ref-15",
+      "group": "profile-muted-hip-markup-a",
+      "scores": {
+        "style": 84,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Carry crisp angular cloth planes into the hip and sleeve with fewer soft transitions."
+    },
+    {
+      "candidate": "profile-muted-hip-markup-control.png",
+      "reference": "ref-15",
+      "group": "profile-muted-hip-markup-b",
+      "scores": {
+        "style": 83,
+        "quality": 91,
+        "type": 98
+      },
+      "note": "Add a tapered hip seam and a shallow angular value break in the lit cloth."
+    },
+    {
+      "candidate": "profile-muted-hip-markup-overlay.png",
+      "reference": "ref-15",
+      "group": "profile-muted-hip-markup-b",
+      "scores": {
+        "style": 85,
+        "quality": 93,
+        "type": 98
+      },
+      "note": "Compress and desaturate the cuff highlight into a smaller angular plane with a dimmer lower fold."
+    },
+    {
+      "candidate": "profile-fold-pass-combined.png",
+      "reference": "ref-15",
+      "group": "profile-muted-hip-markup-b",
+      "scores": {
+        "style": 86,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Square off and raise the small hooked highlight and shorten the streak below the seam."
+    },
+    {
+      "candidate": "profile-muted-hip-markup-control.png",
+      "reference": "ref-15",
+      "group": "profile-muted-hip-markup-c",
+      "scores": {
+        "style": 77,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Restore the long tapered hip crease and paint two adjacent blue planes beneath and behind the cuff."
+    },
+    {
+      "candidate": "profile-muted-hip-markup-overlay.png",
+      "reference": "ref-15",
+      "group": "profile-muted-hip-markup-c",
+      "scores": {
+        "style": 82,
+        "quality": 94,
+        "type": 97
+      },
+      "note": "Keep the larger plane, make its upper edge angular and mute the cyan."
+    },
+    {
+      "candidate": "profile-fold-pass-combined.png",
+      "reference": "ref-15",
+      "group": "profile-muted-hip-markup-c",
+      "scores": {
+        "style": 81,
+        "quality": 93,
+        "type": 97
+      },
+      "note": "Broaden the cuff accent diagonally across the outer hip as an angular mid-blue plane."
     }
   ]
 }
