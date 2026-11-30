@@ -1,0 +1,380 @@
+{
+  "anchor": "duet-masthead-bleed-words.png",
+  "references": [
+    "ref-18"
+  ],
+  "reviewers": [
+    "independent blind visual reviewer, face ink a",
+    "independent blind visual reviewer, face ink b"
+  ],
+  "comparisons": [
+    {
+      "candidate": "duet-face-ink-with-ink-board.png",
+      "reviewed": 2,
+      "wins": 2,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 81,
+        "median": 81.5,
+        "maximum": 82
+      },
+      "pairedStyleDifference": {
+        "minimum": 16,
+        "median": 16,
+        "maximum": 16
+      },
+      "quality": {
+        "minimum": 91,
+        "median": 91.5,
+        "maximum": 92
+      },
+      "type": {
+        "minimum": 96,
+        "median": 96.5,
+        "maximum": 97
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, face ink a",
+          "anchorStyle": 66,
+          "style": 82,
+          "quality": 91,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, face ink b",
+          "anchorStyle": 65,
+          "style": 81,
+          "quality": 92,
+          "type": 97
+        }
+      ]
+    },
+    {
+      "candidate": "duet-face-ink-words.png",
+      "reviewed": 2,
+      "wins": 2,
+      "ties": 0,
+      "losses": 0,
+      "style": {
+        "minimum": 78,
+        "median": 78,
+        "maximum": 78
+      },
+      "pairedStyleDifference": {
+        "minimum": 12,
+        "median": 12.5,
+        "maximum": 13
+      },
+      "quality": {
+        "minimum": 90,
+        "median": 90,
+        "maximum": 90
+      },
+      "type": {
+        "minimum": 96,
+        "median": 96,
+        "maximum": 96
+      },
+      "evidence": [
+        {
+          "reviewer": "independent blind visual reviewer, face ink a",
+          "anchorStyle": 66,
+          "style": 78,
+          "quality": 90,
+          "type": 96
+        },
+        {
+          "reviewer": "independent blind visual reviewer, face ink b",
+          "anchorStyle": 65,
+          "style": 78,
+          "quality": 90,
+          "type": 96
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "face-ink-a": [
+      {
+        "candidate": "duet-masthead-bleed-words.png",
+        "sha256": "f339be66a825f9ecc0fab3a0e6492d7508776f6cdf9f469e3248d3d2388c1b32",
+        "origin": "generated-retouch",
+        "variant": "masthead bleed, words",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, face ink a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 14,
+            "evidence": "The foreground knee is cropped at the left and bottom, losing the source’s readable leg silhouette and white strip beneath it."
+          },
+          "values": {
+            "score": 12,
+            "evidence": "The face and thigh run warmer and brighter, with peach highlights where the source uses pale pink and mauve."
+          },
+          "drawing": {
+            "score": 12,
+            "evidence": "The reclining figure’s foreshortened nose, narrow eyes, and sharply highlighted lips give the face a more modeled look than the source’s broad eyes and simple mouth line."
+          },
+          "material": {
+            "score": 11,
+            "evidence": "The chair and knuckles are covered in narrow white glints where the source uses broader gold reflections and clearly separated pink shadow shapes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized black serif title and round volume badge read immediately, while the badge sits higher and the publisher mark is finer than in the source."
+          }
+        },
+        "quality": {
+          "score": 84,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 94,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Reduce the small specular streaks on the hand and chair, and paint the reflections in broader gold, cream, and mauve shapes."
+      },
+      {
+        "candidate": "duet-face-ink-with-ink-board.png",
+        "sha256": "fba1d1fc1d435e58119fc102175004134d6d71a1f91944a46d017da1b58fd86d",
+        "origin": "generated-retouch",
+        "variant": "Duet facial ink, with-ink-board",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, face ink a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The restored knee silhouette and white band below the seat recover the source’s lower-page rhythm, though a larger white wedge opens beside the chair."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The cool navy hair and mauve jaw shadow approach the source palette, while the cheek and thigh retain stronger coral saturation."
+          },
+          "drawing": {
+            "score": 17,
+            "evidence": "The amber eye, dark upper lash, and single curved mouth line come close to the source’s face treatment, though the cheek contour and chin taper more sharply."
+          },
+          "material": {
+            "score": 15,
+            "evidence": "The fingers have dark contours and distinct pink shadow blocks, but the thighs are softly blended and the book hardware carries more fine reflective detail than the source."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The black title, small black-and-red Japanese line, and circular badge recover the source’s hierarchy, though the credit block is finer and lower."
+          }
+        },
+        "quality": {
+          "score": 91,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Use fewer, firmer shadow shapes on the large thigh and uniform folds so they read with the same ink-and-paint separation as the source."
+      },
+      {
+        "candidate": "duet-face-ink-words.png",
+        "sha256": "53f96837437b65d98da63f9899b30fc234b24d3401d785cb4e20aace03034c98",
+        "origin": "generated-retouch",
+        "variant": "Duet facial ink, words",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, face ink a",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The standing figure overlaps the masthead and the full knee silhouette ends above a white base, though the chair cuts a broader diagonal white opening on the right."
+          },
+          "values": {
+            "score": 15,
+            "evidence": "The deep navy, gold, and red relationships are close, while warm cheek blush and glowing skin highlights make the lighting more saturated."
+          },
+          "drawing": {
+            "score": 15,
+            "evidence": "The fine eyelid, tight eye opening, and glossy lower lip push the reclining face away from the source’s larger, more clearly inked amber eye and restrained mouth."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The hand has a dark outline, but its bright tendon highlights and the softly graduated thigh give the skin more sheen than the source’s broad painted planes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The title’s scale and black mass are close, while the small bottom imprint and lower-right credits carry less weight than their counterparts in the source."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Knock back the sheen on the hand and thigh and use broad, more sharply bounded pink and mauve shadow planes."
+      }
+    ],
+    "face-ink-b": [
+      {
+        "candidate": "duet-masthead-bleed-words.png",
+        "sha256": "f339be66a825f9ecc0fab3a0e6492d7508776f6cdf9f469e3248d3d2388c1b32",
+        "origin": "generated-retouch",
+        "variant": "masthead bleed, words",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, face ink b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 14,
+            "evidence": "The leaning and reclining figures reproduce the source’s diagonal hierarchy, but the foreground thigh runs off the bottom and fills the white area beneath the seat."
+          },
+          "values": {
+            "score": 12,
+            "evidence": "The source uses pale pink skin with deep rose shadow planes. A has warmer peach midtones and sharp white reflections across the faces and fingers."
+          },
+          "drawing": {
+            "score": 11,
+            "evidence": "The leaning figure’s nearly closed eye and the reclining figure’s parted lips lose the source’s clearly drawn irises and thin, closed mouth contours."
+          },
+          "material": {
+            "score": 11,
+            "evidence": "The upholstery and knuckles carry narrow, bright specular streaks where the source uses broader gold bands and flatter blocks of finger shadow."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The oversized black serif title behind the figures, red Japanese accent, circular number badge, and lower-right credits preserve the source’s print hierarchy."
+          }
+        },
+        "quality": {
+          "score": 84,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 95,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "On both faces and the hanging hand, replace the narrow white highlights with broad pale-pink planes bounded by firmer rose shadows."
+      },
+      {
+        "candidate": "duet-face-ink-words.png",
+        "sha256": "53f96837437b65d98da63f9899b30fc234b24d3401d785cb4e20aace03034c98",
+        "origin": "generated-retouch",
+        "variant": "Duet facial ink, words",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, face ink b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The bent leg and blue seat resolve above a white strip, restoring the source’s lower silhouette and balance of white space."
+          },
+          "values": {
+            "score": 16,
+            "evidence": "The navy, red, and ocher balance is close, but the foreground thigh stays in a moderate peach range where the source moves from near-white pink to deep rose."
+          },
+          "drawing": {
+            "score": 14,
+            "evidence": "The leaning figure gains a visible iris and a more defined eye contour, while the reclining figure retains a rounded jaw and parted, glossy lips."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The gold armrest uses broader light bands, while the smoothly blended thigh lacks the source’s angular shadow boundary where the skirt crosses the skin."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The large title, overlaid silhouette, and volume badge read like the source masthead, while the lower credits sit farther inward from the trim edge."
+          }
+        },
+        "quality": {
+          "score": 90,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 96,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Break the thigh shading into a broad near-white plane and a deeper, angular rose shadow, especially along the skirt edge."
+      },
+      {
+        "candidate": "duet-face-ink-with-ink-board.png",
+        "sha256": "fba1d1fc1d435e58119fc102175004134d6d71a1f91944a46d017da1b58fd86d",
+        "origin": "generated-retouch",
+        "variant": "Duet facial ink, with-ink-board",
+        "references": [
+          "ref-18"
+        ],
+        "reviewer": "independent blind visual reviewer, face ink b",
+        "method": "independent-visual",
+        "scales": {
+          "thumbnail": true,
+          "detail": true
+        },
+        "axes": {
+          "layout": {
+            "score": 17,
+            "evidence": "The white gap between the heads and the narrow white strip under the seat echo the source, although the leaning figure’s head sits lower in the title."
+          },
+          "values": {
+            "score": 17,
+            "evidence": "The pink face planes, cool blue hair, and warm gold seat approach the source palette, though the thigh still has a softer contrast range."
+          },
+          "drawing": {
+            "score": 16,
+            "evidence": "The leaning figure’s red spectacle bridge and the reclining figure’s closed, dark mouth line bring the faces closer to the source’s ink treatment."
+          },
+          "material": {
+            "score": 14,
+            "evidence": "The chair has the source’s broad gold and pink reflections, but the nails and finger tendons remain smoothly modeled against the source’s flat, sharply divided paint shapes."
+          },
+          "typography": {
+            "score": 17,
+            "evidence": "The cropped serif masthead and two-color Japanese line closely follow the source’s typography, with smaller, more inset lower-right credits."
+          }
+        },
+        "quality": {
+          "score": 92,
+          "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        },
+        "type": {
+          "score": 97,
+          "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        },
+        "nextCorrection": "Paint the hanging hand with flatter, sharper pink and mauve shadow shapes across the finger joints, and reduce the gloss on the nails."
+      }
+    ]
+  }
+}

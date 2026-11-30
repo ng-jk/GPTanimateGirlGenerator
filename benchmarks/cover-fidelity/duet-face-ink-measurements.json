@@ -1,0 +1,491 @@
+{
+  "reference": "ref-18",
+  "sourceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+  "anchor": "duet-masthead-bleed-words.png",
+  "anchorSha256": "f339be66a825f9ecc0fab3a0e6492d7508776f6cdf9f469e3248d3d2388c1b32",
+  "anchorFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1648
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.0607,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "target": "duet-knee-layer-placement.png",
+  "targetSha256": "f11b69a24a630d088276c80ba3bbdfcd047a2a738f8ba0ff356d9ef87383045f",
+  "sampling": "regions/duet-face-ink.json",
+  "anchorPaint": [
+    {
+      "label": "Upper face and profile ink",
+      "metrics": {
+        "p50": {
+          "render": 0.3059,
+          "source": 0.3882
+        },
+        "p90": {
+          "render": 0.9686,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.4076,
+          "source": 0.471
+        },
+        "brightShare": {
+          "render": 0.2445,
+          "source": 0.2864
+        },
+        "nearWhiteShare": {
+          "render": 0.1052,
+          "source": 0.1479
+        },
+        "meanSaturation": {
+          "render": 0.3673,
+          "source": 0.2856
+        },
+        "meanBlueMinusRed": {
+          "render": -0.0652,
+          "source": 0.0377
+        },
+        "strongEdgeShare": {
+          "render": 0.0405,
+          "source": 0.0331
+        },
+        "quietEdgeShare": {
+          "render": 0.7967,
+          "source": 0.8146
+        }
+      }
+    },
+    {
+      "label": "Lower face, eye, mouth and jaw",
+      "metrics": {
+        "p50": {
+          "render": 0.5804,
+          "source": 0.6039
+        },
+        "p90": {
+          "render": 0.9843,
+          "source": 0.9412
+        },
+        "meanLuma": {
+          "render": 0.5499,
+          "source": 0.5908
+        },
+        "brightShare": {
+          "render": 0.3857,
+          "source": 0.3679
+        },
+        "nearWhiteShare": {
+          "render": 0.1133,
+          "source": 0.0725
+        },
+        "meanSaturation": {
+          "render": 0.3644,
+          "source": 0.3099
+        },
+        "meanBlueMinusRed": {
+          "render": -0.086,
+          "source": -0.0611
+        },
+        "strongEdgeShare": {
+          "render": 0.0473,
+          "source": 0.0534
+        },
+        "quietEdgeShare": {
+          "render": 0.7664,
+          "source": 0.7426
+        }
+      }
+    }
+  ],
+  "targetPaint": [
+    {
+      "label": "Upper face and profile ink",
+      "metrics": {
+        "p50": {
+          "render": 0.3176,
+          "source": 0.3882
+        },
+        "p90": {
+          "render": 0.9725,
+          "source": 1
+        },
+        "meanLuma": {
+          "render": 0.4125,
+          "source": 0.471
+        },
+        "brightShare": {
+          "render": 0.2404,
+          "source": 0.2864
+        },
+        "nearWhiteShare": {
+          "render": 0.109,
+          "source": 0.1479
+        },
+        "meanSaturation": {
+          "render": 0.3387,
+          "source": 0.2856
+        },
+        "meanBlueMinusRed": {
+          "render": -0.0641,
+          "source": 0.0377
+        },
+        "strongEdgeShare": {
+          "render": 0.0392,
+          "source": 0.0331
+        },
+        "quietEdgeShare": {
+          "render": 0.7956,
+          "source": 0.8146
+        }
+      }
+    },
+    {
+      "label": "Lower face, eye, mouth and jaw",
+      "metrics": {
+        "p50": {
+          "render": 0.5804,
+          "source": 0.6039
+        },
+        "p90": {
+          "render": 0.9725,
+          "source": 0.9412
+        },
+        "meanLuma": {
+          "render": 0.5492,
+          "source": 0.5908
+        },
+        "brightShare": {
+          "render": 0.3809,
+          "source": 0.3679
+        },
+        "nearWhiteShare": {
+          "render": 0.1068,
+          "source": 0.0725
+        },
+        "meanSaturation": {
+          "render": 0.3812,
+          "source": 0.3099
+        },
+        "meanBlueMinusRed": {
+          "render": -0.0863,
+          "source": -0.0611
+        },
+        "strongEdgeShare": {
+          "render": 0.0501,
+          "source": 0.0534
+        },
+        "quietEdgeShare": {
+          "render": 0.7593,
+          "source": 0.7426
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "duet-face-ink-words.png",
+      "condition": "words",
+      "sha256": "53f96837437b65d98da63f9899b30fc234b24d3401d785cb4e20aace03034c98",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Upper face and profile ink",
+          "metrics": {
+            "p50": {
+              "render": 0.2863,
+              "source": 0.3882
+            },
+            "p90": {
+              "render": 0.9333,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.4004,
+              "source": 0.471
+            },
+            "brightShare": {
+              "render": 0.2255,
+              "source": 0.2864
+            },
+            "nearWhiteShare": {
+              "render": 0.097,
+              "source": 0.1479
+            },
+            "meanSaturation": {
+              "render": 0.3396,
+              "source": 0.2856
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0626,
+              "source": 0.0377
+            },
+            "strongEdgeShare": {
+              "render": 0.0385,
+              "source": 0.0331
+            },
+            "quietEdgeShare": {
+              "render": 0.8007,
+              "source": 0.8146
+            }
+          }
+        },
+        {
+          "label": "Lower face, eye, mouth and jaw",
+          "metrics": {
+            "p50": {
+              "render": 0.5843,
+              "source": 0.6039
+            },
+            "p90": {
+              "render": 0.9686,
+              "source": 0.9412
+            },
+            "meanLuma": {
+              "render": 0.54,
+              "source": 0.5908
+            },
+            "brightShare": {
+              "render": 0.3744,
+              "source": 0.3679
+            },
+            "nearWhiteShare": {
+              "render": 0.1041,
+              "source": 0.0725
+            },
+            "meanSaturation": {
+              "render": 0.3754,
+              "source": 0.3099
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0846,
+              "source": -0.0611
+            },
+            "strongEdgeShare": {
+              "render": 0.0528,
+              "source": 0.0534
+            },
+            "quietEdgeShare": {
+              "render": 0.7551,
+              "source": 0.7426
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.457,
+          0.137,
+          0.235,
+          0.127
+        ],
+        [
+          0.615,
+          0.274,
+          0.353,
+          0.192
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 23584,
+          "meanChannelDelta": 0.0598,
+          "changedShare": 0.2951
+        },
+        "protected": {
+          "pixels": 213216,
+          "meanChannelDelta": 0.03,
+          "changedShare": 0.1172
+        }
+      }
+    },
+    {
+      "candidate": "duet-face-ink-with-ink-board.png",
+      "condition": "with-ink-board",
+      "sha256": "fba1d1fc1d435e58119fc102175004134d6d71a1f91944a46d017da1b58fd86d",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Upper face and profile ink",
+          "metrics": {
+            "p50": {
+              "render": 0.2902,
+              "source": 0.3882
+            },
+            "p90": {
+              "render": 0.9686,
+              "source": 1
+            },
+            "meanLuma": {
+              "render": 0.402,
+              "source": 0.471
+            },
+            "brightShare": {
+              "render": 0.2114,
+              "source": 0.2864
+            },
+            "nearWhiteShare": {
+              "render": 0.1058,
+              "source": 0.1479
+            },
+            "meanSaturation": {
+              "render": 0.3478,
+              "source": 0.2856
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0399,
+              "source": 0.0377
+            },
+            "strongEdgeShare": {
+              "render": 0.0385,
+              "source": 0.0331
+            },
+            "quietEdgeShare": {
+              "render": 0.7998,
+              "source": 0.8146
+            }
+          }
+        },
+        {
+          "label": "Lower face, eye, mouth and jaw",
+          "metrics": {
+            "p50": {
+              "render": 0.5843,
+              "source": 0.6039
+            },
+            "p90": {
+              "render": 0.9647,
+              "source": 0.9412
+            },
+            "meanLuma": {
+              "render": 0.5457,
+              "source": 0.5908
+            },
+            "brightShare": {
+              "render": 0.3777,
+              "source": 0.3679
+            },
+            "nearWhiteShare": {
+              "render": 0.1019,
+              "source": 0.0725
+            },
+            "meanSaturation": {
+              "render": 0.377,
+              "source": 0.3099
+            },
+            "meanBlueMinusRed": {
+              "render": -0.0681,
+              "source": -0.0611
+            },
+            "strongEdgeShare": {
+              "render": 0.0519,
+              "source": 0.0534
+            },
+            "quietEdgeShare": {
+              "render": 0.7682,
+              "source": 0.7426
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0.457,
+          0.137,
+          0.235,
+          0.127
+        ],
+        [
+          0.615,
+          0.274,
+          0.353,
+          0.192
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 23584,
+          "meanChannelDelta": 0.0515,
+          "changedShare": 0.242
+        },
+        "protected": {
+          "pixels": 213216,
+          "meanChannelDelta": 0.0186,
+          "changedShare": 0.0405
+        }
+      }
+    }
+  ]
+}

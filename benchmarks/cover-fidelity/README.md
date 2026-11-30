@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **81.7/100** for style, with a range of **77–87/100**. Illustration scores range from 90 to 94 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **82.1/100** for style, with a range of **79–87/100**. Illustration scores range from 90 to 95 and manga-cover type from 95 to 98. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -956,6 +956,12 @@ Both edits kept the 954 × 1648 canvas. The share of sampled pixels changed outs
 Two prompts revised the knee, dark hem, rear leg and low seat. The prompts shared the same target and wording. One added a transparent guide with four overlapping shapes. The guided edit scored 78 and 75 for style. The words-only edit scored 77 and 71. The shortlist cover scored 71 and 61 in the same groups. Both new covers received one 88 and one 89 for finish. Reviewers identified a clearer foreground silhouette and white below the seat on the guided cover, with remaining differences in skin light and fine glints around the faces. [Prompts and guide](duet-knee-layer-experiments.json) · [Blind comparisons](duet-knee-layer-paired.json)
 
 Near-white coverage in the sampled strip beneath the seat was 33.82% with the guide, 5.65% with words alone, and 100% in the source. Both edits kept the 954 × 1648 canvas. Outside the planned window, 1.53% of sampled pixels changed with the guide and 6.49% with words alone. The shortlist remained at 81.7 with zero of ten at 100. This brought the ledger to 752 covers and 1,334 blind rechecks. [Frame, paint and drift measurements](duet-knee-layer-measurements.json)
+
+## Simplifying Duet's facial ink and highlights
+
+Both revisions started from the guided foreground. They asked for a readable tapered upper eyelid, a short dark mouth line and broad pale skin planes. One request added two reference face crops. The words-only edit scored 78 for style in both blind reviews and 90 for finish both times. The edit with crops scored 82 and 81 for style, 91 and 92 for finish, and 96 and 97 for manga-cover recognition. The outgoing shortlist cover scored 66 and 65 for style in the same groups. [Prompts and crop recipe](duet-face-ink-experiments.json) · [Blind comparisons](duet-face-ink-paired.json)
+
+Reviewers saw clearer eyelid ink and a restrained mouth line in the crop-assisted edit. The model also opened the leaning figure's eye and painted a thin red spectacle bridge across the nose. Softer thigh and hand shading still differed from the reference. Outside the two planned windows, 4.05% of sampled pixels changed with the crops and 11.72% with words alone. The crop-assisted edit enters the shortlist at 81, its lower review score. The ten-cover average is 82.1, with zero of ten reaching 100. The ledger holds 754 covers and 1,338 blind rechecks. [Frame, paint and drift measurements](duet-face-ink-measurements.json) · [Updated selection](reviews.json)
 
 ## Run the benchmark
 

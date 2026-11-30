@@ -34610,6 +34610,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Strengthen the dark eye and mouth contours and reduce the small highlights around them so the expressions read at thumbnail size."
+    },
+    {
+      "candidate": "duet-face-ink-with-ink-board.png",
+      "sha256": "fba1d1fc1d435e58119fc102175004134d6d71a1f91944a46d017da1b58fd86d",
+      "origin": "generated-retouch",
+      "variant": "Duet facial ink, with-ink-board",
+      "references": [
+        "ref-18"
+      ],
+      "reviewer": "independent blind visual reviewer, face ink a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The restored knee silhouette and white band below the seat recover the source’s lower-page rhythm, though a larger white wedge opens beside the chair."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The cool navy hair and mauve jaw shadow approach the source palette, while the cheek and thigh retain stronger coral saturation."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "The amber eye, dark upper lash, and single curved mouth line come close to the source’s face treatment, though the cheek contour and chin taper more sharply."
+        },
+        "material": {
+          "score": 15,
+          "evidence": "The fingers have dark contours and distinct pink shadow blocks, but the thighs are softly blended and the book hardware carries more fine reflective detail than the source."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The black title, small black-and-red Japanese line, and circular badge recover the source’s hierarchy, though the credit block is finer and lower."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Use fewer, firmer shadow shapes on the large thigh and uniform folds so they read with the same ink-and-paint separation as the source."
+    },
+    {
+      "candidate": "duet-face-ink-words.png",
+      "sha256": "53f96837437b65d98da63f9899b30fc234b24d3401d785cb4e20aace03034c98",
+      "origin": "generated-retouch",
+      "variant": "Duet facial ink, words",
+      "references": [
+        "ref-18"
+      ],
+      "reviewer": "independent blind visual reviewer, face ink a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The standing figure overlaps the masthead and the full knee silhouette ends above a white base, though the chair cuts a broader diagonal white opening on the right."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The deep navy, gold, and red relationships are close, while warm cheek blush and glowing skin highlights make the lighting more saturated."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The fine eyelid, tight eye opening, and glossy lower lip push the reclining face away from the source’s larger, more clearly inked amber eye and restrained mouth."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The hand has a dark outline, but its bright tendon highlights and the softly graduated thigh give the skin more sheen than the source’s broad painted planes."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The title’s scale and black mass are close, while the small bottom imprint and lower-right credits carry less weight than their counterparts in the source."
+        }
+      },
+      "quality": {
+        "score": 90,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Knock back the sheen on the hand and thigh and use broad, more sharply bounded pink and mauve shadow planes."
     }
   ],
   "crossChecks": [
@@ -51496,6 +51588,50 @@
         "type": 97
       },
       "note": "Simplify the two faces by grouping the small eye and lip glints into a few highlights and making the eyelid and mouth contours carry the expressions."
+    },
+    {
+      "candidate": "duet-masthead-bleed-words.png",
+      "reference": "ref-18",
+      "group": "face-ink-a",
+      "scores": {
+        "style": 66,
+        "quality": 84,
+        "type": 94
+      },
+      "note": "Reduce the small specular streaks on the hand and chair, and paint the reflections in broader gold, cream, and mauve shapes."
+    },
+    {
+      "candidate": "duet-masthead-bleed-words.png",
+      "reference": "ref-18",
+      "group": "face-ink-b",
+      "scores": {
+        "style": 65,
+        "quality": 84,
+        "type": 95
+      },
+      "note": "On both faces and the hanging hand, replace the narrow white highlights with broad pale-pink planes bounded by firmer rose shadows."
+    },
+    {
+      "candidate": "duet-face-ink-words.png",
+      "reference": "ref-18",
+      "group": "face-ink-b",
+      "scores": {
+        "style": 78,
+        "quality": 90,
+        "type": 96
+      },
+      "note": "Break the thigh shading into a broad near-white plane and a deeper, angular rose shadow, especially along the skirt edge."
+    },
+    {
+      "candidate": "duet-face-ink-with-ink-board.png",
+      "reference": "ref-18",
+      "group": "face-ink-b",
+      "scores": {
+        "style": 81,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Paint the hanging hand with flatter, sharper pink and mauve shadow shapes across the finger joints, and reduce the gloss on the nails."
     }
   ]
 }
