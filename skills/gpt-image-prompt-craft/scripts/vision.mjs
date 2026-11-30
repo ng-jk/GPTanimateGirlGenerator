@@ -1,5 +1,5 @@
 import { createHash, randomInt } from 'node:crypto';
-import { mkdir, readFile, realpath, stat, writeFile } from 'node:fs/promises';
+import { copyFile, mkdir, readFile, realpath, stat, writeFile } from 'node:fs/promises';
 import { basename, extname, join, resolve } from 'node:path';
 import sharp from 'sharp';
 import { validBox } from './core.mjs';
@@ -417,9 +417,12 @@ export async function compareRegions(candidate, reference, spec, sheet) {
   return { candidate, reference, evidence: 'Measurements locate visible differences for inspection. They are not style scores.', regions: pairs };
 }
 
-export async function blindReviewPack(reference, candidates, output, detailSpec) {
+export async function blindReviewPack(reference, candidates, output, detailSpec, { packs = 1 } = {}) {
   if (candidates.length < 2 || candidates.length > 4) {
     throw new Error('A blind review pack needs two to four candidates.');
+  }
+  if (!Number.isSafeInteger(packs) || packs < 1) {
+    throw new Error('The number of blind review packs must be a positive integer.');
   }
   const regions = detailSpec === undefined ? [] : matchedRegions(detailSpec, candidates.length);
   const inputs = await Promise.all([reference, ...candidates].map((file) => realpath(file)));
@@ -432,20 +435,43 @@ export async function blindReviewPack(reference, candidates, output, detailSpec)
     const swap = randomInt(index + 1);
     [shuffled[index], shuffled[swap]] = [shuffled[swap], shuffled[index]];
   }
+  const snapshots = new Map();
+  const folder = resolve(output);
+  if (packs === 1) return writeBlindReviewPack(folder, source, shuffled, regions, candidateOrder, snapshots);
+
+  await mkdir(folder);
+  const results = [];
+  for (let index = 0; index < packs; index++) {
+    const offset = index % shuffled.length;
+    const ordered = [...shuffled.slice(offset), ...shuffled.slice(0, offset)];
+    const destination = join(folder, 'reviewer-' + (index + 1));
+    results.push(await writeBlindReviewPack(destination, source, ordered, regions, candidateOrder, snapshots));
+  }
+  return { packs: results };
+}
+
+async function writeBlindReviewPack(folder, source, candidates, regions, candidateOrder, snapshots) {
   const entries = [
     { id: 'Source', original: source },
-    ...shuffled.map((original, index) => ({ id: 'ABCD'[index], original })),
+    ...candidates.map((original, index) => ({ id: 'ABCD'[index], original })),
   ];
-  const folder = resolve(output);
   const review = join(folder, 'review');
   const key = join(folder, 'private-key.json');
   await mkdir(folder);
   await mkdir(review);
   for (const entry of entries) {
-    const bytes = await readFile(entry.original);
-    entry.sha256 = createHash('sha256').update(bytes).digest('hex');
-    // PNG output from open normalizes orientation and removes source metadata.
-    await open(bytes).png().toFile(join(review, entry.id + '.png'));
+    const path = join(review, entry.id + '.png');
+    const snapshot = snapshots.get(entry.original);
+    if (snapshot) {
+      await copyFile(snapshot.path, path);
+      entry.sha256 = snapshot.sha256;
+    } else {
+      const bytes = await readFile(entry.original);
+      entry.sha256 = createHash('sha256').update(bytes).digest('hex');
+      // PNG output from open normalizes orientation and removes source metadata.
+      await open(bytes).png().toFile(path);
+      snapshots.set(entry.original, { path, sha256: entry.sha256 });
+    }
   }
   const view = async (name, regionOf) => referenceBoard({
     columns: entries.length,

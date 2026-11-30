@@ -874,6 +874,46 @@ test('blind review keeps distinct crop positions with their images after shuffli
   assert.match(missing.stderr, /one normalized box per input candidate/);
 });
 
+test('multiple blind packs rotate every candidate through the labels and reuse identical image snapshots', async (t) => {
+  const folder = await directory(t);
+  const names = ['reference.png', 'warm.png', 'green.png', 'blue.png'];
+  const colors = ['#121212', '#aa141e', '#14501e', '#1428c8'];
+  const files = names.map((name) => join(folder, name));
+  for (const [index, file] of files.entries()) {
+    await sharp({ create: { width: 32, height: 48, channels: 3, background: colors[index] } }).png().toFile(file);
+  }
+  const output = join(folder, 'cohort');
+  const result = cli('blind', ...files, '--out', output, '--packs', '4');
+  assert.equal(result.status, 0, result.stderr);
+  const { packs } = JSON.parse(result.stdout);
+  assert.equal(packs.length, 4);
+  const positionsSeen = new Map(names.slice(1).map(name => [name, []]));
+  const normalized = new Map();
+  for (const [index, { review, key }] of packs.entries()) {
+    assert.equal(review, join(output, 'reviewer-' + (index + 1), 'review'));
+    assert.equal(key, join(output, 'reviewer-' + (index + 1), 'private-key.json'));
+    const { images } = await load(key);
+    assert.deepEqual(images.map(({ id }) => id), ['Source', 'A', 'B', 'C']);
+    assert.equal(basename(images[0].original), names[0]);
+    assert.deepEqual((await readdir(review)).sort(), ['A.png', 'B.png', 'C.png', 'Overview.png', 'Source.png', 'views.json']);
+    for (const { original, id, sha256 } of images) {
+      const name = basename(original);
+      const bytes = await readFile(join(review, id + '.png'));
+      assert.equal(sha256, createHash('sha256').update(await readFile(original)).digest('hex'));
+      if (normalized.has(name)) assert.deepEqual(bytes, normalized.get(name));
+      normalized.set(name, bytes);
+      positionsSeen.get(name)?.push(id);
+    }
+  }
+  for (const positions of positionsSeen.values()) {
+    assert.deepEqual(positions.slice(0, 3).sort(), ['A', 'B', 'C']);
+    assert.equal(positions[3], positions[0]);
+  }
+  const invalid = cli('blind', ...files, '--out', join(folder, 'invalid'), '--packs', '2.5');
+  assert.equal(invalid.status, 1);
+  assert.match(invalid.stderr, /positive integer/);
+});
+
 test('edit drift reports changed pixels separately inside and outside the intended regions', async (t) => {
   const folder = await directory(t);
   const before = join(folder, 'before.png');

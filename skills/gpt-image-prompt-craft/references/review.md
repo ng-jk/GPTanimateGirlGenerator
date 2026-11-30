@@ -10,6 +10,8 @@ node scripts/craft.mjs blind reference.png baseline.png variant.png --out review
 
 Use a new directory and two to four candidate images. A four-candidate pack can show an incumbent and three alternatives together. The command randomly assigns candidate letters and prepares an overview and full-size labeled PNGs with the source metadata removed. Give the reviewer only the `review` folder and the rubric below. Keep `private-key.json` and the generated prompts with the person recording the experiment. Open the key after the reviewer returns all scores and corrections. When using an agent, start it without the earlier creative discussion or results.
 
+For several reviewers, add `--packs 3` to create three numbered folders under the output directory. The command starts with one random order and rotates the letters between folders. With three candidates, each candidate appears once in each of the three slots. Additional folders repeat the rotation, and the image bytes and region definitions stay consistent across folders. Give each reviewer only their assigned `reviewer-N/review` folder. Use the corresponding key when resolving that review.
+
 The optional `--regions` file accepts the same `reference` and `candidate` boxes as `regions`. A single `candidate` box applies to every variant. For `blind`, when framing or pose changes, replace that field with a `candidates` array containing one normalized box for each candidate in command-line order. The boxes follow the images when the letters are randomized. The reviewer sees only the resulting crops and neutral letters.
 
 ```json

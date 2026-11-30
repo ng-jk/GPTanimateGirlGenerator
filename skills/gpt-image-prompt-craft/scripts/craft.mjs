@@ -19,7 +19,7 @@ const usage = `GPT Image Prompt Craft
   craft crop IMAGE --out DIRECTORY [--grid 3 | --region left,top,width,height] [--overlap .12]
   craft verify CANDIDATE REFERENCE... [--region left,top,width,height] [--ref-region left,top,width,height] [--sheet FILE.png] [--out FILE.json]
   craft regions CANDIDATE REFERENCE REGIONS.json [--sheet FILE.png] [--out FILE.json]
-  craft blind REFERENCE CANDIDATE CANDIDATE... --out NEW_DIRECTORY [--regions REGIONS.json]
+  craft blind REFERENCE CANDIDATE CANDIDATE... --out NEW_DIRECTORY [--regions REGIONS.json] [--packs COUNT]
   craft unblind PRIVATE-KEY.json SCORES.json [--out NEW_FILE.json]
   craft mask TARGET [--edit-region left,top,width,height]... [--edit-polygon FILE.json]... [--guide] --out FILE.png
   craft markup TARGET [--edit-region left,top,width,height]... [--edit-polygon FILE.json]... [--color HEX] --out FILE.png
@@ -55,6 +55,7 @@ const options = {
   guide: { type: 'boolean' },
   color: { type: 'string' },
   regions: { type: 'string' },
+  packs: { type: 'string' },
   sheet: { type: 'string' },
   grid: { type: 'string' },
   overlap: { type: 'string' },
@@ -73,7 +74,7 @@ const spec = {
   crop: { paths: 1, options: ['out', 'grid', 'overlap', 'region'], out: true },
   verify: { paths: 2, variadic: true, options: ['region', 'ref-region', 'out', 'sheet'] },
   regions: { paths: 3, options: ['out', 'sheet'] },
-  blind: { paths: 3, variadic: true, options: ['out', 'regions'], out: true },
+  blind: { paths: 3, variadic: true, options: ['out', 'regions', 'packs'], out: true },
   unblind: { paths: 2, options: ['out'] },
   mask: { paths: 1, options: ['edit-region', 'edit-polygon', 'guide', 'out'], out: true },
   markup: { paths: 1, options: ['edit-region', 'edit-polygon', 'color', 'out'], out: true },
@@ -268,7 +269,8 @@ async function main() {
     case 'blind': {
       const { blindReviewPack } = await import('./vision.mjs');
       const detailSpec = values.regions === undefined ? undefined : await load(values.regions);
-      return emit(await blindReviewPack(first, paths.slice(1), values.out, detailSpec));
+      const packs = values.packs === undefined ? 1 : Number(values.packs);
+      return emit(await blindReviewPack(first, paths.slice(1), values.out, detailSpec, { packs }));
     }
     case 'unblind': {
       const { unblindReview } = await import('./unblind.mjs');
