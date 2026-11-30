@@ -33966,6 +33966,98 @@
         "evidence": "Blind visual assessment of recognition as a printed manga volume."
       },
       "nextCorrection": "Paint a broad, irregular cyan-white reflection down the upper blade and taper it into a narrower streak below the lower hand."
+    },
+    {
+      "candidate": "epee-waist-lock-narrower-lock.png",
+      "sha256": "01c3c9d1a5508b38587dbc6d7392f67e659154925927aa340290fdcd71d163b8",
+      "origin": "generated-retouch",
+      "variant": "Épée foreground waist lock, narrower-lock",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, epee waist a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 19,
+          "evidence": "One narrow diagonal lock crosses the buckle and tapers beside the knee."
+        },
+        "values": {
+          "score": 18,
+          "evidence": "Pale pink hair and deep indigo cloth are close to the source, while the piping is brighter red."
+        },
+        "drawing": {
+          "score": 18,
+          "evidence": "Fine internal strokes and a split tip echo the source’s tapered strand drawing."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "Broken cream glints recall the source, while the knee highlight spreads into a broader soft patch."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The large black serif and stacked credits fit the source layout, with extra space at the right edge."
+        }
+      },
+      "quality": {
+        "score": 94,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 96,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Tighten the knee highlight into a smaller lavender patch with a narrow warm rim."
+    },
+    {
+      "candidate": "epee-waist-lock-paint-only.png",
+      "sha256": "f52eb2d21a35d63b7fd3884ba05a2b2ca460b15fde6ac06ad2aa8261e8e7ebb5",
+      "origin": "generated-retouch",
+      "variant": "Épée foreground waist lock, paint-only",
+      "references": [
+        "ref-03"
+      ],
+      "reviewer": "independent blind visual reviewer, epee waist a",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The foreground lock doubles back in a wide S across the torso and knee."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "The pink and cream hair palette is close, but its broad pale area brightens the waist."
+        },
+        "drawing": {
+          "score": 17,
+          "evidence": "Fine strand lines follow the curve, while the thick lower bend lacks the source’s split taper."
+        },
+        "material": {
+          "score": 16,
+          "evidence": "Angular pink facets resemble the source, though the broad highlight band reads more uniformly glossy."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The serif title, volume seal, and imprint land in the expected cover positions."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+      },
+      "type": {
+        "score": 95,
+        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+      },
+      "nextCorrection": "Collapse the waist loop into one narrowing sweep with two pointed tips beside the knee."
     }
   ],
   "crossChecks": [
@@ -50511,6 +50603,50 @@
         "type": 98
       },
       "note": "Narrow the foreground hair sweep and give its pink highlight more area across the blue midtone."
+    },
+    {
+      "candidate": "epee-fringe-facets-with-proof.png",
+      "reference": "ref-03",
+      "group": "epee-waist-a",
+      "scores": {
+        "style": 81,
+        "quality": 90,
+        "type": 95
+      },
+      "note": "Narrow the foreground lock into a pale pink diagonal taper with a thin blue shadow edge."
+    },
+    {
+      "candidate": "epee-waist-lock-narrower-lock.png",
+      "reference": "ref-03",
+      "group": "epee-waist-b",
+      "scores": {
+        "style": 87,
+        "quality": 95,
+        "type": 98
+      },
+      "note": "Split the waist lock into two uneven tapered tips before it reaches the knee."
+    },
+    {
+      "candidate": "epee-fringe-facets-with-proof.png",
+      "reference": "ref-03",
+      "group": "epee-waist-b",
+      "scores": {
+        "style": 80,
+        "quality": 92,
+        "type": 98
+      },
+      "note": "Redraw the lower hair turn as a narrow diagonal sweep that exposes the belt and ends in two tapered tips."
+    },
+    {
+      "candidate": "epee-waist-lock-paint-only.png",
+      "reference": "ref-03",
+      "group": "epee-waist-b",
+      "scores": {
+        "style": 82,
+        "quality": 94,
+        "type": 98
+      },
+      "note": "Narrow the lower pink sweep and lift it off the knee to restore the open gap around the belt."
     }
   ]
 }

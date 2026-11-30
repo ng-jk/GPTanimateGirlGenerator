@@ -921,6 +921,12 @@ Three refits started from the narrow paint-only Épée cover. Two asked to exten
 
 The extension with words alone tied the selected cover at 89 and beat it 86 to 83 while retaining the narrower frame. The guide-assisted extension scored 88 and 80 for style against 89 and 85 for the selected cover. Reviewers saw the face and credits move down. The vertical trim won 86 to 83 and lost 82 to 85, with reviewers identifying a more continuous feathered fringe highlight. The shortlist stays at 81.7 with zero of ten at 100. The ledger holds 738 complete covers and 1,303 blind rechecks. [Independent blind scores](epee-fringe-trim-paired.json) · [Current selection](reviews.json)
 
+## Separating Épée's foreground hair from the coat
+
+Both variants used the same paint directions and two source crops. One kept the existing outline, and the other narrowed the lock where it crosses the belt and asked for two tapered tips. The browser exported both Codex payloads. Their prompts, attachment order and recorded differences matched the CLI output. [Draft and crop recipe](epee-waist-lock-experiments.json)
+
+The narrowed lock scored 90 and 87 for style, compared with 84 and 82 for paint alone and 81 and 80 for the starting cover. Its finish scores were 94 and 95. Both reviewers saw a clearer diagonal across the waist. One still saw too many parallel strand lines and a smooth highlight. Both edits held the original 954 × 1648 dimensions. The narrowed version changed 1.83% of sampled pixels outside the planned window, compared with 2.30% for paint alone. It enters the shortlist at 87, keeping the ten-cover average at 81.7. Zero covers meet 100 for style. The ledger holds 740 complete covers and 1,307 blind rechecks. [Blind comparisons](epee-waist-lock-paired.json) · [Frame and paint measurements](epee-waist-lock-measurements.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

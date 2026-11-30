@@ -1,0 +1,56 @@
+{
+  "method": "Compile two prompts in the browser with the same finish board. Compare paint alone with the same paint plus a narrower foreground hair outline.",
+  "origin": "generated-retouch",
+  "reference": "ref-03",
+  "anchor": "epee-fringe-facets-with-proof.png",
+  "sampling": "regions/epee-waist-lock.json",
+  "reviewRegions": "regions/epee-waist-lock.json",
+  "draft": "drafts/epee-waist-lock.json",
+  "matrix": "drafts/epee-waist-lock-matrix.json",
+  "board": {
+    "file": "epee-waist-lock-board.png",
+    "recipe": "boards/epee-waist-lock-board.json",
+    "sha256": "b53a6ec6df91c8be81c0eb2fa4cef32a5cc4c23423c949e3342e0a54ea7a58f6"
+  },
+  "browserExportVerifiedAgainstCli": true,
+  "conditions": [
+    {
+      "candidate": "epee-waist-lock-paint-only.png",
+      "condition": "paint-only",
+      "attachments": [
+        "epee-fringe-facets-with-proof.png",
+        "epee-waist-lock-board.png"
+      ],
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nMake the long lock crossing Épée’s waist read as pale pink with a short cool turn.\n\nChange only these elements:\n- Keep the exact existing outline of the foremost long lock crossing from the left edge, over the waist and across the raised knee. Keep the dark hair underneath, leg, waist buttons, chains and other foreground and background shapes in their current positions.\n- Paint across that foreground lock in pale warm pink with one irregular cream-pink plane taking most of the area. Paint a muted plum turn inside the bend and a narrow lavender-blue underside. Reserve bright blue for the hair underneath. Break the broad pale reflection at two bends with short rose transitions and a few thin tapered strand lines that follow the direction of the curve. Add only one or two small attached pale lemon marks near the left bend.\n\nPreserve these elements:\n- Keep the adult character, entire face and painted fringe exactly as in Image 1. Keep the raised sleeve, red cuff, grip, blade, chains, exact jacket and knee contours and all lower-right background hair. Preserve all printed words and the full-bleed 106:183 ratio. Return the entire cover.\n\nImage inputs in attachment order:\nImage 1 (target): Keep this complete original cover as the edit target.\nImage 2 (finish): Use these close-ups only for how the pale pink lock changes into rose and a narrow blue-violet edge. Keep the target’s original figure, exact cover crop and lettering.\n\nKeep the image free of new gold hardware, open white holes in the body of the hair, new lettering, a border.",
+      "changes": {
+        "added": [],
+        "removed": [],
+        "replaced": []
+      }
+    },
+    {
+      "candidate": "epee-waist-lock-narrower-lock.png",
+      "condition": "narrower-lock",
+      "attachments": [
+        "epee-fringe-facets-with-proof.png",
+        "epee-waist-lock-board.png"
+      ],
+      "prompt": "Return the entire image at 477 parts wide by 824 parts tall.\n\nMake the long lock crossing Épée’s waist read as pale pink with a short cool turn.\n\nChange only these elements:\n- Adjust the foremost long lock crossing from the left edge over the waist toward the raised knee. As it crosses over the belt, retract the outer boundary so that the wide sweep is about one quarter narrower, and keep its inner edge clear along the uniform. Keep one continuous ribbon of hair, tapering to two unequal points at the side of the raised knee. Reveal only the existing dark rear hair and violet coat where the lock retracts. Preserve the dark rear hair as a solid mass and keep out all open holes, extra white patches and new chain links.\n- Paint across that foreground lock in pale warm pink with one irregular cream-pink plane taking most of the area. Paint a muted plum turn inside the bend and a narrow lavender-blue underside. Reserve bright blue for the hair underneath. Break the broad pale reflection at two bends with short rose transitions and a few thin tapered strand lines that follow the direction of the curve. Add only one or two small attached pale lemon marks near the left bend.\n\nPreserve these elements:\n- Keep the adult character, entire face and painted fringe exactly as in Image 1. Keep the raised sleeve, red cuff, grip, blade, chains, exact jacket and knee contours and all lower-right background hair. Preserve all printed words and the full-bleed 106:183 ratio. Return the entire cover.\n\nImage inputs in attachment order:\nImage 1 (target): Keep this complete original cover as the edit target.\nImage 2 (finish): Use these close-ups only for how the pale pink lock changes into rose and a narrow blue-violet edge. Keep the target’s original figure, exact cover crop and lettering.\n\nKeep the image free of new gold hardware, open white holes in the body of the hair, new lettering, a border.",
+      "changes": {
+        "added": [],
+        "removed": [],
+        "replaced": [],
+        "instructions": {
+          "before": [
+            "Keep the exact existing outline of the foremost long lock crossing from the left edge, over the waist and across the raised knee. Keep the dark hair underneath, leg, waist buttons, chains and other foreground and background shapes in their current positions.",
+            "Paint across that foreground lock in pale warm pink with one irregular cream-pink plane taking most of the area. Paint a muted plum turn inside the bend and a narrow lavender-blue underside. Reserve bright blue for the hair underneath. Break the broad pale reflection at two bends with short rose transitions and a few thin tapered strand lines that follow the direction of the curve. Add only one or two small attached pale lemon marks near the left bend."
+          ],
+          "after": [
+            "Adjust the foremost long lock crossing from the left edge over the waist toward the raised knee. As it crosses over the belt, retract the outer boundary so that the wide sweep is about one quarter narrower, and keep its inner edge clear along the uniform. Keep one continuous ribbon of hair, tapering to two unequal points at the side of the raised knee. Reveal only the existing dark rear hair and violet coat where the lock retracts. Preserve the dark rear hair as a solid mass and keep out all open holes, extra white patches and new chain links.",
+            "Paint across that foreground lock in pale warm pink with one irregular cream-pink plane taking most of the area. Paint a muted plum turn inside the bend and a narrow lavender-blue underside. Reserve bright blue for the hair underneath. Break the broad pale reflection at two bends with short rose transitions and a few thin tapered strand lines that follow the direction of the curve. Add only one or two small attached pale lemon marks near the left bend."
+          ]
+        }
+      }
+    }
+  ]
+}

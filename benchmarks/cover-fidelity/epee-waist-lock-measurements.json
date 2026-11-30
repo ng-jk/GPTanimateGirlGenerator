@@ -1,0 +1,393 @@
+{
+  "reference": "ref-03",
+  "sourceSha256": "0d035ec53d2186fd99febd61fbd85e8a451d61caf501ada9cd4a9fa42b4e7d73",
+  "anchor": "epee-fringe-facets-with-proof.png",
+  "anchorSha256": "e8b49b9ab4b82527368fde2dfd2ecdd1a526a483ed2f7bc613b9bf4162d14c71",
+  "anchorFrame": {
+    "design": {
+      "width": 1060,
+      "height": 1830
+    },
+    "actual": {
+      "width": 954,
+      "height": 1648
+    },
+    "exactPixels": false,
+    "aspectChangePercent": -0.0607,
+    "tolerancePercent": 2,
+    "withinTolerance": true
+  },
+  "sampling": "regions/epee-waist-lock.json",
+  "anchorPaint": [
+    {
+      "label": "Pale fold and foreground overlap",
+      "metrics": {
+        "p50": {
+          "render": 0.2588,
+          "source": 0.3294
+        },
+        "p90": {
+          "render": 0.8235,
+          "source": 0.8471
+        },
+        "meanLuma": {
+          "render": 0.359,
+          "source": 0.383
+        },
+        "brightShare": {
+          "render": 0.141,
+          "source": 0.1996
+        },
+        "nearWhiteShare": {
+          "render": 0.0303,
+          "source": 0.0006
+        },
+        "meanSaturation": {
+          "render": 0.5965,
+          "source": 0.5669
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1759,
+          "source": 0.0995
+        },
+        "strongEdgeShare": {
+          "render": 0.0347,
+          "source": 0.021
+        },
+        "quietEdgeShare": {
+          "render": 0.8677,
+          "source": 0.8613
+        }
+      }
+    },
+    {
+      "label": "Taper near the waist and raised knee",
+      "metrics": {
+        "p50": {
+          "render": 0.1961,
+          "source": 0.1176
+        },
+        "p90": {
+          "render": 0.6863,
+          "source": 0.8078
+        },
+        "meanLuma": {
+          "render": 0.2999,
+          "source": 0.2836
+        },
+        "brightShare": {
+          "render": 0.0727,
+          "source": 0.1397
+        },
+        "nearWhiteShare": {
+          "render": 0.0206,
+          "source": 0.0003
+        },
+        "meanSaturation": {
+          "render": 0.6518,
+          "source": 0.6463
+        },
+        "meanBlueMinusRed": {
+          "render": 0.1702,
+          "source": 0.1005
+        },
+        "strongEdgeShare": {
+          "render": 0.0289,
+          "source": 0.0151
+        },
+        "quietEdgeShare": {
+          "render": 0.8848,
+          "source": 0.8825
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "epee-waist-lock-paint-only.png",
+      "condition": "paint-only",
+      "sha256": "f52eb2d21a35d63b7fd3884ba05a2b2ca460b15fde6ac06ad2aa8261e8e7ebb5",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Pale fold and foreground overlap",
+          "metrics": {
+            "p50": {
+              "render": 0.2784,
+              "source": 0.3294
+            },
+            "p90": {
+              "render": 0.898,
+              "source": 0.8471
+            },
+            "meanLuma": {
+              "render": 0.4234,
+              "source": 0.383
+            },
+            "brightShare": {
+              "render": 0.2641,
+              "source": 0.1996
+            },
+            "nearWhiteShare": {
+              "render": 0.028,
+              "source": 0.0006
+            },
+            "meanSaturation": {
+              "render": 0.5449,
+              "source": 0.5669
+            },
+            "meanBlueMinusRed": {
+              "render": 0.0911,
+              "source": 0.0995
+            },
+            "strongEdgeShare": {
+              "render": 0.0488,
+              "source": 0.021
+            },
+            "quietEdgeShare": {
+              "render": 0.834,
+              "source": 0.8613
+            }
+          }
+        },
+        {
+          "label": "Taper near the waist and raised knee",
+          "metrics": {
+            "p50": {
+              "render": 0.2039,
+              "source": 0.1176
+            },
+            "p90": {
+              "render": 0.8549,
+              "source": 0.8078
+            },
+            "meanLuma": {
+              "render": 0.3498,
+              "source": 0.2836
+            },
+            "brightShare": {
+              "render": 0.1495,
+              "source": 0.1397
+            },
+            "nearWhiteShare": {
+              "render": 0.0204,
+              "source": 0.0003
+            },
+            "meanSaturation": {
+              "render": 0.6115,
+              "source": 0.6463
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1078,
+              "source": 0.1005
+            },
+            "strongEdgeShare": {
+              "render": 0.0374,
+              "source": 0.0151
+            },
+            "quietEdgeShare": {
+              "render": 0.8595,
+              "source": 0.8825
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0,
+          0.358,
+          0.515,
+          0.642
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 78501,
+          "meanChannelDelta": 0.0587,
+          "changedShare": 0.2083
+        },
+        "protected": {
+          "pixels": 158299,
+          "meanChannelDelta": 0.0128,
+          "changedShare": 0.023
+        }
+      }
+    },
+    {
+      "candidate": "epee-waist-lock-narrower-lock.png",
+      "condition": "narrower-lock",
+      "sha256": "01c3c9d1a5508b38587dbc6d7392f67e659154925927aa340290fdcd71d163b8",
+      "sourceFrame": {
+        "design": {
+          "width": 1060,
+          "height": 1830
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": false,
+        "aspectChangePercent": -0.0607,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "targetFrame": {
+        "design": {
+          "width": 954,
+          "height": 1648
+        },
+        "actual": {
+          "width": 954,
+          "height": 1648
+        },
+        "exactPixels": true,
+        "aspectChangePercent": 0,
+        "tolerancePercent": 2,
+        "withinTolerance": true
+      },
+      "edgeBands": [],
+      "paint": [
+        {
+          "label": "Pale fold and foreground overlap",
+          "metrics": {
+            "p50": {
+              "render": 0.1529,
+              "source": 0.3294
+            },
+            "p90": {
+              "render": 0.8314,
+              "source": 0.8471
+            },
+            "meanLuma": {
+              "render": 0.3018,
+              "source": 0.383
+            },
+            "brightShare": {
+              "render": 0.1309,
+              "source": 0.1996
+            },
+            "nearWhiteShare": {
+              "render": 0.0357,
+              "source": 0.0006
+            },
+            "meanSaturation": {
+              "render": 0.6538,
+              "source": 0.5669
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1377,
+              "source": 0.0995
+            },
+            "strongEdgeShare": {
+              "render": 0.0459,
+              "source": 0.021
+            },
+            "quietEdgeShare": {
+              "render": 0.8506,
+              "source": 0.8613
+            }
+          }
+        },
+        {
+          "label": "Taper near the waist and raised knee",
+          "metrics": {
+            "p50": {
+              "render": 0.1569,
+              "source": 0.1176
+            },
+            "p90": {
+              "render": 0.7412,
+              "source": 0.8078
+            },
+            "meanLuma": {
+              "render": 0.286,
+              "source": 0.2836
+            },
+            "brightShare": {
+              "render": 0.0969,
+              "source": 0.1397
+            },
+            "nearWhiteShare": {
+              "render": 0.021,
+              "source": 0.0003
+            },
+            "meanSaturation": {
+              "render": 0.6718,
+              "source": 0.6463
+            },
+            "meanBlueMinusRed": {
+              "render": 0.1213,
+              "source": 0.1005
+            },
+            "strongEdgeShare": {
+              "render": 0.0399,
+              "source": 0.0151
+            },
+            "quietEdgeShare": {
+              "render": 0.8578,
+              "source": 0.8825
+            }
+          }
+        }
+      ],
+      "editRegions": [
+        [
+          0,
+          0.358,
+          0.515,
+          0.642
+        ]
+      ],
+      "drift": {
+        "sample": {
+          "width": 370,
+          "height": 640,
+          "channelThreshold": 24
+        },
+        "edit": {
+          "pixels": 78501,
+          "meanChannelDelta": 0.1125,
+          "changedShare": 0.3017
+        },
+        "protected": {
+          "pixels": 158299,
+          "meanChannelDelta": 0.0119,
+          "changedShare": 0.0183
+        }
+      }
+    }
+  ]
+}
