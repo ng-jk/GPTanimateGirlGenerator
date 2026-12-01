@@ -1555,6 +1555,16 @@ All three renders returned the exact 954 × 1648 draft canvas. In the book-and-h
 
 The two sub-90 finish scores kept the combined edit out of the shortlist. The ten selected covers average 83.7 for style, with zero at 100. The ledger contains 943 renders and 2,338 blind rechecks. [Exact prompts, crop coordinates, measurements and two rotated review panels](duet-quiet-folio-and-trim-study.json)
 
+## Comparing Duet's petrol hair paint and small warm glints
+
+The first two GPT Image edits broadened the navy and petrol hair paint on the cover with the quiet folio and simplified trim. They used the same wording, with one adding two source hair crops. The words-only repaint scored 86, 80, 86 and 78 for style and beat the selected cover in all four comparisons. It split the panel with its direct input. The crop-guided repaint scored 84, 79, 84 and 77 for style. Reviewers found the crop-guided crowns darker and the words-only blue slightly closer, with broad matte bands in both versions.
+
+A follow-up added short cream and rose reflections over the words-only dark blue. It won all three matched style comparisons against both its input and the selected cover. It scored 82, 84 and 85 for style, 87, 89 and 88 for finish, and 90, 91 and 95 for printed-cover recognition. Reviewers preferred the warm light at the crown and temple and found the larger blue bands still more continuous than the source's strand-shaped highlights.
+
+Mean saturation in the upper-head crop fell from 0.374 on the direct input to 0.297 in the words-only repaint and 0.292 in the glint edit, against 0.213 in the source. The glint edit changed 1.72% of sampled pixels outside the three marked paint windows. All three renders stayed within 0.13% of the source aspect ratio. The crop-guided edit returned the exact 954 × 1648 draft dimensions.
+
+The finish scores kept the new variants out of the shortlist. The ten selected covers still average 83.7 for style, with zero at 100. The ledger contains 946 renders and 2,360 blind rechecks. [Exact prompts, crop recipes, and blind comparisons](duet-petrol-crowns-and-warm-glints-study.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

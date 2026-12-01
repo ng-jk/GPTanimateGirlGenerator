@@ -1,0 +1,45 @@
+{
+  "mode": "edit",
+  "canvas": {
+    "width": 954,
+    "height": 1648
+  },
+  "brief": "Consolidate the blue reflections inside the upper and lower hair shapes while holding both expressions.",
+  "focal": "The facing gazes stay distinct beneath larger indigo locks and sparse painted petrol-blue accents.",
+  "decisions": {
+    "moment": "Hold the original adult officers' facing gazes, the high leaning head and the lower relaxed head.",
+    "values": "Use one deep indigo group across each crown, a few middle blue planes and a much smaller share of pale light.",
+    "light": "Keep a thin cool-ivory catch near the high turn and two short irregular blush accents near one bend of the lower crown. Break the longer current electric streaks into lower-value colored light.",
+    "space": "Repaint within the existing hair on both crowns and fringe above the eyes. Preserve the existing layered silhouette, gold pins, hair bands, braids, both ears, and every face contour.",
+    "color": "Indigo, medium muted petrol-blue, occasional warm ivory on the upper hair rim, and a small muted pink-lilac reflected light in the lower crown.",
+    "material": "Large overlapping paint shapes with a few tapered ink contacts and short uneven edges. Keep fine lines only at a few lock tips or an overlap.",
+    "finish": "Preserve the fully printed tall cover, gold chair, plain book, hands, skin and ornamental fittings."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/duet-quiet-folio-and-trim.png",
+      "use": "Keep the complete first generated printed cover and its exact figures, objects and type. Repaint only the stated hair lights."
+    },
+    {
+      "id": "planes",
+      "role": "finish",
+      "file": "../reference-inputs/duet-petrol-crown-and-fringe-board.png",
+      "use": "Use the amount and edge quality of navy, calm petrol-blue and short pale reflected shapes to guide paint. Keep all hair profiles, features, pose, and decorations from the generated target."
+    }
+  ],
+  "change": [
+    "Paint only within the existing navy hair of both adults. On the upper leaning head, reduce the long vivid blue stripe and repetitive small upper strands to three broader gently angled petrol-blue patches that follow its drawn locks. Keep a small irregular cream-cool accent very high on the crown and let the blues disappear softly into dark navy near the tip of each lock. Retain a few broken darker ink tips. On the lower, upturned head, reduce the most vivid center and outer cyan strokes on the top and just above the brow into two or three medium-dark blue faces. Let one quiet short pink-lilac patch interrupt the palest edge near the crown; all other light sits below that value. Keep every outline of the eyes, glasses, face, lips, current hair sheet and braid, and the gold ornaments exactly in place. Preserve the silver shoulder tassels, the three broad gold fasteners and the matte indigo book."
+  ],
+  "preserve": [
+    "Return the entire exact 954 × 1648 or 477:824 cover. Keep the original white openings, both head silhouettes, art and every letter outside the specified paint, and no scale or trim changes."
+  ],
+  "exclude": [
+    "new fringe or added ornament",
+    "opaque paint over the face or pin",
+    "an electric continuous blue stripe",
+    "bright edge glow around both heads",
+    "new text or trim"
+  ]
+}
