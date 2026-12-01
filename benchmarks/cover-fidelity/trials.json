@@ -43704,6 +43704,100 @@
       "nextCorrection": "Add a fine chin contour and a cooler, more angular neck shadow.",
       "origin": "generated-retouch",
       "variant": "Duet fine ink around the eyes, glasses and mouth with the same skin paint requested"
+    },
+    {
+      "candidate": "duet-shoulder-height-brass-placement-plate.png",
+      "sha256": "1be5ba6ab0bf6b817514b9d9d15b258208b42eed72a1e08fc6230b48e3ea7b7a",
+      "references": [
+        "ref-18"
+      ],
+      "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+      "reviewer": "independent blind visual reviewer, Duet shoulder-height brass 1",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The chair crest reads as a separate hump."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "The brass runs warmer and the stripe brighter."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The ear and jaw use deeper modeling."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The rim has a continuous specular strip."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The oversized serif and red subtitle preserve the cover hierarchy, with a slightly deeper title block."
+        }
+      },
+      "quality": {
+        "score": 86,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
+      },
+      "type": {
+        "score": 93,
+        "evidence": "Blind recognition as a printed manga cover."
+      },
+      "nextCorrection": "Break the rim highlight into uneven cream-gold patches.",
+      "origin": "generated-retouch",
+      "variant": "Duet shoulder-height brass rim using the same wording and a registered white and ochre guide"
+    },
+    {
+      "candidate": "duet-shoulder-height-brass-words.png",
+      "sha256": "16beec7d5380b50396abdca05256d46c3757a138ab8d8cc5269269718ab19e46",
+      "references": [
+        "ref-18"
+      ],
+      "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+      "reviewer": "independent blind visual reviewer, Duet shoulder-height brass 1",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 16,
+          "evidence": "The wider framing and lower chair back add white space."
+        },
+        "values": {
+          "score": 16,
+          "evidence": "Amber and blue are more saturated."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The neck and hair have finer, sharper planes."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "The brass has a diffuse glow and a double-line rim."
+        },
+        "typography": {
+          "score": 16,
+          "evidence": "The wider title crop gives the final letter more space."
+        }
+      },
+      "quality": {
+        "score": 85,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
+      },
+      "type": {
+        "score": 93,
+        "evidence": "Blind recognition as a printed manga cover."
+      },
+      "nextCorrection": "Replace the diffuse glow with larger gold and umber reflection shapes.",
+      "origin": "generated-retouch",
+      "variant": "Duet shoulder-height brass rim using location wording only"
     }
   ],
   "crossChecks": [
@@ -72030,6 +72124,160 @@
         "type": 95
       },
       "note": "Lower the backrest to reopen the white interval between the figures."
+    },
+    {
+      "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "reference": "ref-18",
+      "group": "duet-shoulder-height-brass-1",
+      "scores": {
+        "style": 80,
+        "quality": 87,
+        "type": 94
+      },
+      "note": "Darken the brass behind the face with a muted umber reflection."
+    },
+    {
+      "candidate": "duet-low-crest-portrait-refit.png",
+      "reference": "ref-18",
+      "group": "duet-shoulder-height-brass-1",
+      "scores": {
+        "style": 78,
+        "quality": 86,
+        "type": 93
+      },
+      "note": "Lift the center of the chair dip to reconnect the shoulder and backrest."
+    },
+    {
+      "candidate": "duet-shoulder-height-brass-words.png",
+      "reference": "ref-18",
+      "group": "duet-shoulder-height-brass-2",
+      "scores": {
+        "style": 77,
+        "quality": 88,
+        "type": 95
+      },
+      "note": "Break the backrest gradient into uneven gold reflections and muted brown shadow patches."
+    },
+    {
+      "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "reference": "ref-18",
+      "group": "duet-shoulder-height-brass-2",
+      "scores": {
+        "style": 76,
+        "quality": 87,
+        "type": 95
+      },
+      "note": "Lower the backrest behind the head to expose more white around the chin and braid."
+    },
+    {
+      "candidate": "duet-low-crest-portrait-refit.png",
+      "reference": "ref-18",
+      "group": "duet-shoulder-height-brass-2",
+      "scores": {
+        "style": 81,
+        "quality": 90,
+        "type": 96
+      },
+      "note": "Consolidate the small hair and hardware glints into broader, connected highlight shapes."
+    },
+    {
+      "candidate": "duet-shoulder-height-brass-placement-plate.png",
+      "reference": "ref-18",
+      "group": "duet-shoulder-height-brass-2",
+      "scores": {
+        "style": 78,
+        "quality": 89,
+        "type": 95
+      },
+      "note": "Move the chair crest left and taper it more steeply as it approaches the collar."
+    },
+    {
+      "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "reference": "ref-18",
+      "group": "duet-shoulder-height-brass-3",
+      "scores": {
+        "style": 72,
+        "quality": 85,
+        "type": 91
+      },
+      "note": "Lower the chair’s diagonal behind the neck and taper the bright reflection into a narrow irregular streak."
+    },
+    {
+      "candidate": "duet-low-crest-portrait-refit.png",
+      "reference": "ref-18",
+      "group": "duet-shoulder-height-brass-3",
+      "scores": {
+        "style": 79,
+        "quality": 91,
+        "type": 94
+      },
+      "note": "Break the dark band into two asymmetric warm reflections beneath the left glint."
+    },
+    {
+      "candidate": "duet-shoulder-height-brass-placement-plate.png",
+      "reference": "ref-18",
+      "group": "duet-shoulder-height-brass-3",
+      "scores": {
+        "style": 76,
+        "quality": 90,
+        "type": 93
+      },
+      "note": "Shift the hump toward the standing figure and shorten the smooth dark band under it."
+    },
+    {
+      "candidate": "duet-shoulder-height-brass-words.png",
+      "reference": "ref-18",
+      "group": "duet-shoulder-height-brass-3",
+      "scores": {
+        "style": 75,
+        "quality": 89,
+        "type": 93
+      },
+      "note": "Add an off-center white reflection and a smaller maroon-brown reflection across the crest."
+    },
+    {
+      "candidate": "duet-low-crest-portrait-refit.png",
+      "reference": "ref-18",
+      "group": "duet-shoulder-height-brass-4",
+      "scores": {
+        "style": 75,
+        "quality": 89,
+        "type": 94
+      },
+      "note": "Raise the middle of the chair back to tighten the gap."
+    },
+    {
+      "candidate": "duet-shoulder-height-brass-placement-plate.png",
+      "reference": "ref-18",
+      "group": "duet-shoulder-height-brass-4",
+      "scores": {
+        "style": 81,
+        "quality": 91,
+        "type": 95
+      },
+      "note": "Break the long rim glint into a few irregular reflections."
+    },
+    {
+      "candidate": "duet-shoulder-height-brass-words.png",
+      "reference": "ref-18",
+      "group": "duet-shoulder-height-brass-4",
+      "scores": {
+        "style": 77,
+        "quality": 88,
+        "type": 94
+      },
+      "note": "Replace the central glow with a few sharper reflections following the crest."
+    },
+    {
+      "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "reference": "ref-18",
+      "group": "duet-shoulder-height-brass-4",
+      "scores": {
+        "style": 72,
+        "quality": 85,
+        "type": 93
+      },
+      "note": "Lower the chair edge behind the face to recover white space around the hair."
     }
   ]
 }

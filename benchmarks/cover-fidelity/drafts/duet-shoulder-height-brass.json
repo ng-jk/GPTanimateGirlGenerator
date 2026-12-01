@@ -1,0 +1,37 @@
+{
+  "mode": "edit",
+  "canvas": {"width": 954, "height": 1648},
+  "brief": "Reshape the high chair rim on the existing Duet manga cover into a small rounded crest and a low return beside the seated shoulder.",
+  "focal": "A white break under both faces ends at a short, rounded brass rim above the book.",
+  "decisions": {
+    "moment": "Retain exactly the two original adult figures and their glances.",
+    "values": "Keep a narrow white break between the chair and the seated hair, with a pale catch on the left side of the rounded crest.",
+    "light": "Let the cream catch taper along the crest and end well before the seated shoulder.",
+    "space": "Keep the existing left contact. Drop the old high rim by a small amount at center and more near the seated hair. Its return disappears behind the seated shoulder.",
+    "color": "Muted honey brass, a warm brown underside and a short cream reflection.",
+    "material": "A shallow rounded brass rim with a shaped dark turn under the edge and a quiet gold face below.",
+    "finish": "Return the same 954 by 1648 full-bleed printed cover with all lettering and all areas outside the upper chair rim preserved."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "use": "Edit this cover in place. Preserve the cooler face shadows, broken cyan and pink hair highlights, decorative book, both foreground legs, hands, lower chair and cover type."
+    },
+    {
+      "id": "new-contour",
+      "role": "layout",
+      "file": "../reference-inputs/duet-shoulder-height-brass-plate.png",
+      "optional": true,
+      "use": "This transparent guide shares the full target canvas. Its white wedge marks paper to uncover, the upper edge of the ochre shape marks the new crest and return, and the short cream stroke locates the reflected light. Blend those shapes into the existing illustration and emit no flat guide shapes."
+    }
+  ],
+  "change": [
+    "Reshape only the upper rim of the gold chair above the patterned blue book. Hold the current left contact, near one quarter of the canvas width. A roughly thumb-wide crest sits a little to the right of the book's center, near 42 percent across and 43 percent down. Give it a rounded top surface. As the rim goes right, bring it a little down and tuck it behind the seated shoulder near 68 percent across and 45 percent down. Allow white paper to show beside the seated hair, above the new rim and below the old high curve. Keep the return shallow and continuous. Under the new edge, join a warm brown shade into the existing golden seat face with a short soft turn. Add one narrow cream catch around the upper left side of the crest and let it break before the contour descends. Keep the original silhouette and cool paint of both faces and hair, the patterned book and existing lower armrests."
+  ],
+  "preserve": [
+    "Keep the upper standing and lower seated silhouettes, both faces, both original hair colors and broken highlights, the small ear ornaments, all uniforms and skin, hand positions, the blue book, foreground legs, right arm and hand, printed words and badge, bottom edge, and the exact borderless 954 by 1648 trim."
+  ],
+  "exclude": ["deep bowl in the center", "high rising edge next to the ear", "continuous cream stripe", "new upholstery seam", "new chair arm", "retouched face", "guide marks", "new lettering"]
+}

@@ -1575,6 +1575,16 @@ Both edits returned 954 × 1649 and stayed within 0.13% of the reference aspect 
 
 The ten-cover shortlist still averages 83.7 for style, with zero at 100. The ledger contains 948 renders and 2,374 blind rechecks. [Wording matrix, exact prompts, region plans and four blind reviews](duet-face-line-and-wash-study.json)
 
+## Testing a shoulder-height brass rim on the selected Duet
+
+Two edits started from the selected cover and used the same instructions. One included a full-size transparent plate that marked the reclaimed paper, rounded brass crest and short cream reflection. Four fresh reviewers compared both edits with the selected cover and the earlier tall chair refit. Each image appeared in each letter position once.
+
+The plate-guided edit scored 79, 78, 76 and 81 for style, 86, 89, 90 and 91 for illustration finish, and 93, 95, 93 and 95 for printed manga cover recognition. It beat the words-only edit in all four reviews and the selected cover in three. It split the panel with the earlier refit. Reviewers preferred its clearer rim and balanced overlap in some comparisons. They found the brown shadow band and long rim highlight smoother and more continuous than the source's broken reflections.
+
+The plate-guided version returned the exact 954 × 1648 draft canvas. It changed 2.75% of sampled pixels outside the planned rim and 1.13% in the protected seated-head polygon. The words-only version returned 989 × 1591, which is 7.32% wider in aspect ratio than the reference, so it has no aligned drift measurement. In the matched chair crop, near-white coverage was 28.80% on the selected cover, 46.14% with the plate, 54.85% with words alone and 61.55% on the tall refit. The source crop measured 7.97% and also contains the overlapping hand, arm and flower.
+
+The plate-guided edit missed the finish minimum in two reviews and lost one style comparison against the selected cover. The ten selected covers still average 83.7 for style, with zero at 100. The ledger contains 950 renders and 2,388 blind rechecks. [Exact prompts, placement plate, measurements and four blind reviews](duet-shoulder-height-brass-study.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.

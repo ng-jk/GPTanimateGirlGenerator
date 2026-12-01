@@ -1,0 +1,54 @@
+{
+  "mode": "generate",
+  "canvas": {"width": 954, "height": 1648},
+  "brief": "Draw a full-size transparent guide for the shallow chair rim and the white paper to expose.",
+  "focal": "The rim crests left and returns at the height of the seated shoulder.",
+  "decisions": {
+    "moment": "Hold the published poses.",
+    "values": "White paper above warm ochre.",
+    "light": "Put one short pale curved light at the crest.",
+    "space": "Register the paper, brass rim and reflection to the target canvas.",
+    "color": "Paper white, honey ochre and cream.",
+    "material": "Use solid placement shapes on transparency.",
+    "finish": "Transparent outside the paint window."
+  },
+  "layout": [
+    {
+      "id": "brass",
+      "kind": "object",
+      "box": [0.266, 0.397, 0.43, 0.109],
+      "z": 0,
+      "description": "The new silhouette and immediate brass below it.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#AC722D",
+        "points": [[0,0.62],[0.12,0.49],[0.24,0.35],[0.35,0.30],[0.46,0.33],[0.58,0.41],[0.74,0.49],[0.87,0.52],[1,0.51],[0.94,0.79],[0.70,0.80],[0.47,0.89],[0.24,0.91],[0.05,0.83]]
+      }
+    },
+    {
+      "id": "paper",
+      "kind": "background",
+      "box": [0.266, 0.397, 0.43, 0.109],
+      "z": 1,
+      "description": "White space gained between the prior high rim and the new crest and return.",
+      "guide": {
+        "shape": "polygon",
+        "fill": "#FFFFFF",
+        "points": [[0.06,0.55],[0.23,0.37],[0.41,0.21],[0.61,0.12],[0.78,0.08],[0.88,0.07],[0.92,0.14],[0.94,0.37],[0.96,0.51],[0.87,0.52],[0.74,0.49],[0.58,0.41],[0.46,0.33],[0.35,0.30],[0.24,0.35],[0.12,0.49]]
+      }
+    },
+    {
+      "id": "cream-catch",
+      "kind": "object",
+      "box": [0.33, 0.429, 0.145, 0.026],
+      "z": 2,
+      "description": "Short light pointing around the left part of the rounded crest.",
+      "guide": {
+        "shape": "polyline",
+        "fill": "#F7DFAB",
+        "strokeWidth": 0.12,
+        "points": [[0.08,0.92],[0.24,0.63],[0.40,0.43],[0.54,0.35],[0.65,0.38]]
+      }
+    }
+  ]
+}
