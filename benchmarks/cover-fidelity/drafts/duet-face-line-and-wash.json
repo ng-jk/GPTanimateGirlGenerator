@@ -1,0 +1,50 @@
+{
+  "mode": "edit",
+  "canvas": {"width": 954, "height": 1648},
+  "brief": "Refine the two adult faces on the existing tall Duet manga cover. Keep their identity, geometry and pose.",
+  "focal": "Separate tapered ink around the eyes, nose and mouths from the broad pale skin.",
+  "decisions": {
+    "moment": "Retain the downward glance above and the upward glance below.",
+    "values": "Keep the expressions legible at thumbnail size through a few clean dark strokes on brighter skin.",
+    "light": "Retain the light direction and the existing soft cheek blush.",
+    "space": "Keep both head silhouettes, features, glances and placements exactly.",
+    "color": "Retain the amber eyes, cool brown ink, pale blush and small warm cream hair glints.",
+    "material": "Use hand-tapered eyelash, nose and mouth strokes and a small untouched-paper catch where already present.",
+    "finish": "Return the entire 954 by 1648 portrait, including all original lettering and the untouched lower artwork."
+  },
+  "references": [
+    {
+      "id": "target",
+      "role": "target",
+      "file": "../reference-inputs/duet-small-cream-rose-hair-glints.png",
+      "use": "Edit and return this whole generated cover. Retain its character designs, silhouettes, geometry, expressions and lettering."
+    },
+    {
+      "id": "window",
+      "role": "layout",
+      "file": "../reference-inputs/duet-face-line-and-wash-overlay.png",
+      "use": "The transparent outline identifies each face window. Use the guide only to locate the changes. Deliver the clean cover."
+    },
+    {
+      "id": "ink-board",
+      "role": "finish",
+      "file": "../reference-inputs/duet-face-ink-board.png",
+      "use": "Look only at the way the sample separates fine tapered linework from light skin planes. Keep the two target characters and their existing features, angles and glances."
+    }
+  ],
+  "change": [
+    "Change only the ink on the two existing faces. In the standing face, keep the fine glasses wire separate from the warm gray lower-lid line, and let it disappear briefly where light hits. On the seated face, link the visible upper lashes into one tapered charcoal-plum line, with the center thin and the outer tip strong. Keep the current iris, angle and a single small catch. Preserve both nose shapes and each small smile. Define the mouths with a short soft plum join that tapers into the light, and use a fine broken contour only under the seated chin and along the shaded jaw turn. Retain the existing skin paint and shadows, eye color, glasses, ears, hair and all highlights outside the two faces."
+  ],
+  "preserve": [
+    "Hold both original faces, ear jewelry, hair edges and warm cream highlights exactly. Keep both head widths and brow shapes, each original gaze, white gaps, original trim, exact cover printing, uniform, book, hand, brass chair, both legs and everything outside the two face windows."
+  ],
+  "exclude": [
+    "outline around an entire face",
+    "doubled eyelid or glasses wires",
+    "glitter patches",
+    "widened eyes",
+    "different face angle",
+    "guide marks",
+    "new printing"
+  ]
+}

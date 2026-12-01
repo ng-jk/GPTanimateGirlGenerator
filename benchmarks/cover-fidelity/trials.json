@@ -43610,6 +43610,100 @@
       "nextCorrection": "Split the soft standing-crown patch into two narrow flecks.",
       "origin": "generated-retouch",
       "variant": "Duet localized cream and rose hair reflections over the words-only petrol repaint"
+    },
+    {
+      "candidate": "duet-face-line-and-wash-fine-ink-and-wash.png",
+      "sha256": "0946fb70631c970bf378e28efc0ea32a5ef3247d5a42fdb0980fe0d7534a83cf",
+      "references": [
+        "ref-18"
+      ],
+      "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+      "reviewer": "independent blind visual reviewer, Duet face line and wash 1",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 15,
+          "evidence": "The heads sit farther apart."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "Peach skin and amber upholstery dominate."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The red lower glasses rim and fine mouth line approach the source."
+        },
+        "material": {
+          "score": 13,
+          "evidence": "The jaw plane is better defined, while braid highlights retain a polished finish."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The title and badge hierarchy aligns, with finer credits."
+        }
+      },
+      "quality": {
+        "score": 92,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
+      },
+      "type": {
+        "score": 95,
+        "evidence": "Blind recognition as a printed manga cover."
+      },
+      "nextCorrection": "Cool the cheek wash toward pale pink and retain the defined glasses contour.",
+      "origin": "generated-retouch",
+      "variant": "Duet fine ink with broad cheek light and a shorter muted jaw shadow requested"
+    },
+    {
+      "candidate": "duet-face-line-and-wash-fine-ink.png",
+      "sha256": "c4797353bea38b7de8beead9a95456f82dc240fabe9ef09a260f5e33e77e1c97",
+      "references": [
+        "ref-18"
+      ],
+      "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+      "reviewer": "independent blind visual reviewer, Duet face line and wash 1",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 15,
+          "evidence": "The open space between heads is wider."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "Peach skin and orange upholstery are warmer."
+        },
+        "drawing": {
+          "score": 13,
+          "evidence": "The lower glasses rim is faint and the upper lashes are bold."
+        },
+        "material": {
+          "score": 12,
+          "evidence": "The cheek-to-neck transition is especially smooth, with hard jewelry glints."
+        },
+        "typography": {
+          "score": 17,
+          "evidence": "The serif and badge match the hierarchy, with finer credits."
+        }
+      },
+      "quality": {
+        "score": 91,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
+      },
+      "type": {
+        "score": 95,
+        "evidence": "Blind recognition as a printed manga cover."
+      },
+      "nextCorrection": "Add a fine chin contour and a cooler, more angular neck shadow.",
+      "origin": "generated-retouch",
+      "variant": "Duet fine ink around the eyes, glasses and mouth with the same skin paint requested"
     }
   ],
   "crossChecks": [
@@ -71782,6 +71876,160 @@
         "type": 95
       },
       "note": "Divide the pink arc into smaller tapered cream-and-rose marks."
+    },
+    {
+      "candidate": "duet-small-cream-rose-hair-glints.png",
+      "reference": "ref-18",
+      "group": "duet-face-line-and-wash-1",
+      "scores": {
+        "style": 72,
+        "quality": 91,
+        "type": 95
+      },
+      "note": "Replace the continuous white jaw rim with a thin dark contour and short reflected highlights."
+    },
+    {
+      "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "reference": "ref-18",
+      "group": "duet-face-line-and-wash-1",
+      "scores": {
+        "style": 81,
+        "quality": 90,
+        "type": 95
+      },
+      "note": "Lower the chair-back crest slightly to reduce the gold field behind the reclining face."
+    },
+    {
+      "candidate": "duet-face-line-and-wash-fine-ink-and-wash.png",
+      "reference": "ref-18",
+      "group": "duet-face-line-and-wash-2",
+      "scores": {
+        "style": 79,
+        "quality": 89,
+        "type": 92
+      },
+      "note": "Break the broad hair highlights into irregular blue and pink strokes."
+    },
+    {
+      "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "reference": "ref-18",
+      "group": "duet-face-line-and-wash-2",
+      "scores": {
+        "style": 85,
+        "quality": 90,
+        "type": 95
+      },
+      "note": "Lower the chair back to recover white space between the faces."
+    },
+    {
+      "candidate": "duet-face-line-and-wash-fine-ink.png",
+      "reference": "ref-18",
+      "group": "duet-face-line-and-wash-2",
+      "scores": {
+        "style": 78,
+        "quality": 86,
+        "type": 91
+      },
+      "note": "Draw the upper mouth as a fine, closed crease."
+    },
+    {
+      "candidate": "duet-small-cream-rose-hair-glints.png",
+      "reference": "ref-18",
+      "group": "duet-face-line-and-wash-2",
+      "scores": {
+        "style": 80,
+        "quality": 87,
+        "type": 92
+      },
+      "note": "Narrow the upper nose and mouth highlight to recover the contour."
+    },
+    {
+      "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "reference": "ref-18",
+      "group": "duet-face-line-and-wash-3",
+      "scores": {
+        "style": 73,
+        "quality": 82,
+        "type": 90
+      },
+      "note": "Lower the chair back to reopen the white interval."
+    },
+    {
+      "candidate": "duet-face-line-and-wash-fine-ink.png",
+      "reference": "ref-18",
+      "group": "duet-face-line-and-wash-3",
+      "scores": {
+        "style": 76,
+        "quality": 86,
+        "type": 93
+      },
+      "note": "Redraw the upper mouth and glasses as continuous ink contours."
+    },
+    {
+      "candidate": "duet-small-cream-rose-hair-glints.png",
+      "reference": "ref-18",
+      "group": "duet-face-line-and-wash-3",
+      "scores": {
+        "style": 77,
+        "quality": 87,
+        "type": 93
+      },
+      "note": "Render the upper mouth as a short, closed ink shape."
+    },
+    {
+      "candidate": "duet-face-line-and-wash-fine-ink-and-wash.png",
+      "reference": "ref-18",
+      "group": "duet-face-line-and-wash-3",
+      "scores": {
+        "style": 79,
+        "quality": 88,
+        "type": 94
+      },
+      "note": "Break the broad hair highlights into tapered blue-pink strokes."
+    },
+    {
+      "candidate": "duet-face-line-and-wash-fine-ink.png",
+      "reference": "ref-18",
+      "group": "duet-face-line-and-wash-4",
+      "scores": {
+        "style": 72,
+        "quality": 87,
+        "type": 94
+      },
+      "note": "Taper the lip glints and paint the cheeks in broader pink washes."
+    },
+    {
+      "candidate": "duet-small-cream-rose-hair-glints.png",
+      "reference": "ref-18",
+      "group": "duet-face-line-and-wash-4",
+      "scores": {
+        "style": 71,
+        "quality": 85,
+        "type": 93
+      },
+      "note": "Redraw the lower jaw with a thin colored contour and soften the adjoining shadow edge."
+    },
+    {
+      "candidate": "duet-face-line-and-wash-fine-ink-and-wash.png",
+      "reference": "ref-18",
+      "group": "duet-face-line-and-wash-4",
+      "scores": {
+        "style": 75,
+        "quality": 89,
+        "type": 95
+      },
+      "note": "Extend the tapered contours to the lower eye and ear and reduce the white rim light."
+    },
+    {
+      "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "reference": "ref-18",
+      "group": "duet-face-line-and-wash-4",
+      "scores": {
+        "style": 77,
+        "quality": 89,
+        "type": 95
+      },
+      "note": "Lower the backrest to reopen the white interval between the figures."
     }
   ]
 }

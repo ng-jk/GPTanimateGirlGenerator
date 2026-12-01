@@ -1565,6 +1565,16 @@ Mean saturation in the upper-head crop fell from 0.374 on the direct input to 0.
 
 The finish scores kept the new variants out of the shortlist. The ten selected covers still average 83.7 for style, with zero at 100. The ledger contains 946 renders and 2,360 blind rechecks. [Exact prompts, crop recipes, and blind comparisons](duet-petrol-crowns-and-warm-glints-study.json)
 
+## Comparing fine facial ink and pale wash on Duet
+
+Two GPT Image edits started from the warm hair-glint render. They shared face outlines and a board of source paint crops. One requested fine ink around the glasses, eyes and mouths. The other used the same line treatment and requested broader pale cheek planes with a shorter jaw shadow. Four independent reviewers scored both edits alongside the direct input and selected cover. Each image occupied each letter position once.
+
+The ink-and-wash edit scored 75, 79, 79 and 75 for style, 92, 89, 88 and 89 for illustration finish, and 95, 92, 94 and 95 for printed manga cover recognition. It won three of four style comparisons against its direct input and one against the selection. It scored higher than the ink-only edit in all four comparisons. Reviewers preferred its readable lower glasses rim and fine upper mouth line. They still found the skin warmer and glossier and the hair reflections broader than in the reference. The selected cover's broken hair lights and painted shadow planes gave it a stronger match in three of four comparisons.
+
+Both edits returned 954 × 1649 and stayed within 0.13% of the reference aspect ratio. The ink-only edit changed 7.22% of sampled pixels inside the two plan polygons and 1.53% outside them. The ink-and-wash edit changed 12.09% inside and 1.67% outside. Mean luminance in the seated face crop was 0.573 on the direct input, 0.583 on the ink-only edit and 0.578 on the ink-and-wash edit, against 0.610 in the reference. That crop includes skin, hair and surrounding paper.
+
+The ten-cover shortlist still averages 83.7 for style, with zero at 100. The ledger contains 948 renders and 2,374 blind rechecks. [Wording matrix, exact prompts, region plans and four blind reviews](duet-face-line-and-wash-study.json)
+
 ## Run the benchmark
 
 1. Crop out phone and player elements. The reusable study drafts look for numbered crops in the local `reference-inputs/` folder beside `drafts/`.
