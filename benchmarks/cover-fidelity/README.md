@@ -24,7 +24,7 @@ The single-reference action pilot measured 0.519 mean luma and 0.163 dark share 
 
 ## Current ten-cover selection
 
-The ten selected new-artwork studies average **83.4/100** for style, with a range of **79–86/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 93–98. All ten renders are within 0.13% of their reference aspect ratios. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
+The ten selected new-artwork studies average **84.2/100** for style, with a range of **79–86/100** in their recorded selection reviews. Those reviews put illustration at 90–94 and manga-cover type at 94–98. All ten renders are within 0.13% of their reference aspect ratios. The strict style gate reviews ten origin-eligible covers and accepts zero at 100/100. [Selected reviews](reviews.json) · [Trial ledger](trials.json)
 
 ## Edge contacts and silhouette
 
@@ -1584,6 +1584,16 @@ The plate-guided edit scored 79, 78, 76 and 81 for style, 86, 89, 90 and 91 for 
 The plate-guided version returned the exact 954 × 1648 draft canvas. It changed 2.75% of sampled pixels outside the planned rim and 1.13% in the protected seated-head polygon. The words-only version returned 989 × 1591, which is 7.32% wider in aspect ratio than the reference, so it has no aligned drift measurement. In the matched chair crop, near-white coverage was 28.80% on the selected cover, 46.14% with the plate, 54.85% with words alone and 61.55% on the tall refit. The source crop measured 7.97% and also contains the overlapping hand, arm and flower.
 
 The plate-guided edit missed the finish minimum in two reviews and lost one style comparison against the selected cover. The ten selected covers still average 83.7 for style, with zero at 100. The ledger contains 950 renders and 2,388 blind rechecks. [Exact prompts, placement plate, measurements and four blind reviews](duet-shoulder-height-brass-study.json)
+
+## Restoring a curved brass reflection on Duet
+
+Two GPT Image renders repainted the crest and the armrest beneath the hand with the same wording and location guide. One included two source material crops. The version with crops scored 77, 84, 76 and 77 for style, above the other version's 75, 81, 74 and 75. Both lost all four matched comparisons with the previous shortlist and with the direct input. Reviewers found the separate pale and brown patches too flat and detached from the brass curve. The crop-guided cover returned the exact 954 × 1648 trim and changed 6.70% of sampled pixels outside the planned paint regions. The version without crops returned 989 × 1591, 7.32% wider than the source ratio.
+
+A follow-up kept the direct input's curved armrest reflection. It repainted just the upper crest with a narrow white-pink core, a small break and a softened edge. It won all three matched style comparisons with the previous shortlist at 86 against 81, 80 and 81 and all three against the direct input, which scored 85 each time. Illustration finish was 93, 92 and 92, with printed manga cover recognition at 97, 96 and 96. Reviewers found the glint wrapped around the crest more convincingly. They still saw a smooth band below it and weaker separation around the lower credits.
+
+The follow-up returned the exact 954 × 1648 canvas. It changed 9.24% of sampled pixels within the small crest polygon, 1.50% outside it and 1.33% within the protected foreground armrest polygon. Mean luminance in the larger crest crop rose from 0.597 to 0.601, against 0.490 in the source. The measured region includes surfaces beyond the highlight.
+
+The follow-up replaces Duet at 86 for style, up from the previous recorded selection score of 81. The ten-cover average rises from 83.7 to 84.2, with zero at 100. The ledger contains 953 renders and 2,410 blind rechecks. [Exact prompts, crop and polygon plans, measurements and seven blind reviews](duet-faceted-brass-reflections-study.json)
 
 ## Run the benchmark
 

@@ -43798,6 +43798,147 @@
       "nextCorrection": "Replace the diffuse glow with larger gold and umber reflection shapes.",
       "origin": "generated-retouch",
       "variant": "Duet shoulder-height brass rim using location wording only"
+    },
+    {
+      "candidate": "duet-faceted-brass-reflections-words.png",
+      "sha256": "087e9989cda80b2083860882dc424b365152f3db69d716436dbde3e60ac864c5",
+      "references": [
+        "ref-18"
+      ],
+      "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+      "reviewer": "independent blind visual reviewer, duet-faceted-brass-reflections 1",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The low backrest leaves a similar white gap."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "The amber field has less tonal range, with purple-brown shadows."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The braid and epaulette have denser fine detail."
+        },
+        "material": {
+          "score": 12,
+          "evidence": "The pale gold and burgundy patches have uniform fills and abrupt edges that flatten the brass."
+        },
+        "typography": {
+          "score": 16,
+          "evidence": "The title and badge hold the hierarchy, while the narrow credits have less weight."
+        }
+      },
+      "quality": {
+        "score": 82,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
+      },
+      "type": {
+        "score": 94,
+        "evidence": "Blind recognition as a printed manga cover."
+      },
+      "nextCorrection": "Break the flat brass patches into narrow bright cores, soft gold transitions and shaped dark reflections.",
+      "origin": "generated-retouch",
+      "variant": "Duet faceted brass repaint with the location outline"
+    },
+    {
+      "candidate": "duet-faceted-brass-reflections-crop-board.png",
+      "sha256": "36ba75d16a230dad469306a6827fb68c0f51de07bd8539eddd0106b27f71a5fd",
+      "references": [
+        "ref-18"
+      ],
+      "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+      "reviewer": "independent blind visual reviewer, duet-faceted-brass-reflections 1",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 17,
+          "evidence": "The two figures and low gold crest hold the broad diagonal."
+        },
+        "values": {
+          "score": 15,
+          "evidence": "Orange midtones and cream islands dominate, with fewer narrow pink-white accents."
+        },
+        "drawing": {
+          "score": 15,
+          "evidence": "The hand drapes similarly, with sharper nails and tendons."
+        },
+        "material": {
+          "score": 14,
+          "evidence": "The gradual base tones imply curvature, while separate bulbous highlights interrupt the sheen."
+        },
+        "typography": {
+          "score": 16,
+          "evidence": "The serif title anchors the cover, with a smaller imprint and lighter credit block."
+        }
+      },
+      "quality": {
+        "score": 85,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
+      },
+      "type": {
+        "score": 95,
+        "evidence": "Blind recognition as a printed manga cover."
+      },
+      "nextCorrection": "Join the pale armrest patches into a tapered streak that follows the curvature beneath the hand.",
+      "origin": "generated-retouch",
+      "variant": "Duet faceted brass repaint with the same wording and a board of source material crops"
+    },
+    {
+      "candidate": "duet-crest-reflected-light.png",
+      "sha256": "73bf88bbc250904920fff4e77c598ea588735c0d8a568cdd7a5185d2eb401910",
+      "references": [
+        "ref-18"
+      ],
+      "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+      "reviewer": "independent blind visual reviewer, duet-crest-reflected-light 1",
+      "method": "independent-visual",
+      "scales": {
+        "thumbnail": true,
+        "detail": true
+      },
+      "axes": {
+        "layout": {
+          "score": 18,
+          "evidence": "The low crest preserves space between the figures."
+        },
+        "values": {
+          "score": 17,
+          "evidence": "Gold runs warmer and more uniformly amber than the source’s yellow and plum."
+        },
+        "drawing": {
+          "score": 16,
+          "evidence": "The eyes are sharp while the hair breaks into more fine strands."
+        },
+        "material": {
+          "score": 17,
+          "evidence": "The soft crest glint gives volume, though the surrounding amber is smoother."
+        },
+        "typography": {
+          "score": 18,
+          "evidence": "The oversized title and issue badge carry the hierarchy, with tighter credit separation."
+        }
+      },
+      "quality": {
+        "score": 93,
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
+      },
+      "type": {
+        "score": 97,
+        "evidence": "Blind recognition as a printed manga cover."
+      },
+      "nextCorrection": "Add a small irregular lemon-white reflection below the main crest highlight.",
+      "origin": "generated-retouch",
+      "variant": "Duet narrow crest reflection with the large foreground armrest light retained"
     }
   ],
   "crossChecks": [
@@ -72278,6 +72419,248 @@
         "type": 93
       },
       "note": "Lower the chair edge behind the face to recover white space around the hair."
+    },
+    {
+      "candidate": "duet-shoulder-height-brass-placement-plate.png",
+      "reference": "ref-18",
+      "group": "duet-faceted-brass-reflections-1",
+      "scores": {
+        "style": 80,
+        "quality": 88,
+        "type": 95
+      },
+      "note": "Sharpen and elongate the finger reflections along the armrest’s white-pink edge."
+    },
+    {
+      "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "reference": "ref-18",
+      "group": "duet-faceted-brass-reflections-1",
+      "scores": {
+        "style": 79,
+        "quality": 87,
+        "type": 95
+      },
+      "note": "Lower the backrest crest to restore the opening between the faces."
+    },
+    {
+      "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "reference": "ref-18",
+      "group": "duet-faceted-brass-reflections-2",
+      "scores": {
+        "style": 85,
+        "quality": 89,
+        "type": 95
+      },
+      "note": "Tighten the wide seatback streak into a thin cream highlight beside a broken plum reflection."
+    },
+    {
+      "candidate": "duet-faceted-brass-reflections-words.png",
+      "reference": "ref-18",
+      "group": "duet-faceted-brass-reflections-2",
+      "scores": {
+        "style": 81,
+        "quality": 83,
+        "type": 94
+      },
+      "note": "Join the highlight islands into a curved pink-white ribbon interrupted by tapered reflections aligned with the fingers."
+    },
+    {
+      "candidate": "duet-faceted-brass-reflections-crop-board.png",
+      "reference": "ref-18",
+      "group": "duet-faceted-brass-reflections-2",
+      "scores": {
+        "style": 84,
+        "quality": 86,
+        "type": 95
+      },
+      "note": "Narrow the second armrest highlight and carry a cool pink fringe into the adjacent plum band."
+    },
+    {
+      "candidate": "duet-shoulder-height-brass-placement-plate.png",
+      "reference": "ref-18",
+      "group": "duet-faceted-brass-reflections-2",
+      "scores": {
+        "style": 88,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Break the armrest glare with three tapered plum-brown finger reflections."
+    },
+    {
+      "candidate": "duet-faceted-brass-reflections-words.png",
+      "reference": "ref-18",
+      "group": "duet-faceted-brass-reflections-3",
+      "scores": {
+        "style": 74,
+        "quality": 81,
+        "type": 94
+      },
+      "note": "Join the small armrest highlights into one curved band broken by soft finger shadows."
+    },
+    {
+      "candidate": "duet-faceted-brass-reflections-crop-board.png",
+      "reference": "ref-18",
+      "group": "duet-faceted-brass-reflections-3",
+      "scores": {
+        "style": 76,
+        "quality": 84,
+        "type": 94
+      },
+      "note": "Stretch the two highlights into a tapered white-pink streak beside a purple-brown reflection."
+    },
+    {
+      "candidate": "duet-shoulder-height-brass-placement-plate.png",
+      "reference": "ref-18",
+      "group": "duet-faceted-brass-reflections-3",
+      "scores": {
+        "style": 81,
+        "quality": 89,
+        "type": 95
+      },
+      "note": "Break up the backrest gradient with irregular rim glints and localized dark reflections."
+    },
+    {
+      "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "reference": "ref-18",
+      "group": "duet-faceted-brass-reflections-3",
+      "scores": {
+        "style": 79,
+        "quality": 87,
+        "type": 94
+      },
+      "note": "Lower the backrest beside the reclining head and give the exposed curve a narrow white glint."
+    },
+    {
+      "candidate": "duet-faceted-brass-reflections-crop-board.png",
+      "reference": "ref-18",
+      "group": "duet-faceted-brass-reflections-4",
+      "scores": {
+        "style": 77,
+        "quality": 87,
+        "type": 96
+      },
+      "note": "Connect the glints into a curved cream-to-pink band with a dark finger reflection."
+    },
+    {
+      "candidate": "duet-shoulder-height-brass-placement-plate.png",
+      "reference": "ref-18",
+      "group": "duet-faceted-brass-reflections-4",
+      "scores": {
+        "style": 83,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Break up the seatback’s broad brown reflection with a few narrow cream accents."
+    },
+    {
+      "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "reference": "ref-18",
+      "group": "duet-faceted-brass-reflections-4",
+      "scores": {
+        "style": 81,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Lower the seatback behind the shoulder to reopen the white gap."
+    },
+    {
+      "candidate": "duet-faceted-brass-reflections-words.png",
+      "reference": "ref-18",
+      "group": "duet-faceted-brass-reflections-4",
+      "scores": {
+        "style": 75,
+        "quality": 84,
+        "type": 95
+      },
+      "note": "Replace the patches with a curved reflection shifting from cream through pink to brown."
+    },
+    {
+      "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "reference": "ref-18",
+      "group": "duet-crest-reflected-light-1",
+      "scores": {
+        "style": 81,
+        "quality": 90,
+        "type": 96
+      },
+      "note": "Lower the crest behind the reclining head and concentrate the brightest gold near the rim."
+    },
+    {
+      "candidate": "duet-shoulder-height-brass-placement-plate.png",
+      "reference": "ref-18",
+      "group": "duet-crest-reflected-light-1",
+      "scores": {
+        "style": 85,
+        "quality": 92,
+        "type": 97
+      },
+      "note": "Vary the glint width and add a soft amber halo around its widest section."
+    },
+    {
+      "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "reference": "ref-18",
+      "group": "duet-crest-reflected-light-2",
+      "scores": {
+        "style": 80,
+        "quality": 88,
+        "type": 95
+      },
+      "note": "Lower the chair back behind the jaw and round the crest."
+    },
+    {
+      "candidate": "duet-shoulder-height-brass-placement-plate.png",
+      "reference": "ref-18",
+      "group": "duet-crest-reflected-light-2",
+      "scores": {
+        "style": 85,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Broaden the rim reflection and taper it along the crest’s shoulder."
+    },
+    {
+      "candidate": "duet-crest-reflected-light.png",
+      "reference": "ref-18",
+      "group": "duet-crest-reflected-light-2",
+      "scores": {
+        "style": 86,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Break up the dark band with soft lavender-brown reflections and a small cream hotspot."
+    },
+    {
+      "candidate": "duet-shoulder-height-brass-placement-plate.png",
+      "reference": "ref-18",
+      "group": "duet-crest-reflected-light-3",
+      "scores": {
+        "style": 85,
+        "quality": 91,
+        "type": 96
+      },
+      "note": "Vary the glint with a short cream core and a soft yellow edge, then break it where the curve turns."
+    },
+    {
+      "candidate": "duet-crest-reflected-light.png",
+      "reference": "ref-18",
+      "group": "duet-crest-reflected-light-3",
+      "scores": {
+        "style": 86,
+        "quality": 92,
+        "type": 96
+      },
+      "note": "Add narrow plum contact shadows directly beneath the resting fingertips."
+    },
+    {
+      "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
+      "reference": "ref-18",
+      "group": "duet-crest-reflected-light-3",
+      "scores": {
+        "style": 81,
+        "quality": 88,
+        "type": 95
+      },
+      "note": "Lower the crest apex and use a shorter curved cream reflection."
     }
   ]
 }

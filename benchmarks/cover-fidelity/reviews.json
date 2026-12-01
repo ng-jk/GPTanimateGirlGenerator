@@ -237,14 +237,13 @@
       "variant": "Rings rounded eyes with discrete catchlights and hair hanging behind separate shoulder pads"
     },
     {
-      "candidate": "duet-foreground-leg-light-and-crop-paint-and-crop.png",
-      "sha256": "0726225e9ddee74be85507d1d7dcde3f4e567126cd2eb2f85f74f39f2a53507f",
-      "origin": "generated-retouch",
-      "variant": "Duet foreground pale skin and shape, paint-and-crop",
+      "candidate": "duet-crest-reflected-light.png",
+      "sha256": "73bf88bbc250904920fff4e77c598ea588735c0d8a568cdd7a5185d2eb401910",
       "references": [
         "ref-18"
       ],
-      "reviewer": "independent blind visual reviewer, duet-foreground-leg-light-and-crop b",
+      "referenceSha256": "d7883bac6dd7e97d493aede7560e15ef2c06d66501d733e4276efdf4f0bddbf3",
+      "reviewer": "independent blind visual reviewer, duet-crest-reflected-light 1",
       "method": "independent-visual",
       "scales": {
         "thumbnail": true,
@@ -252,35 +251,37 @@
       },
       "axes": {
         "layout": {
-          "score": 17,
-          "evidence": "The overlapping figures and large bent-knee diagonal track the source. The chair back cuts higher through the center."
+          "score": 18,
+          "evidence": "The low crest preserves space between the figures."
         },
         "values": {
           "score": 17,
-          "evidence": "The broad, near-white highlight and dusty rose halftone are the closest palette match."
+          "evidence": "Gold runs warmer and more uniformly amber than the source’s yellow and plum."
         },
         "drawing": {
-          "score": 14,
-          "evidence": "The fine garment edges and tightly articulated gold trim feel busier than the source's heavier contours."
+          "score": 16,
+          "evidence": "The eyes are sharp while the hair breaks into more fine strands."
         },
         "material": {
-          "score": 16,
-          "evidence": "A crisp angular cast shadow meets a broad blended highlight in much the same way as the source. The chrome highlights are more faceted."
+          "score": 17,
+          "evidence": "The soft crest glint gives volume, though the surrounding amber is smoother."
         },
         "typography": {
-          "score": 17,
-          "evidence": "The large black title, upper Japanese line, volume badge and lower credits preserve the cover hierarchy. The credit outlines are crisper."
+          "score": 18,
+          "evidence": "The oversized title and issue badge carry the hierarchy, with tighter credit separation."
         }
       },
       "quality": {
         "score": 93,
-        "evidence": "Blind visual assessment of illustration finish in the whole cover."
+        "evidence": "Blind visual assessment of illustration finish across the whole cover."
       },
       "type": {
-        "score": 98,
-        "evidence": "Blind visual assessment of recognition as a printed manga volume."
+        "score": 97,
+        "evidence": "Blind recognition as a printed manga cover."
       },
-      "nextCorrection": "Strengthen the dark contour along the foreground figure where it meets the blue seat fabric."
+      "nextCorrection": "Add a small irregular lemon-white reflection below the main crest highlight.",
+      "origin": "generated-retouch",
+      "variant": "Duet narrow crest reflection with the large foreground armrest light retained"
     },
     {
       "candidate": "warden-front-plate-overlap-words.png",
