@@ -24,6 +24,17 @@ MCP OAuth in Codex, the web session at `platform.comfy.org`, and the Comfy API k
 
 With MOSS SFT and a configured adapter on a Custom Build, **LoRA timing** can apply the adapter throughout sampling or switch it on at a chosen point. Select **Start during sampling** and enter a whole percentage from 1 to 99. The default is 55%. Save a style to retain its timing and start point with the prompt, size and seed. Compare timings with the same prompt, seed and strength when composition drifts or highlights look overstated. Set strength to zero for an unadapted baseline.
 
+### Replay a reviewed cover
+
+Paste one of these original **Layout JSON** drafts into Studio and compile it. Use MOSS SFT at 864 × 1,488, LoRA strength 1.07 and a 23% start during sampling. The tested deployment uses the privately trained 224-step adapter. Set `MOSS_LORA_NAME` to that adapter’s exact filename in the deployment. A different adapter can change the render.
+
+| Layout draft | Seed | One blind review, full size / thumbnail |
+| --- | ---: | ---: |
+| [Kite Signal](../examples/moss/kite-signal.json) | 809227 | 90 / 90 |
+| [Tidal Prism](../examples/moss/tidal-prism.json) | 160721 | 91 / 92 |
+
+Studio replayed *Kite Signal* with every decoded RGB pixel identical on the same deployment. Other blind reviews scored both covers below 90 at full size. Use the drafts to reproduce the starting point and compare revisions at both sizes.
+
 ## Repaint materials while preserving the cover layout
 
 Use a MOSS SFT deployment that includes `moss_image_edit_lora_rank_64_bf16.safetensors`. Put the existing cover and a lossless grayscale PNG of the same dimensions in an isolated asset folder. White mask pixels request a repaint, black restores the original pixel, and gray blends the two. Draw the mask inside the garment, hair, or glove if the edge, typography and background should stay fixed. You can add a paint-reference image cropped to the materials you want the output to resemble.
