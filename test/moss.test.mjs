@@ -124,6 +124,22 @@ test('a masked repaint restores original pixels after denoising and uses the opt
   assert.throws(() => mossMaskedRepaint({ ...spec, denoise: 1.1 }), /denoising strength/);
 });
 
+test('a guided repaint uses the guide for sampling and the original for protected pixels', () => {
+  const spec = { image: 'cover.png', mask: 'mask.png', guideImage: 'guide.png', prompt: 'Correct the grip.', seed: 605213 };
+  const graph = mossMaskedRepaint({ ...spec, imageStrength: 0.6 });
+  assert.equal(graph['5'].inputs.image, 'cover.png');
+  assert.equal(graph['19'].inputs.image, 'guide.png');
+  assert.deepEqual(graph['8'].inputs.pixels, ['19', 0]);
+  for (const id of ['10', '11']) {
+    assert.deepEqual(graph[id].inputs['images.image_0'], ['19', 0]);
+    assert.equal(graph[id].inputs.image_strength, 0.6);
+  }
+  assert.deepEqual(graph['15'].inputs.destination, ['5', 0]);
+  assert.equal(mossMaskedRepaint(spec)['10'].inputs.image_strength, 0.9);
+  assert.throws(() => mossMaskedRepaint({ ...spec, guideImage: '../guide.png' }), /filename/);
+  assert.throws(() => mossMaskedRepaint({ ...spec, imageStrength: -0.1 }), /image strength/);
+});
+
 test('render output fetches private Comfy assets without sharing an API key with storage', async () => {
   const calls = [];
   const storage = 'https://storage.googleapis.com/comfy-test/image.png?X-Goog-Signature=example';

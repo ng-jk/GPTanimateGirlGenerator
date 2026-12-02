@@ -59,6 +59,8 @@ comfy deploy run --deployment <deployment-id> --workflow moss-data/repaint-workf
 
 The generator uses the SFT checkpoint and the stock edit LoRA. The graph masks denoising, decodes the result and copies the original cover back wherever the mask is black. In four live comparison renders, the decoded pixels outside the mask matched the input exactly. Compare the finished cover with its input at full size and as a thumbnail. The same fix can improve one cover and reduce the score of another.
 
+For a local shape correction, make a copy of the original and block in the intended rounded form on that copy. Save it as a same-size PNG and set `"guideImage": "guide.png"` in the repaint spec. Keep the original filename in `image`. The guide supplies the sampling input, and the compositor restores the original wherever the mask is black. A hand-repaint study used `"imageStrength": 0.6` and `"denoise": 0.86` on an enlarged crop. Start with a small mask around the shape and include enough space for the proposed outline. After placing a crop back on the full cover, compare the decoded pixels outside the full-resolution mask.
+
 ## Choose how to train
 
 A stock reference edit through MOSS-Image SFT verifies that Comfy can run a workflow that loads an existing LoRA. Custom style training also needs a way to prepare captioned images, run optimization, export reusable weights, and retrieve them for a fresh workflow.

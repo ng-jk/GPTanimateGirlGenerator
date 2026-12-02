@@ -23,6 +23,8 @@ Verify that the active graph loads the intended LoRA and base weights. Use actua
 
 For a local change to the paint inside an existing cover, generate an edit graph with `node comfy/masked-repaint-workflow.mjs <spec.json>` from the project root. Use a same-size PNG mask with white on the editable material and black on the original lettering and silhouette. After rendering, compare decoded pixels outside the mask and judge the edited cover at native and thumbnail size. [Masked repaint settings](https://github.com/ng-jk/GPTanimateGirlGenerator/blob/moss-comfy-training/docs/moss-comfy-training.md#repaint-materials-while-preserving-the-cover-layout)
 
+For a silhouette correction inside a small area, paint the intended form on a same-size copy and pass it as `guideImage`. Keep the untouched original in `image`. The model samples from the guide and composites onto the original through the mask. Include the new edge in the mask and judge the repair on the assembled cover.
+
 ## Prepare or train a style LoRA
 
 Start from a manually curated folder of permitted images. Use the bundled `scripts/audit_dataset.py` to verify dimensions, splits and exact duplicates. Keep unrelated files and device UI outside the training folder. Inspect recurring mastheads and subjects for possible overfitting. The project guide covers managed Cloud and Custom Build options. [MOSS training guide](https://github.com/ng-jk/GPTanimateGirlGenerator/blob/moss-comfy-training/docs/moss-comfy-training.md)
