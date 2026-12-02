@@ -24,16 +24,19 @@ MCP OAuth in Codex, the web session at `platform.comfy.org`, and the Comfy API k
 
 With MOSS SFT and a configured adapter on a Custom Build, **LoRA timing** can apply the adapter throughout sampling or switch it on at a chosen point. Select **Start during sampling** and enter a whole percentage from 1 to 99. The default is 55%. Save a style to retain its timing and start point with the prompt, size and seed. Compare timings with the same prompt, seed and strength when composition drifts or highlights look overstated. Set strength to zero for an unadapted baseline.
 
+Open **Sampling guidance** to change classifier-free guidance (CFG). Studio starts at 2.5 and saves guidance with each style. Use a fixed seed and prompt when comparing guidance settings. [ComfyUI KSampler input](https://github.com/Comfy-Org/ComfyUI/blob/master/nodes.py#L1453)
+
 ### Replay a reviewed cover
 
 In Studio, choose **Reviewed cover draft** to load the layout, size and seed. With MOSS SFT and the privately trained 224-step adapter configured on the Custom Build, Studio also fills in strength 1.07 and a 23% start during sampling. Set `MOSS_LORA_NAME` to the adapter’s exact filename in the deployment. A different adapter can change the render. Select **Compile prompt** to preview it or **Queue render** when the settings are ready.
 
-| Layout draft | Seed | One blind review, full size / thumbnail |
-| --- | ---: | ---: |
-| [Kite Signal](../examples/moss/kite-signal.json) | 809227 | 90 / 90 |
-| [Tidal Prism](../examples/moss/tidal-prism.json) | 160721 | 91 / 92 |
+| Layout draft | Seed | CFG | One blind review, full size / thumbnail |
+| --- | ---: | ---: | ---: |
+| [Kite Signal](../examples/moss/kite-signal.json) | 809227 | 2.5 | 90 / 90 |
+| [Tidal Prism](../examples/moss/tidal-prism.json) | 160721 | 2.5 | 91 / 92 |
+| [Latch](../examples/moss/latch.json) | 348062 | 1.9 | 90 / 92 |
 
-Studio replayed *Kite Signal* with every decoded RGB pixel identical on the same deployment. Other blind reviews scored both covers below 90 at full size. Use the drafts to reproduce the starting point and compare revisions at both sizes.
+Studio replayed *Kite Signal* and *Latch* with every decoded RGB pixel identical on the same deployment. Scores for a given image can vary across blind reviews. Use the drafts to reproduce the starting point and compare revisions at both sizes.
 
 ## Repaint materials while preserving the cover layout
 

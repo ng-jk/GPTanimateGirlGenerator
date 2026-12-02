@@ -17,6 +17,8 @@ If the project is running locally, open `/moss` to compile Caption or Layout dra
 
 For an SFT style adapter on a Custom Build, compare **Throughout sampling** and **Start during sampling** at the same strength if the adapter changes composition or surface finish too much. The scheduled start defaults to 55% denoising progress. Record the start percentage with the other render settings so another session can rerun the comparison.
 
+Record the sampler’s CFG value with the seed. Studio’s **Sampling guidance** starts at 2.5 and persists with saved styles. Select **Latch** from **Reviewed cover draft** to load the 1.9 CFG example. Compare guidance values at the same seed and prompt when testing their effect.
+
 Use the configured Comfy Cloud MCP server with OAuth or the configured server credential. Check `get_server_info` when connection status is unknown. Find a suitable MOSS template and inspect its editable inputs. Choose text-to-image for a style LoRA. Choose the reference-conditioned edit workflow when the supplied image is meant to directly influence the output.
 
 Verify that the active graph loads the intended LoRA and base weights. Use actual job status and output retrieval to report completion. Record the prompt, seed, canvas size, model, adapter strength, output and any visual differences. To measure style transfer, compare the same prompts and seeds with the trained LoRA enabled and disabled.

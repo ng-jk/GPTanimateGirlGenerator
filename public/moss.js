@@ -1,11 +1,12 @@
 const el = (id) => document.getElementById(id);
 const form = el('draft-form');
 const historyKey = 'moss-studio-recent-job';
-const presetFields = ['draft', 'draft-type', 'reference', 'width', 'height', 'seed', 'strength', 'lora-timing', 'lora-start'];
+const presetFields = ['draft', 'draft-type', 'reference', 'width', 'height', 'seed', 'strength', 'cfg', 'lora-timing', 'lora-start'];
 const presetsKey = 'moss-studio-style-presets';
 const reviewedCovers = new Map([
   ['kite-signal', { title: 'Kite Signal', seed: 809227 }],
   ['tidal-prism', { title: 'Tidal Prism', seed: 160721 }],
+  ['latch', { title: 'Latch', seed: 348062, cfg: 1.9 }],
 ]);
 const reviewedAdapter = 'moss-lora-224-steps-196a0b8fe2bb4bc5a9730d2b17651203.safetensors';
 let config;
@@ -160,6 +161,8 @@ el('example').addEventListener('change', async () => {
     el('width').value = draft.width;
     el('height').value = draft.height;
     el('seed').value = example.seed;
+    el('cfg').value = example.cfg ?? 2.5;
+    el('guidance-settings').open = example.cfg !== undefined;
     el('reference').value = '';
     const canReplay = config?.lateLora && config.adapter === reviewedAdapter;
     if (canReplay) {
@@ -210,6 +213,7 @@ el('preset-list').addEventListener('change', () => {
   cancelExampleLoad();
   el('lora-timing').value = 'full';
   el('lora-start').value = '55';
+  el('cfg').value = '2.5';
   for (const id of presetFields) {
     if (typeof saved.settings?.[id] === 'string' && (!el(id).disabled || id === 'lora-start')) {
       el(id).value = saved.settings[id];
@@ -218,6 +222,9 @@ el('preset-list').addEventListener('change', () => {
   if (!el('lora-timing').value) el('lora-timing').value = 'full';
   const start = el('lora-start').valueAsNumber;
   if (!Number.isInteger(start) || start < 1 || start > 99) el('lora-start').value = '55';
+  const cfg = el('cfg');
+  if (!cfg.validity.valid) cfg.value = '2.5';
+  el('guidance-settings').open = cfg.valueAsNumber !== 2.5;
   showLoraStart();
   el('preset-name').value = saved.name;
   el('draft-type').dispatchEvent(new Event('change'));
@@ -226,6 +233,8 @@ el('preset-list').addEventListener('change', () => {
   requestKey = undefined;
   el('preset-status').textContent = `Loaded ${saved.name}.`;
 });
+
+el('cfg').addEventListener('invalid', () => { el('guidance-settings').open = true; });
 
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
@@ -251,7 +260,7 @@ form.addEventListener('submit', async (event) => {
     requestKey ??= crypto.randomUUID();
     const job = await request('/api/moss/jobs', {
       ...input, idempotency: requestKey, width: el('width').valueAsNumber, height: el('height').valueAsNumber,
-      seed: el('seed').valueAsNumber, strength: el('strength').valueAsNumber,
+      seed: el('seed').valueAsNumber, strength: el('strength').valueAsNumber, cfg: el('cfg').valueAsNumber,
       loraTiming: el('lora-timing').disabled ? 'full' : el('lora-timing').value,
       loraStartPercent: el('lora-start').disabled ? undefined : el('lora-start').valueAsNumber,
     });

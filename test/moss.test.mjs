@@ -73,6 +73,8 @@ test('Studio shows the configured checkpoint and rejects unsupported checkpoint 
   assert.equal(graph['1'].inputs.unet_name, sft.model);
   assert.equal(graph['4'].inputs.lora_name, sft.adapter);
   assert.equal(graph['8'].inputs.steps, 36);
+  assert.equal(graph['8'].inputs.cfg, 2.5);
+  assert.equal(mossRender({ prompt: 'A painted cup.', width: 256, height: 256, seed: 1, cfg: 1.9 })['8'].inputs.cfg, 1.9);
 });
 
 test('late LoRA timing uses a conditioning hook and preserves the zero-strength baseline', async () => {
@@ -85,6 +87,9 @@ test('late LoRA timing uses a conditioning hook and preserves the zero-strength 
     checkpoint: mossModels.sft, adapter: env.MOSS_LORA_NAME, steps: 36, strength: 1.07 };
   await assert.rejects(managed.submit({ ...settings, idempotency: jobId, loraTiming: 'late' }), /requires MOSS SFT/);
   await assert.rejects(custom.submit({ ...settings, idempotency: jobId, loraTiming: 'invalid' }), /full or late/);
+  for (const cfg of [-1, 101, '1.9', null]) {
+    await assert.rejects(custom.submit({ ...settings, idempotency: jobId, cfg }), /Guidance must be/);
+  }
   for (const percentage of [0, 100, 12.5, '23', null]) {
     await assert.rejects(custom.submit({ ...settings, idempotency: jobId, loraTiming: 'late', loraStartPercent: percentage }), /whole percent/);
   }

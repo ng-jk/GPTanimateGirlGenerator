@@ -26,6 +26,7 @@
           <option value="">Choose a draft</option>
           <option value="kite-signal">Kite Signal</option>
           <option value="tidal-prism">Tidal Prism</option>
+          <option value="latch">Latch</option>
         </select>
         <p class="help" id="example-status" role="status">Loads the layout and settings for the selected cover.</p>
         <label for="draft-type">Draft format</label>
@@ -51,6 +52,11 @@
           <label>Seed <input id="seed" type="number" min="0" max="9007199254740991" value="73521" required></label>
           <label>LoRA strength <input id="strength" type="number" min="0" max="1.5" step="0.01" value="0" required disabled></label>
         </div>
+        <details class="presets" id="guidance-settings">
+          <summary>Sampling guidance</summary>
+          <label for="cfg">Guidance (CFG)</label>
+          <input id="cfg" type="number" min="0" max="100" step="any" value="2.5" required>
+        </details>
         <label id="lora-timing-field" hidden>LoRA timing
           <select id="lora-timing" disabled>
             <option value="full">Throughout sampling</option>
