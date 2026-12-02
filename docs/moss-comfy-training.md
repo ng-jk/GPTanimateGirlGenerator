@@ -97,6 +97,10 @@ The repository includes a [version-pinned build definition](../comfy/comfy-build
 4. Add the downloaded file privately to the deployment with `comfy deploy models add <deployment-id> <file> --type loras` if enabled for the workspace. Otherwise, attach it as a private local model to the Build and deploy that release. Run `node comfy/smoke-workflow.mjs reload <exact-filename>` to generate the reload graph. Run a separate job with that graph and compare it to the graph produced with `baseline`. Keep the seed and checkpoint fixed. A successful job with no LoRA key mismatches and a changed image verifies that the adapter had an effect.
 5. Start a ZIP pilot only after the synthetic test passes all three stages. Keep the resulting adapter private. On a dedicated test deployment, scale to zero between jobs and review storage billing when the work is finished. [Custom Builds](https://docs.comfy.org/development/deploy/cloud-custom-builds) · [Deployment guide](https://docs.comfy.org/development/deploy/cloud) · [Comfy CLI](https://github.com/Comfy-Org/comfy-cli)
 
+### Resume an exported adapter
+
+The core trainer reads the completed step count from the filename supplied to `MossTrainLoRA` as `existing_lora`. Make a byte-identical copy of an export such as `moss-lora-224-steps-<id>.safetensors` named `moss_224_steps_<id>.safetensors`. Compare the SHA-256 of both files, register the copy privately with `comfy deploy models add`, and pass that exact name as `existing_lora`. Keep the checkpoint and rank from the original training run. Set `steps` to the number of additional steps. A verified continuation from 224 with 96 additional steps exported weights with `training_steps=320`.
+
 ## Prepare the dataset locally
 
 Keep source archives, prepared images, captions and weights under a local folder such as `moss-data/`. Inspect the archive before extracting any training input. Remove irrelevant images and crop device or player UI. Favor clean artwork with fewer recurring logos and text overlays. Keep every crop from the same original in the same split. Reserve some full covers for evaluation before making crops or augmentations.
