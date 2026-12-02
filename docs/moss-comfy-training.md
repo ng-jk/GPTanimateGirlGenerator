@@ -34,7 +34,7 @@ A check on 2 December 2026 in a managed Standard workspace found `TrainLoraNode`
 
 ## Custom Build smoke test
 
-The repository includes a [version-pinned build definition](../comfy/comfy-build.yaml), an [export node](../comfy/custom_nodes/moss_lora_artifact/__init__.py) and a [workflow generator](../comfy/smoke-workflow.mjs). The train graph creates a 256 × 256 synthetic color field and trains rank 4 for four steps against MOSS Base BF16. The export node writes the trainer’s tensor map to a real `.safetensors` file and reports a file output. The spec passed offline validation with official Comfy CLI 1.29. The Cloud worker’s capture of that output still needs a live test.
+The repository includes a [version-pinned build definition](../comfy/comfy-build.yaml), [training and export nodes](../comfy/custom_nodes/moss_lora_artifact/__init__.py), and a [workflow generator](../comfy/smoke-workflow.mjs). The train graph creates a 256 × 256 synthetic color field and trains rank 4 for four steps against MOSS Base BF16. An initial Cloud run failed in Comfy’s AIMDO memory compiler. The project’s `MossTrainLoRA` runs the core trainer with that optimization disabled for the duration of the training node. The corrected Build on Standard ran all four steps on a 48 GB worker, exported an 18.6 MB `.safetensors` asset, and loaded the private deployment LoRA in a separate render. The render reported 201 applied MOSS patches and produced a different image at the same prompt and seed.
 
 1. Sign in to the [Developer Platform](https://platform.comfy.org/) or run `comfy cloud login`. Run the Build and deployment commands with authorized workspace access. Copy the `comfy` folder into an ignored working directory before `comfy build push` so remote Build IDs stay outside Git.
 2. Validate the Build, push it, cut a Linux/NVIDIA release and deploy to a GPU with enough VRAM for training. Use zero always-warm workers. These commands work from the repository root with Node 22 and the official Comfy CLI installed.
@@ -65,6 +65,15 @@ python skills/moss-comfy-workflow/scripts/audit_dataset.py moss-data/covers --ho
 ```
 
 The audit lists each file's decoded dimensions, byte fingerprint and split. Exact decoded duplicates, unreadable files and a missing split cause the command to fail. Inspect visual near-duplicates, captions and embedded typography separately. Write stdout to a private JSON file if you want to keep the audit.
+
+After the synthetic test passes, create a private JSON array with 2 to 16 training pairs. Give each entry an `image` filename and a `caption` that describes that crop. Keep the image names unique and put the images used by the manifest in a dedicated asset folder. Keep holdout covers outside that folder. Prepare the training images at the same resolution. The [pilot graph generator](../comfy/pilot-workflow.mjs) pairs every crop with its caption in order and trains rank 8 for 96 steps. The live Standard pilot completed with 16 individually captioned 576 × 992 crops and exported a verified 36.4 MB adapter.
+
+```sh
+node comfy/pilot-workflow.mjs moss-data/train-manifest.json > moss-data/pilot-train.json
+comfy deploy run --deployment <deployment-id> --workflow moss-data/pilot-train.json --asset-root moss-data/train-inputs --output-dir moss-data/pilot-output
+```
+
+Download and check the pilot adapter, add it privately to the deployment, and compare original scenes against same-seed Base renders. Keep the trigger phrase, dimensions, sampler and seed fixed across each pair.
 
 ## Prepare prompts and render
 

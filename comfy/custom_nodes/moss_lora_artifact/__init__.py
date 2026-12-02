@@ -2,7 +2,28 @@ from pathlib import Path
 from uuid import uuid4
 
 import folder_paths
+from comfy.cli_args import args
+from comfy_extras.nodes_train import TrainLoraNode
 from safetensors.torch import save_file
+
+
+class MossTrainLoRA(TrainLoraNode):
+    @classmethod
+    def define_schema(cls):
+        schema = super().define_schema()
+        schema.node_id = "MossTrainLoRA"
+        schema.display_name = "Train MOSS LoRA"
+        return schema
+
+    @classmethod
+    def execute(cls, **inputs):
+        # AIMDO's inference allocation graph cannot capture this training forward.
+        compiler_was_disabled = args.disable_comfy_compiler
+        args.disable_comfy_compiler = True
+        try:
+            return super().execute(**inputs)
+        finally:
+            args.disable_comfy_compiler = compiler_was_disabled
 
 
 class MossSaveLoRAArtifact:
@@ -28,5 +49,8 @@ class MossSaveLoRAArtifact:
         return {"ui": {"files": [{"filename": filename, "subfolder": "", "type": "output"}]}}
 
 
-NODE_CLASS_MAPPINGS = {"MossSaveLoRAArtifact": MossSaveLoRAArtifact}
+NODE_CLASS_MAPPINGS = {
+    "MossTrainLoRA": MossTrainLoRA,
+    "MossSaveLoRAArtifact": MossSaveLoRAArtifact,
+}
 NODE_DISPLAY_NAME_MAPPINGS = {"MossSaveLoRAArtifact": "Export MOSS LoRA Artifact"}

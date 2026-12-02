@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { makeMossStudio } from '../lib/moss-studio.mjs';
-import { mossModels, mossRender, syntheticMossTraining } from '../lib/moss-workflows.mjs';
+import { mossModels, mossPilotTraining, mossRender, syntheticMossTraining } from '../lib/moss-workflows.mjs';
 
 const jobId = 'a386b441-7bba-4af0-8e0a-00a45bb7d06d';
 const assetId = '7d7c8b69-bef9-4ab0-b24b-2cfa9d757d77';
@@ -9,6 +9,7 @@ const assetId = '7d7c8b69-bef9-4ab0-b24b-2cfa9d757d77';
 test('the synthetic smoke trains on a generated image and reloads on the same Base checkpoint', () => {
   const training = syntheticMossTraining();
   assert.equal(training['4'].class_type, 'EmptyImage');
+  assert.equal(training['7'].class_type, 'MossTrainLoRA');
   assert.equal(training['7'].inputs.steps, 4);
   assert.equal(training['7'].inputs.rank, 4);
   assert.deepEqual(training['8'].inputs, { lora: ['7', 0], steps: ['7', 2] });
@@ -22,6 +23,20 @@ test('the synthetic smoke trains on a generated image and reloads on the same Ba
   assert.deepEqual(reload['8'].inputs, baseline['8'].inputs);
   assert.equal(reload['1'].inputs.unet_name, mossModels.base);
   assert.deepEqual(reload['1'], training['1']);
+});
+
+test('the pilot sends paired ordered image and caption lists within the core list node limits', () => {
+  const dataset = Array.from({ length: 16 }, (_, index) => ({ image: `image-${index}.png`, caption: `Caption ${index}` }));
+  const graph = mossPilotTraining(dataset);
+  assert.deepEqual(graph['4'].inputs, { 'inputs.input0': ['60', 0], 'inputs.input1': ['61', 0] });
+  assert.deepEqual(graph['5'].inputs, { 'inputs.input0': ['62', 0], 'inputs.input1': ['63', 0] });
+  assert.deepEqual(graph['61'].inputs['inputs.input7'], ['35', 0]);
+  assert.deepEqual(graph['63'].inputs['inputs.input7'], ['55', 0]);
+  assert.equal(graph['35'].inputs.image, dataset[15].image);
+  assert.equal(graph['55'].inputs.value, dataset[15].caption);
+  assert.equal(graph['7'].inputs.steps, 96);
+  assert.equal(graph['7'].inputs.rank, 8);
+  assert.throws(() => mossPilotTraining([dataset[0], dataset[0]]), /unique/);
 });
 
 test('render output fetches private Comfy assets without sharing an API key with storage', async () => {
