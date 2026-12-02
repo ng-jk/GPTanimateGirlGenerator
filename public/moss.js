@@ -7,6 +7,8 @@ const reviewedCovers = new Map([
   ['kite-signal', { title: 'Kite Signal', seed: 809227 }],
   ['tidal-prism', { title: 'Tidal Prism', seed: 160721 }],
   ['latch', { title: 'Latch', seed: 348062, cfg: 1.9 }],
+  ['lockkeeper', { title: 'Lockkeeper', seed: 528503 }],
+  ['plumb', { title: 'Plumb', seed: 509148, cfg: 1.9 }],
 ]);
 const reviewedAdapter = 'moss-lora-224-steps-196a0b8fe2bb4bc5a9730d2b17651203.safetensors';
 let config;

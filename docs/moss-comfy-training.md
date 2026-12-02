@@ -35,8 +35,10 @@ In Studio, choose **Reviewed cover draft** to load the layout, size and seed. Wi
 | [Kite Signal](../examples/moss/kite-signal.json) | 809227 | 2.5 | 90 / 90 |
 | [Tidal Prism](../examples/moss/tidal-prism.json) | 160721 | 2.5 | 91 / 92 |
 | [Latch](../examples/moss/latch.json) | 348062 | 1.9 | 90 / 92 |
+| [Lockkeeper](../examples/moss/lockkeeper.json) | 528503 | 2.5 | 91 / 93 |
+| [Plumb](../examples/moss/plumb.json) | 509148 | 1.9 | 90 / 91 |
 
-Studio replayed *Kite Signal* and *Latch* with every decoded RGB pixel identical on the same deployment. Scores for a given image can vary across blind reviews. Use the drafts to reproduce the starting point and compare revisions at both sizes.
+Studio replayed *Kite Signal*, *Latch* and *Lockkeeper* with every decoded RGB pixel identical on the same deployment. Scores for a given image can vary across blind reviews. One fresh review of *Lockkeeper* scored it 81/82 and another review of *Plumb* scored it 83/86. Use the drafts to reproduce the starting point and compare revisions at both sizes.
 
 ## Repaint materials while preserving the cover layout
 
