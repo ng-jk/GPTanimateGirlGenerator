@@ -9,6 +9,7 @@ const reviewedCovers = new Map([
   ['latch', { title: 'Latch', seed: 348062, cfg: 1.9 }],
   ['lockkeeper', { title: 'Lockkeeper', seed: 528503 }],
   ['plumb', { title: 'Plumb', seed: 509148, cfg: 1.9 }],
+  ['north-caliper', { title: 'North Caliper', seed: 348062 }],
 ]);
 const reviewedAdapter = 'moss-lora-224-steps-196a0b8fe2bb4bc5a9730d2b17651203.safetensors';
 let config;

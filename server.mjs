@@ -37,6 +37,7 @@ const staticFiles = {
   '/moss-examples/latch.json': ['examples/moss/latch.json', 'application/json; charset=utf-8'],
   '/moss-examples/lockkeeper.json': ['examples/moss/lockkeeper.json', 'application/json; charset=utf-8'],
   '/moss-examples/plumb.json': ['examples/moss/plumb.json', 'application/json; charset=utf-8'],
+  '/moss-examples/north-caliper.json': ['examples/moss/north-caliper.json', 'application/json; charset=utf-8'],
   '/craft-core.mjs': ['skills/gpt-image-prompt-craft/scripts/core.mjs', 'text/javascript; charset=utf-8'],
   '/craft-compiler/core.mjs': ['skills/gpt-image-prompt-craft/scripts/core.mjs', 'text/javascript; charset=utf-8'],
   '/craft-compiler/experiment.mjs': ['skills/gpt-image-prompt-craft/scripts/experiment.mjs', 'text/javascript; charset=utf-8'],

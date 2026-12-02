@@ -37,8 +37,9 @@ In Studio, choose **Reviewed cover draft** to load the layout, size and seed. Wi
 | [Latch](../examples/moss/latch.json) | 348062 | 1.9 | 90 / 92 |
 | [Lockkeeper](../examples/moss/lockkeeper.json) | 528503 | 2.5 | 91 / 93 |
 | [Plumb](../examples/moss/plumb.json) | 509148 | 1.9 | 90 / 91 |
+| [North Caliper](../examples/moss/north-caliper.json) | 348062 | 2.5 | 90 / 90 |
 
-Studio replayed *Kite Signal*, *Latch* and *Lockkeeper* with every decoded RGB pixel identical on the same deployment. Scores for a given image can vary across blind reviews. One fresh review of *Lockkeeper* scored it 81/82 and another review of *Plumb* scored it 83/86. Use the drafts to reproduce the starting point and compare revisions at both sizes.
+Studio replayed *Kite Signal*, *Latch* and *Lockkeeper* with every decoded RGB pixel identical on the same deployment. The *North Caliper* preset was checked against the execution graph from the reviewed cloud render. [See the full-size covers and their paired reviews](../examples/moss-reviewed/README.md).
 
 ## Repaint materials while preserving the cover layout
 
