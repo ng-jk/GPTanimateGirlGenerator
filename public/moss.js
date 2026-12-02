@@ -206,7 +206,7 @@ async function start() {
     const labels = [config.promptCraft ? 'Prompt Craft ready' : config.promptCraftSetup,
       config.comfy ? `${config.target} configured` : config.comfySetup];
     el('connection').textContent = labels.join(' · ');
-    el('adapter').textContent = config.adapter ? `${config.model} · ${config.adapter}` : `${config.model} · Base only`;
+    el('adapter').textContent = config.adapter ? `${config.model} · ${config.adapter}` : config.model;
     el('strength').disabled = !config.adapter;
     el('strength').value = config.adapter ? '0.8' : '0';
     if (config.comfy) {

@@ -39,6 +39,27 @@ test('the pilot sends paired ordered image and caption lists within the core lis
   assert.throws(() => mossPilotTraining([dataset[0], dataset[0]]), /unique/);
 });
 
+test('Studio shows the configured checkpoint and rejects unsupported checkpoint names', async () => {
+  const baseEnv = { COMFY_API_KEY: 'test-only', MOSS_LORA_NAME: 'style.safetensors' };
+  const base = await makeMossStudio({ env: baseEnv }).configuration();
+  const sft = await makeMossStudio({ env: { ...baseEnv, MOSS_CHECKPOINT: 'sft' } }).configuration();
+  const invalidStudio = makeMossStudio({ env: { ...baseEnv, MOSS_CHECKPOINT: 'other' } });
+  const invalid = await invalidStudio.configuration();
+  assert.equal(base.model, mossModels.base);
+  assert.equal(sft.model, mossModels.sft);
+  assert.equal(sft.adapter, 'style.safetensors');
+  assert.equal(sft.comfy, true);
+  assert.equal(invalid.comfy, false);
+  assert.equal(invalid.adapter, '');
+  await assert.rejects(invalidStudio.submit({}), /MOSS_CHECKPOINT/);
+
+  const graph = mossRender({ prompt: 'A painted cup.', width: 256, height: 256, seed: 73521,
+    checkpoint: sft.model, adapter: sft.adapter, steps: 36 });
+  assert.equal(graph['1'].inputs.unet_name, sft.model);
+  assert.equal(graph['4'].inputs.lora_name, sft.adapter);
+  assert.equal(graph['8'].inputs.steps, 36);
+});
+
 test('render output fetches private Comfy assets without sharing an API key with storage', async () => {
   const calls = [];
   const storage = 'https://storage.googleapis.com/comfy-test/image.png?X-Goog-Signature=example';

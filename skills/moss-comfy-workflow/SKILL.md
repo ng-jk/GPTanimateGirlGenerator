@@ -13,7 +13,7 @@ Put the approved scene in a Caption draft for general image generation. For expl
 
 ## Render or diagnose a connection
 
-If the project is running locally, open `/moss` to compile Caption or Layout drafts using the original Luxvanyu Python scripts, save a Civitai reference and draft as a style, and submit MOSS Base jobs through the app server. Configure the separate Comfy API key on the server. The same seed with LoRA strength zero gives a baseline for comparisons.
+If the project is running locally, open `/moss` to compile Caption or Layout drafts using Luxvanyu’s Python scripts, save a Civitai reference and draft as a style, and submit jobs through the app server. The project `.env` supplies the Comfy API key. Set `MOSS_CHECKPOINT` to `base` or `sft` and use the exact deployed filename in `MOSS_LORA_NAME` for an adapter trained on that checkpoint. Studio defaults to Base. Keep the checkpoint, prompt, canvas and seed fixed and set LoRA strength to zero for a baseline. The project guide lists checkpoint availability and startup steps. [MOSS Studio setup](https://github.com/ng-jk/GPTanimateGirlGenerator/blob/moss-comfy-training/docs/moss-comfy-training.md#use-moss-studio)
 
 Use the configured Comfy Cloud MCP server with OAuth or the configured server credential. Check `get_server_info` when connection status is unknown. Find a suitable MOSS template and inspect its editable inputs. Choose text-to-image for a style LoRA. Choose the reference-conditioned edit workflow when the supplied image is meant to directly influence the output.
 
