@@ -24,6 +24,30 @@ MCP OAuth in Codex, the web session at `platform.comfy.org`, and the Comfy API k
 
 With MOSS SFT and a configured adapter on a Custom Build, **LoRA timing** can apply the adapter throughout sampling or switch it on at a chosen point. Select **Start during sampling** and enter a whole percentage from 1 to 99. The default is 55%. Save a style to retain its timing and start point with the prompt, size and seed. Compare timings with the same prompt, seed and strength when composition drifts or highlights look overstated. Set strength to zero for an unadapted baseline.
 
+## Repaint materials while preserving the cover layout
+
+Use a MOSS SFT deployment that includes `moss_image_edit_lora_rank_64_bf16.safetensors`. Put the existing cover and a lossless grayscale PNG of the same dimensions in an isolated asset folder. White mask pixels request a repaint, black restores the original pixel, and gray blends the two. Draw the mask inside the garment, hair, or glove if the edge, typography and background should stay fixed. You can add a paint-reference image cropped to the materials you want the output to resemble.
+
+Save a job spec as an ignored local JSON file. The filenames refer to files in the asset folder.
+
+```json
+{
+  "image": "cover.png",
+  "mask": "material-mask.png",
+  "paintReference": "paint-sample.png",
+  "prompt": "Repaint two selected sleeve folds with cool blue-gray midtones and short reflected highlights. Keep the original hand, uniform and layout.",
+  "seed": 610572,
+  "denoise": 0.54
+}
+```
+
+```sh
+node comfy/masked-repaint-workflow.mjs moss-data/repaint-spec.json > moss-data/repaint-workflow.json
+comfy deploy run --deployment <deployment-id> --workflow moss-data/repaint-workflow.json --asset-root moss-data/repaint-inputs --output-dir moss-data/repaint-output
+```
+
+The generator uses the SFT checkpoint and the stock edit LoRA. The graph masks denoising, decodes the result and copies the original cover back wherever the mask is black. In four live comparison renders, the decoded pixels outside the mask matched the input exactly. Compare the finished cover with its input at full size and as a thumbnail. The same fix can improve one cover and reduce the score of another.
+
 ## Choose how to train
 
 A stock reference edit through MOSS-Image SFT verifies that Comfy can run a workflow that loads an existing LoRA. Custom style training also needs a way to prepare captioned images, run optimization, export reusable weights, and retrieve them for a fresh workflow.

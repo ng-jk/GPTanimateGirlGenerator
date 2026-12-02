@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { makeMossStudio } from '../lib/moss-studio.mjs';
-import { mossModels, mossPilotTraining, mossRender, syntheticMossTraining } from '../lib/moss-workflows.mjs';
+import { mossMaskedRepaint, mossModels, mossPilotTraining, mossRender, syntheticMossTraining } from '../lib/moss-workflows.mjs';
 
 const jobId = 'a386b441-7bba-4af0-8e0a-00a45bb7d06d';
 const assetId = '7d7c8b69-bef9-4ab0-b24b-2cfa9d757d77';
@@ -103,6 +103,25 @@ test('late LoRA timing uses a conditioning hook and preserves the zero-strength 
   assert.deepEqual(late['16'].inputs, { positive_NEW: ['5', 0], negative_NEW: ['6', 0], strength: 1,
     set_cond_area: 'default', hooks: ['15', 0] });
   assert.deepEqual(mossRender({ ...settings, strength: 0, loraTiming: 'late' }), mossRender({ ...settings, strength: 0 }));
+});
+
+test('a masked repaint restores original pixels after denoising and uses the optional reference in both encoders', () => {
+  const spec = { image: 'cover.png', mask: 'material-mask.png', prompt: 'Repaint two folds.', seed: 610572 };
+  const plain = mossMaskedRepaint(spec);
+  const reference = mossMaskedRepaint({ ...spec, paintReference: 'paint.png' });
+  assert.equal(plain['1'].inputs.unet_name, mossModels.sft);
+  assert.deepEqual(plain['9'].inputs, { samples: ['8', 0], mask: ['7', 0] });
+  assert.deepEqual(plain['13'].inputs.latent_image, ['9', 0]);
+  assert.deepEqual(plain['15'].inputs, { destination: ['5', 0], source: ['14', 0], mask: ['7', 0],
+    x: 0, y: 0, resize_source: false });
+  assert.deepEqual(plain['18'].inputs.images, ['15', 0]);
+  assert.equal(plain['10'].inputs['images.image_1'], undefined);
+  assert.equal(plain['16'], undefined);
+  for (const encoder of ['10', '11']) assert.deepEqual(reference[encoder].inputs['images.image_1'], ['17', 0]);
+  assert.equal(reference['16'].inputs.image, 'paint.png');
+  assert.throws(() => mossMaskedRepaint({ ...spec, mask: 'mask.jpg' }), /PNG mask/);
+  assert.throws(() => mossMaskedRepaint({ ...spec, image: '../cover.png' }), /filename/);
+  assert.throws(() => mossMaskedRepaint({ ...spec, denoise: 1.1 }), /denoising strength/);
 });
 
 test('render output fetches private Comfy assets without sharing an API key with storage', async () => {
