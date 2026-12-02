@@ -1,6 +1,7 @@
 const el = (id) => document.getElementById(id);
 const form = el('draft-form');
 const historyKey = 'moss-studio-recent-job';
+const presetFields = ['draft', 'draft-type', 'reference', 'width', 'height', 'seed', 'strength', 'lora-timing'];
 const presetsKey = 'moss-studio-style-presets';
 let config;
 let activeJob;
@@ -125,8 +126,7 @@ el('save-preset').addEventListener('click', () => {
     status.textContent = 'Provide a name, draft and a valid reference URL if you include one.';
     return;
   }
-  const settings = ['draft', 'draft-type', 'reference', 'width', 'height', 'seed', 'strength'];
-  const next = { name, settings: Object.fromEntries(settings.map((id) => [id, el(id).value])) };
+  const next = { name, settings: Object.fromEntries(presetFields.map((id) => [id, el(id).value])) };
   const saved = presets().filter((item) => item.name !== name);
   if (saved.length >= 30) {
     status.textContent = 'The browser holds up to 30 styles. Use an existing name to replace a style.';
@@ -144,11 +144,13 @@ el('save-preset').addEventListener('click', () => {
 el('preset-list').addEventListener('change', () => {
   const saved = presets().find((item) => item.name === el('preset-list').value);
   if (!saved) return;
-  for (const id of ['draft', 'draft-type', 'reference', 'width', 'height', 'seed', 'strength']) {
-    if (typeof saved.settings?.[id] === 'string' && !(id === 'strength' && el(id).disabled)) {
+  el('lora-timing').value = 'full';
+  for (const id of presetFields) {
+    if (typeof saved.settings?.[id] === 'string' && !el(id).disabled) {
       el(id).value = saved.settings[id];
     }
   }
+  if (!el('lora-timing').value) el('lora-timing').value = 'full';
   el('preset-name').value = saved.name;
   el('draft-type').dispatchEvent(new Event('change'));
   el('compiled-section').hidden = true;
@@ -182,6 +184,7 @@ form.addEventListener('submit', async (event) => {
     const job = await request('/api/moss/jobs', {
       ...input, idempotency: requestKey, width: el('width').valueAsNumber, height: el('height').valueAsNumber,
       seed: el('seed').valueAsNumber, strength: el('strength').valueAsNumber,
+      loraTiming: el('lora-timing').disabled ? 'full' : el('lora-timing').value,
     });
     showCompiled(job.compiled);
     requestKey = undefined;
@@ -209,6 +212,8 @@ async function start() {
     el('adapter').textContent = config.adapter ? `${config.model} · ${config.adapter}` : config.model;
     el('strength').disabled = !config.adapter;
     el('strength').value = config.adapter ? '0.8' : '0';
+    el('lora-timing-field').hidden = !config.lateLora;
+    el('lora-timing').disabled = !config.lateLora;
     if (config.comfy) {
       try {
         const recent = JSON.parse(localStorage.getItem(historyKey));

@@ -75,6 +75,31 @@ test('Studio shows the configured checkpoint and rejects unsupported checkpoint 
   assert.equal(graph['8'].inputs.steps, 36);
 });
 
+test('late LoRA timing uses a conditioning hook and preserves the zero-strength baseline', async () => {
+  const env = { COMFY_API_KEY: 'test-only', MOSS_LORA_NAME: 'style.safetensors', MOSS_CHECKPOINT: 'sft' };
+  const managed = makeMossStudio({ env });
+  const custom = makeMossStudio({ env: { ...env, COMFY_BASE_URL: 'https://dep-example.run.comfy.app' } });
+  assert.equal((await managed.configuration()).lateLora, false);
+  assert.equal((await custom.configuration()).lateLora, true);
+  const settings = { prompt: 'A painted cup.', width: 256, height: 256, seed: 73521,
+    checkpoint: mossModels.sft, adapter: env.MOSS_LORA_NAME, steps: 36, strength: 1.07 };
+  await assert.rejects(managed.submit({ ...settings, idempotency: jobId, loraTiming: 'late' }), /requires MOSS SFT/);
+  await assert.rejects(custom.submit({ ...settings, idempotency: jobId, loraTiming: 'invalid' }), /full or late/);
+
+  const late = mossRender({ ...settings, loraTiming: 'late' });
+  assert.equal(late['4'], undefined);
+  assert.deepEqual(late['8'].inputs.positive, ['16', 0]);
+  assert.deepEqual(late['8'].inputs.negative, ['16', 1]);
+  assert.deepEqual(late['11'].inputs.model, ['1', 0]);
+  assert.deepEqual(late['12'].inputs, { lora_name: env.MOSS_LORA_NAME, strength_model: 1.07 });
+  assert.deepEqual(late['13'].inputs, { strength_mult: 0, start_percent: 0 });
+  assert.deepEqual(late['14'].inputs, { strength_mult: 1, start_percent: .55, prev_hook_kf: ['13', 0] });
+  assert.deepEqual(late['15'].inputs, { hooks: ['12', 0], hook_kf: ['14', 0] });
+  assert.deepEqual(late['16'].inputs, { positive_NEW: ['5', 0], negative_NEW: ['6', 0], strength: 1,
+    set_cond_area: 'default', hooks: ['15', 0] });
+  assert.deepEqual(mossRender({ ...settings, strength: 0, loraTiming: 'late' }), mossRender({ ...settings, strength: 0 }));
+});
+
 test('render output fetches private Comfy assets without sharing an API key with storage', async () => {
   const calls = [];
   const storage = 'https://storage.googleapis.com/comfy-test/image.png?X-Goog-Signature=example';

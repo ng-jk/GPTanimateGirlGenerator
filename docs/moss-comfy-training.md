@@ -22,6 +22,8 @@ The add command may start the OAuth flow itself. In that case, complete the brow
 
 MCP OAuth in Codex, the web session at `platform.comfy.org`, and the Comfy API key used by the app are separate access paths. Studio renders send the compiled prompt to Comfy. A Civitai link supplies a reference for composing a prompt. [Comfy API setup](https://docs.comfy.org/development/deploy/cloud) · [Provider job and output retention](https://docs.comfy.org/api-reference/v2/overview)
 
+With MOSS SFT and a configured adapter on a Custom Build, **LoRA timing** can apply the adapter throughout sampling or switch it on after 55% of denoising. Save a style to retain its timing with the prompt, size and seed. Try the two timings with the same prompt, seed and strength when composition drifts or the adapter overstates highlights. Set strength to zero for an unadapted baseline.
+
 ## Choose how to train
 
 A stock reference edit through MOSS-Image SFT verifies that Comfy can run a workflow that loads an existing LoRA. Custom style training also needs a way to prepare captioned images, run optimization, export reusable weights, and retrieve them for a fresh workflow.
