@@ -1,0 +1,50 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { makeMossStudio } from '../lib/moss-studio.mjs';
+import { mossModels, mossRender, syntheticMossTraining } from '../lib/moss-workflows.mjs';
+
+const jobId = 'a386b441-7bba-4af0-8e0a-00a45bb7d06d';
+const assetId = '7d7c8b69-bef9-4ab0-b24b-2cfa9d757d77';
+
+test('the synthetic smoke trains on a generated image and reloads on the same Base checkpoint', () => {
+  const training = syntheticMossTraining();
+  assert.equal(training['4'].class_type, 'EmptyImage');
+  assert.equal(training['7'].inputs.steps, 4);
+  assert.equal(training['7'].inputs.rank, 4);
+  assert.deepEqual(training['8'].inputs, { lora: ['7', 0], steps: ['7', 2] });
+  const settings = { prompt: 'A painted cup.', width: 256, height: 256, seed: 73521, adapter: 'moss-smoke.safetensors' };
+  const baseline = mossRender({ ...settings, strength: 0 });
+  const reload = mossRender({ ...settings, strength: 1 });
+  assert.equal(baseline['4'], undefined);
+  assert.deepEqual(baseline['11'].inputs.model, ['1', 0]);
+  assert.deepEqual(reload['11'].inputs.model, ['4', 0]);
+  assert.equal(reload['4'].inputs.lora_name, settings.adapter);
+  assert.deepEqual(reload['8'].inputs, baseline['8'].inputs);
+  assert.equal(reload['1'].inputs.unet_name, mossModels.base);
+  assert.deepEqual(reload['1'], training['1']);
+});
+
+test('render output fetches private Comfy assets without sharing an API key with storage', async () => {
+  const calls = [];
+  const storage = 'https://storage.googleapis.com/comfy-test/image.png?X-Goog-Signature=example';
+  const url = `/api/v2/assets/${assetId}/content`;
+  const providerJob = { id: jobId, status: 'succeeded', progress: { value: 1 }, outputs: [
+    { id: assetId, type: 'image', url, content_type: 'image/png', size_bytes: 4 },
+  ] };
+  const studio = makeMossStudio({ env: { COMFY_API_KEY: 'test-only' }, fetcher: async (target, options) => {
+    calls.push([target.href, options.headers?.Authorization, options.redirect]);
+    if (target.pathname === `/api/v2/jobs/${jobId}`) return Response.json(providerJob);
+    if (target.pathname === url) return new Response(null, { status: 302, headers: { Location: storage } });
+    return new Response(Uint8Array.from([137, 80, 78, 71]), { headers: { 'Content-Type': 'image/png' } });
+  } });
+  const status = await studio.status(jobId);
+  assert.equal(status.status, 'succeeded');
+  assert.equal(status.image, true);
+  assert.equal((await studio.image(jobId)).bytes.length, 4);
+  assert.deepEqual(calls.slice(-2), [
+    [`https://cloud.comfy.org${url}`, 'Bearer test-only', 'manual'], [storage, undefined, 'error'],
+  ]);
+  providerJob.outputs[0].url = `https://example.org${url}`;
+  await assert.rejects(studio.image(jobId), /invalid asset endpoint/);
+  assert.ok(calls.every(([target]) => !target.includes('example.org')));
+});

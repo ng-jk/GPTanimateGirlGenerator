@@ -1,0 +1,25 @@
+schema: comfy-build/1
+id: null
+name: MOSS LoRA smoke test
+description: Train and export a rank-4 LoRA from a synthetic color field.
+syncedRevision: null
+definition:
+  schema: distribution-definition/0
+  baseComfyVersion: 501d2bcd01b3fb0ac1720fdf9b9d0a943a97b316
+  models:
+    - type: diffusion_models
+      filename: moss_image_base_bf16.safetensors
+      sourceUri: https://huggingface.co/Comfy-Org/MOSS-Image/resolve/2929efe3cdd506c0a430bcfca70a9a8d805cc095/diffusion_models/moss_image_base_bf16.safetensors
+      sha256: cacd158728a1fb9e57c408a922b54752ec71fceb566b3821269927964e62b41f
+    - type: text_encoders
+      filename: qwen3.5_9b_w4a8_gptq.safetensors
+      sourceUri: https://huggingface.co/Comfy-Org/MOSS-Image/resolve/2929efe3cdd506c0a430bcfca70a9a8d805cc095/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors
+      sha256: 4cc6a1543ad2061806da46f35f90cadb4801dcba246c44782cf42ec0feb6407c
+    - type: vae
+      filename: flux2-vae_small.safetensors
+      sourceUri: https://huggingface.co/Comfy-Org/MOSS-Image/resolve/2929efe3cdd506c0a430bcfca70a9a8d805cc095/vae/flux2-vae_small.safetensors
+      sha256: d8d52ba036475f5fb07c8b435e176d3d97ebfa82f0d1a1c317f9cc1e25bd013b
+  customNodes:
+    - name: moss_lora_artifact
+      source: local
+      localPath: moss_lora_artifact

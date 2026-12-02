@@ -1,5 +1,7 @@
 # GPT Image Prompt Craft
 
+For Luxvanyu Prompt Craft and MOSS-Image on Comfy Cloud, use [MOSS Studio](http://127.0.0.1:4077/moss). The [MOSS setup guide](docs/moss-comfy-training.md) covers the upstream compiler, Civitai references, the Comfy API key and the Custom Build smoke test.
+
 A reusable prompt-writing skill and local toolkit for GPT Image. Start with a visual idea or reference, make seven observable art decisions, compile a prompt, then diagnose what changed in the render. It supports concept art, typography and panel layouts, reference-led illustration, and controlled image edits.
 
 The workflow adapts the seven-decision, layout, validation and reference-comparison method from [Luxvanyu's Prompt Craft](https://github.com/Luxvanyu/prompt-craft). The compiler emits GPT Image prose and ordered attachments. [Upstream MIT license](skills/gpt-image-prompt-craft/UPSTREAM-LICENSE.txt)

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MOSS Studio · Cover Studio</title>
+  <link rel="stylesheet" href="/moss.css">
+  <script src="/moss.js" defer></script>
+</head>
+<body>
+  <header class="shell">
+    <a class="brand" href="/moss">MOSS Studio</a>
+    <nav aria-label="Main"><a href="/">Cover Studio</a><a href="/craft">GPT Image Prompt Craft</a></nav>
+  </header>
+  <main class="shell">
+    <section class="intro">
+      <h1>Build a MOSS image</h1>
+      <p>Compile a Luxvanyu Prompt Craft draft, then render it on Comfy Cloud with the MOSS Base checkpoint.</p>
+      <p class="connection" id="connection" role="status">Checking studio settings…</p>
+    </section>
+    <div class="workspace">
+      <form id="draft-form" class="panel">
+        <h2>Prompt and settings</h2>
+        <label for="draft-type">Draft format</label>
+        <select id="draft-type"><option value="caption">Caption</option><option value="layout">Layout JSON</option></select>
+        <label for="draft" id="draft-label">Caption</label>
+        <textarea id="draft" required rows="9" maxlength="24000" aria-describedby="draft-guide"></textarea>
+        <p class="help" id="draft-guide">Describe the framing, light, colors and paint or ink in the scene.</p>
+        <label for="reference">Civitai reference link <span>optional</span></label>
+        <input id="reference" type="url" maxlength="500" placeholder="https://civitai.com/models/…">
+        <p class="help">Keep the link with the draft and describe the look in your prompt. The link stays on this device.</p>
+        <details class="presets">
+          <summary>Saved styles</summary>
+          <label for="preset-list">Load a saved style</label>
+          <select id="preset-list"><option value="">Select a style</option></select>
+          <label for="preset-name">Style name</label>
+          <input id="preset-name" type="text" maxlength="60">
+          <button type="button" id="save-preset">Save current style</button>
+          <p id="preset-status" class="help" role="status"></p>
+        </details>
+        <div class="fields">
+          <label>Width <input id="width" type="number" min="256" max="1536" step="16" value="768" required></label>
+          <label>Height <input id="height" type="number" min="256" max="1536" step="16" value="1344" required></label>
+          <label>Seed <input id="seed" type="number" min="0" max="9007199254740991" value="73521" required></label>
+          <label>LoRA strength <input id="strength" type="number" min="0" max="1.5" step="0.05" value="0" required disabled></label>
+        </div>
+        <p class="help" id="adapter">Checking adapter settings…</p>
+        <div class="actions">
+          <button type="submit" value="compile" id="compile" disabled>Compile prompt</button>
+          <button type="submit" value="render" id="render" class="primary" disabled>Queue render</button>
+        </div>
+      </form>
+      <section class="panel output" aria-labelledby="result-title">
+        <h2 id="result-title">Render</h2>
+        <p id="job-status" class="connection" role="status">No render queued.</p>
+        <p id="error" role="alert" hidden></p>
+        <progress id="progress" max="1" hidden></progress>
+        <a id="source-link" target="_blank" rel="noreferrer noopener" hidden>Open Civitai reference</a>
+        <img id="image" alt="MOSS render generated from the submitted prompt" hidden>
+        <a id="image-link" download="moss-render" hidden>Download image</a>
+        <button type="button" id="refresh" hidden>Check job again</button>
+        <section id="compiled-section" hidden>
+          <h3>Compiled prompt</h3>
+          <pre id="compiled"></pre>
+          <details><summary>Prompt Craft lint results</summary><pre id="lint"></pre></details>
+        </section>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

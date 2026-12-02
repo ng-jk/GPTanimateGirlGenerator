@@ -13,6 +13,15 @@ codex mcp login comfy-cloud
 
 The add command may start the OAuth flow itself. In that case, complete the browser flow once and use the live MCP `get_server_info` tool to check the result. The web app can later use server-side credentials for Comfy API v2. [Comfy MCP setup](https://docs.comfy.org/agent-tools/mcp) · [API v2](https://docs.comfy.org/api-reference/v2/overview)
 
+## Use MOSS Studio
+
+1. Clone [Luxvanyu Prompt Craft](https://github.com/Luxvanyu/prompt-craft) into a sibling directory or choose an existing checkout. This integration was checked against revision `9573c8012b87673c932d32c3ebcc566244843c05`.
+2. Install `numpy` and `Pillow` in your Python environment. Copy `.env.example` to `.env`, set `PROMPT_CRAFT_DIR` to the checkout path and set `PROMPT_CRAFT_PYTHON` if `python` is unavailable or points to a different environment.
+3. Run `npm start` and open [MOSS Studio](http://127.0.0.1:4077/moss). Paste a Caption or Layout draft and select **Compile prompt**. Read the upstream lint results before rendering. Use the Civitai URL field and **Saved styles** to keep a local collection of reference links and drafts.
+4. For rendering, set `COMFY_API_KEY` in `.env` and restart. Use the managed Cloud default or set `COMFY_BASE_URL` to your Custom Build’s `https://dep-<id>.run.comfy.app` URL. Enable a verified adapter by setting `MOSS_LORA_NAME` to its exact filename on that runtime. Set strength to zero to generate a matched baseline. The browser keeps the last job ID so a refresh can resume polling. Download any image you want to keep.
+
+MCP OAuth in Codex, the web session at `platform.comfy.org`, and the Comfy API key used by the app are separate access paths. Studio renders send the compiled prompt to Comfy. A Civitai link supplies a reference for composing a prompt. [Comfy API setup](https://docs.comfy.org/development/deploy/cloud) · [Provider job and output retention](https://docs.comfy.org/api-reference/v2/overview)
+
 ## Choose how to train
 
 A stock reference edit through MOSS-Image SFT verifies that Comfy can run a workflow that loads an existing LoRA. Custom style training also needs a way to prepare captioned images, run optimization, export reusable weights, and retrieve them for a fresh workflow.
@@ -22,6 +31,26 @@ A check on 2 December 2026 in a managed Standard workspace found `TrainLoraNode`
 1. **Check a Comfy Cloud Custom Build first.** Standard supports Custom Builds. Confirm that the chosen training graph can run, export a compatible `.safetensors` file and make it available to a fresh render. Custom Builds use metered GPU time and model storage. Direct library import from Civitai or Hugging Face is a separate Creator-or-higher feature. [Custom Builds](https://support.comfy.org/articles/2990334646-custom-builds-run-your-own-custom-nodes-and-models-on-comfy-cloud) · [Cloud model import](https://docs.comfy.org/cloud/import-models)
 2. **Use a supported local or hosted training GPU if the Custom Build lacks an end-to-end export path.** Start with MOSS-Image Base and captioned examples using a MOSS-compatible trainer such as KohakuMossTrainer. Keep the text encoder fixed and export in its ComfyUI-compatible format. [OpenMOSS training notes](https://github.com/OpenMOSS/MOSS-Image/blob/main/USERGUIDE.md) · [KohakuMossTrainer](https://github.com/KohakuBlueleaf/KohakuMossTrainer)
 3. **Validate the adapter in a new render.** Start from the same checkpoint used to train the adapter. Run the same prompts, seeds and sampler with the LoRA enabled and disabled. Include new subjects and layouts. Check linework and paint style as well as subject fidelity, finish and unwanted lettering.
+
+## Custom Build smoke test
+
+The repository includes a [version-pinned build definition](../comfy/comfy-build.yaml), an [export node](../comfy/custom_nodes/moss_lora_artifact/__init__.py) and a [workflow generator](../comfy/smoke-workflow.mjs). The train graph creates a 256 × 256 synthetic color field and trains rank 4 for four steps against MOSS Base BF16. The export node writes the trainer’s tensor map to a real `.safetensors` file and reports a file output. The spec passed offline validation with official Comfy CLI 1.29. The Cloud worker’s capture of that output still needs a live test.
+
+1. Sign in to the [Developer Platform](https://platform.comfy.org/) or run `comfy cloud login`. Run the Build and deployment commands with authorized workspace access. Copy the `comfy` folder into an ignored working directory before `comfy build push` so remote Build IDs stay outside Git.
+2. Validate the Build, push it, cut a Linux/NVIDIA release and deploy to a GPU with enough VRAM for training. Use zero always-warm workers. These commands work from the repository root with Node 22 and the official Comfy CLI installed.
+
+   ```sh
+   mkdir -p moss-data/smoke
+   cp -R comfy/. moss-data/smoke/
+   comfy build validate moss-data/smoke/comfy-build.yaml
+   comfy build push moss-data/smoke/comfy-build.yaml
+   comfy build release create moss-data/smoke/comfy-build.yaml --target linux/nvidia --watch
+   node comfy/smoke-workflow.mjs train > moss-data/smoke/train.json
+   ```
+
+3. Run `comfy deploy run --deployment <deployment-id> --workflow moss-data/smoke/train.json --output-dir moss-data/smoke/train-output --no-upload`. Verify the job succeeded, download the actual `.safetensors`, and record its byte length and SHA-256. Open the tensor file with `safetensors` and verify it contains LoRA weights.
+4. Add the downloaded file privately to the deployment with `comfy deploy models add <deployment-id> <file> --type loras` if enabled for the workspace. Otherwise, attach it as a private local model to the Build and deploy that release. Run `node comfy/smoke-workflow.mjs reload <exact-filename>` to generate the reload graph. Run a separate job with that graph and compare it to the graph produced with `baseline`. Keep the seed and checkpoint fixed. A successful job with no LoRA key mismatches and a changed image verifies that the adapter had an effect.
+5. Start a ZIP pilot only after the synthetic test passes all three stages. Keep the resulting adapter private. On a dedicated test deployment, scale to zero between jobs and review storage billing when the work is finished. [Custom Builds](https://docs.comfy.org/development/deploy/cloud-custom-builds) · [Deployment guide](https://docs.comfy.org/development/deploy/cloud) · [Comfy CLI](https://github.com/Comfy-Org/comfy-cli)
 
 ## Prepare the dataset locally
 

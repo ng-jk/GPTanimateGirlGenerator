@@ -13,6 +13,8 @@ Put the approved scene in a Caption draft for general image generation. For expl
 
 ## Render or diagnose a connection
 
+If the project is running locally, open `/moss` to compile Caption or Layout drafts using the original Luxvanyu Python scripts, save a Civitai reference and draft as a style, and submit MOSS Base jobs through the app server. Configure the separate Comfy API key on the server. The same seed with LoRA strength zero gives a baseline for comparisons.
+
 Use the configured Comfy Cloud MCP server with OAuth or the configured server credential. Check `get_server_info` when connection status is unknown. Find a suitable MOSS template and inspect its editable inputs. Choose text-to-image for a style LoRA. Choose the reference-conditioned edit workflow when the supplied image is meant to directly influence the output.
 
 Verify that the active graph loads the intended LoRA and base weights. Use actual job status and output retrieval to report completion. Record the prompt, seed, canvas size, model, adapter strength, output and any visual differences. To measure style transfer, compare the same prompts and seeds with the trained LoRA enabled and disabled.
@@ -21,4 +23,4 @@ Verify that the active graph loads the intended LoRA and base weights. Use actua
 
 Start from a manually curated folder of permitted images. Use the bundled `scripts/audit_dataset.py` to verify dimensions, splits and exact duplicates. Keep unrelated files and device UI outside the training folder. Inspect recurring mastheads and subjects for possible overfitting. The project guide covers managed Cloud and Custom Build options. [MOSS training guide](https://github.com/ng-jk/GPTanimateGirlGenerator/blob/moss-comfy-training/docs/moss-comfy-training.md)
 
-A managed Cloud runtime may expose a training node while lacking an export node. Check the live catalog and confirm that a tiny completed training test can produce weights usable in a fresh graph before running a full dataset. Use a compatible Custom Build or a MOSS training host when managed Cloud cannot export an adapter.
+A managed Cloud runtime may expose a training node while lacking an export node. Check the live catalog. From the project root, generate a dataset-free smoke graph with `node comfy/smoke-workflow.mjs train`. Use the project’s pinned `comfy/comfy-build.yaml` and private exporter if a Custom Build is needed. Confirm the job completed, download and record the `.safetensors` checksum, then verify that an independent render on MOSS Base loads the file and changes the image versus a same-seed baseline. Keep real training data local until this test passes. If a separate training host is required, agree on the hosting path before moving any crop.

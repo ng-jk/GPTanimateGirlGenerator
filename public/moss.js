@@ -1,0 +1,231 @@
+const el = (id) => document.getElementById(id);
+const form = el('draft-form');
+const historyKey = 'moss-studio-recent-job';
+const presetsKey = 'moss-studio-style-presets';
+let config;
+let activeJob;
+let requestKey;
+let timer;
+let pollGeneration = 0;
+let busy = false;
+let running = false;
+
+async function request(path, input) {
+  const options = input === undefined ? {} : {
+    method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(input),
+  };
+  const response = await fetch(path, options);
+  const data = await response.json();
+  if (!response.ok) throw new Error(data.error || 'The studio could not complete the request.');
+  return data;
+}
+
+function showError(error) {
+  el('error').hidden = !error;
+  el('error').textContent = error?.message || '';
+}
+
+function setButtons() {
+  el('compile').disabled = busy || !config?.promptCraft;
+  el('render').disabled = busy || running || !config?.comfy || !config?.promptCraft;
+}
+
+function showCompiled(result) {
+  el('compiled').textContent = result.prompt;
+  el('lint').textContent = result.lint;
+  el('compiled-section').hidden = false;
+  showReference(result.reference);
+}
+
+function showReference(reference) {
+  const source = el('source-link');
+  const url = reference && URL.canParse(reference) ? new URL(reference) : null;
+  const safe = url?.protocol === 'https:' && ['civitai.com', 'www.civitai.com'].includes(url.host);
+  source.hidden = !safe;
+  if (safe) source.href = url.href;
+  else source.removeAttribute('href');
+}
+
+function displayJob(job) {
+  running = ['queued', 'running', 'canceling'].includes(job.status);
+  setButtons();
+  const progress = el('progress');
+  progress.hidden = !running;
+  if (typeof job.progress === 'number') progress.value = job.progress;
+  else progress.removeAttribute('value');
+  const status = {
+    queued: job.queuePosition > 0 ? `Queued · position ${job.queuePosition}` : 'Queued',
+    running: typeof job.progress === 'number' ? `Rendering · ${Math.round(job.progress * 100)}%` : 'Rendering',
+    succeeded: job.image ? 'Render complete' : 'Comfy finished without an image output',
+    failed: 'Render failed', canceling: 'Canceling', canceled: 'Canceled', expired: 'Job expired',
+  };
+  el('job-status').textContent = `${status[job.status] || job.status} · ${job.id}`;
+  if (job.error) showError(new Error(job.error));
+  if (job.status === 'succeeded' && job.image) {
+    const path = `/api/moss/jobs/${job.id}/image`;
+    el('image').src = path;
+    el('image').hidden = false;
+    el('image-link').href = path;
+    el('image-link').hidden = false;
+  }
+}
+
+async function poll(id) {
+  const generation = ++pollGeneration;
+  clearTimeout(timer);
+  el('refresh').hidden = true;
+  try {
+    const job = await request(`/api/moss/jobs/${id}`);
+    if (generation !== pollGeneration) return;
+    showError();
+    displayJob(job);
+    if (running) timer = setTimeout(() => poll(id), 2500);
+  } catch (error) {
+    if (generation !== pollGeneration) return;
+    showError(error);
+    el('refresh').hidden = false;
+    el('job-status').textContent = `Could not check job · ${id}`;
+  }
+}
+
+el('refresh').addEventListener('click', () => activeJob && poll(activeJob));
+el('image').addEventListener('error', () => {
+  showError(new Error('The render finished, but the preview could not be loaded.'));
+  el('refresh').hidden = false;
+});
+
+el('draft-type').addEventListener('change', () => {
+  const layout = el('draft-type').value === 'layout';
+  el('draft-label').textContent = layout ? 'Layout JSON' : 'Caption';
+  el('draft-guide').textContent = layout ? 'Paste the draft with absolute xyxy boxes and its width and height.' :
+    'Describe the framing, light, colors and paint or ink in the scene.';
+});
+
+form.addEventListener('input', () => { requestKey = undefined; });
+
+function presets() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(presetsKey));
+    return Array.isArray(saved) ? saved.filter((item) => typeof item?.name === 'string') : [];
+  } catch {
+    return [];
+  }
+}
+
+function renderPresets(selected = '') {
+  el('preset-list').replaceChildren(new Option('Select a style', ''));
+  for (const { name } of presets()) el('preset-list').add(new Option(name, name));
+  el('preset-list').value = selected;
+}
+
+el('save-preset').addEventListener('click', () => {
+  const status = el('preset-status');
+  const name = el('preset-name').value.trim();
+  if (!name || !el('draft').value.trim() || !el('reference').reportValidity()) {
+    status.textContent = 'Provide a name, draft and a valid reference URL if you include one.';
+    return;
+  }
+  const settings = ['draft', 'draft-type', 'reference', 'width', 'height', 'seed', 'strength'];
+  const next = { name, settings: Object.fromEntries(settings.map((id) => [id, el(id).value])) };
+  const saved = presets().filter((item) => item.name !== name);
+  if (saved.length >= 30) {
+    status.textContent = 'The browser holds up to 30 styles. Use an existing name to replace a style.';
+    return;
+  }
+  try {
+    localStorage.setItem(presetsKey, JSON.stringify([...saved, next]));
+    renderPresets(name);
+    status.textContent = `Saved ${name} on this device.`;
+  } catch {
+    status.textContent = 'The browser could not save this style.';
+  }
+});
+
+el('preset-list').addEventListener('change', () => {
+  const saved = presets().find((item) => item.name === el('preset-list').value);
+  if (!saved) return;
+  for (const id of ['draft', 'draft-type', 'reference', 'width', 'height', 'seed', 'strength']) {
+    if (typeof saved.settings?.[id] === 'string' && !(id === 'strength' && el(id).disabled)) {
+      el(id).value = saved.settings[id];
+    }
+  }
+  el('preset-name').value = saved.name;
+  el('draft-type').dispatchEvent(new Event('change'));
+  el('compiled-section').hidden = true;
+  showReference(el('reference').value);
+  requestKey = undefined;
+  el('preset-status').textContent = `Loaded ${saved.name}.`;
+});
+
+form.addEventListener('submit', async (event) => {
+  event.preventDefault();
+  const render = event.submitter?.value === 'render';
+  if (busy || (render && running)) return;
+  busy = true;
+  setButtons();
+  showError();
+  try {
+    const raw = el('draft').value.trim();
+    let draft;
+    try {
+      draft = el('draft-type').value === 'caption' ? { caption: raw } : JSON.parse(raw);
+    } catch {
+      throw new Error('Fix the Layout JSON before compiling.');
+    }
+    const reference = el('reference').value.trim();
+    const input = { draft, reference };
+    if (!render) {
+      showCompiled(await request('/api/moss/compile', input));
+      return;
+    }
+    requestKey ??= crypto.randomUUID();
+    const job = await request('/api/moss/jobs', {
+      ...input, idempotency: requestKey, width: el('width').valueAsNumber, height: el('height').valueAsNumber,
+      seed: el('seed').valueAsNumber, strength: el('strength').valueAsNumber,
+    });
+    showCompiled(job.compiled);
+    requestKey = undefined;
+    activeJob = job.id;
+    try { localStorage.setItem(historyKey, JSON.stringify({ id: job.id, reference: job.compiled.reference })); } catch { /* storage can be disabled */ }
+    el('image').hidden = true;
+    el('image-link').hidden = true;
+    el('image').removeAttribute('src');
+    displayJob(job);
+    if (running) void poll(job.id);
+  } catch (error) {
+    showError(error);
+  } finally {
+    busy = false;
+    setButtons();
+  }
+});
+
+async function start() {
+  try {
+    config = await request('/api/moss/config');
+    const labels = [config.promptCraft ? 'Prompt Craft ready' : config.promptCraftSetup,
+      config.comfy ? `${config.target} configured` : config.comfySetup];
+    el('connection').textContent = labels.join(' · ');
+    el('adapter').textContent = config.adapter ? `${config.model} · ${config.adapter}` : `${config.model} · Base only`;
+    el('strength').disabled = !config.adapter;
+    el('strength').value = config.adapter ? '0.8' : '0';
+    if (config.comfy) {
+      try {
+        const recent = JSON.parse(localStorage.getItem(historyKey));
+        if (recent && /^[\da-f]{8}-(?:[\da-f]{4}-){3}[\da-f]{12}$/i.test(recent.id)) {
+          activeJob = recent.id;
+          running = true;
+          showReference(recent.reference);
+          void poll(activeJob);
+        }
+      } catch { /* a missing or invalid saved job does not block the editor */ }
+    }
+    setButtons();
+  } catch (error) {
+    el('connection').textContent = 'Studio settings could not be loaded.';
+    showError(error);
+  }
+}
+
+void start();
+renderPresets();
