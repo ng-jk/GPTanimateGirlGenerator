@@ -10,6 +10,8 @@ The workflow adapts the seven-decision, layout, validation and reference-compari
 
 MOSS Studio uses Luxvanyu's original Prompt Craft compiler and the Comfy Cloud API key in the project’s `.env`. The Codex skill can also use a separately authenticated Comfy Cloud MCP connection. The [MOSS training guide](docs/moss-comfy-training.md) covers dataset auditing and the train, export and reload test verified on Standard with a Custom Build. [MOSS workflow skill](skills/moss-comfy-workflow)
 
+The [reviewed MOSS covers](examples/moss-reviewed/README.md) include full-resolution PNGs and the paired blind scores for each image.
+
 ## Use as a skill
 
 Copy the [gpt-image-prompt-craft folder](skills/gpt-image-prompt-craft) into your agent's skills directory and invoke `$gpt-image-prompt-craft`. For raster tools, run `npm ci` within that folder. Prompt compilation, linting and review only need Node.js 22 or later. The skill can use Codex's built-in image generation tool without an API key.
