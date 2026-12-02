@@ -66,14 +66,20 @@ python skills/moss-comfy-workflow/scripts/audit_dataset.py moss-data/covers --ho
 
 The audit lists each file's decoded dimensions, byte fingerprint and split. Exact decoded duplicates, unreadable files and a missing split cause the command to fail. Inspect visual near-duplicates, captions and embedded typography separately. Write stdout to a private JSON file if you want to keep the audit.
 
-After the synthetic test passes, create a private JSON array with 2 to 16 training pairs. Give each entry an `image` filename and a `caption` that describes that crop. Keep the image names unique and put the images used by the manifest in a dedicated asset folder. Keep holdout covers outside that folder. Prepare the training images at the same resolution. The [pilot graph generator](../comfy/pilot-workflow.mjs) pairs every crop with its caption in order and trains rank 8 for 96 steps. The live Standard pilot completed with 16 individually captioned 576 × 992 crops and exported a verified 36.4 MB adapter.
+After the synthetic test passes, create a private JSON array with 2 to 32 training pairs. Give each entry an `image` filename and a `caption` that describes that crop. Keep the image names unique and put the images used by the manifest in a dedicated asset folder. Keep holdout covers outside that folder. Preserve the source aspect ratios and use dimensions divisible by 16. The [pilot graph generator](../comfy/pilot-workflow.mjs) keeps image and caption order. It defaults to MOSS Base at rank 8 for 96 steps. The first Standard pilot used 16 individually captioned 576 × 992 crops and exported a verified 36.4 MB adapter.
 
 ```sh
 node comfy/pilot-workflow.mjs moss-data/train-manifest.json > moss-data/pilot-train.json
 comfy deploy run --deployment <deployment-id> --workflow moss-data/pilot-train.json --asset-root moss-data/train-inputs --output-dir moss-data/pilot-output
 ```
 
-Download and check the pilot adapter, add it privately to the deployment, and compare original scenes against same-seed Base renders. Keep the trigger phrase, dimensions, sampler and seed fixed across each pair.
+For joint training on both full covers and detail crops, include each crop as its own pair. The graph encodes each image at its supplied size. The 192-step SFT workflow was verified on Standard with 16 full covers at 704 × 1,216 and 16 details at 640 × 896. Use a Custom Build containing the SFT checkpoint to run this workflow.
+
+```sh
+node comfy/pilot-workflow.mjs moss-data/train-manifest.json --checkpoint sft --steps 192 --rank 16 --learning-rate 0.00008 --seed 412302 > moss-data/pilot-train.json
+```
+
+Download and check the pilot adapter, add it privately to the deployment, and compare original scenes against same-seed renders on the training checkpoint. Keep the prompt, dimensions, sampler and seed fixed across each pair.
 
 ## Prepare prompts and render
 

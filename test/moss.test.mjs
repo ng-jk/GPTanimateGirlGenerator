@@ -39,6 +39,21 @@ test('the pilot sends paired ordered image and caption lists within the core lis
   assert.throws(() => mossPilotTraining([dataset[0], dataset[0]]), /unique/);
 });
 
+test('32 training crops preserve the image and caption order with SFT training parameters', () => {
+  const dataset = Array.from({ length: 32 }, (_, index) => ({ image: `crop-${index}.png`, caption: `Caption ${index}` }));
+  const graph = mossPilotTraining(dataset, { checkpoint: mossModels.sft, steps: 192, rank: 16,
+    learningRate: 0.00008, seed: 412302 });
+  const leaves = (id) => graph[id].class_type === 'CreateList'
+    ? Object.values(graph[id].inputs).flatMap(([child]) => leaves(child))
+    : [graph[id]];
+  assert.deepEqual(leaves('4').map(({ inputs }) => inputs.image), dataset.map(({ image }) => image));
+  assert.deepEqual(leaves('5').map(({ inputs }) => inputs.value), dataset.map(({ caption }) => caption));
+  assert.equal(graph['1'].inputs.unet_name, mossModels.sft);
+  assert.deepEqual(['steps', 'rank', 'learning_rate', 'seed'].map((name) => graph['7'].inputs[name]), [192, 16, 0.00008, 412302]);
+  assert.throws(() => mossPilotTraining([...dataset, { image: 'extra.png', caption: 'Extra' }]), /2–32/);
+  assert.throws(() => mossPilotTraining(dataset, { rank: -1 }), /valid training/);
+});
+
 test('Studio shows the configured checkpoint and rejects unsupported checkpoint names', async () => {
   const baseEnv = { COMFY_API_KEY: 'test-only', MOSS_LORA_NAME: 'style.safetensors' };
   const base = await makeMossStudio({ env: baseEnv }).configuration();
