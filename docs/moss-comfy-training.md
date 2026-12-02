@@ -26,7 +26,7 @@ With MOSS SFT and a configured adapter on a Custom Build, **LoRA timing** can ap
 
 ### Replay a reviewed cover
 
-Paste one of these original **Layout JSON** drafts into Studio and compile it. Use MOSS SFT at 864 × 1,488, LoRA strength 1.07 and a 23% start during sampling. The tested deployment uses the privately trained 224-step adapter. Set `MOSS_LORA_NAME` to that adapter’s exact filename in the deployment. A different adapter can change the render.
+In Studio, choose **Reviewed cover draft** to load the layout, size and seed. With MOSS SFT and the privately trained 224-step adapter configured on the Custom Build, Studio also fills in strength 1.07 and a 23% start during sampling. Set `MOSS_LORA_NAME` to the adapter’s exact filename in the deployment. A different adapter can change the render. Select **Compile prompt** to preview it or **Queue render** when the settings are ready.
 
 | Layout draft | Seed | One blind review, full size / thumbnail |
 | --- | ---: | ---: |

@@ -21,6 +21,13 @@
     <div class="workspace">
       <form id="draft-form" class="panel">
         <h2>Prompt and settings</h2>
+        <label for="example">Reviewed cover draft</label>
+        <select id="example" aria-describedby="example-status" disabled>
+          <option value="">Choose a draft</option>
+          <option value="kite-signal">Kite Signal</option>
+          <option value="tidal-prism">Tidal Prism</option>
+        </select>
+        <p class="help" id="example-status" role="status">Loads the layout and settings for the selected cover.</p>
         <label for="draft-type">Draft format</label>
         <select id="draft-type"><option value="caption">Caption</option><option value="layout">Layout JSON</option></select>
         <label for="draft" id="draft-label">Caption</label>

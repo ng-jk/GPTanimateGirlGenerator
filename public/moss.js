@@ -3,11 +3,17 @@ const form = el('draft-form');
 const historyKey = 'moss-studio-recent-job';
 const presetFields = ['draft', 'draft-type', 'reference', 'width', 'height', 'seed', 'strength', 'lora-timing', 'lora-start'];
 const presetsKey = 'moss-studio-style-presets';
+const reviewedCovers = new Map([
+  ['kite-signal', { title: 'Kite Signal', seed: 809227 }],
+  ['tidal-prism', { title: 'Tidal Prism', seed: 160721 }],
+]);
+const reviewedAdapter = 'moss-lora-224-steps-196a0b8fe2bb4bc5a9730d2b17651203.safetensors';
 let config;
 let activeJob;
 let requestKey;
 let timer;
 let pollGeneration = 0;
+let exampleLoad;
 let busy = false;
 let running = false;
 
@@ -102,7 +108,10 @@ el('draft-type').addEventListener('change', () => {
     'Describe the framing, light, colors and paint or ink in the scene.';
 });
 
-form.addEventListener('input', () => { requestKey = undefined; });
+form.addEventListener('input', () => {
+  requestKey = undefined;
+  cancelExampleLoad();
+});
 
 function presets() {
   try {
@@ -126,6 +135,52 @@ function showLoraStart() {
 }
 
 el('lora-timing').addEventListener('change', showLoraStart);
+
+function cancelExampleLoad() {
+  if (!exampleLoad) return;
+  exampleLoad = undefined;
+  el('example-status').textContent = 'Choose a draft to load its layout and settings.';
+}
+
+el('example').addEventListener('change', async () => {
+  const select = el('example');
+  const key = select.value;
+  const example = reviewedCovers.get(key);
+  const status = el('example-status');
+  if (!example) return;
+  const load = Symbol();
+  exampleLoad = load;
+  select.value = '';
+  status.textContent = `Loading ${example.title}…`;
+  try {
+    const draft = await request(`/moss-examples/${key}.json`);
+    if (exampleLoad !== load) return;
+    el('draft-type').value = 'layout';
+    el('draft').value = JSON.stringify(draft, null, 2);
+    el('width').value = draft.width;
+    el('height').value = draft.height;
+    el('seed').value = example.seed;
+    el('reference').value = '';
+    const canReplay = config?.lateLora && config.adapter === reviewedAdapter;
+    if (canReplay) {
+      el('strength').value = '1.07';
+      el('lora-timing').value = 'late';
+      el('lora-start').value = '23';
+    }
+    requestKey = undefined;
+    el('draft-type').dispatchEvent(new Event('change'));
+    el('compiled-section').hidden = true;
+    showReference('');
+    showLoraStart();
+    status.textContent = canReplay
+      ? `${example.title} loaded with the reviewed settings.`
+      : `${example.title} loaded. Exact replay uses MOSS SFT and the private 224-step adapter.`;
+  } catch (error) {
+    if (exampleLoad === load) status.textContent = error.message;
+  } finally {
+    if (exampleLoad === load) exampleLoad = undefined;
+  }
+});
 
 el('save-preset').addEventListener('click', () => {
   const status = el('preset-status');
@@ -152,6 +207,7 @@ el('save-preset').addEventListener('click', () => {
 el('preset-list').addEventListener('change', () => {
   const saved = presets().find((item) => item.name === el('preset-list').value);
   if (!saved) return;
+  cancelExampleLoad();
   el('lora-timing').value = 'full';
   el('lora-start').value = '55';
   for (const id of presetFields) {
@@ -243,6 +299,8 @@ async function start() {
   } catch (error) {
     el('connection').textContent = 'Studio settings could not be loaded.';
     showError(error);
+  } finally {
+    el('example').disabled = false;
   }
 }
 
