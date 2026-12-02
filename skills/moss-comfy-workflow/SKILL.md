@@ -1,0 +1,24 @@
+---
+name: moss-comfy-workflow
+description: Prepare Luxvanyu Prompt Craft prompts for MOSS-Image, check Comfy Cloud MCP, and run or review reference-led MOSS renders with an exact checkpoint and LoRA. Use for MOSS style switching and training dataset preparation in GPTanimateGirlGenerator.
+---
+
+# MOSS and Comfy Cloud
+
+## Prepare the visual brief
+
+Use a local checkout of [Luxvanyu Prompt Craft](https://github.com/Luxvanyu/prompt-craft) or the installed upstream `prompt-craft` skill. Read its MOSS guidance. Inspect the reference for recurring linework, light, colors, material transitions and visual hierarchy. Describe intended content and character details separately from that style.
+
+Put the approved scene in a Caption draft for general image generation. For explicit placed typography, objects or panels, use a Layout draft and keep its canvas dimensions in the run settings. Run the upstream `scripts/lint.py` and `scripts/compile_prompt.py` against the draft. For a saved style, keep the reference URL, the checkpoint and exact adapter version alongside the visual brief. A Civitai weight file needs a compatible base family to be loaded.
+
+## Render or diagnose a connection
+
+Use the configured Comfy Cloud MCP server with OAuth or the configured server credential. Check `get_server_info` when connection status is unknown. Find a suitable MOSS template and inspect its editable inputs. Choose text-to-image for a style LoRA. Choose the reference-conditioned edit workflow when the supplied image is meant to directly influence the output.
+
+Verify that the active graph loads the intended LoRA and base weights. Use actual job status and output retrieval to report completion. Record the prompt, seed, canvas size, model, adapter strength, output and any visual differences. To measure style transfer, compare the same prompts and seeds with the trained LoRA enabled and disabled.
+
+## Prepare or train a style LoRA
+
+Start from a manually curated folder of permitted images. Use the bundled `scripts/audit_dataset.py` to verify dimensions, splits and exact duplicates. Keep unrelated files and device UI outside the training folder. Inspect recurring mastheads and subjects for possible overfitting. The project guide covers managed Cloud and Custom Build options. [MOSS training guide](https://github.com/ng-jk/GPTanimateGirlGenerator/blob/moss-comfy-training/docs/moss-comfy-training.md)
+
+A managed Cloud runtime may expose a training node while lacking an export node. Check the live catalog and confirm that a tiny completed training test can produce weights usable in a fresh graph before running a full dataset. Use a compatible Custom Build or a MOSS training host when managed Cloud cannot export an adapter.

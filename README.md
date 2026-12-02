@@ -4,6 +4,10 @@ A reusable prompt-writing skill and local toolkit for GPT Image. Start with a vi
 
 The workflow adapts the seven-decision, layout, validation and reference-comparison method from [Luxvanyu's Prompt Craft](https://github.com/Luxvanyu/prompt-craft). The compiler emits GPT Image prose and ordered attachments. [Upstream MIT license](skills/gpt-image-prompt-craft/UPSTREAM-LICENSE.txt)
 
+## MOSS and Comfy Cloud
+
+The MOSS workflow uses Luxvanyu's original Prompt Craft compiler and the authenticated Comfy Cloud MCP connection. It has a Codex skill for reference-led generation and a local command to audit a curated training dataset. The [MOSS training guide](docs/moss-comfy-training.md) explains the current Standard Cloud limits, dataset preparation, and how to test a trained style adapter. [MOSS workflow skill](skills/moss-comfy-workflow)
+
 ## Use as a skill
 
 Copy the [gpt-image-prompt-craft folder](skills/gpt-image-prompt-craft) into your agent's skills directory and invoke `$gpt-image-prompt-craft`. For raster tools, run `npm ci` within that folder. Prompt compilation, linting and review only need Node.js 22 or later. The skill can use Codex's built-in image generation tool without an API key.
