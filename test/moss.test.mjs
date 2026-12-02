@@ -59,6 +59,9 @@ test('render output fetches private Comfy assets without sharing an API key with
   assert.deepEqual(calls.slice(-2), [
     [`https://cloud.comfy.org${url}`, 'Bearer test-only', 'manual'], [storage, undefined, 'error'],
   ]);
+  providerJob.outputs[0].url = storage;
+  assert.equal((await studio.image(jobId)).bytes.length, 4);
+  assert.deepEqual(calls.at(-1), [storage, undefined, 'error']);
   providerJob.outputs[0].url = `https://example.org${url}`;
   await assert.rejects(studio.image(jobId), /invalid asset endpoint/);
   assert.ok(calls.every(([target]) => !target.includes('example.org')));
