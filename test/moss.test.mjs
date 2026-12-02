@@ -85,6 +85,9 @@ test('late LoRA timing uses a conditioning hook and preserves the zero-strength 
     checkpoint: mossModels.sft, adapter: env.MOSS_LORA_NAME, steps: 36, strength: 1.07 };
   await assert.rejects(managed.submit({ ...settings, idempotency: jobId, loraTiming: 'late' }), /requires MOSS SFT/);
   await assert.rejects(custom.submit({ ...settings, idempotency: jobId, loraTiming: 'invalid' }), /full or late/);
+  for (const percentage of [0, 100, 12.5, '23', null]) {
+    await assert.rejects(custom.submit({ ...settings, idempotency: jobId, loraTiming: 'late', loraStartPercent: percentage }), /whole percent/);
+  }
 
   const late = mossRender({ ...settings, loraTiming: 'late' });
   assert.equal(late['4'], undefined);
@@ -94,6 +97,8 @@ test('late LoRA timing uses a conditioning hook and preserves the zero-strength 
   assert.deepEqual(late['12'].inputs, { lora_name: env.MOSS_LORA_NAME, strength_model: 1.07 });
   assert.deepEqual(late['13'].inputs, { strength_mult: 0, start_percent: 0 });
   assert.deepEqual(late['14'].inputs, { strength_mult: 1, start_percent: .55, prev_hook_kf: ['13', 0] });
+  assert.deepEqual(mossRender({ ...settings, loraTiming: 'late', loraStart: .23 })['14'].inputs,
+    { strength_mult: 1, start_percent: .23, prev_hook_kf: ['13', 0] });
   assert.deepEqual(late['15'].inputs, { hooks: ['12', 0], hook_kf: ['14', 0] });
   assert.deepEqual(late['16'].inputs, { positive_NEW: ['5', 0], negative_NEW: ['6', 0], strength: 1,
     set_cond_area: 'default', hooks: ['15', 0] });

@@ -22,7 +22,7 @@ The add command may start the OAuth flow itself. In that case, complete the brow
 
 MCP OAuth in Codex, the web session at `platform.comfy.org`, and the Comfy API key used by the app are separate access paths. Studio renders send the compiled prompt to Comfy. A Civitai link supplies a reference for composing a prompt. [Comfy API setup](https://docs.comfy.org/development/deploy/cloud) · [Provider job and output retention](https://docs.comfy.org/api-reference/v2/overview)
 
-With MOSS SFT and a configured adapter on a Custom Build, **LoRA timing** can apply the adapter throughout sampling or switch it on after 55% of denoising. Save a style to retain its timing with the prompt, size and seed. Try the two timings with the same prompt, seed and strength when composition drifts or the adapter overstates highlights. Set strength to zero for an unadapted baseline.
+With MOSS SFT and a configured adapter on a Custom Build, **LoRA timing** can apply the adapter throughout sampling or switch it on at a chosen point. Select **Start during sampling** and enter a whole percentage from 1 to 99. The default is 55%. Save a style to retain its timing and start point with the prompt, size and seed. Compare timings with the same prompt, seed and strength when composition drifts or highlights look overstated. Set strength to zero for an unadapted baseline.
 
 ## Choose how to train
 

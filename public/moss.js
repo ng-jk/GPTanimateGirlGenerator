@@ -1,7 +1,7 @@
 const el = (id) => document.getElementById(id);
 const form = el('draft-form');
 const historyKey = 'moss-studio-recent-job';
-const presetFields = ['draft', 'draft-type', 'reference', 'width', 'height', 'seed', 'strength', 'lora-timing'];
+const presetFields = ['draft', 'draft-type', 'reference', 'width', 'height', 'seed', 'strength', 'lora-timing', 'lora-start'];
 const presetsKey = 'moss-studio-style-presets';
 let config;
 let activeJob;
@@ -119,6 +119,14 @@ function renderPresets(selected = '') {
   el('preset-list').value = selected;
 }
 
+function showLoraStart() {
+  const scheduled = config?.lateLora && el('lora-timing').value === 'late';
+  el('lora-start-field').hidden = !scheduled;
+  el('lora-start').disabled = !scheduled;
+}
+
+el('lora-timing').addEventListener('change', showLoraStart);
+
 el('save-preset').addEventListener('click', () => {
   const status = el('preset-status');
   const name = el('preset-name').value.trim();
@@ -145,12 +153,16 @@ el('preset-list').addEventListener('change', () => {
   const saved = presets().find((item) => item.name === el('preset-list').value);
   if (!saved) return;
   el('lora-timing').value = 'full';
+  el('lora-start').value = '55';
   for (const id of presetFields) {
-    if (typeof saved.settings?.[id] === 'string' && !el(id).disabled) {
+    if (typeof saved.settings?.[id] === 'string' && (!el(id).disabled || id === 'lora-start')) {
       el(id).value = saved.settings[id];
     }
   }
   if (!el('lora-timing').value) el('lora-timing').value = 'full';
+  const start = el('lora-start').valueAsNumber;
+  if (!Number.isInteger(start) || start < 1 || start > 99) el('lora-start').value = '55';
+  showLoraStart();
   el('preset-name').value = saved.name;
   el('draft-type').dispatchEvent(new Event('change'));
   el('compiled-section').hidden = true;
@@ -185,6 +197,7 @@ form.addEventListener('submit', async (event) => {
       ...input, idempotency: requestKey, width: el('width').valueAsNumber, height: el('height').valueAsNumber,
       seed: el('seed').valueAsNumber, strength: el('strength').valueAsNumber,
       loraTiming: el('lora-timing').disabled ? 'full' : el('lora-timing').value,
+      loraStartPercent: el('lora-start').disabled ? undefined : el('lora-start').valueAsNumber,
     });
     showCompiled(job.compiled);
     requestKey = undefined;
@@ -214,6 +227,7 @@ async function start() {
     el('strength').value = config.adapter ? '0.8' : '0';
     el('lora-timing-field').hidden = !config.lateLora;
     el('lora-timing').disabled = !config.lateLora;
+    showLoraStart();
     if (config.comfy) {
       try {
         const recent = JSON.parse(localStorage.getItem(historyKey));

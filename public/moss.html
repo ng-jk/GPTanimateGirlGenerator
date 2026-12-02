@@ -47,8 +47,11 @@
         <label id="lora-timing-field" hidden>LoRA timing
           <select id="lora-timing" disabled>
             <option value="full">Throughout sampling</option>
-            <option value="late">Late in sampling</option>
+            <option value="late">Start during sampling</option>
           </select>
+        </label>
+        <label id="lora-start-field" hidden>LoRA starts at (%)
+          <input id="lora-start" type="number" min="1" max="99" step="1" value="55" required disabled>
         </label>
         <p class="help" id="adapter">Checking adapter settings…</p>
         <div class="actions">
