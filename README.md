@@ -8,7 +8,7 @@ The workflow adapts the seven-decision, layout, validation and reference-compari
 
 ## MOSS and Comfy Cloud
 
-The MOSS workflow uses Luxvanyu's original Prompt Craft compiler and the authenticated Comfy Cloud MCP connection. It has a Codex skill for reference-led generation and a local command to audit a curated training dataset. The [MOSS training guide](docs/moss-comfy-training.md) explains the current Standard Cloud limits, dataset preparation, and how to test a trained style adapter. [MOSS workflow skill](skills/moss-comfy-workflow)
+MOSS Studio uses Luxvanyu's original Prompt Craft compiler and the Comfy Cloud API key in the project’s `.env`. The Codex skill can also use a separately authenticated Comfy Cloud MCP connection. The [MOSS training guide](docs/moss-comfy-training.md) covers dataset auditing and the train, export and reload test verified on Standard with a Custom Build. [MOSS workflow skill](skills/moss-comfy-workflow)
 
 ## Use as a skill
 
