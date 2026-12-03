@@ -26,6 +26,33 @@ With MOSS SFT and a configured adapter on a Custom Build, **LoRA timing** can ap
 
 Open **Sampling guidance** to change classifier-free guidance (CFG). Studio starts at 2.5 and saves guidance with each style. Use a fixed seed and prompt when comparing guidance settings. [ComfyUI KSampler input](https://github.com/Comfy-Org/ComfyUI/blob/master/nodes.py#L1453)
 
+## Generate an image with the five-LoRA stack
+
+The [greenhouse recipe](../examples/moss/five-lora-greenhouse.json) records the exact prompt draft, seed, filenames, Civitai version links and SHA-256 hashes from the successful Comfy Cloud render. It loads one **MOSS Base BF16** checkpoint, applies the five adapters to its model in sequence and runs one sampler. For a new subject, copy the recipe under `moss-data/` and edit the Prompt Craft `draft.caption`. Use a Prompt Craft Layout draft when the placement of parts or text needs to be explicit. [Luxvanyu Prompt Craft](https://github.com/Luxvanyu/prompt-craft) · [ComfyUI MOSS-Image](https://docs.comfy.org/tutorials/image/moss-image/moss-image)
+
+| Load order | MOSS adapter | Strength |
+| --- | --- | ---: |
+| 1 | [Moss Detail Tweaker, Base](https://civitai.com/models/3007815?modelVersionId=3412961) | 0.60 |
+| 2 | [Moss Quality Enhance Textslider, Base](https://civitai.com/models/3008688?modelVersionId=3414043) | 0.40 |
+| 3 | [梦幻柔光（NAI5 其五）, MOSS](https://civitai.com/models/3006622?modelVersionId=3444130) | 0.20 |
+| 4 | [油画湿润厚涂二次元（NAI5 其三）, MOSS](https://civitai.com/models/3001542?modelVersionId=3437536) | 0.20 |
+| 5 | [LzzyHale style, MOSS v1.1](https://civitai.com/models/3045511?modelVersionId=3470288) | 0.90 |
+
+1. **Set up the compiler.** Follow the first two [Studio setup steps](#use-moss-studio) for Node 22+, Python and the pinned Prompt Craft checkout. The graph generator uses `PROMPT_CRAFT_DIR` and, if needed, `PROMPT_CRAFT_PYTHON` from the project’s local `.env`.
+2. **Register the weights privately.** Download the exact MOSS versions and verify SHA-256 against the recipe. Rename the files to the recipe’s `file` values, then add them to your Custom Build deployment in the `loras` model folder. An already registered file marked **Ready** can be reused. The deployment needs `moss_image_base_bf16.safetensors`, `qwen3.5_9b_w4a8_gptq.safetensors` and `flux2-vae_small.safetensors`. On local ComfyUI, put the adapter files in `ComfyUI/models/loras/`. [Comfy deployment model upload](https://docs.comfy.org/development/serverless/overview#add-a-model-to-a-running-deployment)
+3. **Compile the prompt and create an API workflow.** From the repository root, run the first two commands below. The generator sends Prompt Craft lint diagnostics to stderr and the graph JSON to stdout. The sample preserves the trigger phrases `@softglow_anime` and `@painterly cine`, the 896 × 1152 canvas, seed 757823143, 50 Euler steps, Simple scheduler and CFG 3.
+4. **Run and verify.** Install the official `comfy-cli` and authenticate with `comfy cloud login` if needed. Run the third command with your private deployment ID. Wait for `succeeded`, then open the returned PNG. Record the recipe, graph, seed and job ID to hand off the result. [Comfy CLI](https://github.com/Comfy-Org/comfy-cli)
+
+```sh
+mkdir -p moss-data
+node --env-file-if-exists=.env comfy/moss-stack-workflow.mjs examples/moss/five-lora-greenhouse.json > moss-data/greenhouse-api.json
+comfy deploy run --deployment YOUR_DEPLOYMENT_ID --workflow moss-data/greenhouse-api.json --output-dir moss-data/greenhouse --no-upload
+```
+
+Replace `YOUR_DEPLOYMENT_ID` with the ID of your private deployment. In PowerShell 7, use `New-Item -ItemType Directory -Path moss-data -Force` for the first command. The generated JSON is in ComfyUI API format. To build the equivalent graph in the canvas, add the five **Load LoRA** nodes (`LoraLoaderModelOnly`) in recipe order between the diffusion model loader and Skip Layer Guidance, then feed the guided model into KSampler. Use single layer `22` and guidance from `0` to `0.5`. [Model-only LoRA loader](https://docs.comfy.org/built-in-nodes/LoraLoaderModelOnly)
+
+Add `--baseline` after the recipe path to compile the same prompt, seed and sampler with zero LoRA nodes. Use a different output file and directory for the baseline. The original matched Comfy jobs produced different poses and rendering styles with all five adapters on versus off, so evaluate the same-seed pair before attributing changes to one adapter.
+
 ### Replay a reviewed cover
 
 In Studio, choose **Reviewed cover draft** to load the layout, size and seed. With MOSS SFT and the privately trained 224-step adapter configured on the Custom Build, Studio also fills in strength 1.07 and a 23% start during sampling. Set `MOSS_LORA_NAME` to the adapter’s exact filename in the deployment. A different adapter can change the render. Select **Compile prompt** to preview it or **Queue render** when the settings are ready.

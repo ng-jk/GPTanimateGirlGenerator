@@ -1,6 +1,6 @@
 ---
 name: moss-comfy-workflow
-description: Prepare Luxvanyu Prompt Craft prompts for MOSS-Image, check Comfy Cloud MCP, and run or review reference-led MOSS renders with an exact checkpoint and LoRA. Use for MOSS style switching and training dataset preparation in GPTanimateGirlGenerator.
+description: Prepare Luxvanyu Prompt Craft prompts for MOSS-Image and run or review Comfy Cloud renders with an exact checkpoint, a single LoRA, or the verified five-LoRA stack. Use for MOSS image generation, style switching and training dataset preparation in GPTanimateGirlGenerator.
 ---
 
 # MOSS and Comfy Cloud
@@ -12,6 +12,8 @@ Use a local checkout of [Luxvanyu Prompt Craft](https://github.com/Luxvanyu/prom
 Put the approved scene in a Caption draft for general image generation. For explicit placed typography, objects or panels, use a Layout draft and keep its canvas dimensions in the run settings. Run the upstream `scripts/lint.py` and `scripts/compile_prompt.py` against the draft. For a saved style, keep the reference URL, the checkpoint and exact adapter version alongside the visual brief. A Civitai weight file needs a compatible base family to be loaded.
 
 ## Render or diagnose a connection
+
+For the verified public five-LoRA look, copy `examples/moss/five-lora-greenhouse.json` and edit its Prompt Craft `draft` for the requested scene. Use `node --env-file-if-exists=.env comfy/moss-stack-workflow.mjs <recipe.json>` to compile the draft and export an API graph for the private Custom Build. Append `--baseline` for the zero-LoRA comparison. The recipe supplies the Civitai versions, checksums, checkpoint, adapter order, trigger text, weights and sampling settings. Follow the [image generation handoff](../../docs/moss-comfy-training.md#generate-an-image-with-the-five-lora-stack) for model registration and submission.
 
 If the project is running locally, open `/moss` to compile Caption or Layout drafts using Luxvanyu’s Python scripts, save a Civitai reference and draft as a style, and submit jobs through the app server. The project `.env` supplies the Comfy API key. Set `MOSS_CHECKPOINT` to `base` or `sft` and use the exact deployed filename in `MOSS_LORA_NAME` for an adapter trained on that checkpoint. Studio defaults to Base. Keep the checkpoint, prompt, canvas and seed fixed and set LoRA strength to zero for a baseline. The project guide lists checkpoint availability and startup steps. [MOSS Studio setup](https://github.com/ng-jk/GPTanimateGirlGenerator/blob/moss-comfy-training/docs/moss-comfy-training.md#use-moss-studio)
 

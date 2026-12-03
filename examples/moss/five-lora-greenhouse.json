@@ -1,0 +1,50 @@
+{
+  "checkpoint": "base",
+  "width": 896,
+  "height": 1152,
+  "seed": 757823143,
+  "steps": 50,
+  "cfg": 3,
+  "filenamePrefix": "moss-five-lora-greenhouse",
+  "triggerPrefix": "@softglow_anime, @painterly cine.",
+  "draft": {
+    "caption": "An anime illustration of a young adult woman with a short violet bob and a loose marigold jacket over a navy shirt. She sits sideways on the sill of a quiet greenhouse, looking back at the viewer as she lifts a small terracotta pot. From two steps away at shoulder height, camera level with zero tilt. Frame her from the crown to the knees. Sunlight from the upper left catches her cheek and the lip of the pot, then falls two stops under the window shelf. Cool green leaves and soft slate glass panes recede behind her. The jacket folds at the elbow and the bright edge of her hair is the strongest accent."
+  },
+  "adapters": [
+    {
+      "name": "Moss detail tweaker",
+      "file": "moss-detail-tweaker-3412961.safetensors",
+      "strength": 0.60,
+      "source": "https://civitai.com/models/3007815?modelVersionId=3412961",
+      "sha256": "1D3E8E03C256E48E241F2D4FF9A23A6F2185B5D35B9359771D3865504923EBAB"
+    },
+    {
+      "name": "Moss Quality Enhance Textslider",
+      "file": "moss-quality-textslider-3414043.safetensors",
+      "strength": 0.40,
+      "source": "https://civitai.com/models/3008688?modelVersionId=3414043",
+      "sha256": "29D7B624A374104A79CBE5D3D07127CAF6F175E5A530BAA095A7BDF6A887CCC8"
+    },
+    {
+      "name": "梦幻柔光 (NAI5)",
+      "file": "moss-nai5-softglow-3444130.safetensors",
+      "strength": 0.20,
+      "source": "https://civitai.com/models/3006622?modelVersionId=3444130",
+      "sha256": "72947932D2D1208E113A67EC271BC4573A340E34165735E3E5BD8955D5EAD3C5"
+    },
+    {
+      "name": "油画湿润厚涂二次元 (NAI5)",
+      "file": "moss-nai5-painterly-3437536.safetensors",
+      "strength": 0.20,
+      "source": "https://civitai.com/models/3001542?modelVersionId=3437536",
+      "sha256": "33F6D547A93852A54AF5C2C0F01A9B8E975EFDBF9BDF144D60826B853B1B0A1F"
+    },
+    {
+      "name": "LzzyHale style",
+      "file": "moss-lzzyhale-style-3470288.safetensors",
+      "strength": 0.90,
+      "source": "https://civitai.com/models/3045511?modelVersionId=3470288",
+      "sha256": "E6DF7FFA4279AE82709B7663CDAAD1F0BA10CBAB4642A885ADC61A97CD3A7ACC"
+    }
+  ]
+}
