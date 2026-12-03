@@ -6,14 +6,14 @@ The table shows the strongest paired result and how often the exact image passed
 | Cover | Full size | Thumbnail | Reviews at or above 90 on both |
 | --- | ---: | ---: | ---: |
 | [Dispatch](images/moss-dispatch-charcoal-finish.png) | 91 | 90 | 2 of 14 |
-| [Tidal Prism](images/moss-tidal-prism.png) | 91 | 92 | 4 of 21 |
-| [Kite Signal](images/moss-kite-signal.png) | 90 | 90 | 1 of 9 |
+| [Tidal Prism](images/moss-tidal-prism.png) | 91 | 92 | 4 of 30 |
+| [Kite Signal](images/moss-kite-signal.png) | 90 | 90 | 1 of 24 |
 | [Silver Swallow](images/moss-silver-swallow-metal.png) | 91 | 91 | 2 of 9 |
 | [Blue Sounding](images/moss-blue-sounding-repaired-grip.png) | 91 | 91 | 1 of 8 |
-| [Latch](images/moss-latch-curved-light.png) | 92 | 93 | 7 of 18 |
+| [Latch](images/moss-latch-curved-light.png) | 92 | 93 | 9 of 48 |
 | [Lockkeeper](images/moss-style-study-lockkeeper-early.png) | 91 | 93 | 1 of 2 |
-| [Plumb](images/moss-plumb-guidance19.png) | 90 | 91 | 1 of 2 |
-| [North Caliper](images/moss-north-caliper-latch-seed.png) | 90 | 90 | 1 of 5 |
+| [Plumb](images/moss-plumb-guidance19.png) | 90 | 91 | 1 of 8 |
+| [North Caliper](images/moss-north-caliper-latch-seed.png) | 90 | 90 | 1 of 11 |
 
 The PNG files retain the reviewed images’ decoded RGB pixels. The review criteria cover linework, painting, palette and light, hierarchy, and finish.
 
