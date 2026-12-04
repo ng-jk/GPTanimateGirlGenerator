@@ -1,0 +1,112 @@
+{
+  "defaultProfile": "moss-five-loras-gpt-image",
+  "profiles": {
+    "moss-five-loras-gpt-image": {
+      "generation": {
+        "model": "MOSS-Image Base",
+        "checkpoint": "moss_image_base_bf16.safetensors",
+        "textEncoder": {
+          "file": "qwen3.5_9b_w4a8_gptq.safetensors",
+          "type": "moss_image"
+        },
+        "vae": "flux2-vae_small.safetensors",
+        "workflowGuide": "https://docs.comfy.org/tutorials/image/moss-image/moss-image",
+        "routes": {
+          "local": {
+            "provider": "ComfyUI"
+          },
+          "mcp": {
+            "provider": "Comfy Cloud MCP"
+          },
+          "api": {
+            "provider": "Comfy API v2",
+            "sdk": "comfy-sdk",
+            "workflowFormat": "api",
+            "baseUrl": "https://cloud.comfy.org",
+            "baseUrlEnv": "COMFY_BASE_URL",
+            "apiKeyEnv": "COMFY_API_KEY",
+            "authorizationScheme": "Bearer",
+            "guide": "https://docs.comfy.org/development/deploy/cloud"
+          }
+        },
+        "adapterNode": "LoraLoaderModelOnly",
+        "adapters": [
+          {
+            "name": "Moss detail tweaker",
+            "file": "moss-detail-tweaker-3412961.safetensors",
+            "strength": 0.6,
+            "source": "https://civitai.com/models/3007815?modelVersionId=3412961",
+            "sha256": "1D3E8E03C256E48E241F2D4FF9A23A6F2185B5D35B9359771D3865504923EBAB"
+          },
+          {
+            "name": "Moss Quality Enhance Textslider",
+            "file": "moss-quality-textslider-3414043.safetensors",
+            "strength": 0.4,
+            "source": "https://civitai.com/models/3008688?modelVersionId=3414043",
+            "sha256": "29D7B624A374104A79CBE5D3D07127CAF6F175E5A530BAA095A7BDF6A887CCC8"
+          },
+          {
+            "name": "梦幻柔光 (NAI5)",
+            "file": "moss-nai5-softglow-3444130.safetensors",
+            "strength": 0.2,
+            "source": "https://civitai.com/models/3006622?modelVersionId=3444130",
+            "sha256": "72947932D2D1208E113A67EC271BC4573A340E34165735E3E5BD8955D5EAD3C5"
+          },
+          {
+            "name": "油画湿润厚涂二次元 (NAI5)",
+            "file": "moss-nai5-painterly-3437536.safetensors",
+            "strength": 0.2,
+            "source": "https://civitai.com/models/3001542?modelVersionId=3437536",
+            "sha256": "33F6D547A93852A54AF5C2C0F01A9B8E975EFDBF9BDF144D60826B853B1B0A1F"
+          },
+          {
+            "name": "LzzyHale style",
+            "file": "moss-lzzyhale-style-3470288.safetensors",
+            "strength": 0.9,
+            "source": "https://civitai.com/models/3045511?modelVersionId=3470288",
+            "sha256": "E6DF7FFA4279AE82709B7663CDAAD1F0BA10CBAB4642A885ADC61A97CD3A7ACC"
+          }
+        ],
+        "triggerPrefix": "@softglow_anime, @painterly cine.",
+        "negativePrompt": "nsfw, worst quality, bad anatomy, watermark, jpeg artifact",
+        "skipLayerGuidance": {
+          "node": "SkipLayerGuidanceDiTSimple",
+          "singleLayers": "22",
+          "startPercent": 0,
+          "endPercent": 0.5
+        },
+        "sampling": {
+          "width": 896,
+          "height": 1152,
+          "seed": 757823143,
+          "steps": 50,
+          "cfg": 3,
+          "sampler": "euler",
+          "scheduler": "simple",
+          "denoise": 1
+        }
+      },
+      "correction": {
+        "provider": "GPT Image CLI",
+        "model": "gpt-image-2",
+        "runtime": "python",
+        "codexHomeEnv": "CODEX_HOME",
+        "defaultCodexHome": "~/.codex",
+        "script": "skills/.system/imagegen/scripts/image_gen.py",
+        "apiKeyEnv": "OPENAI_API_KEY",
+        "subcommand": "edit",
+        "options": [
+          "--no-augment"
+        ],
+        "flags": {
+          "model": "--model",
+          "image": "--image",
+          "prompt": "--prompt",
+          "output": "--out",
+          "mask": "--mask",
+          "dryRun": "--dry-run"
+        }
+      }
+    }
+  }
+}
