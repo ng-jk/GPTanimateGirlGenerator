@@ -87,24 +87,38 @@
         }
       },
       "correction": {
-        "provider": "GPT Image CLI",
         "model": "gpt-image-2",
-        "runtime": "python",
-        "codexHomeEnv": "CODEX_HOME",
-        "defaultCodexHome": "~/.codex",
-        "script": "skills/.system/imagegen/scripts/image_gen.py",
-        "apiKeyEnv": "OPENAI_API_KEY",
-        "subcommand": "edit",
-        "options": [
-          "--no-augment"
-        ],
-        "flags": {
-          "model": "--model",
-          "image": "--image",
-          "prompt": "--prompt",
-          "output": "--out",
-          "mask": "--mask",
-          "dryRun": "--dry-run"
+        "defaultRoute": "codex",
+        "routes": {
+          "codex": {
+            "provider": "Codex built-in image generation",
+            "authentication": "ChatGPT sign-in",
+            "skill": "$imagegen",
+            "tool": "image_gen",
+            "cliImageFlag": "--image",
+            "guide": "https://learn.chatgpt.com/docs/image-generation"
+          },
+          "api": {
+            "provider": "GPT Image API helper",
+            "requiresExplicitSelection": true,
+            "runtime": "python",
+            "codexHomeEnv": "CODEX_HOME",
+            "defaultCodexHome": "~/.codex",
+            "script": "skills/.system/imagegen/scripts/image_gen.py",
+            "apiKeyEnv": "OPENAI_API_KEY",
+            "subcommand": "edit",
+            "options": [
+              "--no-augment"
+            ],
+            "flags": {
+              "model": "--model",
+              "image": "--image",
+              "prompt": "--prompt",
+              "output": "--out",
+              "mask": "--mask",
+              "dryRun": "--dry-run"
+            }
+          }
         }
       }
     }
