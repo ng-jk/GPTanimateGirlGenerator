@@ -1,28 +1,24 @@
 ---
 name: moss-image-reference-library
-description: Build and search a visual reference library, turn selected examples into MOSS-Image prompts, and generate images in ComfyUI or Comfy Cloud.
+description: Build a visual reference library, write prompts for MOSS-Image, and correct observable drawing errors with GPT Image.
 ---
 
-# MOSS-Image from a reference library
+# Build and search the reference library
 
-## Build the library
+Keep permitted images in a folder and index them in Markdown, CSV, or JSON. Give each entry a stable ID, image path or source URL, credit or license, searchable tags, and notes on visible features. Tag subject, composition, palette, lighting, linework, materials, and typography separately. Link detail crops to their originals. For Civitai examples, record the model version when known. For LoRAs, record checkpoint compatibility, trigger words, and tested strength.
 
-Keep a folder of images you own or have permission to use and an index in Markdown, CSV, or JSON. Give each entry a stable ID, image path or source URL, credit or license, searchable tags, and a short visual description. Keep the originals and add detail crops only when they reveal something useful, such as brushwork, letterforms, or fabric highlights. Link crops to the original entry and remove duplicates from the index.
-
-Tag subject, composition, lighting, palette, linework, materials, and typography separately. Describe what you can see. “Warm rim light along the jaw” is easier to reuse than “cinematic.” For Civitai examples, record the page and model version when known. If an entry includes a LoRA, record its exact version, compatible checkpoint, trigger words, and any tested strength. Keep this information with the entry so another session can reuse it.
-
-## Retrieve references and write the prompt
-
-Start with the user's subject, action, format, and exact text. Search the index for images that support the requested look. Pick a few complementary references and assign each a job. One might guide the crop, another the palette, and another the way metal reflects light. Inspect the actual files where available. If references conflict, follow the brief and prioritize the one assigned to that decision.
-
-Write one cohesive visual caption. Lead with the subject and action, then describe camera angle, framing, foreground and background, lighting and color, linework, and material finish. Carry over the selected visual traits while using the requested subject and wording. Quote visible text exactly and state its placement. Keep reference IDs and source URLs beside the prompt for traceability. For precise text or object placement, put individual captions and text into the layout workflow's boxes.
-
-For example, combine a low viewpoint from one reference and broken brass highlights from another into this caption. “A courier climbs a rooftop stair, seen from below. Pale dawn light catches the rail in short, uneven brass highlights.”
+Start with the requested subject, action, format, and exact text. Pick complementary references and assign each a role, such as framing, palette, or paint finish. Inspect the images. Resolve disagreements using the brief. Write one visual caption covering camera angle, framing, foreground, background, lighting, color, and surface treatment. Quote lettering exactly and specify placement. Return the prompt and contributing reference IDs.
 
 ## Generate with MOSS-Image
 
-In ComfyUI or Comfy Cloud, open the MOSS-Image text-to-image template. Use SFT for general composition and lettering, or select Base when the chosen LoRA requires it. Confirm the runtime has the template's required models. Paste the caption into the positive prompt, set the canvas and seed, and queue. When the prompt enhancer is active, check the caption it actually sends. Keep it disabled for layout boxes. Use a compatible reference-conditioned workflow if the image itself needs to guide generation. [ComfyUI guide](https://docs.comfy.org/tutorials/image/moss-image/moss-image)
+Open the MOSS-Image template in ComfyUI or Comfy Cloud. Use SFT for general composition and lettering, or Base when the adapter requires it. Enter the caption as the positive prompt and set dimensions and seed. Check the enhanced caption if enhancement is enabled. Use layout boxes for precise placement and disable enhancement in that workflow. Use a compatible image-conditioned workflow when the reference needs to enter the graph directly. Queue, retrieve the output, and record checkpoint, seed, size, sampler, steps, guidance, and adapter settings. [ComfyUI guide](https://docs.comfy.org/tutorials/image/moss-image/moss-image)
 
-Through Comfy Cloud MCP, find the MOSS template, inspect its editable inputs, and submit the workflow. Wait for successful completion, then retrieve the image from the job.
+## Correct drawing errors with GPT Image
 
-Return the prompt and reference IDs for prompt requests. For renders, also return the finished image and record exact checkpoint, seed, dimensions, sampler, steps, guidance, and any LoRA settings. Compare against the brief at thumbnail size and full size. When revising, hold the seed and settings steady and change the prompt phrase tied to the visible mismatch.
+Use the existing render, illustration, or photo as the edit target. Inspect the full image and the affected area. Identify the visible inconsistency and the evidence for it. Account for stylization, foreshortening, occlusion, unusual poses, and multiple light sources. If the evidence is ambiguous, flag the issue and leave it alone.
+
+For anatomy, trace visible joints, limb connections, and overlaps. Check where weight rests and how hands contact objects. For perspective, compare edges that share a direction, locate the horizon where supported, and check scale and contact with the ground. For lighting, infer light direction from several surfaces and shadows. Check cast shadow direction, contact shadows, and whether lit planes agree with the established lighting.
+
+Open the original in GPT Image edit mode. Handle one defect per edit, or group linked changes that share the same underlying cause. Mark the smallest region covering the defect and necessary transitions when selection is available. Describe where the error sits, what geometry or lighting should change, and what surrounding features to preserve. For example, “Align the left boot sole with the stair tread and add a tight contact shadow beneath it. Preserve the leg pose, railing, and existing dawn light.”
+
+Compare the edit with the original at full size and as a thumbnail. Verify the stated correction against the same evidence. Inspect nearby edges, identity, crop, text, and shadows for unintended changes. If the repair introduces another error, retry from the original with a narrower instruction. Save a separate corrected copy.
